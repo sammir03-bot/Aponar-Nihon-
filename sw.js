@@ -1,9 +1,14 @@
-/* Aponar Nihon service-worker wrapper — app shell v58 — RUN 52 (2026-11-26):
-   Localized home-page taglines: the home <title>, meta description and
-   og:title/og:description now carry a crafted per-language tagline in all
-   14 languages (via the index packs + builder metadata localization);
-   the base worker's caches are bumped to v52 in sw-base-v28.js so
+/* Aponar Nihon service-worker wrapper — app shell v59 — RUN 53 (2026-11-29):
+   Favicon set + site-name signals: the home pages now declare a real
+   favicon set (favicon.ico 16/32/48, favicon-48x48.png, apple-touch-icon
+   180x180) generated from the real logo, manifest.json declares true
+   192/512/1024 icon sizes, and the WebSite JSON-LD name is exactly the
+   brand; the base worker's caches are bumped to v53 in sw-base-v28.js so
    installed phones flush and pick up the new home pages.
+   RUN 52 (2026-11-26): Localized home-page taglines: the home <title>,
+   meta description and og:title/og:description now carry a crafted
+   per-language tagline in all 14 languages (via the index packs +
+   builder metadata localization); caches bumped to v52.
 */
 
 const __anNativeAddEventListener = self.addEventListener.bind(self);
