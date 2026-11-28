@@ -1,0 +1,60 @@
+name: Live Browser Review
+on:
+  push:
+    branches: ['audit/live-browser-review']
+    paths: ['.github/workflows/live-browser-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Review public production pages
+        run: |
+          mkdir -p review
+          cat > review.mjs <<'JS'
+          import { chromium } from 'playwright';
+          import { writeFile } from 'node:fs/promises';
+          const origin = 'https://app.aponar-nihon.workers.dev';
+          const paths = ['/', '/n5.html','/n4.html','/n3.html','/n2.html','/quiz.html','/mock-test.html','/listening-lab.html','/tutor-section.html','/cv-builder.html','/interview.html','/embassy-interview.html','/ssw.html','/student-tools.html','/japan-life.html','/muslim-japan.html','/halal-scanner.html','/daily-news.html','/ebook-library.html','/auth.html','/profile.html','/grammar-vs.html'];
+          const browser = await chromium.launch();
+          const report = [];
+          for (const [device, viewport] of Object.entries({mobile:{width:390,height:844},desktop:{width:1440,height:900}})) {
+            const context = await browser.newContext({viewport,isMobile:device==='mobile',hasTouch:device==='mobile'});
+            for (const path of paths) {
+              const page = await context.newPage();
+              const errors = [], failed = [];
+              page.on('pageerror',e=>errors.push(e.message));
+              page.on('requestfailed',r=>failed.push({url:r.url().split('?')[0],error:r.failure()?.errorText}));
+              const row = {device,path,errors,failed};
+              try {
+                const response = await page.goto(origin+path,{waitUntil:'domcontentloaded',timeout:25000});
+                await page.waitForTimeout(1000);
+                row.status=response?.status(); row.url=page.url();
+                Object.assign(row,await page.evaluate(()=>({title:document.title,lang:document.documentElement.lang,overflow:document.documentElement.scrollWidth>innerWidth+2,headings:[...document.querySelectorAll('h1,h2')].map(x=>x.innerText.trim()).filter(Boolean).slice(0,25),text:document.body.innerText.slice(0,2500),links:[...document.querySelectorAll('a[href]')].map(a=>({text:a.innerText.trim(),url:a.getAttribute('href')})).slice(0,100),navigation:performance.getEntriesByType('navigation').map(n=>({domContentLoaded:n.domContentLoadedEventEnd,transferSize:n.transferSize}))})));
+                await page.screenshot({path:'review/'+device+'-'+(path==='/'?'home':path.slice(1).replace(/[^a-z0-9-]/gi,'_'))+'.png',fullPage:true,timeout:15000});
+              } catch(e) {row.error=String(e);}
+              report.push(row); console.log(JSON.stringify(row));
+              await page.close();
+            }
+            await context.close();
+          }
+          await writeFile('review/report.json',JSON.stringify(report,null,2));
+          await browser.close();
+          JS
+          node review.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-browser-review
+          path: review/
+          retention-days: 7
