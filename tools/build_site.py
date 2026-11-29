@@ -8,6 +8,7 @@ from pathlib import Path
 from build_shin_bunka import build as build_shin_bunka
 from build_quartet_two import build as build_quartet_two
 
+from sitecore.favicons import generate_favicons
 from sitecore.htmltools import inject_assets, mark_bottom_navigation, visible_text_hash
 from sitecore.linkcheck import find_broken_page_links
 from sitecore.locales import build_localized_pages
@@ -131,6 +132,7 @@ def build(destination: Path, check_links: bool = False) -> int:
     build_shin_bunka()
     build_quartet_two()
     copied = copy_static_tree(destination)
+    favicon_files = generate_favicons(ROOT, destination)
     origin_files, origin_replacements, origin_html_checks = rewrite_production_origin(destination)
     injected, injection_checked = inject_professional_assets(destination)
     changed, post_checked, repaired, secured = postprocess_site(destination)
@@ -142,6 +144,7 @@ def build(destination: Path, check_links: bool = False) -> int:
     )
 
     print(f"Copied files: {copied}")
+    print(f"Favicon set generated from logo.png: {', '.join(favicon_files)}")
     print(f"Production-origin files rewritten: {origin_files}")
     print(f"Production-origin references rewritten: {origin_replacements}")
     print(f"HTML pages enhanced: {injected}")
