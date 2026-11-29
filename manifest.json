@@ -14,7 +14,9 @@
   "dir": "ltr",
   "categories": ["education", "books", "productivity"],
   "icons": [
-    {"src":"/logo.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/logo.png","sizes":"1024x1024","type":"image/png","purpose":"any maskable"}
   ],
   "related_applications": [
     {"platform":"play","id":"com.aponarnihon.app"}

@@ -26,9 +26,13 @@
    flush the cached guide and data files.
    RUN 44 (2026-11-24): cache names bumped v43 -> v44 — home tools grid
    tile swap (halal-nav.css order rule + index.html) so phones flush the
-   cached stylesheet and home shell. */
-const STATIC_CACHE = "aponar-nihon-static-v52";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v52";
+   cached stylesheet and home shell.
+   RUN 53 (2026-11-29): cache names bumped v52 -> v53 — favicon set
+   (favicon.ico, favicon-48x48.png, apple-touch-icon.png) + true-size
+   manifest icons + WebSite JSON-LD name fix on the home pages, so
+   phones flush the cached home shell and manifest. */
+const STATIC_CACHE = "aponar-nihon-static-v53";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v53";
 
 const STATIC_ASSETS = [
   "/",
