@@ -20,15 +20,25 @@ test('QUARTET opens from N3 Grammar with six chapters and furigana', async ({ pa
 
 test('QUARTET learning progress and quiz attempts survive reload and reach the hub', async ({ page }) => {
   await page.goto('/n3-quartet-grammar.html');
-  await page.getByRole('button', { name: 'শেখা হয়েছে চিহ্ন দিন', exact: true }).click();
+  const learned = page.locator('#panel button[data-learned]');
+  await expect(learned).toBeVisible();
+  await expect(learned).toHaveAccessibleName('শেখা হয়েছে চিহ্ন দিন');
+  await expect(learned).toHaveAttribute('aria-pressed', 'false');
+  console.log('Rendered mark-as-learned label:', await learned.innerText());
+  await learned.click();
+  await expect(learned).toHaveAccessibleName('✓ শেখা হয়েছে');
+  await expect(learned).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#progress-text')).toHaveText('১ / ৫৫টি শেখা');
+  await page.reload();
+  await expect(page.locator('#progress-text')).toHaveText('১ / ৫৫টি শেখা');
+  await expect(learned).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('tab', { name: 'অনুশীলন', exact: true }).click();
   await page.locator('.quiz-item').first().getByRole('button').first().click();
   await expect(page.locator('.feedback')).toHaveCount(1);
   await page.reload();
   await expect(page.locator('.feedback')).toHaveCount(1);
-  await expect(page.locator('#quiz-summary')).toContainText('উত্তর দিয়েছেন ১ / ৯');
-  await page.getByRole('button', { name: 'এই অধ্যায় আবার চেষ্টা করুন', exact: true }).click();
+  await expect(page.locator('#quiz-summary')).toContainText('উত্তর দিয়েছেন ১ / ৯');
+  await page.getByRole('button', { name: 'এই অধ্যায় আবার চেষ্টা করুন', exact: true }).click();
   await expect(page.locator('.feedback')).toHaveCount(0);
   await page.goto('/n3.html');
   await expect(page.locator('[data-track="quartet-grammar"] [data-card-status]')).toContainText('1/55');
@@ -37,7 +47,7 @@ test('QUARTET learning progress and quiz attempts survive reload and reach the h
 test('QUARTET reports missing data and retries without a blank page', async ({ page }) => {
   await page.route('**/assets/data/n3-quartet.json*', route => route.fulfill({ status: 503, body: '' }));
   await page.goto('/n3-quartet-grammar.html');
-  await expect(page.locator('#load-message')).toContainText('পাঠগুলো খোলা যায়নি');
+  await expect(page.locator('#load-message')).toContainText('পাঠগুলো খোলা যায়নি');
   await expect(page.getByRole('link', { name: 'Grammar', exact: true })).toBeVisible();
   await page.unroute('**/assets/data/n3-quartet.json*');
   await page.getByRole('button', { name: 'আবার চেষ্টা করুন', exact: true }).click();
