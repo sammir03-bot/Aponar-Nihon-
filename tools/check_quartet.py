@@ -105,7 +105,7 @@ class StudyGuideAudit(HTMLParser):
 guide = StudyGuideAudit()
 guide.feed((ROOT / 'n3-quartet-study-guide.html').read_text())
 for name, count in {'study-chapter': 8, 'lesson': 0, 'example': 0,
-                    'sentence': 127, 'sentence-note': 84, 'dialogue-meaning': 27}.items():
+                    'sentence': 168, 'sentence-note': 125, 'dialogue-meaning': 27}.items():
     assert guide.classes[name] == count, (name, guide.classes[name])
 assert set(guide.anchors) <= guide.ids, set(guide.anchors) - guide.ids
 # Run 46 (2026-11-25): the study guide carries passages only — its Grammar
@@ -114,7 +114,7 @@ assert set(guide.anchors) <= guide.ids, set(guide.anchors) - guide.ids
 assert guide.classes['expanded-lesson-link'] == 0
 for name in ['n3.html', 'n3-grammar.html', 'n3-quartet-grammar.html']:
     assert 'href="/n3-quartet-study-guide.html"' in (ROOT / name).read_text(), name
-print('Study guide passed: 6 chapters, 74 reading explanations, 27 writing sentences, 27 dialogue translations, complete furigana and navigation.')
+print('Study guide passed: 6 chapters, expanded Lesson 2, complete reading explanations, writing sentences and dialogue translations, complete furigana and navigation.')
 print('QUARTET passed: 6 chapters, 55 lessons, 110 examples, 55 quizzes, furigana and source preservation.')
 
 # The second volume contains original thematic selections, explicitly scoped as such.
