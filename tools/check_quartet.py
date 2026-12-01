@@ -105,7 +105,7 @@ class StudyGuideAudit(HTMLParser):
 guide = StudyGuideAudit()
 guide.feed((ROOT / 'n3-quartet-study-guide.html').read_text())
 for name, count in {'study-chapter': 8, 'lesson': 0, 'example': 0,
-                    'sentence': 101, 'sentence-note': 74, 'dialogue-meaning': 27}.items():
+                    'sentence': 127, 'sentence-note': 84, 'dialogue-meaning': 27}.items():
     assert guide.classes[name] == count, (name, guide.classes[name])
 assert set(guide.anchors) <= guide.ids, set(guide.anchors) - guide.ids
 # Run 46 (2026-11-25): the study guide carries passages only — its Grammar
