@@ -13,6 +13,9 @@ test('library filters and search expose QUARTET on the appropriate level hubs wi
   await expect(cards.locator('h3')).toHaveText(titles.slice(4, 6));
   const search = page.getByRole('searchbox', { name: 'রিসোর্স খুঁজুন' });
   await search.fill('গ্রামার');
+  await expect(cards).toHaveCount(2);
+  await expect(cards.locator('h3')).toHaveText(titles.slice(4, 6));
+  await search.fill('QUARTET I বাংলা গ্রামার');
   await expect(cards).toHaveCount(1);
   await expect(cards.locator('h3')).toHaveText([titles[4]]);
   await search.fill('অজানারিসোর্স');
