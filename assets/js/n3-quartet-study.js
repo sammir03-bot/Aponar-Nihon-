@@ -8,7 +8,7 @@
   if (!chapters.length || !select || !toolbar || !status) return;
   const storageKey = document.body.dataset.quartetVolume === '2' ? 'quartet2StudyLastV1' : 'quartetStudyLastV1';
   const resolve = hash => {
-    const match = /^#guide-([0-7])(?:-part-\d+)?$/.exec(hash);
+    const match = /^#guide-([0-7])(?:-part-\d+(?:-sentence-\d+)?)?$/.exec(hash);
     const target = match && document.getElementById(hash.slice(1));
     return target ? { target, chapter: chapters[Number(match[1])] } : null;
   };

@@ -4,7 +4,7 @@
   "page": "n3-quartet-study-guide",
   "reviewed": true,
   "generatedBy": "Claude self-translation (Run 5, 2026-11-20): translated directly by a Muse model, no external translation API used; seeded by the site's own translation memory and prior reviewed packs where applicable",
-  "reviewNote": "Machine-validated only (entry count/order against page sources, Bengali-residue check except the brand name, digit conversion, target != source). Provenance: claude-self for entries translated in Run 5. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "reviewNote": "Machine-validated only (entry count/order against page sources, Bengali-residue check except the brand name, digit conversion, target != source). Provenance: claude-self for entries translated in Run 5. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it. Run 9 (2026-12-02): the 248 Quartet I Lesson 2 (email & letters) module strings and reading-strategies v2 strings added by PR #160 were self-translated by Muse (claude-self; no external machine-translation engine) in the guide's teacher voice, validated with the same Bengali-residue, digit-conversion and Japanese-run-preservation checks (0 failures in all 13 languages), and appended so this page is complete in every language.",
   "entries": [
     {
       "source": "QUARTET I বাংলা স্টাডি সহায়িকা | আপনার নিহোন",
@@ -5437,6 +5437,998 @@
     {
       "source": "উত্তর উপরের অধ্যায় উত্তরমালায় মিলিয়ে দেখুন।",
       "target": "Ihambing ang mga sagot sa susi sa sagot ng kabanata sa itaas."
+    },
+    {
+      "source": "· পড়ার কৌশল",
+      "target": "· Estratehiya sa pagbasa"
+    },
+    {
+      "source": "· বিশেষণ-অংশ চেনা",
+      "target": "· Pagkilala sa bahaging naglalarawan"
+    },
+    {
+      "source": "উদ্দেশ্য:",
+      "target": "Pakay:"
+    },
+    {
+      "source": "লম্বা বাক্যে আসল noun-টা (কার কথা বলা হচ্ছে) খুঁজে বের করা।",
+      "target": "Hanapin ang tunay na noun (kung sino/ano ang pinag-uusapan) sa mahabang pangungusap."
+    },
+    {
+      "source": "QUARTET-এর প্রথম প্যাসেজেই তুমি এমন বাক্য পাবে যেখানে একটা শব্দকে ঘিরে তার আগে লম্বা একটা লেজ জুড়ে আছে। ঘাবড়ানোর কিছু নেই — জাপানির নিয়মটাই এমন: বর্ণনা আগে, আসল শব্দটা সবার শেষে। ধরো, কেউ তোমাকে একটা লম্বা বাক্স দিল, আর বলল আসল জিনিসটা বাক্সের একদম শেষ মাথায়। পড়ার সময় তাই উল্টো দিক থেকে ধরো — আগে শেষের শব্দটা (মানুষ? জিনিস? জায়গা?), তারপর পেছনে হেঁটে দেখো ওর বর্ণনায় কী কী বলা হয়েছে। এই একটা অভ্যাস হয়ে গেলে QUARTET-এর লম্বা বাক্যগুলো আর ভয় দেখাবে না।",
+      "target": "Sa pinakaunang passage pa lang ng QUARTET, makakakita ka ng pangungusap kung saan may mahabang buntot na nakakabit bago ang isang salita. Walang dapat ikabahala — ganyan talaga ang tuntunin ng Japanese: nauuna ang paglalarawan, pinakahuli ang tunay na salita. Isipin mo, may nagbigay sa iyo ng mahabang kahon at nagsabing nasa pinakadulo ng kahon ang tunay na bagay. Kaya sa pagbasa, hawakan mo ito mula sa kabilang dulo — una ang huling salita (tao ba? bagay? lugar?), tapos maglakad ka pabalik at tingnan kung ano ang sinabi sa paglalarawan nito. Kapag naging ugali mo na ito, hindi ka na tatakutin ng mahahabang pangungusap ng QUARTET."
+    },
+    {
+      "source": "উদাহরণ:",
+      "target": "Halimbawa:"
+    },
+    {
+      "source": "সারা বিশ্বে সক্রিয় একজন গবেষক। (আসল শব্দ:",
+      "target": "Isang mananaliksik na aktibo sa buong mundo. (Tunay na salita:"
+    },
+    {
+      "source": "। তার আগের অংশটুকু শুধু বর্ণনা।)",
+      "target": ". Ang bahaging nauuna rito ay paglalarawan lang.)"
+    },
+    {
+      "source": "আমি গত বছর যে বইটা পড়েছিলাম। (আসল শব্দ:",
+      "target": "Ang aklat na binasa ko noong nakaraang taon. (Tunay na salita:"
+    },
+    {
+      "source": "। \"আমি গত বছর পড়েছিলাম\" — পুরোটাই বইয়ের বর্ণনা।)",
+      "target": ". \"Binasa ko noong nakaraang taon\" — lahat iyon ay paglalarawan ng aklat.)"
+    },
+    {
+      "source": "জাপানে মাত্রই এসেছে এমন একজন বিদেশি শিক্ষার্থী।",
+      "target": "Isang dayuhang estudyanteng kararating lang sa Japan."
+    },
+    {
+      "source": "অনুশীলন:",
+      "target": "Pagsasanay:"
+    },
+    {
+      "source": "— এখানে আসল noun কোনটা, আর বর্ণনা কোন অংশটুকু?",
+      "target": "— Dito, alin ang tunay na noun, at aling bahagi ang paglalarawan?"
+    },
+    {
+      "source": "উত্তর দেখুন",
+      "target": "Tingnan ang sagot"
+    },
+    {
+      "source": "উত্তর:",
+      "target": "Sagot:"
+    },
+    {
+      "source": "আসল noun:",
+      "target": "Tunay na noun:"
+    },
+    {
+      "source": "। বর্ণনা:",
+      "target": ". Paglalarawan:"
+    },
+    {
+      "source": "にほめられた (শিক্ষকের কাছে প্রশংসিত হয়েছিল)।",
+      "target": "にほめられた (pinuri ng guro)."
+    },
+    {
+      "source": "সাধারণ ভুল:",
+      "target": "Karaniwang pagkakamali:"
+    },
+    {
+      "source": "এখানে সবাই যে ভুলটা করে — বর্ণনার অংশটুকুকে আলাদা একটা বাক্য ভেবে বসে। মনে রাখো: আসল শব্দের আগের সবটুকুই ওই এক শব্দেরই পরিচয়, আলাদা কোনো ঘটনা নয়।",
+      "target": "Ang pagkakamaling ginagawa ng lahat dito — ang ituring ang bahaging naglalarawan bilang hiwalay na pangungusap. Tandaan: lahat ng nauuna sa tunay na salita ay pagkakakilanlan ng iisang salitang iyon, hindi hiwalay na pangyayari."
+    },
+    {
+      "source": "· নির্দেশক শব্দ কার দিকে ইশারা করছে",
+      "target": "· Kanino tumuturo ang salitang panturo"
+    },
+    {
+      "source": "その・この・こうした-এর মতো শব্দগুলো আগের কোন কথাটার বদলে এসেছে, সেটা বের করা।",
+      "target": "Alamin kung anong naunang sinabi ang pinapalitan ng mga salitang tulad ng その・この・こうした."
+    },
+    {
+      "source": "পড়তে পড়তে হঠাৎ দেখবে — \"সেই মানুষটি\", \"সেই কারণে\", \"এমন প্রচেষ্টা\"। দাঁড়াও। সেই বলতে কোনটা? লেখক ইচ্ছে করেই পুরো কথাটা আবার লেখেননি; তিনি পেছনের দিকে আঙুল তুলে দেখিয়ে দিচ্ছেন। তোমার কাজ গোয়েন্দার মতো — আঙুলটা কোন দিকে, সেটা ধরে পেছনের বাক্যে ফিরে যাওয়া। পরীক্ষায় এই জায়গাটাতেই প্রশ্ন আসে, কারণ উত্তরটা বাক্যের ভিতরে থাকে না, থাকে তার আগের বাক্যে। প্রতিটা その দেখলেই মনে মনে বলো: \"আগে কোথায় বলা হয়েছিল এটা?\"",
+      "target": "Habang nagbabasa, bigla mong makikita — \"ang taong iyon\", \"dahil doon\", \"ganitong pagsisikap\". Huminto ka. Alin ang tinutukoy ng \"iyon\"? Sadyang hindi na inulit ng manunulat ang buong sinabi; itinuturo niya ito pabalik gamit ang daliri. Ang trabaho mo ay parang detektib — sundan kung saan nakaturo ang daliri at bumalik sa naunang pangungusap. Sa pagsusulit, dito mismo lumalabas ang tanong, dahil wala ang sagot sa loob ng pangungusap, nasa naunang pangungusap ito. Sa tuwing makikita mo ang その, sabihin mo sa isip mo: \"Saan ito nabanggit kanina?\""
+    },
+    {
+      "source": "সেই মানুষটি (আগের বাক্যে যার পরিচয় দেওয়া হয়েছে)।",
+      "target": "Ang taong iyon (ang taong ipinakilala sa naunang pangungusap)."
+    },
+    {
+      "source": "সেই কারণটি (আগে বলা কারণের দিকে ইশারা)।",
+      "target": "Ang dahilang iyon (tumuturo sa dahilang nabanggit kanina)."
+    },
+    {
+      "source": "এই ধরনের প্রচেষ্টা (আগের কয়েকটা কাজকে একসাথে গুছিয়ে বলা)।",
+      "target": "Ganitong uri ng pagsisikap (ilang naunang gawain na pinagsama-sama)."
+    },
+    {
+      "source": "\" বলতে কোন প্রচেষ্টা?",
+      "target": "\" ay anong pagsisikap?"
+    },
+    {
+      "source": "গবেষণা চালিয়ে যাওয়ার প্রচেষ্টা — আগের বাক্যের \"",
+      "target": "Ang pagsisikap na ipagpatuloy ang pananaliksik — ang \""
+    },
+    {
+      "source": "けた\"-ই এর উৎস।",
+      "target": "けた\" sa naunang pangungusap ang pinagmulan nito."
+    },
+    {
+      "source": "সবচেয়ে কাছের শব্দটাকেই উত্তর ধরে নেওয়া। কিন্তু এই ইশারা অনেক সময় একটা শব্দের দিকে নয় — পুরো একটা ঘটনা বা কারণের দিকে হয়।",
+      "target": "Ang ituring na sagot ang pinakamalapit na salita. Pero ang turong ito ay madalas hindi sa iisang salita — sa buong pangyayari o dahilan."
+    },
+    {
+      "source": "পাঠ ২ · চিঠি",
+      "target": "Aralin 2 · Mga liham"
+    },
+    {
+      "source": "গ্রামার · ৯টি",
+      "target": "Grammar · 9"
+    },
+    {
+      "source": "কথোপকথন ২",
+      "target": "Usapan 2"
+    },
+    {
+      "source": "প্রিয় শিক্ষক সম্বোধন। জাপানি ইমেইলে নামের পর শুধু 「",
+      "target": "Pagbating 'Mahal na guro'. Sa Japanese email, pagkatapos ng pangalan, isulat lang ang 「"
+    },
+    {
+      "source": "」 লিখলেই সম্বোধন হয়ে যায়, আলাদা \"প্রিয়\" লাগে না।",
+      "target": "」 ay sapat na bilang pagbati, hindi na kailangan ng hiwalay na \"Mahal\"."
+    },
+    {
+      "source": "জাপানে ঠান্ডা বাতাস বইছে, প্রতিদিনই শীত। চিঠির শুরুটা আবহাওয়া দিয়ে — এটাই জাপানি চিঠির রীতি, strategy ③-তে শিখেছ।",
+      "target": "Sa Japan ay umiihip ang malamig na hangin, malamig araw-araw. Nagsisimula ang liham sa panahon — ito ang kaugalian sa Japanese na liham, natutunan mo sa strategy ③."
+    },
+    {
+      "source": "ওদিকে নিশ্চয়ই টানা তুষার পড়ছে; আপনি ভালো আছেন তো? নিজের কথা বলার আগে",
+      "target": "Diyan sigurado ay tuluy-tuloy ang pag-ulan ng niyebe; kumusta ka po? Bago ang tungkol sa sarili,"
+    },
+    {
+      "source": "ের খোঁজ — এই ক্রমটাই ভদ্রতা।",
+      "target": "ang pagkamusta sa kanya — ang ayos na ito ang pagiging magalang."
+    },
+    {
+      "source": "আমি অবশেষে জাপানের জীবনে অভ্যস্ত হয়ে এসেছি, প্রতিদিন উপভোগ করছি। 「",
+      "target": "Sa wakas ay nasanay na ako sa buhay sa Japan, at ine-enjoy ko ito araw-araw. 「"
+    },
+    {
+      "source": "れてきて」 — ধীরে ধীরে বদলটা এগিয়ে আসছে, এই অনুভূতিটা",
+      "target": "れてきて」 — ang pakiramdam na unti-unting lumalapit ang pagbabago, ito ay"
+    },
+    {
+      "source": "2-এ আসবে।",
+      "target": "lalabas sa 2."
+    },
+    {
+      "source": "নববর্ষে প্রথমবার ওসেচি খাবার খেলাম।",
+      "target": "Noong Bagong Taon, unang beses kong kumain ng osechi."
+    },
+    {
+      "source": "হোস্ট ফ্যামিলি প্রতিটা খাবারের অর্থ আর বানানোর পদ্ধতি শিখিয়ে দিল; তাতে জাপানি খাবার নিয়ে আরও জানতে ইচ্ছে হলো। 「",
+      "target": "Itinuro ng host family ang kahulugan at paraan ng paggawa ng bawat pagkain; kaya lalo akong nagka-interes na matuto tungkol sa pagkaing Japanese. 「"
+    },
+    {
+      "source": "えてもらい」 — কেউ শিখিয়ে দেওয়ার সৌজন্য পাওয়া; 「",
+      "target": "えてもらい」 — ang tumanggap ng kabutihang-loob na turuan; 「"
+    },
+    {
+      "source": "りたくなりました」 — ইচ্ছেটা নিজে থেকে জেগে ওঠা।",
+      "target": "りたくなりました」 — ang kusang paggising ng kagustuhan."
+    },
+    {
+      "source": "এবার আসল কথায় আসি — আজ একটা অনুরোধ আছে বলেই মেইল করলাম। 「さて」 দেখলেই বুঝবে ভূমিকা শেষ,",
+      "target": "Ngayon, sa tunay na paksa — nag-email ako dahil may hihilingin ako ngayon. Kapag nakita mo ang 「さて」, alam mong tapos na ang panimula,"
+    },
+    {
+      "source": "শুরু (strategy ③)।",
+      "target": "ang simula (strategy ③)."
+    },
+    {
+      "source": "বিশ্ববিদ্যালয় যে নানজান শহরে, সেখানে প্রতি বসন্তে বিদেশি শিক্ষার্থীদের জন্য ইন্টার্নশিপ প্রোগ্রাম হয়।",
+      "target": "Sa lungsod ng Nanzan kung saan naroon ang unibersidad, tuwing tagsibol ay may internship program para sa mga dayuhang estudyante."
+    },
+    {
+      "source": "এতে শহরের আন্তর্জাতিক বিনিময় বিভাগের কাজে সাহায্য করে, প্রাথমিক-মাধ্যমিক স্কুল আর কমিউনিটি সেন্টারে প্রতি সপ্তাহে আন্তঃসংস্কৃতি অনুষ্ঠান করা হয়।",
+      "target": "Dito ay tumutulong sa gawain ng international exchange division ng lungsod, at linggu-linggo ay may intercultural events sa elementarya at sekondarya at sa mga community center."
+    },
+    {
+      "source": "অনুষ্ঠানে নিজের দেশের খাবার, ভাষা ইত্যাদি শহরের মানুষকে শেখানো হয় বলে শুনেছি। 「そうです」 — নিজে দেখিনি, শোনা কথা।",
+      "target": "Narinig ko na sa event ay itinuturo sa mga tao sa lungsod ang pagkain, wika, at iba pa ng sariling bansa. 「そうです」 — hindi ko nakita mismo, narinig ko lang."
+    },
+    {
+      "source": "এমন প্রোগ্রাম জাপানে থাকাকালীনই শুধু করা যায়, আর ভবিষ্যতে চাকরির সময়ও নিশ্চয়ই কাজে লাগবে ভেবে আবেদন করার সিদ্ধান্ত নিলাম। 「〜しかできない」 = শুধুমাত্র তখনই সম্ভব (",
+      "target": "Ang ganitong program ay magagawa lang habang nasa Japan, at naisip kong tiyak na makakatulong din ito sa trabaho sa hinaharap, kaya nagpasya akong mag-apply. 「〜しかできない」 = posible lang sa panahong iyon ("
+    },
+    {
+      "source": "むことにしました」 = নিজের সিদ্ধান্ত (",
+      "target": "むことにしました」 = sariling desisyon ("
+    },
+    {
+      "source": "তাই, আপনি ব্যস্ত থাকা সত্ত্বেও হঠাৎ অনুরোধটা করছি — একটা সুপারিশপত্র দরকার, লিখে দিলে কৃতজ্ঞ হব। এই এক বাক্যে পুরো strategy ④: ব্যস্ততার কথা স্বীকার → পরোক্ষ প্রশ্ন → সবচেয়ে ভদ্র রূপ।",
+      "target": "Kaya, kahit abala ka po, biglaan ang hiling ko — kailangan ko ng recommendation letter, magpapasalamat ako kung maisusulat mo. Sa iisang pangungusap na ito ang buong strategy ④: pag-amin sa pagkaabala → di-tuwirang tanong → pinakagalang na anyo."
+    },
+    {
+      "source": "আবেদনের শেষ তারিখ এক মাস পর, তাই ফেব্রুয়ারির শুরুতে পাঠালেই চলবে।",
+      "target": "Isang buwan pa ang deadline ng application, kaya sapat na kung ipadala sa simula ng Pebrero."
+    },
+    {
+      "source": "হঠাৎ মেইলের জন্য দুঃখিত; উত্তর পেলে খুশি হব।",
+      "target": "Paumanhin sa biglaang email; matutuwa ako kung makatanggap ng sagot."
+    },
+    {
+      "source": "অনুগ্রহ করে বিবেচনা করবেন। অনুরোধের চিঠির নির্দিষ্ট সমাপনী।",
+      "target": "Mangyaring pakisaalang-alang. Ang takdang pangwakas ng liham ng kahilingan."
+    },
+    {
+      "source": "সর্দি-কাশি লাগার মৌসুম, শরীরের যত্ন নেবেন। শেষ লাইনেও",
+      "target": "Panahon ng sipon at ubo, mag-ingat ka po sa katawan. Sa huling linya rin ay"
+    },
+    {
+      "source": "ের শরীরের খোঁজ — জাপানি চিঠি এভাবেই শেষ হয়।",
+      "target": "ang pagkamusta sa katawan niya — ganito nagtatapos ang Japanese na liham."
+    },
+    {
+      "source": "きます。 Note: নিজের জীবনের সঙ্গে মেলানোই এই প্রশ্নের কাজ।",
+      "target": "きます。 Note: Ang itugma ito sa sariling buhay ang trabaho ng tanong na ito."
+    },
+    {
+      "source": "きます。 Note: বন্ধুর মেইলে ভাষা হালকা; শিক্ষকের মেইলে সম্মানসূচক ভাষা আর মৌসুমি শুভেচ্ছা লাগে।",
+      "target": "きます。 Note: Sa email sa kaibigan, magaan ang wika; sa email sa guro, kailangan ang magalang na wika at pana-panahong pagbati."
+    },
+    {
+      "source": "いていました。 Note: শুরুতে ছিল আবহাওয়ার কথা আর শিক্ষকের সুস্থতার খোঁজ; অনেক ভাষায় সরাসরি আসল কথায় যাওয়া হয়, জাপানিতে এই ভূমিকাটাই নিয়ম।",
+      "target": "いていました。 Note: Sa simula ay tungkol sa panahon at pagkamusta sa kalusugan ng guro; sa maraming wika ay dumidiretso sa tunay na paksa, sa Japanese ang panimulang ito mismo ang tuntunin."
+    },
+    {
+      "source": "নিজের আগ্রহের ইন্টার্নশিপ আর তার কারণ বলো।",
+      "target": "Sabihin ang internship na interesado ka at ang dahilan nito."
+    },
+    {
+      "source": "নিজের দেশের মৌসুমি খাবারের কথা।",
+      "target": "Tungkol sa pana-panahong pagkain ng iyong bansa."
+    },
+    {
+      "source": "ぶ」-এর সঙ্গে শব্দ মিলিয়ে সুখ কামনা।",
+      "target": "ぶ」 na itinugma ang salita sa paghahangad ng kaligayahan."
+    },
+    {
+      "source": "ちになれる。 — সোনালি রং = সম্পদের কামনা।",
+      "target": "ちになれる。 — Gintong kulay = paghahangad ng kayamanan."
+    },
+    {
+      "source": "ける。 — রোদে পুড়ে কালো হওয়া পর্যন্ত পরিশ্রমী থাকা।",
+      "target": "ける。 — Ang manatiling masipag hanggang masunog sa araw at umitim."
+    },
+    {
+      "source": "きできる。 — চিংড়ির মতো কোমর বেঁকে যাওয়া পর্যন্ত দীর্ঘজীবী হওয়া।",
+      "target": "きできる。 — Ang mabuhay nang matagal hanggang yumuko ang baywang tulad ng hipon."
+    },
+    {
+      "source": "Closing line: প্রতিটা খাবারই একেকটা শুভকামনা — খাবার এখানে শুধু খাবার নয়, নতুন বছরের প্রার্থনা।",
+      "target": "Closing line: Bawat pagkain ay isang mabuting hangarin — ang pagkain dito ay hindi lang pagkain, isa itong panalangin para sa Bagong Taon."
+    },
+    {
+      "source": "আনুষ্ঠানিক চিঠির নির্দিষ্ট শুরু। শেষে",
+      "target": "Ang takdang simula ng pormal na liham. Sa dulo,"
+    },
+    {
+      "source": "দিয়ে জোড়া মেলে।",
+      "target": "tumutugma bilang pares."
+    },
+    {
+      "source": "জাপানে সাকুরা শেষ হয়ে সবুজ সুন্দর হওয়ার মৌসুম এসেছে।",
+      "target": "Sa Japan, tapos na ang sakura at dumating na ang panahon kung kailan maganda ang mga luntiang dahon."
+    },
+    {
+      "source": "ওদিকে বোধহয় গরম পড়তে শুরু করেছে; কেমন আছেন?",
+      "target": "Diyan siguro ay nagsisimula nang uminit; kumusta ka?"
+    },
+    {
+      "source": "শীঘ্রই গ্রীষ্মের ছুটি।",
+      "target": "Malapit na ang summer vacation."
+    },
+    {
+      "source": "এ বছর গ্রীষ্মেও কি সামার কোর্স পড়াবেন? 「",
+      "target": "Ngayong tag-init din po ba ay magtuturo ka ng summer course? 「"
+    },
+    {
+      "source": "えられる」 — শিক্ষকের কাজে সম্মানসূচক রূপ।",
+      "target": "えられる」 — Magalang na anyo para sa gawain ng guro."
+    },
+    {
+      "source": "এবার আসল কথা: সম্প্রতি দুই মাসের ইন্টার্নশিপ নির্বিঘ্নে শেষ হয়েছে।",
+      "target": "Ngayon ang tunay na paksa: kamakailan ay natapos nang maayos ang dalawang buwang internship."
+    },
+    {
+      "source": "সেদিন ব্যস্ততার মধ্যেও সুপারিশপত্র লিখে দিয়েছিলেন, ধন্যবাদ। 「その",
+      "target": "Noong araw na iyon, kahit abala ka, isinulat mo ang recommendation letter, salamat po. 「その"
+    },
+    {
+      "source": "は」 = সেই সময়ের প্রসঙ্গে — কৃতজ্ঞতা জানানোর নির্দিষ্ট ভঙ্গি।",
+      "target": "は」 = Sa konteksto ng panahong iyon — ang takdang paraan ng pagpapasalamat."
+    },
+    {
+      "source": "সময়টা ছোট ছিল, কিন্তু আপনার কল্যাণে পাঠ্যবইয়ে শেখা যায় না এমন অসাধারণ অভিজ্ঞতা হয়েছে। 「おかげさまで」 —",
+      "target": "Maikli lang ang panahon, pero dahil sa iyo ay nagkaroon ako ng pambihirang karanasang hindi matututunan sa textbook. 「おかげさまで」 —"
+    },
+    {
+      "source": "ইংরেজি শেখানো কঠিন ছিল, প্রস্তুতিও কষ্টের; কিন্তু যত করেছি তত উপভোগ করতে পেরেছি। 「やればやるほど」 —",
+      "target": "Mahirap magturo ng English, nakakapagod din ang paghahanda; pero habang ginagawa ko ito, lalo ko itong na-enjoy. 「やればやるほど」 —"
+    },
+    {
+      "source": "আবার নানা বয়সের মানুষের সঙ্গে পরিচিত হতে পেরে জাপান সম্পর্কে ধারণা গভীর হয়েছে।",
+      "target": "At nakilala ko ang mga tao ng iba't ibang edad, kaya lumalim ang pagkaunawa ko tungkol sa Japan."
+    },
+    {
+      "source": "তাছাড়া জাপানি সংস্কৃতি নিয়েও নতুন আবিষ্কার হয়েছে।",
+      "target": "Bukod pa rito, may mga bagong tuklas din ako tungkol sa kulturang Japanese."
+    },
+    {
+      "source": "যেমন, আন্তর্জাতিক বিনিময় বিভাগের অনুষ্ঠানে পার্কে হানামি দেখতে যাওয়ার ঘটনা।",
+      "target": "Halimbawa, ang pangyayaring pumunta kami sa park para mag-hanami sa event ng international exchange division."
+    },
+    {
+      "source": "হানামি মানে শুধু সাকুরা দেখা ভেবেছিলাম, কিন্তু তা নয় — খেয়াল করলাম। 「",
+      "target": "Akala ko ang hanami ay panonood lang ng sakura, pero hindi pala — napansin ko. 「"
+    },
+    {
+      "source": "সাকুরা গাছের নিচে অনেক মানুষ জড়ো হয়ে বেনতো খাচ্ছে, সাকে পান করছে — জায়গাটা যেন একটা ইজাকায়ার মতো। 「まるで〜ようでした」 —",
+      "target": "Maraming taong nagtipon sa ilalim ng mga puno ng sakura, kumakain ng bento, umiinom ng sake — parang isang izakaya ang lugar. 「まるで〜ようでした」 —"
+    },
+    {
+      "source": "আমেরিকায় কখনোই দেখা যায় না বলে খুব মজা লেগেছে।",
+      "target": "Hindi ito nakikita kailanman sa Amerika, kaya tuwang-tuwa ako."
+    },
+    {
+      "source": "ইন্টার্নশিপ শেষ হয়ে গেছে, তবে আগামী মাস থেকে স্বেচ্ছাসেবী হিসেবে আরেকটা আন্তর্জাতিক বিনিময় কার্যক্রম শুরু করা ঠিক হয়েছে। 「ことになりました」 —",
+      "target": "Tapos na ang internship, pero napagpasyahan na mula sa susunod na buwan ay magsisimula ako ng isa pang international exchange activity bilang volunteer. 「ことになりました」 —"
+    },
+    {
+      "source": "9, সিদ্ধান্তটা বাইরের ব্যবস্থায়।",
+      "target": "9, ang desisyon ay ayon sa panlabas na kaayusan."
+    },
+    {
+      "source": "এই প্রোগ্রামে বন্ধু হওয়া একজনের আমন্ত্রণে, সপ্তাহে একবার প্রাথমিকের বাচ্চাদের আমেরিকান সংস্কৃতি ও রীতি শেখাব।",
+      "target": "Sa imbitasyon ng isang naging kaibigan ko sa programang ito, linggu-linggo ay tuturuan ko ang mga bata sa elementarya tungkol sa kulturang Amerikano at mga kaugalian."
+    },
+    {
+      "source": "এমন সুযোগ পাওয়াটাও আপনারই কল্যাণে।",
+      "target": "Ang makakuha ng ganitong pagkakataon ay dahil din sa iyo."
+    },
+    {
+      "source": "সত্যিই অনেক ধন্যবাদ।",
+      "target": "Maraming-maraming salamat po talaga."
+    },
+    {
+      "source": "সামান্য একটা জিনিস, এখানকার বিশ্ববিদ্যালয়ের একটা কলম সঙ্গে পাঠালাম। উপহার দেওয়ার সময় নিজের জিনিসকে ছোট করে বলা — জাপানি বিনয়ের নিয়ম।",
+      "target": "Isang maliit na bagay, ipinadala ko kasama ang isang panulat ng unibersidad dito. Kapag nagbibigay ng regalo, ang maliitin ang sariling bagay — ito ang tuntunin ng Japanese na pagpapakumbaba."
+    },
+    {
+      "source": "পছন্দ হলে খুশি হব। 「",
+      "target": "Matutuwa ako kung magugustuhan mo. 「"
+    },
+    {
+      "source": "গ্রীষ্মের ছুটিতে ওদিকে ফিরলে আবার দেখা করে নানা গল্প করার অপেক্ষায় রইলাম।",
+      "target": "Inaasahan kong kapag bumalik ako diyan sa summer vacation, magkikita tayo ulit at magkukuwentuhan ng kung ano-ano."
+    },
+    {
+      "source": "বাক্য 23",
+      "target": "Pangungusap 23"
+    },
+    {
+      "source": "ব্যস্ত থাকবেন জানি, তবু শরীরের যত্ন নেবেন।",
+      "target": "Alam kong magiging abala ka, pero mag-ingat ka po sa katawan."
+    },
+    {
+      "source": "বাক্য 24",
+      "target": "Pangungusap 24"
+    },
+    {
+      "source": "সাতো শিক্ষককেও আমার সালাম জানাবেন।",
+      "target": "Pakiparating din po ang aking pagbati kay Guro Sato."
+    },
+    {
+      "source": "বাক্য 25",
+      "target": "Pangungusap 25"
+    },
+    {
+      "source": "সমাপনী, তারিখ (25 মে), প্রেরক, প্রাপক — আনুষ্ঠানিক চিঠির পূর্ণ কাঠামো।",
+      "target": "Pangwakas, petsa (Mayo 25), nagpadala, tatanggap — ang buong balangkas ng pormal na liham."
+    },
+    {
+      "source": "নিজের অভিজ্ঞতা থেকে উত্তর দিন।",
+      "target": "Sumagot mula sa sariling karanasan."
+    },
+    {
+      "source": "のおかげです」 — চিঠিজুড়ে কৃতজ্ঞতা তিনবার, তিন ভঙ্গিতে ফিরে এসেছে; এছাড়া উপহার পাঠানো আর আবার দেখা করার ইচ্ছেতেও সেই মনোভাব।",
+      "target": "のおかげです」 — Sa buong liham, bumalik ang pasasalamat nang tatlong beses, sa tatlong paraan; bukod pa rito, nasa pagpapadala ng regalo at sa kagustuhang magkita ulit ang damdaming iyon."
+    },
+    {
+      "source": "অতিরিক্ত পড়ার অনুশীলন",
+      "target": "Karagdagang pagsasanay sa pagbasa"
+    },
+    {
+      "source": "· চিঠি/ইমেইলের মূল বিষয়",
+      "target": "· Pangunahing paksa ng liham/email"
+    },
+    {
+      "source": "শুভেচ্ছা আর পটভূমির ভিড়ে চিঠির আসল উদ্দেশ্যটা (",
+      "target": "Sa gitna ng kumpulan ng mga pagbati at background, ang tunay na layunin ng liham ("
+    },
+    {
+      "source": ") আলাদা করা।",
+      "target": ") ang ihiwalay."
+    },
+    {
+      "source": "মনে করো তুমি স্কুলের শিক্ষককে একটা ইমেইল লিখছ — ছুটির আবেদন নিয়ে। প্রথমে সম্বোধন, তারপর \"সেদিন সাহায্যের জন্য ধন্যবাদ\" জাতীয় ভদ্রতা, তারপর আসল কথা। জাপানি চিঠি সবসময় এই একই ছকে চলে: শুভেচ্ছা → পটভূমি → আসল কথা （",
+      "target": "Isipin mong sumusulat ka ng email sa guro ng paaralan — tungkol sa paghingi ng bakasyon. Una ang pagbati, tapos ang magalang na mga salitang tulad ng \"salamat sa tulong noong araw na iyon\", tapos ang tunay na paksa. Laging ganito ang iisang padron ng Japanese na liham: pagbati → background → tunay na paksa （"
+    },
+    {
+      "source": ") → বিদায়। পড়ার সময়ও এই ছকটাই তোমার মানচিত্র। লেখক আসলে কী চাইছেন — অনুরোধ? আমন্ত্রণ? ধন্যবাদ? — যেই বাক্যে সেটা পরিষ্কার হয়, ওটাই চিঠির প্রাণ। আগের ভদ্রতাগুলো শুধু দরজা পর্যন্ত পথ, ঘরটা নয়।",
+      "target": ") → pamamaalam. Sa pagbasa rin, ang padrong ito ang mapa mo. Ano ba talaga ang gusto ng manunulat — kahilingan? imbitasyon? pasasalamat? — ang pangungusap kung saan iyon nagiging malinaw, iyon ang puso ng liham. Ang mga naunang pagiging magalang ay daan lang papunta sa pinto, hindi ang bahay."
+    },
+    {
+      "source": "উদাহরণ (গঠন চেনার সংকেত):",
+      "target": "Halimbawa (hudyat sa pagkilala ng balangkas):"
+    },
+    {
+      "source": "এই ধরনের ক্ষমা-চাওয়া বাক্যের ঠিক পরেই সাধারণত আসল অনুরোধটা আসে।",
+      "target": "Pagkatapos mismo ng ganitong pangungusap ng paghingi ng paumanhin ay karaniwang dumarating ang tunay na kahilingan."
+    },
+    {
+      "source": "\"আসলে একটা অনুরোধ আছে\" — এর পরের অংশটাই",
+      "target": "\"May kahilingan pala ako\" — ang bahaging kasunod nito mismo ang"
+    },
+    {
+      "source": "ছোট্ট একটি ইমেইল পড়ে মূল উদ্দেশ্যটা এক বাক্যে লেখো:",
+      "target": "Magbasa ng isang maikling email at isulat ang pangunahing layunin sa isang pangungusap:"
+    },
+    {
+      "source": "মূল বিষয়: আগামী সপ্তাহের সাক্ষাতের সময়সূচি বদলানোর অনুরোধ। ধন্যবাদ-জানানোটা পটভূমি,",
+      "target": "Pangunahing paksa: Kahilingang baguhin ang iskedyul ng pagkikita sa susunod na linggo. Ang pagpapasalamat ay background,"
+    },
+    {
+      "source": "নয়।",
+      "target": "hindi."
+    },
+    {
+      "source": "প্রথম লাইনের ধন্যবাদ বা শুভেচ্ছাকেই চিঠির মূল বিষয় ভেবে উত্তর দেওয়া। ওগুলো প্রায় কখনোই আসল কথা নয়।",
+      "target": "Ang sumagot na itinuturing na pangunahing paksa ng liham ang pasasalamat o pagbati sa unang linya. Halos hindi kailanman iyon ang tunay na paksa."
+    },
+    {
+      "source": "· অনুরোধ ও কৃতজ্ঞতার অভিব্যক্তি",
+      "target": "· Mga pagpapahayag ng kahilingan at pasasalamat"
+    },
+    {
+      "source": "একই অনুরোধ বন্ধুকে আর শিক্ষককে একভাবে করা যায় না — জাপানিতে এই ফারাকটা বাক্যের গায়েই লেখা থাকে। বন্ধুকে বলবে \"",
+      "target": "Ang iisang kahilingan ay hindi magagawa sa parehong paraan sa kaibigan at sa guro — sa Japanese, nakasulat ang pagkakaibang ito sa mismong katawan ng pangungusap. Sa kaibigan, sasabihin mong \""
+    },
+    {
+      "source": "えてくれる？\" — হালকা, সরাসরি। শিক্ষককে বলতে গেলে বাক্য লম্বা হয়, ঘুরিয়ে বলা হয়, শেষে একটা নরম প্রশ্ন ঝুলে থাকে: \"",
+      "target": "えてくれる？\" — magaan, tuwiran. Sa guro, humahaba ang pangungusap, ipinapahayag nang paikot, at sa dulo ay nakabitin ang isang malambot na tanong: \""
+    },
+    {
+      "source": "えていただけないでしょうか\"। নিয়মটা সহজ — বাক্য যত লম্বা আর পরোক্ষ, ভদ্রতা তত বেশি। চিঠি পড়ার সময় এই সিঁড়িটা চিনতে পারলেই বুঝে যাবে লেখক কার কাছে, কতটা সম্মান রেখে, কী চাইছেন। আর ধন্যবাদেরও সিঁড়ি আছে — মুখের \"ありがとう\" থেকে চিঠির শেষ লাইনের গভীর কৃতজ্ঞতা পর্যন্ত।",
+      "target": "えていただけないでしょうか\"। Simple lang ang tuntunin — habang humahaba at nagiging di-tuwiran ang pangungusap, lalong tumataas ang pagiging magalang. Kapag nakilala mo ang hagdang ito habang nagbabasa ng liham, mauunawaan mo kung kanino, nang may gaano karaming paggalang, at ano ang hinihiling ng manunulat. At may hagdan din ang pasasalamat — mula sa pasalitang \"ありがとう\" hanggang sa malalim na pasasalamat sa huling linya ng liham."
+    },
+    {
+      "source": "আপনার সুবিধাজনক সময়টি কি জানাতে পারবেন? — সবচেয়ে ভদ্র, পরোক্ষ অনুরোধ (এই তিনটি উদাহরণের মধ্যে)।",
+      "target": "Maaari mo bang ipaalam ang oras na maginhawa sa iyo? — Pinakamagalang, di-tuwirang kahilingan (sa tatlong halimbawang ito)."
+    },
+    {
+      "source": "আপনার সুবিধাজনক সময়টি জানালে খুশি হব। — নরম, কৃতজ্ঞতা-মেশানো অনুরোধ।",
+      "target": "Matutuwa ako kung ipaalam mo ang oras na maginhawa sa iyo. — Malambot, kahilingang may halong pasasalamat."
+    },
+    {
+      "source": "আগামী সপ্তাহের মধ্যে আপনার সুবিধাজনক সময় জানালেই চলবে। — লেখকের ন্যূনতম প্রয়োজনটুকু জানানো।",
+      "target": "Sapat na kung ipaalam mo sa loob ng susunod na linggo ang oras na maginhawa sa iyo. — Ang ipaalam lang ang pinakamababang pangangailangan ng manunulat."
+    },
+    {
+      "source": "অনুশীলন",
+      "target": "Pagsasanay"
+    },
+    {
+      "source": "নিচের ছোট চিঠিতে অনুরোধ ও ধন্যবাদ প্রকাশকারী অভিব্যক্তিগুলোতে দাগ টানুন।",
+      "target": "Sa maikling liham sa ibaba, salungguhitan ang mga pagpapahayag ng kahilingan at pasasalamat."
+    },
+    {
+      "source": "ধন্যবাদ:",
+      "target": "Pasasalamat:"
+    },
+    {
+      "source": "অনুরোধ:",
+      "target": "Kahilingan:"
+    },
+    {
+      "source": "「うれしいです」 দেখলেই ধন্যবাদ ভেবে বসা। প্রসঙ্গ বুঝে দেখো — অনেক সময় এটা ধন্যবাদ নয়, নরম করে বলা একটা অনুরোধ।",
+      "target": "Ang ituring na pasasalamat agad kapag nakita ang 「うれしいです」. Tingnan ayon sa konteksto — madalas hindi ito pasasalamat, isa itong kahilingang sinabi nang malambot."
+    },
+    {
+      "source": "ノート · গ্রামার (pp.040–049)",
+      "target": "ノート · Grammar (pp.040–049)"
+    },
+    {
+      "source": "চিঠি আর আনুষ্ঠানিক লেখায় て-form-এর বদলে ます-form-এর গোড়াটা বসে — এটাই লিখিত ভাষার মার্জিত রূপ। এই lesson-এর দুটো পাঠ্যেই বারবার এসেছে （",
+      "target": "Sa mga liham at pormal na pagsulat, ang puno ng ます-form ang inilalagay sa halip na て-form — ito ang pinong anyo ng wikang nakasulat. Sa dalawang teksto ng lesson na ito ay paulit-ulit itong lumabas （"
+    },
+    {
+      "source": "Conversion: Vて → Vます-গোড়া / Vていて → Vており / Vないで → Vず（に) / しないで → せず（に)。",
+      "target": "Conversion: Vて → Vます-puno / Vていて → Vており / Vないで → Vず（に) / しないで → せず（に)。"
+    },
+    {
+      "source": ": 〜くて → 〜く (আরও formal): この",
+      "target": ": 〜くて → 〜く (mas formal): この"
+    },
+    {
+      "source": "বদলটা তোমার দিকে এগিয়ে এলে てくる, তোমার থেকে ভবিষ্যতের দিকে গেলে ていく। সময়ের স্রোতের ওপর দাঁড়িয়ে ভাবলেই সহজ: অতীত → এখন （てきた) / এখন → ভবিষ্যৎ （ていく)।",
+      "target": "Kapag lumalapit sa iyo ang pagbabago, てくる; kapag papunta ito mula sa iyo patungo sa hinaharap, ていく. Madali kung iisipin mo habang nakatayo sa agos ng panahon: nakaraan → ngayon （てきた) / ngayon → hinaharap （ていく)."
+    },
+    {
+      "source": "れる — নিজে থেকেই বদল বোঝায় এমন verb-এর সঙ্গেই সরাসরি বসে; অন্য verb হলে 〜ようになってきた/いく আকার নেয়।",
+      "target": "れる — Direktang inilalagay lang sa mga verb na mismong nagsasaad ng kusang pagbabago; kung ibang verb, kukunin nito ang anyong 〜ようになってきた/いく."
+    },
+    {
+      "source": "「だけ」 দিয়েও একই তথ্য বলা যায়, কিন্তু しか〜ない বললে \"এত কম!\" — সেই আফসোস/জোরটা আসে। শেষে অবশ্যই negative।",
+      "target": "Kahit sa 「だけ」 ay masasabi ang parehong impormasyon, pero kung しか〜ない ang sasabihin, darating ang \"ganito lang kaliit!\" — ang panghihinayang/pagbibigay-diing iyon. Sa dulo ay tiyak na negative."
+    },
+    {
+      "source": "Rule note: N-এর পর が/を থাকলে ঝরে যায় （",
+      "target": "Rule note: Kung may が/を pagkatapos ng N, nalalaglag ito （"
+    },
+    {
+      "source": "しか); অন্য particle থাকলে পাশাপাশি বসে （",
+      "target": "しか); kung may ibang particle, inilalagay ito sa tabi （"
+    },
+    {
+      "source": "সিদ্ধান্তটা নিজের — নিজে ঠিক করে নিজে ঘোষণা। আর অভ্যাস হলে ことにしている: \"নিয়ম করে রেখেছি\"।",
+      "target": "Ang desisyon ay sa sarili — ikaw mismo ang nagpasya at ikaw mismo ang nagpapahayag. At kung ugali na, ことにしている: \"itinakda kong tuntunin\"."
+    },
+    {
+      "source": "Warning: potential form （〜できる) বসে না — Vる/Vない-ই লাগবে।",
+      "target": "Warning: Hindi inilalagay ang potential form （〜できる) — Vる/Vない mismo ang kailangan."
+    },
+    {
+      "source": "〜ようにしている contrast: ようにしている = যতটা পারি চেষ্টা করছি （",
+      "target": "〜ようにしている contrast: ようにしている = nagsisikap ako hangga't kaya ko （"
+    },
+    {
+      "source": "べるようにしている); ことにしている = দৃঢ় নিয়ম （",
+      "target": "べるようにしている); ことにしている = matatag na tuntunin （"
+    },
+    {
+      "source": "তিন ভাইবোনকে একসঙ্গে চেনো — অর্থ আলাদা, গুলিয়ে ফেললেই বিপদ।",
+      "target": "Kilalanin ang tatlong magkakapatid nang magkakasama — magkakaiba ang kahulugan, delikado kung mapagpalit."
+    },
+    {
+      "source": "がつく (খেয়াল করা / টের পাওয়া):",
+      "target": "がつく (mapansin / mamalayan):"
+    },
+    {
+      "source": "をつける (সতর্ক থাকা;",
+      "target": "をつける (mag-ingat;"
+    },
+    {
+      "source": "する-এর কথ্য রূপ):",
+      "target": "pasalitang anyo ng する):"
+    },
+    {
+      "source": "る (পছন্দ হওয়া — নির্দিষ্ট একটা জিনিসের জন্য;",
+      "target": "る (magustuhan — para sa isang tiyak na bagay;"
+    },
+    {
+      "source": "き-এর চেয়ে নরম):",
+      "target": "mas malambot kaysa き):"
+    },
+    {
+      "source": "きだ。 — সাধারণ category-তে",
+      "target": "きだ。 — Sa pangkalahatang category,"
+    },
+    {
+      "source": "る বসে না, নির্দিষ্ট জিনিসে বসে: ○ このカフェのケーキが",
+      "target": "hindi inilalagay ang る, sa tiyak na bagay inilalagay: ○ このカフェのケーキが"
+    },
+    {
+      "source": "ভালো ফলটা কার/কিসের কল্যাণে — কৃতজ্ঞতার grammar। ফলটা ভালো হতে হয়, এটাই শর্ত।",
+      "target": "Ang magandang resulta ay dahil kanino/saan — ang grammar ng pasasalamat. Kailangang maging maganda ang resulta, iyon ang kondisyon."
+    },
+    {
+      "source": "Note: এটা নির্দিষ্ট কারো উপকারের জবাব নয় — নিজের ভালো থাকার কৃতজ্ঞতা জানানোর নির্দিষ্ট বাক্য।",
+      "target": "Note: Hindi ito sagot sa tulong ng isang tiyak na tao — ito ang takdang pangungusap ng pagpapasalamat sa sariling pagiging maayos."
+    },
+    {
+      "source": "দুটো জিনিস একই অনুপাতে বাড়ে-কমে — X বাড়লে Y-ও সেই হারে।",
+      "target": "Dalawang bagay ang tumataas-bumabang magkasabay sa parehong proporsyon — kapag tumaas ang X, tataas din ang Y sa parehong bilis."
+    },
+    {
+      "source": "Notes: দ্বিতীয় X-এর বেলায় verb হলে する/ある দিয়ে সংক্ষেপ হয়, পুরোটা আবার বলা হয় না। Y নেতিবাচকও হতে পারে （",
+      "target": "Notes: Sa ikalawang X, kung verb ito ay pinapaikli gamit ang する/ある, hindi na inuulit ang buo. Maaari ding maging negatibo ang Y （"
+    },
+    {
+      "source": "উপমা — আসলে তা নয়, কিন্তু হুবহু সেরকম লাগছে। কথ্য রূপ Nみたいだ।",
+      "target": "Paghahalintulad — hindi naman talaga ganoon, pero mukhang eksaktong ganoon. Pasalitang anyo: Nみたいだ."
+    },
+    {
+      "source": "だ。 c) まるでモデルにきれいだ。(✗ — ように-এর পর সরাসরি adjective বসে না)",
+      "target": "だ。 c) まるでモデルにきれいだ。(✗ — Pagkatapos ng ように ay hindi direktang inilalagay ang adjective)"
+    },
+    {
+      "source": "た。(অভিব্যক্তি হিসেবে a-টাই প্রচলিত রূপ)",
+      "target": "た。(Bilang pagpapahayag, ang a ang karaniwang anyo)"
+    },
+    {
+      "source": "Forms: Nのようだ (বাক্য শেষে) / Nのような+N (noun-এর আগে) / Nのように+V・A (verb/adjective-এর আগে)।",
+      "target": "Forms: Nのようだ (sa dulo ng pangungusap) / Nのような+N (bago ang noun) / Nのように+V・A (bago ang verb/adjective)."
+    },
+    {
+      "source": "のようにある = পাহাড়সম (অনেক);",
+      "target": "のようにある = parang bundok (marami);"
+    },
+    {
+      "source": "সিদ্ধান্তটা নিজের নয় — বাইরে থেকে ঠিক হয়েছে, তুমি শুধু জানাচ্ছ। Note 4-এর সঙ্গে জুটি বেঁধে মনে রাখো: する = আমার সিদ্ধান্ত, なる = ব্যবস্থার সিদ্ধান্ত।",
+      "target": "Ang desisyon ay hindi sa iyo — napagpasyahan ito sa labas, ipinaaalam mo lang. Tandaan ito bilang pares ng Note 4: する = desisyon ko, なる = desisyon ng kaayusan."
+    },
+    {
+      "source": "Comparison table (book p.049): する = নিজের ইচ্ছা আছে → 〜ようにする (মনে করে করা), 〜ことにする (নিজে সিদ্ধান্ত); なる = নিজের ইচ্ছা নেই → 〜ようになる (অভ্যাস/ক্ষমতার বদল), 〜ことになる (অন্যে সিদ্ধান্ত), 〜ことになっている (নিয়ম/সূচি)।",
+      "target": "Comparison table (book p.049): する = may sariling kagustuhan → 〜ようにする (sinasadyang gawin), 〜ことにする (sariling desisyon); なる = walang sariling kagustuhan → 〜ようになる (pagbabago ng ugali/kakayahan), 〜ことになる (iba ang nagpasya), 〜ことになっている (tuntunin/iskedyul)."
+    },
+    {
+      "source": "(বই pp.050–051)",
+      "target": "(Aklat pp.050–051)"
+    },
+    {
+      "source": "পরিস্থিতি: お",
+      "target": "Sitwasyon: お"
+    },
+    {
+      "source": "কাঠামো: ①",
+      "target": "Balangkas: ①"
+    },
+    {
+      "source": "পাঠ্য (হুবহু):",
+      "target": "Teksto (eksakto):"
+    },
+    {
+      "source": "বাংলা সার: দেশে ফিরে গিয়ে ধন্যবাদ-চিঠি — মৌসুমি শুভেচ্ছা, সবার কল্যাণে শেখার কথা, উপহার হিসেবে আমেরিকান চকলেট, শেষে শরীরের যত্ন আর আমেরিকায় এলে জানানোর অনুরোধ।",
+      "target": "Buod sa Filipino: Liham ng pasasalamat pag-uwi sa sariling bansa — pana-panahong pagbati, tungkol sa pagkatuto dahil sa lahat, Amerikanong tsokolate bilang regalo, sa dulo ay pag-iingat sa katawan at kahilingang ipaalam kung pupunta sa Amerika."
+    },
+    {
+      "source": "とのやりとり (বই pp.052–063)",
+      "target": "とのやりとり (Aklat pp.052–063)"
+    },
+    {
+      "source": "いてみよう (p.053) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.053) — Mula sa modelong usapan ng sagot"
+    },
+    {
+      "source": "い」(p.054, হুবহু)",
+      "target": "い」(p.054, eksakto)"
+    },
+    {
+      "source": "いてみよう (p.059) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.059) — Mula sa modelong usapan ng sagot"
+    },
+    {
+      "source": "で」(p.060, হুবহু)",
+      "target": "で」(p.060, eksakto)"
+    },
+    {
+      "source": "(বই pp.064–065 + スクリプト pp.243–244)",
+      "target": "(Aklat pp.064–065 + スクリプト pp.243–244)"
+    },
+    {
+      "source": "নোট: আসল audio বইয়ের সঙ্গে আলাদা download — guide-এ script পড়ে শেখার জন্য দেওয়া হলো, মূল recording নয়।",
+      "target": "Tala: Ang tunay na audio ay hiwalay na download kasama ng aklat — sa guide ay ibinigay ang script para pag-aralan sa pagbasa, hindi ang orihinal na recording."
+    },
+    {
+      "source": "স্ক্রিপ্ট দেখুন",
+      "target": "Tingnan ang script"
+    },
+    {
+      "source": "শিক্ষা:",
+      "target": "Aral:"
+    },
+    {
+      "source": "বলা মানে ওপর থেকে মূল্যায়ন করা — বড়দের ক্ষেত্রে ফলাফলের কৃতজ্ঞতা জানাও （おかげでよくわかりました), দক্ষতার প্রশংসা নয়।",
+      "target": "Ang magsabi ay nangangahulugang magsuri mula sa itaas — para sa nakatatanda, magpasalamat sa resulta （おかげでよくわかりました), hindi purihin ang husay."
+    },
+    {
+      "source": "অতিরিক্ত অনুশীলন · আগের গাইড",
+      "target": "Karagdagang pagsasanay · Nakaraang guide"
+    },
+    {
+      "source": "· অনুচ্ছেদের মূলভাবের বাক্য",
+      "target": "· Pangungusap ng pangunahing ideya ng talata"
+    },
+    {
+      "source": "প্রতিটি অনুচ্ছেদে কোন বাক্যটা পুরো অনুচ্ছেদের সারকথা বলছে, সেটা চেনা।",
+      "target": "Kilalanin kung aling pangungusap sa bawat talata ang nagsasabi ng buod ng buong talata."
+    },
+    {
+      "source": "একটা অনুচ্ছেদ মানে একটা ছোট্ট বক্তৃতা — অনেক কথা, কিন্তু বলার বিষয় একটাই। লেখক সেই একটা কথা সাধারণত অনুচ্ছেদের একদম শুরুতে নয়তো একদম শেষে বসিয়ে দেন, আর মাঝখানের বাক্যগুলো দিয়ে সেটাকে প্রমাণ করেন — উদাহরণ দিয়ে, কারণ দেখিয়ে। তাই কৌশলটা হলো: প্রথমে অনুচ্ছেদের প্রথম আর শেষ বাক্য দুটো পড়ো। বেশির ভাগ সময় মূল কথাটা ওই দুটোর একটাতেই পেয়ে যাবে। তারপর মাঝখানটা পড়ো শুধু যাচাই করার জন্য। たとえば (উদাহরণস্বরূপ) শব্দটা দেখলেই নিশ্চিত হও — এর আগের বাক্যটাই মূল কথা, পরেরটা শুধু নমুনা।",
+      "target": "Ang isang talata ay isang munting talumpati — maraming sinasabi, pero iisa lang ang pinag-uusapan. Karaniwang inilalagay ng manunulat ang iisang sinasabing iyon sa pinakasimula o sa pinakadulo ng talata, at pinatutunayan ito sa mga pangungusap sa gitna — sa pagbibigay ng halimbawa, sa pagpapakita ng dahilan. Kaya ang estratehiya ay: basahin muna ang una at huling pangungusap ng talata. Kadalasan, makikita mo ang pangunahing sinasabi sa isa sa dalawang iyon. Tapos basahin mo ang gitna para lang tiyakin. Kapag nakita mo ang salitang たとえば (halimbawa), makatitiyak ka — ang pangungusap bago nito ang pangunahing sinasabi, ang kasunod ay halimbawa lang."
+    },
+    {
+      "source": "মূলভাব:",
+      "target": "Pangunahing ideya:"
+    },
+    {
+      "source": "→ এরপরের বাক্যগুলোতে জুতা, পানি, আবহাওয়া — সবই এই এক কথারই ব্যাখ্যা।",
+      "target": "→ Sa mga sumusunod na pangungusap, sapatos, tubig, panahon — lahat ay paliwanag ng iisang sinasabing ito."
+    },
+    {
+      "source": "উদাহরণের সংকেত:",
+      "target": "Hudyat ng halimbawa:"
+    },
+    {
+      "source": "এই শব্দের পরের অংশ কখনো মূলভাব হয় না।",
+      "target": "Ang bahaging kasunod ng salitang ito ay hindi kailanman nagiging pangunahing ideya."
+    },
+    {
+      "source": "নিচের অনুচ্ছেদটি পড়ো। মূলভাবের বাক্য কোনটি? তারপর পুরো অনুচ্ছেদের সারাংশ এক বাক্যে বলো।",
+      "target": "Basahin ang talata sa ibaba. Alin ang pangungusap ng pangunahing ideya? Tapos sabihin ang buod ng buong talata sa isang pangungusap."
+    },
+    {
+      "source": "মূলভাবের বাক্য: তৃতীয় বাক্য — 「この",
+      "target": "Pangungusap ng pangunahing ideya: Ang ikatlong pangungusap — 「この"
+    },
+    {
+      "source": "なのです。」(এই পার্কটি শহরের মানুষের জীবনে অপরিহার্য জায়গা।) বাকি বাক্যগুলো এর উদাহরণ ও প্রমাণ। সারাংশ: এই পার্কটি শহরের সব বয়সী মানুষের দৈনন্দিন জীবনের কেন্দ্র। খেয়াল করো — মূলভাবের বাক্য এখানে মাঝখানে এসেছে, প্রথমে নয়।",
+      "target": "なのです。」(Ang parke na ito ay isang di-mapapalitang lugar sa buhay ng mga tao sa lungsod.) Ang iba pang pangungusap ay mga halimbawa at patunay nito. Buod: Ang parke na ito ang sentro ng pang-araw-araw na buhay ng mga tao sa lungsod sa lahat ng edad. Pansinin — ang pangungusap ng pangunahing ideya dito ay dumating sa gitna, hindi sa simula."
+    },
+    {
+      "source": "সবচেয়ে চমকপ্রদ উদাহরণটাকেই মূলভাব ধরে নেওয়া। উদাহরণ যতই সুন্দর হোক, সে প্রমাণ মাত্র — মূল কথা সে নয়।",
+      "target": "Ang ituring na pangunahing ideya ang pinakakahanga-hangang halimbawa. Gaano man kaganda ang halimbawa, patunay lang ito — hindi ito ang pangunahing sinasabi."
+    },
+    {
+      "source": "· জোর দেওয়া তথ্য চেনা",
+      "target": "· Pagkilala sa impormasyong binibigyang-diin"
+    },
+    {
+      "source": "「〜のは〜だ」গঠনের বাক্যে কোন তথ্যটায় জোর পড়েছে, সেটা বোঝা।",
+      "target": "Unawain kung anong impormasyon ang binigyang-diin sa pangungusap na may balangkas na 「〜のは〜だ」."
+    },
+    {
+      "source": "মঞ্চে অনেক মানুষ দাঁড়িয়ে থাকলেও আলো পড়ে একজনের ওপর — এই গঠনটা ঠিক সেই আলো। 「〜のは〜だ」বাক্যে のは-এর আগের অংশটা হলো মঞ্চের বাকি সবাই: পাঠক আগে থেকেই জানে। আর だ-এর ঠিক আগের শব্দটার ওপরই আলো — ওটাই লেখক তোমাকে দেখাতে চান। তাই এমন বাক্য পেলেই নিজেকে বলো: \"আলো কোথায় পড়ল?\" উত্তরটাই বাক্যের আসল খবর। পরীক্ষার প্রশ্নও ঠিক এভাবেই আসে — কোন তথ্যে জোর দেওয়া হয়েছে?",
+      "target": "Kahit maraming taong nakatayo sa entablado, sa iisa lang tumatama ang ilaw — eksaktong ganoon ang balangkas na ito. Sa pangungusap na 「〜のは〜だ」, ang bahaging nauuna sa のは ay ang iba pang lahat sa entablado: alam na ito ng mambabasa noon pa. At ang salitang nasa tapat bago ang だ ang natatamaan ng ilaw — iyon ang gustong ipakita sa iyo ng manunulat. Kaya sa tuwing makakakita ka ng ganitong pangungusap, sabihin mo sa sarili mo: \"Saan tumama ang ilaw?\" Ang sagot ang tunay na balita ng pangungusap. Ganito rin mismo dumarating ang tanong sa pagsusulit — anong impormasyon ang binigyang-diin?"
+    },
+    {
+      "source": "পটভূমি: জাপানে এসেছেন। জোর: কবে এসেছেন — গত বছর।",
+      "target": "Background: Dumating sa Japan. Diin: Kailan dumating — noong nakaraang taon."
+    },
+    {
+      "source": "জোর: পরীক্ষার ফলাফল নিয়ে চিন্তা।",
+      "target": "Diin: Pag-aalala tungkol sa resulta ng pagsusulit."
+    },
+    {
+      "source": "— কোন তথ্যে জোর দেওয়া হয়েছে?",
+      "target": "— Anong impormasyon ang binigyang-diin?"
+    },
+    {
+      "source": "তাঁর প্রচেষ্টার ওপর — মানুষটি পরিচিত, জোরটা কারণের দিকে।",
+      "target": "Sa kanyang pagsisikap — kilala na ang tao, ang diin ay papunta sa dahilan."
+    },
+    {
+      "source": "বাক্যের শুরুর অংশে জোর খোঁজা। এই গঠনে জোর সবসময় শেষের দিকে — だ-এর ঠিক আগে।",
+      "target": "Ang maghanap ng diin sa unang bahagi ng pangungusap. Sa balangkas na ito, ang diin ay laging nasa hulihan — tapat bago ang だ."
+    },
+    {
+      "source": "· কে কাজটা করল, বের করা",
+      "target": "· Alamin kung sino ang gumawa ng kilos"
+    },
+    {
+      "source": "ক্রিয়ার রূপ (passive/causative) দেখে আসল কর্তাকে (",
+      "target": "Sa pagtingin sa anyo ng pandiwa (passive/causative), tukuyin ang tunay na gumawa ("
+    },
+    {
+      "source": ") চিহ্নিত করা।",
+      "target": ")."
+    },
+    {
+      "source": "লম্বা লেখা পড়তে গিয়ে সবচেয়ে বেশি যে জায়গায় মানুষ গুলিয়ে ফেলে — কাজটা আসলে করল কে? বাক্যের সামনে যে আছে, সবসময় সে-ই কর্তা নয়। দুটো চিহ্ন মনে গেঁথে নাও। এক: 〜られた দেখলে বুঝো, কাজটা তার ওপর ঘটেছে — করেছে অন্য কেউ, যার নাম সাধারণত に-এর আগে লুকিয়ে থাকে। দুই: 〜させた দেখলে বুঝো, সে নিজে করেনি, করিয়েছে — সিদ্ধান্তটা তার, হাতটা অন্যের। প্রতিটা ক্রিয়া পড়ার সময় এক সেকেন্ড থেমে জিজ্ঞেস করো: \"করল কে?\" — এই প্রশ্নটাই এই strategy-র প্রাণ （",
+      "target": "Sa pagbasa ng mahabang teksto, ang lugar kung saan pinakamaraming nalilito ang mga tao — sino ba talaga ang gumawa ng kilos? Ang nasa unahan ng pangungusap ay hindi laging siya ang gumawa. Itanim mo sa isip ang dalawang palatandaan. Una: kapag nakita mo ang 〜られた, unawain mong ang kilos ay nangyari sa kanya — iba ang gumawa, at ang pangalan niya ay karaniwang nakatago bago ang に. Ikalawa: kapag nakita mo ang 〜させた, unawain mong hindi siya mismo ang gumawa, pinagawa niya — kanya ang desisyon, iba ang kamay. Sa bawat pandiwang babasahin mo, huminto ka ng isang segundo at magtanong: \"Sino ang gumawa?\" — ang tanong na ito ang puso ng strategy na ito （"
+    },
+    {
+      "source": "মানে সেই আসল কর্তা)।",
+      "target": "ibig sabihin, ang tunay na gumawang iyon)."
+    },
+    {
+      "source": "ছাত্র প্রশংসিত হলো। কর্তা: শিক্ষক (に-এর আগের জন)।",
+      "target": "Pinuri ang estudyante. Gumawa: Ang guro (ang nasa bago ang に)."
+    },
+    {
+      "source": "শিক্ষক ছাত্রকে দিয়ে উপস্থাপনা করালেন। উপস্থাপনা করেছে ছাত্র, কিন্তু করিয়েছেন শিক্ষক।",
+      "target": "Pinagawa ng guro sa estudyante ang presentasyon. Ang estudyante ang nagpresenta, pero ang guro ang nagpagawa."
+    },
+    {
+      "source": "— কে খেয়েছে, কে খাইয়েছে?",
+      "target": "— Sino ang kumain, sino ang nagpakain?"
+    },
+    {
+      "source": "খেয়েছে: বক্তা (লুকানো subject)। খাইয়েছে: মা।",
+      "target": "Kumain: Ang nagsasalita (nakatagong subject). Nagpakain: Ang ina."
+    },
+    {
+      "source": "Subject দেখেই কর্তা ঠিক করে ফেলা। Passive বাক্যে subject হলো কাজের শিকার — কর্তা বসে আছে に-এর আড়ালে।",
+      "target": "Ang pagpapasya ng gumawa sa pagtingin lang sa subject. Sa passive na pangungusap, ang subject ang biktima ng kilos — ang gumawa ay nakaupo sa likod ng に."
+    },
+    {
+      "source": "· ক্রম বোঝানো শব্দ",
+      "target": "· Mga salitang nagsasaad ng pagkakasunod-sunod"
+    },
+    {
+      "source": "に দেখে ঘটনা বা ধাপের ক্রম ঠিকঠাক সাজানো।",
+      "target": "Sa pagtingin sa に, ayusin nang tama ang pagkakasunod-sunod ng mga pangyayari o hakbang."
+    },
+    {
+      "source": "নিজের রান্নাঘরের কথা ভাবো। কেউ যদি তোমাকে রেসিপি বলে — প্রথমে কাটো, তারপর ভাজো, এরপর পানি দাও, সবশেষে লবণ মেলাও — তুমি ধাপগুলো হারাবে না, কারণ ক্রমের শব্দগুলো তোমাকে ধরে রেখেছে। জাপানি লেখায় まず・",
+      "target": "Isipin mo ang sarili mong kusina. Kung may magsasabi sa iyo ng recipe — una ay hiwain, tapos iprito, pagkatapos ay lagyan ng tubig, sa pinakahuli ay ihalo ang asin — hindi mo mawawala ang mga hakbang, dahil hawak ka ng mga salitang nagsasaad ng pagkakasunod-sunod. Sa pagsulat na Japanese, ang まず・"
+    },
+    {
+      "source": "に ঠিক এই কাজটাই করে: ধাপের গায়ে নম্বর লাগিয়ে দেয়। নির্দেশনা বা পদ্ধতির লেখা পড়ার সময় এই শব্দগুলোতে কলম দিয়ে দাগ দাও। পরীক্ষায় ধাপ উলটাপালটা করে দেওয়া থাকে — কিন্তু নম্বরগুলো তো লেখাই আছে, শুধু চোখ রাখলেই হলো।",
+      "target": "に ay eksaktong gumagawa ng trabahong ito: naglalagay ito ng numero sa katawan ng hakbang. Kapag nagbabasa ng tekstong tagubilin o pamamaraan, guhitan mo ng panulat ang mga salitang ito. Sa pagsusulit, ibinibigay ang mga hakbang nang baligtad — pero nakasulat naman ang mga numero, kailangan mo lang bantayan."
+    },
+    {
+      "source": "উদাহরণ (রান্নার ধাপ):",
+      "target": "Halimbawa (mga hakbang sa pagluluto):"
+    },
+    {
+      "source": "প্রথমে উপকরণ কাটুন।",
+      "target": "Una, hiwain ang mga sangkap."
+    },
+    {
+      "source": "তারপর ভাজুন।",
+      "target": "Tapos, iprito."
+    },
+    {
+      "source": "এরপর সেদ্ধ/রান্না করুন।",
+      "target": "Pagkatapos, pakuluan/lutuin."
+    },
+    {
+      "source": "সবশেষে স্বাদ ঠিক করুন।",
+      "target": "Sa pinakahuli, ayusin ang lasa."
+    },
+    {
+      "source": "নিচের চারটি ধাপ এলোমেলোভাবে দেওয়া আছে। ক্রম-শব্দ দেখে সঠিক অনুক্রমে সাজাও।",
+      "target": "Ang apat na hakbang sa ibaba ay ibinigay nang magulo. Ayusin ang mga ito sa tamang pagkakasunod-sunod ayon sa mga salitang nagsasaad ng ayos."
+    },
+    {
+      "source": "(ক)",
+      "target": "(a)"
+    },
+    {
+      "source": "(খ)",
+      "target": "(b)"
+    },
+    {
+      "source": "(গ) その",
+      "target": "(c) その"
+    },
+    {
+      "source": "(ঘ) まず、",
+      "target": "(d) まず、"
+    },
+    {
+      "source": "সঠিক ক্রম: (ঘ) まず → (খ)",
+      "target": "Tama ang ayos: (d) まず → (b)"
+    },
+    {
+      "source": "に → (গ) その",
+      "target": "に → (c) その"
+    },
+    {
+      "source": "→ (ক)",
+      "target": "→ (a)"
+    },
+    {
+      "source": "に। অর্থাৎ: প্রথমে সবজি কাটা → তারপর কড়াইয়ে ভাজা → এরপর পানি দিয়ে সেদ্ধ করা → সবশেষে সাজিয়ে পরিবেশন।",
+      "target": "に. Ibig sabihin: Una ang paghiwa ng gulay → tapos ang pagprito sa kawali → pagkatapos ang pagpapakulo sa tubig → sa pinakahuli ang pagsasaayos at paghahain."
+    },
+    {
+      "source": "ক্রমের শব্দগুলো এড়িয়ে গিয়ে শুধু verb দেখে আন্দাজে ধাপ সাজানো। আন্দাজের দরকারই নেই — লেখক নিজেই সিঁড়ি বানিয়ে দিয়েছেন।",
+      "target": "Ang laktawan ang mga salitang nagsasaad ng ayos at ayusin ang mga hakbang nang hula lang sa pagtingin sa verb. Hindi na kailangan ng hula — ang manunulat mismo ang gumawa ng hagdan para sa iyo."
+    },
+    {
+      "source": "· মতামতের expressions চেনা",
+      "target": "· Pagkilala sa mga expression ng opinyon"
+    },
+    {
+      "source": "লেখক তথ্য দিচ্ছেন নাকি নিজের মতামত দিচ্ছেন — বাক্য পড়েই আলাদা করা।",
+      "target": "Ihiwalay sa pagbasa pa lang ng pangungusap kung ang manunulat ay nagbibigay ng impormasyon o ng sariling opinyon."
+    },
+    {
+      "source": "খবরের কাগজে দুই ধরনের বাক্য থাকে — যেটা ঘটেছে, আর সম্পাদক যেটা মনে করেন। এই অধ্যায়ের লেখাগুলো মতামতের লেখা, তাই পড়ার আসল কাজ হলো ছাঁকনির মতো আলাদা করা: কোনটা তথ্য, কোনটা লেখকের নিজের বিচার? ভাগ্য ভালো, মতামতের বাক্যগুলো নিজেরাই পরিচয় দিয়ে দেয় — 〜と",
+      "target": "Sa diyaryo ay may dalawang uri ng pangungusap — ang nangyari, at ang iniisip ng editor. Ang mga teksto ng kabanatang ito ay mga tekstong opinyon, kaya ang tunay na trabaho sa pagbasa ay ang maghiwalay na parang salaan: alin ang impormasyon, alin ang sariling hatol ng manunulat? Mabuti na lang, ang mga pangungusap ng opinyon ay nagpapakilala ng kanilang sarili — 〜と"
+    },
+    {
+      "source": "います (আমার মনে হয়),",
+      "target": "います (sa tingin ko),"
+    },
+    {
+      "source": "(পক্ষে/বিপক্ষে), আর সবচেয়ে বড় সংকেত 〜すべきだ (করা উচিত)। \"উচিত\" শুনলেই বুঝবে এটা খবর নয়, লেখকের সুপারিশ। পরীক্ষায় \"লেখকের মত কী\" প্রশ্নের উত্তর সবসময় এই সংকেতওয়ালা বাক্যগুলোতেই থাকে।",
+      "target": "(pabor/kontra), at ang pinakamalaking hudyat, 〜すべきだ (dapat gawin). Kapag narinig mo ang \"dapat\", unawain mong hindi ito balita, rekomendasyon ito ng manunulat. Ang sagot sa tanong sa pagsusulit na \"ano ang opinyon ng manunulat\" ay laging nasa mga pangungusap na may ganitong mga hudyat."
+    },
+    {
+      "source": "লেখক পক্ষে (মতামত)।",
+      "target": "Pabor ang manunulat (opinyon)."
+    },
+    {
+      "source": "শুধু তথ্য, মতামত নয়।",
+      "target": "Impormasyon lang, hindi opinyon."
+    },
+    {
+      "source": "সুপারিশ + মতামত।",
+      "target": "Rekomendasyon + opinyon."
+    },
+    {
+      "source": "নিচের চারটি বাক্যের কোনটি তথ্য আর কোনটি মতামত, ভাগ করো।",
+      "target": "Ihiwalay kung alin sa apat na pangungusap sa ibaba ang impormasyon at alin ang opinyon."
+    },
+    {
+      "source": "তথ্য: 1 ও 4 (যাচাই করা যায় এমন বক্তব্য)। মতামত: 2 (",
+      "target": "Impormasyon: 1 at 4 (mga pahayag na maaaring tiyakin). Opinyon: 2 ("
+    },
+    {
+      "source": "です — লেখকের অবস্থান) ও 3 (すべきだと",
+      "target": "です — paninindigan ng manunulat) at 3 (すべきだと"
+    },
+    {
+      "source": "います — লেখকের সুপারিশ)।",
+      "target": "います — rekomendasyon ng manunulat)."
+    },
+    {
+      "source": "すべきだ-ওয়ালা বাক্যকে তথ্য হিসেবে পড়া। ওটা লেখকের রায় — তথ্যের ভান করে বসে থাকা মতামত।",
+      "target": "Ang basahin bilang impormasyon ang pangungusap na may すべきだ. Iyon ay hatol ng manunulat — opinyong nagkukunwaring impormasyon."
+    },
+    {
+      "source": "· এক এক করে সাজানো যুক্তি চেনা",
+      "target": "· Pagkilala sa mga argumentong inayos nang isa-isa"
+    },
+    {
+      "source": "লেখক কয়টা কারণ বা যুক্তি দিচ্ছেন, গুনে গুনে বের করা।",
+      "target": "Alamin sa pagbibilang kung ilang dahilan o argumento ang ibinibigay ng manunulat."
+    },
+    {
+      "source": "কেউ যখন তর্কে যুক্তি দেয়, সে আঙুল গুনে গুনে বলে — এক, দুই, তিন। জাপানি লেখকও ঠিক তাই করেন, শুধু আঙুলের বদলে শব্দ ব্যবহার করেন:",
+      "target": "Kapag may nagbibigay ng argumento sa isang pagtatalo, binibilang niya ito sa daliri — isa, dalawa, tatlo. Eksaktong ganoon din ang ginagawa ng manunulat na Japanese, salita lang ang ginagamit niya sa halip na daliri:"
+    },
+    {
+      "source": "に, কখনো",
+      "target": "に, minsan ay"
+    },
+    {
+      "source": "は, আর তালিকায় নতুন যুক্তি যোগ করতে さらに। পড়ার সময় কাজ একটাই — যুক্তি গোনা। সংকেতশব্দ পেলেই মনে মনে নম্বর বসাও। যুক্তির সংখ্যা আর প্রতিটার মূল কথা হাতে এলে পুরো লেখাটা একটা তালিকায় নেমে আসে; তখন \"লেখক কয়টি কারণ দিয়েছেন\" — এই প্রশ্নটা তোমার কাছে সবচেয়ে সহজ প্রশ্ন হয়ে যাবে।",
+      "target": "は, at para magdagdag ng bagong argumento sa listahan, さらに. Sa pagbasa, iisa lang ang trabaho — bilangin ang mga argumento. Sa tuwing makakakita ka ng salitang hudyat, maglagay ka ng numero sa isip mo. Kapag nasa kamay mo na ang bilang ng mga argumento at ang pangunahing sinasabi ng bawat isa, ang buong teksto ay bababa sa isang listahan; noon, ang tanong na \"ilang dahilan ang ibinigay ng manunulat\" ay magiging pinakamadaling tanong para sa iyo."
+    },
+    {
+      "source": "দুটো আলাদা যুক্তি।",
+      "target": "Dalawang magkahiwalay na argumento."
+    },
+    {
+      "source": "さらに দিয়ে আগের তালিকায় আরও একটা যুক্তি যোগ হলো।",
+      "target": "Sa pamamagitan ng さらに, nadagdagan pa ng isang argumento ang naunang listahan."
+    },
+    {
+      "source": "নিচের ছোট লেখাটি পড়ো। লেখক মোট কয়টি কারণ দিয়েছেন? নম্বর দিয়ে তালিকা করো।",
+      "target": "Basahin ang maikling teksto sa ibaba. Ilang dahilan sa kabuuan ang ibinigay ng manunulat? Ilista ito nang may numero."
+    },
+    {
+      "source": "মোট ৩টি কারণ: (১) খোলা থাকার সময় খুব কম (",
+      "target": "Kabuuang 3 dahilan: (1) napakaikli ng oras na bukas ("
+    },
+    {
+      "source": "に), (২) পড়ার আসন কম (",
+      "target": "に), (2) kakaunti ang upuan sa pagbasa ("
+    },
+    {
+      "source": "に), (৩) নতুন বই/উপকরণের অভাব (さらに)। সংকেতশব্দ তিনটিই তিনটি আলাদা যুক্তির শুরু।",
+      "target": "に), (3) kakulangan ng mga bagong aklat/materyales (さらに). Ang tatlong salitang hudyat ay simula ng tatlong magkahiwalay na argumento."
+    },
+    {
+      "source": "さらに দিয়ে আসা পয়েন্টটাকে আগের যুক্তিরই ব্যাখ্যা ভাবা। さらに মানেই তালিকায় নতুন আরেকটা যুক্তি যোগ হলো।",
+      "target": "Ang ituring ang puntong dumating sa pamamagitan ng さらに bilang paliwanag lang ng naunang argumento. Ang さらに ay nangangahulugan mismo na may nadagdag na bagong argumento sa listahan."
     }
   ]
 }
