@@ -4,7 +4,7 @@
   "page": "n3-quartet-study-guide",
   "reviewed": true,
   "generatedBy": "machine translation pipeline (Google Gemini via the site owner's Gemini connector, model fallback chain recorded in the run log; seeded by the site's own translation memory and prior reviewed packs)",
-  "reviewNote": "Machine-generated and machine-validated only (batch count/order, Bengali-residue check, digit conversion). NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it. Strings that failed validation were dropped and remain on the runtime translator fallback. Run 9 (2026-12-02): the 248 Quartet I Lesson 2 (email & letters) module strings and reading-strategies v2 strings added by PR #160 were self-translated by Muse (claude-self; no external machine-translation engine) in the guide's teacher voice, validated with the same Bengali-residue, digit-conversion and Japanese-run-preservation checks (0 failures in all 13 languages), and appended so this page is complete in every language.",
+  "reviewNote": "Machine-generated and machine-validated only (batch count/order, Bengali-residue check, digit conversion). NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it. Strings that failed validation were dropped and remain on the runtime translator fallback. Run 9 (2026-12-02): the 248 Quartet I Lesson 2 (email & letters) module strings and reading-strategies v2 strings added by PR #160 were self-translated by Muse (claude-self; no external machine-translation engine) in the guide's teacher voice, validated with the same Bengali-residue, digit-conversion and Japanese-run-preservation checks (0 failures in all 13 languages), and appended so this page is complete in every language. Run 10 (2026-12-02): the 30 Quartet I Lesson 1 (famous people) complete-module strings — grammar notes (9 rules), writing, speaking conversations 1-2 and listening, added on top of PR #160 — were self-translated by Muse (claude-self; no external machine-translation engine) in the guide's teacher voice, validated with the same Bengali-residue, digit-conversion and Japanese-run-preservation checks (0 failures in all 13 languages), and appended so this page is complete in every language.",
   "entries": [
     {
       "source": "QUARTET I বাংলা স্টাডি সহায়িকা | আপনার নিহোন",
@@ -7161,6 +7161,126 @@
     {
       "source": "বাংলা অনুবাদ: কাজ: বন্ধুকে দিয়ে বক্তৃতা প্রতিযোগিতার স্ক্রিপ্ট ঠিক করিয়ে নিয়েছ। ধন্যবাদ জানাও। / তুমি বক্তৃতা প্রতিযোগিতায় চ্যাম্পিয়ন হয়েছ। বন্ধুকে ধন্যবাদ জানাও। (আগে বন্ধু জিজ্ঞেস করুক, বক্তৃতা প্রতিযোগিতা কেমন ছিল।)",
       "target": "Translation: Tasks: You had a friend correct your speech contest script. Say thanks. / You won the speech contest. Say thanks to your friend. (First, have your friend ask how the speech contest was.)"
+    },
+    {
+      "source": "\"একদম N-এর মতোই\" — কোনো কিছুর মধ্যে সেই জিনিসের চিরচেনা বৈশিষ্ট্য পুরোপুরি ফুটে উঠেছে। ঋতু, মানুষ, স্বভাব — যার যেমন হওয়ার কথা, ঠিক তেমন হলে এই らしい। নেতিবাচক রূপে (らしくない) বোঝায় স্বভাবের উল্টোটা।",
+      "target": "\"Exactly like N itself\" — the familiar characteristics of something show through completely. A season, a person, a nature — when something is just as it should be, this is らしい. In the negative form (らしくない) it means the opposite of its nature."
+    },
+    {
+      "source": "\"ঠিক যেভাবে বলা/শোনা/ভাবা হয়েছিল, হুবহু সেভাবেই\"। ক্রিয়ার সঙ্গে とおり, নামপদের সঙ্গে どおり বসে। X হতে পারে কারও নির্দেশ, আবার গুজব-খবরের মতো তথ্যের উৎসও। কাজটা কোন ভঙ্গিতে হলো বোঝালে শেষে に আসে; শুধু মিলটা বোঝালে に আসে না (উদাহরণ 3)। [",
+      "target": "\"Exactly as it was said/heard/thought, just that way.\" とおり goes with verbs, どおり with nouns. X can be someone's instructions, or a source of information like a rumour. When it shows the manner in which an action is done, に comes at the end; when it only shows the match, に does not come (example 3). ["
+    },
+    {
+      "source": "(বই pp.016–017)",
+      "target": "(book pp.016–017)"
+    },
+    {
+      "source": "(বই pp.029–030 + スクリプト p.242)",
+      "target": "(book pp.029–030 + スクリプト p.242)"
+    },
+    {
+      "source": "Usage: X-এよく",
+      "target": "Usage: in X, よく"
+    },
+    {
+      "source": "আগে হতো না বা পারা যেত না, এখন হয়/পারা যায় — অবস্থার এই ধীরে ধীরে বদলটাই 〜ようになる। সাধারণ ক্রিয়ায় মানে অভ্যাসের বদল (আগে করতাম না, এখন করি), আর সম্ভাবনা-রূপে মানে সক্ষমতার বদল (আগে পারতাম না, এখন পারি)। যেসব ক্রিয়া নিজেই বদল বোঝায় （",
+      "target": "It did not happen before, or could not be done, but now it happens / can be done — that gradual change of state is 〜ようになる. With an ordinary verb it means a change of habit (I did not do it before, now I do), and with the potential form it means a change of ability (I could not before, now I can). Verbs that themselves express change （"
+    },
+    {
+      "source": "উদ্দেশ্য বলার সবচেয়ে সোজা ধরন — \"V1 করার জন্য V2 করি\"। দুই অংশের কর্তা একই জন হতে হবে, আর দুটো ক্রিয়াই ইচ্ছা করে করা যায় এমন হতে হবে; সম্ভাবনা-রূপ (〜られる) বা অবস্থা-বোঝানো ক্রিয়া এখানে বসে না। [",
+      "target": "The most straightforward way to state a purpose — \"I do V2 in order to do V1.\" The subject of both parts must be the same person, and both verbs must be ones that can be done on purpose; the potential form (〜られる) or a verb expressing a state cannot be used here. ["
+    },
+    {
+      "source": "উদ্দেশ্যটা যখন কোনো জিনিসের নামের সঙ্গে জুড়ে যায় — \"V করার জন্যের N\"। তখন ため-এর পরে の এসে নামপদটাকে জোড়ে।",
+      "target": "When the purpose joins with the name of a thing — \"an N for doing V.\" Then の comes after ため and joins the noun."
+    },
+    {
+      "source": "একটা জিনিস নেই বা হবে না, কিন্তু তার বদলে অন্যটা আছে/হবে — এই তুলনার ভঙ্গি। পরে সাধারণত ইতিবাচক কথাই আসে: \"X না হলেও Y টা চলবে।\"",
+      "target": "One thing is not available or will not happen, but another is available instead — that is the contrast pattern. What follows is usually positive: \"Even if not X, Y will do.\""
+    },
+    {
+      "source": "এটা বদল নয়, সচেতন চেষ্টা — \"খেয়াল করে V করব / করি\"। ভবিষ্যতের সংকল্প হলে ようにする, আর এখন থেকেই যে অভ্যাস চালিয়ে যাচ্ছি বোঝালে ようにしている। একবারের কাজ (যেমন সার্কেলে ঢোকা) দিয়ে している হয় না; প্রতিদিনের অভ্যাস-জাতীয় ক্রিয়া লাগে। [",
+      "target": "This is not a change but a conscious effort — \"I will make a point of doing V / I keep doing V.\" For a resolution about the future it is ようにする, and when it means a habit one is already keeping, ようにしている. A one-time action (such as joining a club) cannot be used with している; it needs a verb of everyday habit. ["
+    },
+    {
+      "source": "কাঠামো: ①はじめに",
+      "target": "Structure: ①はじめに"
+    },
+    {
+      "source": "কোনো কিছুর নাম শুনলেই মাথায় প্রথমে যা আসে, সেটা বলার ধরন। \"X-এর কথা বললে তো…\" — নিজের ধারণা বা স্মৃতি থেকে সবচেয়ে পরিচিত জিনিসটা তুলে ধরা হয়। আবার সঙ্গীর কথার একটা অংশ ধরে, সেটার সঙ্গে মিলিয়ে নতুন প্রসঙ্গ তোলার কাজেও লাগে (\"সেই কথায় মনে পড়ল…\")।",
+      "target": "The pattern for saying the first thing that comes to mind when you hear the name of something. \"Speaking of X…\" — you bring up the most familiar thing from your own idea or memory. It is also used to take up part of what your partner said and start a related new topic (\"that reminds me…\")."
+    },
+    {
+      "source": "কোনো ঘটনা যেখান থেকে একটা বদল শুরু হলো — সেই সূত্রপাতটা ধরার ধরন। \"ওই X-টা থেকেই Y শুরু\"। X সাধারণত একটা মোড়-ঘোরানো ঘটনা বা কাজ, আর Y-তে আসে তার আগের অবস্থা থেকে বদলে যাওয়া নতুন মত, কাজ বা অভ্যাস। [",
+      "target": "The pattern for marking the starting point from which a change began. \"It was from that X that Y started.\" X is usually a turning-point event or action, and Y brings a new opinion, action or habit changed from the state before it. ["
+    },
+    {
+      "source": "খবরের উৎসটা সামনে রেখে তথ্য দেওয়া — \"N অনুযায়ী / N-এর কথা মতে\"। উৎস হতে পারে খবর, আবহাওয়ার পূর্বাভাস, আবার কোনো মানুষের কথাও। বাক্যের শেষে প্রায়ই そうだ বা らしい এসে শোনা-খবরের ভঙ্গিটা সম্পূর্ণ করে। [",
+      "target": "Giving information with its source up front — \"according to N / as N says.\" The source can be the news, a weather forecast, or even a person's words. At the end of the sentence, そうだ or らしい often comes and completes the hearsay tone. ["
+    },
+    {
+      "source": "নিজে দেখেনি, অন্যের কথা বা পরিস্থিতি থেকে শোনা-বোঝা অনুমান। \"শুনেছি যে…\", \"মনে হচ্ছে…\" — প্রমাণ হাতে নেই, তাই জোর দিয়ে বলা হয় না।",
+      "target": "A guess heard or understood from other people's words or the situation, not seen oneself. \"I hear that…\", \"it seems…\" — there is no proof in hand, so it is not said with force."
+    },
+    {
+      "source": "পরিস্থিতি:",
+      "target": "Situation:"
+    },
+    {
+      "source": "বাংলা সার: ইচিরো — পরিশ্রম আর ফল দিয়ে মানুষকে মুগ্ধ করা খেলোয়াড়; নিজের প্রতি কঠোর, বছরে মাত্র কয়েক দিন অনুশীলন বন্ধ; 4,300 হিটের বিশ্বরেকর্ড, 10 বার গোল্ড গ্লাভ; হাল না ছাড়া আর চ্যালেঞ্জ চালিয়ে যাওয়াটাই শ্রদ্ধার কারণ।",
+      "target": "Summary: Ichiro — a player who moved people with effort and results; strict with himself, skipping practice only a few days a year; a world record of 4,300 hits and 10 Gold Glove awards; never giving up and always continuing to challenge himself is why he deserves respect."
+    },
+    {
+      "source": "মডেল সংলাপ (বইয়ের পিংক বাক্স):",
+      "target": "Model dialogue (the book's pink box):"
+    },
+    {
+      "source": "শিক্ষা: জাপানে দোকানের অভিবাদন বেশিরভাগই ম্যানুয়াল-মাফিক আচার — উত্তর দেওয়া বাধ্যতামূলক নয়, দিলে দোষও নয়। জর্জের যুক্তিটা মনে রাখার মতো: উত্তর দিলে কেনাকাটাটা দুই পক্ষের জন্যই আরামদায়ক হয়।",
+      "target": "Lesson: In Japan, shop greetings are mostly a manual-based ritual — replying is not compulsory, and there is no fault in replying either. George's point is worth remembering: when you reply, the shopping becomes pleasant for both sides."
+    },
+    {
+      "source": "শিক্ষা: তথ্য যাচাইয়ের ধরনটা লক্ষ করো — ছুটির দিন, ঢোকার সময়, টিকিটের দাম আর রিজার্ভেশন; জাপানে জনপ্রিয় জায়গায় যাওয়ার আগে এই চারটে জিনিসই আগে দেখতে হয়।",
+      "target": "Lesson: Notice how the information is checked — the closing day, the entry times, the ticket price and the reservation; before going to a popular place in Japan, these four things are what you check first."
+    },
+    {
+      "source": "সঙ্গী যা বলল বা যে অবস্থায় আছে, সেটাকেই ভিত্তি ধরে নিজের অনুরোধ বা পরামর্শ দেওয়া হয়। \"তুমি যখন X-ই করছ/হচ্ছ, তাহলে Y করো\" — এই ভঙ্গি। নিজে থেকে নতুন শর্ত বানানো নয়; কথোপকথনে ওঠা বিষয়টাই X-এ বসে।",
+      "target": "Taking what your partner said, or the situation they are in, as the basis, you give your own request or advice. \"Since you are doing / it is X anyway, then do Y\" — that is the tone. You do not invent a new condition yourself; the topic that came up in the conversation sits in X."
+    },
+    {
+      "source": "সঙ্গীর মুখে ওঠা নামটাকেই বিষয় হিসেবে ধরে উত্তর দেওয়া — \"ওই N-টার কথা যদি বলো, তাহলে…\"। খোঁজখবর বা অবস্থান জানতে চাইলে এই ধরনটাই স্বাভাবিক।",
+      "target": "You answer by taking the very name that came up from your partner's mouth as the topic — \"If you mean that N, then…\". When someone asks for information or a location, this is the natural pattern."
+    },
+    {
+      "source": "い (বই pp.018–028)",
+      "target": "い (book pp.018–028)"
+    },
+    {
+      "source": "いてみよう (p.019) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.019) — from the model answer dialogue"
+    },
+    {
+      "source": "いてみよう (p.025) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.025) — from the model answer dialogue"
+    },
+    {
+      "source": "える), সেগুলোর সঙ্গে এটি বসে না। [",
+      "target": "える), it cannot be used with them. ["
+    },
+    {
+      "source": "しいルームメート」(p.020, হুবহু)",
+      "target": "しいルームメート」(p.020, verbatim)"
+    },
+    {
+      "source": "なら-এর তিনটি রূপ একই lesson-এ এসেছে — শর্ত ধরে পরামর্শ, নাম ধরে উত্তর, আর তুলনা। কোনটা কোন অর্থে বসছে, তা বাক্যের পরের অংশ দেখলেই বোঝা যায়।",
+      "target": "なら has three forms in this same lesson — advice based on a condition, an answer taking up a name, and contrast. Which meaning it has can be understood by looking at what follows in the sentence."
+    },
+    {
+      "source": "に」(p.026, হুবহু)",
+      "target": "に」(p.026, verbatim)"
+    },
+    {
+      "source": "ノート · গ্রামার (pp.008–015)",
+      "target": "ノート · Grammar (pp.008–015)"
     }
   ]
 }
