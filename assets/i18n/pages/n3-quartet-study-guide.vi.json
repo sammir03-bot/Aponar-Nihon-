@@ -4,7 +4,7 @@
   "page": "n3-quartet-study-guide",
   "reviewed": true,
   "generatedBy": "Claude self-translation (Run 5, 2026-11-20): translated directly by a Muse model, no external translation API used; seeded by the site's own translation memory and prior reviewed packs where applicable",
-  "reviewNote": "Machine-validated only (entry count/order against page sources, Bengali-residue check except the brand name, digit conversion, target != source). Provenance: claude-self for entries translated in Run 5. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "reviewNote": "Machine-validated only (entry count/order against page sources, Bengali-residue check except the brand name, digit conversion, target != source). Provenance: claude-self for entries translated in Run 5. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it. Run 9 (2026-12-02): the 248 Quartet I Lesson 2 (email & letters) module strings and reading-strategies v2 strings added by PR #160 were self-translated by Muse (claude-self; no external machine-translation engine) in the guide's teacher voice, validated with the same Bengali-residue, digit-conversion and Japanese-run-preservation checks (0 failures in all 13 languages), and appended so this page is complete in every language.",
   "entries": [
     {
       "source": "QUARTET I বাংলা স্টাডি সহায়িকা | আপনার নিহোন",
@@ -5437,6 +5437,998 @@
     {
       "source": "উত্তর উপরের অধ্যায় উত্তরমালায় মিলিয়ে দেখুন।",
       "target": "Hãy đối chiếu đáp án với phần đáp án của chương ở trên."
+    },
+    {
+      "source": "· পড়ার কৌশল",
+      "target": "· Kỹ năng đọc"
+    },
+    {
+      "source": "· বিশেষণ-অংশ চেনা",
+      "target": "· Nhận biết phần bổ nghĩa"
+    },
+    {
+      "source": "উদ্দেশ্য:",
+      "target": "Mục đích:"
+    },
+    {
+      "source": "লম্বা বাক্যে আসল noun-টা (কার কথা বলা হচ্ছে) খুঁজে বের করা।",
+      "target": "Tìm ra noun chính (đang nói về ai/cái gì) trong một câu dài."
+    },
+    {
+      "source": "QUARTET-এর প্রথম প্যাসেজেই তুমি এমন বাক্য পাবে যেখানে একটা শব্দকে ঘিরে তার আগে লম্বা একটা লেজ জুড়ে আছে। ঘাবড়ানোর কিছু নেই — জাপানির নিয়মটাই এমন: বর্ণনা আগে, আসল শব্দটা সবার শেষে। ধরো, কেউ তোমাকে একটা লম্বা বাক্স দিল, আর বলল আসল জিনিসটা বাক্সের একদম শেষ মাথায়। পড়ার সময় তাই উল্টো দিক থেকে ধরো — আগে শেষের শব্দটা (মানুষ? জিনিস? জায়গা?), তারপর পেছনে হেঁটে দেখো ওর বর্ণনায় কী কী বলা হয়েছে। এই একটা অভ্যাস হয়ে গেলে QUARTET-এর লম্বা বাক্যগুলো আর ভয় দেখাবে না।",
+      "target": "Ngay trong đoạn văn đầu tiên của QUARTET, bạn sẽ gặp những câu mà một từ bị một cái đuôi dài quấn quanh ở phía trước nó. Không có gì phải hoảng cả — quy tắc của tiếng Nhật vốn là vậy: phần miêu tả đứng trước, từ chính đứng ở cuối cùng. Hãy tưởng tượng ai đó đưa cho bạn một chiếc hộp dài, và nói rằng món đồ thật nằm ở tận đầu cuối của chiếc hộp. Vì vậy khi đọc, hãy nắm lấy từ phía ngược lại — đầu tiên là từ ở cuối (người? vật? nơi chốn?), rồi đi ngược về phía trước để xem trong phần miêu tả của nó đã nói những gì. Chỉ cần thói quen này hình thành, những câu dài của QUARTET sẽ không còn làm bạn sợ nữa."
+    },
+    {
+      "source": "উদাহরণ:",
+      "target": "Ví dụ:"
+    },
+    {
+      "source": "সারা বিশ্বে সক্রিয় একজন গবেষক। (আসল শব্দ:",
+      "target": "Một nhà nghiên cứu đang hoạt động trên khắp thế giới. (Từ chính:"
+    },
+    {
+      "source": "। তার আগের অংশটুকু শুধু বর্ণনা।)",
+      "target": ". Phần trước nó chỉ là phần miêu tả.)"
+    },
+    {
+      "source": "আমি গত বছর যে বইটা পড়েছিলাম। (আসল শব্দ:",
+      "target": "Cuốn sách mà tôi đã đọc năm ngoái. (Từ chính:"
+    },
+    {
+      "source": "। \"আমি গত বছর পড়েছিলাম\" — পুরোটাই বইয়ের বর্ণনা।)",
+      "target": ". \"Tôi đã đọc năm ngoái\" — toàn bộ đều là phần miêu tả của cuốn sách.)"
+    },
+    {
+      "source": "জাপানে মাত্রই এসেছে এমন একজন বিদেশি শিক্ষার্থী।",
+      "target": "Một du học sinh nước ngoài vừa mới đến Nhật Bản."
+    },
+    {
+      "source": "অনুশীলন:",
+      "target": "Luyện tập:"
+    },
+    {
+      "source": "— এখানে আসল noun কোনটা, আর বর্ণনা কোন অংশটুকু?",
+      "target": "— Ở đây noun chính là cái nào, và phần miêu tả là phần nào?"
+    },
+    {
+      "source": "উত্তর দেখুন",
+      "target": "Xem đáp án"
+    },
+    {
+      "source": "উত্তর:",
+      "target": "Đáp án:"
+    },
+    {
+      "source": "আসল noun:",
+      "target": "Noun chính:"
+    },
+    {
+      "source": "। বর্ণনা:",
+      "target": ". Phần miêu tả:"
+    },
+    {
+      "source": "にほめられた (শিক্ষকের কাছে প্রশংসিত হয়েছিল)।",
+      "target": "にほめられた (đã được thầy/cô giáo khen ngợi)."
+    },
+    {
+      "source": "সাধারণ ভুল:",
+      "target": "Lỗi thường gặp:"
+    },
+    {
+      "source": "এখানে সবাই যে ভুলটা করে — বর্ণনার অংশটুকুকে আলাদা একটা বাক্য ভেবে বসে। মনে রাখো: আসল শব্দের আগের সবটুকুই ওই এক শব্দেরই পরিচয়, আলাদা কোনো ঘটনা নয়।",
+      "target": "Lỗi mà mọi người hay mắc ở đây — coi phần miêu tả như một câu riêng biệt. Hãy nhớ: tất cả những gì đứng trước từ chính đều là phần giới thiệu về chính một từ đó thôi, không phải một sự việc riêng biệt nào."
+    },
+    {
+      "source": "· নির্দেশক শব্দ কার দিকে ইশারা করছে",
+      "target": "· Từ chỉ định đang chỉ về phía nào"
+    },
+    {
+      "source": "その・この・こうした-এর মতো শব্দগুলো আগের কোন কথাটার বদলে এসেছে, সেটা বের করা।",
+      "target": "Tìm ra những từ như その・この・こうした đang thay thế cho điều nào đã được nói trước đó."
+    },
+    {
+      "source": "পড়তে পড়তে হঠাৎ দেখবে — \"সেই মানুষটি\", \"সেই কারণে\", \"এমন প্রচেষ্টা\"। দাঁড়াও। সেই বলতে কোনটা? লেখক ইচ্ছে করেই পুরো কথাটা আবার লেখেননি; তিনি পেছনের দিকে আঙুল তুলে দেখিয়ে দিচ্ছেন। তোমার কাজ গোয়েন্দার মতো — আঙুলটা কোন দিকে, সেটা ধরে পেছনের বাক্যে ফিরে যাওয়া। পরীক্ষায় এই জায়গাটাতেই প্রশ্ন আসে, কারণ উত্তরটা বাক্যের ভিতরে থাকে না, থাকে তার আগের বাক্যে। প্রতিটা その দেখলেই মনে মনে বলো: \"আগে কোথায় বলা হয়েছিল এটা?\"",
+      "target": "Đang đọc, bỗng nhiên bạn sẽ thấy — \"người đó\", \"vì lý do đó\", \"nỗ lực như vậy\". Dừng lại. \"Đó\" là nói tới cái nào? Tác giả cố ý không viết lại toàn bộ câu chuyện; họ đang giơ ngón tay chỉ về phía sau. Việc của bạn giống như một thám tử — ngón tay chỉ về hướng nào, hãy lần theo đó và quay lại câu trước. Trong kỳ thi, câu hỏi thường ra đúng ở chỗ này, vì đáp án không nằm trong câu đó, mà nằm ở câu trước nó. Mỗi khi thấy その, hãy tự nhủ trong đầu: \"Điều này đã được nói ở đâu trước đó?\""
+    },
+    {
+      "source": "সেই মানুষটি (আগের বাক্যে যার পরিচয় দেওয়া হয়েছে)।",
+      "target": "Người đó (người đã được giới thiệu ở câu trước)."
+    },
+    {
+      "source": "সেই কারণটি (আগে বলা কারণের দিকে ইশারা)।",
+      "target": "Lý do đó (chỉ về lý do đã nói trước đó)."
+    },
+    {
+      "source": "এই ধরনের প্রচেষ্টা (আগের কয়েকটা কাজকে একসাথে গুছিয়ে বলা)।",
+      "target": "Nỗ lực kiểu này (gộp vài việc trước đó lại để nói chung)."
+    },
+    {
+      "source": "\" বলতে কোন প্রচেষ্টা?",
+      "target": "\" nói tới nỗ lực nào?"
+    },
+    {
+      "source": "গবেষণা চালিয়ে যাওয়ার প্রচেষ্টা — আগের বাক্যের \"",
+      "target": "Nỗ lực tiếp tục nghiên cứu — \" của câu trước"
+    },
+    {
+      "source": "けた\"-ই এর উৎস।",
+      "target": "けた\" chính là nguồn gốc của nó."
+    },
+    {
+      "source": "সবচেয়ে কাছের শব্দটাকেই উত্তর ধরে নেওয়া। কিন্তু এই ইশারা অনেক সময় একটা শব্দের দিকে নয় — পুরো একটা ঘটনা বা কারণের দিকে হয়।",
+      "target": "Cứ lấy từ gần nhất làm đáp án. Nhưng cái chỉ định này nhiều khi không hướng về một từ — mà hướng về cả một sự việc hoặc một lý do."
+    },
+    {
+      "source": "পাঠ ২ · চিঠি",
+      "target": "Bài 2 · Thư"
+    },
+    {
+      "source": "গ্রামার · ৯টি",
+      "target": "Ngữ pháp · 9 mục"
+    },
+    {
+      "source": "কথোপকথন ২",
+      "target": "Hội thoại 2"
+    },
+    {
+      "source": "প্রিয় শিক্ষক সম্বোধন। জাপানি ইমেইলে নামের পর শুধু 「",
+      "target": "Lời chào mở đầu gửi thầy/cô kính mến. Trong email tiếng Nhật, sau tên chỉ cần viết 「"
+    },
+    {
+      "source": "」 লিখলেই সম্বোধন হয়ে যায়, আলাদা \"প্রিয়\" লাগে না।",
+      "target": "」 là đã thành lời chào, không cần thêm \"kính mến\" riêng."
+    },
+    {
+      "source": "জাপানে ঠান্ডা বাতাস বইছে, প্রতিদিনই শীত। চিঠির শুরুটা আবহাওয়া দিয়ে — এটাই জাপানি চিঠির রীতি, strategy ③-তে শিখেছ।",
+      "target": "Ở Nhật Bản gió lạnh đang thổi, ngày nào cũng rét. Bức thư bắt đầu bằng thời tiết — đó chính là phong tục của thư tiếng Nhật, bạn đã học ở strategy ③."
+    },
+    {
+      "source": "ওদিকে নিশ্চয়ই টানা তুষার পড়ছে; আপনি ভালো আছেন তো? নিজের কথা বলার আগে",
+      "target": "Ở bên đó chắc tuyết đang rơi liên tục; thầy/cô có khỏe không? Trước khi nói chuyện của mình,"
+    },
+    {
+      "source": "ের খোঁজ — এই ক্রমটাই ভদ্রতা।",
+      "target": "hỏi thăm sức khỏe của thầy/cô — chính thứ tự này mới là phép lịch sự."
+    },
+    {
+      "source": "আমি অবশেষে জাপানের জীবনে অভ্যস্ত হয়ে এসেছি, প্রতিদিন উপভোগ করছি। 「",
+      "target": "Em cuối cùng cũng đã quen với cuộc sống ở Nhật Bản, mỗi ngày đều tận hưởng. 「"
+    },
+    {
+      "source": "れてきて」 — ধীরে ধীরে বদলটা এগিয়ে আসছে, এই অনুভূতিটা",
+      "target": "れてきて」 — cảm giác rằng sự thay đổi đang dần tiến triển, cảm giác này"
+    },
+    {
+      "source": "2-এ আসবে।",
+      "target": "sẽ xuất hiện ở mục 2."
+    },
+    {
+      "source": "নববর্ষে প্রথমবার ওসেচি খাবার খেলাম।",
+      "target": "Vào dịp năm mới, lần đầu tiên em được ăn món osechi."
+    },
+    {
+      "source": "হোস্ট ফ্যামিলি প্রতিটা খাবারের অর্থ আর বানানোর পদ্ধতি শিখিয়ে দিল; তাতে জাপানি খাবার নিয়ে আরও জানতে ইচ্ছে হলো। 「",
+      "target": "Gia đình chủ nhà đã dạy em ý nghĩa và cách làm của từng món ăn; nhờ đó em càng muốn tìm hiểu thêm về ẩm thực Nhật Bản. 「"
+    },
+    {
+      "source": "えてもらい」 — কেউ শিখিয়ে দেওয়ার সৌজন্য পাওয়া; 「",
+      "target": "えてもらい」 — nhận được sự tử tế khi có người dạy cho mình; 「"
+    },
+    {
+      "source": "りたくなりました」 — ইচ্ছেটা নিজে থেকে জেগে ওঠা।",
+      "target": "りたくなりました」 — mong muốn tự nó nảy sinh."
+    },
+    {
+      "source": "এবার আসল কথায় আসি — আজ একটা অনুরোধ আছে বলেই মেইল করলাম। 「さて」 দেখলেই বুঝবে ভূমিকা শেষ,",
+      "target": "Giờ em xin vào chuyện chính — hôm nay em viết email này vì có một việc muốn nhờ. Chỉ cần thấy 「さて」 là bạn hiểu phần mở đầu đã kết thúc,"
+    },
+    {
+      "source": "শুরু (strategy ③)।",
+      "target": "phần chính bắt đầu (strategy ③)."
+    },
+    {
+      "source": "বিশ্ববিদ্যালয় যে নানজান শহরে, সেখানে প্রতি বসন্তে বিদেশি শিক্ষার্থীদের জন্য ইন্টার্নশিপ প্রোগ্রাম হয়।",
+      "target": "Tại thành phố Nanzan, nơi có trường đại học, mỗi mùa xuân đều có chương trình thực tập dành cho du học sinh nước ngoài."
+    },
+    {
+      "source": "এতে শহরের আন্তর্জাতিক বিনিময় বিভাগের কাজে সাহায্য করে, প্রাথমিক-মাধ্যমিক স্কুল আর কমিউনিটি সেন্টারে প্রতি সপ্তাহে আন্তঃসংস্কৃতি অনুষ্ঠান করা হয়।",
+      "target": "Trong chương trình này, sinh viên hỗ trợ công việc của Ban giao lưu quốc tế của thành phố, và mỗi tuần tổ chức các sự kiện giao lưu văn hóa tại các trường tiểu học, trung học cơ sở và trung tâm cộng đồng."
+    },
+    {
+      "source": "অনুষ্ঠানে নিজের দেশের খাবার, ভাষা ইত্যাদি শহরের মানুষকে শেখানো হয় বলে শুনেছি। 「そうです」 — নিজে দেখিনি, শোনা কথা।",
+      "target": "Em nghe nói trong sự kiện, sinh viên sẽ dạy cho người dân thành phố về món ăn, ngôn ngữ, v.v. của đất nước mình. 「そうです」 — không phải tự mắt mình thấy, mà là nghe nói lại."
+    },
+    {
+      "source": "এমন প্রোগ্রাম জাপানে থাকাকালীনই শুধু করা যায়, আর ভবিষ্যতে চাকরির সময়ও নিশ্চয়ই কাজে লাগবে ভেবে আবেদন করার সিদ্ধান্ত নিলাম। 「〜しかできない」 = শুধুমাত্র তখনই সম্ভব (",
+      "target": "Em nghĩ rằng chương trình như thế này chỉ có thể tham gia khi đang ở Nhật Bản, và chắc chắn cũng sẽ có ích cho công việc trong tương lai, nên em đã quyết định nộp đơn. 「〜しかできない」 = chỉ khi đó mới có thể ("
+    },
+    {
+      "source": "むことにしました」 = নিজের সিদ্ধান্ত (",
+      "target": "むことにしました」 = quyết định của chính mình ("
+    },
+    {
+      "source": "তাই, আপনি ব্যস্ত থাকা সত্ত্বেও হঠাৎ অনুরোধটা করছি — একটা সুপারিশপত্র দরকার, লিখে দিলে কৃতজ্ঞ হব। এই এক বাক্যে পুরো strategy ④: ব্যস্ততার কথা স্বীকার → পরোক্ষ প্রশ্ন → সবচেয়ে ভদ্র রূপ।",
+      "target": "Vì vậy, dù biết thầy/cô đang bận, em vẫn mạo muội đưa ra lời nhờ này — em cần một lá thư giới thiệu, nếu thầy/cô viết cho em thì em vô cùng biết ơn. Trong một câu này có trọn vẹn strategy ④: thừa nhận sự bận rộn → câu hỏi gián tiếp → hình thức lịch sự nhất."
+    },
+    {
+      "source": "আবেদনের শেষ তারিখ এক মাস পর, তাই ফেব্রুয়ারির শুরুতে পাঠালেই চলবে।",
+      "target": "Hạn chót nộp đơn là một tháng nữa, nên chỉ cần gửi vào đầu tháng Hai là kịp."
+    },
+    {
+      "source": "হঠাৎ মেইলের জন্য দুঃখিত; উত্তর পেলে খুশি হব।",
+      "target": "Em xin lỗi vì email đột ngột; nếu nhận được hồi âm em sẽ rất vui."
+    },
+    {
+      "source": "অনুগ্রহ করে বিবেচনা করবেন। অনুরোধের চিঠির নির্দিষ্ট সমাপনী।",
+      "target": "Mong thầy/cô vui lòng xem xét. Lời kết cố định của thư nhờ vả."
+    },
+    {
+      "source": "সর্দি-কাশি লাগার মৌসুম, শরীরের যত্ন নেবেন। শেষ লাইনেও",
+      "target": "Đang là mùa dễ bị cảm cúm, thầy/cô hãy giữ gìn sức khỏe. Ở dòng cuối cùng cũng vậy,"
+    },
+    {
+      "source": "ের শরীরের খোঁজ — জাপানি চিঠি এভাবেই শেষ হয়।",
+      "target": "hỏi thăm sức khỏe của thầy/cô — thư tiếng Nhật kết thúc như vậy đó."
+    },
+    {
+      "source": "きます。 Note: নিজের জীবনের সঙ্গে মেলানোই এই প্রশ্নের কাজ।",
+      "target": "きます。 Note: Việc của câu hỏi này là liên hệ với chính cuộc sống của bạn."
+    },
+    {
+      "source": "きます。 Note: বন্ধুর মেইলে ভাষা হালকা; শিক্ষকের মেইলে সম্মানসূচক ভাষা আর মৌসুমি শুভেচ্ছা লাগে।",
+      "target": "きます。 Note: Trong email cho bạn bè, ngôn ngữ nhẹ nhàng; trong email cho thầy/cô cần dùng kính ngữ và lời chào theo mùa."
+    },
+    {
+      "source": "いていました。 Note: শুরুতে ছিল আবহাওয়ার কথা আর শিক্ষকের সুস্থতার খোঁজ; অনেক ভাষায় সরাসরি আসল কথায় যাওয়া হয়, জাপানিতে এই ভূমিকাটাই নিয়ম।",
+      "target": "いていました。 Note: Ở phần đầu có chuyện thời tiết và lời hỏi thăm sức khỏe của thầy/cô; trong nhiều ngôn ngữ người ta đi thẳng vào chuyện chính, nhưng trong tiếng Nhật phần mở đầu này chính là quy tắc."
+    },
+    {
+      "source": "নিজের আগ্রহের ইন্টার্নশিপ আর তার কারণ বলো।",
+      "target": "Hãy nói về chương trình thực tập mà bạn quan tâm và lý do của nó."
+    },
+    {
+      "source": "নিজের দেশের মৌসুমি খাবারের কথা।",
+      "target": "Về món ăn theo mùa của đất nước bạn."
+    },
+    {
+      "source": "ぶ」-এর সঙ্গে শব্দ মিলিয়ে সুখ কামনা।",
+      "target": "ぶ」 — ghép vần với từ này để chúc hạnh phúc."
+    },
+    {
+      "source": "ちになれる。 — সোনালি রং = সম্পদের কামনা।",
+      "target": "ちになれる。 — màu vàng = lời chúc giàu sang."
+    },
+    {
+      "source": "ける。 — রোদে পুড়ে কালো হওয়া পর্যন্ত পরিশ্রমী থাকা।",
+      "target": "ける。 — chăm chỉ làm việc cho đến khi cháy nắng đen sạm."
+    },
+    {
+      "source": "きできる。 — চিংড়ির মতো কোমর বেঁকে যাওয়া পর্যন্ত দীর্ঘজীবী হওয়া।",
+      "target": "きできる。 — sống thọ cho đến khi lưng cong như lưng tôm."
+    },
+    {
+      "source": "Closing line: প্রতিটা খাবারই একেকটা শুভকামনা — খাবার এখানে শুধু খাবার নয়, নতুন বছরের প্রার্থনা।",
+      "target": "Closing line: Mỗi món ăn là một lời chúc — ở đây thức ăn không chỉ là thức ăn, mà là lời cầu nguyện cho năm mới."
+    },
+    {
+      "source": "আনুষ্ঠানিক চিঠির নির্দিষ্ট শুরু। শেষে",
+      "target": "Câu mở đầu cố định của một bức thư trang trọng. Ở cuối,"
+    },
+    {
+      "source": "দিয়ে জোড়া মেলে।",
+      "target": "sẽ ghép thành một cặp với nó."
+    },
+    {
+      "source": "জাপানে সাকুরা শেষ হয়ে সবুজ সুন্দর হওয়ার মৌসুম এসেছে।",
+      "target": "Ở Nhật Bản, mùa hoa anh đào đã kết thúc và mùa sắc xanh trở nên tươi đẹp đã đến."
+    },
+    {
+      "source": "ওদিকে বোধহয় গরম পড়তে শুরু করেছে; কেমন আছেন?",
+      "target": "Ở bên đó có lẽ trời đã bắt đầu nóng; thầy/cô có khỏe không?"
+    },
+    {
+      "source": "শীঘ্রই গ্রীষ্মের ছুটি।",
+      "target": "Sắp đến kỳ nghỉ hè rồi."
+    },
+    {
+      "source": "এ বছর গ্রীষ্মেও কি সামার কোর্স পড়াবেন? 「",
+      "target": "Mùa hè năm nay thầy/cô có dạy khóa học hè không ạ? 「"
+    },
+    {
+      "source": "えられる」 — শিক্ষকের কাজে সম্মানসূচক রূপ।",
+      "target": "えられる」 — hình thức tôn kính dùng cho việc làm của thầy/cô."
+    },
+    {
+      "source": "এবার আসল কথা: সম্প্রতি দুই মাসের ইন্টার্নশিপ নির্বিঘ্নে শেষ হয়েছে।",
+      "target": "Giờ vào chuyện chính: gần đây kỳ thực tập hai tháng đã kết thúc suôn sẻ."
+    },
+    {
+      "source": "সেদিন ব্যস্ততার মধ্যেও সুপারিশপত্র লিখে দিয়েছিলেন, ধন্যবাদ। 「その",
+      "target": "Hôm đó, dù đang bận rộn thầy/cô vẫn viết thư giới thiệu cho em, em cảm ơn thầy/cô. 「その"
+    },
+    {
+      "source": "は」 = সেই সময়ের প্রসঙ্গে — কৃতজ্ঞতা জানানোর নির্দিষ্ট ভঙ্গি।",
+      "target": "は」 = trong ngữ cảnh của thời điểm đó — cách nói cố định để bày tỏ lòng biết ơn."
+    },
+    {
+      "source": "সময়টা ছোট ছিল, কিন্তু আপনার কল্যাণে পাঠ্যবইয়ে শেখা যায় না এমন অসাধারণ অভিজ্ঞতা হয়েছে। 「おかげさまで」 —",
+      "target": "Thời gian tuy ngắn, nhưng nhờ thầy/cô mà em đã có được những trải nghiệm tuyệt vời mà không thể học được trong sách giáo khoa. 「おかげさまで」 —"
+    },
+    {
+      "source": "ইংরেজি শেখানো কঠিন ছিল, প্রস্তুতিও কষ্টের; কিন্তু যত করেছি তত উপভোগ করতে পেরেছি। 「やればやるほど」 —",
+      "target": "Dạy tiếng Anh rất khó, việc chuẩn bị cũng vất vả; nhưng càng làm em càng thấy thú vị. 「やればやるほど」 —"
+    },
+    {
+      "source": "আবার নানা বয়সের মানুষের সঙ্গে পরিচিত হতে পেরে জাপান সম্পর্কে ধারণা গভীর হয়েছে।",
+      "target": "Hơn nữa, được làm quen với nhiều người ở nhiều độ tuổi khác nhau nên hiểu biết của em về Nhật Bản đã sâu sắc hơn."
+    },
+    {
+      "source": "তাছাড়া জাপানি সংস্কৃতি নিয়েও নতুন আবিষ্কার হয়েছে।",
+      "target": "Ngoài ra, em cũng có những khám phá mới về văn hóa Nhật Bản."
+    },
+    {
+      "source": "যেমন, আন্তর্জাতিক বিনিময় বিভাগের অনুষ্ঠানে পার্কে হানামি দেখতে যাওয়ার ঘটনা।",
+      "target": "Chẳng hạn, sự kiện đi ngắm hoa hanami ở công viên trong chương trình của Ban giao lưu quốc tế."
+    },
+    {
+      "source": "হানামি মানে শুধু সাকুরা দেখা ভেবেছিলাম, কিন্তু তা নয় — খেয়াল করলাম। 「",
+      "target": "Em từng nghĩ hanami chỉ là ngắm hoa anh đào, nhưng không phải vậy — em đã nhận ra. 「"
+    },
+    {
+      "source": "সাকুরা গাছের নিচে অনেক মানুষ জড়ো হয়ে বেনতো খাচ্ছে, সাকে পান করছে — জায়গাটা যেন একটা ইজাকায়ার মতো। 「まるで〜ようでした」 —",
+      "target": "Dưới gốc cây anh đào, rất nhiều người tụ tập ăn bento, uống sake — nơi đó trông cứ như một quán izakaya vậy. 「まるで〜ようでした」 —"
+    },
+    {
+      "source": "আমেরিকায় কখনোই দেখা যায় না বলে খুব মজা লেগেছে।",
+      "target": "Em thấy rất thú vị vì ở Mỹ không bao giờ thấy cảnh như vậy."
+    },
+    {
+      "source": "ইন্টার্নশিপ শেষ হয়ে গেছে, তবে আগামী মাস থেকে স্বেচ্ছাসেবী হিসেবে আরেকটা আন্তর্জাতিক বিনিময় কার্যক্রম শুরু করা ঠিক হয়েছে। 「ことになりました」 —",
+      "target": "Kỳ thực tập đã kết thúc, nhưng từ tháng sau em đã được quyết định sẽ bắt đầu một hoạt động giao lưu quốc tế khác với tư cách tình nguyện viên. 「ことになりました」 —"
+    },
+    {
+      "source": "9, সিদ্ধান্তটা বাইরের ব্যবস্থায়।",
+      "target": "9, quyết định do sự sắp xếp từ bên ngoài."
+    },
+    {
+      "source": "এই প্রোগ্রামে বন্ধু হওয়া একজনের আমন্ত্রণে, সপ্তাহে একবার প্রাথমিকের বাচ্চাদের আমেরিকান সংস্কৃতি ও রীতি শেখাব।",
+      "target": "Theo lời mời của một người bạn quen trong chương trình này, mỗi tuần một lần em sẽ dạy cho các em học sinh tiểu học về văn hóa và phong tục Mỹ."
+    },
+    {
+      "source": "এমন সুযোগ পাওয়াটাও আপনারই কল্যাণে।",
+      "target": "Việc có được cơ hội như thế này cũng là nhờ thầy/cô."
+    },
+    {
+      "source": "সত্যিই অনেক ধন্যবাদ।",
+      "target": "Em thật sự cảm ơn thầy/cô rất nhiều."
+    },
+    {
+      "source": "সামান্য একটা জিনিস, এখানকার বিশ্ববিদ্যালয়ের একটা কলম সঙ্গে পাঠালাম। উপহার দেওয়ার সময় নিজের জিনিসকে ছোট করে বলা — জাপানি বিনয়ের নিয়ম।",
+      "target": "Đây là một món quà nhỏ, em gửi kèm một cây bút của trường đại học ở đây. Khi tặng quà, nói nhỏ đi món đồ của mình — đó là quy tắc khiêm nhường của người Nhật."
+    },
+    {
+      "source": "পছন্দ হলে খুশি হব। 「",
+      "target": "Nếu thầy/cô thích thì em sẽ rất vui. 「"
+    },
+    {
+      "source": "গ্রীষ্মের ছুটিতে ওদিকে ফিরলে আবার দেখা করে নানা গল্প করার অপেক্ষায় রইলাম।",
+      "target": "Em mong chờ đến kỳ nghỉ hè, khi trở về bên đó sẽ được gặp lại thầy/cô và trò chuyện thật nhiều."
+    },
+    {
+      "source": "বাক্য 23",
+      "target": "Câu 23"
+    },
+    {
+      "source": "ব্যস্ত থাকবেন জানি, তবু শরীরের যত্ন নেবেন।",
+      "target": "Em biết thầy/cô sẽ bận, nhưng xin hãy giữ gìn sức khỏe."
+    },
+    {
+      "source": "বাক্য 24",
+      "target": "Câu 24"
+    },
+    {
+      "source": "সাতো শিক্ষককেও আমার সালাম জানাবেন।",
+      "target": "Xin cho em gửi lời chào tới thầy Sato."
+    },
+    {
+      "source": "বাক্য 25",
+      "target": "Câu 25"
+    },
+    {
+      "source": "সমাপনী, তারিখ (25 মে), প্রেরক, প্রাপক — আনুষ্ঠানিক চিঠির পূর্ণ কাঠামো।",
+      "target": "Lời kết, ngày tháng (25 tháng 5), người gửi, người nhận — cấu trúc đầy đủ của một bức thư trang trọng."
+    },
+    {
+      "source": "নিজের অভিজ্ঞতা থেকে উত্তর দিন।",
+      "target": "Hãy trả lời từ kinh nghiệm của chính bạn."
+    },
+    {
+      "source": "のおかげです」 — চিঠিজুড়ে কৃতজ্ঞতা তিনবার, তিন ভঙ্গিতে ফিরে এসেছে; এছাড়া উপহার পাঠানো আর আবার দেখা করার ইচ্ছেতেও সেই মনোভাব।",
+      "target": "のおかげです」 — trong suốt bức thư, lòng biết ơn quay trở lại ba lần, theo ba cách khác nhau; ngoài ra thái độ đó còn thể hiện ở việc gửi quà và mong muốn được gặp lại."
+    },
+    {
+      "source": "অতিরিক্ত পড়ার অনুশীলন",
+      "target": "Luyện đọc thêm"
+    },
+    {
+      "source": "· চিঠি/ইমেইলের মূল বিষয়",
+      "target": "· Chủ đề chính của thư/email"
+    },
+    {
+      "source": "শুভেচ্ছা আর পটভূমির ভিড়ে চিঠির আসল উদ্দেশ্যটা (",
+      "target": "Tách riêng mục đích thật sự của bức thư ("
+    },
+    {
+      "source": ") আলাদা করা।",
+      "target": ") ra khỏi đám lời chào hỏi và bối cảnh."
+    },
+    {
+      "source": "মনে করো তুমি স্কুলের শিক্ষককে একটা ইমেইল লিখছ — ছুটির আবেদন নিয়ে। প্রথমে সম্বোধন, তারপর \"সেদিন সাহায্যের জন্য ধন্যবাদ\" জাতীয় ভদ্রতা, তারপর আসল কথা। জাপানি চিঠি সবসময় এই একই ছকে চলে: শুভেচ্ছা → পটভূমি → আসল কথা （",
+      "target": "Hãy tưởng tượng bạn đang viết một email cho giáo viên của trường — về việc xin nghỉ học. Đầu tiên là lời chào, sau đó là những phép lịch sự kiểu \"cảm ơn thầy/cô vì đã giúp đỡ hôm đó\", rồi mới đến chuyện chính. Thư tiếng Nhật luôn đi theo cùng một khuôn này: lời chào → bối cảnh → chuyện chính （"
+    },
+    {
+      "source": ") → বিদায়। পড়ার সময়ও এই ছকটাই তোমার মানচিত্র। লেখক আসলে কী চাইছেন — অনুরোধ? আমন্ত্রণ? ধন্যবাদ? — যেই বাক্যে সেটা পরিষ্কার হয়, ওটাই চিঠির প্রাণ। আগের ভদ্রতাগুলো শুধু দরজা পর্যন্ত পথ, ঘরটা নয়।",
+      "target": ") → lời tạm biệt. Khi đọc cũng vậy, khuôn này chính là bản đồ của bạn. Người viết thật sự muốn gì — một lời nhờ vả? một lời mời? một lời cảm ơn? — câu nào làm rõ điều đó, câu đó là linh hồn của bức thư. Những phép lịch sự trước đó chỉ là con đường dẫn tới cửa, không phải căn phòng."
+    },
+    {
+      "source": "উদাহরণ (গঠন চেনার সংকেত):",
+      "target": "Ví dụ (dấu hiệu nhận biết cấu trúc):"
+    },
+    {
+      "source": "এই ধরনের ক্ষমা-চাওয়া বাক্যের ঠিক পরেই সাধারণত আসল অনুরোধটা আসে।",
+      "target": "Ngay sau một câu xin lỗi kiểu này, thường sẽ đến lời nhờ vả thật sự."
+    },
+    {
+      "source": "\"আসলে একটা অনুরোধ আছে\" — এর পরের অংশটাই",
+      "target": "\"Thật ra em có một việc muốn nhờ\" — phần ngay sau đó chính là"
+    },
+    {
+      "source": "ছোট্ট একটি ইমেইল পড়ে মূল উদ্দেশ্যটা এক বাক্যে লেখো:",
+      "target": "Đọc một email ngắn và viết mục đích chính của nó trong một câu:"
+    },
+    {
+      "source": "মূল বিষয়: আগামী সপ্তাহের সাক্ষাতের সময়সূচি বদলানোর অনুরোধ। ধন্যবাদ-জানানোটা পটভূমি,",
+      "target": "Chủ đề chính: nhờ đổi lịch hẹn gặp mặt vào tuần tới. Phần cảm ơn chỉ là bối cảnh,"
+    },
+    {
+      "source": "নয়।",
+      "target": "không phải."
+    },
+    {
+      "source": "প্রথম লাইনের ধন্যবাদ বা শুভেচ্ছাকেই চিঠির মূল বিষয় ভেবে উত্তর দেওয়া। ওগুলো প্রায় কখনোই আসল কথা নয়।",
+      "target": "Trả lời bằng cách coi lời cảm ơn hay lời chào ở dòng đầu tiên là chủ đề chính của bức thư. Những điều đó hầu như không bao giờ là chuyện chính."
+    },
+    {
+      "source": "· অনুরোধ ও কৃতজ্ঞতার অভিব্যক্তি",
+      "target": "· Cách diễn đạt lời nhờ vả và lòng biết ơn"
+    },
+    {
+      "source": "একই অনুরোধ বন্ধুকে আর শিক্ষককে একভাবে করা যায় না — জাপানিতে এই ফারাকটা বাক্যের গায়েই লেখা থাকে। বন্ধুকে বলবে \"",
+      "target": "Không thể nhờ cùng một việc với bạn bè và với thầy/cô theo cùng một cách — trong tiếng Nhật, sự khác biệt này được viết ngay trên câu chữ. Với bạn, bạn sẽ nói \""
+    },
+    {
+      "source": "えてくれる？\" — হালকা, সরাসরি। শিক্ষককে বলতে গেলে বাক্য লম্বা হয়, ঘুরিয়ে বলা হয়, শেষে একটা নরম প্রশ্ন ঝুলে থাকে: \"",
+      "target": "えてくれる？\" — nhẹ nhàng, trực tiếp. Nhưng khi nói với thầy/cô, câu trở nên dài hơn, nói vòng vo hơn, và ở cuối câu treo một câu hỏi mềm mại: \""
+    },
+    {
+      "source": "えていただけないでしょうか\"। নিয়মটা সহজ — বাক্য যত লম্বা আর পরোক্ষ, ভদ্রতা তত বেশি। চিঠি পড়ার সময় এই সিঁড়িটা চিনতে পারলেই বুঝে যাবে লেখক কার কাছে, কতটা সম্মান রেখে, কী চাইছেন। আর ধন্যবাদেরও সিঁড়ি আছে — মুখের \"ありがとう\" থেকে চিঠির শেষ লাইনের গভীর কৃতজ্ঞতা পর্যন্ত।",
+      "target": "えていただけないでしょうか\"。 Quy tắc rất đơn giản — câu càng dài và càng gián tiếp, sự lịch sự càng cao. Khi đọc thư, chỉ cần nhận ra chiếc thang này là bạn sẽ hiểu người viết đang nhờ ai, với bao nhiêu sự tôn trọng, và nhờ điều gì. Lời cảm ơn cũng có thang bậc của nó — từ \"ありがとう\" nói miệng cho đến lòng biết ơn sâu sắc ở dòng cuối của bức thư."
+    },
+    {
+      "source": "আপনার সুবিধাজনক সময়টি কি জানাতে পারবেন? — সবচেয়ে ভদ্র, পরোক্ষ অনুরোধ (এই তিনটি উদাহরণের মধ্যে)।",
+      "target": "Bạn có thể cho em biết thời gian thuận tiện của thầy/cô không ạ? — lời nhờ vả lịch sự nhất, gián tiếp nhất (trong ba ví dụ này)."
+    },
+    {
+      "source": "আপনার সুবিধাজনক সময়টি জানালে খুশি হব। — নরম, কৃতজ্ঞতা-মেশানো অনুরোধ।",
+      "target": "Em sẽ rất vui nếu thầy/cô cho em biết thời gian thuận tiện. — lời nhờ vả mềm mại, pha lẫn lòng biết ơn."
+    },
+    {
+      "source": "আগামী সপ্তাহের মধ্যে আপনার সুবিধাজনক সময় জানালেই চলবে। — লেখকের ন্যূনতম প্রয়োজনটুকু জানানো।",
+      "target": "Chỉ cần cho em biết thời gian thuận tiện của thầy/cô trong tuần tới là được. — cho biết nhu cầu tối thiểu của người viết."
+    },
+    {
+      "source": "অনুশীলন",
+      "target": "Luyện tập"
+    },
+    {
+      "source": "নিচের ছোট চিঠিতে অনুরোধ ও ধন্যবাদ প্রকাশকারী অভিব্যক্তিগুলোতে দাগ টানুন।",
+      "target": "Hãy gạch chân những cách diễn đạt lời nhờ vả và lòng biết ơn trong bức thư ngắn dưới đây."
+    },
+    {
+      "source": "ধন্যবাদ:",
+      "target": "Lòng biết ơn:"
+    },
+    {
+      "source": "অনুরোধ:",
+      "target": "Lời nhờ vả:"
+    },
+    {
+      "source": "「うれしいです」 দেখলেই ধন্যবাদ ভেবে বসা। প্রসঙ্গ বুঝে দেখো — অনেক সময় এটা ধন্যবাদ নয়, নরম করে বলা একটা অনুরোধ।",
+      "target": "Cứ thấy 「うれしいです」 là nghĩ ngay đó là lời cảm ơn. Hãy nhìn vào ngữ cảnh — nhiều khi đó không phải là cảm ơn, mà là một lời nhờ vả được nói một cách mềm mại."
+    },
+    {
+      "source": "ノート · গ্রামার (pp.040–049)",
+      "target": "ノート · Ngữ pháp (pp.040–049)"
+    },
+    {
+      "source": "চিঠি আর আনুষ্ঠানিক লেখায় て-form-এর বদলে ます-form-এর গোড়াটা বসে — এটাই লিখিত ভাষার মার্জিত রূপ। এই lesson-এর দুটো পাঠ্যেই বারবার এসেছে （",
+      "target": "Trong thư và văn viết trang trọng, thay cho て-form, người ta đặt gốc của ます-form — đó là hình thức trang nhã của văn viết. Trong cả hai bài đọc của lesson này, nó xuất hiện nhiều lần （"
+    },
+    {
+      "source": "Conversion: Vて → Vます-গোড়া / Vていて → Vており / Vないで → Vず（に) / しないで → せず（に)。",
+      "target": "Conversion: Vて → gốc Vます / Vていて → Vており / Vないで → Vず（に) / しないで → せず（に)。"
+    },
+    {
+      "source": ": 〜くて → 〜く (আরও formal): この",
+      "target": ": 〜くて → 〜く (trang trọng hơn): この"
+    },
+    {
+      "source": "বদলটা তোমার দিকে এগিয়ে এলে てくる, তোমার থেকে ভবিষ্যতের দিকে গেলে ていく। সময়ের স্রোতের ওপর দাঁড়িয়ে ভাবলেই সহজ: অতীত → এখন （てきた) / এখন → ভবিষ্যৎ （ていく)।",
+      "target": "Nếu sự thay đổi tiến về phía bạn thì dùng てくる, nếu đi từ bạn về phía tương lai thì dùng ていく. Chỉ cần đứng trên dòng chảy của thời gian mà nghĩ là sẽ dễ: quá khứ → hiện tại （てきた) / hiện tại → tương lai （ていく)."
+    },
+    {
+      "source": "れる — নিজে থেকেই বদল বোঝায় এমন verb-এর সঙ্গেই সরাসরি বসে; অন্য verb হলে 〜ようになってきた/いく আকার নেয়।",
+      "target": "れる — chỉ gắn trực tiếp với những động từ vốn đã mang nghĩa tự thay đổi; với động từ khác, nó sẽ mang dạng 〜ようになってきた/いく."
+    },
+    {
+      "source": "「だけ」 দিয়েও একই তথ্য বলা যায়, কিন্তু しか〜ない বললে \"এত কম!\" — সেই আফসোস/জোরটা আসে। শেষে অবশ্যই negative।",
+      "target": "Dùng 「だけ」 cũng có thể nói cùng một thông tin, nhưng nếu nói しか〜ない thì sẽ có thêm sắc thái tiếc nuối/nhấn mạnh \"ít đến thế!\". Ở cuối câu nhất định phải là negative."
+    },
+    {
+      "source": "Rule note: N-এর পর が/を থাকলে ঝরে যায় （",
+      "target": "Rule note: nếu sau N có が/を thì chúng sẽ bị lược bỏ （"
+    },
+    {
+      "source": "しか); অন্য particle থাকলে পাশাপাশি বসে （",
+      "target": "しか); nếu là particle khác thì đặt cạnh bên （"
+    },
+    {
+      "source": "সিদ্ধান্তটা নিজের — নিজে ঠিক করে নিজে ঘোষণা। আর অভ্যাস হলে ことにしている: \"নিয়ম করে রেখেছি\"।",
+      "target": "Quyết định là của chính mình — tự mình quyết định rồi tự mình tuyên bố. Còn nếu là thói quen thì dùng ことにしている: \"đã đặt thành quy tắc cho bản thân\"."
+    },
+    {
+      "source": "Warning: potential form （〜できる) বসে না — Vる/Vない-ই লাগবে।",
+      "target": "Warning: không dùng potential form （〜できる) — bắt buộc phải dùng Vる/Vない."
+    },
+    {
+      "source": "〜ようにしている contrast: ようにしている = যতটা পারি চেষ্টা করছি （",
+      "target": "〜ようにしている contrast: ようにしている = cố gắng hết sức mình （"
+    },
+    {
+      "source": "べるようにしている); ことにしている = দৃঢ় নিয়ম （",
+      "target": "べるようにしている); ことにしている = quy tắc vững chắc （"
+    },
+    {
+      "source": "তিন ভাইবোনকে একসঙ্গে চেনো — অর্থ আলাদা, গুলিয়ে ফেললেই বিপদ।",
+      "target": "Hãy nhận biết ba anh em này cùng nhau — nghĩa khác nhau, nhầm lẫn là rắc rối ngay."
+    },
+    {
+      "source": "がつく (খেয়াল করা / টের পাওয়া):",
+      "target": "がつく (để ý / nhận ra):"
+    },
+    {
+      "source": "をつける (সতর্ক থাকা;",
+      "target": "をつける (cẩn thận, chú ý;"
+    },
+    {
+      "source": "する-এর কথ্য রূপ):",
+      "target": "hình thức nói thông thường của する):"
+    },
+    {
+      "source": "る (পছন্দ হওয়া — নির্দিষ্ট একটা জিনিসের জন্য;",
+      "target": "る (trở nên thích — dành cho một thứ cụ thể;"
+    },
+    {
+      "source": "き-এর চেয়ে নরম):",
+      "target": "mềm hơn き):"
+    },
+    {
+      "source": "きだ。 — সাধারণ category-তে",
+      "target": "きだ。 — đối với category thông thường"
+    },
+    {
+      "source": "る বসে না, নির্দিষ্ট জিনিসে বসে: ○ このカフェのケーキが",
+      "target": "る không gắn được, chỉ gắn với thứ cụ thể: ○ このカフェのケーキが"
+    },
+    {
+      "source": "ভালো ফলটা কার/কিসের কল্যাণে — কৃতজ্ঞতার grammar। ফলটা ভালো হতে হয়, এটাই শর্ত।",
+      "target": "Kết quả tốt là nhờ ai/cái gì — ngữ pháp của lòng biết ơn. Kết quả phải là kết quả tốt, đó là điều kiện."
+    },
+    {
+      "source": "Note: এটা নির্দিষ্ট কারো উপকারের জবাব নয় — নিজের ভালো থাকার কৃতজ্ঞতা জানানোর নির্দিষ্ট বাক্য।",
+      "target": "Note: Đây không phải là lời đáp lại sự giúp đỡ cụ thể của ai đó — mà là câu nói cố định để bày tỏ lòng biết ơn vì bản thân đang tốt đẹp."
+    },
+    {
+      "source": "দুটো জিনিস একই অনুপাতে বাড়ে-কমে — X বাড়লে Y-ও সেই হারে।",
+      "target": "Hai thứ tăng giảm theo cùng một tỉ lệ — X tăng thì Y cũng tăng theo tỉ lệ đó."
+    },
+    {
+      "source": "Notes: দ্বিতীয় X-এর বেলায় verb হলে する/ある দিয়ে সংক্ষেপ হয়, পুরোটা আবার বলা হয় না। Y নেতিবাচকও হতে পারে （",
+      "target": "Notes: Với X thứ hai, nếu là verb thì rút gọn bằng する/ある, không lặp lại toàn bộ. Y cũng có thể là tiêu cực （"
+    },
+    {
+      "source": "উপমা — আসলে তা নয়, কিন্তু হুবহু সেরকম লাগছে। কথ্য রূপ Nみたいだ।",
+      "target": "Phép ví von — thật ra không phải vậy, nhưng trông y hệt như vậy. Dạng nói thông thường là Nみたいだ."
+    },
+    {
+      "source": "だ。 c) まるでモデルにきれいだ。(✗ — ように-এর পর সরাসরি adjective বসে না)",
+      "target": "だ。 c) まるでモデルにきれいだ。(✗ — sau ように không đặt adjective trực tiếp)"
+    },
+    {
+      "source": "た。(অভিব্যক্তি হিসেবে a-টাই প্রচলিত রূপ)",
+      "target": "た。(về mặt thành ngữ, dạng a là dạng phổ biến)"
+    },
+    {
+      "source": "Forms: Nのようだ (বাক্য শেষে) / Nのような+N (noun-এর আগে) / Nのように+V・A (verb/adjective-এর আগে)।",
+      "target": "Forms: Nのようだ (ở cuối câu) / Nのような+N (trước noun) / Nのように+V・A (trước verb/adjective)."
+    },
+    {
+      "source": "のようにある = পাহাড়সম (অনেক);",
+      "target": "のようにある = nhiều như núi (rất nhiều);"
+    },
+    {
+      "source": "সিদ্ধান্তটা নিজের নয় — বাইরে থেকে ঠিক হয়েছে, তুমি শুধু জানাচ্ছ। Note 4-এর সঙ্গে জুটি বেঁধে মনে রাখো: する = আমার সিদ্ধান্ত, なる = ব্যবস্থার সিদ্ধান্ত।",
+      "target": "Quyết định không phải của chính bạn — nó đã được quyết định từ bên ngoài, bạn chỉ thông báo lại. Hãy ghi nhớ thành cặp với Note 4: する = quyết định của tôi, なる = quyết định của sự sắp xếp."
+    },
+    {
+      "source": "Comparison table (book p.049): する = নিজের ইচ্ছা আছে → 〜ようにする (মনে করে করা), 〜ことにする (নিজে সিদ্ধান্ত); なる = নিজের ইচ্ছা নেই → 〜ようになる (অভ্যাস/ক্ষমতার বদল), 〜ことになる (অন্যে সিদ্ধান্ত), 〜ことになっている (নিয়ম/সূচি)।",
+      "target": "Comparison table (book p.049): する = có ý muốn của bản thân → 〜ようにする (làm một cách có ý thức), 〜ことにする (tự mình quyết định); なる = không có ý muốn của bản thân → 〜ようになる (thay đổi về thói quen/khả năng), 〜ことになる (người khác quyết định), 〜ことになっている (quy tắc/lịch trình)."
+    },
+    {
+      "source": "(বই pp.050–051)",
+      "target": "(sách, pp.050–051)"
+    },
+    {
+      "source": "পরিস্থিতি: お",
+      "target": "Tình huống: お"
+    },
+    {
+      "source": "কাঠামো: ①",
+      "target": "Cấu trúc: ①"
+    },
+    {
+      "source": "পাঠ্য (হুবহু):",
+      "target": "Văn bản (nguyên văn):"
+    },
+    {
+      "source": "বাংলা সার: দেশে ফিরে গিয়ে ধন্যবাদ-চিঠি — মৌসুমি শুভেচ্ছা, সবার কল্যাণে শেখার কথা, উপহার হিসেবে আমেরিকান চকলেট, শেষে শরীরের যত্ন আর আমেরিকায় এলে জানানোর অনুরোধ।",
+      "target": "Tóm tắt tiếng Việt: Lá thư cảm ơn viết sau khi về nước — lời chào theo mùa, chuyện học được nhờ mọi người, socola Mỹ làm quà, cuối thư là lời dặn giữ gìn sức khỏe và lời nhờ báo tin nếu đến Mỹ."
+    },
+    {
+      "source": "とのやりとり (বই pp.052–063)",
+      "target": "とのやりとり (sách, pp.052–063)"
+    },
+    {
+      "source": "いてみよう (p.053) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.053) — từ đoạn hội thoại mẫu của phần trả lời"
+    },
+    {
+      "source": "い」(p.054, হুবহু)",
+      "target": "い」(p.054, nguyên văn)"
+    },
+    {
+      "source": "いてみよう (p.059) — উত্তর মডেল সংলাপ থেকে",
+      "target": "いてみよう (p.059) — từ đoạn hội thoại mẫu của phần trả lời"
+    },
+    {
+      "source": "で」(p.060, হুবহু)",
+      "target": "で」(p.060, nguyên văn)"
+    },
+    {
+      "source": "(বই pp.064–065 + スクリプト pp.243–244)",
+      "target": "(sách, pp.064–065 + スクリプト pp.243–244)"
+    },
+    {
+      "source": "নোট: আসল audio বইয়ের সঙ্গে আলাদা download — guide-এ script পড়ে শেখার জন্য দেওয়া হলো, মূল recording নয়।",
+      "target": "Lưu ý: Audio gốc được tải xuống riêng cùng với sách — trong guide này chỉ đưa script để đọc và học, không phải bản recording gốc."
+    },
+    {
+      "source": "স্ক্রিপ্ট দেখুন",
+      "target": "Xem script"
+    },
+    {
+      "source": "শিক্ষা:",
+      "target": "Bài học:"
+    },
+    {
+      "source": "বলা মানে ওপর থেকে মূল্যায়ন করা — বড়দের ক্ষেত্রে ফলাফলের কৃতজ্ঞতা জানাও （おかげでよくわかりました), দক্ষতার প্রশংসা নয়।",
+      "target": "Nói như vậy nghĩa là đánh giá từ vị trí bề trên — đối với người lớn tuổi, hãy bày tỏ lòng biết ơn về kết quả （おかげでよくわかりました), chứ không phải khen ngợi kỹ năng."
+    },
+    {
+      "source": "অতিরিক্ত অনুশীলন · আগের গাইড",
+      "target": "Luyện tập thêm · Guide trước"
+    },
+    {
+      "source": "· অনুচ্ছেদের মূলভাবের বাক্য",
+      "target": "· Câu chủ đề của đoạn văn"
+    },
+    {
+      "source": "প্রতিটি অনুচ্ছেদে কোন বাক্যটা পুরো অনুচ্ছেদের সারকথা বলছে, সেটা চেনা।",
+      "target": "Nhận biết trong mỗi đoạn văn, câu nào nói lên ý chính của cả đoạn."
+    },
+    {
+      "source": "একটা অনুচ্ছেদ মানে একটা ছোট্ট বক্তৃতা — অনেক কথা, কিন্তু বলার বিষয় একটাই। লেখক সেই একটা কথা সাধারণত অনুচ্ছেদের একদম শুরুতে নয়তো একদম শেষে বসিয়ে দেন, আর মাঝখানের বাক্যগুলো দিয়ে সেটাকে প্রমাণ করেন — উদাহরণ দিয়ে, কারণ দেখিয়ে। তাই কৌশলটা হলো: প্রথমে অনুচ্ছেদের প্রথম আর শেষ বাক্য দুটো পড়ো। বেশির ভাগ সময় মূল কথাটা ওই দুটোর একটাতেই পেয়ে যাবে। তারপর মাঝখানটা পড়ো শুধু যাচাই করার জন্য। たとえば (উদাহরণস্বরূপ) শব্দটা দেখলেই নিশ্চিত হও — এর আগের বাক্যটাই মূল কথা, পরেরটা শুধু নমুনা।",
+      "target": "Một đoạn văn là một bài phát biểu nhỏ — nhiều lời, nhưng chỉ có một điều muốn nói. Tác giả thường đặt điều đó ở ngay đầu hoặc ngay cuối đoạn văn, và dùng các câu ở giữa để chứng minh nó — bằng ví dụ, bằng lý do. Vì vậy, kỹ thuật là: đầu tiên hãy đọc câu đầu tiên và câu cuối cùng của đoạn. Phần lớn thời gian, bạn sẽ tìm thấy ý chính ở một trong hai câu đó. Sau đó mới đọc phần giữa chỉ để kiểm chứng. Chỉ cần thấy từ たとえば (ví dụ) là chắc chắn — câu ngay trước nó là ý chính, câu sau nó chỉ là mẫu minh họa."
+    },
+    {
+      "source": "মূলভাব:",
+      "target": "Ý chính:"
+    },
+    {
+      "source": "→ এরপরের বাক্যগুলোতে জুতা, পানি, আবহাওয়া — সবই এই এক কথারই ব্যাখ্যা।",
+      "target": "→ Trong các câu tiếp theo, giày, nước, thời tiết — tất cả đều là lời giải thích cho một ý này."
+    },
+    {
+      "source": "উদাহরণের সংকেত:",
+      "target": "Dấu hiệu của ví dụ:"
+    },
+    {
+      "source": "এই শব্দের পরের অংশ কখনো মূলভাব হয় না।",
+      "target": "Phần sau từ này không bao giờ là ý chính."
+    },
+    {
+      "source": "নিচের অনুচ্ছেদটি পড়ো। মূলভাবের বাক্য কোনটি? তারপর পুরো অনুচ্ছেদের সারাংশ এক বাক্যে বলো।",
+      "target": "Đọc đoạn văn dưới đây. Câu nào là câu chủ đề? Sau đó tóm tắt toàn bộ đoạn văn trong một câu."
+    },
+    {
+      "source": "মূলভাবের বাক্য: তৃতীয় বাক্য — 「この",
+      "target": "Câu chủ đề: câu thứ ba — 「この"
+    },
+    {
+      "source": "なのです。」(এই পার্কটি শহরের মানুষের জীবনে অপরিহার্য জায়গা।) বাকি বাক্যগুলো এর উদাহরণ ও প্রমাণ। সারাংশ: এই পার্কটি শহরের সব বয়সী মানুষের দৈনন্দিন জীবনের কেন্দ্র। খেয়াল করো — মূলভাবের বাক্য এখানে মাঝখানে এসেছে, প্রথমে নয়।",
+      "target": "なのです。」(Công viên này là một nơi không thể thiếu trong cuộc sống của người dân thành phố.) Các câu còn lại là ví dụ và bằng chứng cho nó. Tóm tắt: Công viên này là trung tâm của đời sống hằng ngày của người dân thành phố thuộc mọi lứa tuổi. Hãy chú ý — câu chủ đề ở đây nằm ở giữa, không phải ở đầu."
+    },
+    {
+      "source": "সবচেয়ে চমকপ্রদ উদাহরণটাকেই মূলভাব ধরে নেওয়া। উদাহরণ যতই সুন্দর হোক, সে প্রমাণ মাত্র — মূল কথা সে নয়।",
+      "target": "Coi ví dụ ấn tượng nhất là ý chính. Dù ví dụ có hay đến đâu, nó cũng chỉ là bằng chứng — không phải ý chính."
+    },
+    {
+      "source": "· জোর দেওয়া তথ্য চেনা",
+      "target": "· Nhận biết thông tin được nhấn mạnh"
+    },
+    {
+      "source": "「〜のは〜だ」গঠনের বাক্যে কোন তথ্যটায় জোর পড়েছে, সেটা বোঝা।",
+      "target": "Hiểu trong câu có cấu trúc 「〜のは〜だ」, thông tin nào được nhấn mạnh."
+    },
+    {
+      "source": "মঞ্চে অনেক মানুষ দাঁড়িয়ে থাকলেও আলো পড়ে একজনের ওপর — এই গঠনটা ঠিক সেই আলো। 「〜のは〜だ」বাক্যে のは-এর আগের অংশটা হলো মঞ্চের বাকি সবাই: পাঠক আগে থেকেই জানে। আর だ-এর ঠিক আগের শব্দটার ওপরই আলো — ওটাই লেখক তোমাকে দেখাতে চান। তাই এমন বাক্য পেলেই নিজেকে বলো: \"আলো কোথায় পড়ল?\" উত্তরটাই বাক্যের আসল খবর। পরীক্ষার প্রশ্নও ঠিক এভাবেই আসে — কোন তথ্যে জোর দেওয়া হয়েছে?",
+      "target": "Dù nhiều người đứng trên sân khấu, ánh đèn chỉ chiếu vào một người — cấu trúc này chính là ánh đèn đó. Trong câu 「〜のは〜だ」, phần trước のは là tất cả những người còn lại trên sân khấu: người đọc đã biết từ trước. Còn ánh đèn chiếu vào từ ngay trước だ — đó là điều tác giả muốn cho bạn thấy. Vì vậy, mỗi khi gặp một câu như vậy, hãy tự hỏi: \"Ánh đèn chiếu vào đâu?\" Câu trả lời chính là tin tức thật sự của câu. Câu hỏi trong kỳ thi cũng ra đúng như vậy — thông tin nào được nhấn mạnh?"
+    },
+    {
+      "source": "পটভূমি: জাপানে এসেছেন। জোর: কবে এসেছেন — গত বছর।",
+      "target": "Bối cảnh: đã đến Nhật Bản. Điểm nhấn: đến khi nào — năm ngoái."
+    },
+    {
+      "source": "জোর: পরীক্ষার ফলাফল নিয়ে চিন্তা।",
+      "target": "Điểm nhấn: lo lắng về kết quả kỳ thi."
+    },
+    {
+      "source": "— কোন তথ্যে জোর দেওয়া হয়েছে?",
+      "target": "— Thông tin nào được nhấn mạnh?"
+    },
+    {
+      "source": "তাঁর প্রচেষ্টার ওপর — মানুষটি পরিচিত, জোরটা কারণের দিকে।",
+      "target": "Vào nỗ lực của ông ấy — con người đã quen thuộc, điểm nhấn hướng về lý do."
+    },
+    {
+      "source": "বাক্যের শুরুর অংশে জোর খোঁজা। এই গঠনে জোর সবসময় শেষের দিকে — だ-এর ঠিক আগে।",
+      "target": "Tìm điểm nhấn ở phần đầu câu. Trong cấu trúc này, điểm nhấn luôn ở phía cuối — ngay trước だ."
+    },
+    {
+      "source": "· কে কাজটা করল, বের করা",
+      "target": "· Tìm ra ai đã làm việc đó"
+    },
+    {
+      "source": "ক্রিয়ার রূপ (passive/causative) দেখে আসল কর্তাকে (",
+      "target": "Nhìn vào hình thức của động từ (passive/causative) để xác định tác nhân thật sự ("
+    },
+    {
+      "source": ") চিহ্নিত করা।",
+      "target": ") để xác định."
+    },
+    {
+      "source": "লম্বা লেখা পড়তে গিয়ে সবচেয়ে বেশি যে জায়গায় মানুষ গুলিয়ে ফেলে — কাজটা আসলে করল কে? বাক্যের সামনে যে আছে, সবসময় সে-ই কর্তা নয়। দুটো চিহ্ন মনে গেঁথে নাও। এক: 〜られた দেখলে বুঝো, কাজটা তার ওপর ঘটেছে — করেছে অন্য কেউ, যার নাম সাধারণত に-এর আগে লুকিয়ে থাকে। দুই: 〜させた দেখলে বুঝো, সে নিজে করেনি, করিয়েছে — সিদ্ধান্তটা তার, হাতটা অন্যের। প্রতিটা ক্রিয়া পড়ার সময় এক সেকেন্ড থেমে জিজ্ঞেস করো: \"করল কে?\" — এই প্রশ্নটাই এই strategy-র প্রাণ （",
+      "target": "Khi đọc một bài dài, chỗ mà mọi người hay nhầm lẫn nhất là — rốt cuộc ai đã làm việc đó? Người đứng ở đầu câu không phải lúc nào cũng là tác nhân. Hãy khắc sâu hai dấu hiệu này. Một: thấy 〜られた thì hiểu rằng việc đó đã xảy ra trên chính người đó — người làm là một người khác, tên của họ thường nấp trước に. Hai: thấy 〜させた thì hiểu rằng người đó không tự làm, mà khiến người khác làm — quyết định là của họ, bàn tay là của người khác. Mỗi khi đọc một động từ, hãy dừng một giây và tự hỏi: \"Ai đã làm?\" — chính câu hỏi này là linh hồn của strategy này （"
+    },
+    {
+      "source": "মানে সেই আসল কর্তা)।",
+      "target": "nghĩa là chính tác nhân thật sự đó)."
+    },
+    {
+      "source": "ছাত্র প্রশংসিত হলো। কর্তা: শিক্ষক (に-এর আগের জন)।",
+      "target": "Học sinh được khen ngợi. Tác nhân: thầy/cô giáo (người đứng trước に)."
+    },
+    {
+      "source": "শিক্ষক ছাত্রকে দিয়ে উপস্থাপনা করালেন। উপস্থাপনা করেছে ছাত্র, কিন্তু করিয়েছেন শিক্ষক।",
+      "target": "Thầy/cô giáo cho học sinh thuyết trình. Người thuyết trình là học sinh, nhưng người cho làm là thầy/cô giáo."
+    },
+    {
+      "source": "— কে খেয়েছে, কে খাইয়েছে?",
+      "target": "— Ai đã ăn, ai đã cho ăn?"
+    },
+    {
+      "source": "খেয়েছে: বক্তা (লুকানো subject)। খাইয়েছে: মা।",
+      "target": "Người ăn: người nói (subject bị ẩn). Người cho ăn: mẹ."
+    },
+    {
+      "source": "Subject দেখেই কর্তা ঠিক করে ফেলা। Passive বাক্যে subject হলো কাজের শিকার — কর্তা বসে আছে に-এর আড়ালে।",
+      "target": "Vừa thấy Subject là quyết định ngay tác nhân. Trong câu Passive, subject là nạn nhân của hành động — tác nhân đang ngồi nấp sau に."
+    },
+    {
+      "source": "· ক্রম বোঝানো শব্দ",
+      "target": "· Các từ chỉ thứ tự"
+    },
+    {
+      "source": "に দেখে ঘটনা বা ধাপের ক্রম ঠিকঠাক সাজানো।",
+      "target": "Nhìn vào に để sắp xếp các sự việc hoặc các bước theo đúng thứ tự."
+    },
+    {
+      "source": "নিজের রান্নাঘরের কথা ভাবো। কেউ যদি তোমাকে রেসিপি বলে — প্রথমে কাটো, তারপর ভাজো, এরপর পানি দাও, সবশেষে লবণ মেলাও — তুমি ধাপগুলো হারাবে না, কারণ ক্রমের শব্দগুলো তোমাকে ধরে রেখেছে। জাপানি লেখায় まず・",
+      "target": "Hãy nghĩ về căn bếp của bạn. Nếu ai đó đọc cho bạn một công thức — đầu tiên cắt, sau đó chiên, tiếp theo cho nước, cuối cùng nêm muối — bạn sẽ không lạc mất các bước, vì các từ chỉ thứ tự đã giữ bạn lại. Trong văn viết tiếng Nhật, まず・"
+    },
+    {
+      "source": "に ঠিক এই কাজটাই করে: ধাপের গায়ে নম্বর লাগিয়ে দেয়। নির্দেশনা বা পদ্ধতির লেখা পড়ার সময় এই শব্দগুলোতে কলম দিয়ে দাগ দাও। পরীক্ষায় ধাপ উলটাপালটা করে দেওয়া থাকে — কিন্তু নম্বরগুলো তো লেখাই আছে, শুধু চোখ রাখলেই হলো।",
+      "target": "に làm đúng công việc này: đánh số lên từng bước. Khi đọc một văn bản hướng dẫn hoặc quy trình, hãy dùng bút gạch chân những từ này. Trong kỳ thi, các bước thường bị đảo lộn — nhưng số thứ tự đã được viết sẵn rồi, bạn chỉ cần để mắt tới là được."
+    },
+    {
+      "source": "উদাহরণ (রান্নার ধাপ):",
+      "target": "Ví dụ (các bước nấu ăn):"
+    },
+    {
+      "source": "প্রথমে উপকরণ কাটুন।",
+      "target": "Đầu tiên, cắt nguyên liệu."
+    },
+    {
+      "source": "তারপর ভাজুন।",
+      "target": "Sau đó, chiên."
+    },
+    {
+      "source": "এরপর সেদ্ধ/রান্না করুন।",
+      "target": "Tiếp theo, đun/nấu."
+    },
+    {
+      "source": "সবশেষে স্বাদ ঠিক করুন।",
+      "target": "Cuối cùng, điều chỉnh hương vị."
+    },
+    {
+      "source": "নিচের চারটি ধাপ এলোমেলোভাবে দেওয়া আছে। ক্রম-শব্দ দেখে সঠিক অনুক্রমে সাজাও।",
+      "target": "Bốn bước dưới đây được cho theo thứ tự lộn xộn. Hãy nhìn vào các từ chỉ thứ tự và sắp xếp chúng theo đúng trình tự."
+    },
+    {
+      "source": "(ক)",
+      "target": "(a)"
+    },
+    {
+      "source": "(খ)",
+      "target": "(b)"
+    },
+    {
+      "source": "(গ) その",
+      "target": "(c) その"
+    },
+    {
+      "source": "(ঘ) まず、",
+      "target": "(d) まず、"
+    },
+    {
+      "source": "সঠিক ক্রম: (ঘ) まず → (খ)",
+      "target": "Thứ tự đúng: (d) まず → (b)"
+    },
+    {
+      "source": "に → (গ) その",
+      "target": "に → (c) その"
+    },
+    {
+      "source": "→ (ক)",
+      "target": "→ (a)"
+    },
+    {
+      "source": "に। অর্থাৎ: প্রথমে সবজি কাটা → তারপর কড়াইয়ে ভাজা → এরপর পানি দিয়ে সেদ্ধ করা → সবশেষে সাজিয়ে পরিবেশন।",
+      "target": "に. Nghĩa là: đầu tiên cắt rau → sau đó chiên trong chảo → tiếp theo cho nước vào đun → cuối cùng bày biện và dọn lên."
+    },
+    {
+      "source": "ক্রমের শব্দগুলো এড়িয়ে গিয়ে শুধু verb দেখে আন্দাজে ধাপ সাজানো। আন্দাজের দরকারই নেই — লেখক নিজেই সিঁড়ি বানিয়ে দিয়েছেন।",
+      "target": "Bỏ qua các từ chỉ thứ tự và chỉ nhìn vào verb để đoán thứ tự các bước. Không cần phải đoán — chính tác giả đã xây sẵn chiếc thang cho bạn."
+    },
+    {
+      "source": "· মতামতের expressions চেনা",
+      "target": "· Nhận biết các cách diễn đạt ý kiến"
+    },
+    {
+      "source": "লেখক তথ্য দিচ্ছেন নাকি নিজের মতামত দিচ্ছেন — বাক্য পড়েই আলাদা করা।",
+      "target": "Phân biệt, chỉ bằng cách đọc câu, xem tác giả đang đưa thông tin hay đang nêu ý kiến của mình."
+    },
+    {
+      "source": "খবরের কাগজে দুই ধরনের বাক্য থাকে — যেটা ঘটেছে, আর সম্পাদক যেটা মনে করেন। এই অধ্যায়ের লেখাগুলো মতামতের লেখা, তাই পড়ার আসল কাজ হলো ছাঁকনির মতো আলাদা করা: কোনটা তথ্য, কোনটা লেখকের নিজের বিচার? ভাগ্য ভালো, মতামতের বাক্যগুলো নিজেরাই পরিচয় দিয়ে দেয় — 〜と",
+      "target": "Trên báo có hai loại câu — những gì đã xảy ra, và những gì biên tập viên nghĩ. Các bài đọc trong chương này là bài viết ý kiến, nên công việc thật sự khi đọc là tách ra như một cái rây: cái nào là thông tin, cái nào là phán đoán riêng của tác giả? May thay, các câu ý kiến tự chúng tiết lộ danh tính — 〜と"
+    },
+    {
+      "source": "います (আমার মনে হয়),",
+      "target": "います (tôi nghĩ rằng),"
+    },
+    {
+      "source": "(পক্ষে/বিপক্ষে), আর সবচেয়ে বড় সংকেত 〜すべきだ (করা উচিত)। \"উচিত\" শুনলেই বুঝবে এটা খবর নয়, লেখকের সুপারিশ। পরীক্ষায় \"লেখকের মত কী\" প্রশ্নের উত্তর সবসময় এই সংকেতওয়ালা বাক্যগুলোতেই থাকে।",
+      "target": "(ủng hộ/phản đối), và dấu hiệu lớn nhất là 〜すべきだ (nên làm). Chỉ cần nghe thấy \"nên\" là bạn hiểu đây không phải tin tức, mà là đề xuất của tác giả. Đáp án cho câu hỏi thi \"ý kiến của tác giả là gì\" luôn nằm trong những câu có dấu hiệu này."
+    },
+    {
+      "source": "লেখক পক্ষে (মতামত)।",
+      "target": "Tác giả ủng hộ (ý kiến)."
+    },
+    {
+      "source": "শুধু তথ্য, মতামত নয়।",
+      "target": "Chỉ là thông tin, không phải ý kiến."
+    },
+    {
+      "source": "সুপারিশ + মতামত।",
+      "target": "Đề xuất + ý kiến."
+    },
+    {
+      "source": "নিচের চারটি বাক্যের কোনটি তথ্য আর কোনটি মতামত, ভাগ করো।",
+      "target": "Trong bốn câu dưới đây, câu nào là thông tin và câu nào là ý kiến? Hãy phân loại."
+    },
+    {
+      "source": "তথ্য: 1 ও 4 (যাচাই করা যায় এমন বক্তব্য)। মতামত: 2 (",
+      "target": "Thông tin: 1 và 4 (những phát biểu có thể kiểm chứng). Ý kiến: 2 ("
+    },
+    {
+      "source": "です — লেখকের অবস্থান) ও 3 (すべきだと",
+      "target": "です — lập trường của tác giả) và 3 (すべきだと"
+    },
+    {
+      "source": "います — লেখকের সুপারিশ)।",
+      "target": "います — đề xuất của tác giả)."
+    },
+    {
+      "source": "すべきだ-ওয়ালা বাক্যকে তথ্য হিসেবে পড়া। ওটা লেখকের রায় — তথ্যের ভান করে বসে থাকা মতামত।",
+      "target": "Đọc câu có すべきだ như thể nó là thông tin. Đó là phán đoán của tác giả — một ý kiến đang giả vờ là thông tin."
+    },
+    {
+      "source": "· এক এক করে সাজানো যুক্তি চেনা",
+      "target": "· Nhận biết lập luận được sắp xếp từng cái một"
+    },
+    {
+      "source": "লেখক কয়টা কারণ বা যুক্তি দিচ্ছেন, গুনে গুনে বের করা।",
+      "target": "Đếm và tìm ra tác giả đang đưa ra bao nhiêu lý do hoặc luận điểm."
+    },
+    {
+      "source": "কেউ যখন তর্কে যুক্তি দেয়, সে আঙুল গুনে গুনে বলে — এক, দুই, তিন। জাপানি লেখকও ঠিক তাই করেন, শুধু আঙুলের বদলে শব্দ ব্যবহার করেন:",
+      "target": "Khi ai đó tranh luận, họ đếm trên đầu ngón tay — một, hai, ba. Tác giả Nhật Bản cũng làm đúng như vậy, chỉ là thay vì ngón tay họ dùng từ ngữ:"
+    },
+    {
+      "source": "に, কখনো",
+      "target": "に, đôi khi"
+    },
+    {
+      "source": "は, আর তালিকায় নতুন যুক্তি যোগ করতে さらに। পড়ার সময় কাজ একটাই — যুক্তি গোনা। সংকেতশব্দ পেলেই মনে মনে নম্বর বসাও। যুক্তির সংখ্যা আর প্রতিটার মূল কথা হাতে এলে পুরো লেখাটা একটা তালিকায় নেমে আসে; তখন \"লেখক কয়টি কারণ দিয়েছেন\" — এই প্রশ্নটা তোমার কাছে সবচেয়ে সহজ প্রশ্ন হয়ে যাবে।",
+      "target": "は, và dùng さらに để thêm một luận điểm mới vào danh sách. Khi đọc, công việc chỉ có một — đếm luận điểm. Cứ thấy từ dấu hiệu là đặt một con số trong đầu. Khi đã nắm được số lượng luận điểm và ý chính của mỗi luận điểm, cả bài viết sẽ thu gọn thành một danh sách; lúc đó câu hỏi \"tác giả đã đưa ra bao nhiêu lý do\" sẽ trở thành câu hỏi dễ nhất đối với bạn."
+    },
+    {
+      "source": "দুটো আলাদা যুক্তি।",
+      "target": "Hai luận điểm riêng biệt."
+    },
+    {
+      "source": "さらに দিয়ে আগের তালিকায় আরও একটা যুক্তি যোগ হলো।",
+      "target": "Bằng さらに, một luận điểm nữa được thêm vào danh sách trước đó."
+    },
+    {
+      "source": "নিচের ছোট লেখাটি পড়ো। লেখক মোট কয়টি কারণ দিয়েছেন? নম্বর দিয়ে তালিকা করো।",
+      "target": "Đọc bài viết ngắn dưới đây. Tác giả đã đưa ra tổng cộng bao nhiêu lý do? Hãy liệt kê bằng số."
+    },
+    {
+      "source": "মোট ৩টি কারণ: (১) খোলা থাকার সময় খুব কম (",
+      "target": "Tổng cộng 3 lý do: (1) thời gian mở cửa rất ít ("
+    },
+    {
+      "source": "に), (২) পড়ার আসন কম (",
+      "target": "に), (2) chỗ ngồi đọc sách ít ("
+    },
+    {
+      "source": "に), (৩) নতুন বই/উপকরণের অভাব (さらに)। সংকেতশব্দ তিনটিই তিনটি আলাদা যুক্তির শুরু।",
+      "target": "に), (3) thiếu sách/tài liệu mới (さらに). Cả ba từ dấu hiệu đều là điểm khởi đầu của ba luận điểm riêng biệt."
+    },
+    {
+      "source": "さらに দিয়ে আসা পয়েন্টটাকে আগের যুক্তিরই ব্যাখ্যা ভাবা। さらに মানেই তালিকায় নতুন আরেকটা যুক্তি যোগ হলো।",
+      "target": "Coi điểm được đưa ra bằng さらに là lời giải thích cho luận điểm trước. さらに có nghĩa là một luận điểm mới nữa được thêm vào danh sách."
     }
   ]
 }
