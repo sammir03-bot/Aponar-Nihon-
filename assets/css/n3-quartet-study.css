@@ -32,3 +32,14 @@ ul,ol{padding-left:1.4rem}.toc li{margin:.35rem 0}.dialogue{display:grid;grid-te
 a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #8b5cf6;outline-offset:3px}h3[id]{scroll-margin-top:20px}
 @media(max-width:640px){body{font-size:16px}.study-chapter{padding:14px}.study-toolbar{padding:16px 14px 0}.skill-nav a{font-size:13px}.dialogue{grid-template-columns:60px minmax(0,1fr)}.jp{overflow-wrap:anywhere}}
 @media print{.study-toolbar,.study-header,.skill-nav,.study-footer,.skip-link{display:none!important}.study-chapter[hidden]{display:block!important}.study-chapter{border:0;padding:0}.table-scroll{overflow:visible}body{background:#fff}main{max-width:none;padding:0}}
+
+/* Page select (Lesson 2 fix) — append to assets/css/n3-quartet-study.css.
+   The existing `.study-toolbar select` and `.study-toolbar label` rules in
+   that file already style the new select and its label identically to the
+   chapter select; only the spacing between the two stacked selects and the
+   hidden-state guard are needed. Rules are scoped to the study toolbar,
+   which exists only on the quartet study guides that load this stylesheet. */
+.study-toolbar .study-page-label{margin-top:14px}
+.study-toolbar .study-page-select{margin-bottom:2px}
+.study-toolbar .study-page-select[hidden],.study-toolbar .study-page-label[hidden]{display:none!important}
+@media print{.study-toolbar .study-page-select,.study-toolbar .study-page-label{display:none!important}}

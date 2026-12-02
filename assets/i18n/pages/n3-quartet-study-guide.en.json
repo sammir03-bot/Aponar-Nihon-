@@ -6429,6 +6429,738 @@
     {
       "source": "さらに দিয়ে আসা পয়েন্টটাকে আগের যুক্তিরই ব্যাখ্যা ভাবা। さらに মানেই তালিকায় নতুন আরেকটা যুক্তি যোগ হলো।",
       "target": "Thinking that the point that comes with さらに is just an explanation of the previous argument. さらに means exactly that a new argument has been added to the list."
+    },
+    {
+      "source": "বাংলা অনুবাদ: শুক্রবারে টোকিও গিয়ে চাকরির সাক্ষাৎকার দেওয়ার পরিকল্পনা।",
+      "target": "Translation: The plan is to go to Tokyo on Friday and have a job interview."
+    },
+    {
+      "source": "বাংলা অনুবাদ: গতকাল তুষার পড়েছিল, বাতাসও জোরালো ছিল, ঠান্ডা ছিল। (লেখার রূপে তে-রূপের বদলে গোড়ার রূপ বসে)",
+      "target": "Translation: Yesterday it snowed, the wind was also strong, and it was cold. (In written style, the stem form is used instead of the te-form)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: দুর্ঘটনা ঘটেছিল, রাস্তায় জ্যাম ছিল। (লেখার রূপে তে-রূপের বদলে গোড়ার রূপ বসে)",
+      "target": "Translation: There was an accident, and the road was congested. (In written style, the stem form is used instead of the te-form)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: বড় ভাই বিদেশের বিশ্ববিদ্যালয়ে পড়ছে, এখন পরিবারের সঙ্গে থাকে না। (লেখার রূপে তে-রূপের বদলে গোড়ার রূপ বসে)",
+      "target": "Translation: My older brother is studying at a university abroad and does not live with the family now. (In written style, the stem form is used instead of the te-form)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: পরীক্ষায় অভিধান ব্যবহার না করে প্রবন্ধ লিখতে হবে। (লেখার রূপে “না করে”-এর বদলে নাই-রূপের বিশেষ রূপ বসে)",
+      "target": "Translation: In the exam, you must write an essay without using a dictionary. (In written style, a special form of the nai-form is used instead of 'not doing')"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ফোন না করে কারো বাড়িতে না যাওয়াই ভালো। (লেখার রূপে “না করে”-এর বদলে বিশেষ রূপ বসে)",
+      "target": "Translation: It is better not to go to someone's house without phoning first. (In written style, a special form is used instead of 'not doing')"
+    },
+    {
+      "source": "বাংলা অনুবাদ: রূপান্তর: ক্রিয়ার তে-রূপ → মাসু-গোড়া / তে-থাকা → তে-থাকার লেখার রূপ / না-করে → নাই-রূপের বিশেষ রূপ (সহ) / না-করে (করার ক্ষেত্রে) → বিশেষ রূপ (সহ)।",
+      "target": "Translation: Conversion: verb te-form → masu-stem / te-iru → the written form of te-iru / not-doing → a special form of the nai-form (zu) / not-doing (in the case of doing) → a special form (zu)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: ই-বিশেষণ: ~কুতে → ~কু (আরও আনুষ্ঠানিক): এই শহরে জিনিসপত্রের দাম সস্তা, বসবাস করা সহজ।",
+      "target": "Translation: I-adjectives: ~kute → ~ku (more formal): In this town, things are cheap and it is easy to live."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সম্প্রতি ঠান্ডা হয়ে আসছে, তাই না? / হুম। শীঘ্রই নভেম্বর মাস বলে কথা।",
+      "target": "Translation: It has been getting cold lately, hasn't it? / Yeah. After all, it will soon be November."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সম্প্রতি ব্যায়াম করছি না, তাই মোটা হয়ে এসেছি।",
+      "target": "Translation: I have not been exercising lately, so I have been getting fat."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যার: জাপানি রীতিনীতিতে অভ্যস্ত হয়েছ কি? শিক্ষার্থী A: হ্যাঁ। ধীরে ধীরে অভ্যস্ত হয়ে আসছি। শিক্ষার্থী B: আমি তো এক বছর ধরে আছি, তাই অভ্যস্ত হয়ে গেছি।",
+      "target": "Translation: Teacher: Have you gotten used to Japanese customs? Student A: Yes. I am gradually getting used to them. Student B: I have been here for a year, so I have gotten used to them."
+    },
+    {
+      "source": "বাংলা অনুবাদ: এরি: জর্জ, তোমার জাপানি তো ভালো হয়ে গেছে। জর্জ: ধন্যবাদ। সম্প্রতি অবশেষে শুধু জাপানিতেই কথা বলতে পারার মতো হয়ে এসেছি।",
+      "target": "Translation: Eri: George, your Japanese has gotten good. George: Thank you. Recently I have finally become able to speak only in Japanese."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আমার মেয়ে মাধ্যমিকে ভর্তি হওয়ার পর থেকে ধীরে ধীরে পড়াশোনা করার মতো হয়ে এসেছে।",
+      "target": "Translation: Since my daughter entered junior high school, she has gradually become able to study."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: জাপানি জীবনে একদম অভ্যস্ত হতে পারছি না। B: জাপানে এসেছ মাত্র এক মাস হলো, তাই না? এখন থেকে ধীরে ধীরে অভ্যস্ত হয়ে যাবে।",
+      "target": "Translation: A: I just cannot get used to life in Japan. B: It has only been one month since you came to Japan, right? From now on you will gradually get used to it."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: জাপানে নারী প্রধান নির্বাহী (সিইও) খুব বেশি নেই শুনেছি। B: হ্যাঁ। তবে এখন থেকে বাড়তে থাকবে নিশ্চয়ই।",
+      "target": "Translation: A: I heard that there are not very many female chief executive officers (CEOs) in Japan. B: Yes. But they will surely increase from now on."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সামনে রোবট বাড়লে কাজের ধরন বদলে যেতে থাকবে নিশ্চয়ই।",
+      "target": "Translation: In the future, if robots increase, the way of working will surely keep changing."
+    },
+    {
+      "source": "বাংলা অনুবাদ: শিশুরা টের পাওয়ার আগেই নানা কিছু করতে পারার মতো হয়ে যেতে থাকে।",
+      "target": "Translation: Children keep becoming able to do various things before they even notice it."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: বাড়ি থেকে স্কুল পর্যন্ত দূরে? B: না। মাত্র ৩ মিনিটই লাগে।",
+      "target": "Translation: A: Is it far from home to school? B: No. It takes only 3 minutes."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: পার্টিতে অনেক মানুষ এসেছিল? B: না। কেন যেন মাত্র ৫ জনই এসেছিল।",
+      "target": "Translation: A: Did many people come to the party? B: No. For some reason, only 5 people came."
+    },
+    {
+      "source": "বাংলা অনুবাদ: গতকালের কানজি পরীক্ষায় মাত্র ১টি কানজিই লিখতে পেরেছিলাম।",
+      "target": "Translation: In yesterday's kanji test, I was able to write only 1 kanji."
+    },
+    {
+      "source": "বাংলা অনুবাদ: এই সার্কেলে বিদেশি শিক্ষার্থী মাত্র ১ জনই আছে।",
+      "target": "Translation: In this circle, there is only 1 international student."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: জাপানে থাকার মধ্যে করতে চাও এমন কিছু আছে? B: হুম। ফুজি পর্বতে ওঠা কিংবা জাপানেই কেবল করা যায় এমন কিছু করতে চাই।",
+      "target": "Translation: A: Is there anything you want to do while you are in Japan? B: Hmm. I want to climb Mt. Fuji or do something that can only be done in Japan."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: যে কেউ কি এই বাস ট্যুরে আবেদন করতে পারে? B: না, শুধু বিদেশি শিক্ষার্থীরাই আবেদন করতে পারে।",
+      "target": "Translation: A: Can anyone apply for this bus tour? B: No, only international students can apply."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আজ সকালে শুধু দই-ই খেয়েছিলাম, তাই পেটে খিদে পেয়েছে।",
+      "target": "Translation: This morning I ate only yogurt, so I got hungry."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: এবার কারাওকেতে যাই চলো। কবে ভালো হয়? B: সোমবার থেকে শনিবার প্রতিদিন খণ্ডকালীন কাজ আছে, তাই শুধু রবিবারেই সময় আছে।",
+      "target": "Translation: A: Let's go to karaoke next time. When would be good? B: I have a part-time job every day from Monday to Saturday, so I have time only on Sundays."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: আহ, ইতিমধ্যে সাড়ে ৪টা? আজকের মধ্যেই অফিসে যেতে হবে… B: ৫টা পর্যন্তই খোলা থাকে, তাড়াতাড়ি করলেই ভালো।",
+      "target": "Translation: A: Ah, is it already 4:30? I have to go to the office within today... B: It is open until 5, so you had better hurry."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আমার প্রেমিক আছে — এই কথা শুধু মাকেই বলেছি। বাবার কাছে গোপন।",
+      "target": "Translation: I have a boyfriend — I have told only my mother that. It is a secret from my father."
+    },
+    {
+      "source": "বাংলা অনুবাদ: পাঠ্যের সংযোগ: “জাপানে থাকার সময়েই কেবল অভিজ্ঞতা করা যায়” (Reading 1, বাক্য ১১)।",
+      "target": "Translation: Text connection: 'something that can be experienced only while you are in Japan' (Reading 1, sentence 11)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: এবারের ছুটিতে হোক্কাইদো না ওকিনাওয়া — কোথায় যাবে ঠিক করেছ? B: হুম। হোক্কাইদো যাওয়ার সিদ্ধান্ত নিয়েছি।",
+      "target": "Translation: A: For this vacation, Hokkaido or Okinawa — have you decided where you will go? B: Hmm. I have decided to go to Hokkaido."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্নাতক শেষে চাকরি না করে স্নাতকোত্তরে যাওয়ার সিদ্ধান্ত নিয়েছি।",
+      "target": "Translation: After graduating, I have decided to go to graduate school without getting a job."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: নতুন কম্পিউটার কবে কিনবে? B: আসলে, কম্পিউটার না কেনার সিদ্ধান্ত নিয়েছি। ট্যাবলেট কিনব ভাবছি।",
+      "target": "Translation: A: When will you buy a new computer? B: Actually, I have decided not to buy a computer. I am thinking of buying a tablet."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: ছাত্রাবাসে সবসময় একই মানুষ ময়লা ফেলে, তাই না? B: তাহলে সবাই মিলে পালাক্রমে ময়লা ফেলার নিয়ম করি।",
+      "target": "Translation: A: In the dormitory, it is always the same person who throws away the trash, isn't it? B: Then let's make it a rule that everyone takes turns throwing away the trash."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আমি প্রতিদিন সকালে ৬টায় ওঠার নিয়ম করেছি।",
+      "target": "Translation: I make it a rule to get up at 6 every morning."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: পরিবারের সঙ্গে সময়টা গুরুত্বপূর্ণ, তাই ছুটির দিনে কাজ না করার নিয়ম করেছি। B: পরিবারের লোকেরা খুশি হবে নিশ্চয়ই।",
+      "target": "Translation: A: Time with my family is important, so I make it a rule not to work on days off. B: Your family members will surely be happy."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: পরিবেশের জন্য কিছু করো? B: কেনাকাটায় গেলে অবশ্যই ইকো-ব্যাগ নিয়ে যাওয়ার নিয়ম করেছি।",
+      "target": "Translation: A: Do you do anything for the environment? B: When I go shopping, I make it a rule to always take an eco-bag with me."
+    },
+    {
+      "source": "বাংলা অনুবাদ: “~ করার চেষ্টা করি”-এর সঙ্গে পার্থক্য: চেষ্টা করি = যতটা পারি চেষ্টা করছি (উদাহরণ: টমেটো খুব একটা পছন্দ নয়, তবে স্বাস্থ্যের জন্য যতটা পারি খাওয়ার চেষ্টা করি); নিয়ম করেছি = দৃঢ় নিয়ম (উদাহরণ: স্বাস্থ্যের জন্য প্রতিদিন ১ লিটার পানি পান করার নিয়ম করেছি)।",
+      "target": "Translation: The difference from 'I try to do ~': 'I try to' = I am trying as much as I can (example: I do not really like tomatoes, but for my health I try to eat them as much as I can); 'I make it a rule' = a firm rule (example: For my health, I make it a rule to drink 1 liter of water every day)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যার: ক্লাসে দেরি করলে কেন? শিক্ষার্থী: দুঃখিত। অ্যালার্মের শব্দ খেয়াল করিনি।",
+      "target": "Translation: Teacher: Why were you late for class? Student: I am sorry. I did not notice the sound of the alarm."
+    },
+    {
+      "source": "বাংলা অনুবাদ: প্রথমবার ভারতে গিয়ে জাপানের সঙ্গে রীতিনীতির পার্থক্য খেয়াল করেছিলাম।",
+      "target": "Translation: When I went to India for the first time, I noticed the differences in customs from Japan."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: জাপানে এসে কোন কোন জিনিস খেয়াল করেছ? B: জাপানিরা গাড়িতে না চড়ে অনেক হাঁটে — এটা খেয়াল করেছি।",
+      "target": "Translation: A: Since coming to Japan, what kinds of things have you noticed? B: I noticed that Japanese people walk a lot without riding in cars."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্টেশনে পৌঁছানোর পর খেয়াল করলাম, মানিব্যাগ ফেলে এসেছি।",
+      "target": "Translation: After arriving at the station, I noticed that I had left my wallet behind."
+    },
+    {
+      "source": "বাংলা অনুবাদ: গঠন: বিশেষ্য + নি / না-বিশেষণ + না জিনিসে / বিশেষ্য + নো জিনিসে / ~ জিনিসে / ~ তে থাকা জিনিসে — “খেয়াল করা/টের পাওয়া”।",
+      "target": "Translation: Structure: noun + ni / na-adjective + na thing-ni / noun + no thing-ni / ~ thing-ni / ~ te-iru thing-ni — 'to notice / to realize'."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: সম্প্রতি ঠান্ডা হয়ে আসছে, তাই না? B: হুম। ঠান্ডা-জ্বরের ব্যাপারে সাবধান থাকতে হবে কিন্তু।",
+      "target": "Translation: A: It has been getting cold lately, hasn't it? B: Yeah. But we have to be careful about colds and flu, though."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যার: জাপানি বলার সময় কোন কোন জিনিসে সাবধান থাকো? শিক্ষার্থী: শব্দ-সহায়ক (জোশি) ব্যবহারে সাবধান থাকার চেষ্টা করি।",
+      "target": "Translation: Teacher: When you speak Japanese, what kinds of things are you careful about? Student: I try to be careful about the use of particles (joshi)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: রাস্তায় হাঁটার সময় গাড়ির ব্যাপারে সাবধান থাকবেন।",
+      "target": "Translation: When walking on the road, please be careful about cars."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: এটা তোমার জন্মদিনের উপহার। পছন্দ হলে ভালো লাগবে, কিন্তু… B: ধন্যবাদ। খুব খুশি হলাম!",
+      "target": "Translation: A: This is your birthday present. I would be glad if you liked it, but... B: Thank you. I am very happy!"
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: ওই ব্যাগটা তো প্রতিদিন ব্যবহার করো। B: হুম। খুব পছন্দ হয়েছে ওটা।",
+      "target": "Translation: A: You use that bag every day. B: Yeah. I really like it."
+    },
+    {
+      "source": "বাংলা অনুবাদ: ছোট বোন মা কিনে আনা পোশাক পছন্দ করে না মনে হয়, তেমন পরেও না।",
+      "target": "Translation: My younger sister does not seem to like the clothes that Mother bought, and she does not wear them much either."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সাবধান: “মিষ্টি জিনিস পছন্দ হয়েছে” — এটা ভুল; সঠিক হলো “মিষ্টি জিনিস পছন্দ”। কারণ: সাধারণ শ্রেণি/ধরন বোঝাতে “পছন্দ হওয়া” বসে না; নির্দিষ্ট একটি জিনিস পছন্দ হলেই বসে — যেমন সঠিক উদাহরণ: “এই ক্যাফের কেকটা পছন্দ হয়েছে।”",
+      "target": "Translation: Caution: 'I have come to like sweet things' — this is wrong; the correct form is 'I like sweet things.' Reason: 'to come to like' is not used when referring to a general category/type; it is used only when you come to like one specific thing — for example, a correct example: 'I have come to like the cake at this cafe.'"
+    },
+    {
+      "source": "বাংলা অনুবাদ: পাঠ্যের সংযোগ: “খেয়াল করেছিলাম” (Reading 2, বাক্য ১৩), “পছন্দ হলে” (Reading 2, বাক্য ২১), “সাবধানে থাকবেন” (Reading 1, বাক্য ১৬)।",
+      "target": "Translation: Text connection: 'I had noticed' (Reading 2, sentence 13), 'if you like it' (Reading 2, sentence 21), 'please be careful' (Reading 1, sentence 16)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: ভ্রমণ কেমন ছিল? B: সঙ্গে যাওয়া বন্ধুর কল্যাণে খুব আনন্দের ভ্রমণ হয়েছে।",
+      "target": "Translation: A: How was the trip? B: Thanks to the friend who went with me, it was a very enjoyable trip."
+    },
+    {
+      "source": "বাংলা অনুবাদ: বৃত্তি পাওয়ার কল্যাণে জাপানে পড়তে আসতে পেরেছি।",
+      "target": "Translation: Thanks to receiving a scholarship, I was able to come to study in Japan."
+    },
+    {
+      "source": "বাংলা অনুবাদ: শিক্ষার্থী: স্যার সুপারিশপত্র লিখে দেওয়ার কল্যাণে স্নাতকোত্তরে ভর্তি হতে পেরেছি। ধন্যবাদ। স্যার: ভালো হয়েছে। এবার থেকে চেষ্টা করে যাও।",
+      "target": "Translation: Student: Thanks to you writing a letter of recommendation for me, Teacher, I was able to enter graduate school. Thank you. Teacher: That is good. Keep trying from now on."
+    },
+    {
+      "source": "বাংলা অনুবাদ: হঠাৎ বৃষ্টি নামলেও বাড়ি স্টেশন থেকে কাছের কল্যাণে ভিজিনি।",
+      "target": "Translation: Even though it suddenly started raining, thanks to my house being close to the station, I did not get wet."
+    },
+    {
+      "source": "বাংলা অনুবাদ: রুমমেট রান্নায় পটু হওয়ার কল্যাণে নানা রেসিপি শিখতে পারি।",
+      "target": "Translation: Thanks to my roommate being good at cooking, I can learn various recipes."
+    },
+    {
+      "source": "বাংলা অনুবাদ: অনিশ্চিত কারণ: X-এর কল্যাণে কিনা Y — দিনের বেলায় ব্যায়াম করার কল্যাণেই কিনা, গতকাল রাতে ভালো ঘুমাতে পেরেছি।",
+      "target": "Translation: Uncertain cause: whether thanks to X or not, Y — Whether it is thanks to exercising during the day or not, I was able to sleep well last night."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: অনেক দিন পর দেখা। ভালো ছিলেন তো? B: হ্যাঁ। আপনাদের সবার কল্যাণে (ভালো আছি)।",
+      "target": "Translation: A: It has been a long time. Have you been well? B: Yes. Thanks to all of you (I am well)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: ইয়ামাশিতা: লি সাহেব, ঠান্ডা-জ্বর কি সেরে গেছে? লি: হ্যাঁ, আপনাদের কল্যাণে।",
+      "target": "Translation: Yamashita: Mr. Li, has your cold gotten better? Li: Yes, thanks to you all."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যার: নাকায়ামা, তোমার চাকরি ঠিক হয়েছে শুনলাম। অভিনন্দন! নাকায়ামা: ধন্যবাদ। আপনাদের কল্যাণে, এপ্রিল থেকে ওসাকায় কাজ করা ঠিক হয়েছে।",
+      "target": "Translation: Teacher: Nakayama, I heard that your job has been decided. Congratulations! Nakayama: Thank you. Thanks to you all, it has been decided that I will work in Osaka from April."
+    },
+    {
+      "source": "বাংলা অনুবাদ: পাঠ্যের সংযোগ: “সবার কল্যাণে” (Reading 2, বাক্য ৮), “স্যারের কল্যাণে” (Reading 2, বাক্য ১৮)।",
+      "target": "Translation: Text connection: 'thanks to everyone' (Reading 2, sentence 8), 'thanks to the teacher' (Reading 2, sentence 18)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: এপ্রিল থেকে থাকবে এমন বাসা, কেমন জায়গা হলে ভালো? B: স্টেশন থেকে যত কাছে, তত সুবিধাজনক আর ভালো, তাই না?",
+      "target": "Translation: A: For a house where you will live from April, what kind of place would be good? B: The closer it is to the station, the more convenient and the better, right?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: বিদেশি ভাষা যত বলবে, তত ভালো হয়ে যাবে।",
+      "target": "Translation: The more you speak a foreign language, the better you will become."
+    },
+    {
+      "source": "বাংলা অনুবাদ: পড়াশোনা করলে (যত পড়াশোনা করবে) জ্ঞান বাড়ে।",
+      "target": "Translation: If you study (the more you study), your knowledge increases."
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ যত কঠিন (যত কঠিনই হোক), তত চ্যালেঞ্জ নিতে ইচ্ছা করে।",
+      "target": "Translation: The harder the work is (no matter how hard it is), the more I want to take on the challenge."
+    },
+    {
+      "source": "বাংলা অনুবাদ: দাম যত বেশি এমন হোটেল (দামি হোটেল হলে) তত সেবাও ভালো হবে নিশ্চয়ই।",
+      "target": "Translation: A hotel whose price is higher (if it is an expensive hotel) will surely have better service too."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: কী বিষয়ে পড়বে ঠিক করেছ? B: না, এখনও না। যত ভাবি, ততই বুঝতে পারছি না।",
+      "target": "Translation: A: Have you decided what subject you will study? B: No, not yet. The more I think, the more I cannot understand."
+    },
+    {
+      "source": "বাংলা অনুবাদ: এরি: কারাওকেতে গান গাওয়ায় তো পটু। B: হুম। ঠিক যেন গায়কের মতো।",
+      "target": "Translation: Eri: You are good at singing songs at karaoke. B: Yeah. Just like a singer."
+    },
+    {
+      "source": "বাংলা অনুবাদ: জর্জ জাপানি বলে। ঠিক যেন জাপানিদের মতো বলে।",
+      "target": "Translation: George speaks Japanese. He speaks just like a Japanese person."
+    },
+    {
+      "source": "বাংলা অনুবাদ: a) সারা লম্বা আর সুন্দরী। ঠিক যেন মডেলের মতো। b) ঠিক যেন মডেলের মতো একজন মানুষ। c) “ঠিক যেন মডেলের মতো সুন্দরী” — এটি ভুল (কারণ: “মতো”-এর পর সরাসরি বিশেষণ বসে না; বিশেষণের আগে “মতো” নয়, বাক্য গঠনে বিশেষ্য/ক্রিয়ার রূপ লাগে)।",
+      "target": "Translation: a) Sara is tall and beautiful. Just like a model. b) A person just like a model. c) 'Beautiful just like a model' — this is wrong (reason: an adjective does not go directly after 'like'; 'like' does not come before an adjective — the sentence structure requires a noun/verb form)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: বাগধারা: “পাহাড়ের মতো আছে” = পাহাড়সমান (অনেক); “তুষারের মতো সাদা ফুল ফুটেছিল”; “বরফের মতো ঠান্ডা” (সে বন্ধু বিপদে পড়লেও সাহায্য করে না। তার হৃদয় বরফের মতো ঠান্ডা।)",
+      "target": "Translation: Idioms: 'there is as much as a mountain' = a mountain's worth (a lot); 'white flowers like snow had bloomed'; 'cold like ice' (That friend does not help even when he is in trouble. His heart is cold like ice.)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: পাঠ্যের সংযোগ: “ঠিক যেন একটি ইজাকায়ার মতো ছিল” (Reading 2, বাক্য ১৪)।",
+      "target": "Translation: Text connection: 'it was just like an izakaya' (Reading 2, sentence 14)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: প্রকল্প-নেতা শেষ পর্যন্ত কে হলো? B: ইয়াসুদা সাহেবের করা ঠিক হয়েছে শুনলাম। সভায় সিদ্ধান্ত হয়েছে নাকি।",
+      "target": "Translation: A: Who finally became the project leader? B: I heard that it was decided that Mr. Yasuda would do it. It seems it was decided at the meeting."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সিনিয়র কাজের সঙ্গে পরিচয় করিয়ে দেওয়ার কল্যাণে জাপানে কাজ করতে পারা ঠিক হয়েছে।",
+      "target": "Translation: Thanks to a senior introducing me to a job, it was decided that I can work in Japan."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: আগামী বছর বৃত্তি পাওয়া যাবে না বলে ঠিক হয়ে গেছে। B: তাই নাকি। দুঃখের কথা।",
+      "target": "Translation: A: It has been decided that I will not be able to receive a scholarship next year. B: Is that so? That is sad news."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আগামী মাসে বিয়ে করা ঠিক হয়েছে।",
+      "target": "Translation: It has been decided that I will get married next month."
+    },
+    {
+      "source": "বাংলা অনুবাদ: A: এর মধ্যেই ফিরে যাবে? এখনও ১০টাই তো। B: হুম। ছাত্রাবাসে রাত ১১টার মধ্যে ফিরতে হবে বলে নিয়ম আছে।",
+      "target": "Translation: A: You are going back already? It is still only 10 o'clock. B: Yeah. There is a rule that I have to return to the dormitory by 11 p.m."
+    },
+    {
+      "source": "বাংলা অনুবাদ: এখানে ধূমপান করা যাবে না বলে নিয়ম আছে। (নিয়ম)",
+      "target": "Translation: There is a rule that you must not smoke here. (rule)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: জাপানে বিয়ের অনুষ্ঠানে আমন্ত্রিত হলে টাকা নিয়ে যাওয়ার রীতি আছে। (প্রথা)",
+      "target": "Translation: In Japan, there is a custom of bringing money when you are invited to a wedding ceremony. (custom)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: সভাপতি: আমার বিকেলের সূচি কী? সচিব: ৩টায় টি কোম্পানির সভাপতি ইয়ামাদার সঙ্গে দেখা করার কথা আছে। (সূচি)",
+      "target": "Translation: President: What is my schedule for the afternoon? Secretary: At 3 o'clock, you are scheduled to meet with Yamada, the president of Company T. (schedule)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ: বিদেশি শিক্ষার্থী সারা আর জাপানি শিক্ষার্থী মিকি “চেরি-ফুল দেখার ভ্রমণ” নিয়ে কথা বলছে। কথোপকথন শুনে, দুজনে চেরি দেখতে যে শহরে যাবে, সেখানে 〇 দাও। a. সেনদাই b. নাগোয়া c. ওসাকা d. ফুকুওকা / শব্দ: পূর্ণ ফোটা অবস্থা / চেরি ফোটার পূর্বাভাস (20XX সালের ২১ ফেব্রুয়ারি প্রকাশিত): ফুকুওকা ৩/২২, ওসাকা ৩/২৫, টোকিও ৩/২৭, নাগোয়া ৩/২৮, সেনদাই ৪/১০ — পূর্ণ ফোটা হয় ফোটা শুরুর প্রায় ১ সপ্তাহ পরে।",
+      "target": "Translation: Task: International student Sara and Japanese student Miki are talking about a 'cherry-blossom viewing trip.' Listen to the conversation, and put a 〇 on the city where the two will go to see the cherry blossoms. a. Sendai b. Nagoya c. Osaka d. Fukuoka / Words: full bloom / Cherry-blossom bloom forecast (released on February 21, 20XX): Fukuoka 3/22, Osaka 3/25, Tokyo 3/27, Nagoya 3/28, Sendai 4/10 — full bloom comes about 1 week after blooming starts."
+    },
+    {
+      "source": "বাংলা: d (ফুকুওকা) — ২৮–৩০ মার্চ যাওয়া হলে পূর্ণ ফোটা অবস্থায় থাকবে শুধু ফুকুওকাই (ফোটা শুরু ৩/২২ + ১ সপ্তাহ ≈ ৩/২৯)।",
+      "target": "Bengali: d (Fukuoka) — If they go on March 28-30, only Fukuoka will be in full bloom (blooming starts 3/22 + 1 week = approx. 3/29)."
+    },
+    {
+      "source": "বাংলা অনুবাদ (স্ক্রিপ্ট): মিকি: সারা, সুপ্রভাত। সারা: সুপ্রভাত। মিকি: ইদানীং একটু গরম হয়ে এসেছে, তাই না? সারা: হ্যাঁ, বেশ বসন্তের মতো হয়ে এসেছে। বসন্তে জাপানে আছি যখন, কোথাও চেরি ফুল দেখতে যেতে চাই। এই, বসন্তের ছুটিতে একসঙ্গে চেরি দেখার ভ্রমণে যাবে না? মিকি: ভালো আইডিয়া। মজা হবে! আ, ঠিক — এটা জানো? “চেরি ফোটার পূর্বাভাস”। সারা: ফোটার পূর্বাভাস? মিকি: চেরি কখন ফুটতে শুরু করবে, ফেব্রুয়ারি নাগাদ থেকে তার পূর্বাভাস প্রকাশ করা হয়। নেটেও দেখা যায়। …এই দেখো, এটা। সারা: ওহ। এটা… কীভাবে দেখতে হয়? মিকি: যেমন ধরো, ২৫ মার্চের রেখাটা হলে, সেই রেখার দক্ষিণে ২৫ তারিখের মধ্যে ফুটবে। সারা: ওহ। উত্তরে যাওয়ার সঙ্গে সঙ্গে ফোটা দেরি হয়, তাই না। ওসাকা ২৫ মার্চ। ওসাকায় চেরি দেখতে হলে ২৫ মার্চ নাগাদ ভালো, এমন কথা? মিকি: না না, এটা “ফোটার পূর্বাভাস” — মানে ২৫ মার্চ ফুটতে শুরু করবে। পূর্ণ ফোটা হতে প্রায় ১ সপ্তাহ লাগে, তাই সবচেয়ে সুন্দর হবে… ১ এপ্রিল নাগাদ, হয়তো? সারা: বুঝলাম। তাহলে এটা দেখে কখন, কোথায় যাব ঠিক করলেই হয়, তাই না? মিকি: হ্যাঁ। সারা, কোথাও যেতে চাও? সারা: সেনদাই কিংবা ফুকুওকায় যেতে চাই। কখনো যাইনি বলে। মিকি: তারিখ কখন নাগাদ ভালো? সারা: বসন্তের ছুটি ২ এপ্রিল পর্যন্ত, তাই না? নতুন সেমিস্টারের প্রস্তুতিও আছে — ২৮ থেকে ৩০ মার্চ কেমন? মিকি: তাহলে পূর্ণ ফোটা চেরি দেখতে চাইলে এখানেই যেতে হবে। সারা: ঠিক! এখানেই ঠিক হলো!",
+      "target": "Translation (script): Miki: Sara, good morning. Sara: Good morning. Miki: It has gotten a little hot lately, hasn't it? Sara: Yes, it has become quite spring-like. Since I am in Japan in spring, I want to go somewhere to see cherry blossoms. Hey, won't you go on a cherry-blossom viewing trip together during spring break? Miki: Good idea. It will be fun! Ah, right — do you know this? 'Cherry-blossom bloom forecast.' Sara: Bloom forecast? Miki: From around February, forecasts of when the cherry blossoms will start to bloom are released. You can see them on the internet too. ...Look, this is it. Sara: Oh. This... how do you look at it? Miki: For example, if it is the line for March 25, south of that line they will bloom by the 25th. Sara: Oh. As you go north, the blooming gets later, doesn't it. Osaka is March 25. If you want to see cherry blossoms in Osaka, around March 25 is good, is that what it means? Miki: No, no, this is the 'bloom forecast' — meaning they will start to bloom on March 25. It takes about 1 week to reach full bloom, so they will be most beautiful... around April 1, perhaps? Sara: I see. So I just have to look at this and decide when and where to go, right? Miki: Yes. Sara, is there somewhere you want to go? Sara: I want to go to Sendai or Fukuoka. Because I have never been there. Miki: Around when would be a good date? Sara: Spring break is until April 2, right? There is also preparation for the new semester — how about March 28 to 30? Miki: Then, if you want to see cherry blossoms in full bloom, you have to go here. Sara: Right! It is decided — here!"
+    },
+    {
+      "source": "বাংলা শিরোনাম: শ্রবণ ২ — ঊর্ধ্বতনকে প্রশংসা করা (p.065)",
+      "target": "Title: Listening 2 — Praising a superior (p.065)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: শোনার আগে: তুমি কি প্রায়ই মানুষকে প্রশংসা করো? কোন সময়ে, কী বলে, মানুষকে প্রশংসা করো?",
+      "target": "Translation: Before listening: Do you often praise people? At what times, and saying what, do you praise people?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: শ্রবণ: ফরাসি বিদেশি শিক্ষার্থী সারা ক্লাসে “ঊর্ধ্বতনকে প্রশংসা করা” নিয়ে বক্তৃতা দিচ্ছে। বক্তৃতা শুনে প্রশ্নগুলোর উত্তর দাও। শব্দ: দায়িত্বপ্রাপ্ত / বিষয়বস্তু / মূল্যায়ন করা / তার বদলে / ঝলমলে, চমকপ্রদ।",
+      "target": "Translation: Listening: French international student Sara is giving a speech in class about 'Praising a superior.' Listen to the speech and answer the questions. Words: person in charge / contents / to evaluate / instead of that / sparkling, dazzling."
+    },
+    {
+      "source": "বাংলা অনুবাদ: প্রশ্ন: 1. বক্তৃতার বিষয়বস্তুর সঙ্গে মিললে 〇, না মিললে ✕ দাও। ① সারা বিদেশে পড়ার পরিচিতি সভায় গিয়েছিল। ② সারা ধন্যবাদ জানিয়ে তারপর প্রশ্ন করেছিল। ③ “জোউজু (দক্ষ)” ঊর্ধ্বতনদের ক্ষেত্রে ব্যবহার করা ভালো নয়। ④ টেলিভিশন অনুষ্ঠানে ঊর্ধ্বতনকে প্রশংসা করার সময় “জোউজু” ব্যবহার করা হয়। ⑤ ঊর্ধ্বতনদের সঙ্গে কথা বলার সময় সম্মানসূচক ভাষা আর বলার ভঙ্গি — দুটোই গুরুত্বপূর্ণ। 2. ধন্যবাদ জানানোর সময় সারার কী বলা উচিত ছিল? 3. জাপানি ভাষা সম্পর্কে সারা কী মনে করে?",
+      "target": "Translation: Questions: 1. If it matches the content of the speech, put a 〇; if it does not match, put a ✕. ① Sara went to an information session about studying abroad. ② Sara thanked him and then asked a question. ③ 'Jouzu (skillful)' is not good to use for superiors. ④ On television programs, 'jouzu' is used when praising a superior. ⑤ When talking with superiors, both honorific language and the way of speaking are important. 2. What should Sara have said when thanking him? 3. What does Sara think about the Japanese language?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: আলোচনা: 1. তুমি কখনো জাপানি ভাষা কঠিন মনে করেছ? সেটি কী নিয়ে? 2. তোমার দেশেও কি “কখন / কোথায় / কাকে / কী” বলবে, সে ব্যাপারে খেয়াল রাখতে হয় এমন কিছু আছে? সেটি কী?",
+      "target": "Translation: Discussion: 1. Have you ever thought that the Japanese language is difficult? What was it about? 2. In your country too, is there anything where you have to be careful about 'when / where / to whom / what' you will say? What is it?"
+    },
+    {
+      "source": "বাংলা: 1. ①✕ (বিদেশে পড়ার সভা নয় — একটি কোম্পানির ইন্টার্নশিপ প্রোগ্রামের পরিচিতি সভা) ②〇 ③〇 ④✕ (টেলিভিশনেও “জোউজু” ব্যবহার করা হয়নি) ⑤〇",
+      "target": "Bengali: 1. ①✕ (it is not a study-abroad session — it is an information session for a company's internship program) ②〇 ③〇 ④✕ (on television too, 'jouzu' was not used) ⑤〇"
+    },
+    {
+      "source": "বাংলা অনুবাদ: 2. “সাতো স্যারের ব্যাখ্যার কল্যাণে খুব ভালো বুঝতে পেরেছি” — এমন বলা উচিত ছিল।",
+      "target": "Translation: 2. She should have said something like: 'Thanks to Mr. Sato's explanation, I was able to understand very well.'"
+    },
+    {
+      "source": "বাংলা অনুবাদ: 3. জাপানি ভাষা কঠিন বলে মনে করেন।",
+      "target": "Translation: 3. She thinks that the Japanese language is difficult."
+    },
+    {
+      "source": "বাংলা অনুবাদ (স্ক্রিপ্ট): গত মাসে বিশ্ববিদ্যালয়ে একটি কোম্পানির ইন্টার্নশিপ প্রোগ্রামের পরিচিতি সভা ছিল। সভায় দায়িত্বপ্রাপ্ত সাতো নামের এক ভদ্রলোক কাজের বিষয়বস্তু ও ইন্টার্নশিপে আবেদনের পদ্ধতি সহজ করে বুঝিয়ে দিলেন। শেষে প্রশ্নের সময় ছিল; আমি প্রশ্ন করার আগে ধন্যবাদ জানিয়ে বললাম, “খুব সুন্দরভাবে শিখিয়ে দেওয়ার জন্য ধন্যবাদ।” এরপর বিশ্ববিদ্যালয়ের ক্যারিয়ার সেন্টারের কর্মী আমাকে বললেন, “‘জোউজু (দক্ষ)’ শব্দটি মানুষকে মূল্যায়ন করার শব্দ, তাই ঊর্ধ্বতনদের ক্ষেত্রে ব্যবহার না করাই ভালো। দক্ষতার কথা জানাতে হলে বলুন — ‘সাতো স্যারের ব্যাখ্যার কল্যাণে খুব ভালো বুঝতে পেরেছি।’” তখন ভেবে টেলিভিশন দেখলাম — যেমন রান্নার অনুষ্ঠানে রান্নার শিক্ষককে প্রশংসা করার সময় “জোউজু” শব্দটি ব্যবহার করা হয় না। তার বদলে বলা হয় “রং সুন্দর আর ঝলমলে, তাই না” কিংবা “খুব সুস্বাদু।” ঊর্ধ্বতনদের সঙ্গে কথা বলার সময় শুধু সম্মানসূচক ভাষা নয়, বলার ভঙ্গিতেও খেয়াল রাখতে হয় বলে জাপানি ভাষা কঠিন মনে হয়েছে।",
+      "target": "Translation (script): Last month, there was an information session at the university for a company's internship program. At the session, a gentleman named Sato, who was in charge, explained the contents of the work and the method of applying for the internship in an easy-to-understand way. At the end, there was time for questions; before asking my question, I thanked him and said, 'Thank you for teaching me so beautifully.' After that, a staff member at the university's career center said to me, 'The word jouzu (skillful) is a word for evaluating people, so it is better not to use it for superiors. If you want to convey their skill, say: Thanks to Mr. Sato's explanation, I was able to understand very well.' At that time, I thought about it and watched television — for example, on cooking programs, when praising a cooking teacher, the word 'jouzu' is not used. Instead of that, people say things like 'The color is beautiful and sparkling, isn't it' or 'It is very delicious.' I came to think that Japanese is difficult because, when talking with superiors, you have to be careful not only about honorific language but also about the way of speaking."
+    },
+    {
+      "source": "বাংলা অনুবাদ: মডেল রচনা — “আন্তর্জাতিক বিনিময় বিভাগের মানুষদের কাছে লেখা চিঠি”",
+      "target": "Translation: Model essay — “A letter to the people at the International Exchange Section”"
+    },
+    {
+      "source": "বাংলা অনুবাদ: উপকার পেয়েছ এমন মানুষকে চিঠি লেখা। (জর্জ আমেরিকায় ফিরে যাওয়ার পর, উপকার পাওয়া আন্তর্জাতিক বিনিময় বিভাগের মানুষদের কাছে চিঠি লিখেছিল।)",
+      "target": "Translation: Writing a letter to someone who has helped you. (After George went back to America, he wrote a letter to the people at the International Exchange Section who had helped him.)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ① চিঠির সম্বোধন — হাইকেই (শ্রদ্ধা জানিয়ে শুরু)",
+      "target": "Translation: 1. The letter greeting — “Haikei” (a respectful opening)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ② ঋতুর শুভেচ্ছা",
+      "target": "Translation: 2. A seasonal greeting"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ③ ধন্যবাদ + সঙ্গে পাঠানো জিনিসের বর্ণনা",
+      "target": "Translation: 3. Thanks + an explanation of the gift sent with the letter"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ④ শেষের শুভেচ্ছা",
+      "target": "Translation: 4. The closing greeting"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ⑤ চিঠির সমাপনী সম্বোধন — কেইগু (শ্রদ্ধা জানিয়ে শেষ)",
+      "target": "Translation: 5. The letter closing — “Keigu” (a respectful sign-off)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: হাইকেই। (শ্রদ্ধেয় সম্বোধন — চিঠি এভাবেই সম্মান জানিয়ে শুরু হয়)",
+      "target": "Translation: “Haikei.” (Dear Sir/Madam — the respectful opening of a formal letter)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: এদিকে গরম পড়তে শুরু করেছে, নানজানের ওদিকটা কেমন?",
+      "target": "Translation: It has started to get hot here — how are things over in Nanzan?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: আপনারা ভালো আছেন তো?",
+      "target": "Translation: I hope you are all well."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আমি মে মাসে দেশে ফিরে এসেছি, এখন গ্রীষ্মের ছুটি উপভোগ করছি।",
+      "target": "Translation: I returned home in May, and now I am enjoying the summer holidays."
+    },
+    {
+      "source": "বাংলা অনুবাদ: এবার মূল কথায় আসি — বসন্তের ইন্টার্নশিপে আপনাদের কাছে সত্যিই অনেক উপকার পেয়েছি।",
+      "target": "Translation: Now, about the spring internship — I am truly grateful for all your help and kindness."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আপনাদের সবার কল্যাণেই জাপান আর ভিন্ন সংস্কৃতির বিনিময় নিয়ে অনেক কিছু শিখতে পেরেছি।",
+      "target": "Translation: Thanks to all of you, I was able to learn a great deal about Japan and cross-cultural exchange."
+    },
+    {
+      "source": "বাংলা অনুবাদ: বিনিময় কার্যক্রম নিয়েও নানা পরামর্শ দিয়ে সাহায্য করেছেন — সত্যিই অনেক ধন্যবাদ।",
+      "target": "Translation: Thank you very much also for all the advice you gave me about the exchange activities."
+    },
+    {
+      "source": "বাংলা অনুবাদ: তেমন বিশেষ কিছু নয়, তবু আমেরিকান চকলেট সঙ্গে পাঠাচ্ছি।",
+      "target": "Translation: It is nothing special, but I am sending some American chocolate along with this letter."
+    },
+    {
+      "source": "বাংলা অনুবাদ: সবাই মিলে খাবেন। (সম্মানসূচক ভাষা — “খান”)",
+      "target": "Translation: Please share it among yourselves and enjoy. (honorific wording: “please partake”)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: আচ্ছা, শেষে বলি — সামনে বৃষ্টি বেশি হওয়ার মৌসুম আসছে বলে মনে হয়, শরীরের দিকে খেয়াল রাখবেন।",
+      "target": "Translation: Well then — I think the rainy season is coming, so please take good care of yourselves."
+    },
+    {
+      "source": "বাংলা অনুবাদ: আমেরিকায় এলে অবশ্যই জানাবেন।",
+      "target": "Translation: If you ever come to America, please be sure to let me know."
+    },
+    {
+      "source": "বাংলা অনুবাদ: কেইগু। (শ্রদ্ধান্তে — চিঠি এভাবেই সম্মান জানিয়ে শেষ হয়)",
+      "target": "Translation: “Keigu.” (Yours respectfully — the formal sign-off of a letter)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: ২০০০ সালের ১০ জুন। জর্জ টেলর। আন্তর্জাতিক বিনিময় বিভাগের সবার উদ্দেশ্যে।",
+      "target": "Translation: June 10, 2000. George Taylor. To everyone at the International Exchange Section."
+    },
+    {
+      "source": "বাংলা অনুবাদ: ১. আনুষ্ঠানিক চিঠির উপযোগী প্রকাশভঙ্গি ব্যবহার করা: (a) চিঠির সম্বোধন — হাইকেই (শুরুতে) / কেইগু (শেষে); (b) ঋতুর শুভেচ্ছা — “চেরি ফুল সুন্দর হওয়ার মৌসুম এসেছে” (বসন্ত) / “গরম দিন চলছে” (গ্রীষ্ম) / “ধীরে ধীরে শরৎ গভীর হয়ে এসেছে” (শরৎ) / “তুষার পড়ার দিন চলছে” (শীত); (c) সংযোজক শব্দ — সাতে (মূল বিষয়ে ঢোকার সময়) / দে ওয়া (শেষ শুভেচ্ছার অনুচ্ছেদে ঢোকার সময়)।",
+      "target": "Translation: 1. Use expressions suited to a formal letter: (a) letter greetings — “Haikei” (at the start) / “Keigu” (at the end); (b) seasonal greetings — “The season of beautiful cherry blossoms has come” (spring) / “The hot days continue” (summer) / “Autumn has gradually deepened” (autumn) / “The snowy days continue” (winter); (c) connectives — “sate” (when moving to the main topic) / “dewa” (when moving to the closing-greeting paragraph)."
+    },
+    {
+      "source": "বাংলা অনুবাদ: ২. ধন্যবাদ জানানোর সময় “ওকাগে” (কল্যাণে) ব্যবহার করা: (৬ নম্বর লাইন) আপনাদের সবার কল্যাণেই জাপান আর ভিন্ন সংস্কৃতির বিনিময় নিয়ে অনেক কিছু শিখতে পেরেছি।",
+      "target": "Translation: 2. Use “okage” (thanks to) when expressing gratitude: (line 6) Thanks to all of you, I was able to learn a great deal about Japan and cross-cultural exchange."
+    },
+    {
+      "source": "বাংলা অনুবাদ: লেখার আগে: (১) কারো কাছে উপকার পাওয়ার অভিজ্ঞতা আছে কি? (২) সেই মানুষটি তোমার জন্য কী করেছিলেন? (৩) তার ফলে কী হয়েছিল?",
+      "target": "Translation: Before writing: (1) Have you ever been helped by someone? (2) What did that person do for you? (3) As a result, what happened?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: লিখে দেখো: ওপরের ব্যাকরণ আর প্রকাশভঙ্গি ব্যবহার করে, উপকার পাওয়া মানুষটিকে ভদ্রভাবে একটি ধন্যবাদ-চিঠি লেখো। (৩০০–৩৫০ অক্ষর) — যা যা ব্যবহার করবে: চিঠির সম্বোধন “হাইকেই” “কেইগু” / ঋতুর শুভেচ্ছা / সংযোজক শব্দ “সাতে” “দে ওয়া” / “ওকাগেদে”।",
+      "target": "Translation: Try writing: Using the grammar and expressions above, write a polite thank-you letter to someone who has helped you. (300–350 characters) — Things to use: the letter greetings “Haikei” “Keigu” / a seasonal greeting / the connectives “sate” “dewa” / “okagede”."
+    },
+    {
+      "source": "পৃষ্ঠা বেছে নিন",
+      "target": "Choose a page"
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যারের কাছে কিছু অনুরোধ করতে চাও এমন কিছু আছে কি? ① স্যারকে দিয়ে করাতে চাও এমন একটি জিনিস, ② স্যারের অনুমতি পেতে চাও এমন একটি জিনিস — একটি করে ভেবে ছকে লেখো। কারণও নোট করো।",
+      "target": "Translation: Is there anything you would like to ask your teacher for? Think of one thing each — ① something you want the teacher to do for you, ② something you want the teacher's permission for — and write them in the chart. Note down the reasons too."
+    },
+    {
+      "source": "বাংলা অনুবাদ: উদাহরণ: অনুরোধ ① সুপারিশপত্র লিখে দিতে চাই — স্নাতকোত্তরে ভর্তি হতে চাই বলে / অনুরোধ ② হোমওয়ার্ক আগামীকাল জমা দিতে চাই, তাই অনুমতি চাই — গতকাল পর্যন্ত জ্বর ছিল বলে করতে পারিনি।",
+      "target": "Translation: Example: Request ① I want (the teacher) to write me a recommendation letter — because I want to enter graduate school / Request ② I want to hand in my homework tomorrow, so I want permission — because I had a fever until yesterday and couldn't do it."
+    },
+    {
+      "source": "বাংলা অনুবাদ: 1. মেইরিন কার কাছে অনুরোধ করেছিল?",
+      "target": "Translation: 1. Who did Meilin make her requests to?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: 2. মেইরিন কী কী অনুরোধ করেছিল? (২টি)",
+      "target": "Translation: 2. What two requests did Meilin make?"
+    },
+    {
+      "source": "বাংলা অনুবাদ (উত্তর): ① নানজান শহরের আন্তর্জাতিক বিনিময় বিভাগের ইন্টার্নশিপের সুপারিশপত্র লিখে দিতে। ② ১০ মার্চ দূতাবাসে যেতেই হবে এমন কাজ আছে বলে সেদিনের ক্লাস থেকে ছুটি নিতে।",
+      "target": "Translation: (Answer): ① To write a recommendation letter for the internship at the Nanzan City International Exchange Division. ② To let her miss that day's class, because she has something she must go to the embassy for on March 10."
+    },
+    {
+      "source": "বাংলা অনুবাদ: 3. মেইরিন কবে দূতাবাসে যাবে?",
+      "target": "Translation: 3. When will Meilin go to the embassy?"
+    },
+    {
+      "source": "বাংলা: এখানেও খেয়াল করো: “~ করে দিলে উপকৃত হতাম” …কাউকে কিছু করে দিতে বলার সময় / “~ করতে দিলে উপকৃত হতাম” …নিজে কিছু করতে চাইলে বা অনুমতি চাইলে। কে শুনবে (কাজটি করবে)? উদাহরণ 1: শিক্ষার্থী: “প্রতিযোগিতায় অংশ নেব বলে একবার বক্তৃতাটি শুনে দিলে উপকৃত হতাম।” স্যার: “হ্যাঁ, ঠিক আছে।” → শুনবেন স্যার। উদাহরণ 2: শিক্ষার্থী: “স্যার, শ্রবণের সমস্যাটি আরেকবার শুনতে দিলে উপকৃত হতাম।” স্যার: “হ্যাঁ, ঠিক আছে।” → শুনবে শিক্ষার্থী।",
+      "target": "Bengali: Note here too: “~ていただけないでしょうか” (could I ask you to…) — when you want someone to do something for you / “~(さ)せていただけないでしょうか” (could I be allowed to…) — when you yourself want to do something, or want permission. Who does the listening (performs the action)? Example 1: Student: “I'll be entering a contest, so could I ask you to listen to my speech once?” Teacher: “Yes, that's fine.” → The one who listens is the teacher. Example 2: Student: “Teacher, could I be allowed to listen to the listening problem once more?” Teacher: “Yes, that's fine.” → The one who listens is the student."
+    },
+    {
+      "source": "বাংলা: অনুরোধ করার সময় প্রায়ই ব্যবহৃত ভঙ্গি: “ব্যস্ততার মধ্যে দুঃখিত।” …কারো সময় নেওয়ার সময় ব্যবহার হয় / “অনুগ্রহ করে দেখবেন।” …কিছু করে দেওয়ার আগে ব্যবহার হয়।",
+      "target": "Bengali: Expressions often used when making a request: “お忙しいところ、申し訳ありません” (Sorry to trouble you when you're busy) — used when you take up someone's time / “よろしくお願いします” (Please, I ask this of you) — used before someone does something for you."
+    },
+    {
+      "source": "বাংলা শিরোনাম: মডেল কথোপকথন “সুপারিশপত্রের অনুরোধ” (p.054, হুবহু)",
+      "target": "Bengali heading: Model conversation “Asking for a recommendation letter” (p.054, verbatim)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: দৃশ্য: ক্লাসের পর ওয়াং মেইরিন (মে:) নাকামুরা স্যারকে (নাকা:) কথা বলে ডাকছে।",
+      "target": "Translation: Scene: After class, Wang Meilin (Mei:) speaks to Mr. Nakamura (Naka:)."
+    },
+    {
+      "source": "বাংলা: নাকামুরা স্যার, এখন একটু সময় হবে? একটি অনুরোধ ছিল…",
+      "target": "Bengali: Mr. Nakamura, do you have a moment now? I have a request…"
+    },
+    {
+      "source": "বাংলা: হ্যাঁ, কী ব্যাপার?",
+      "target": "Bengali: Yes, what is it?"
+    },
+    {
+      "source": "বাংলা: আসলে, নানজান শহরের আন্তর্জাতিক বিনিময় বিভাগের ইন্টার্নশিপে আবেদন করতে চাই — সুপারিশপত্রটি লিখে দিলে উপকৃত হতাম। খুব করে করতে চাই।",
+      "target": "Bengali: Actually, I'd like to apply for the internship at the Nanzan City International Exchange Division — could I ask you to write me a recommendation letter? I'd really love to do it."
+    },
+    {
+      "source": "বাংলা: ইন্টার্নশিপ? মজার মনে হচ্ছে। ঠিক আছে, দেব।",
+      "target": "Bengali: An internship? That sounds interesting. Yes, of course."
+    },
+    {
+      "source": "বাংলা: ধন্যবাদ। আপনার ব্যস্ততার মধ্যে বিরক্ত করায় দুঃখিত।",
+      "target": "Bengali: Thank you very much. I'm sorry to trouble you when you're busy."
+    },
+    {
+      "source": "বাংলা: তাহলে, জমা দেওয়ার শেষ তারিখ কবে?",
+      "target": "Bengali: So, when is the deadline?"
+    },
+    {
+      "source": "বাংলা: ১৪ ফেব্রুয়ারি। পরে সুপারিশপত্রের ফর্মটি ইমেইলে পাঠিয়ে দেব।",
+      "target": "Bengali: February 14. I'll send you the recommendation form by email later."
+    },
+    {
+      "source": "বাংলা: ঠিক আছে।",
+      "target": "Bengali: Understood."
+    },
+    {
+      "source": "বাংলা: আচ্ছা, আরেকটি অনুরোধ ছিল…",
+      "target": "Bengali: Um, I have one more request…"
+    },
+    {
+      "source": "বাংলা: কী ব্যাপার?",
+      "target": "Bengali: What is it?"
+    },
+    {
+      "source": "বাংলা: ১০ মার্চ দূতাবাসে যেতেই হবে এমন একটি কাজ আছে, তাই সেদিনের ক্লাস থেকে ছুটি নিলে উপকৃত হতাম।",
+      "target": "Bengali: On March 10 I have something I must go to the embassy for, so could I be allowed to miss that day's class?"
+    },
+    {
+      "source": "বাংলা: তাই নাকি। উপায় নেই তাহলে। ঠিক আছে।",
+      "target": "Bengali: I see. Well, it can't be helped. Understood."
+    },
+    {
+      "source": "বাংলা: ধন্যবাদ। অনুগ্রহ করে দেখবেন।",
+      "target": "Bengali: Thank you very much. I humbly ask for your favour."
+    },
+    {
+      "source": "বাংলা শব্দার্থ: দূতাবাস / কাজ, দরকারি বিষয় / “উপায় নেই” / “অনুগ্রহ করে দেখবেন (আগাম ধন্যবাদ)”।",
+      "target": "Bengali word meanings: 大使館 / embassy · 用事 / business, things to do · “しかたがないですね” — “It cannot be helped.” · “よろしくお願いいたします” — “Thank you for your help in advance.”"
+    },
+    {
+      "source": "বাংলা: ❶ কথা শুরু করা: “স্যার, এখন একটু সময় হবে? একটি অনুরোধ ছিল…” → স্যার: “হ্যাঁ, কী ব্যাপার?”",
+      "target": "Bengali: ❶ Starting the conversation: “Teacher, do you have a moment now? I have a request…” → Teacher: “Yes, what is it?”"
+    },
+    {
+      "source": "বাংলা: ❷ অনুরোধ করা: “আসলে, ইন্টার্নশিপে আবেদন করতে চাই — সুপারিশপত্রটি লিখে দিলে উপকৃত হতাম।” → “ঠিক আছে, দেব।”",
+      "target": "Bengali: ❷ Making the request: “Actually, I'd like to apply for the internship — could I ask you to write me a recommendation letter?” → “Yes, of course.”"
+    },
+    {
+      "source": "বাংলা: ❸ ধন্যবাদ জানানো: “ধন্যবাদ। ব্যস্ততার মধ্যে বিরক্ত করায় দুঃখিত।”",
+      "target": "Bengali: ❸ Saying thanks: “Thank you very much. I'm sorry to trouble you when you're busy.”"
+    },
+    {
+      "source": "বাংলা: ❹ ভূমিকা করা: “আচ্ছা, আরেকটি অনুরোধ ছিল…” → “কী ব্যাপার?”",
+      "target": "Bengali: ❹ Introducing the next point: “Um, I have one more request…” → “What is it?”"
+    },
+    {
+      "source": "বাংলা: ❺ আরেকটি অনুরোধ করা (অনুমতি চাওয়া): “১০ মার্চ দূতাবাসে যেতেই হবে এমন কাজ আছে, তাই সেদিনের ক্লাস থেকে ছুটি নিলে উপকৃত হতাম।” → “ঠিক আছে।”",
+      "target": "Bengali: ❺ Making one more request (asking permission): “On March 10 I have something I must go to the embassy for, so could I be allowed to miss that day's class?” → “Understood.”"
+    },
+    {
+      "source": "বাংলা: ❻ আবার ধন্যবাদ জানিয়ে কথোপকথন শেষ করা: “ধন্যবাদ। অনুগ্রহ করে দেখবেন।”",
+      "target": "Bengali: ❻ Thanking once more and ending the conversation: “Thank you very much. I humbly ask for your favour.”"
+    },
+    {
+      "source": "বাংলা শিরোনাম: অনুশীলনের ধরন (p.056) + অনানুষ্ঠানিক রূপ (p.057)",
+      "target": "Bengali heading: Practice pattern (p.056) + casual version (p.057)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: আনুষ্ঠানিক: তুমি: ❶ “স্যার, এখন একটু সময় হবে? একটি অনুরোধ ছিল…” স্যার: “হ্যাঁ, কী ব্যাপার?” তুমি: ❷ “আসলে, ~ বটে, ~ করে দিলে উপকৃত হতাম।” স্যার: “হ্যাঁ, ঠিক আছে।” তুমি: ❸ “ধন্যবাদ। ব্যস্ততার মধ্যে বিরক্ত করায় দুঃখিত।” / অংশ B: ❹ “আচ্ছা, আরেকটি অনুরোধ ছিল…” ❺ “~ বলে, ~ করতে দিলে উপকৃত হতাম?” ❻ “ধন্যবাদ। (অনুগ্রহ করে দেখবেন।)”",
+      "target": "Translation: Formal: You: ❶ “Teacher, do you have a moment now? I have a request…” Teacher: “Yes, what is it?” You: ❷ “Actually, ~, so could I ask you to ~?” Teacher: “Yes, that's fine.” You: ❸ “Thank you very much. I'm sorry to trouble you when you're busy.” / Part B: ❹ “Um, I have one more request…” ❺ “Because ~, could I be allowed to ~?” ❻ “Thank you very much. (I humbly ask for your favour.)”"
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ: 1. বক্তৃতা প্রতিযোগিতার জন্য লেখা খসড়াটি স্যারকে দিয়ে ঠিক করিয়ে নাও। 2. আগামী সপ্তাহের শুক্রবার বিকেলে বৃত্তির সাক্ষাৎকার আছে বলে সেদিন তাড়াতাড়ি বাড়ি ফিরতে চাইছ। তাড়াতাড়ি ফিরতে পারবে কিনা, স্যারকে জিজ্ঞেস করো।",
+      "target": "Translation: Tasks: 1. Have your teacher correct the draft you wrote for the speech contest. 2. Next Friday afternoon there is a scholarship interview, so you want to go home early that day. Ask your teacher whether you may go home early."
+    },
+    {
+      "source": "বাংলা অনুবাদ: অনানুষ্ঠানিক: তুমি: ❶ “এই, এখন একটু সময় আছে? একটি অনুরোধ ছিল…” সহপাঠী: “কী?” তুমি: ❷ “আসলে, ~ বটে, ~ করে দিবি?” সহপাঠী: “হুম, ঠিক আছে।” তুমি: ❸ “ধন্যবাদ। ব্যস্ততার মধ্যে দুঃখিত।” / অংশ B: ❹ “আর হ্যাঁ, আরেকটি অনুরোধ ছিল…” ❺ “~ বটে, ~ করতে দিবি?” ❻ “ধন্যবাদ। (তাহলে, দেখিস কিন্তু।)”",
+      "target": "Translation: Casual: You: ❶ “Hey, got a minute? I have a favour to ask…” Classmate: “What?” You: ❷ “Actually, ~, so could you do ~ for me?” Classmate: “Sure, fine.” You: ❸ “Thanks. Sorry, even though you're busy.” / Part B: ❹ “And, I have one more favour to ask…” ❺ “~, so could you let me ~?” ❻ “Thanks. (Well then, I'm counting on you.)”"
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ: তুমি অসুস্থ হয়ে ক্লাসে অনুপস্থিত ছিলে। সহপাঠীকে ক্লাসের নোট দেখাতে বলো। / তুমি হোমওয়ার্কের প্রিন্ট হারিয়ে ফেলেছ। সহপাঠীর প্রিন্ট কপি করতে পারবে কিনা জিজ্ঞেস করো।",
+      "target": "Translation: Tasks: You were absent from class because you were sick. Have a classmate show you the class notes. / You lost your homework printout. Ask whether you may copy a classmate's printout."
+    },
+    {
+      "source": "বাংলা অনুবাদ: স্যার, চাকরির জায়গার ঊর্ধ্বতন, অফিসের কর্মী — এদের কাউকে ধন্যবাদ জানাতে চাও এমন কিছু আছে কি? ① কে তোমার জন্য কী করেছে (উদাহরণ: স্যার সুপারিশপত্র লিখে দিয়েছেন) ② সেটি পেয়ে তোমার কী হয়েছে (উদাহরণ: স্নাতকোত্তরে ভর্তি হতে পেরেছি) ③ ধন্যবাদ হিসেবে কী দিতে চাও?",
+      "target": "Translation: Is there anyone — your teacher, your boss at your part-time job, the office staff — whom you would like to thank? ① Who did what for you? (Example: my teacher wrote me a recommendation letter) ② What happened as a result of receiving that? (Example: I was able to enter graduate school) ③ What would you like to give them as a token of thanks?"
+    },
+    {
+      "source": "বাংলা অনুবাদ: 1. মেইরিন কার কাছ থেকে কী পেয়েছিল?",
+      "target": "Translation: 1. Who did what for Meilin?"
+    },
+    {
+      "source": "বাংলা অনুবাদ (উত্তর): নাকামুরা স্যারকে দিয়ে সুপারিশপত্র লিখিয়ে নিয়েছিল।",
+      "target": "Translation: (Answer): She had Mr. Nakamura write a recommendation letter for her."
+    },
+    {
+      "source": "বাংলা অনুবাদ: 2. ইন্টার্নশিপ কেমন ছিল? কারণ ২টি।",
+      "target": "Translation: 2. How was the internship? Give two reasons."
+    },
+    {
+      "source": "বাংলা অনুবাদ (উত্তর): খুব মজার ছিল। শহরের মানুষের সঙ্গে মেলামেশা করতে পেরেছি, আর নিজের দেশ সম্পর্কে জানাতে পেরেছি বলে।",
+      "target": "Translation: (Answer): It was very enjoyable. Because I could interact with the people of the town, and I could let them know about my own country."
+    },
+    {
+      "source": "বাংলা অনুবাদ: 3. মেইরিন ইন্টার্নশিপে কী করেছিল?",
+      "target": "Translation: 3. What did Meilin do at the internship?"
+    },
+    {
+      "source": "বাংলা অনুবাদ (উত্তর): নিজের দেশের খাবার আর ভাষা ইত্যাদি শিখিয়েছিল।",
+      "target": "Translation: (Answer): She taught things like her country's food and language."
+    },
+    {
+      "source": "বাংলা: ধন্যবাদ জানানোর ভঙ্গি: ① কথোপকথনের শুরুতে — “সেদিন সুপারিশপত্র লিখে দেওয়ার জন্য ধন্যবাদ।” ② কথোপকথনের শেষে — “এত চমৎকার অভিজ্ঞতা করতে পারাটা স্যারেরই কল্যাণে। সত্যিই অনেক ধন্যবাদ।”",
+      "target": "Bengali: Ways of saying thanks: ① At the start of the conversation — “Thank you for writing the recommendation letter the other day.” ② At the end of the conversation — “Being able to have such a wonderful experience is all thanks to you, Teacher. Thank you very much.”"
+    },
+    {
+      "source": "বাংলা: এখানেও খেয়াল করো — “A তোকা B তোকা”: লেখায় “N1 ইয়া N2 নাদো” কিংবা “V1 তারি, V2 তারি” থাকলেও কথায় তা “A তোকা B তোকা” হয়ে যেতে পারে। উদাহরণ 1: A: পছন্দের খাবার কী? B: সুশি কিংবা তেম্পুরা — জাপানি খাবার হলে সবই পছন্দ। উদাহরণ 2: A: সপ্তাহান্তে কিছু করবি না? যেমন শপিংয়ে যাওয়া কিংবা সিনেমা দেখতে যাওয়া। B: ক্লান্ত, ছুটির দিনে বাড়িতে আরাম করতে চাই…",
+      "target": "Bengali: Note here too — “AとかBとか” (things like A or B): in writing it may be “N1やN2など” or “V1たり、V2たり”, but in speech it can become “AとかBとか”. Example 1: A: What's your favourite food? B: Sushi or tempura — if it's Japanese food, I like everything. Example 2: A: Won't you do something on the weekend? Like going shopping, or going to see a movie. B: I'm tired, so on my days off I want to relax at home…"
+    },
+    {
+      "source": "বাংলা শিরোনাম: মডেল কথোপকথন “ইন্টার্নশিপের পরে” (p.060, হুবহু)",
+      "target": "Bengali heading: Model conversation “After the internship” (p.060, verbatim)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: দৃশ্য: জাপানি ক্লাসের পর ওয়াং মেইরিন (মে:) নাকামুরা স্যারকে (নাকা:) কথা বলে ডাকছে।",
+      "target": "Translation: Scene: After Japanese class, Wang Meilin (Mei:) speaks to Mr. Nakamura (Naka:)."
+    },
+    {
+      "source": "বাংলা: নাকামুরা স্যার, ❶ সেদিন সুপারিশপত্র লিখে দেওয়ার জন্য ধন্যবাদ। গত সপ্তাহের শুক্রবারে ইন্টার্নশিপের সব শেষ হয়েছে।",
+      "target": "Bengali: Mr. Nakamura, ❶ thank you for writing the recommendation letter the other day. The internship all finished last Friday."
+    },
+    {
+      "source": "বাংলা: নির্বিঘ্নে শেষ হয়েছে, শুনে ভালো লাগল।",
+      "target": "Bengali: I'm glad it finished without any problems."
+    },
+    {
+      "source": "বাংলা: হ্যাঁ। আচ্ছা, ❷ এটা, সামান্য কৃতজ্ঞতার নিদর্শন।",
+      "target": "Bengali: Yes. Um, ❷ this is just a small token of my gratitude."
+    },
+    {
+      "source": "বাংলা: এত কিছুর দরকার ছিল না তো…",
+      "target": "Bengali: You really didn't have to go to such trouble…"
+    },
+    {
+      "source": "বাংলা: না না। ❷ সামান্যই, খেয়ে দেখবেন।",
+      "target": "Bengali: Not at all. ❷ It's just a little something, but please try it."
+    },
+    {
+      "source": "বাংলা: তাই নাকি। ধন্যবাদ। তাহলে নির্দ্বিধায় নিচ্ছি। আচ্ছা, ইন্টার্নশিপ কেমন ছিল?",
+      "target": "Bengali: I see. Thank you. Then I'll accept it gratefully. By the way, how was the internship?"
+    },
+    {
+      "source": "বাংলা: ❸ শহরের মানুষের সঙ্গে মেলামেশা করতে পেরেছি, নিজের দেশ সম্পর্কে জানাতে পেরেছি — খুব মজার ছিল।",
+      "target": "Bengali: ❸ I could interact with the people of the town, and I could let them know about my country — it was very enjoyable."
+    },
+    {
+      "source": "বাংলা: কী কী করেছিলে?",
+      "target": "Bengali: What kinds of things did you do?"
+    },
+    {
+      "source": "বাংলা: নিজের দেশের খাবার আর ভাষা ইত্যাদি শিখিয়েছিলাম। কষ্ট হলেও ভালো অভিজ্ঞতা হয়েছে।",
+      "target": "Bengali: I taught things like my country's food and language. It was hard work, but it became a good experience."
+    },
+    {
+      "source": "বাংলা: শুনে ভালো লাগল।",
+      "target": "Bengali: That's good to hear."
+    },
+    {
+      "source": "বাংলা: হ্যাঁ। ❹ এত চমৎকার অভিজ্ঞতা করতে পারাটা স্যারেরই কল্যাণে। সত্যিই অনেক ধন্যবাদ।",
+      "target": "Bengali: Yes. ❹ Being able to have such a wonderful experience is all thanks to you, Teacher. Thank you very much."
+    },
+    {
+      "source": "বাংলা শব্দার্থ: “এটি সামান্য কৃতজ্ঞতার নিদর্শন” / নির্দ্বিধায়।",
+      "target": "Bengali word meanings: “ほんのお礼の気持ちです” — “This is only a token of my gratitude.” / “遠慮なく” — “without hesitation”"
+    },
+    {
+      "source": "বাংলা: ❶ ধন্যবাদ জানানো: “সেদিন সুপারিশপত্র লিখে দেওয়ার জন্য ধন্যবাদ।” → “না, ঠিক আছে।”",
+      "target": "Bengali: ❶ Saying thanks: “Thank you for writing the recommendation letter the other day.” → “Not at all.”"
+    },
+    {
+      "source": "বাংলা: ❷ উপহার দেওয়া: “এটা সামান্য কৃতজ্ঞতার নিদর্শন। সামান্যই, খেয়ে দেখবেন / গ্রহণ করবেন।” → “ধন্যবাদ। তাহলে নির্দ্বিধায় নিচ্ছি।”",
+      "target": "Bengali: ❷ Giving the gift: “This is just a small token of my gratitude. It's just a little something, but please try it / please accept it.” → “Thank you. Then I'll accept it gratefully.”"
+    },
+    {
+      "source": "বাংলা: অংশ B: স্যার: “আচ্ছা, ইন্টার্নশিপ কেমন ছিল?”",
+      "target": "Bengali: Part B: Teacher: “By the way, how was the internship?”"
+    },
+    {
+      "source": "বাংলা: ❸ তারপর কী হলো বলা: “শহরের মানুষের সঙ্গে মেলামেশা করতে পেরেছি, নিজের দেশ সম্পর্কে জানাতে পেরেছি — খুব মজার ছিল।” → “শুনে ভালো লাগল।”",
+      "target": "Bengali: ❸ Telling what happened afterwards: “I could interact with the people of the town, and I could let them know about my country — it was very enjoyable.” → “That's good to hear.”"
+    },
+    {
+      "source": "বাংলা: ❹ আবার ধন্যবাদ জানিয়ে কথোপকথন শেষ করা: “এত চমৎকার অভিজ্ঞতা করতে পারাটা স্যারেরই কল্যাণে। সত্যিই অনেক ধন্যবাদ।”",
+      "target": "Bengali: ❹ Thanking once more and ending the conversation: “Being able to have such a wonderful experience is all thanks to you, Teacher. Thank you very much.”"
+    },
+    {
+      "source": "বাংলা শিরোনাম: অনুশীলনের ধরন (p.062) + অনানুষ্ঠানিক রূপ (p.063)",
+      "target": "Bengali heading: Practice pattern (p.062) + casual version (p.063)"
+    },
+    {
+      "source": "বাংলা অনুবাদ: আনুষ্ঠানিক অংশ A: তুমি: ❶ “(সেদিন) ~ করে দেওয়ার জন্য ধন্যবাদ।” স্যার: “না, ঠিক আছে।” তুমি: ❷ “এটা সামান্য কৃতজ্ঞতার নিদর্শন। সামান্যই, খেয়ে দেখবেন / গ্রহণ করবেন।” স্যার: “ধন্যবাদ। তাহলে নির্দ্বিধায় নিচ্ছি।” অংশ B: ❸ “~ করতে পেরেছি, ~ জানাতে পেরেছি — খুব মজার ছিল।” ❹ “~ করতে পারাটা স্যারেরই কল্যাণে। সত্যিই অনেক ধন্যবাদ।”",
+      "target": "Translation: Formal Part A: You: ❶ “(The other day) thank you for doing ~ for me.” Teacher: “Not at all.” You: ❷ “This is just a small token of my gratitude. It's just a little something, but please try it / please accept it.” Teacher: “Thank you. Then I'll accept it gratefully.” Part B: ❸ “I could ~, and I could have them ~ — it was very enjoyable.” ❹ “Being able to ~ is all thanks to you, Teacher. Thank you very much.”"
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ: 1. স্যার তোমাকে ইন্টার্নশিপের সঙ্গে পরিচয় করিয়ে দিয়েছেন। ধন্যবাদ জানাও। 2. তুমি ইন্টার্নশিপ করে জাপানি কোম্পানি সম্পর্কে ভালো জেনেছ। যে স্যার ইন্টার্নশিপের সঙ্গে পরিচয় করিয়ে দিয়েছেন, তাঁকে ধন্যবাদ জানাও।",
+      "target": "Translation: Tasks: 1. Your teacher introduced you to the internship. Say thanks. 2. You did the internship and came to know Japanese companies well. Say thanks to the teacher who introduced you to the internship."
+    },
+    {
+      "source": "বাংলা অনুবাদ: অনানুষ্ঠানিক: তুমি: ❶ “(সেদিন) ~ করে দেওয়ার জন্য ধন্যবাদ।” বন্ধু: “না না।” তুমি: ❷ “এটা, সামান্য হলেও খেয়ে নিস / নিয়ে নিস।” বন্ধু: “এ, সত্যি? ধন্যবাদ।” অংশ B: ❹ “~ করতে পারাটা ~-এরই কল্যাণে। সত্যিই ধন্যবাদ।”",
+      "target": "Translation: Casual: You: ❶ “(The other day) thanks for doing ~ for me.” Friend: “No, no.” You: ❷ “This — it's just a little, but please eat it / take it.” Friend: “Oh, really? Thanks.” Part B: ❹ “Being able to ~ is all thanks to ~. Thank you so much.”"
+    },
+    {
+      "source": "বাংলা অনুবাদ: কাজ: বন্ধুকে দিয়ে বক্তৃতা প্রতিযোগিতার স্ক্রিপ্ট ঠিক করিয়ে নিয়েছ। ধন্যবাদ জানাও। / তুমি বক্তৃতা প্রতিযোগিতায় চ্যাম্পিয়ন হয়েছ। বন্ধুকে ধন্যবাদ জানাও। (আগে বন্ধু জিজ্ঞেস করুক, বক্তৃতা প্রতিযোগিতা কেমন ছিল।)",
+      "target": "Translation: Tasks: You had a friend correct your speech contest script. Say thanks. / You won the speech contest. Say thanks to your friend. (First, have your friend ask how the speech contest was.)"
     }
   ]
 }
