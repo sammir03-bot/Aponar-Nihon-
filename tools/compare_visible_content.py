@@ -61,9 +61,11 @@ MOVED_PAGE_ARCHIVES = {
     "ssw-faq.html": "archive/ssw-faq-v1.html",
     "profile.html": "archive/profile-v1-pre-premium.html",
     # TRY! N3 passage page deliberately rebuilt as a chapter-based app surface
-    # (Phase 1 redesign, PR #172); the previous page is preserved byte-for-byte
-    # in the archive below and in tools/content/n3-passage-source.html.
-    "n3-passage.html": "archive/n3-passage-pre-phase1-20261203.html",
+    # (Phase 1 redesign, PR #172; Codex header + exact-page jump, PR #173);
+    # each outgoing version is preserved byte-for-byte in an archive below
+    # (pre-Phase-1 full page: archive/n3-passage-pre-phase1-20261203.html and
+    # tools/content/n3-passage-source.html).
+    "n3-passage.html": "archive/n3-passage-phase1-20261203.html",
 }
 
 
