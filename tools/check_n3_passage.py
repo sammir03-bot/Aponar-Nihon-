@@ -217,6 +217,27 @@ def main() -> int:
     if dup_total:
         failures.append(f"{dup_total} duplicate JP sentences remain in reading view")
 
+    # Page-jump index (Codex header): every ref anchor must exist in its
+    # chapter data, and the jumpable page coverage must be reported.
+    page_refs = index.get("pageRefs") or []
+    chapter_html: dict[int, str] = {}
+    for c in index["chapters"]:
+        payload = json.loads((DATA / f"ch{c['n']}.json").read_text(encoding="utf-8"))
+        chapter_html[c["n"]] = "".join(
+            card for cards in payload["sections"].values() for card in cards
+        )
+    missing_anchors = [
+        r for r in page_refs
+        if f'id="{r["a"]}"' not in chapter_html.get(r["ch"], "")
+    ]
+    distinct_pages = sorted({r["p"] for r in page_refs})
+    print(f"PageRefs: {len(page_refs)} refs, {len(distinct_pages)} distinct pages "
+          f"({distinct_pages[0]}–{distinct_pages[-1] if distinct_pages else '-'})")
+    if missing_anchors:
+        failures.append(f"{len(missing_anchors)} pageRefs point at missing anchors: {missing_anchors[:3]}")
+    if len(distinct_pages) < 150:
+        failures.append(f"page-jump coverage too low: {len(distinct_pages)} distinct pages")
+
     # Shell rules
     shell_html = PAGE.read_text(encoding="utf-8")
     if shell_html.count("<h1") != 1:

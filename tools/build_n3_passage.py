@@ -326,6 +326,69 @@ def transform_card(article, kind: str) -> tuple[str, dict]:
     return LH.tostring(article, encoding="unicode", method="html"), stats
 
 
+PAGE_RANGE_RE = re.compile(r"p{1,2}\.\s*(\d+)\s*[–—\-]\s*(\d+)")
+PAGE_LIST_RE = re.compile(r"p{1,2}\.\s*(\d+)\s*[,、]\s*(\d+)")
+PAGE_ONE_RE = re.compile(r"p{1,2}\.\s*(\d+)")
+
+
+def pages_from_text(text: str) -> list[int]:
+    """Book pages named in a heading/meta text: range, list, or singles."""
+    m = PAGE_RANGE_RE.search(text)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        if 0 < b - a <= 30:
+            return list(range(a, b + 1))
+        return [a]
+    m = PAGE_LIST_RE.search(text)
+    if m:
+        return [int(m.group(1)), int(m.group(2))]
+    return sorted({int(x) for x in PAGE_ONE_RE.findall(text)})
+
+
+def extract_page_refs(card_html: str, chapter_n: int, section: str,
+                      covered: set) -> tuple[str, list[dict], list[dict]]:
+    """Add stable anchors to page-marked sub-headings of a card and build
+    page -> {chapter, section, anchor} refs from REAL page numbers in the
+    content (rule headings 'বই p.73', Check sub-headings, 問 (p.28) headings,
+    見本文 part labels). Pages in the card's meta range that no marker covers
+    fall back to a card-level ref so every book page in range is jumpable.
+    `covered` holds (chapter, section, page) already claimed by a marker."""
+    if not card_html.strip().startswith("<article"):
+        return card_html, [], []
+    frag = LH.fragment_fromstring(card_html, create_parent="div")
+    art = frag.xpath('.//article[contains(@class,"tnp-item")]')[0]
+    card_id = art.get("id") or f"tnp-card-{chapter_n}"
+    refs: list[dict] = []
+    fallback_refs: list[dict] = []
+    used_ids: set = set()
+    for el in art.iter():
+        if el.tag not in ("h5", "h6") and "tnp-partlabel" not in (el.get("class") or ""):
+            continue
+        pages = pages_from_text(clean_text(el))
+        if not pages:
+            continue
+        anchor = el.get("id")
+        if not anchor:
+            anchor = f"{card_id}-pg{pages[0]}"
+            base, k = anchor, 2
+            while anchor in used_ids:
+                anchor = f"{base}-{k}"
+                k += 1
+            el.set("id", anchor)
+        used_ids.add(anchor)
+        for p in pages:
+            refs.append({"p": p, "ch": chapter_n, "s": section, "a": anchor})
+            covered.add((chapter_n, section, p))
+    # Card-level fallback for meta pages no marker covered
+    meta = art.xpath('.//p[contains(@class,"tnp-meta")]')
+    if meta:
+        for p in pages_from_text(clean_text(meta[0])):
+            if (chapter_n, section, p) not in covered:
+                fallback_refs.append({"p": p, "ch": chapter_n, "s": section, "a": card_id})
+                covered.add((chapter_n, section, p))
+    return LH.tostring(art, encoding="unicode", method="html"), refs, fallback_refs
+
+
 def main() -> int:
     doc = LH.parse(str(SOURCE))
     sec = doc.xpath('//section[contains(@class,"tnp-section")]')[0]
@@ -351,6 +414,9 @@ def main() -> int:
 
     chapters_meta = []
     report = {"reading": {}}
+    marker_refs: list[dict] = []
+    fallback_refs: list[dict] = []
+    covered_pages: set = set()
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     for ch_div in sec.xpath('./div[contains(@class,"tnp-chapter")]'):
@@ -396,6 +462,9 @@ def main() -> int:
             else:
                 kind = "review"
             card_html, stats = transform_card(child, kind)
+            card_html, mrefs, frefs = extract_page_refs(card_html, n, kind, covered_pages)
+            marker_refs.extend(mrefs)
+            fallback_refs.extend(frefs)
             sections[kind].append(card_html)
             if kind == "reading":
                 report["reading"][n] = stats
@@ -414,12 +483,21 @@ def main() -> int:
              "counts": {k: len(v) for k, v in sections.items()}}
         )
 
+    page_refs = marker_refs + fallback_refs
+    distinct_pages = sorted({r["p"] for r in page_refs})
     (DATA_DIR / "index.json").write_text(
-        json.dumps({"chapters": chapters_meta, "aboutHtml": about_html}, ensure_ascii=False),
+        json.dumps({"chapters": chapters_meta, "aboutHtml": about_html,
+                    "pageRefs": page_refs}, ensure_ascii=False),
         encoding="utf-8",
     )
-    build_shell(about_html, chapters_meta)
-    print(json.dumps({"chapters": len(chapters_meta), "reading_stats": report["reading"]}, ensure_ascii=False))
+    build_shell(about_html, chapters_meta, page_refs)
+    print(json.dumps({"chapters": len(chapters_meta),
+                      "page_refs": len(page_refs),
+                      "marker_refs": len(marker_refs),
+                      "fallback_refs": len(fallback_refs),
+                      "distinct_pages": len(distinct_pages),
+                      "page_range": [distinct_pages[0], distinct_pages[-1]] if distinct_pages else None,
+                      "reading_stats": report["reading"]}, ensure_ascii=False))
     return 0
 
 
@@ -480,14 +558,51 @@ body[data-theme="dark"] .tnp-panel[data-panel="gr"]{background:rgba(23,31,50,.9)
 .tnp-prevnext button{flex:1;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);cursor:pointer;font-size:1rem}
 .tnp-prevnext button:disabled{opacity:.4;cursor:default}
 .tnp-loading{color:var(--muted);padding:24px 0}
-@media print{.tnp-sticky,.tnp-prevnext,.tnp-toggles{display:none}}
+.tnp-hero{position:relative;isolation:isolate;overflow:hidden;color:#f9fbff;border:1px solid #495993;border-radius:24px;padding:clamp(20px,5vw,44px);margin:0 0 12px;background:radial-gradient(ellipse at 92% 14%,#453783,transparent 60%),linear-gradient(120deg,#111b3b,#141e48 62%,#252252)}
+.tnp-brand{margin:0;color:#d4ddff;font-size:.8rem;letter-spacing:.14em;font-weight:700}
+.tnp-hero-title{margin:.12em 0;width:fit-content;font-size:clamp(2.1rem,7vw,3.6rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;background:linear-gradient(105deg,#fff 15%,#cbd3ff 55%,#a0e9ff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.tnp-hero-sub{margin:10px 0 0;color:#dde6ff;line-height:1.9}
+.tnp-hero-art{pointer-events:none;position:absolute;z-index:-1;inset:0 0 0 auto;width:min(58%,410px);opacity:.78;background:repeating-linear-gradient(125deg,transparent 0 23px,rgba(174,191,255,.13) 24px 25px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.tnp-orbit{position:absolute;top:50%;left:57%;width:clamp(110px,30vw,300px);aspect-ratio:1;border:1px solid rgba(163,200,255,.6);border-radius:50%;box-shadow:inset 0 0 32px rgba(117,160,255,.23),0 0 24px rgba(134,102,255,.31);background:conic-gradient(from 28deg,transparent,rgba(104,124,253,.29),transparent,rgba(103,223,255,.34),transparent);transform:translate(-50%,-50%) rotate(-18deg) scaleY(.55);animation:tnp-drift 1.4s cubic-bezier(.2,.75,.35,1) both}
+.tnp-orbit::before{content:"";position:absolute;inset:14%;border:1px solid rgba(168,219,255,.6);border-radius:inherit}
+.tnp-orbit::after{content:"";position:absolute;top:13%;right:14%;width:9px;aspect-ratio:1;border-radius:50%;background:#dcfbff;box-shadow:0 0 15px 5px #84cbff}
+@keyframes tnp-drift{from{transform:translate(-45%,-42%) rotate(-34deg) scaleY(.48);opacity:.45}to{transform:translate(-50%,-50%) rotate(-18deg) scaleY(.55);opacity:1}}
+@media (prefers-reduced-motion:reduce){.tnp-orbit{animation:none}}
+.tnp-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.tnp-controls .tnp-selwrap{flex:2 1 200px}
+.tnp-pageform{display:flex;gap:8px;align-items:flex-end;flex:1.4 1 170px}
+.tnp-pageform>label{font-weight:700;white-space:nowrap;padding-bottom:12px}
+.tnp-pageinput{flex:1;min-width:0;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-size:1rem;width:100%}
+.tnp-pageinput[aria-invalid="true"]{border-color:#d33;outline:2px solid rgba(221,51,51,.35)}
+.tnp-gobtn{min-height:48px;padding:10px 18px;border:1px solid #bfcaff;border-radius:10px;background:linear-gradient(145deg,#303966,#202b51);color:#fff;font-weight:700;cursor:pointer;font-size:1rem;white-space:nowrap}
+.tnp-status{margin:8px 0 0;color:var(--muted);line-height:1.8;font-size:.94rem}
+.tnp-status:empty{margin:0}
+.tnp-status[data-error="true"]{color:#c22f42;font-weight:700}
+body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
+.tnp-matches{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tnp-matches button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--text);cursor:pointer;font-size:.92rem;font-weight:700;line-height:1.7}
+.tnp-tab.active{background:linear-gradient(145deg,#303966,#202b51);color:#fff;border-color:#bfcaff}
+.tnp-jumphit{outline:3px solid #e8a13a;outline-offset:3px;border-radius:8px;transition:outline-color .3s}
+.tnp-item,.tnp-body h5,.tnp-body h6,.tnp-partlabel{scroll-margin-top:250px}
+@media (max-width:520px){.tnp-controls{flex-direction:column;align-items:stretch}.tnp-controls .tnp-selwrap,.tnp-pageform{flex:none}.tnp-pageform>label{padding-bottom:0}}
+@media print{.tnp-sticky,.tnp-prevnext,.tnp-toggles,.tnp-hero-art{display:none}}
 """
 
 SHELL_JS = """
 (function(){
   var SECTIONS=[['reading','<ruby>見本文<rt>みほんぶん</rt></ruby> পড়া'],['practice','やってみよう！ অনুশীলন'],['check','Check যাচাই'],['review','まとめ পরীক্ষা']];
+  var SECLABEL={reading:'<ruby>見本文<rt>みほんぶん</rt></ruby>',practice:'やってみよう！',check:'Check',review:'まとめ'};
   var meta=window.__TNP_CHAPTERS__||[];
+  var pageRefs=window.__TNP_PAGEREFS__||[];
+  var byPage={};
+  pageRefs.forEach(function(r){(byPage[r.p]=byPage[r.p]||[]).push(r);});
+  var pageNums=Object.keys(byPage).map(Number).sort(function(a,b){return a-b;});
+  var pageRange=pageNums.length?('p.'+pageNums[0]+'–p.'+pageNums[pageNums.length-1]):'';
   var sel=document.getElementById('tnpChapter');
+  var pageForm=document.getElementById('tnpPageForm');
+  var pageInput=document.getElementById('tnpPage');
+  var statusEl=document.getElementById('tnpStatus');
+  var matchesEl=document.getElementById('tnpMatches');
   var app=document.getElementById('tnpApp');
   var titleEl=document.getElementById('tnpChapterTitle');
   var tabsEl=document.getElementById('tnpTabs');
@@ -495,12 +610,16 @@ SHELL_JS = """
   var nextBtn=document.getElementById('tnpNext');
   var cache={};
   var state={ch:1,section:'reading'};
+  var pendingAnchor=null;
+  var pendingPage=null;
   try{
     var q=new URLSearchParams(location.search);
     var qc=parseInt(q.get('ch')||'1',10);
     if(qc>=1&&qc<=meta.length)state.ch=qc;
     var qs=q.get('section');
     if(SECTIONS.some(function(s){return s[0]===qs}))state.section=qs;
+    var qp=parseInt(q.get('page')||'',10);
+    if(qp&&byPage[qp])pendingPage=qp;
   }catch(e){}
   meta.forEach(function(c){
     var o=document.createElement('option');
@@ -508,17 +627,33 @@ SHELL_JS = """
     o.textContent=c.titleText+' • '+c.pages;
     sel.appendChild(o);
   });
+  var tabBtns=[];
   SECTIONS.forEach(function(s){
     var b=document.createElement('button');
     b.type='button';b.className='tnp-tab';b.dataset.section=s[0];
     b.setAttribute('role','tab');
     b.innerHTML=s[1];
-    b.addEventListener('click',function(){state.section=s[0];syncUrl();render();});
+    b.addEventListener('click',function(){state.section=s[0];clearMatches();syncUrl();render();});
     tabsEl.appendChild(b);
+    tabBtns.push(b);
   });
-  sel.addEventListener('change',function(){state.ch=parseInt(sel.value,10);syncUrl();render(true);});
-  prevBtn.addEventListener('click',function(){if(state.ch>1){state.ch--;syncUrl();render(true);}});
-  nextBtn.addEventListener('click',function(){if(state.ch<meta.length){state.ch++;syncUrl();render(true);}});
+  tabsEl.addEventListener('keydown',function(ev){
+    var idx=tabBtns.indexOf(document.activeElement);
+    if(idx<0)return;
+    var nxt=null;
+    if(ev.key==='ArrowRight')nxt=(idx+1)%tabBtns.length;
+    else if(ev.key==='ArrowLeft')nxt=(idx+tabBtns.length-1)%tabBtns.length;
+    else if(ev.key==='Home')nxt=0;
+    else if(ev.key==='End')nxt=tabBtns.length-1;
+    if(nxt===null)return;
+    ev.preventDefault();
+    tabBtns[nxt].focus();
+    state.section=tabBtns[nxt].dataset.section;
+    clearMatches();syncUrl();render();
+  });
+  sel.addEventListener('change',function(){state.ch=parseInt(sel.value,10);clearMatches();syncUrl();render(true);});
+  prevBtn.addEventListener('click',function(){if(state.ch>1){state.ch--;clearMatches();syncUrl();render(true);}});
+  nextBtn.addEventListener('click',function(){if(state.ch<meta.length){state.ch++;clearMatches();syncUrl();render(true);}});
   app.addEventListener('click',function(ev){
     var btn=ev.target.closest?ev.target.closest('.tnp-tgl'):null;
     if(!btn)return;
@@ -532,28 +667,93 @@ SHELL_JS = """
     btn.setAttribute('aria-expanded',String(open));
     btn.textContent=(open?'− ':'+ ')+(isBn?'অর্থ':'Grammar');
   });
+  function announce(msg,error){
+    statusEl.textContent=msg||'';
+    if(error){statusEl.setAttribute('data-error','true');}else{statusEl.removeAttribute('data-error');}
+  }
+  function clearMatches(){
+    matchesEl.hidden=true;
+    matchesEl.innerHTML='';
+  }
   function syncUrl(){
     try{
       var u=new URL(location.href);
       u.searchParams.set('ch',String(state.ch));
       u.searchParams.set('section',state.section);
+      if(pendingPage){u.searchParams.set('page',String(pendingPage));}else{u.searchParams.delete('page');}
       history.replaceState(null,'',u);
     }catch(e){}
   }
+  function jumpTo(anchor){
+    if(!anchor)return;
+    var el=document.getElementById(anchor);
+    if(!el)return;
+    el.scrollIntoView({block:'start'});
+    el.classList.add('tnp-jumphit');
+    setTimeout(function(){el.classList.remove('tnp-jumphit');},2200);
+  }
+  function gotoRef(ref,announceIt){
+    state.ch=ref.ch;
+    state.section=ref.s;
+    pendingAnchor=ref.a;
+    pendingPage=ref.p;
+    syncUrl();
+    render(false);
+    if(announceIt)announce('p.'+ref.p+' খোলা হয়েছে।');
+  }
+  function showMatches(refs,chosen){
+    clearMatches();
+    var others=refs.filter(function(r){return r!==chosen;});
+    if(!others.length)return;
+    others.forEach(function(r){
+      var b=document.createElement('button');
+      b.type='button';
+      b.innerHTML='p.'+r.p+' · অধ্যায় '+r.ch+' · '+(SECLABEL[r.s]||r.s);
+      b.addEventListener('click',function(){gotoRef(r,true);showMatches(refs,r);});
+      matchesEl.appendChild(b);
+    });
+    matchesEl.hidden=false;
+    announce('p.'+chosen.p+' খোলা হয়েছে। একই পৃষ্ঠার আরও অংশ নিচে বেছে নিতে পারবেন।');
+  }
+  pageForm.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var raw=(pageInput.value||'').normalize('NFKC').trim().replace(/[০-৯]/g,function(d){return String('০১২৩৪৫৬৭৮৯'.indexOf(d));});
+    var m=raw.match(/^(?:p[.]?[ \t]*)?([0-9]{1,3})$/i);
+    var page=m?parseInt(m[1],10):NaN;
+    var refs=page?byPage[page]:null;
+    if(!refs||!refs.length){
+      pageInput.setAttribute('aria-invalid','true');
+      announce(m?('এই পৃষ্ঠার কোনো content সূচিতে নেই। পাওয়া যাবে '+pageRange+'।'):('বইয়ের পৃষ্ঠা লিখুন, যেমন 72 বা ৭২।'),true);
+      pageInput.focus();
+      return;
+    }
+    pageInput.removeAttribute('aria-invalid');
+    var chosen=null;
+    for(var i=0;i<refs.length;i++){if(refs[i].ch===state.ch&&refs[i].s===state.section){chosen=refs[i];break;}}
+    if(!chosen){for(var j=0;j<refs.length;j++){if(refs[j].ch===state.ch){chosen=refs[j];break;}}}
+    if(!chosen)chosen=refs[0];
+    gotoRef(chosen,false);
+    showMatches(refs,chosen);
+    if(refs.length===1)announce('p.'+chosen.p+' খোলা হয়েছে।');
+  });
+  pageInput.addEventListener('input',function(){pageInput.removeAttribute('aria-invalid');});
   function render(scrollTop){
     sel.value=String(state.ch);
     var c=meta[state.ch-1];
     titleEl.innerHTML=c.titleHtml+' <span class="tnp-chapter-pages">'+c.pages+'</span>';
-    Array.prototype.forEach.call(tabsEl.children,function(b){
-      b.classList.toggle('active',b.dataset.section===state.section);
-      b.setAttribute('aria-selected',String(b.dataset.section===state.section));
+    tabBtns.forEach(function(b){
+      var on=b.dataset.section===state.section;
+      b.classList.toggle('active',on);
+      b.setAttribute('aria-selected',String(on));
+      b.tabIndex=on?0:-1;
     });
     prevBtn.disabled=state.ch<=1;
     nextBtn.disabled=state.ch>=meta.length;
     function show(data){
       var parts=data.sections[state.section]||[];
       app.innerHTML=parts.length?parts.join('\\n'):'<p class="tnp-loading">এই অধ্যায়ে এই অংশটি নেই।</p>';
-      if(scrollTop){document.querySelector('.tnp-sticky').scrollIntoView();}
+      if(pendingAnchor){var a=pendingAnchor;pendingAnchor=null;setTimeout(function(){jumpTo(a);},30);}
+      else if(scrollTop){document.querySelector('.tnp-sticky').scrollIntoView();}
     }
     if(cache[state.ch]){show(cache[state.ch]);return;}
     app.innerHTML='<p class="tnp-loading">লোড হচ্ছে…</p>';
@@ -563,11 +763,19 @@ SHELL_JS = """
       .catch(function(){app.innerHTML='<p class="tnp-loading">লোড করা যায়নি — connection দেখে আবার চেষ্টা করুন।</p>';});
   }
   render(false);
+  if(pendingPage&&byPage[pendingPage]){
+    var refs0=byPage[pendingPage];
+    var chosen0=refs0[0];
+    for(var k=0;k<refs0.length;k++){if(refs0[k].ch===state.ch&&refs0[k].s===state.section){chosen0=refs0[k];break;}}
+    gotoRef(chosen0,false);
+    showMatches(refs0,chosen0);
+    if(refs0.length===1)announce('p.'+chosen0.p+' খোলা হয়েছে।');
+  }
 })();
 """
 
 
-def build_shell(about_html: str, chapters_meta: list) -> None:
+def build_shell(about_html: str, chapters_meta: list, page_refs: list | None = None) -> None:
     src = SOURCE.read_text(encoding="utf-8")
     # Compact header: one-line subtitle
     src = re.sub(
@@ -580,12 +788,27 @@ def build_shell(about_html: str, chapters_meta: list) -> None:
         '<main id="main-content">\n'
         f'<style id="try-n3-passage-css">{SHELL_CSS}</style>\n'
         '<section class="tnp-section" id="try-n3-passage" aria-labelledby="tnp-heading">\n'
+        '<header class="tnp-hero">'
+        '<div class="tnp-hero-art" aria-hidden="true"><span class="tnp-orbit"></span></div>'
+        '<p class="tnp-brand">APONAR NIHON</p>'
+        '<p class="tnp-hero-title">N3 Passage</p>'
+        '<p class="tnp-hero-sub"><ruby>読解<rt>どっかい</rt></ruby> · TRY! N3 — অধ্যায় ধরে পড়ুন, অনুশীলন করুন, নিজেকে যাচাই করুন।</p>'
+        '</header>\n'
         '<p class="tnp-notice-line" id="tnp-heading">⚠️ এই page-এর সব উত্তর ব্যাকরণ ধরে ধরে derived — <strong>যাচাইকৃত নয়</strong>; বইয়ের আসল answer key আলাদা '
         '<ruby>別冊<rt>べっさつ</rt></ruby> (supplement) বইতে।</p>\n'
         f'<details class="tnp-about"><summary>About this book — বিস্তারিত হিসাব ও সীমাবদ্ধতা</summary>{about_html}</details>\n'
         '<div class="tnp-sticky">'
+        '<div class="tnp-controls">'
         '<label class="tnp-selwrap"><span>অধ্যায়</span>'
         '<select id="tnpChapter" aria-label="অধ্যায় বেছে নিন"></select></label>'
+        '<form class="tnp-pageform" id="tnpPageForm" novalidate>'
+        '<label for="tnpPage">বইয়ের পৃষ্ঠা</label>'
+        '<input class="tnp-pageinput" id="tnpPage" type="text" inputmode="numeric" autocomplete="off" placeholder="যেমন 72" aria-describedby="tnpStatus">'
+        '<button class="tnp-gobtn" type="submit">যান</button>'
+        '</form>'
+        '</div>'
+        '<p class="tnp-status" id="tnpStatus" role="status" aria-live="polite"></p>'
+        '<div class="tnp-matches" id="tnpMatches" role="group" aria-label="এই পৃষ্ঠার অংশগুলো" hidden></div>'
         '<div class="tnp-tabs" id="tnpTabs" role="tablist" aria-label="অংশ বেছে নিন"></div>'
         '</div>\n'
         '<h2 class="tnp-chapter-title" id="tnpChapterTitle"></h2>\n'
@@ -594,6 +817,7 @@ def build_shell(about_html: str, chapters_meta: list) -> None:
         '<button id="tnpNext" type="button">পরের অধ্যায় →</button></nav>\n'
         '</section>\n'
         f'<script>window.__TNP_CHAPTERS__={json.dumps(chapters_meta, ensure_ascii=False)};</script>\n'
+        f'<script>window.__TNP_PAGEREFS__={json.dumps(page_refs or [], ensure_ascii=False)};</script>\n'
         f'<script>{SHELL_JS}</script>\n'
         '</main>'
     )
