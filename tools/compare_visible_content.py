@@ -60,6 +60,10 @@ MOVED_PAGE_ARCHIVES = {
     "ssw-salary.html": "archive/ssw-salary-v1.html",
     "ssw-faq.html": "archive/ssw-faq-v1.html",
     "profile.html": "archive/profile-v1-pre-premium.html",
+    # TRY! N3 passage page deliberately rebuilt as a chapter-based app surface
+    # (Phase 1 redesign, PR #172); the previous page is preserved byte-for-byte
+    # in the archive below and in tools/content/n3-passage-source.html.
+    "n3-passage.html": "archive/n3-passage-pre-phase1-20261203.html",
 }
 
 
