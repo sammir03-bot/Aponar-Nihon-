@@ -136,8 +136,8 @@
       card.dataset.search = "halal food scanner barcode ingredient japan muslim হালাল খাবার স্ক্যান বারকোড 原材料 ハラール";
       card.dataset.searchIcon = "fa-barcode";
       card.innerHTML = '<span class="app-tool-icon"><i class="fa-solid fa-barcode" aria-hidden="true"></i></span><b></b><small></small><em class="app-tool-halal-badge">NEW</em>';
-      grid.insertBefore(card, grid.firstElementChild);
     }
+    grid.appendChild(card);
 
     var copy = halalCopy();
     var title = card.querySelector("b");
