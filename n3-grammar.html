@@ -282,6 +282,8 @@ header{background:
   color:#fff;background:rgba(255,255,255,.10);font:750 .88rem/1.2 inherit;outline:none;cursor:pointer}
 .part-select option{color:#171a38;background:#fff}
 .part-select:focus{border-color:rgba(255,255,255,.46);box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.rule-select{display:block;width:100%;margin-top:10px}
+.card.rule-jump{scroll-margin-top:88px;outline:4px solid rgba(105,89,232,.45);border-color:#8e7df4!important;box-shadow:0 0 0 6px rgba(105,89,232,.12),0 12px 32px rgba(26,31,73,.14)}
 #clearSearch{display:none}
 #clearSearch.is-visible{display:inline-flex}
 .result-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;
@@ -446,7 +448,7 @@ body[data-theme="dark"] .memory-trick{background:#2b2412;border-color:#53451d;co
 <link rel="canonical" href="https://app.aponar-nihon.workers.dev/n3-grammar">
 <link rel="stylesheet" href="/assets/css/n3-grammar-deep.css?v=20260828">
 </head><body>
-<a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a><header><div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div><div class="top"><p class="eyebrow">JLPT N3 • বাংলা Grammar Guide</p><h1>TRY! N3 — কখন ব্যবহার করবে + প্রতিটি Rule-এ ১০টি উদাহরণ</h1><div class="sub">১১৩টি Grammar • Rule বাছাই • Form কেন • কখন ব্যবহার/না-ব্যবহার • মোট ১,১৩০টি উদাহরণ • বাংলা অর্থ</div><div class="controls"><div class="search-wrap"><input id="q" placeholder="Grammar, বাংলা অর্থ বা form খুঁজুন…" type="search" aria-label="Grammar, বাংলা অর্থ বা form খুঁজুন" autocomplete="off"></div><select class="part-select" id="partSelect" aria-label="Grammar পার্ট বাছাই করুন"><option value="all">সব Part • ১১৩টি Grammar</option><option value="1">Part 01 • 第1章 初(はじ)めての富士登山(ふじとざん)</option><option value="2">Part 02 • 第2章 ぼくの犬(いぬ)、クロ</option><option value="3">Part 03 • 第3章 市民農園(しみんのうえん)の募集(ぼしゅう)</option><option value="4">Part 04 • 第4章 水泳大会(すいえいたいかい)</option><option value="5">Part 05 • 第5章 手作(てづく)りハムのレシピ</option><option value="6">Part 06 • 第6章 里山(さとやま)について</option><option value="7">Part 07 • 第7章 不動産屋(ふどうさんや)で</option><option value="8">Part 08 • 第8章 就職(しゅうしょく)の面接(めんせつ)</option><option value="9">Part 09 • 第9章 お花見(はなみ)</option><option value="10">Part 10 • 第10章 ゆきの選択(せんたく)</option><option value="11">Part 11 • 第11章 友(とも)だちのお見舞(みま)い</option></select><button id="clearSearch" type="button">Search মুছুন</button><button class="active" id="all">সব</button><button id="undone">বাকি</button><button onclick="location.hash='factory'">Form দেখো</button><button onclick="window.print()">Print/PDF</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button></div><div class="progress"><progress id="prog" max="113" value="0"></progress><span id="ptxt">0 / 113</span></div><div class="result-line"><span>টিপ: “/” চাপলে Search খুলবে • ESC চাপলে Search মুছবে</span><span id="resultCount">১১৩টি Grammar পাওয়া গেছে</span></div></div></header>
+<a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a><header><div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div><div class="top"><p class="eyebrow">JLPT N3 • বাংলা Grammar Guide</p><h1>TRY! N3 — কখন ব্যবহার করবে + প্রতিটি Rule-এ ১০টি উদাহরণ</h1><div class="sub">১১৩টি Grammar • Rule বাছাই • Form কেন • কখন ব্যবহার/না-ব্যবহার • মোট ১,১৩০টি উদাহরণ • বাংলা অর্থ</div><div class="controls"><div class="search-wrap"><input id="q" placeholder="Grammar, বাংলা অর্থ বা form খুঁজুন…" type="search" aria-label="Grammar, বাংলা অর্থ বা form খুঁজুন" autocomplete="off"></div><select class="part-select" id="partSelect" aria-label="Grammar পার্ট বাছাই করুন"><option value="all">সব Part • ১১৩টি Grammar</option><option value="1">Part 01 • 第1章 初(はじ)めての富士登山(ふじとざん)</option><option value="2">Part 02 • 第2章 ぼくの犬(いぬ)、クロ</option><option value="3">Part 03 • 第3章 市民農園(しみんのうえん)の募集(ぼしゅう)</option><option value="4">Part 04 • 第4章 水泳大会(すいえいたいかい)</option><option value="5">Part 05 • 第5章 手作(てづく)りハムのレシピ</option><option value="6">Part 06 • 第6章 里山(さとやま)について</option><option value="7">Part 07 • 第7章 不動産屋(ふどうさんや)で</option><option value="8">Part 08 • 第8章 就職(しゅうしょく)の面接(めんせつ)</option><option value="9">Part 09 • 第9章 お花見(はなみ)</option><option value="10">Part 10 • 第10章 ゆきの選択(せんたく)</option><option value="11">Part 11 • 第11章 友(とも)だちのお見舞(みま)い</option></select><button id="clearSearch" type="button">Search মুছুন</button><button class="active" id="all">সব</button><button id="undone">বাকি</button><button onclick="location.hash='factory'">Form দেখো</button><button onclick="window.print()">Print/PDF</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button></div><select class="part-select rule-select" id="ruleSelect" aria-label="Grammar Rule বাছাই করুন"><option value="">Rule বাছাই করুন… • ১১৩টি Rule</option></select><div class="progress"><progress id="prog" max="113" value="0"></progress><span id="ptxt">0 / 113</span></div><div class="result-line"><span>টিপ: “/” চাপলে Search খুলবে • ESC চাপলে Search মুছবে</span><span id="resultCount">১১৩টি Grammar পাওয়া গেছে</span></div></div></header>
 <nav class="part-nav"><div class="toc"><button class="chip active" data-filter="all"><span class="chip-no">সব Part</span><span class="chip-title">সব অধ্যায় • সকল Grammar</span></button><button class="chip" data-filter="1"><span class="chip-no">Part 01</span><span class="chip-title"><ruby>第1章<rt>だいいっしょう</rt></ruby> <ruby>初<rt>はじ</rt></ruby>めての<ruby>富士登山<rt>ふじとざん</rt></ruby></span></button><button class="chip" data-filter="2"><span class="chip-no">Part 02</span><span class="chip-title"><ruby>第2章<rt>だいにしょう</rt></ruby> ぼくの<ruby>犬<rt>いぬ</rt></ruby>、クロ</span></button><button class="chip" data-filter="3"><span class="chip-no">Part 03</span><span class="chip-title"><ruby>第3章<rt>だいさんしょう</rt></ruby> <ruby>市民農園<rt>しみんのうえん</rt></ruby>の<ruby>募集<rt>ぼしゅう</rt></ruby></span></button><button class="chip" data-filter="4"><span class="chip-no">Part 04</span><span class="chip-title"><ruby>第4章<rt>だいよんしょう</rt></ruby> <ruby>水泳大会<rt>すいえいたいかい</rt></ruby></span></button><button class="chip" data-filter="5"><span class="chip-no">Part 05</span><span class="chip-title"><ruby>第5章<rt>だいごしょう</rt></ruby> <ruby>手作<rt>てづく</rt></ruby>りハムのレシピ</span></button><button class="chip" data-filter="6"><span class="chip-no">Part 06</span><span class="chip-title"><ruby>第6章<rt>だいろくしょう</rt></ruby> <ruby>里山<rt>さとやま</rt></ruby>について</span></button><button class="chip" data-filter="7"><span class="chip-no">Part 07</span><span class="chip-title"><ruby>第7章<rt>だいななしょう</rt></ruby> <ruby>不動産屋<rt>ふどうさんや</rt></ruby>で</span></button><button class="chip" data-filter="8"><span class="chip-no">Part 08</span><span class="chip-title"><ruby>第8章<rt>だいはっしょう</rt></ruby> <ruby>就職<rt>しゅうしょく</rt></ruby>の<ruby>面接<rt>めんせつ</rt></ruby></span></button><button class="chip" data-filter="9"><span class="chip-no">Part 09</span><span class="chip-title"><ruby>第9章<rt>だいきゅうしょう</rt></ruby> お<ruby>花見<rt>はなみ</rt></ruby></span></button><button class="chip" data-filter="10"><span class="chip-no">Part 10</span><span class="chip-title"><ruby>第10章<rt>だいじゅっしょう</rt></ruby> ゆきの<ruby>選択<rt>せんたく</rt></ruby></span></button><button class="chip" data-filter="11"><span class="chip-no">Part 11</span><span class="chip-title"><ruby>第11章<rt>だいじゅういっしょう</rt></ruby> <ruby>友<rt>とも</rt></ruby>だちのお<ruby>見舞<rt>みま</rt></ruby>い</span></button></div></nav><main id="main-content"><section class="notice" aria-labelledby="quartet-course-title"><h2 id="quartet-course-title">QUARTET I বাংলা গ্রামার</h2><p>৬ অধ্যায়ের ৫৫টি গ্রামার, Form, ফুরিগানাসহ ১১০টি নিজস্ব উদাহরণ, অনুশীলন ও রিভিশন।</p><a class="map-link" href="/n3-quartet-grammar.html">QUARTET I পড়ুন →</a><p><a class="map-link" href="/n3-quartet-study-guide.html">প্যাসেজ ও চার দক্ষতার বাংলা গাইড →</a></p></section><section class="study-path" aria-label="দ্রুত পড়ার পদ্ধতি"><div class="study-intro"><span class="study-label">15 মিনিটের Study Loop</span><b>একটি Part, তিনটি ধাপ</b><p>মুখস্থ নয়—অর্থ থেকে sentence বানানোর অভ্যাস করুন।</p></div><div class="study-step"><span>১</span><b>বাংলা clue ধরুন</b><small>কী বলতে চান—কারণ, অনুমান, তুলনা নাকি পরামর্শ?</small></div><div class="study-step"><span>২</span><b>Formula মিলান</b><small>Verb/Noun কোন form-এ বসবে, সেটি একবার দেখে নিন।</small></div><div class="study-step"><span>৩</span><b>৩টি sentence বলুন</b><small>১০টি example থেকে ৩টি না দেখে নিজের মুখে বলুন।</small></div></section><section class="notice"><b>এই Version কীভাবে পড়বে: </b>একদিনে সব মুখস্থ করবে না। প্রথমে “কখন ব্যবহার করবে?” পড়ো, তারপর Formula দেখো, শেষে ১০টি উদাহরণের মধ্যে ৩টি নিজে বলো।</section>
 <section id="grammar-list">
 <section class="part-section" data-part="1" aria-labelledby="part-title-1"><div class="part-heading"><div><span class="part-kicker">Part 01</span><h2 id="part-title-1"><ruby>第1章<rt>だいいっしょう</rt></ruby> <ruby>初<rt>はじ</rt></ruby>めての<ruby>富士登山<rt>ふじとざん</rt></ruby></h2></div><div class="part-stats">0 শেখা • 10 বাকি</div></div><article class="card" data-ch="1" data-search="～始(はじ)める vます形＋始める কোনো কাজ শুরু করা। 雨(あめ)が降(ふ)り始(はじ)めました。 বৃষ্টি পড়া শুরু হয়েছে। vます形ের stem (ます বাদ) 食(た)べます → &lt;b&gt;ます বাদ&lt;/b&gt; → 食べ ＋ grammar। 行(い)きます → 行き ＋ grammar। します → し ＋ grammar。 হঠাৎ শুরু হলে ～出す-ও ব্যবহৃত হয়। " id="rule-1">
@@ -1504,6 +1506,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   const sections = [...document.querySelectorAll('.part-section')];
   const q = document.getElementById('q');
   const partSelect = document.getElementById('partSelect');
+  const ruleSelect = document.getElementById('ruleSelect');
   const chips = [...document.querySelectorAll('.chip[data-filter]')];
   const allButton = document.getElementById('all');
   const undoneButton = document.getElementById('undone');
@@ -1638,6 +1641,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     chips.forEach(chip => chip.classList.toggle('active', chip.dataset.filter === part));
     allButton.classList.toggle('active', part === 'all' && !onlyUndone);
     applyFilters();
+    syncRuleSelect();
     updatePartNavigation();
     if (shouldScroll) {
       document.getElementById('grammar-list').scrollIntoView({behavior:'smooth', block:'start'});
@@ -1665,6 +1669,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   }
 
   buildPartNavigation();
+  syncRuleSelect();
   q.addEventListener('input', applyFilters);
   q.addEventListener('keydown', event => {
     if (event.key === 'Escape' && q.value) {
@@ -1686,6 +1691,50 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     q.value = '';
     q.focus();
     applyFilters();
+  });
+
+  function bnDigits(value) { return String(value).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]); }
+  function rulePattern(card) {
+    const heading = card.querySelector('.head h2');
+    if (!heading) return '';
+    const clone = heading.cloneNode(true);
+    clone.querySelectorAll('rt, rp').forEach(node => node.remove());
+    return clone.textContent.trim();
+  }
+  function syncRuleSelect() {
+    if (!ruleSelect) return;
+    const current = ruleSelect.value;
+    const pool = part === 'all' ? cards : cards.filter(card => card.dataset.ch === part);
+    ruleSelect.innerHTML = '';
+    const placeholder = document.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = `Rule বাছাই করুন… • ${bnDigits(pool.length)}টি Rule`;
+    ruleSelect.appendChild(placeholder);
+    pool.forEach(card => {
+      const option = document.createElement('option');
+      option.value = card.id.replace('rule-', '');
+      const num = card.querySelector('.num')?.textContent.trim() || option.value;
+      option.textContent = `${num}. ${rulePattern(card)}`;
+      ruleSelect.appendChild(option);
+    });
+    ruleSelect.value = [...ruleSelect.options].some(option => option.value === current) ? current : '';
+  }
+  let highlightTimer = null;
+  ruleSelect.addEventListener('change', () => {
+    const id = ruleSelect.value;
+    if (!id) return;
+    const card = document.getElementById(`rule-${id}`);
+    if (!card) return;
+    q.value = '';
+    onlyUndone = false;
+    if (part !== 'all' && card.dataset.ch !== part) setPart(card.dataset.ch, false);
+    else applyFilters();
+    allButton.classList.toggle('active', part === 'all' && !onlyUndone);
+    ruleSelect.value = id;
+    card.classList.add('rule-jump');
+    card.scrollIntoView({behavior: 'smooth', block: 'start'});
+    clearTimeout(highlightTimer);
+    highlightTimer = setTimeout(() => card.classList.remove('rule-jump'), 2000);
   });
 
   document.addEventListener('keydown', event => {
