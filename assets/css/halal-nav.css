@@ -11,13 +11,13 @@
 
 /* Home grid: first row stays N5/N4/N3/N2 (RUN 44, 2026-11-24: N2 takes
    the Quiz tile's former first-row slot; Quiz falls back to the default
-   order group); Halal starts the second row. */
+   order group); Halal goes last in the grid (user request, 2026-12-03). */
 body[data-page="home"] .app-tools-grid>.app-tool{order:2}
 body[data-page="home"] .app-tools-grid>.app-tool[href="/n5.html"],
 body[data-page="home"] .app-tools-grid>.app-tool[href="/n4.html"],
 body[data-page="home"] .app-tools-grid>.app-tool[href="/n3.html"],
 body[data-page="home"] .app-tools-grid>.app-tool[href="/n2.html"]{order:0}
-body[data-page="home"] .app-tools-grid>.app-tool-halal{order:1!important;grid-row:auto!important;grid-column:auto!important}
+body[data-page="home"] .app-tools-grid>.app-tool-halal{order:3!important;grid-row:auto!important;grid-column:auto!important}
 
 /* Halal tile follows the same visual language as the other important sections. */
 .app-tool-halal{position:relative!important;min-width:0!important;overflow:hidden!important;align-self:stretch!important}
@@ -256,5 +256,5 @@ body[data-page="home"] .app-dock-link.active i{
   body[data-page="home"] .app-tool,body[data-page="home"] .app-quick-item{transition:none!important}
 }
 
-/* Keep the scanner at the start of row two at every grid width. */
-body[data-page="home"] .app-tools-grid>.app-tool-halal{grid-row:2!important;grid-column:1!important}
+/* The scanner flows with the grid order (last) at every grid width — no fixed placement. */
+body[data-page="home"] .app-tools-grid>.app-tool-halal{grid-row:auto!important;grid-column:auto!important}
