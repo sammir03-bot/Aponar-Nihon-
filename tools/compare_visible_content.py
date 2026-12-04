@@ -47,7 +47,12 @@ MOVED_PAGE_ARCHIVES = {
     # ruby furigana, which splits that one visible text node; the outgoing
     # version is preserved byte-for-byte in the archive below (the earlier
     # pre-masterclass archive remains in archive/ for history).
-    "n3.html": "archive/n3-pre-deepcard-20261204.html",
+    # The remaining eight /n3 library cards then received the same Codex
+    # design system (user-approved 2026-12-04); the 語彙/漢字/読解 eyebrows and
+    # the 語彙 title gained real ruby furigana, splitting those visible text
+    # nodes, so the pointer now names the pre-all-cards archive (the
+    # pre-deepcard archive above remains in archive/ for history).
+    "n3.html": "archive/n3-pre-allcards-20261204.html",
     "n3-quartet-grammar.html": "archive/n3-quartet-grammar-pre-masterclass-20261020.html",
     "n3-matome-grammar.html": "archive/n3-matome-grammar-v1.html",
     "quiz.html": "archive/quiz-hub-pre-repair-20261007.html",
