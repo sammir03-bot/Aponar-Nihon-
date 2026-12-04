@@ -89,37 +89,6 @@ html body.app-page[data-page="home"] .app-dock-link.active i{
   background:linear-gradient(145deg,#28a4ff,#145be9)!important;
   box-shadow:0 0 0 3px rgba(50,143,255,.16),0 8px 22px rgba(18,87,225,.52),0 0 30px rgba(50,143,255,.34)!important;
 }
-html body.app-page[data-page="home"] .app-main::before{
-  content:"A\A Brighter\A Future\A in Japan";
-  white-space:pre;
-  position:fixed;
-  right:9px;
-  top:178px;
-  z-index:0;
-  pointer-events:none;
-  color:rgba(205,220,255,.32);
-  font-family:cursive;
-  font-size:.72rem;
-  line-height:1.25;
-  transform:rotate(-5deg);
-  text-align:right;
-  text-shadow:0 0 18px rgba(82,132,255,.26);
-}
-html body.app-page[data-page="home"] .app-main::after{
-  content:"一歩ずつ\A夢へ";
-  white-space:pre;
-  position:fixed;
-  right:12px;
-  bottom:110px;
-  z-index:0;
-  pointer-events:none;
-  color:rgba(224,229,255,.38);
-  font-family:"Noto Sans JP",sans-serif;
-  font-size:.72rem;
-  line-height:1.25;
-  text-align:right;
-  text-shadow:0 0 18px rgba(92,115,255,.30);
-}
 @media(max-width:620px){
   html body.app-page[data-page="home"] .app-topbar{height:78px!important}
   html body.app-page[data-page="home"] .app-brand img{width:50px!important;height:50px!important;flex-basis:50px!important}
