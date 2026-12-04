@@ -624,7 +624,7 @@ SHELL_JS = """
   meta.forEach(function(c){
     var o=document.createElement('option');
     o.value=String(c.n);
-    o.textContent=c.titleText+' • '+c.pages;
+    o.textContent=c.titleHtml.replace(/<ruby>(.*?)<rt>(.*?)<\/rt><\/ruby>/g,'$1($2)').replace(/<[^>]+>/g,'')+' • '+c.pages;
     sel.appendChild(o);
   });
   var tabBtns=[];
@@ -774,6 +774,90 @@ SHELL_JS = """
 })();
 """
 
+# Codex reading UI (2026-12-04): "where am I" progress row inside the sticky
+# bar — current book page + visited-card progress. Additive chrome only;
+# all wording is filled in at runtime, so the static shell gains no text.
+SHELL_PROGRESS_JS = """
+(function(){
+  var box=document.getElementById('tnpProgress');
+  var app=document.getElementById('tnpApp');
+  var sticky=document.querySelector('.tnp-sticky');
+  if(!box||!app)return;
+  var pageEl=document.getElementById('tnpProgPage');
+  var fillEl=document.getElementById('tnpProgFill');
+  var countEl=document.getElementById('tnpProgCount');
+  var visited=new WeakSet();
+  var visitedCount=0;
+  var candidates=[];
+  var tracked=[];
+  var io=null;
+  function pageFromId(id){var m=/pg(\\d+)/.exec(id||'');return m?m[1]:null;}
+  function firstPageInside(el){
+    var marked=el.querySelectorAll('[id]');
+    for(var i=0;i<marked.length;i++){var p=pageFromId(marked[i].id);if(p)return p;}
+    return null;
+  }
+  function collect(){
+    candidates=[];tracked=[];visitedCount=0;
+    var all=app.querySelectorAll('.tnp-sentence,.tnp-item');
+    var i,el;
+    for(i=0;i<all.length;i++){
+      el=all[i];
+      if(el.classList.contains('tnp-item')&&el.querySelector('.tnp-sentence'))continue;
+      candidates.push(el);
+    }
+    var lastPage=null;
+    var walk=app.querySelectorAll('.tnp-item,.tnp-sentence,.tnp-partlabel');
+    for(i=0;i<walk.length;i++){
+      el=walk[i];
+      var own=pageFromId(el.id);
+      if(own)lastPage=own;
+      var page=own||firstPageInside(el)||lastPage;
+      if(page)tracked.push({el:el,page:page});
+    }
+    if(io){io.disconnect();io=null;}
+    if('IntersectionObserver' in window){
+      var topOff=sticky?Math.round(sticky.getBoundingClientRect().height):0;
+      io=new IntersectionObserver(function(entries){
+        for(var k=0;k<entries.length;k++){
+          if(entries[k].isIntersecting&&!visited.has(entries[k].target)){
+            visited.add(entries[k].target);visitedCount++;
+          }
+        }
+        update();
+      },{rootMargin:'-'+topOff+'px 0px 0px 0px',threshold:0.02});
+      candidates.forEach(function(el){io.observe(el);});
+    }
+    update();
+  }
+  function update(){
+    var total=candidates.length;
+    if(!total){box.hidden=true;return;}
+    box.hidden=false;
+    countEl.textContent=visitedCount+'/'+total+' দেখা হয়েছে';
+    fillEl.style.width=(total?Math.round(visitedCount/total*100):0)+'%';
+    var limit=(sticky?sticky.getBoundingClientRect().bottom:0)+16;
+    var cur=null;
+    for(var i=0;i<tracked.length;i++){
+      if(tracked[i].el.getBoundingClientRect().top<=limit)cur=tracked[i].page;
+    }
+    if(cur){pageEl.textContent='বইয়ের p.'+cur;pageEl.style.display='';}
+    else{pageEl.textContent='';pageEl.style.display='none';}
+  }
+  var raf=0;
+  function onScroll(){
+    if(raf)return;
+    raf=requestAnimationFrame(function(){raf=0;update();});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if('MutationObserver' in window){
+    new MutationObserver(function(){collect();}).observe(app,{childList:true});
+  }
+  collect();
+})();
+"""
+
 
 def build_shell(about_html: str, chapters_meta: list, page_refs: list | None = None) -> None:
     src = SOURCE.read_text(encoding="utf-8")
@@ -784,8 +868,17 @@ def build_shell(about_html: str, chapters_meta: list, page_refs: list | None = N
         src, count=1, flags=re.S,
     )
     options_note = ""
+    # Codex reading UI (2026-12-04): the preserved source's footer writes
+    # 別冊 without the ruby furigana the rest of the page already carries;
+    # add it so the generated shell renders 0 bare kanji.
+    src = src.replace(
+        'আলাদা 別冊 (supplement)',
+        'আলাদা <ruby>別冊<rt>べっさつ</rt></ruby> (supplement)',
+        1,
+    )
     main = (
         '<main id="main-content">\n'
+        '<link rel="stylesheet" href="/assets/css/n3-passage-codex.css?v=20261204">\n'
         f'<style id="try-n3-passage-css">{SHELL_CSS}</style>\n'
         '<section class="tnp-section" id="try-n3-passage" aria-labelledby="tnp-heading">\n'
         '<header class="tnp-hero">'
@@ -809,6 +902,7 @@ def build_shell(about_html: str, chapters_meta: list, page_refs: list | None = N
         '</div>'
         '<p class="tnp-status" id="tnpStatus" role="status" aria-live="polite"></p>'
         '<div class="tnp-matches" id="tnpMatches" role="group" aria-label="এই পৃষ্ঠার অংশগুলো" hidden></div>'
+        '<div class="tnp-progress" id="tnpProgress" hidden><span class="tnp-prog-page" id="tnpProgPage"></span><span class="tnp-prog-track" aria-hidden="true"><span class="tnp-prog-fill" id="tnpProgFill"></span></span><span class="tnp-prog-count" id="tnpProgCount" role="status"></span></div>'
         '<div class="tnp-tabs" id="tnpTabs" role="tablist" aria-label="অংশ বেছে নিন"></div>'
         '</div>\n'
         '<h2 class="tnp-chapter-title" id="tnpChapterTitle"></h2>\n'
@@ -819,6 +913,7 @@ def build_shell(about_html: str, chapters_meta: list, page_refs: list | None = N
         f'<script>window.__TNP_CHAPTERS__={json.dumps(chapters_meta, ensure_ascii=False)};</script>\n'
         f'<script>window.__TNP_PAGEREFS__={json.dumps(page_refs or [], ensure_ascii=False)};</script>\n'
         f'<script>{SHELL_JS}</script>\n'
+        f'<script id="tnp-progress-js">{SHELL_PROGRESS_JS}</script>\n'
         '</main>'
     )
     out = re.sub(r'<main id="main-content">.*?</main>', lambda m: main, src, count=1, flags=re.S)

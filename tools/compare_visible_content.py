@@ -78,7 +78,12 @@ MOVED_PAGE_ARCHIVES = {
     # each outgoing version is preserved byte-for-byte in an archive below
     # (pre-Phase-1 full page: archive/n3-passage-pre-phase1-20261203.html and
     # tools/content/n3-passage-source.html).
-    "n3-passage.html": "archive/n3-passage-phase1-20261203.html",
+    # The Codex reading UI then restyled the page (user-approved 2026-12-04,
+    # presentation only): the footer's 別冊 gained the same ruby furigana the
+    # page's other 別冊 instances already carry, which splits that one
+    # visible text node, so the pointer now names the pre-Codex-UI archive
+    # (the phase1 archive above remains in archive/ for history).
+    "n3-passage.html": "archive/n3-passage-pre-codex-ui-20261204.html",
 }
 
 
