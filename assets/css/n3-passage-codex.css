@@ -1,0 +1,317 @@
+/* TRY! N3 Passage — Codex reading UI (user-approved 2026-12-04).
+   Presentation only: scoped to #try-n3-passage, no content changes.
+   Palette matches the approved demo; every variable is defined here. */
+#try-n3-passage {
+  --tnp-bg: linear-gradient(155deg, #172943, #101C32 48%, #0B1528);
+  --tnp-hero: linear-gradient(135deg, #1D3B58, #182841 52%, #171B34);
+  --tnp-cta: linear-gradient(105deg, #A9E7FF, #B9D6FF 57%, #D0C8FF);
+  --tnp-cta-mid: #B9D6FF;
+  --tnp-ink: #0B1B32;
+  --tnp-text: #F3F7FF;
+  --tnp-muted: #B8C7DD;
+  --tnp-ruby: #C5D7FF;
+  --tnp-card: linear-gradient(180deg, #172943, #14273F);
+  --tnp-border: rgba(185, 214, 255, .18);
+  --tnp-green-bg: #10352F;
+  --tnp-green-border: #499783;
+  --tnp-green-text: #B8FFE7;
+  --tnp-usage: #9DBDFF;
+  --tnp-formation: #83D5DC;
+  --tnp-nuance: #C5B4F7;
+  --tnp-memory: #E1CD8E;
+  --tnp-mistake: #F0A6B0;
+
+  background: var(--tnp-bg);
+  color: var(--tnp-text);
+  border: 1px solid var(--tnp-border);
+  border-radius: 24px;
+  padding: 14px 12px 8px;
+}
+#try-n3-passage rt { color: var(--tnp-ruby); }
+#try-n3-passage a { color: #A9E7FF; }
+
+/* Centred reading column (~640px content measure) */
+#try-n3-passage #tnpApp,
+#try-n3-passage .tnp-chapter-title,
+#try-n3-passage .tnp-prevnext,
+#try-n3-passage .tnp-about,
+#try-n3-passage .tnp-notice-line {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero */
+#try-n3-passage .tnp-hero {
+  background:
+    radial-gradient(ellipse at 88% 8%, rgba(47, 111, 176, .55), transparent 55%),
+    radial-gradient(ellipse at 8% 96%, rgba(106, 85, 184, .45), transparent 55%),
+    var(--tnp-hero);
+  border-color: var(--tnp-border);
+  color: var(--tnp-text);
+}
+#try-n3-passage .tnp-brand { color: var(--tnp-green-text); }
+#try-n3-passage .tnp-hero-sub { color: var(--tnp-muted); }
+
+/* Notice + about */
+#try-n3-passage .tnp-notice-line {
+  background: rgba(225, 205, 142, .12);
+  color: #F5EDCB;
+  border: 1px solid var(--tnp-border);
+  border-left: 5px solid var(--tnp-memory);
+}
+#try-n3-passage .tnp-notice-line rt { color: var(--tnp-ruby); }
+#try-n3-passage .tnp-about {
+  background: rgba(13, 26, 48, .55) !important;
+  border-color: var(--tnp-border) !important;
+  color: var(--tnp-text);
+  padding: 4px 14px 10px !important;
+}
+#try-n3-passage .tnp-sub { color: var(--tnp-muted); }
+#try-n3-passage .tnp-alert {
+  background: rgba(225, 205, 142, .12);
+  color: #F5EDCB;
+  border-color: var(--tnp-border);
+  border-left-color: var(--tnp-memory);
+}
+
+/* Sticky "where am I" bar */
+#try-n3-passage .tnp-sticky {
+  background: rgba(11, 21, 40, .92);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--tnp-border);
+  border-radius: 16px;
+  padding: 10px 10px 8px;
+}
+#try-n3-passage .tnp-selwrap > span { color: var(--tnp-text); }
+#try-n3-passage #tnpChapter,
+#try-n3-passage .tnp-pageinput {
+  background: #0D1A30;
+  border: 1px solid rgba(185, 214, 255, .32);
+  border-radius: 12px;
+  color: var(--tnp-text);
+  min-height: 48px;
+}
+#try-n3-passage .tnp-pageform > label { color: var(--tnp-text); }
+/* The legacy premium shell styles every <button> with !important white
+   styling; the declarations marked !important below are the scoped
+   counterweights that let the approved design reach this page's buttons. */
+#try-n3-passage .tnp-gobtn {
+  background: var(--tnp-cta) !important;
+  color: var(--tnp-ink) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  min-height: 48px;
+  font-weight: 800;
+}
+#try-n3-passage .tnp-status { color: var(--tnp-muted); }
+#try-n3-passage .tnp-status[data-error="true"] { color: #FF9AA5; }
+#try-n3-passage .tnp-matches button {
+  background: rgba(11, 21, 40, .55) !important;
+  border-color: rgba(185, 214, 255, .32) !important;
+  color: var(--tnp-text) !important;
+  border-radius: 999px !important;
+}
+
+/* Tabs */
+#try-n3-passage .tnp-tab {
+  background: transparent !important;
+  border-color: transparent !important;
+  border-bottom: 3px solid transparent !important;
+  border-radius: 10px 10px 0 0 !important;
+  color: var(--tnp-muted) !important;
+  min-height: 48px;
+  box-shadow: none !important;
+}
+#try-n3-passage .tnp-tab.active {
+  background: #1A2C49 !important;
+  color: var(--tnp-text) !important;
+  border-color: transparent !important;
+  border-bottom: 3px solid var(--tnp-cta-mid) !important;
+  box-shadow: none !important;
+}
+
+/* Progress row (new additive chrome; text is filled by tnp-progress-js) */
+#try-n3-passage .tnp-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: .85rem;
+  color: var(--tnp-muted);
+}
+#try-n3-passage .tnp-progress[hidden] { display: none; }
+#try-n3-passage .tnp-prog-page {
+  font-weight: 700;
+  color: var(--tnp-text);
+  white-space: nowrap;
+}
+#try-n3-passage .tnp-prog-track {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: #243650;
+  overflow: hidden;
+}
+#try-n3-passage .tnp-prog-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: var(--tnp-cta);
+  transition: width .3s ease;
+}
+#try-n3-passage .tnp-prog-count { white-space: nowrap; }
+
+/* Chapter title */
+#try-n3-passage .tnp-chapter-title {
+  color: var(--tnp-text);
+  border-bottom: 3px solid var(--tnp-cta-mid);
+}
+#try-n3-passage .tnp-chapter-pages { color: var(--tnp-muted); }
+#try-n3-passage .tnp-grouplabel,
+#try-n3-passage .tnp-partlabel { color: var(--tnp-usage); }
+#try-n3-passage .tnp-loading { color: var(--tnp-muted); }
+
+/* Cards */
+#try-n3-passage .tnp-item {
+  background: var(--tnp-card);
+  border: 1px solid var(--tnp-border);
+  border-radius: 18px;
+  padding: 20px 16px 18px;
+  margin-bottom: 16px;
+}
+#try-n3-passage .tnp-badge {
+  background: var(--tnp-green-bg);
+  border: 1px solid var(--tnp-green-border);
+  color: var(--tnp-green-text);
+}
+#try-n3-passage .tnp-item-title { color: var(--tnp-text); }
+#try-n3-passage .tnp-meta { color: var(--tnp-muted); }
+
+/* Body copy inside cards */
+#try-n3-passage .tnp-body { color: var(--tnp-text); line-height: 1.9; }
+#try-n3-passage .tnp-body h5 { border-bottom-color: var(--tnp-border); color: var(--tnp-text); }
+#try-n3-passage .tnp-body h6 { color: var(--tnp-usage); }
+#try-n3-passage .tnp-bn { color: var(--tnp-muted); }
+#try-n3-passage .tnp-body blockquote {
+  background: rgba(157, 189, 255, .09);
+  border-left-color: var(--tnp-usage);
+  color: var(--tnp-text);
+}
+#try-n3-passage .tnp-body blockquote.tnp-warn {
+  background: rgba(225, 205, 142, .12);
+  border-left-color: var(--tnp-memory);
+  color: #F5EDCB;
+}
+#try-n3-passage .tnp-blank { color: #A9E7FF; border-bottom-color: #A9E7FF; }
+#try-n3-passage .tnp-body th,
+#try-n3-passage .tnp-body td { border-color: var(--tnp-border) !important; }
+#try-n3-passage .tnp-body th {
+  background: rgba(157, 189, 255, .10) !important;
+  color: var(--tnp-text) !important;
+}
+#try-n3-passage .tnp-hr { border-top-color: var(--tnp-border); }
+
+/* Answer reveal */
+#try-n3-passage .tnp-answer {
+  background: rgba(184, 255, 231, .10);
+  border: 1px solid var(--tnp-green-border);
+  color: #DFFFEF;
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+
+/* Reading sentences: one card per sentence */
+#try-n3-passage .tnp-sentence {
+  border: 1px solid rgba(185, 214, 255, .12);
+  border-radius: 14px;
+  background: rgba(13, 26, 48, .45);
+  padding: 14px 14px 12px;
+  margin-top: 12px;
+}
+#try-n3-passage .tnp-slabel {
+  background: rgba(157, 189, 255, .14);
+  color: var(--tnp-usage);
+}
+#try-n3-passage .tnp-jp {
+  font-size: 19px;
+  line-height: 2.2;
+  font-weight: 700;
+}
+@media (min-width: 640px) {
+  #try-n3-passage .tnp-jp { font-size: 21px; }
+}
+
+/* Toggles: pill buttons, CTA gradient when open */
+#try-n3-passage .tnp-tgl {
+  min-height: 40px;
+  padding: 8px 16px !important;
+  border: 1px solid rgba(185, 214, 255, .35) !important;
+  border-radius: 999px !important;
+  background: rgba(11, 21, 40, .55) !important;
+  color: var(--tnp-text) !important;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none !important;
+}
+#try-n3-passage .tnp-tgl[aria-expanded="true"] {
+  background: var(--tnp-cta) !important;
+  color: var(--tnp-ink) !important;
+  border-color: transparent !important;
+}
+
+/* Panels: meaning = usage left border; grammar = bordered usage-accent panel */
+#try-n3-passage .tnp-panel[data-panel="bn"] {
+  border-left: 3px solid var(--tnp-usage);
+  background: rgba(157, 189, 255, .09);
+  border-radius: 0 10px 10px 0;
+  padding: 12px 14px;
+}
+#try-n3-passage .tnp-panel[data-panel="gr"] {
+  background: rgba(157, 189, 255, .07);
+  border: 1px solid var(--tnp-usage);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+/* Accordions (the legacy shell also force-styles every <details>) */
+#try-n3-passage .tnp-acc {
+  background: var(--tnp-card) !important;
+  border-color: var(--tnp-border) !important;
+  color: var(--tnp-text);
+  padding: 4px 14px 10px !important;
+}
+
+/* Prev / next chapter */
+#try-n3-passage .tnp-prevnext button {
+  background: rgba(13, 26, 48, .55) !important;
+  border-color: rgba(185, 214, 255, .32) !important;
+  color: var(--tnp-text) !important;
+  border-radius: 12px !important;
+  min-height: 48px;
+}
+
+/* Keep jump targets clear of the taller sticky bar */
+#try-n3-passage .tnp-item,
+#try-n3-passage .tnp-body h5,
+#try-n3-passage .tnp-body h6,
+#try-n3-passage .tnp-partlabel { scroll-margin-top: 300px; }
+
+@media (prefers-reduced-motion: reduce) {
+  #try-n3-passage .tnp-prog-fill { transition: none; }
+}
+
+@media print {
+  #try-n3-passage { background: #fff; color: #000; border: 0; }
+  #try-n3-passage .tnp-item,
+  #try-n3-passage .tnp-sentence,
+  #try-n3-passage .tnp-acc { background: #fff; border-color: #ccc; }
+  #try-n3-passage .tnp-body,
+  #try-n3-passage .tnp-chapter-title,
+  #try-n3-passage .tnp-item-title { color: #000; }
+  #try-n3-passage .tnp-bn,
+  #try-n3-passage .tnp-meta { color: #333; }
+  #try-n3-passage rt { color: #333; }
+}

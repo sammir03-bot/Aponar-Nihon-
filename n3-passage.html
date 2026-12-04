@@ -449,6 +449,7 @@ body[data-theme="dark"] .memory-trick{background:#2b2412;border-color:#53451d;co
 <body>
 <a class="skip-link" href="#try-n3-passage">Passage তালিকায় যান</a><header><div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div><div class="top"><p class="eyebrow">JLPT N3 • বাংলা Reading Guide</p><h1>Try n3 passage — TRY! N3-এর সব passage, sample text ও exercise</h1><div class="sub">অধ্যায় ধরে passage পড়ুন, অনুশীলন করুন, নিজেকে যাচাই করুন — বইয়ের page নম্বরসহ।</div><div class="controls"><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button onclick="window.print()">Print/PDF</button></div></div></header>
 <main id="main-content">
+<link rel="stylesheet" href="/assets/css/n3-passage-codex.css?v=20261204">
 <style id="try-n3-passage-css">
 .tnp-section{margin:0 0 14px}
 body[data-theme="dark"] .tnp-section{background:#0c111d;border:1px solid var(--line);border-radius:16px;padding:12px 12px 4px}
@@ -539,7 +540,7 @@ body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
 <header class="tnp-hero"><div class="tnp-hero-art" aria-hidden="true"><span class="tnp-orbit"></span></div><p class="tnp-brand">APONAR NIHON</p><p class="tnp-hero-title">N3 Passage</p><p class="tnp-hero-sub"><ruby>読解<rt>どっかい</rt></ruby> · TRY! N3 — অধ্যায় ধরে পড়ুন, অনুশীলন করুন, নিজেকে যাচাই করুন।</p></header>
 <p class="tnp-notice-line" id="tnp-heading">⚠️ এই page-এর সব উত্তর ব্যাকরণ ধরে ধরে derived — <strong>যাচাইকৃত নয়</strong>; বইয়ের আসল answer key আলাদা <ruby>別冊<rt>べっさつ</rt></ruby> (supplement) বইতে।</p>
 <details class="tnp-about"><summary>About this book — বিস্তারিত হিসাব ও সীমাবদ্ধতা</summary><p class="tnp-sub">এই section-এ TRY! N3 বইয়ের rules (উপরের 113টি) ছাড়া বাকি সবকিছু অধ্যায় ধরে সাজানো: 21টি <ruby>見本文<rt>みほんぶん</rt></ruby> অংশ (11টি file), 97টি やってみよう！ block-এ 363টি item, 21টি Check set-এ 104টি item, আর まとめの<ruby>問題<rt>もんだい</rt></ruby> — <ruby>問題<rt>もんだい</rt></ruby>1-এ 85টি, <ruby>問題<rt>もんだい</rt></ruby>2-তে 36টি, <ruby>問題<rt>もんだい</rt></ruby>3-তে 9টি passage-এ 35টি — মোট <strong>623টি scored item</strong>। প্রতিটা item-এর সঙ্গে বইয়ের পৃষ্ঠা নম্বর দেওয়া আছে।</p><div class="tnp-alert">⚠️ <strong>উত্তর সম্পর্কে সতর্কতা:</strong> এই বইয়ের আসল উত্তরমালা (answer key) আছে আলাদা <ruby>別冊<rt>べっさつ</rt></ruby> (supplement) বইতে (<ruby>別冊<rt>べっさつ</rt></ruby> pp.1–19), যেটা আমাদের কাছে থাকা PDF-তে নেই। তাই এই section-এর <strong>সব উত্তর 「যাচাইকৃত নয় — derived」</strong> — ব্যাকরণের নিয়ম ধরে ধরে বের করা, প্রতিটা উত্তরের পাশে কারণসহ ব্যাখ্যা দেওয়া আছে। পরে supplement হাতে পেলে মিলিয়ে নেওয়া যাবে।<br>ℹ️ প্রতিটা অধ্যায়ের <ruby>問題<rt>もんだい</rt></ruby>4 〈<ruby>聴解<rt>ちょうかい</rt></ruby>〉 (মোট 42টি শোনার প্রশ্ন) এখানে দেওয়া গেল না — শোনার script আছে <ruby>別冊<rt>べっさつ</rt></ruby>-এ আর audio CD-তে, দুটোই এই PDF-তে নেই।</div><h3>ধরন ধরে হিসাব</h3><ul><li><ruby>見本文<rt>みほんぶん</rt></ruby> 21 অংশ</li><li>やってみよう！ 97 block • 363 item</li><li>Check 21 set • 104 item</li><li><ruby>問題<rt>もんだい</rt></ruby>1: 85টি</li><li><ruby>問題<rt>もんだい</rt></ruby>2: 36টি</li><li><ruby>問題<rt>もんだい</rt></ruby>3 passage: 9টি • 35টি প্রশ্ন</li></ul></details>
-<div class="tnp-sticky"><div class="tnp-controls"><label class="tnp-selwrap"><span>অধ্যায়</span><select id="tnpChapter" aria-label="অধ্যায় বেছে নিন"></select></label><form class="tnp-pageform" id="tnpPageForm" novalidate><label for="tnpPage">বইয়ের পৃষ্ঠা</label><input class="tnp-pageinput" id="tnpPage" type="text" inputmode="numeric" autocomplete="off" placeholder="যেমন 72" aria-describedby="tnpStatus"><button class="tnp-gobtn" type="submit">যান</button></form></div><p class="tnp-status" id="tnpStatus" role="status" aria-live="polite"></p><div class="tnp-matches" id="tnpMatches" role="group" aria-label="এই পৃষ্ঠার অংশগুলো" hidden></div><div class="tnp-tabs" id="tnpTabs" role="tablist" aria-label="অংশ বেছে নিন"></div></div>
+<div class="tnp-sticky"><div class="tnp-controls"><label class="tnp-selwrap"><span>অধ্যায়</span><select id="tnpChapter" aria-label="অধ্যায় বেছে নিন"></select></label><form class="tnp-pageform" id="tnpPageForm" novalidate><label for="tnpPage">বইয়ের পৃষ্ঠা</label><input class="tnp-pageinput" id="tnpPage" type="text" inputmode="numeric" autocomplete="off" placeholder="যেমন 72" aria-describedby="tnpStatus"><button class="tnp-gobtn" type="submit">যান</button></form></div><p class="tnp-status" id="tnpStatus" role="status" aria-live="polite"></p><div class="tnp-matches" id="tnpMatches" role="group" aria-label="এই পৃষ্ঠার অংশগুলো" hidden></div><div class="tnp-progress" id="tnpProgress" hidden><span class="tnp-prog-page" id="tnpProgPage"></span><span class="tnp-prog-track" aria-hidden="true"><span class="tnp-prog-fill" id="tnpProgFill"></span></span><span class="tnp-prog-count" id="tnpProgCount" role="status"></span></div><div class="tnp-tabs" id="tnpTabs" role="tablist" aria-label="অংশ বেছে নিন"></div></div>
 <h2 class="tnp-chapter-title" id="tnpChapterTitle"></h2>
 <div id="tnpApp" aria-live="polite"><p class="tnp-loading">লোড হচ্ছে…</p></div>
 <nav class="tnp-prevnext"><button id="tnpPrev" type="button">← আগের অধ্যায়</button><button id="tnpNext" type="button">পরের অধ্যায় →</button></nav>
@@ -582,7 +583,7 @@ body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
   meta.forEach(function(c){
     var o=document.createElement('option');
     o.value=String(c.n);
-    o.textContent=c.titleText+' • '+c.pages;
+    o.textContent=c.titleHtml.replace(/<ruby>(.*?)<rt>(.*?)<\/rt><\/ruby>/g,'$1($2)').replace(/<[^>]+>/g,'')+' • '+c.pages;
     sel.appendChild(o);
   });
   var tabBtns=[];
@@ -731,8 +732,88 @@ body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
   }
 })();
 </script>
+<script id="tnp-progress-js">
+(function(){
+  var box=document.getElementById('tnpProgress');
+  var app=document.getElementById('tnpApp');
+  var sticky=document.querySelector('.tnp-sticky');
+  if(!box||!app)return;
+  var pageEl=document.getElementById('tnpProgPage');
+  var fillEl=document.getElementById('tnpProgFill');
+  var countEl=document.getElementById('tnpProgCount');
+  var visited=new WeakSet();
+  var visitedCount=0;
+  var candidates=[];
+  var tracked=[];
+  var io=null;
+  function pageFromId(id){var m=/pg(\d+)/.exec(id||'');return m?m[1]:null;}
+  function firstPageInside(el){
+    var marked=el.querySelectorAll('[id]');
+    for(var i=0;i<marked.length;i++){var p=pageFromId(marked[i].id);if(p)return p;}
+    return null;
+  }
+  function collect(){
+    candidates=[];tracked=[];visitedCount=0;
+    var all=app.querySelectorAll('.tnp-sentence,.tnp-item');
+    var i,el;
+    for(i=0;i<all.length;i++){
+      el=all[i];
+      if(el.classList.contains('tnp-item')&&el.querySelector('.tnp-sentence'))continue;
+      candidates.push(el);
+    }
+    var lastPage=null;
+    var walk=app.querySelectorAll('.tnp-item,.tnp-sentence,.tnp-partlabel');
+    for(i=0;i<walk.length;i++){
+      el=walk[i];
+      var own=pageFromId(el.id);
+      if(own)lastPage=own;
+      var page=own||firstPageInside(el)||lastPage;
+      if(page)tracked.push({el:el,page:page});
+    }
+    if(io){io.disconnect();io=null;}
+    if('IntersectionObserver' in window){
+      var topOff=sticky?Math.round(sticky.getBoundingClientRect().height):0;
+      io=new IntersectionObserver(function(entries){
+        for(var k=0;k<entries.length;k++){
+          if(entries[k].isIntersecting&&!visited.has(entries[k].target)){
+            visited.add(entries[k].target);visitedCount++;
+          }
+        }
+        update();
+      },{rootMargin:'-'+topOff+'px 0px 0px 0px',threshold:0.02});
+      candidates.forEach(function(el){io.observe(el);});
+    }
+    update();
+  }
+  function update(){
+    var total=candidates.length;
+    if(!total){box.hidden=true;return;}
+    box.hidden=false;
+    countEl.textContent=visitedCount+'/'+total+' দেখা হয়েছে';
+    fillEl.style.width=(total?Math.round(visitedCount/total*100):0)+'%';
+    var limit=(sticky?sticky.getBoundingClientRect().bottom:0)+16;
+    var cur=null;
+    for(var i=0;i<tracked.length;i++){
+      if(tracked[i].el.getBoundingClientRect().top<=limit)cur=tracked[i].page;
+    }
+    if(cur){pageEl.textContent='বইয়ের p.'+cur;pageEl.style.display='';}
+    else{pageEl.textContent='';pageEl.style.display='none';}
+  }
+  var raf=0;
+  function onScroll(){
+    if(raf)return;
+    raf=requestAnimationFrame(function(){raf=0;update();});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if('MutationObserver' in window){
+    new MutationObserver(function(){collect();}).observe(app,{childList:true});
+  }
+  collect();
+})();
+</script>
 </main>
-<footer>সব উত্তর grammar ধরে ধরে derived — বইয়ের আসল answer key আলাদা 別冊 (supplement) বইতে। • সব Japanese লেখায় furigana • <a href="https://app.aponar-nihon.workers.dev/">আপনার নিহোনে ফিরুন</a></footer>
+<footer>সব উত্তর grammar ধরে ধরে derived — বইয়ের আসল answer key আলাদা <ruby>別冊<rt>べっさつ</rt></ruby> (supplement) বইতে। • সব Japanese লেখায় furigana • <a href="https://app.aponar-nihon.workers.dev/">আপনার নিহোনে ফিরুন</a></footer>
 <script>
 (function(){
   var key='tryN3Furigana';
