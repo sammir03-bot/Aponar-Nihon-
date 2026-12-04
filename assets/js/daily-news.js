@@ -267,7 +267,25 @@ Object.assign(dynT._b,{"dn.homeLoadFail": "নিউজ লোড করা য�
   function mountHome() {
     if (!document.body || document.body.dataset.page !== "home") return;
     ensureEnhancementStyles();
-    if (document.getElementById("dailyNewsHome")) {
+    var existing = document.getElementById("dailyNewsHome");
+    if (existing) {
+      // The section ships in the static HTML (with a skeleton grid) so the
+      // layout is reserved before this script runs; re-localize its head
+      // strings for the active language, then fill the grid.
+      var kicker = existing.querySelector(".daily-news-kicker");
+      if (kicker) {
+        for (var i = 0; i < kicker.childNodes.length; i++) {
+          if (kicker.childNodes[i].nodeType === 3 && kicker.childNodes[i].nodeValue.trim()) {
+            kicker.childNodes[i].nodeValue = " " + dynT('dn.kicker');
+          }
+        }
+      }
+      var homeTitle = existing.querySelector("#daily-news-home-title");
+      if (homeTitle) homeTitle.textContent = dynT('dn.homeTitle');
+      var allLabel = existing.querySelector(".daily-news-all span");
+      if (allLabel) allLabel.textContent = dynT('dn.allNews');
+      var fresh = existing.querySelector("[data-daily-news-freshness]");
+      if (fresh) fresh.innerHTML = '<i class="fa-solid fa-circle" aria-hidden="true"></i> ' + dynT('dn.checking');
       renderHome();
       return;
     }

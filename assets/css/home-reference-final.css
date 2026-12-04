@@ -95,7 +95,8 @@ html body.app-page[data-page="home"] .app-main::before{
   position:fixed;
   right:9px;
   top:178px;
-  z-index:-1;
+  z-index:0;
+  pointer-events:none;
   color:rgba(205,220,255,.32);
   font-family:cursive;
   font-size:.72rem;
@@ -110,7 +111,8 @@ html body.app-page[data-page="home"] .app-main::after{
   position:fixed;
   right:12px;
   bottom:110px;
-  z-index:-1;
+  z-index:0;
+  pointer-events:none;
   color:rgba(224,229,255,.38);
   font-family:"Noto Sans JP",sans-serif;
   font-size:.72rem;
@@ -135,7 +137,6 @@ html body.app-page[data-page="home"] .app-main::after{
   html body.app-page[data-page="home"] .app-dock{min-height:76px!important;border-radius:25px!important}
 }
 @media(max-width:390px){
-  html body.app-page[data-page="home"] .app-main::before{display:none}
   html body.app-page[data-page="home"] .app-dashboard-card{padding-inline:8px!important}
   html body.app-page[data-page="home"] .app-tools-grid{gap:5px!important}
   html body.app-page[data-page="home"] .app-dashboard-card .app-tool{min-height:74px!important}
