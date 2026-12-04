@@ -42,7 +42,12 @@ MOVED_PAGE_ARCHIVES = {
     "tutor-section.html": "archive/tutor-section-v2.html",
     "n5.html": "archive/n5-hub-v1.html",
     "n4.html": "archive/n4-hub-v1.html",
-    "n3.html": "archive/n3-pre-masterclass-20261020.html",
+    # TRY! N3 Deep Grammar card on /n3 deliberately redesigned (Codex design,
+    # user-approved 2026-12-04): the card's 文法 eyebrow/watermark gained real
+    # ruby furigana, which splits that one visible text node; the outgoing
+    # version is preserved byte-for-byte in the archive below (the earlier
+    # pre-masterclass archive remains in archive/ for history).
+    "n3.html": "archive/n3-pre-deepcard-20261204.html",
     "n3-quartet-grammar.html": "archive/n3-quartet-grammar-pre-masterclass-20261020.html",
     "n3-matome-grammar.html": "archive/n3-matome-grammar-v1.html",
     "quiz.html": "archive/quiz-hub-pre-repair-20261007.html",

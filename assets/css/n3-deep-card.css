@@ -1,0 +1,168 @@
+/* TRY! N3 Deep Grammar card — Codex redesign, user-approved 2026-12-04.
+   Scoped to the single .deep-card on the /n3 library page; no other card
+   or page uses these rules. Design tokens come from the approved demo:
+   navy gradient card, hero glow, ruby watermark, green shine badge,
+   ice-blue -> lavender CTA. Furigana: 文法 = ぶんぽう (法 = ぽう, rendaku). */
+
+body.n3-library .lh-resource-card.deep-card {
+  border: 1px solid rgba(180, 205, 255, 0.15);
+  border-radius: 24px;
+  background: linear-gradient(155deg, #172943 0%, #101c32 48%, #0b1528 100%);
+  box-shadow: 0 22px 48px rgba(3, 7, 18, 0.55), 0 3px 12px rgba(3, 7, 18, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  animation: deep-card-arrive 0.56s cubic-bezier(0.22, 0.9, 0.28, 1) backwards;
+}
+
+body.n3-library .lh-resource-card.deep-card::before {
+  background: #528bb9;
+  opacity: 0.16;
+}
+
+@keyframes deep-card-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero zone: gradient sits behind the cover art (the art itself carries the
+   same gradient), with a soft fade into the card body at the bottom. */
+body.n3-library .deep-card .lh-card-top {
+  background: linear-gradient(128deg, #1d3b58 0%, #182841 49%, #171b34 100%);
+  container-type: inline-size;
+}
+
+body.n3-library .deep-card .lh-card-top::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 72px;
+  z-index: 1;
+  background: linear-gradient(transparent, rgba(7, 14, 27, 0.7));
+  pointer-events: none;
+}
+
+/* Watermark 文法 with real ruby furigana (ぶん / ぽう), placed where the
+   baked-in SVG watermark used to sit (removed from grammar-deep.svg). */
+body.n3-library .deep-card .deep-watermark {
+  position: absolute;
+  z-index: 2;
+  right: 19%;
+  top: 29%;
+  color: rgba(160, 188, 241, 0.44);
+  font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
+  font-size: 52px;
+  font-size: 14.5cqw;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  user-select: none;
+}
+
+body.n3-library .deep-card .deep-watermark rt {
+  color: rgba(199, 216, 255, 0.72);
+  font-size: 0.21em;
+  font-weight: 700;
+}
+
+/* Progress badge: deep green with a slow shine sweep. */
+body.n3-library .deep-card .lh-card-status,
+body.n3-library .lh-resource-card.deep-card.is-opened .lh-card-status {
+  z-index: 3;
+  overflow: hidden;
+  background: #10352f;
+  border: 1px solid #499783;
+  color: #b8ffe7;
+  font-weight: 800;
+}
+
+body.n3-library .deep-card .lh-card-status::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -45%;
+  width: 32%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transform: skewX(-18deg);
+  animation: deep-badge-shine 3.5s ease-in-out infinite;
+}
+
+@keyframes deep-badge-shine {
+  0%,
+  55%,
+  100% {
+    left: -45%;
+  }
+  90% {
+    left: 115%;
+  }
+}
+
+/* Eyebrow with ruby, title, description. */
+body.n3-library .deep-card .lh-card-kicker {
+  color: #8ab7f5;
+}
+
+body.n3-library .deep-card .lh-card-kicker rt {
+  font-size: 0.62em;
+  font-weight: 700;
+}
+
+body.n3-library .deep-card h3 {
+  color: #f3f7ff;
+}
+
+body.n3-library .deep-card p {
+  color: #b8c7dd;
+}
+
+/* Chips. */
+body.n3-library .deep-card .lh-card-tags span {
+  padding: 7px 10px;
+  border: 1px solid rgba(179, 208, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(122, 165, 224, 0.1);
+  color: #e4edff;
+  font-weight: 700;
+}
+
+/* CTA: full-width ice-blue -> lavender gradient button. */
+body.n3-library .deep-card .lh-card-action {
+  min-height: 52px;
+  margin-top: 18px;
+  padding: 0 18px;
+  border-top: 0;
+  border-radius: 14px;
+  background: linear-gradient(105deg, #a9e7ff 0%, #b9d6ff 57%, #d0c8ff 100%);
+  box-shadow: 0 9px 22px rgba(120, 161, 255, 0.28);
+  color: #0b1b32;
+  font-size: 0.85rem;
+  font-weight: 800;
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+body.n3-library .deep-card .lh-card-action i {
+  color: #0b1b32;
+}
+
+body.n3-library .lh-resource-card.deep-card:hover .lh-card-action {
+  filter: brightness(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.n3-library .lh-resource-card.deep-card {
+    animation: none;
+  }
+  body.n3-library .deep-card .lh-card-status::after {
+    animation: none;
+  }
+  body.n3-library .deep-card .lh-card-action {
+    transition: none;
+  }
+}
