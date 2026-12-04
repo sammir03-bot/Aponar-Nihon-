@@ -140,6 +140,117 @@
   font-weight: 700;
 }
 
+/* Home news: fixed card geometry. The section ships in the static HTML with
+   skeleton cards, and the loaded cards are clamped to the same dimensions,
+   so the grid height never changes when the news data arrives (no layout
+   shift for the sections below). */
+.daily-news-grid {
+  min-height: 545px;
+}
+
+/* The status line grows when the real timestamps replace the short
+   "checking" text; reserve the taller height from first paint. */
+.daily-news-home .daily-news-freshness {
+  min-height: 36px;
+}
+
+.daily-news-grid .news-photo {
+  display: block;
+  width: 100%;
+  height: 118px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #eaf4ff;
+}
+
+.daily-news-grid .news-art-label {
+  display: block;
+  height: 18px;
+  overflow: hidden;
+  color: #7a8798;
+  font-size: 0.66rem;
+  font-weight: 800;
+  line-height: 18px;
+}
+
+.daily-news-grid .daily-news-meta {
+  min-height: 55px;
+  align-content: flex-start;
+}
+
+.daily-news-grid .daily-news-card h3 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  min-height: 4.65em;
+}
+
+.daily-news-grid .daily-news-card p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  min-height: 4.65em;
+}
+
+.daily-news-skeleton {
+  pointer-events: none;
+}
+
+.sk-photo {
+  height: 118px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  background: #e8eef6;
+}
+
+.sk-bar {
+  display: block;
+  height: 12px;
+  margin-top: 8px;
+  border-radius: 6px;
+  background: #e3eaf3;
+}
+
+.sk-bar:first-child {
+  margin-top: 0;
+}
+
+.daily-news-skeleton h3 .sk-bar {
+  height: 16px;
+}
+
+.daily-news-skeleton .sk-meta-bar {
+  width: 55%;
+  margin-top: 0;
+}
+
+.daily-news-skeleton .daily-news-open .sk-bar {
+  margin-top: 0;
+}
+
+.sk-bar.w70 { width: 70%; }
+.sk-bar.w60 { width: 60%; }
+.sk-bar.w50 { width: 50%; }
+
+@keyframes dn-shimmer {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}
+
+.daily-news-skeleton .sk-bar,
+.daily-news-skeleton .sk-photo {
+  animation: dn-shimmer 1.1s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-news-skeleton .sk-bar,
+  .daily-news-skeleton .sk-photo {
+    animation: none;
+  }
+}
+
 /* Archive + reader pages */
 .news-page-main {
   width: min(920px, calc(100% - 32px));
@@ -502,6 +613,14 @@ html[data-furigana="off"] .news-japanese rt {
 @media (max-width: 760px) {
   .daily-news-grid {
     grid-template-columns: 1fr;
+    min-height: 1725px;
+  }
+
+  /* The status line wraps to several lines once the real timestamps arrive;
+     reserve that height from first paint so the grid never moves. */
+  .daily-news-home .daily-news-freshness {
+    min-height: 56px;
+    align-items: flex-start;
   }
 
   .daily-news-card {

@@ -35,7 +35,10 @@ MOVED_PAGE_ARCHIVES = {
     "muslim-japan.html": "archive/muslim-japan-pre-open-source-20261006.html",
     "jlpt-exam.html": "archive/jlpt-exam-v7-pre-navigation.html",
     "mock-test.html": "archive/mock-test-v5-source.html",
-    "index.html": "archive/home-pre-study-20261006.html",
+    # Homepage: outgoing version preserved byte-for-byte before the static
+    # daily-news section + skeleton cards change (PR #174, 2026-12-04);
+    # earlier archive: archive/home-pre-study-20261006.html.
+    "index.html": "archive/home-pre-news-skeleton-20261204.html",
     "tutor-section.html": "archive/tutor-section-v2.html",
     "n5.html": "archive/n5-hub-v1.html",
     "n4.html": "archive/n4-hub-v1.html",

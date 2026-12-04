@@ -44,6 +44,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+Bengali:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="/assets/css/app-shell.css?v=20260829">
+  <link rel="stylesheet" href="/assets/css/daily-news.css?v=20261204.1" data-daily-news-style="true">
   <meta property="og:locale" content="bn_BD">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="আপনার নিহোন | Aponar Nihon">
@@ -202,6 +203,29 @@
         </div>
         <div class="daily-action"><span><i class="fa-solid fa-bolt" aria-hidden="true"></i> আজকের প্র্যাকটিস</span><strong>কুইজ শুরু করুন <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></strong></div>
       </a>
+    </section>
+
+    <section class="daily-news-home" id="dailyNewsHome" aria-labelledby="daily-news-home-title" data-i18n-no-content>
+      <div class="daily-news-head">
+        <div><span class="daily-news-kicker"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> প্রতিদিনের জাপানি নিউজ</span>
+        <h2 id="daily-news-home-title">কানজি দিয়ে খবর পড়ুন, বুঝুন বাংলায়</h2>
+        <span class="daily-news-freshness" data-daily-news-freshness><i class="fa-solid fa-circle" aria-hidden="true"></i> আপডেট দেখছি…</span></div>
+        <a class="daily-news-all" href="/daily-news.html"><span>সব নিউজ</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="daily-news-grid" data-daily-news-home-list aria-live="polite">
+        <div class="daily-news-card daily-news-skeleton" aria-hidden="true">
+          <div><div class="sk-photo"></div><div class="daily-news-meta"><span class="sk-bar sk-meta-bar"></span></div><h3><span class="sk-bar"></span><span class="sk-bar w70"></span></h3><p><span class="sk-bar"></span><span class="sk-bar w60"></span></p></div>
+          <span class="daily-news-open"><span class="sk-bar w50"></span></span>
+        </div>
+        <div class="daily-news-card daily-news-skeleton" aria-hidden="true">
+          <div><div class="sk-photo"></div><div class="daily-news-meta"><span class="sk-bar sk-meta-bar"></span></div><h3><span class="sk-bar"></span><span class="sk-bar w70"></span></h3><p><span class="sk-bar"></span><span class="sk-bar w60"></span></p></div>
+          <span class="daily-news-open"><span class="sk-bar w50"></span></span>
+        </div>
+        <div class="daily-news-card daily-news-skeleton" aria-hidden="true">
+          <div><div class="sk-photo"></div><div class="daily-news-meta"><span class="sk-bar sk-meta-bar"></span></div><h3><span class="sk-bar"></span><span class="sk-bar w70"></span></h3><p><span class="sk-bar"></span><span class="sk-bar w60"></span></p></div>
+          <span class="daily-news-open"><span class="sk-bar w50"></span></span>
+        </div>
+      </div>
     </section>
 
     <section class="app-panel" aria-labelledby="journey-title">
