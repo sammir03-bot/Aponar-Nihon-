@@ -373,3 +373,17 @@
 #try-n3-passage .tnp-body h5,
 #try-n3-passage .tnp-body h6,
 #try-n3-passage .tnp-partlabel { scroll-margin-top: 56px; }
+
+/* ===== Jump controls at the very top (2026-12-07) =====
+   The chapter select + book-page jump form were moved out of the sticky
+   toolbar into .tnp-topbar, the first block of the section, directly
+   under the site hero — visible on first load, no scrolling needed.
+   Same card look as the sticky bar; the controls keep the compact
+   40px styling from the block above. Presentation only. */
+#try-n3-passage .tnp-topbar {
+  background: rgba(11, 21, 40, .92);
+  border: 1px solid var(--tnp-border);
+  border-radius: 16px;
+  padding: 10px 10px 8px;
+  margin-bottom: 12px;
+}
