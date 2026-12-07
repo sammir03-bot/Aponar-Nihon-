@@ -293,9 +293,9 @@ header{background:
 .result-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;
   color:rgba(255,255,255,.76);font-size:.8rem}
 #resultCount{font-weight:800;color:#fff}
-.part-nav{position:sticky;top:0;z-index:80;background:rgba(246,247,252,.88);border-bottom:1px solid var(--an-border);
+.part-nav{position:sticky;top:-86px;z-index:80;background:rgba(246,247,252,.88);border-bottom:1px solid var(--an-border);
   backdrop-filter:blur(18px);box-shadow:0 9px 28px rgba(17,22,50,.06)}
-.part-nav .toc{max-width:1180px;margin:auto;padding:11px 16px!important;gap:8px!important}
+.part-nav .toc{max-width:1180px;margin:auto;padding:8px 12px!important;gap:8px!important}
 .part-nav .chip{display:grid;gap:1px;min-width:max-content;text-align:left;padding:8px 12px!important;border-radius:13px!important}
 .chip-no{font-size:.67rem;letter-spacing:.08em;text-transform:uppercase;color:#6f7693}
 .chip-title{font-size:.79rem;font-weight:800}
@@ -2022,8 +2022,13 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     furiganaButton.textContent = next ? 'ふりがな ON' : 'ふりがな OFF';
   });
 
-  backTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
-  window.addEventListener('scroll', () => backTop.classList.toggle('show', window.scrollY > 700), {passive:true});
+  document.addEventListener('DOMContentLoaded', () => {
+    const bt = document.getElementById('backTop');
+    if (!bt) return;
+    bt.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+    window.addEventListener('scroll', () => bt.classList.toggle('show', window.scrollY > 700), {passive:true});
+    bt.classList.toggle('show', window.scrollY > 700);
+  });
   updateProgress();
   applyFilters();
 })();

@@ -449,7 +449,7 @@ body[data-theme="dark"] .memory-trick{background:#2b2412;border-color:#53451d;co
 <body>
 <a class="skip-link" href="#try-n3-passage">Passage তালিকায় যান</a><header><div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div><div class="top"><p class="eyebrow">JLPT N3 • বাংলা Reading Guide</p><h1>Try n3 passage — TRY! N3-এর সব passage, sample text ও exercise</h1><div class="sub">অধ্যায় ধরে passage পড়ুন, অনুশীলন করুন, নিজেকে যাচাই করুন — বইয়ের page নম্বরসহ।</div><div class="controls"><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button onclick="window.print()">Print/PDF</button></div></div></header>
 <main id="main-content">
-<link rel="stylesheet" href="/assets/css/n3-passage-codex.css?v=20261204">
+<link rel="stylesheet" href="/assets/css/n3-passage-codex.css?v=20261207">
 <style id="try-n3-passage-css">
 .tnp-section{margin:0 0 14px}
 body[data-theme="dark"] .tnp-section{background:#0c111d;border:1px solid var(--line);border-radius:16px;padding:12px 12px 4px}
@@ -832,11 +832,14 @@ body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
       btn.textContent = next ? 'ふりがな ON' : 'ふりがな OFF';
     });
   }
-  var backTop=document.getElementById('backTop');
-  if(backTop){
+  function wireBackTop(){
+    var backTop=document.getElementById('backTop');
+    if(!backTop)return;
     backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
     window.addEventListener('scroll', function(){ backTop.classList.toggle('show', window.scrollY > 700); }, {passive:true});
+    backTop.classList.toggle('show', window.scrollY > 700);
   }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded', wireBackTop); else wireBackTop();
 })();
 </script>
 <script id="modern-theme-script">
@@ -856,4 +859,22 @@ body[data-theme="dark"] .tnp-status[data-error="true"]{color:#ff9aa5}
   });
 })();
 </script>
-<button class="back-top" id="backTop" type="button" aria-label="পেজের উপরে যান">↑</button></body></html>
+<button class="back-top" id="backTop" type="button" aria-label="পেজের উপরে যান">↑</button>
+<script id="tnp-collapse-js">
+(function(){
+  var sticky=document.querySelector('.tnp-sticky');
+  if(!sticky)return;
+  var collapsed=false;
+  function onScroll(){
+    var y=window.scrollY||0;
+    var want = y>160 ? true : (y<60 ? false : collapsed);
+    if(want!==collapsed){
+      collapsed=want;
+      sticky.classList.toggle('tnp-collapsed', want);
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body></html>
