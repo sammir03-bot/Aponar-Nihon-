@@ -11897,7 +11897,7 @@
     const search=$("#search"),select=$("#lessonSelect"),items=$$("[data-item]"),partBtns=$$(".part-btn"),empty=$("#emptyState"),result=$("#resultCount");
     const state={week:"all",item:"all",query:"",unfinished:false};const storageKey="aponarNihonN3VocabProgressV1";
     let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||"{}")}catch(e){}
-    $$(".done-check").forEach(c=>{c.checked=!!saved[c.dataset.key];c.addEventListener("change",()=>{saved[c.dataset.key]=c.checked;localStorage.setItem(storageKey,JSON.stringify(saved));updateProgress();apply()})});
+    $$(".done-check").forEach(c=>{c.checked=!!saved[c.dataset.key];c.addEventListener("change",()=>{saved[c.dataset.key]=c.checked;if(c.checked&&c.dataset.key.startsWith('lesson-'))window.ANLearning?.lesson('N3','kanji',c.dataset.key);localStorage.setItem(storageKey,JSON.stringify(saved));updateProgress();apply()})});
     function updateProgress(){const done=$$(".done-check").filter(c=>c.checked).length;$("#progress").value=done;$("#progressText").textContent=dynT("kj.progress",{done:done,total:42})}
     function apply(){const q=state.query.trim().toLocaleLowerCase();let visible=0;
       items.forEach(card=>{let show=(state.week==="all"||card.dataset.week===state.week)&&(state.item==="all"||card.dataset.item===state.item);
@@ -11919,10 +11919,11 @@
     const dark=localStorage.getItem("aponarNihonTheme")==="dark";document.body.classList.toggle("dark",dark);$("#themeToggle").textContent=dark?"☀️":"🌙";
     $("#themeToggle").addEventListener("click",e=>{const on=document.body.classList.toggle("dark");localStorage.setItem("aponarNihonTheme",on?"dark":"light");e.currentTarget.textContent=on?"☀️":"🌙"});
     $$("[data-scroll-top]").forEach(b=>b.addEventListener("click",()=>document.getElementById(`part-${b.closest("[data-week]").dataset.week}`)?.scrollIntoView({behavior:"smooth"})));
-    $$(".exam-form").forEach(form=>{form.addEventListener("submit",e=>{e.preventDefault();let correct=0,answered=0;const questions=$$(".question",form);questions.forEach(q=>{const chosen=$("input:checked",q),answer=Number(q.dataset.answer);if(chosen)answered++;$$(".option",q).forEach((label,i)=>{label.classList.toggle("correct",i+1===answer);label.classList.toggle("wrong",!!chosen&&Number(chosen.value)===i+1&&i+1!==answer)});$(".answer-note",q).classList.add("show");if(chosen&&Number(chosen.value)===answer)correct++});$(".score",form).textContent=dynT("kj.score",{c:correct,t:questions.length,a:answered});const check=$(`.done-check[data-key="exam-${form.dataset.exam}"]`);if(answered===questions.length){check.checked=true;check.dispatchEvent(new Event("change"))}});
+    $$(".exam-form").forEach(form=>{form.addEventListener("submit",e=>{e.preventDefault();let correct=0,answered=0;const questions=$$(".question",form);questions.forEach(q=>{const chosen=$("input:checked",q),answer=Number(q.dataset.answer);if(chosen)answered++;$$(".option",q).forEach((label,i)=>{label.classList.toggle("correct",i+1===answer);label.classList.toggle("wrong",!!chosen&&Number(chosen.value)===i+1&&i+1!==answer)});$(".answer-note",q).classList.add("show");if(chosen&&Number(chosen.value)===answer)correct++});$(".score",form).textContent=dynT("kj.score",{c:correct,t:questions.length,a:answered});const check=$(`.done-check[data-key="exam-${form.dataset.exam}"]`);window.ANLearning?.quiz('N3','kanji',`n3:kanji:exam-${form.dataset.exam}`,correct,questions.length);if(answered===questions.length){check.checked=true;check.dispatchEvent(new Event("change"))}});
       $(".reset-exam",form).addEventListener("click",()=>{form.reset();$$(".option",form).forEach(x=>x.classList.remove("correct","wrong"));$$(".answer-note",form).forEach(x=>x.classList.remove("show"));$(".score",form).textContent=dynT("kj.restart")})});
     document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==search){e.preventDefault();search.focus()}if(e.key==="Escape"){search.value="";state.query="";apply()}});
     updateProgress();apply()})();
   </script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body>
 </html>

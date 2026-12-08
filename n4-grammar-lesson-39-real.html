@@ -209,9 +209,10 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   function write(key,value){try{localStorage.setItem(key,value)}catch{}}
   function completedCount(){let total=0;for(let lessonNo=26;lessonNo<=50;lessonNo++){if(read(progressPrefix+lessonNo)==='1')total++}return total}
   function paint(){const yes=read(storageKey)==='1',done=completedCount();button.classList.toggle('done',yes);button.textContent=yes?dynT('g4.done'):dynT('g4.markDone');status.textContent=yes?dynT('g4.thisDone'):dynT('g4.notDone');const pct=done/25*100;document.getElementById('miniFill').style.width=pct+'%';document.getElementById('courseStatus').textContent=dynT('g4.courseStatus',{done:done,pct:Math.round(pct)});}
-  button.addEventListener('click',()=>{write(storageKey,read(storageKey)==='1'?'0':'1');paint()});
+  button.addEventListener('click',()=>{const done=read(storageKey)!=='1';write(storageKey,done?'1':'0');paint();if(done)window.ANLearning?.lesson('N4','grammar',no)});
   write('aponarnihon:last:n4-grammar',String(no));
   const readBtn=document.querySelector('.reading-toggle');readBtn.addEventListener('click',()=>{document.body.classList.toggle('hide-readings');readBtn.textContent=document.body.classList.contains('hide-readings')?dynT('g4.showReading'):dynT('g4.hideReading')});
   addEventListener('storage',paint);paint();
 })();</script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body></html>

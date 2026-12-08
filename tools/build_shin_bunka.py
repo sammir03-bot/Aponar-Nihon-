@@ -66,7 +66,8 @@ def shell(title, description, body, number=''):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/shin-bunka.css?v={VERSION}">
-<script defer src="assets/js/shin-bunka.js?v={VERSION}"></script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
+<script defer src="assets/js/shin-bunka.js?v=20261208.learning"></script>
 </head>
 <body class="sb-page" data-sb-lesson="{number}" data-sb-edition="{EDITION}">
 <a class="sb-skip" href="#main">মূল পাঠে যান</a>

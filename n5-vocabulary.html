@@ -1202,6 +1202,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     checkbox.checked = storeGet(progressKey(card.dataset.lesson)) === '1';
     checkbox.addEventListener('change',function(){
       storeSet(progressKey(card.dataset.lesson),checkbox.checked ? '1' : '0');
+      if (checkbox.checked) window.ANLearning?.lesson('N5', 'vocabulary', card.dataset.lesson);
       updateProgress();
       applyFilters();
     });
@@ -1260,5 +1261,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   applyFilters();
 })();
 </script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body>
 </html>

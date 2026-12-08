@@ -1,4 +1,5 @@
 (()=>{
+  if(window.AN) return;
   const config=window.AN_SUPABASE;
   if(!config||!window.supabase){
     console.error('Aponar Nihon auth: Supabase config is unavailable.');
@@ -271,25 +272,27 @@
     try{
       const module=meta.module||location.pathname.replace(/^\//,'').replace(/\.html$/,'')||'home';
       const item_key=meta.item_key||location.hash.replace(/^#/,'')||'';
-      await sb.from('activity_events').insert({
+      const {error}=await sb.from('activity_events').insert({
         user_id:s.user.id,
         event_type:event,
         page:location.pathname,
         metadata:{...meta,module,item_key,url:location.pathname+location.search+location.hash}
       });
+      if(error) throw error;
       await sb.rpc('touch_profile_activity');
-    }catch(e){console.debug('activity log',e);}
+    }catch(e){console.warn('activity log',e);}
   }
 
-  async function progress(module,item_key,progressValue=0,score=null,metadata={}){
+  async function progress(module,item_key,progressValue=0,score=null,metadata={},options={}){
     const s=await getSession();
     if(!s) return;
     try{
-      await sb.from('student_progress').upsert({
+      const {error}=await sb.from('student_progress').upsert({
         user_id:s.user.id,module,item_key,progress:progressValue,score,metadata,updated_at:new Date().toISOString()
       },{onConflict:'user_id,module,item_key'});
-      await log('progress_update',{module,item_key,progress:progressValue,score});
-    }catch(e){console.debug('progress',e);}
+      if(error) throw error;
+      if(!options.silent) await log('progress_update',{module,item_key,progress:progressValue,score});
+    }catch(e){console.warn('progress',e);}
   }
 
   window.AN={

@@ -156,6 +156,7 @@
     const n = Number(button.dataset.sbComplete);
     if (!valid(n)) return;
     state.done = state.done.includes(n) ? state.done.filter((x) => x !== n) : [...state.done, n];
+    if (state.done.includes(n)) window.ANLearning?.lesson('N4', 'grammar', `shin-bunka-${n}`);
     save(); renderState();
   }));
   document.getElementById('sb-ruby')?.addEventListener('click', () => { state.ruby = !state.ruby; save(); renderState(); });

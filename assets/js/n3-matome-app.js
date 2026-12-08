@@ -328,7 +328,7 @@
     const doneLabel = node('label', 'done-wrap');
     const checkbox = document.createElement('input');
     checkbox.type = 'checkbox'; checkbox.checked = done.has(id); checkbox.setAttribute('aria-label', `${pattern} শেখা হয়েছে`);
-    checkbox.addEventListener('change', () => { if (checkbox.checked) done.add(id); else done.delete(id); saveDone(); if (onlyUndone) applyFilters(); });
+    checkbox.addEventListener('change', () => { if (checkbox.checked) { done.add(id); window.ANLearning?.lesson('N3', 'grammar', `matome-${id}`); } else done.delete(id); saveDone(); if (onlyUndone) applyFilters(); });
     doneLabel.append(checkbox, document.createTextNode(' শেখা'));
     top.append(title, doneLabel);
     const body = node('div', 'rule-body');
