@@ -505,6 +505,13 @@ rt {
 }
 body.hide-furigana rt { visibility: hidden; }
 
+/* Keep Japanese bases and readings in reading order inside RTL UI. */
+html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-title, .grammar-select [lang="ja"]) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+
 .back-top {
   position: fixed;
   inset-inline-end: 17px;
