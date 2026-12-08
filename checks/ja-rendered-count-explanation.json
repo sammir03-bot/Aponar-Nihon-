@@ -1,0 +1,67 @@
+{
+  "baseline": [
+    {
+      "selector": "#partSelect > option:first-child",
+      "text": "全パート • 113文法",
+      "han": [
+        "全",
+        "文",
+        "法"
+      ],
+      "htmlHidden": false,
+      "rubyElements": 0
+    }
+  ],
+  "candidateClosed": [
+    {
+      "selector": "#partSelect-value",
+      "text": "全パート • 113文法",
+      "han": [
+        "全",
+        "文",
+        "法"
+      ],
+      "htmlHidden": false,
+      "rubyElements": 0
+    },
+    {
+      "selector": "#partSelect-options [data-value=\"all\"] > span",
+      "text": "全パート • 113文法",
+      "han": [
+        "全",
+        "文",
+        "法"
+      ],
+      "htmlHidden": true,
+      "rubyElements": 0
+    }
+  ],
+  "candidateOpen": [
+    {
+      "selector": "#partSelect-value",
+      "text": "全パート • 113文法",
+      "han": [
+        "全",
+        "文",
+        "法"
+      ],
+      "htmlHidden": false,
+      "rubyElements": 0
+    },
+    {
+      "selector": "#partSelect-options [data-value=\"all\"] > span",
+      "text": "全パート • 113文法",
+      "han": [
+        "全",
+        "文",
+        "法"
+      ],
+      "htmlHidden": false,
+      "rubyElements": 0
+    }
+  ],
+  "afterPart1": {
+    "selectedValue": "Part 01 • 第1章だいいっしょう 初はじめての富士登山ふじとざん",
+    "allPartsOption": "全パート • 113文法"
+  }
+}
