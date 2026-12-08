@@ -10,3 +10,5 @@ The implementation starts from sammir03-bot/Aponar-Nihon- main at 1535a39794dc1e
 - **checks/** contains the frozen text and ruby records, navigation observations, computed Quartet measurements, and the repository content guard. The audit scripts preserve how the separate text, annotation association, and language-disambiguation checks were performed.
 
 The release checks use PR head e3f551907f85c16ea04039d61908e86317b8c3f9. See [Japanese-locale count reconciliation](checks/ja-count-reconciliation.md), [median performance and gate results](checks/performance-gates.json), and the raw paired performance and control samples in checks/.
+
+The [GitHub check verdict](checks/github-check-verdict.md) links the exact main, branch-push and PR jobs and explains the local continuation of the timed-out Browser Quality run.

@@ -1,0 +1,187 @@
+
+> aponar-nihon@1.1.0 test:browser
+> playwright test --config=/workspace/work/recheck-quartet-head.config.mjs --workers=2 tests/quartet-library.spec.mjs tests/quartet-study.spec.mjs -g library filters and search|study guide opens from N3
+
+
+Running 4 tests using 2 workers
+
+(node:36859) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:36860) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses (8.3s)
+(node:37383) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 [chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation (14.4s)
+(node:37665) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 [chromium-desktop] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses (7.1s)
+  ✘  4 [chromium-desktop] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation (12.6s)
+
+
+  1) [chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-library-grid] .lh-resource-card:visible')
+    Expected: 8
+    Received: 9
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for locator('[data-library-grid] .lh-resource-card:visible')
+        12 × locator resolved to 9 elements
+           - unexpected value "9"
+
+
+       6 |   const inventory = ['vocabulary', 'kanji', 'grammar', 'matome', 'quartet-grammar', 'quartet-study', 'reading', 'mock'];
+       7 |   const titles = ['N3 Vocabulary System', 'N3 Kanji Lab', '১১৩টি Deep Grammar', 'N3 Grammar Matome', 'QUARTET I বাংলা গ্রামার', 'QUARTET I বাংলা স্টাডি সহায়িকা', 'N3 Reading Practice', 'N3 Full Mock Center'];
+    >  8 |   await expect(cards).toHaveCount(8);
+         |                       ^
+       9 |   expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
+      10 |   await expect(cards.locator('h3')).toHaveText(titles);
+      11 |   await page.locator('[data-library-filter="quartet"]').click();
+        at /workspace/work/Aponar-Nihon-/tests/quartet-library.spec.mjs:8:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.sentence-note')
+    Expected: 125
+    Received: 304
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for locator('.sentence-note')
+        12 × locator resolved to 304 elements
+           - unexpected value "304"
+
+
+       5 |   await page.locator('[data-track="quartet-study"]').click();
+       6 |   await expect(page.locator('#study-chapter-select option')).toHaveCount(8);
+    >  7 |   await expect(page.locator('.sentence-note')).toHaveCount(125);
+         |                                                ^
+       8 |   await expect(page.locator('.sentence')).toHaveCount(168);
+       9 |   await expect(page.locator('.dialogue-meaning')).toHaveCount(27);
+      10 |   await expect(page.locator('#aponarLanguageButton')).toBeVisible();
+        at /workspace/work/Aponar-Nihon-/tests/quartet-study.spec.mjs:7:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium-desktop] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-library-grid] .lh-resource-card:visible')
+    Expected: 8
+    Received: 9
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for locator('[data-library-grid] .lh-resource-card:visible')
+        13 × locator resolved to 9 elements
+           - unexpected value "9"
+
+
+       6 |   const inventory = ['vocabulary', 'kanji', 'grammar', 'matome', 'quartet-grammar', 'quartet-study', 'reading', 'mock'];
+       7 |   const titles = ['N3 Vocabulary System', 'N3 Kanji Lab', '১১৩টি Deep Grammar', 'N3 Grammar Matome', 'QUARTET I বাংলা গ্রামার', 'QUARTET I বাংলা স্টাডি সহায়িকা', 'N3 Reading Practice', 'N3 Full Mock Center'];
+    >  8 |   await expect(cards).toHaveCount(8);
+         |                       ^
+       9 |   expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
+      10 |   await expect(cards.locator('h3')).toHaveText(titles);
+      11 |   await page.locator('[data-library-filter="quartet"]').click();
+        at /workspace/work/Aponar-Nihon-/tests/quartet-library.spec.mjs:8:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/quartet-library-library-fi-c9607-ithout-losing-other-courses-chromium-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium-desktop] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.sentence-note')
+    Expected: 125
+    Received: 304
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" with timeout 5000ms
+      - waiting for locator('.sentence-note')
+        12 × locator resolved to 304 elements
+           - unexpected value "304"
+
+
+       5 |   await page.locator('[data-track="quartet-study"]').click();
+       6 |   await expect(page.locator('#study-chapter-select option')).toHaveCount(8);
+    >  7 |   await expect(page.locator('.sentence-note')).toHaveCount(125);
+         |                                                ^
+       8 |   await expect(page.locator('.sentence')).toHaveCount(168);
+       9 |   await expect(page.locator('.dialogue-meaning')).toHaveCount(27);
+      10 |   await expect(page.locator('#aponarLanguageButton')).toBeVisible();
+        at /workspace/work/Aponar-Nihon-/tests/quartet-study.spec.mjs:7:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/quartet-study-QUARTET-stud-d520d-texts-and-mobile-navigation-chromium-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses
+    [chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation
+    [chromium-desktop] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses
+    [chromium-desktop] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

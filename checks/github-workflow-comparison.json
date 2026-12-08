@@ -1,0 +1,549 @@
+{
+  "baseline": "1535a39794dc1e6ce112212d4dd60ed9b8a4a034",
+  "head": "e3f551907f85c16ea04039d61908e86317b8c3f9",
+  "quartet": {
+    "runs": {
+      "main": 48008386159,
+      "pr": 48022342811,
+      "push": 48022334103
+    },
+    "executedPerRun": 22,
+    "passedPerRun": 18,
+    "failedPerRun": 4,
+    "signatures": {
+      "[chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms"
+      ]
+    },
+    "identical": true
+  },
+  "browser": {
+    "runs": {
+      "main": 48008386238,
+      "pr": 48022342751
+    },
+    "baselineErrors": {
+      "[chromium-mobile] › tests/cv-builder.spec.mjs:88:1 › A4 and A3 exports have the expected page count": [
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3",
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:70:1 › reader shows a clear not-found state for an invalid news id": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:98:1 › live news leads the archive without removing the older Bengali lessons": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:108:1 › news refresh replaces a changed story and date filters use the fresh response": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:133:1 › a news source outage keeps saved headlines and clearly labels the fallback": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n-reliability.spec.mjs:35:1 › all eleven language choices survive navigation and reload": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:5:1 › Bangla is default and language choice persists ──": [
+        "Error: page.reload: Protocol error (Page.reload): Not attached to an active page"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:29:1 › language picker exposes all eleven native languages with flags": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:40:1 › legacy profile language labels normalize to locale codes": [
+        "Error: expect(received).toEqual(expected) // deep equality",
+        "Error: expect(received).toEqual(expected) // deep equality"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:68:1 › the language picker is available on every page and the saved choice applies everywhere": [
+        "Error: page.goto: Navigation to \"http://127.0.0.1:4173/about.html\" is interrupted by another navigation to \"http://127.0.0.1:4173/vi/\"",
+        "Error: page.goto: net::ERR_ABORTED at http://127.0.0.1:4173/about.html"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:118:1 › Sinhala and Filipino shared UI preferences are supported": [
+        "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:183:1 › runtime localization covers title, attributes, dynamic text, and dialogs": [
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quality-regressions.spec.mjs:3:1 › Bangla home labels survive tracker initialization and scanner starts row two": [
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/smoke.spec.mjs:129:1 › AI Tutor exposes level, mode, and depth controls": [
+        "Error: expect(locator).toBeVisible() failed",
+        "Expected: visible",
+        "Received: hidden",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toBeVisible() failed",
+        "Expected: visible",
+        "Received: hidden",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/smoke.spec.mjs:172:1 › mobile AI Tutor reserves independent rows for controls, chat, and composer": [
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)",
+        "Expected: >= 4",
+        "Received:    3",
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)",
+        "Expected: >= 4",
+        "Received:    3"
+      ],
+      "[chromium-mobile] › tests/workspace-ui.spec.mjs:46:1 › admin filters reset and student drawer supports escape with restored focus": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/cv-builder.spec.mjs:88:1 › A4 and A3 exports have the expected page count": [
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3",
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:70:1 › reader shows a clear not-found state for an invalid news id": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:98:1 › live news leads the archive without removing the older Bengali lessons": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:108:1 › news refresh replaces a changed story and date filters use the fresh response": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:133:1 › a news source outage keeps saved headlines and clearly labels the fallback": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n-reliability.spec.mjs:35:1 › all eleven language choices survive navigation and reload": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:29:1 › language picker exposes all eleven native languages with flags": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:40:1 › legacy profile language labels normalize to locale codes": [
+        "Error: expect(received).toEqual(expected) // deep equality",
+        "Error: expect(received).toEqual(expected) // deep equality"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:183:1 › runtime localization covers title, attributes, dynamic text, and dialogs": [
+        "Error: browser.newContext: Target page, context or browser has been closed",
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/quality-regressions.spec.mjs:3:1 › Bangla home labels survive tracker initialization and scanner starts row two": [
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/smoke.spec.mjs:30:3 › critical page renders: /n4.html ─────────────": [
+        "Error: browser.newContext: Target page, context or browser has been closed"
+      ],
+      "[chromium-desktop] › tests/smoke.spec.mjs:30:3 › critical page renders: /interview.html ──────": [
+        "Error: browser.newContext: Target page, context or browser has been closed"
+      ],
+      "[chromium-desktop] › tests/smoke.spec.mjs:30:3 › critical page renders: /tutor-section.html ──": [
+        "Error: browser.newContext: Target page, context or browser has been closed"
+      ],
+      "[chromium-desktop] › tests/workspace-ui.spec.mjs:46:1 › admin filters reset and student drawer supports escape with restored focus": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms"
+      ]
+    },
+    "candidateBeforeCancellationErrors": {
+      "[chromium-mobile] › tests/cv-builder.spec.mjs:88:1 › A4 and A3 exports have the expected page count": [
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3",
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:70:1 › reader shows a clear not-found state for an invalid news id": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:98:1 › live news leads the archive without removing the older Bengali lessons": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:108:1 › news refresh replaces a changed story and date filters use the fresh response": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/daily-news.spec.mjs:133:1 › a news source outage keeps saved headlines and clearly labels the fallback": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n-reliability.spec.mjs:35:1 › all eleven language choices survive navigation and reload": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:29:1 › language picker exposes all eleven native languages with flags": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:40:1 › legacy profile language labels normalize to locale codes": [
+        "Error: expect(received).toEqual(expected) // deep equality",
+        "Error: expect(received).toEqual(expected) // deep equality"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:68:1 › the language picker is available on every page and the saved choice applies everywhere": [
+        "Error: page.goto: Navigation to \"http://127.0.0.1:4173/about.html\" is interrupted by another navigation to \"http://127.0.0.1:4173/vi/\""
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:183:1 › runtime localization covers title, attributes, dynamic text, and dialogs": [
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/i18n.spec.mjs:259:1 › selecting a reviewed language opens its canonical locale route": [
+        "Error: page.goto: Navigation to \"http://127.0.0.1:4173/n5.html\" is interrupted by another navigation to \"http://127.0.0.1:4173/fil/\""
+      ],
+      "[chromium-mobile] › tests/quality-regressions.spec.mjs:3:1 › Bangla home labels survive tracker initialization and scanner starts row two": [
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCSS(expected) failed",
+        "Expected: \"2\"",
+        "Received: \"auto\"",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quartet-library.spec.mjs:3:1 › library filters and search expose QUARTET on the appropriate level hubs without losing other courses": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 8",
+        "Received: 9",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/quartet-study.spec.mjs:3:1 › QUARTET study guide opens from N3 with translated practice texts and mobile navigation": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 125",
+        "Received: 304",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/smoke.spec.mjs:129:1 › AI Tutor exposes level, mode, and depth controls": [
+        "Error: expect(locator).toBeVisible() failed",
+        "Expected: visible",
+        "Received: hidden",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toBeVisible() failed",
+        "Expected: visible",
+        "Received: hidden",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-mobile] › tests/smoke.spec.mjs:172:1 › mobile AI Tutor reserves independent rows for controls, chat, and composer": [
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)",
+        "Expected: >= 4",
+        "Received:    3",
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)",
+        "Expected: >= 4",
+        "Received:    3"
+      ],
+      "[chromium-mobile] › tests/workspace-ui.spec.mjs:46:1 › admin filters reset and student drawer supports escape with restored focus": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 1",
+        "Received: 0",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/cv-builder.spec.mjs:88:1 › A4 and A3 exports have the expected page count": [
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3",
+        "Error: expect(received).toBe(expected) // Object.is equality",
+        "Expected: 2",
+        "Received: 3"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:70:1 › reader shows a clear not-found state for an invalid news id": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:98:1 › live news leads the archive without removing the older Bengali lessons": [
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms",
+        "Error: expect(locator).toContainText(expected) failed",
+        "Timeout: 5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:108:1 › news refresh replaces a changed story and date filters use the fresh response": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/daily-news.spec.mjs:133:1 › a news source outage keeps saved headlines and clearly labels the fallback": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 26",
+        "Received: 38",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n-reliability.spec.mjs:35:1 › all eleven language choices survive navigation and reload": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 23",
+        "Received: 24",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:29:1 › language picker exposes all eleven native languages with flags": [
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveCount(expected) failed",
+        "Expected: 11",
+        "Received: 14",
+        "Timeout:  5000ms"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:40:1 › legacy profile language labels normalize to locale codes": [
+        "Error: expect(received).toEqual(expected) // deep equality",
+        "Error: expect(received).toEqual(expected) // deep equality"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:118:1 › Sinhala and Filipino shared UI preferences are supported": [
+        "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      ],
+      "[chromium-desktop] › tests/i18n.spec.mjs:183:1 › runtime localization covers title, attributes, dynamic text, and dialogs": [
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms",
+        "Error: expect(locator).toHaveText(expected) failed",
+        "Expected: \"Dynamic text\"",
+        "Received: \"ডাইনামিক লেখা\"",
+        "Timeout:  5000ms"
+      ]
+    }
+  },
+  "siteQuality": {
+    "run": 48022342843,
+    "conclusion": "success"
+  }
+}
