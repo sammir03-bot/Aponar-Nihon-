@@ -1791,7 +1791,9 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
       const start = index < 0 ? this.options.findIndex(option => option.dataset.value === this.value) : index;
       for (let offset = repeated ? 1 : 0; offset <= last + (repeated ? 1 : 0); offset++) {
         const match = (start + offset) % this.options.length;
-        if (!this.options[match].searchLabels.some(label => label.startsWith(prefix))) continue;
+        const option = this.options[match];
+        option.searchLabels ??= optionSearchLabels(option);
+        if (!option.searchLabels.some(label => label.startsWith(prefix))) continue;
         if (isOpen) this.focusOption(match);
         else this.open(match);
         break;
@@ -1799,9 +1801,14 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     }
   }
 
-  // Retain the written form and the existing reading for type-ahead.
   function prepareOption(option) {
     option.tabIndex = -1;
+    // The option and trigger announce the written label once.
+    for (const reading of option.querySelectorAll('rt')) reading.setAttribute('aria-hidden', 'true');
+    return option;
+  }
+
+  function optionSearchLabels(option) {
     const label = option.firstElementChild;
     const phonetic = label.cloneNode(true);
     phonetic.querySelectorAll('ruby').forEach(ruby => {
@@ -1811,8 +1818,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     base.querySelectorAll('rt, rp').forEach(node => node.remove());
     const normalize = text => text.normalize('NFKC').trim().toLocaleLowerCase();
     const japaneseStart = text => text.replace(/^(?:Part\s+\d+\s*•\s*|\d+\.\s*)?[\p{P}\p{S}\s]*/iu, '');
-    option.searchLabels = [base.textContent, japaneseStart(base.textContent), japaneseStart(phonetic.textContent)].map(normalize);
-    return option;
+    return [base.textContent, japaneseStart(base.textContent), japaneseStart(phonetic.textContent)].map(normalize);
   }
 
   function partOptionWithRuby(option) {
@@ -2071,6 +2077,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     onlyUndone = false;
     applyFilters();
     allButton.classList.toggle('active', part === 'all');
+    updateNavHeight();
 
     clearTimeout(highlightTimer);
     highlightedCard?.classList.remove('rule-jump');
@@ -2093,7 +2100,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     document.documentElement.style.setProperty('--part-nav-height', partNav.offsetHeight + 'px');
   };
   new ResizeObserver(updateNavHeight).observe(partNav);
-  updateNavHeight();
 
   document.addEventListener('DOMContentLoaded', () => {
     // The deep explanations insert their localized ruby at DOMContentLoaded.
