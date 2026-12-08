@@ -106,6 +106,13 @@
     const q = rows.find(q => q.id === button.dataset.id), choice = Number(button.dataset.choice);
     if (!q || Object.hasOwn(answers, q.id) || !Number.isInteger(choice) || choice < 0 || choice > 3) return;
     answers[q.id] = choice; S.record(q, choice, level); save();
+    const attempt = visibleRows();
+    if (attempt.every(row => Object.hasOwn(answers, row.id))) {
+      const score = attempt.filter(row => answers[row.id] === row.answer).length;
+      const quizId = `${level}:${category}:part-${part}${retryIds ? ':retry' : ''}`;
+      window.ANLearning?.quiz(level.toUpperCase(), category, quizId, score, attempt.length,
+        {retry: Boolean(retryIds)});
+    }
     const article = button.closest('.card');
     const i = visibleRows().findIndex(row => row.id === q.id);
     article.outerHTML = card(q, i); update();

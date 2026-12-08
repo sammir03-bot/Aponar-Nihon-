@@ -414,6 +414,7 @@ document.addEventListener('click', e => {
       toast('Removed from learned');
     } else {
       learned.add(no);
+      if (WORDS.every(word => learned.has(Number(word.no)))) window.ANLearning?.lesson('N5', 'vocabulary', 3);
       toast('Learned saved');
     }
     renderWords();
@@ -444,6 +445,7 @@ document.addEventListener('click', e => {
       toast(dynT('v5.tryAgain'));
     }
     document.getElementById('scoreText').textContent = `Score: ${score} / ${total}`;
+    if (total === Math.min(6, WORDS.length)) window.ANLearning?.quiz('N5', 'vocabulary', 'n5:vocabulary:lesson-3', score, total);
   }
 });
 
@@ -469,5 +471,6 @@ document.getElementById('newQuiz').addEventListener('click', () => {
 renderWords();
 newQuiz();
 </script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body>
 </html>

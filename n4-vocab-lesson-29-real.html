@@ -1045,6 +1045,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
       if (button.classList.contains('copy-btn')) copyWord(word);
       if (button.classList.contains('learn-btn')) {
         if (learned.has(word.id)) learned.delete(word.id); else learned.add(word.id);
+        if (learned.has(word.id) && words.every(item => learned.has(item.id))) window.ANLearning?.lesson('N4', 'vocabulary', 29);
         persistLearned(); updateProgress(); applyFilters();
       }
     });
@@ -1113,6 +1114,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
           if (choice === answer) { score += 1; button.classList.add('correct'); quizFeedback.textContent = dynT('v4.correctPron') + current.pronunciation; }
           else { button.classList.add('wrong'); quizFeedback.textContent = dynT('v4.correctAnswer') + answer + dynT('v4.pronSuffix') + current.pronunciation; }
           quizScore.textContent = dynT('v4.score', {n: nfmt(score)}); nextQuestion.hidden = false;
+          if (quizIndex === quizWords.length - 1) window.ANLearning?.quiz('N4', 'vocabulary', 'n4:vocabulary:lesson-29', score, quizWords.length);
         });
         quizOptions.appendChild(button);
       });
@@ -1125,5 +1127,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     updateProgress(); applyFilters(); startQuiz();
   })();
   </script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body>
 </html>

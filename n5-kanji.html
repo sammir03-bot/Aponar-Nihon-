@@ -1759,7 +1759,7 @@ $('#gridView').addEventListener('click', e => {
 function toggleLearned(no){
   const id = String(no);
   if(learned.has(id)){learned.delete(id); toast('Removed from learned');}
-  else{learned.add(id); toast('Marked as learned!','success');}
+  else{learned.add(id);window.ANLearning?.lesson('N5','kanji',no); toast('Marked as learned!','success');}
   saveLearned();
   renderGrid();
 }
@@ -2688,5 +2688,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderGrid();
 });
 </script>
+<script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
 </body>
 </html>

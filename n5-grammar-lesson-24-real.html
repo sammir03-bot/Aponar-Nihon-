@@ -45,5 +45,11 @@ searchInput.addEventListener('input',applyFilter);
 tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(item=>item.classList.remove('active'));tab.classList.add('active');filter=tab.dataset.filter;applyFilter();}));
 function toast(message){const node=document.getElementById('toast');node.textContent=message;node.classList.add('show');setTimeout(()=>node.classList.remove('show'),1300);}
 function speakJapanese(text){try{const synth=window.speechSynthesis,Ctor=window.SpeechSynthesisUtterance;if(!synth||!Ctor)return toast(dynT('gl.noVoice'));synth.cancel();const utterance=new Ctor(text);utterance.lang='ja-JP';utterance.rate=.82;synth.speak(utterance);}catch{toast(dynT('gl.audioFail'));}}
-document.addEventListener('click',event=>{const speak=event.target.closest('.speak');if(speak){speakJapanese(speak.dataset.say);return;}const answer=event.target.closest('.ans');if(answer){const box=answer.closest('.answers');if([...box.querySelectorAll('.ans')].some(item=>item.disabled))return;const correct=box.dataset.correct;box.querySelectorAll('.ans').forEach(button=>{button.disabled=true;if(button.textContent.trim()===correct)button.classList.add('correct');});if(answer.textContent.trim()===correct){toast(dynT('gl.correctGreat'));}else{answer.classList.add('wrong');toast(dynT('gl.wrongGreen'));}}});
-</script></body></html>
+document.addEventListener('click',event=>{const speak=event.target.closest('.speak');if(speak){speakJapanese(speak.dataset.say);return;}const answer=event.target.closest('.ans');if(answer){const box=answer.closest('.answers');if([...box.querySelectorAll('.ans')].some(item=>item.disabled))return;const correct=box.dataset.correct;box.querySelectorAll('.ans').forEach(button=>{button.disabled=true;if(button.textContent.trim()===correct)button.classList.add('correct');});const questions=[...document.querySelectorAll('.answers')];
+if(questions.every(question=>question.querySelector('.ans:disabled'))){
+  const score=questions.filter(question=>!question.querySelector('.ans.wrong')&&(question===box?answer.textContent.trim()===correct:true)).length;
+  window.ANLearning?.quiz('N5','grammar','n5:grammar:lesson-24',score,questions.length);
+}
+if(answer.textContent.trim()===correct){toast(dynT('gl.correctGreat'));}else{answer.classList.add('wrong');toast(dynT('gl.wrongGreen'));}}});
+</script><script defer src="/assets/js/learning-tracking.js?v=20261208.1"></script>
+</body></html>

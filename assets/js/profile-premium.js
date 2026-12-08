@@ -246,13 +246,18 @@
     try{
       const {data:items=[],error}=await AN.sb.from('activity_events').select('event_type,page,metadata,created_at').eq('user_id',session.user.id).order('created_at',{ascending:false}).limit(30);
       if(error)throw error;
+      const {data:recent=[],error:recentError}=await AN.sb.from('activity_events')
+        .select('event_type,page,metadata,created_at').eq('user_id',session.user.id)
+        .in('event_type',['lesson_complete','quiz_attempt','mock_exam_submit','signup'])
+        .order('created_at',{ascending:false}).order('id',{ascending:false}).limit(10);
       $('events').textContent=String(items.length);
       $('days').textContent=String(new Set(items.map(item=>String(item.created_at||'').slice(0,10)).filter(Boolean)).size);
       $('last').textContent=items[0]?.created_at?new Date(items[0].created_at).toLocaleDateString(languageCode(),{day:'2-digit',month:'short'}):'—';
       const list=$('activity');
       list.textContent='';
-      if(!items.length){const empty=document.createElement('div');empty.className='empty';empty.textContent=t('emptyActivity');list.appendChild(empty)}
-      else items.slice(0,10).forEach(item=>{
+      if(recentError)throw recentError;
+      if(!recent.length){const empty=document.createElement('div');empty.className='empty';empty.textContent=t('emptyActivity');list.appendChild(empty)}
+      else recent.forEach(item=>{
         const row=document.createElement('div');row.className='activity';
         const title=document.createElement('b');title.textContent=activityLabel(item.event_type);
         const meta=item.metadata&&typeof item.metadata==='object'?item.metadata:{};
