@@ -6,6 +6,7 @@
   ];
   let loading;
   async function account() {
+    if (window.AN) return window.AN;
     for (const [src, ready] of accountScripts) {
       if (ready()) continue;
       await new Promise((resolve, reject) => {
