@@ -73,6 +73,7 @@ MOVED_PAGE_ARCHIVES = {
     "ssw-salary.html": "archive/ssw-salary-v1.html",
     "ssw-faq.html": "archive/ssw-faq-v1.html",
     "profile.html": "archive/profile-v1-pre-premium.html",
+    "admin.html": "archive/admin-pre-learning-dashboard.html",
     # TRY! N3 passage page deliberately rebuilt as a chapter-based app surface
     # (Phase 1 redesign, PR #172; Codex header + exact-page jump, PR #173);
     # each outgoing version is preserved byte-for-byte in an archive below

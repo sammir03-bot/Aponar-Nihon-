@@ -28,6 +28,7 @@ EXCLUDED_FILES = {
     "tsconfig.types.json", "playwright.config.mjs", "lighthouserc.cjs",
     "wrangler.toml", "ARCHITECTURE.md", "SECURITY.md", "CNAME",
     "archive/home-full-legacy.html", "archive/tutor-section-legacy.html",
+    "archive/admin-pre-learning-dashboard.html",
 }
 
 I18N_CSS = '<link rel="stylesheet" href="/assets/css/i18n.css?v=20261121.1">'
