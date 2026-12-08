@@ -55,9 +55,8 @@
 }
 
 :root {
-  /* The measured Part bar supplies clearance for grammar anchors. */
   --an-sticky-offset: 0px;
-  scroll-padding-block-start: calc(var(--part-nav-height, 0px) + 20px);
+  scroll-padding-block-start: 20px;
 }
 body {
   --canvas: #f3f1ea;
@@ -144,6 +143,7 @@ header {
   gap: 8px 16px;
 }
 .brand-shell { justify-content: space-between; margin-block-end: 10px; }
+.brand-shell .app-top-actions { display: flex; align-items: center; gap: 12px; }
 .brand, .home-link {
   display: inline-flex;
   align-items: center;
@@ -154,6 +154,7 @@ header {
 }
 .brand-copy { display: grid; }
 .brand-copy small { color: var(--muted); font-size: 12px; }
+.brand-logo { flex: none; object-fit: contain; }
 .brand-mark {
   padding: 8px 12px;
   border-radius: 8px;
@@ -189,8 +190,17 @@ header {
   margin-block-start: 16px;
   font-size: 14px;
 }
-.search-wrap, #partSelect { grid-column: 1 / -1; min-inline-size: 0; }
-input[type="search"] { inline-size: 100%; }
+.grammar-pickers {
+  display: grid;
+  gap: 8px;
+  margin-block-start: 16px;
+}
+.search-wrap {
+  display: flex;
+  gap: 8px;
+}
+input[type="search"] { inline-size: 100%; min-inline-size: 0; font-size: 16px; }
+#clearSearch { flex: none; }
 #clearSearch:not(.is-visible) { display: none; }
 .furigana-switch[aria-pressed="false"] { color: var(--muted); }
 .progress, .result-line { margin-block-start: 10px; color: var(--muted); font-size: 13px; }
@@ -202,7 +212,6 @@ progress { inline-size: min(200px, 55vw); block-size: 8px; accent-color: var(--a
   min-inline-size: 0;
   font-size: 15px;
 }
-#ruleSelect { margin-block-start: 8px; }
 .grammar-select-trigger {
   display: flex;
   align-items: center;
@@ -263,20 +272,14 @@ progress { inline-size: min(200px, 55vw); block-size: 8px; accent-color: var(--a
 main, footer { max-inline-size: 1000px; margin-inline: auto; }
 main { padding: 12px 20px 45px; }
 footer { padding: 20px; color: var(--muted); font-size: 14px; }
-.part-nav {
-  position: sticky;
-  inset-block-start: 0;
-  z-index: 1;
-  background: var(--canvas);
-  border-block-end: 1px solid var(--line);
-}
+/* Keep the resources below the rule cards even when scripts are disabled. */
+main:has(> .grammar-resources:first-child) { display: flex; flex-direction: column; }
+.grammar-resources { order: 1; }
 .toc {
   display: flex;
   align-items: stretch;
   gap: 7px;
-  max-inline-size: 1000px;
-  margin-inline: auto;
-  padding: 8px 20px;
+  padding-block: 8px;
   overflow-x: auto;
 }
 .chip {
@@ -314,7 +317,7 @@ footer { padding: 20px; color: var(--muted); font-size: 14px; }
 }
 .part-stats { font-size: 13px; color: var(--muted); }
 
-.card, .notice, .factory, .rule-map, .study-path, .grammar-part-directory {
+.card, .notice, .factory, .rule-map, .study-path {
   border: 1px solid var(--line);
   border-radius: 13px;
   background: var(--paper);
@@ -331,7 +334,7 @@ footer { padding: 20px; color: var(--muted); font-size: 14px; }
 }
 .head h2 { flex: 1 1 9ch; }
 .head h2:focus { outline: 2px solid var(--accent); outline-offset: 3px; }
-.num, .exno, .study-step span, .trick-icon, .grammar-part-number {
+.num, .exno, .study-step span, .trick-icon {
   display: inline-grid;
   place-items: center;
   flex: none;
@@ -357,21 +360,21 @@ footer { padding: 20px; color: var(--muted); font-size: 14px; }
 .head input { flex: none; accent-color: var(--accent); }
 
 .notice { background: var(--notice-tint); font-size: 14px; }
-.factory h2, .rule-map h2, .grammar-directory-head h2 {
+.factory h2, .rule-map h2 {
   margin: 10px 0 22px;
   padding-block-end: 16px;
   border-block-end: 2px solid var(--line);
   font-size: 24px;
   line-height: 1.8;
 }
-.grid, .three-step, .study-path, .grammar-part-grid, .grammar-part-pager {
+.grid, .three-step, .study-path, .grammar-part-pager {
   display: grid;
   gap: 8px;
 }
 .grid { grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); margin-block: 12px; }
 .three-step, .study-path { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .study-intro { grid-column: 1 / -1; }
-.study-intro p, .study-step small, .grammar-directory-head p { color: var(--muted); font-size: 14px; }
+.study-intro p, .study-step small { color: var(--muted); font-size: 14px; }
 .study-step b, .study-step small { display: block; }
 .mini, .stepbox, .study-step, .map-link {
   padding: 8px 12px;
@@ -388,26 +391,6 @@ table { width: 100%; min-width: 360px; border-collapse: collapse; }
 th, td { padding: .55rem; border: 1px solid var(--line); text-align: start; }
 th { background: var(--study-tint); }
 
-.grammar-directory-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-block-end: 12px;
-}
-.grammar-directory-head h2 { margin-block-end: 0; }
-.grammar-part-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.grammar-part-card {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 8px;
-  text-align: start;
-  min-inline-size: 0;
-}
-.grammar-part-copy { display: grid; font-size: 15px; }
-.grammar-part-copy small { font-size: 13px; color: var(--muted); }
 .grammar-part-pager {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-block-end: 24px;
@@ -511,7 +494,7 @@ rt {
 body.hide-furigana rt { visibility: hidden; }
 
 /* Keep Japanese bases and readings in reading order inside RTL UI. */
-html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-title, .grammar-select [lang="ja"]) {
+html[dir="rtl"] :is(.part-heading h2, .head h2, .chip-title, .grammar-select [lang="ja"]) {
   direction: ltr;
   unicode-bidi: isolate;
 }
@@ -533,11 +516,18 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-titl
   .controls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  header { padding-inline: 17px; }
-  .top { padding: 19px; }
-  .top h1 { font-size: 24px; }
+  header { padding: 0 17px 10px; }
+  .grammar-entry {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100svh;
+    padding-block: 16px;
+  }
+  .home-link { display: none; }
+  .top { padding: 16px; }
+  .top h1 { font-size: 24px; line-height: 1.6; }
   .sub { font-size: 12px; }
-  main, .toc { padding-inline: 14px; }
+  main { padding-inline: 14px; }
   main { padding-block-end: 35px; }
   .part-section { padding: 19px 16px; }
   .part-heading h2, .head h2 { font-size: 20px; }
@@ -545,7 +535,7 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-titl
   .controls, .grammar-part-pager { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .need { display: block; }
   .need span { display: block; }
-  .three-step, .study-path, .grammar-part-grid, .decision-grid, .deep-mastery-grid { grid-template-columns: minmax(0, 1fr); }
+  .three-step, .study-path, .decision-grid, .deep-mastery-grid { grid-template-columns: minmax(0, 1fr); }
   /* Some existing localized readings annotate an unusually wide base. */
   ruby[data-wrap-reading] {
     display: inline-grid;
@@ -575,7 +565,7 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-titl
     --caution-tint: #f9ebe4;
     color-scheme: light;
   }
-  header, .part-nav, .grammar-part-directory, .grammar-part-pager,
+  header, #grammar-part-shortcuts, .grammar-part-pager,
   .back-top, .skip-link, .head label, .deep-study-prompt { display: none !important; }
   .part-section { display: block !important; padding: 0; border: 0; }
   .part-heading { break-after: avoid; }
@@ -583,20 +573,32 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-titl
 }
 </style>
 </head><body>
-<a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a><header><div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div><div class="top"><p class="eyebrow">JLPT N3 • বাংলা Grammar Guide</p><h1>TRY! N3 — কখন ব্যবহার করবে + প্রতিটি Rule-এ ১০টি উদাহরণ</h1><div class="sub">১১৩টি Grammar • Rule বাছাই • Form কেন • কখন ব্যবহার/না-ব্যবহার • মোট ১,১৩০টি উদাহরণ • বাংলা অর্থ</div><div class="controls"><div class="search-wrap"><input id="q" placeholder="Grammar, বাংলা অর্থ বা form খুঁজুন…" type="search" aria-label="Grammar, বাংলা অর্থ বা form খুঁজুন" autocomplete="off"></div><div class="grammar-select" id="partSelect">
+<a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a>
+<header>
+<div class="grammar-entry">
+<div class="brand-shell"><a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><img class="brand-logo" src="/logo.png" alt="" width="44" height="44" fetchpriority="high" onerror="this.hidden = true; this.nextElementSibling.hidden = false"><span class="brand-mark" hidden aria-hidden="true">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a><div class="app-top-actions"><a class="home-link" href="https://app.aponar-nihon.workers.dev/">মূল সাইট  ↗</a></div></div>
+<div class="top"><p class="eyebrow">JLPT N3 • বাংলা Grammar Guide</p><h1>TRY! N3 — কখন ব্যবহার করবে + প্রতিটি Rule-এ ১০টি উদাহরণ</h1><div class="sub">১১৩টি Grammar • Rule বাছাই • Form কেন • কখন ব্যবহার/না-ব্যবহার • মোট ১,১৩০টি উদাহরণ • বাংলা অর্থ</div>
+<div class="grammar-pickers">
+<div class="search-wrap"><input id="q" placeholder="Grammar, বাংলা অর্থ বা form খুঁজুন…" type="search" aria-label="Grammar, বাংলা অর্থ বা form খুঁজুন" autocomplete="off"></div><div class="grammar-select" id="partSelect">
   <span id="partSelect-name" hidden>Grammar পার্ট বাছাই করুন</span>
   <button class="grammar-select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="partSelect-options" aria-labelledby="partSelect-name partSelect-value">
     <span class="grammar-select-value" id="partSelect-value">সব Part • ১১৩টি Grammar</span>
   </button>
   <div class="grammar-select-list" id="partSelect-options" role="listbox" aria-labelledby="partSelect-name" hidden><div role="option" data-value="all"><span>সব Part • ১১৩টি Grammar</span></div><div role="option" data-value="1"><span>Part 01 • 第1章(だいいっしょう) 初(はじ)めての富士登山(ふじとざん)</span></div><div role="option" data-value="2"><span>Part 02 • 第2章(だいにしょう) ぼくの犬(いぬ)、クロ</span></div><div role="option" data-value="3"><span>Part 03 • 第3章(だいさんしょう) 市民農園(しみんのうえん)の募集(ぼしゅう)</span></div><div role="option" data-value="4"><span>Part 04 • 第4章(だいよんしょう) 水泳大会(すいえいたいかい)</span></div><div role="option" data-value="5"><span>Part 05 • 第5章(だいごしょう) 手作(てづく)りハムのレシピ</span></div><div role="option" data-value="6"><span>Part 06 • 第6章(だいろくしょう) 里山(さとやま)について</span></div><div role="option" data-value="7"><span>Part 07 • 第7章(だいななしょう) 不動産屋(ふどうさんや)で</span></div><div role="option" data-value="8"><span>Part 08 • 第8章(だいはっしょう) 就職(しゅうしょく)の面接(めんせつ)</span></div><div role="option" data-value="9"><span>Part 09 • 第9章(だいきゅうしょう) お花見(はなみ)</span></div><div role="option" data-value="10"><span>Part 10 • 第10章(だいじゅっしょう) ゆきの選択(せんたく)</span></div><div role="option" data-value="11"><span>Part 11 • 第11章(だいじゅういっしょう) 友(とも)だちのお見舞(みま)い</span></div></div>
-</div><button id="clearSearch" type="button">Search মুছুন</button><button class="active" id="all">সব</button><button id="undone">বাকি</button><button onclick="location.hash='factory'">Form দেখো</button><button onclick="window.print()">Print/PDF</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button></div><div class="grammar-select" id="ruleSelect">
+</div>
+<div class="controls" id="grammar-tools" hidden><button id="clearSearch" type="button">Search মুছুন</button><button class="active" id="all">সব</button><button id="undone">বাকি</button><button onclick="location.hash='factory'">Form দেখো</button><button onclick="window.print()">Print/PDF</button><button id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button><button class="furigana-switch" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button></div>
+<div class="grammar-select" id="ruleSelect">
   <span id="ruleSelect-name" hidden>Grammar Rule বাছাই করুন</span>
   <button class="grammar-select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="ruleSelect-options" aria-labelledby="ruleSelect-name ruleSelect-value">
     <span class="grammar-select-value" id="ruleSelect-value">Rule বাছাই করুন… • ১১৩টি Rule</span>
   </button>
   <div class="grammar-select-list" id="ruleSelect-options" role="listbox" aria-labelledby="ruleSelect-name" hidden><div role="option" data-value=""><span>Rule বাছাই করুন… • ১১৩টি Rule</span></div></div>
-</div><div class="progress"><progress id="prog" max="113" value="0"></progress><span id="ptxt">0 / 113</span></div><div class="result-line"><span>টিপ: “/” চাপলে Search খুলবে • ESC চাপলে Search মুছবে</span><span id="resultCount">১১৩টি Grammar পাওয়া গেছে</span></div></div></header>
-<nav class="part-nav"><div class="toc"><button class="chip active" data-filter="all"><span class="chip-no">সব Part</span><span class="chip-title">সব অধ্যায় • সকল Grammar</span></button><button class="chip" data-filter="1"><span class="chip-no">Part 01</span><span class="chip-title"><ruby>第1章<rt>だいいっしょう</rt></ruby> <ruby>初<rt>はじ</rt></ruby>めての<ruby>富士登山<rt>ふじとざん</rt></ruby></span></button><button class="chip" data-filter="2"><span class="chip-no">Part 02</span><span class="chip-title"><ruby>第2章<rt>だいにしょう</rt></ruby> ぼくの<ruby>犬<rt>いぬ</rt></ruby>、クロ</span></button><button class="chip" data-filter="3"><span class="chip-no">Part 03</span><span class="chip-title"><ruby>第3章<rt>だいさんしょう</rt></ruby> <ruby>市民農園<rt>しみんのうえん</rt></ruby>の<ruby>募集<rt>ぼしゅう</rt></ruby></span></button><button class="chip" data-filter="4"><span class="chip-no">Part 04</span><span class="chip-title"><ruby>第4章<rt>だいよんしょう</rt></ruby> <ruby>水泳大会<rt>すいえいたいかい</rt></ruby></span></button><button class="chip" data-filter="5"><span class="chip-no">Part 05</span><span class="chip-title"><ruby>第5章<rt>だいごしょう</rt></ruby> <ruby>手作<rt>てづく</rt></ruby>りハムのレシピ</span></button><button class="chip" data-filter="6"><span class="chip-no">Part 06</span><span class="chip-title"><ruby>第6章<rt>だいろくしょう</rt></ruby> <ruby>里山<rt>さとやま</rt></ruby>について</span></button><button class="chip" data-filter="7"><span class="chip-no">Part 07</span><span class="chip-title"><ruby>第7章<rt>だいななしょう</rt></ruby> <ruby>不動産屋<rt>ふどうさんや</rt></ruby>で</span></button><button class="chip" data-filter="8"><span class="chip-no">Part 08</span><span class="chip-title"><ruby>第8章<rt>だいはっしょう</rt></ruby> <ruby>就職<rt>しゅうしょく</rt></ruby>の<ruby>面接<rt>めんせつ</rt></ruby></span></button><button class="chip" data-filter="9"><span class="chip-no">Part 09</span><span class="chip-title"><ruby>第9章<rt>だいきゅうしょう</rt></ruby> お<ruby>花見<rt>はなみ</rt></ruby></span></button><button class="chip" data-filter="10"><span class="chip-no">Part 10</span><span class="chip-title"><ruby>第10章<rt>だいじゅっしょう</rt></ruby> ゆきの<ruby>選択<rt>せんたく</rt></ruby></span></button><button class="chip" data-filter="11"><span class="chip-no">Part 11</span><span class="chip-title"><ruby>第11章<rt>だいじゅういっしょう</rt></ruby> <ruby>友<rt>とも</rt></ruby>だちのお<ruby>見舞<rt>みま</rt></ruby>い</span></button></div></nav><main id="main-content"><section class="notice" aria-labelledby="quartet-course-title"><h2 id="quartet-course-title">QUARTET I বাংলা গ্রামার</h2><p>৬ অধ্যায়ের ৫৫টি গ্রামার, Form, ফুরিগানাসহ ১১০টি নিজস্ব উদাহরণ, অনুশীলন ও রিভিশন।</p><a class="map-link" href="/n3-quartet-grammar.html">QUARTET I পড়ুন →</a><p><a class="map-link" href="/n3-quartet-study-guide.html">প্যাসেজ ও চার দক্ষতার বাংলা গাইড →</a></p></section><section class="study-path" aria-label="দ্রুত পড়ার পদ্ধতি"><div class="study-intro"><span class="study-label">15 মিনিটের Study Loop</span><b>একটি Part, তিনটি ধাপ</b><p>মুখস্থ নয়—অর্থ থেকে sentence বানানোর অভ্যাস করুন।</p></div><div class="study-step"><span>১</span><b>বাংলা clue ধরুন</b><small>কী বলতে চান—কারণ, অনুমান, তুলনা নাকি পরামর্শ?</small></div><div class="study-step"><span>২</span><b>Formula মিলান</b><small>Verb/Noun কোন form-এ বসবে, সেটি একবার দেখে নিন।</small></div><div class="study-step"><span>৩</span><b>৩টি sentence বলুন</b><small>১০টি example থেকে ৩টি না দেখে নিজের মুখে বলুন।</small></div></section><section class="notice"><b>এই Version কীভাবে পড়বে: </b>একদিনে সব মুখস্থ করবে না। প্রথমে “কখন ব্যবহার করবে?” পড়ো, তারপর Formula দেখো, শেষে ১০টি উদাহরণের মধ্যে ৩টি নিজে বলো।</section>
+</div>
+</div></div></div>
+<div class="progress"><progress id="prog" max="113" value="0"></progress><span id="ptxt">0 / 113</span></div><div class="result-line"><span>টিপ: “/” চাপলে Search খুলবে • ESC চাপলে Search মুছবে</span><span id="resultCount">১১৩টি Grammar পাওয়া গেছে</span></div>
+</header>
+<details id="grammar-part-shortcuts" hidden><summary>সব Part-এর তালিকা</summary><nav class="part-nav"><div class="toc"><button class="chip active" data-filter="all"><span class="chip-no">সব Part</span><span class="chip-title">সব অধ্যায় • সকল Grammar</span></button><button class="chip" data-filter="1"><span class="chip-no">Part 01</span><span class="chip-title"><ruby>第1章<rt>だいいっしょう</rt></ruby> <ruby>初<rt>はじ</rt></ruby>めての<ruby>富士登山<rt>ふじとざん</rt></ruby></span></button><button class="chip" data-filter="2"><span class="chip-no">Part 02</span><span class="chip-title"><ruby>第2章<rt>だいにしょう</rt></ruby> ぼくの<ruby>犬<rt>いぬ</rt></ruby>、クロ</span></button><button class="chip" data-filter="3"><span class="chip-no">Part 03</span><span class="chip-title"><ruby>第3章<rt>だいさんしょう</rt></ruby> <ruby>市民農園<rt>しみんのうえん</rt></ruby>の<ruby>募集<rt>ぼしゅう</rt></ruby></span></button><button class="chip" data-filter="4"><span class="chip-no">Part 04</span><span class="chip-title"><ruby>第4章<rt>だいよんしょう</rt></ruby> <ruby>水泳大会<rt>すいえいたいかい</rt></ruby></span></button><button class="chip" data-filter="5"><span class="chip-no">Part 05</span><span class="chip-title"><ruby>第5章<rt>だいごしょう</rt></ruby> <ruby>手作<rt>てづく</rt></ruby>りハムのレシピ</span></button><button class="chip" data-filter="6"><span class="chip-no">Part 06</span><span class="chip-title"><ruby>第6章<rt>だいろくしょう</rt></ruby> <ruby>里山<rt>さとやま</rt></ruby>について</span></button><button class="chip" data-filter="7"><span class="chip-no">Part 07</span><span class="chip-title"><ruby>第7章<rt>だいななしょう</rt></ruby> <ruby>不動産屋<rt>ふどうさんや</rt></ruby>で</span></button><button class="chip" data-filter="8"><span class="chip-no">Part 08</span><span class="chip-title"><ruby>第8章<rt>だいはっしょう</rt></ruby> <ruby>就職<rt>しゅうしょく</rt></ruby>の<ruby>面接<rt>めんせつ</rt></ruby></span></button><button class="chip" data-filter="9"><span class="chip-no">Part 09</span><span class="chip-title"><ruby>第9章<rt>だいきゅうしょう</rt></ruby> お<ruby>花見<rt>はなみ</rt></ruby></span></button><button class="chip" data-filter="10"><span class="chip-no">Part 10</span><span class="chip-title"><ruby>第10章<rt>だいじゅっしょう</rt></ruby> ゆきの<ruby>選択<rt>せんたく</rt></ruby></span></button><button class="chip" data-filter="11"><span class="chip-no">Part 11</span><span class="chip-title"><ruby>第11章<rt>だいじゅういっしょう</rt></ruby> <ruby>友<rt>とも</rt></ruby>だちのお<ruby>見舞<rt>みま</rt></ruby>い</span></button></div></nav></details>
+<main id="main-content"><div class="grammar-resources"><section class="notice" aria-labelledby="quartet-course-title"><h2 id="quartet-course-title">QUARTET I বাংলা গ্রামার</h2><p>৬ অধ্যায়ের ৫৫টি গ্রামার, Form, ফুরিগানাসহ ১১০টি নিজস্ব উদাহরণ, অনুশীলন ও রিভিশন।</p><a class="map-link" href="/n3-quartet-grammar.html">QUARTET I পড়ুন →</a><p><a class="map-link" href="/n3-quartet-study-guide.html">প্যাসেজ ও চার দক্ষতার বাংলা গাইড →</a></p></section><section class="study-path" aria-label="দ্রুত পড়ার পদ্ধতি"><div class="study-intro"><span class="study-label">15 মিনিটের Study Loop</span><b>একটি Part, তিনটি ধাপ</b><p>মুখস্থ নয়—অর্থ থেকে sentence বানানোর অভ্যাস করুন।</p></div><div class="study-step"><span>১</span><b>বাংলা clue ধরুন</b><small>কী বলতে চান—কারণ, অনুমান, তুলনা নাকি পরামর্শ?</small></div><div class="study-step"><span>২</span><b>Formula মিলান</b><small>Verb/Noun কোন form-এ বসবে, সেটি একবার দেখে নিন।</small></div><div class="study-step"><span>৩</span><b>৩টি sentence বলুন</b><small>১০টি example থেকে ৩টি না দেখে নিজের মুখে বলুন।</small></div></section><section class="notice"><b>এই Version কীভাবে পড়বে: </b>একদিনে সব মুখস্থ করবে না। প্রথমে “কখন ব্যবহার করবে?” পড়ো, তারপর Formula দেখো, শেষে ১০টি উদাহরণের মধ্যে ৩টি নিজে বলো।</section></div>
 <section id="grammar-list">
 <section class="part-section" data-part="1" aria-labelledby="part-title-1"><div class="part-heading"><div><span class="part-kicker">Part 01</span><h2 id="part-title-1"><ruby>第1章<rt>だいいっしょう</rt></ruby> <ruby>初<rt>はじ</rt></ruby>めての<ruby>富士登山<rt>ふじとざん</rt></ruby></h2></div><div class="part-stats">0 শেখা • 10 বাকি</div></div><article class="card" data-ch="1" data-search="～始(はじ)める vます形＋始める কোনো কাজ শুরু করা। 雨(あめ)が降(ふ)り始(はじ)めました。 বৃষ্টি পড়া শুরু হয়েছে। vます形ের stem (ます বাদ) 食(た)べます → &lt;b&gt;ます বাদ&lt;/b&gt; → 食べ ＋ grammar। 行(い)きます → 行き ＋ grammar। します → し ＋ grammar。 হঠাৎ শুরু হলে ～出す-ও ব্যবহৃত হয়। " id="rule-1">
 <div class="head"><span class="num">1</span><h2>～<ruby>始<rt>はじ</rt></ruby>める</h2><label><input class="done" data-id="1" type="checkbox"> শেখা</label></div>
@@ -1850,7 +1852,7 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     return prepareOption(option);
   }
 
-  const partSelect = new GrammarSelector(document.getElementById('partSelect'), value => setPart(value, true));
+  const partSelect = new GrammarSelector(document.getElementById('partSelect'), choosePart);
   const ruleSelect = new GrammarSelector(document.getElementById('ruleSelect'), jumpToRule);
   const rulePlaceholder = ruleSelect.list.firstElementChild;
   const chips = [...document.querySelectorAll('.chip[data-filter]')];
@@ -1865,45 +1867,11 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   const furiganaKey = 'tryN3Furigana';
   let part = 'all';
   let onlyUndone = false;
-  let directory = null;
-  let directoryCards = [];
-  let directoryAll = null;
   let pagerPrevious = null;
   let pagerIndex = null;
   let pagerNext = null;
 
-  function buildPartNavigation() {
-    directory = document.createElement('section');
-    directory.className = 'grammar-part-directory';
-    directory.id = 'grammar-part-directory';
-    directory.setAttribute('aria-labelledby', 'grammar-directory-title');
-    directory.innerHTML = `
-      <div class="grammar-directory-head">
-        <div><h2 id="grammar-directory-title">${dynT('g3.dirTitle')}</h2><p>${dynT('g3.dirIntro')}</p></div>
-        <button class="grammar-directory-all is-active" type="button">${dynT('g3.viewAll')}</button>
-      </div>
-      <div class="grammar-part-grid"></div>`;
-    const grid = directory.querySelector('.grammar-part-grid');
-    directoryAll = directory.querySelector('.grammar-directory-all');
-
-    sections.forEach(section => {
-      const number = section.dataset.part;
-      const heading = section.querySelector('.part-heading h2');
-      const title = heading ? rubyToParenText(heading) : `Part ${number}`;
-      const count = section.querySelectorAll('.card').length;
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'grammar-part-card';
-      button.dataset.partTarget = number;
-      button.setAttribute('aria-label', `Part ${number}: ${title}`);
-      button.innerHTML = `<span class="grammar-part-number">P${String(number).padStart(2, '0')}</span><span class="grammar-part-copy"><b>${heading ? heading.innerHTML : escapeHtmlForNav(title)}</b><small>${dynT('g3.partMeta', {n: count, done: 0})}</small></span><span class="grammar-part-arrow">›</span>`;
-      button.addEventListener('click', () => setPart(number, true));
-      grid.appendChild(button);
-    });
-    directoryCards = [...grid.querySelectorAll('.grammar-part-card')];
-    directoryAll.addEventListener('click', () => setPart('all', true));
-    document.querySelector('.notice')?.insertAdjacentElement('afterend', directory);
-
+  function buildPartPager() {
     const pager = document.createElement('nav');
     pager.className = 'grammar-part-pager';
     pager.setAttribute('aria-label', 'আগের বা পরের Grammar Part');
@@ -1913,36 +1881,25 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     pagerNext = pager.querySelector('.pager-next');
     pagerPrevious.addEventListener('click', () => {
       const target = Number(part) - 1;
-      if (target >= 1) setPart(String(target), true);
+      if (target >= 1) choosePart(String(target));
     });
     pagerNext.addEventListener('click', () => {
       const target = part === 'all' ? 1 : Number(part) + 1;
-      if (target <= sections.length) setPart(String(target), true);
+      if (target <= sections.length) choosePart(String(target));
     });
-    pagerIndex.addEventListener('click', () => {
-      setPart('all', false);
-      directory.scrollIntoView({behavior:'smooth', block:'start'});
-    });
+    pagerIndex.addEventListener('click', () => choosePart('all'));
     grammarList.insertAdjacentElement('afterend', pager);
     updatePartNavigation();
   }
 
-  function escapeHtmlForNav(value) {
-    return String(value).replace(/[&<>"']/g, character => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[character]));
-  }
-
   function updatePartNavigation() {
-    directoryCards.forEach(card => card.classList.toggle('is-active', card.dataset.partTarget === part));
-    if (directoryAll) directoryAll.classList.toggle('is-active', part === 'all');
-    if (!pagerPrevious || !pagerNext || !pagerIndex) return;
+    chips.forEach(chip => chip.classList.toggle('active', chip.dataset.filter === part));
     const current = part === 'all' ? 0 : Number(part);
     pagerPrevious.disabled = current <= 1;
     pagerPrevious.textContent = current > 1 ? `← Part ${String(current - 1).padStart(2, '0')}` : dynT('g3.prevPart');
     pagerNext.disabled = current >= sections.length;
     pagerNext.textContent = current === 0 ? dynT('g3.startPart1') : current < sections.length ? `Part ${String(current + 1).padStart(2, '0')} →` : dynT('g3.nextPart');
-    pagerIndex.textContent = current ? dynT('g3.partOfAll', {cur: String(current).padStart(2, '0'), total: sections.length}) : dynT('g3.backToList', {n: sections.length});
+    pagerIndex.textContent = current ? dynT('g3.partOfAll', {cur: String(current).padStart(2, '0'), total: sections.length}) : dynT('g3.allParts');
   }
 
   function loadDone() {
@@ -1975,23 +1932,22 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
       const partDone = section.querySelectorAll('.done:checked').length;
       const stat = section.querySelector('.part-stats');
       if (stat) stat.textContent = dynT('g3.partStat', {done: partDone, left: partCards.length - partDone});
-      const directoryCard = directoryCards.find(card => card.dataset.partTarget === section.dataset.part);
-      const directoryStat = directoryCard?.querySelector('small');
-      if (directoryStat) directoryStat.textContent = dynT('g3.partMeta', {n: partCards.length, done: partDone});
     });
   }
 
-  function setPart(nextPart, shouldScroll = false) {
+  function setPart(nextPart) {
     part = String(nextPart || 'all');
     partSelect.select(part);
-    chips.forEach(chip => chip.classList.toggle('active', chip.dataset.filter === part));
     allButton.classList.toggle('active', part === 'all' && !onlyUndone);
     applyFilters();
     syncRuleSelect();
     updatePartNavigation();
-    if (shouldScroll) {
-      document.getElementById('grammar-list').scrollIntoView({behavior:'smooth', block:'start'});
-    }
+  }
+
+  function choosePart(nextPart) {
+    setPart(nextPart);
+    ruleSelect.select('');
+    ruleSelect.open();
   }
 
   function applyFilters() {
@@ -2021,10 +1977,11 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
       applyFilters();
     }
   });
-  chips.forEach(chip => chip.addEventListener('click', () => setPart(chip.dataset.filter, true)));
+  chips.forEach(chip => chip.addEventListener('click', () => choosePart(chip.dataset.filter)));
   allButton.addEventListener('click', () => {
     onlyUndone = false;
-    setPart('all', true);
+    setPart('all');
+    grammarList.scrollIntoView({behavior: 'smooth', block: 'start'});
   });
   undoneButton.addEventListener('click', () => {
     onlyUndone = !onlyUndone;
@@ -2037,21 +1994,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
   });
 
   function bnDigits(value) { return String(value).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]); }
-  function rubyToParenText(source) {
-    if (!source) return '';
-    const clone = source.cloneNode(true);
-    // Plain-text accessible names cannot render <ruby>,
-    // so turn each ruby into base(reading) to keep a reading next to every kanji.
-    clone.querySelectorAll('ruby').forEach(ruby => {
-      const rt = ruby.querySelector('rt');
-      const reading = rt ? rt.textContent.trim() : '';
-      ruby.querySelectorAll('rt, rp').forEach(node => node.remove());
-      const base = ruby.textContent.trim();
-      ruby.replaceWith(document.createTextNode(reading ? `${base}(${reading})` : base));
-    });
-    clone.querySelectorAll('rt, rp').forEach(node => node.remove());
-    return clone.textContent.trim();
-  }
   function syncRuleSelect() {
     const pool = part === 'all' ? cards : cards.filter(card => card.dataset.ch === part);
     const placeholder = rulePlaceholder.cloneNode(true);
@@ -2082,7 +2024,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     onlyUndone = false;
     applyFilters();
     allButton.classList.toggle('active', part === 'all');
-    updateNavHeight();
 
     clearTimeout(highlightTimer);
     highlightedCard?.classList.remove('rule-jump');
@@ -2100,12 +2041,6 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     }, 2000);
   }
 
-  const partNav = document.querySelector('.part-nav');
-  const updateNavHeight = () => {
-    document.documentElement.style.setProperty('--part-nav-height', partNav.offsetHeight + 'px');
-  };
-  new ResizeObserver(updateNavHeight).observe(partNav);
-
   document.addEventListener('DOMContentLoaded', () => {
     // The deep explanations insert their localized ruby at DOMContentLoaded.
     for (const ruby of grammarList.querySelectorAll('ruby[lang="ja"]')) {
@@ -2114,8 +2049,20 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     }
   }, {once: true});
 
+  // Move existing markup into its reading order without rewriting its source text.
+  const tools = document.getElementById('grammar-tools');
+  document.querySelector('.grammar-entry').after(tools);
+  q.parentElement.append(clearButton);
+  tools.hidden = false;
+
+  const resources = document.querySelector('.grammar-resources');
+  const shortcuts = document.getElementById('grammar-part-shortcuts');
+  grammarList.parentElement.append(shortcuts, resources);
+  shortcuts.hidden = false;
+  resources.append(resources.querySelector('.study-path'));
+
   partSelect.setOptions([...partSelect.list.children].map(partOptionWithRuby));
-  buildPartNavigation();
+  buildPartPager();
   syncRuleSelect();
 
   document.addEventListener('keydown', event => {
