@@ -319,7 +319,10 @@ footer { padding: 20px; color: var(--muted); font-size: 14px; }
   padding: 18px 21px;
   margin: .8rem 0;
 }
-.card { border-inline-start: 4px solid var(--accent); }
+.card {
+  contain: layout style;
+  border-inline-start: 4px solid var(--accent);
+}
 .card:is(.rule-jump, :target) {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
@@ -574,7 +577,7 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .grammar-part-copy b, .chip-titl
   .back-top, .skip-link, .head label, .deep-study-prompt { display: none !important; }
   .part-section { display: block !important; padding: 0; border: 0; }
   .part-heading { break-after: avoid; }
-  .card { break-inside: avoid; }
+  .card { contain: none; break-inside: avoid; }
 }
 </style>
 </head><body>
