@@ -188,20 +188,6 @@
     window.scrollTo(0, 0);
   }
 
-  function renderHub(content) {
-    const home = element('a', t('home'), { href: homeUrl });
-    const heading = element('h1', 'Sensei Hub');
-    const panels = element('ul', '', { className: 'sensei-hub-list' });
-    for (const key of ['dashboard', 'quizzes', 'classes', 'results', 'settings']) {
-      const item = element('li', '', { className: 'sensei-hub-entry' });
-      item.append(element('h2', t(key)));
-      if (key === 'dashboard') item.append(element('p', t('welcome')));
-      item.append(element('p', t('coming')));
-      panels.append(item);
-    }
-    content.replaceChildren(home, heading, panels);
-  }
-
   async function bootPage() {
     const content = document.getElementById('senseiContent');
     const status = document.getElementById('senseiStatus');
@@ -222,8 +208,7 @@
         if (step(profile) !== 'done') return location.replace(onboardingUrl);
         if (profile?.active_mode !== 'teacher') return location.replace(homeUrl);
         content.hidden = false;
-        renderHub(content);
-        window.addEventListener('aponar:languagechange', () => renderHub(content));
+        window.ANSenseiQuiz.mount(content, session.user.id, profile.preferred_language);
       }
     }
 
