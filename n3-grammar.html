@@ -571,6 +571,98 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .chip-title, .grammar-select [la
   .part-heading { break-after: avoid; }
   .card { contain: none; break-inside: avoid; }
 }
+
+/* The Rule 13 pilot palette is local to the rule articles. */
+@media screen {
+  .part-section > .card {
+    --paper: #0d172b;
+    --line: #2c3d59;
+    --text: #f0f4ff;
+    --muted: #b8c7e0;
+    --accent: #79e6d4;
+    --study-tint: #182640;
+    --notice-tint: #171f33;
+    --caution: #ff9a9a;
+    --caution-tint: #271e31;
+    --gold: #f5b301;
+    --correct: #8be3a8;
+    color-scheme: dark;
+    color: var(--text);
+    background: linear-gradient(155deg, rgba(24, 38, 64, .88), rgba(16, 26, 45, .96) 68%) #080f20;
+    border: 1px solid var(--line);
+    border-radius: 1.3rem;
+    box-shadow: 0 12px 26px rgba(3, 8, 23, .26);
+    padding: clamp(1rem, 4.5vw, 1.75rem);
+  }
+  .card .head {
+    padding-inline: 0;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+  }
+  .card :is(.head h2, .jp, .exjp, .teacher-jp, .sentence-parts p[lang="ja"]) {
+    line-height: 2.2;
+  }
+  .card rt { color: var(--accent); }
+  .card :is(.num, .need > b, .formula > b, .deep-mastery-head span, .worked-badge) {
+    color: var(--gold);
+  }
+  .card :is(.need, .formula, .section) {
+    border: 1px solid var(--line);
+    border-radius: .75rem;
+  }
+  .card :is(.need, .formula, .formula + .section > p) {
+    background: var(--paper);
+  }
+
+  /* Form and meaning follow the formula in this order in every rule. */
+  .card .formula + .section > p {
+    margin-block: .5rem;
+    padding: .5rem .75rem;
+    border-radius: .55rem;
+  }
+  .card .formula + .section + .section > h3 + p {
+    --meaning-direction: to right;
+    background: linear-gradient(var(--meaning-direction), rgba(121, 230, 212, .14), rgba(121, 230, 212, .04));
+    border-inline-start: 3px solid var(--accent);
+    border-radius: .5rem;
+    padding: .55rem .8rem;
+    color: var(--accent);
+    font-size: 1.18rem;
+    font-weight: 700;
+  }
+  html[dir="rtl"] .card .formula + .section + .section > h3 + p {
+    --meaning-direction: to left;
+  }
+  .card .danger { border-inline-start: 3px solid var(--caution); }
+  .card :is(.danger h3, .decision-cell:last-child .trigger) { color: var(--caution); }
+  .card .decision-cell:first-child .trigger { color: var(--correct); }
+  .card .deep-mastery { background: var(--paper); }
+
+  .card .examples10 { counter-reset: rule-example; }
+  .card .exrow { counter-increment: rule-example; }
+  .card .exno {
+    position: relative;
+    inline-size: 1.62rem;
+    min-inline-size: 1.62rem;
+    block-size: 1.62rem;
+    padding: 0;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    font-size: .75rem;
+  }
+  @supports (content: counter(rule-example, decimal-leading-zero) / "") {
+    .card .exno { color: transparent; }
+    .card .exno::before {
+      content: counter(rule-example, decimal-leading-zero) / "";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+    }
+  }
+}
 </style>
 </head><body>
 <a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a>
