@@ -58,7 +58,21 @@
       i18n.setLanguage(language, { persistProfile: false });
     }
 
-    const heading = element('h1', t(currentStep === 'profile' ? 'createProfile' : currentStep));
+    const headingKey = { language: 'language', mode: 'who', profile: 'createProfile' };
+    const heading = element('h1', t(headingKey[currentStep]));
+    const hero = element('header', '', { className: 'sensei-onboarding-hero' });
+    const brand = element('div', '', { className: 'sensei-onboarding-brand' });
+    brand.append(element('img', '', { src: '/logo.png', alt: '', width: 34, height: 34 }), 'Aponar Nihon');
+    const progress = element('ol', '', { className: 'sensei-progress' });
+    progress.setAttribute('role', 'list');
+    ['Language', 'Mode', 'Profile'].forEach((key, index) => {
+      const item = element('li');
+      const number = element('span', String(index + 1), { className: 'sensei-step-number' });
+      item.append(number, element('span', t('step' + key)));
+      if (key.toLowerCase() === currentStep) item.setAttribute('aria-current', 'step');
+      progress.append(item);
+    });
+    hero.append(brand, heading, progress);
     const form = element('form', '', { className: 'sensei-form' });
     const save = button(t(currentStep === 'profile' ? 'save' : 'continue'), 'submit');
 
@@ -78,15 +92,32 @@
         });
       };
     } else if (currentStep === 'mode') {
+      const choices = element('fieldset', '', { className: 'sensei-choices' });
+      heading.id = 'senseiModeHeading';
+      choices.setAttribute('aria-labelledby', heading.id);
       for (const mode of modes) {
-        const choice = button(t(mode === 'student' ? 'learn' : 'teach'));
+        const choice = element('label', '', { className: 'sensei-choice' });
         choice.dataset.mode = mode;
-        choice.onclick = () => run(form, async () => {
+        const radio = element('input', '', { type: 'radio', name: 'mode', value: mode, required: true });
+        const icon = element('span', mode === 'student' ? '🎓' : '🧑‍🏫', { className: 'sensei-role-icon' });
+        const check = element('span', '✓', { className: 'sensei-role-check' });
+        icon.setAttribute('aria-hidden', 'true');
+        check.setAttribute('aria-hidden', 'true');
+        const title = mode === 'student' && i18n.getLanguage() === 'ur' ? t('studentRole') : t(mode);
+        const copy = element('span', '', { className: 'sensei-role-copy' });
+        copy.append(element('strong', title), element('span', t(mode + 'Intent')));
+        choice.append(radio, icon, copy, check);
+        choices.append(choice);
+      }
+      form.append(choices, save);
+      form.onsubmit = event => {
+        event.preventDefault();
+        const mode = new FormData(form).get('mode');
+        run(form, async () => {
           await updateProfile({ active_mode: mode }, query => query.is('active_mode', null).eq('onboarding_language_selected', true));
           return window.AN.ensureProfile();
         });
-        form.append(choice);
-      }
+      };
     } else {
       field(form, 'displayName', element('input', '', { value: profile.full_name || '', autocomplete: 'nickname', maxLength: 120 }), false);
       field(form, 'photo', element('input', '', { type: 'file', accept: 'image/jpeg,image/png,image/webp' }));
@@ -140,9 +171,12 @@
     const exit = button(t('signOut'));
     exit.classList.add('sensei-exit');
     exit.onclick = () => run(form, () => window.AN.logout());
-    content.replaceChildren(heading, form, exit);
+    const panel = element('section', '', { className: 'sensei-panel' });
+    panel.append(form, exit);
+    content.replaceChildren(hero, panel);
     heading.tabIndex = -1;
-    heading.focus();
+    heading.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
   }
 
   function renderHub(content) {
@@ -248,6 +282,114 @@
     return false;
   }
 
+  function mountTeacherProfile(profile, session, fallbackPhoto) {
+    const hero = document.getElementById('senseiTeacherHero');
+    const editor = document.getElementById('senseiTeacherEditor');
+    const owner = session.user.id;
+    const table = () => window.AN.sb.from('teacher_profiles');
+    const name = profile.full_name || session.user.user_metadata?.full_name ||
+      session.user.user_metadata?.name || t('teacher');
+    const photoUrl = profile.avatar_url || fallbackPhoto;
+
+    const identity = element('div', '', { className: 'sensei-teacher-identity' });
+    const avatar = element('div', '', { className: 'sensei-teacher-avatar' });
+    const initials = name.trim().split(/\s+/).slice(0, 2).map(word => Array.from(word)[0]).join('').toUpperCase();
+    avatar.textContent = initials;
+    if (photoUrl) {
+      const photo = element('img', '', { src: photoUrl, alt: '' });
+      photo.onerror = () => photo.remove();
+      avatar.append(photo);
+    }
+    const title = element('div');
+    const verification = element('span', t('unverified'), { className: 'sensei-teacher-verification' });
+    title.append(element('p', t('teacherProfile')), element('h1', name), verification);
+    identity.append(avatar, title);
+
+    const details = element('dl', '', { className: 'sensei-teacher-details' });
+    const institution = element('dd', '—');
+    const experience = element('dd', '—');
+    details.append(element('dt', t('institution')), institution, element('dt', t('experience')), experience);
+
+    // The Phase 1 Hub has no quiz, class, enrollment or session records.
+    const stats = element('ul', '', { className: 'sensei-teacher-stats' });
+    stats.setAttribute('role', 'list');
+    stats.setAttribute('aria-label', 'Sensei Hub');
+    for (const key of ['quizzes', 'classes', 'students', 'sessions']) {
+      const item = element('li');
+      item.append(element('strong', '0'), element('span', t(key)));
+      stats.append(item);
+    }
+    hero.replaceChildren(identity, details, stats);
+    hero.hidden = false;
+    editor.hidden = false;
+
+    function showDetails(data) {
+      institution.textContent = data?.institution || '—';
+      experience.textContent = data?.teaching_experience || '—';
+      const state = data?.verification_status || 'unverified';
+      verification.textContent = ['verified', 'unverified'].includes(state) ? t(state) : state;
+      verification.dataset.verification = state;
+    }
+
+    function showForm(data) {
+      showDetails(data);
+      const form = element('form', '', { className: 'sensei-form' });
+      field(form, 'institution', element('input', '', { value: data?.institution || '', maxLength: 160 }));
+      field(form, 'experience', element('textarea', '', { value: data?.teaching_experience || '', maxLength: 1000 }));
+      field(form, 'bio', element('textarea', '', { value: data?.bio || '', maxLength: 1000 }));
+      const save = button(t('save'), 'submit');
+      const status = element('p');
+      status.setAttribute('role', 'status');
+      form.append(save, status);
+      editor.replaceChildren(element('h2', t('teacherProfile')), form);
+
+      let hasRow = Boolean(data);
+      form.onsubmit = async event => {
+        event.preventDefault();
+        if (save.disabled) return;
+        const values = new FormData(form);
+        const trim = key => values.get(key).trim() || null;
+        const changes = { institution: trim('institution'), teaching_experience: trim('experience'), bio: trim('bio') };
+        const update = () => table().update(changes).eq('user_id', owner)
+          .select('institution, teaching_experience, bio, verification_status').single();
+        save.disabled = true;
+        status.textContent = '';
+        try {
+          let result = hasRow ? await update() : await table().insert({ user_id: owner, ...changes })
+            .select('institution, teaching_experience, bio, verification_status').single();
+          if (!hasRow && result.error?.code === '23505') result = await update();
+          if (result.error) throw result.error;
+          hasRow = true;
+          showDetails(result.data);
+          status.textContent = t('saved');
+        } catch {
+          status.textContent = t('error');
+        } finally {
+          save.disabled = false;
+        }
+      };
+    }
+
+    async function load() {
+      const status = element('p', t('loading'));
+      status.setAttribute('role', 'status');
+      editor.replaceChildren(status);
+      try {
+        const { data, error } = await table().select('institution, teaching_experience, bio, verification_status')
+          .eq('user_id', owner).maybeSingle();
+        if (error) throw error;
+        showForm(data);
+      } catch {
+        status.textContent = t('error');
+        const retry = button(t('retry'));
+        retry.onclick = load;
+        editor.append(retry);
+      }
+    }
+
+    load();
+  }
+
   function mountHome() {
     const grid = document.querySelector('.app-tools-grid');
     const anchor = grid.querySelector('[data-student-home]');
@@ -302,7 +444,7 @@
   }
 
   if (!i18n) return;
-  window.ANSensei = { mountSettings };
+  window.ANSensei = { mountSettings, mountTeacherProfile };
   if (page === 'onboarding' || page === 'sensei-hub') bootPage();
   if (page === 'home') mountHome();
 })();

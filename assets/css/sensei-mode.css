@@ -63,3 +63,317 @@
 .sensei-mode-settings[hidden] { display: none; }
 
 .app-tools-grid [data-student-home][hidden] { display: none !important; }
+
+body[data-page="onboarding"] {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 0, #d8f4ef, transparent 40rem), #edf5fa;
+}
+
+.sensei-onboarding {
+  --sensei-teal: #09686f;
+  width: min(100% - 1.5rem, 38rem);
+  margin: 0 auto;
+  padding-block: clamp(.75rem, 4vw, 2.5rem) calc(4rem + env(safe-area-inset-bottom));
+  font-family: Inter, "Noto Sans Bengali", system-ui, sans-serif;
+}
+
+.sensei-onboarding-hero {
+  border-radius: 1.65rem;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  color: #fff;
+  background: radial-gradient(ellipse at 95% 0, #1c8c84, transparent 70%), linear-gradient(135deg, #073647, #09686f);
+  box-shadow: 0 14px 34px #135c6d36, inset 0 1px #ffffff42;
+}
+
+.sensei-onboarding-brand {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  font-weight: 800;
+}
+
+.sensei-onboarding-brand img {
+  border-radius: .65rem;
+  background: #fff;
+}
+
+.sensei-onboarding h1 {
+  margin: 1rem 0 1.15rem;
+  font-size: clamp(1.85rem, 7vw, 2.65rem);
+  line-height: 1.2;
+}
+
+.sensei-progress {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sensei-progress li {
+  display: grid;
+  justify-items: center;
+  gap: .3rem;
+  padding: .5rem .15rem;
+  border-radius: .85rem;
+  background: #041f3652;
+  font-size: .75rem;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.sensei-progress [aria-current="step"] {
+  background: #f0fffc;
+  color: #0b4952;
+  box-shadow: 0 4px 12px #032b407a;
+}
+
+.sensei-step-number {
+  display: grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 50%;
+  background: #ffffff26;
+}
+
+[aria-current="step"] .sensei-step-number { background: #0b6269; color: #fff; }
+
+.sensei-onboarding .sensei-panel {
+  margin-block-start: .9rem;
+  padding: clamp(1rem, 5vw, 1.65rem);
+  border-radius: 1.6rem;
+  border-color: #c8e3e3;
+  background: linear-gradient(145deg, #faffff, #eaf5f9);
+  box-shadow: 0 12px 28px #18496019, inset 0 1px #fff;
+}
+
+.sensei-onboarding #senseiStatus:empty { margin: 0; }
+
+.sensei-onboarding #senseiStatus:not(:empty) {
+  margin: 0 0 .75rem;
+  padding: .8rem 1rem;
+  border-radius: .9rem;
+  background: #d7efe9;
+}
+
+.sensei-onboarding .sensei-form, .sensei-teacher .sensei-form { gap: .95rem; }
+.sensei-onboarding .sensei-field, .sensei-teacher .sensei-field { font-weight: 700; }
+
+.sensei-onboarding .sensei-field :is(input, select, textarea),
+.sensei-teacher .sensei-field :is(input, textarea) {
+  width: 100%;
+  min-height: 3.2rem;
+  background: #f6fbfd;
+  color: #142e40;
+  border: 1px solid #9ebec6;
+  border-radius: .9rem;
+  box-shadow: inset 0 2px 5px #144e6610;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.sensei-field input::file-selector-button {
+  padding: .35rem .6rem;
+  border: 0;
+  border-radius: .4rem;
+  background: #d3ebeb;
+  color: #16414c;
+  font: inherit;
+}
+
+.sensei-onboarding .sensei-button, .sensei-teacher .sensei-button {
+  min-height: 3.1rem;
+  border: 1px solid #0a5760;
+  border-radius: .9rem;
+  background: linear-gradient(135deg, #08766e, #075565);
+  box-shadow: 0 6px 14px #0e5d6433;
+  font-weight: 800;
+}
+
+.sensei-onboarding .sensei-exit {
+  display: block;
+  margin-inline: auto;
+  border-color: transparent;
+  background: transparent;
+  color: #255668;
+  box-shadow: none;
+}
+
+.sensei-onboarding :focus-visible, .sensei-teacher :focus-visible,
+.sensei-choice:has(input:focus-visible) {
+  outline: 3px solid #157989;
+  outline-offset: 3px;
+}
+
+.sensei-onboarding h1:focus { outline: none; }
+
+.sensei-choices {
+  display: grid;
+  gap: .75rem;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.sensei-choice {
+  --role-accent: #087467;
+  --role-surface: #d7f3ed;
+  display: grid;
+  position: relative;
+  grid-template-columns: 2.9rem minmax(0, 1fr) 1.45rem;
+  align-items: center;
+  gap: .7rem;
+  min-height: 5.8rem;
+  padding: .8rem;
+  border: 2px solid #abdbd4;
+  border-radius: 1.15rem;
+  color: #16323e;
+  background: linear-gradient(135deg, #faffff, var(--role-surface));
+  box-shadow: 0 5px 12px #20374718, inset 0 1px #fff;
+  cursor: pointer;
+}
+
+.sensei-choice[data-mode="teacher"] {
+  --role-accent: #955013;
+  --role-surface: #ffe8bf;
+  border-color: #e6c38a;
+}
+
+.sensei-choice input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.sensei-role-icon, .sensei-role-check {
+  display: grid;
+  place-items: center;
+  border-radius: .8rem;
+  background: var(--role-surface);
+  color: var(--role-accent);
+}
+
+.sensei-role-icon { min-height: 2.9rem; font-size: 1.55rem; }
+.sensei-role-check { height: 1.45rem; border-radius: 50%; visibility: hidden; }
+.sensei-role-copy { display: grid; gap: .22rem; }
+.sensei-role-copy strong { color: var(--role-accent); font-size: clamp(1.15rem, 4vw, 1.4rem); }
+.sensei-role-copy > span { font-size: .88rem; line-height: 1.45; }
+
+.sensei-choice:has(:checked) {
+  border-color: var(--role-accent);
+  box-shadow: 0 0 0 3px var(--role-surface), 0 6px 18px var(--role-surface);
+}
+
+.sensei-choice:has(:checked) .sensei-role-check {
+  background: var(--role-accent);
+  color: #fff;
+  visibility: visible;
+}
+
+.sensei-choices:has(:checked) .sensei-choice:not(:has(:checked)) {
+  opacity: .78;
+  filter: saturate(.4);
+  box-shadow: none;
+}
+
+body[data-active-mode="teacher"] [data-sensei-student],
+.sensei-teacher[hidden] { display: none !important; }
+
+.sensei-teacher-hero {
+  padding: clamp(1rem, 4vw, 2rem);
+  margin-block-end: 1rem;
+  border: 1px solid #e8cd95;
+  border-radius: 1.55rem;
+  background: radial-gradient(ellipse at 90% 0, #ffe6ad, transparent 80%), linear-gradient(140deg, #fffaf0, #f9e5c0);
+  color: #52321d;
+  box-shadow: 0 14px 30px #7d510b26, inset 0 1px #fff;
+}
+
+.sensei-teacher-identity {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .85rem;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.sensei-teacher-identity p { margin: 0; font-size: .8rem; font-weight: 800; }
+.sensei-teacher-identity h1 { margin: .15rem 0 .45rem; font-size: clamp(1.6rem, 6vw, 2.4rem); line-height: 1.2; }
+
+.sensei-teacher-avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 4.1rem;
+  aspect-ratio: 1;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  background: linear-gradient(145deg, #a75c21, #744117);
+  color: #fff;
+  border: 2px solid #fff0cf;
+  box-shadow: 0 5px 14px #74411744;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.sensei-teacher-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sensei-teacher-verification { display: inline-block; padding: .3rem .65rem; border-radius: 2rem; background: #fff4dc; border: 1px solid #d3a868; font-weight: 800; font-size: .8rem; }
+.sensei-teacher-verification[data-verification="verified"] { color: #165a40; background: #e3f7eb; border-color: #8fbca4; }
+
+.sensei-teacher-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: .5rem .75rem;
+  margin: .9rem 0;
+  padding: .75rem;
+  border-block: 1px solid #a5723541;
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+
+.sensei-teacher-details dt { font-weight: 750; }
+.sensei-teacher-details dd { margin: 0; white-space: pre-wrap; }
+
+.sensei-teacher-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sensei-teacher-stats li {
+  display: grid;
+  align-content: start;
+  gap: .25rem;
+  padding: .55rem .2rem;
+  border: 1px solid #e6c78e;
+  border-radius: .8rem;
+  background: #fff8e8;
+  text-align: center;
+  font-size: .72rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.sensei-teacher-stats strong { font-size: 1.25rem; }
+#senseiTeacherEditor { background: linear-gradient(145deg, #faffff, #ecf5f8); }
+#senseiTeacherEditor h2 { margin: 0 0 1rem; }
+#senseiTeacherEditor [role="status"] { margin: 0; }
+#senseiTeacherEditor [role="status"]:empty { display: none; }
+
+body[data-active-mode="teacher"] #senseiModeSettings .sensei-button {
+  background: linear-gradient(135deg, #08766e, #075565);
+  border-radius: .9rem;
+  font-weight: 800;
+}
+
+body[data-active-mode="teacher"] [role="tablist"][hidden] { display: none; }
