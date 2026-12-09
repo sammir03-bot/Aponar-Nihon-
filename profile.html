@@ -46,7 +46,7 @@
 <script defer src="/assets/js/workspace-ui.js?v=20260908-1"></script>
   <link rel="stylesheet" href="/assets/css/inner-section-cards.css?v=20260912.1">
   <script defer src="/assets/js/inner-section-cards.js?v=20260912.1"></script>
-  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=1">
+  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=2">
 </head>
 <body data-inner-card-page="1" data-workspace-ui="student">
   <header class="site-header">
@@ -70,7 +70,8 @@
   </header>
 
   <main class="shell page">
-    <section class="hero-card" aria-labelledby="heroName">
+    <section class="sensei-teacher sensei-teacher-hero" id="senseiTeacherHero" data-i18n-preserve hidden></section>
+    <section class="hero-card" aria-labelledby="heroName" data-sensei-student>
       <div class="hero-grid">
         <div class="identity">
           <div class="avatar-shell">
@@ -110,7 +111,8 @@
     </section>
 
     <div class="content-grid">
-      <section class="card form-card">
+      <section class="card form-card sensei-teacher" id="senseiTeacherEditor" data-i18n-preserve hidden></section>
+      <section class="card form-card" data-sensei-student>
         <div class="card-head">
           <div class="card-icon" aria-hidden="true">👤</div>
           <div><h2 data-t="updateTitle">প্রোফাইল আপডেট</h2><p data-t="updateSub">তথ্যগুলো ঠিক করে নিরাপদভাবে Save করুন</p></div>
@@ -222,7 +224,7 @@
       </section>
 
       <aside class="side">
-        <section class="card side-card">
+        <section class="card side-card" data-sensei-student>
           <div class="card-head"><div class="card-icon" aria-hidden="true">📷</div><div><h2 data-t="photoTitle">Profile Photo</h2><p data-t="photoSub">নিজের ছবি যোগ বা পরিবর্তন করুন</p></div></div>
           <div class="photo-preview-row">
             <img id="sideAvatarPreview" class="avatar" alt="Profile photo preview">
@@ -247,7 +249,7 @@
           <button class="btn" style="width:100%" type="button" data-logout data-t="logout">লগআউট</button>
         </section>
 
-        <section class="card side-card">
+        <section class="card side-card" data-sensei-student>
           <div class="card-head"><div class="card-icon" aria-hidden="true">📊</div><div><h2 data-t="learningTitle">My Learning</h2></div></div>
           <div class="stats">
             <div class="stat"><b id="events">0</b><span data-t="activities">Activities</span></div>
@@ -257,7 +259,7 @@
           </div>
         </section>
 
-        <section class="card side-card">
+        <section class="card side-card" data-sensei-student>
           <div class="card-head"><div class="card-icon" aria-hidden="true">🕘</div><div><h2 data-t="recentTitle">Recent Activity</h2></div></div>
           <div id="activity" class="activity-list"><div class="empty" data-t="loading">Profile load হচ্ছে…</div></div>
         </section>
@@ -279,8 +281,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="/supabase-config.js"></script>
   <script src="/account.js?v=20260817-4"></script>
-  <script defer src="/assets/js/sensei-i18n.js?v=1"></script>
-  <script defer src="/assets/js/sensei-mode.js?v=1"></script>
-  <script defer src="/assets/js/profile-premium.js?v=20261209"></script>
+  <script defer src="/assets/js/sensei-i18n.js?v=2"></script>
+  <script defer src="/assets/js/sensei-mode.js?v=2"></script>
+  <script defer src="/assets/js/profile-premium.js?v=20261209-2"></script>
 </body>
 </html>

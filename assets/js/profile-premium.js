@@ -341,7 +341,24 @@
       profile=await AN.ensureProfile();
       if (window.ANSensei?.mountSettings(profile)) return;
       populate();
-      loadActivity().catch(()=>{});
+      if (profile?.active_mode === 'teacher') {
+        document.body.dataset.activeMode = 'teacher';
+        const settingsTab = $('studentTab1');
+        if (settingsTab) {
+          settingsTab.click();
+          settingsTab.closest('[role="tablist"]').hidden = true;
+          $('studentSettings').removeAttribute('role');
+          $('studentSettings').removeAttribute('aria-labelledby');
+        }
+        const languagePicker = $('aponarLanguageButton');
+        if (languagePicker?.classList.contains('aponar-language-floating')) {
+          languagePicker.classList.remove('aponar-language-floating', 'aponar-language-compact');
+          $('accountMenuButton').before(languagePicker);
+        }
+        window.ANSensei.mountTeacherProfile(profile, session, accountPhoto());
+      } else {
+        loadActivity().catch(()=>{});
+      }
       AN.log('profile_view',{module:'profile'}).catch(()=>{});
       const query=new URLSearchParams(location.search);
       if(query.get('verified')==='1')toast(t('verifiedToast'));

@@ -52,7 +52,7 @@ async function useAccount(page, initial, signedIn = true) {
             eq(key, value) { filters[key] = value; return this; },
             is(key, value) { return this.eq(key, value); },
             update(row) { values = row; return this; },
-            insert() { return this; },
+            insert(row) { values = row; return this; },
             order() { return this; },
             limit() { return this; },
             single() { return this; },
@@ -70,11 +70,22 @@ async function useAccount(page, initial, signedIn = true) {
     const operation = new URL(route.request().url()).pathname.split('/').at(-1);
     const input = route.request().postDataJSON();
     let data = null;
+    let error = null;
     if (operation === 'profiles') {
       if (input.values && Object.entries(input.filters).every(([key, value]) => state.profile[key] === value)) {
         Object.assign(state.profile, input.values);
       }
       data = state.profile;
+    }
+    if (operation === 'teacher_profiles') {
+      if (input.values && 'verification_status' in input.values) {
+        error = { code: '42501' };
+      } else if (input.values?.user_id === user.id && !state.teacher) {
+        state.teacher = { ...input.values, verification_status: 'unverified' };
+      } else if (input.values && input.filters.user_id === user.id && state.teacher) {
+        Object.assign(state.teacher, input.values);
+      }
+      if (input.filters.user_id === user.id || input.values?.user_id === user.id) data = state.teacher;
     }
     if (operation === 'complete_sensei_onboarding' && !state.profile.onboarding_completed) {
       Object.assign(state.profile, { full_name: input.display_name, onboarding_completed: true, bio: input.profile_bio });
@@ -82,7 +93,7 @@ async function useAccount(page, initial, signedIn = true) {
         state.teacher = { institution: input.teacher_institution, teaching_experience: input.teacher_experience };
       }
     }
-    await route.fulfill({ json: { data } });
+    await route.fulfill({ json: { data, error } });
   });
   return state;
 }
@@ -98,14 +109,28 @@ test('new account resumes the saved language, then resumes profile creation', as
   });
   await page.goto('/onboarding.html');
   await expect(page.locator('select[name=language] option')).toHaveCount(14);
+  await expect(page.locator('.sensei-progress [aria-current=step]')).toHaveText('1ভাষা');
   await page.locator('select[name=language]').selectOption('ja');
   await page.locator('form button[type=submit]').click();
-  await page.getByRole('heading', { name: 'モードを選択' }).waitFor();
+  await expect(page.getByRole('heading', { name: 'あなたはどちらですか？' })).toBeVisible();
 
   await page.evaluate(() => localStorage.removeItem('aponarNihonLanguage'));
   await page.reload();
-  await expect(page.getByRole('button', { name: '教えたい' })).toBeVisible();
-  await page.getByRole('button', { name: '教えたい' }).click();
+  await expect(page.locator('.sensei-progress [aria-current=step]')).toHaveText('2タイプ');
+  const student = page.locator('.sensei-choice[data-mode=student]');
+  const teacher = page.locator('.sensei-choice[data-mode=teacher]');
+  await expect(student.locator('strong')).toHaveText('学習者');
+  await expect(teacher.locator('strong')).toHaveText('教師');
+  await expect(student).toContainText('日本語を学びます');
+  await expect(teacher).toContainText('授業を行い、クイズを作ります');
+  await expect(teacher.locator('.sensei-role-check')).toBeHidden();
+  await teacher.click();
+  await expect(teacher.getByRole('radio')).toBeChecked();
+  await expect(teacher.locator('.sensei-role-check')).toBeVisible();
+  await expect(student).toHaveCSS('opacity', '0.78');
+  expect(state.profile.active_mode).toBeNull();
+  await page.getByRole('button', { name: '次へ' }).click();
+  await expect(page.locator('.sensei-progress [aria-current=step]')).toHaveText('3プロフィール');
   await expect(page.getByRole('heading', { name: 'プロフィールを作成' })).toBeVisible();
 
   await page.getByRole('button', { name: 'ログアウト' }).click();
@@ -134,7 +159,10 @@ test('existing account chooses a mode once and keeps its profile', async ({ page
   await page.locator('#loginEmail').fill(user.email);
   await page.locator('#loginPass').fill('test-password');
   await page.locator('#loginForm button[type=submit]').click();
-  await page.getByRole('button', { name: 'আমি শিখতে চাই' }).click();
+  await expect(page.getByRole('heading', { name: 'আপনি কে?' })).toBeVisible();
+  await expect(page.locator('.sensei-choice strong')).toHaveText(['শিক্ষার্থী', 'শিক্ষক']);
+  await page.locator('.sensei-choice[data-mode=student]').click();
+  await page.getByRole('button', { name: 'এগিয়ে যান' }).click();
   await expectHome(page, 'student');
   await page.goto('/auth.html');
   await expectHome(page, 'student');
@@ -156,6 +184,8 @@ test('settings switch modes, replace the home cards, and keep the existing profi
 
   await page.goto('/profile.html');
   await page.getByRole('tab', { name: 'প্রোফাইল ও সেটিংস' }).click();
+  await expect(page.locator('#profileForm')).toBeVisible();
+  await expect(page.locator('#senseiTeacherHero')).toBeHidden();
   await page.getByRole('button', { name: 'শিক্ষক মোডে যান' }).click();
   await expectHome(page, 'teacher');
   for (const entry of await replaced.all()) await expect(entry).toBeHidden();
@@ -168,7 +198,6 @@ test('settings switch modes, replace the home cards, and keep the existing profi
   await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]')).toBeVisible();
 
   await page.goto('/profile.html');
-  await page.getByRole('tab', { name: 'প্রোফাইল ও সেটিংস' }).click();
   await page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' }).click();
   await expectHome(page, 'student');
   for (const entry of await replaced.all()) await expect(entry).toBeVisible();
@@ -192,4 +221,52 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
   state.profile.active_mode = 'student';
   await page.goto('/sensei-hub.html');
   await expectHome(page, 'student');
+});
+
+
+test('teacher profile reads and saves teacher fields without changing the student profile', async ({ page }) => {
+  const student = { full_name: 'Amina Rahman', school: 'Student school', bio: 'Student bio', avatar_url: '/logo.png' };
+  const state = await useAccount(page, {
+    ...student, onboarding_language_selected: true, onboarding_completed: true,
+    preferred_language: 'bn', active_mode: 'teacher'
+  });
+
+  await page.goto('/profile.html');
+  const hero = page.locator('#senseiTeacherHero');
+  const editor = page.locator('#senseiTeacherEditor');
+  await expect(hero.getByRole('heading', { name: student.full_name })).toBeVisible();
+  await expect(hero.locator('img')).toHaveAttribute('src', '/logo.png');
+  await expect(hero.getByText('যাচাই হয়নি')).toBeVisible();
+  await expect(hero.getByRole('listitem')).toHaveText(['0আমার কুইজ', '0ক্লাস', '0শিক্ষার্থী', '0সেশন']);
+  await expect(page.locator('#profileForm')).toBeHidden();
+  await expect(page.getByRole('tab', { name: 'আমার শেখা' })).toBeHidden();
+  await expect(page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' })).toBeVisible();
+
+  await editor.locator('[name=institution]').fill('  Nihon Language School  ');
+  await editor.locator('[name=experience]').fill('Teaching Japanese since 2019');
+  await editor.locator('[name=bio]').fill('Teacher bio');
+  await editor.getByRole('button', { name: 'সংরক্ষণ করুন' }).click();
+  await expect(hero.getByText('Nihon Language School')).toBeVisible();
+  await expect(editor.getByRole('status')).toHaveText('প্রোফাইল সংরক্ষিত হয়েছে।');
+  expect(state.teacher).toEqual({
+    user_id: user.id, institution: 'Nihon Language School', teaching_experience: 'Teaching Japanese since 2019',
+    bio: 'Teacher bio', verification_status: 'unverified'
+  });
+
+  state.teacher.verification_status = 'verified';
+  await page.reload();
+  await expect(hero.getByText('যাচাইকৃত')).toBeVisible();
+  await expect(editor.locator('[name=bio]')).toHaveValue('Teacher bio');
+  await editor.locator('[name=experience]').fill('Teaching Japanese since 2018');
+  await editor.getByRole('button', { name: 'সংরক্ষণ করুন' }).click();
+  await expect(hero.getByText('Teaching Japanese since 2018')).toBeVisible();
+  expect(state.teacher.verification_status).toBe('verified');
+  expect(state.profile).toMatchObject(student);
+
+  await page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' }).click();
+  await expectHome(page, 'student');
+  await page.goto('/profile.html#studentSettings');
+  await expect(page.locator('#bio')).toHaveValue(student.bio);
+  await expect(page.locator('#school')).toHaveValue(student.school);
+  await expect(hero).toBeHidden();
 });
