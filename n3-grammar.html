@@ -639,8 +639,7 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .chip-title, .grammar-select [la
   .card .decision-cell:first-child .trigger { color: var(--correct); }
   .card .deep-mastery { background: var(--paper); }
 
-  .card .examples10 { counter-reset: rule-example; }
-  .card .exrow { counter-increment: rule-example; }
+  .card .examples10 { contain: style; }
   .card .exno {
     position: relative;
     inline-size: 1.62rem;
@@ -652,8 +651,10 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .chip-title, .grammar-select [la
     font-size: .75rem;
   }
   @supports (content: counter(rule-example, decimal-leading-zero) / "") {
-    .card .exno { color: transparent; }
-    .card .exno::before {
+    .card .examples10[open] { counter-reset: rule-example; }
+    .card .examples10[open] > .exrow { counter-increment: rule-example; }
+    .card .examples10[open] .exno { color: transparent; }
+    .card .examples10[open] .exno::before {
       content: counter(rule-example, decimal-leading-zero) / "";
       position: absolute;
       inset: 0;
