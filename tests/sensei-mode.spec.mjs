@@ -126,9 +126,10 @@ test('new account resumes the saved language, then resumes profile creation', as
 
 test('existing account chooses a mode once and keeps its profile', async ({ page }) => {
   const state = await useAccount(page, {
-    onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn',
+    onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'ja',
     active_mode: null, full_name: 'Existing name', bio: 'Existing bio'
   }, false);
+  await page.addInitScript(() => localStorage.setItem('aponarNihonLanguage', 'bn'));
   await page.goto('/auth.html');
   await page.locator('#loginEmail').fill(user.email);
   await page.locator('#loginPass').fill('test-password');
@@ -137,7 +138,7 @@ test('existing account chooses a mode once and keeps its profile', async ({ page
   await expectHome(page, 'student');
   await page.goto('/auth.html');
   await expectHome(page, 'student');
-  expect(state.profile).toMatchObject({ active_mode: 'student', full_name: 'Existing name', bio: 'Existing bio', preferred_language: 'bn' });
+  expect(state.profile).toMatchObject({ active_mode: 'student', full_name: 'Existing name', bio: 'Existing bio', preferred_language: 'ja' });
   expect(state.teacher).toBeNull();
 });
 

@@ -338,16 +338,20 @@
   }
 
   async function syncProfileLanguage() {
-    if (document.body?.dataset.page === "onboarding" || profileSyncInFlight || !window.AN || typeof window.AN.profile !== "function") return;
+    var accountPage = document.body?.dataset.page;
+    if (accountPage === "auth" || accountPage === "onboarding" ||
+        profileSyncInFlight || !window.AN || typeof window.AN.profile !== "function") return;
     profileSyncInFlight = true;
     try {
       var profile = await window.AN.profile();
-      if (!profile || profile.onboarding_completed === false) return;
+      if (!profile || profile.onboarding_completed === false ||
+          (profile.onboarding_completed === true && !profile.active_mode)) return;
       var rawPreferred = typeof profile.preferred_language === "string" ? profile.preferred_language.trim() : "";
       var preferred = normalizeLanguage(rawPreferred);
       mountProfileLanguageSelect(preferred);
       var local = languageFromPath() || storedLanguage();
-      if (local && rawPreferred !== local && typeof window.AN.updateProfile === "function") {
+      // Loading the account for home mode must not overwrite a saved language.
+      if (accountPage !== "home" && local && rawPreferred !== local && typeof window.AN.updateProfile === "function") {
         await window.AN.updateProfile({ preferred_language: local });
       } else if (!local && preferred) {
         setLanguage(preferred, { persistProfile: false });
