@@ -3,6 +3,7 @@
   const t = key => i18n.t('quiz.' + key);
   const sensei = key => i18n.t('sensei.' + key);
   const db = () => window.AN.sb;
+  const play = key => i18n.t('play.' + key);
   const types = ['mcq', 'true_false', 'fill_blank', 'poll'];
   const id = () => crypto.randomUUID();
   const makeOption = (option_text = '') => ({ id: id(), option_text });
@@ -237,6 +238,12 @@
       return issues;
     }
 
+    function openPlay(action, row, back = dashboard) {
+      view = 'play';
+      window.ANSenseiPlay[action](content, row, back);
+      window.scrollTo(0, 0);
+    }
+
     function renderDashboard() {
       const header = group('quiz-toolbar', el('h2', sensei('quizzes')),
         button(t('create'), create, { variant: 'primary', disabled: busy }));
@@ -274,6 +281,10 @@
             await persist(copy, 'draft');
             await dashboard();
           }), { disabled: busy }));
+        if (row.status === 'published') actions.append(
+          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy }));
+        if (row.status !== 'draft') actions.append(
+          button(sensei('results'), () => openPlay('results', row), { disabled: busy }));
         if (row.status !== 'archived') actions.append(button(t('archive'), () => dashboardAction(async () => {
           const source = await load(row);
           await persist(source, 'archived');
@@ -294,7 +305,13 @@
       const more = el('ul', '', { class: 'sensei-hub-list' });
       for (const key of ['classes', 'results', 'settings']) {
         const item = el('li', '', { class: 'sensei-hub-entry' });
-        item.append(el('h2', sensei(key)), el('p', sensei('coming')));
+        item.append(el('h2', sensei(key)));
+        if (key === 'results') {
+          const available = cards.filter(row => row.status !== 'draft');
+          if (available.length) for (const row of available) {
+            item.append(button(row.title, () => openPlay('results', row)));
+          } else item.append(el('p', play('empty')));
+        } else item.append(el('p', sensei('coming')));
         more.append(item);
       }
       content.append(area, more);
@@ -593,6 +610,12 @@
           busy = false;
           render();
         }, { variant: 'primary', disabled: busy }));
+      if (quiz.status === 'published') actions.append(button(play('share'), async () => {
+        if (await flush('published')) {
+          const step = view;
+          openPlay('share', quiz, () => go(step));
+        }
+      }, { disabled: busy }));
       content.append(group('quiz-card quiz-editor-top',
         group('quiz-toolbar', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
         steps, actions, statusNode));
@@ -616,6 +639,7 @@
 
     function render(focusHeading = false) {
       home.textContent = sensei('home');
+      if (view === 'play') return;
       content.replaceChildren();
       if (view === 'dashboard') renderDashboard();
       else if (view === 'preview') content.append(renderPreview());

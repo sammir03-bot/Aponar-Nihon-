@@ -15,6 +15,14 @@ class_name = "DailyNewsFeed"
 type = "durable-object"
 storage = "sqlite"
 
+[[durable_objects.bindings]]
+name = "SENSEI_ROOM"
+class_name = "SenseiRoom"
+
+[exports.SenseiRoom]
+type = "durable-object"
+storage = "sqlite"
+
 [assets]
 directory = "./_site"
 binding = "ASSETS"
@@ -55,6 +63,14 @@ namespace_id = "2026100601"
 
   [ratelimits.simple]
   limit = 12
+  period = 60
+
+[[ratelimits]]
+name = "SENSEI_JOIN_LIMITER"
+namespace_id = "2026121001"
+
+  [ratelimits.simple]
+  limit = 120
   period = 60
 
 [observability.logs]

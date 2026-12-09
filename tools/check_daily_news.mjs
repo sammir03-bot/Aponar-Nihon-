@@ -117,6 +117,8 @@ try{
 // Use a real fetch response: its immutable headers match a DO subrequest.
 // In-memory Response.json fixtures hide this production-only failure.
 const workerCode = fs.readFileSync('workers/api/src/index.ts', 'utf8')
+  .replace(/^import \{ handleSensei \} from "\.?\/sensei-room";\s*/m, '')
+  .replace(/^export \{ SenseiRoom \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^import \{ handlePublicData \} from "\.\/public-data";\s*/m, '')
   .replace(/^import \{ newsFeed \} from "\.\/daily-news";\s*/m, '')
   .replace(/^export \{ DailyNewsFeed \} from "\.\/daily-news";\s*/m, '')
