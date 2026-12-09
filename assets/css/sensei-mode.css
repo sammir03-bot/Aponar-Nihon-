@@ -209,7 +209,11 @@ body[data-page="onboarding"] {
   outline-offset: 3px;
 }
 
-.sensei-onboarding h1:focus { outline: none !important; box-shadow: none; }
+.sensei-onboarding h1:focus {
+  --an-focus: transparent;
+  --an-focus-ring: transparent;
+  outline: none;
+}
 
 .sensei-choices {
   display: grid;
