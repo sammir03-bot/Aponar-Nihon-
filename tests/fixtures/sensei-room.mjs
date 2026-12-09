@@ -73,13 +73,10 @@ export function senseiBackend(quizzes) {
     session.finished = Boolean(input.finished);
     return new Response(null, { status: 204 });
   };
-  const env = {
-    SENSEI_ROOM: {
-      idFromName: pin => pin,
-      get(pin) {
-        if (!rooms.has(pin)) rooms.set(pin, roomObject());
-        return rooms.get(pin).room;
-      }
+  const namespace = {
+    getByName(pin) {
+      if (!rooms.has(pin)) rooms.set(pin, roomObject());
+      return rooms.get(pin).room;
     }
   };
   return {
@@ -88,7 +85,7 @@ export function senseiBackend(quizzes) {
       const request = route.request();
       const result = await handleSensei(new Request(request.url(), {
         method: request.method(), headers: request.headers(), body: request.postData()
-      }), env);
+      }), {}, namespace);
       const body = await result.json();
       payloads.push({ input: request.postDataJSON(), body });
       await route.fulfill({ status: result.status, json: body });

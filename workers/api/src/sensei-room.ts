@@ -291,15 +291,15 @@ export class SenseiRoom extends DurableObject<Env> {
   }
 }
 
-export async function handleSensei(request: Request, env: Env) {
+export async function handleSensei(request: Request, env: Env, rooms?: DurableObjectNamespace<SenseiRoom>) {
   if (request.method !== 'POST') return fail('invalid', 405);
-  if (!env.SENSEI_ROOM) return fail('unavailable', 503);
+  if (!rooms) return fail('unavailable', 503);
   const raw = await request.text();
   if (raw.length > 4096) return fail('invalid');
   let input: Command;
   try { input = JSON.parse(raw); } catch { return fail('invalid'); }
   if (!input || typeof input.token !== 'string' || !uuid.test(input.token)) return fail('invalid');
-  const roomFor = (pin: string) => env.SENSEI_ROOM.get(env.SENSEI_ROOM.idFromName(pin));
+  const roomFor = (pin: string) => rooms.getByName(pin);
   if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next'].includes(input.action)) return fail('invalid');
   if (input.action !== 'create') {
     if (typeof input.pin !== 'string' || !/^\d{6}$/.test(input.pin)) return fail('invalid');

@@ -15,10 +15,6 @@ class_name = "DailyNewsFeed"
 type = "durable-object"
 storage = "sqlite"
 
-[[durable_objects.bindings]]
-name = "SENSEI_ROOM"
-class_name = "SenseiRoom"
-
 [exports.SenseiRoom]
 type = "durable-object"
 storage = "sqlite"

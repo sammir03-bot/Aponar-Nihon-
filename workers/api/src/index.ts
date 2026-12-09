@@ -1231,7 +1231,7 @@ export default {
     const result = await newsFeed(env).fetch("https://daily-news.internal/refresh", {method: "POST"});
     if (!result.ok) throw new Error("Daily news refresh failed");
   },
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const requestOrigin = new URL(request.url).origin;
     const origin = allowedOrigin(request, env);
     if (!origin) {
@@ -1246,7 +1246,7 @@ export default {
     const rid = requestId(request);
 
     try {
-      if (url.pathname === "/api/sensei") return await handleSensei(request, env);
+      if (url.pathname === "/api/sensei") return await handleSensei(request, env, ctx.exports.SenseiRoom);
       if (url.pathname.startsWith("/api/public/")) {
         if (env.PUBLIC_DATA_RATE_LIMITER && !(await env.PUBLIC_DATA_RATE_LIMITER.limit({key: request.headers.get("cf-connecting-ip") || "local"})).success) {
           return json({ok: false, error: "rate_limited"}, 429, origin);
