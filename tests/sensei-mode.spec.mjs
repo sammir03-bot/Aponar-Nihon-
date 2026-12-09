@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { resolve } from 'node:path';
 import { senseiBackend } from './fixtures/sensei-room.mjs';
 
 test.use({ serviceWorkers: 'block' });
@@ -502,7 +503,9 @@ async function setupPlay(page, baseURL, live = false) {
   await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
   const link = await page.locator('.play-link').getAttribute('href');
   expect(new URL(link).origin).toBe(baseURL);
-  const pin = new URL(link).searchParams.get('pin');
+  const route = new URL(link).pathname;
+  const pin = route.split('/').at(-1);
+  expect(route).toBe('/sensei/' + (live ? 'live/' : 'play/') + pin);
   expect(pin).toMatch(/^\d{6}$/);
   const pixels = await page.locator('canvas').evaluate(canvas => {
     const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
@@ -514,24 +517,52 @@ async function setupPlay(page, baseURL, live = false) {
 
 async function guest(browser, baseURL, viewport, backend) {
   const context = await browser.newContext({ baseURL, viewport, serviceWorkers: 'block' });
-  await context.addInitScript(() => localStorage.setItem('aponarNihonLanguage', 'en'));
+  await context.addInitScript(origin => {
+    if (location.origin === origin) localStorage.setItem('aponarNihonLanguage', 'en');
+  }, baseURL);
+  await context.route(/^https:\/\//, route => route.abort());
+  await context.route(/\/sensei\/(live|play)\/\d{6}$/, route => route.fulfill({
+    path: resolve('_site/sensei-join.html'), contentType: 'text/html'
+  }));
   await context.route('**/api/sensei', backend.route);
   const page = await context.newPage();
   return { context, page };
 }
 
 test('published QR opens anonymous self-paced play and results show the completed attempt', async ({ page, browser, baseURL }) => {
+  test.setTimeout(60_000);
   const { backend, link } = await setupPlay(page, baseURL);
   const student = await guest(browser, baseURL, page.viewportSize(), backend);
   try {
     await capture(page, 'share');
     const play = student.page;
+    const assets = [];
+    const initialPayload = [];
+    play.on('response', response => {
+      const url = new URL(response.url());
+      assets.push(url.pathname);
+      if (['document', 'stylesheet', 'script'].includes(response.request().resourceType())) {
+        initialPayload.push(response.body());
+      }
+    });
     await play.goto(link);
     await expect(play.getByRole('button', { name: 'Join quiz' })).toBeVisible();
+    await expect(play.getByLabel('PIN', { exact: true })).toHaveValue(new URL(link).pathname.split('/').at(-1));
+    expect(assets.sort()).toEqual([
+      new URL(link).pathname, '/assets/css/sensei-join.css', '/assets/js/sensei-join.js',
+      '/assets/js/sensei-locales/join.js', '/assets/js/sensei-play-shared.js'
+    ].sort());
+    const bytes = (await Promise.all(initialPayload)).reduce((total, item) => total + item.length, 0);
+    expect(bytes).toBeLessThan(20_000);
+    console.log('Sensei guest initial payload: ' + bytes + ' bytes');
     await capture(play, 'student-join');
     await play.getByLabel('Name or nickname').fill('Aki');
     await play.getByRole('button', { name: 'Join quiz' }).click();
     await expect(play.locator('ruby rt')).toHaveText('あいさつ');
+    expect(assets.filter(path => path.endsWith('.json'))).toEqual(['/assets/js/sensei-locales/en.json']);
+    expect(assets).not.toContain('/assets/js/sensei-results.js');
+    expect(assets).not.toContain('/assets/js/sensei-review.js');
+    expect(assets).not.toContain('/assets/js/sensei-celebration.js');
     expect(await play.evaluate(key => localStorage.getItem(key), tokenKey)).toBeNull();
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await capture(play, 'student-question');
@@ -571,6 +602,7 @@ test('published QR opens anonymous self-paced play and results show the complete
 });
 
 test('live PIN lobby, locking, reveal, leaderboard and podium save both guest results', async ({ page, browser, baseURL }) => {
+  test.setTimeout(60_000);
   const { backend, pin } = await setupPlay(page, baseURL, true);
   const first = await guest(browser, baseURL, page.viewportSize(), backend);
   const second = await guest(browser, baseURL, page.viewportSize(), backend);
@@ -578,6 +610,7 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     for (const [index, { page: play }] of [first, second].entries()) {
       await play.goto('/sensei-join.html');
       await play.getByLabel('PIN', { exact: true }).fill(pin);
+      await play.getByRole('button', { name: 'Join quiz' }).click();
       await play.getByLabel('Name or nickname').fill(index ? 'Ren' : 'Aki');
       await play.getByRole('button', { name: 'Join quiz' }).click();
       await expect(play.getByRole('heading', { name: 'Live lobby' })).toBeVisible();

@@ -131,6 +131,10 @@ def main() -> int:
             continue
         checked += 1
         html = page.read_text(encoding="utf-8", errors="ignore")
+        if rel == "sensei-join.html":
+            if any(asset in html for asset in required) or '/assets/js/sensei-join.js' not in html:
+                raise SystemExit("Sensei guest join must use the standalone locale bootstrap")
+            continue
         if any(asset not in html for asset in required):
             missing.append(rel)
 

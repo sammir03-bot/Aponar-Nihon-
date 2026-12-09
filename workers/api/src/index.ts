@@ -1246,6 +1246,9 @@ export default {
     const rid = requestId(request);
 
     try {
+      if (request.method === "GET" && /^\/sensei\/(?:live|play)\/\d{6}\/?$/.test(url.pathname)) {
+        return env.ASSETS.fetch(new Request(new URL("/sensei-join", url), request));
+      }
       if (url.pathname === "/api/sensei") return await handleSensei(request, env, ctx.exports.SenseiRoom);
       if (url.pathname.startsWith("/api/public/")) {
         if (env.PUBLIC_DATA_RATE_LIMITER && !(await env.PUBLIC_DATA_RATE_LIMITER.limit({key: request.headers.get("cf-connecting-ip") || "local"})).success) {

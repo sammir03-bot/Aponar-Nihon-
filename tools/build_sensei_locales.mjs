@@ -1,0 +1,33 @@
+import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { runInNewContext } from 'node:vm';
+
+const output = resolve(process.argv[2], 'assets/js/sensei-locales');
+const messages = {};
+const window = { AponarI18n: { register(language, pack) {
+  Object.assign(messages[language] ??= {}, pack);
+} } };
+for (const name of ['sensei-i18n', 'sensei-quiz-i18n', 'sensei-play-i18n']) {
+  runInNewContext(readFileSync(new URL('../assets/js/' + name + '.js', import.meta.url), 'utf8'), { window });
+}
+
+const joinKeys = ['play.pin', 'play.join', 'play.nickname', 'sensei.language',
+  'sensei.error', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
+const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.question', 'quiz.true', 'quiz.false',
+  'play.timer', 'play.answer', 'play.submit', 'play.clear', 'play.lobby', 'play.waiting', 'play.finished',
+  'play.score', 'play.correctAnswer', 'play.correct', 'play.incorrect', 'play.leaderboard', 'play.podium',
+  'play.yourRank', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
+function select(pack, keys) {
+  return Object.fromEntries(keys.map(key => {
+    if (!pack[key]) throw new Error('Missing Sensei Hub string ' + key);
+    return [key, pack[key]];
+  }));
+}
+if (Object.keys(messages).length !== 14) throw new Error('Expected 14 Sensei Hub locales');
+mkdirSync(output, { recursive: true });
+const joinCopy = {};
+for (const [lang, pack] of Object.entries(messages)) {
+  joinCopy[lang] = select(pack, joinKeys);
+  writeFileSync(resolve(output, lang + '.json'), JSON.stringify(select(pack, gameKeys)));
+}
+writeFileSync(resolve(output, 'join.js'), 'export default ' + JSON.stringify(joinCopy) + ';\n');

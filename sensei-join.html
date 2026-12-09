@@ -24,20 +24,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Sensei Hub | Aponar Nihon</title>
-  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=1">
-  <link rel="stylesheet" href="/assets/css/sensei-quiz.css?v=3">
+  <link rel="stylesheet" href="/assets/css/sensei-join.css">
 </head>
-<body data-page="sensei-play">
-  <main class="sensei-page" data-i18n-preserve>
-    <header class="quiz-hero">
-      <div class="lh-top-actions"></div>
-      <h1>Sensei Hub</h1>
-    </header>
-    <section id="senseiPlay" class="sensei-panel quiz-hub"></section>
+<body data-page="sensei-play" class="sensei-join">
+  <main class="sensei-page">
+    <header class="quiz-hero"><h1>Sensei Hub</h1></header>
+    <section id="senseiPlay" class="quiz-hub">
+      <form class="join-form">
+        <label><span id="joinPinLabel">পিন</span>
+          <input id="joinPin" required maxlength="6" pattern="[0-9]{6}" inputmode="numeric" autocomplete="off" dir="ltr">
+        </label>
+        <div id="joinDetails" hidden>
+          <label><span id="joinNameLabel">নাম বা ডাকনাম</span>
+            <input id="joinName" maxlength="40" autocomplete="nickname">
+          </label>
+          <label><span id="joinLanguageLabel">ভাষা নির্বাচন করুন</span><select id="joinLanguage"></select></label>
+        </div>
+        <button id="joinSubmit" type="submit">কুইজে যোগ দিন</button>
+        <p id="joinStatus" role="status"></p>
+      </form>
+    </section>
   </main>
-  <script defer src="/assets/js/sensei-i18n.js?v=1"></script>
-  <script defer src="/assets/js/sensei-quiz-i18n.js?v=1"></script>
-  <script defer src="/assets/js/sensei-play-i18n.js?v=1"></script>
-  <script defer src="/assets/js/sensei-play.js?v=1"></script>
+  <script type="module" src="/assets/js/sensei-join.js"></script>
 </body>
 </html>
