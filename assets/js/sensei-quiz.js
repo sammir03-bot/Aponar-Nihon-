@@ -1,0 +1,631 @@
+(() => {
+  const i18n = window.AponarI18n;
+  const t = key => i18n.t('quiz.' + key);
+  const sensei = key => i18n.t('sensei.' + key);
+  const db = () => window.AN.sb;
+  const types = ['mcq', 'true_false', 'fill_blank', 'poll'];
+  const id = () => crypto.randomUUID();
+  const makeOption = (option_text = '') => ({ id: id(), option_text });
+  const choiceType = type => type === 'mcq' || type === 'poll';
+  const optionText = (q, index) => q.question_type === 'true_false'
+    ? ['○ ' + t('true'), '× ' + t('false')][index]
+    : q.options[index].option_text;
+  const summaryFields = 'id,title,description,category,jlpt_level,content_language,status,updated_at';
+  const sort = rows => rows.sort((a, b) => a.sort_order - b.sort_order);
+
+  function el(tag, text = '', attrs = {}) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    return node;
+  }
+
+  function group(className, ...children) {
+    const node = el('div', '', { class: className });
+    node.append(...children);
+    return node;
+  }
+
+  function button(text, action, { variant = '', disabled = false, label, pressed } = {}) {
+    const node = el('button', text, { type: 'button', class: 'quiz-button ' + variant });
+    node.onclick = action;
+    node.disabled = disabled;
+    if (label) node.setAttribute('aria-label', label);
+    if (pressed !== undefined) node.setAttribute('aria-pressed', pressed);
+    return node;
+  }
+
+  function field(key, value, update, config = {}) {
+    const { choices, multiline, type = 'text', ...attrs } = config;
+    const input = choices ? el('select') : multiline ? el('textarea') : el('input', '', { type });
+    input.name = key;
+    for (const [name, setting] of Object.entries(attrs)) input.setAttribute(name, setting);
+    choices?.forEach(([val, label]) => input.add(new Option(label, val)));
+    input.value = value ?? '';
+    input.checked = type === 'checkbox' && value;
+    input.addEventListener(choices || type === 'checkbox' ? 'change' : 'input', () => {
+      update(type === 'checkbox' ? input.checked : input.value);
+    });
+    const label = el('label', '', { class: 'quiz-field' + (type === 'checkbox' ? ' quiz-checkbox' : '') });
+    label.append(el('span', t(key)), input);
+    return label;
+  }
+
+  function newKey() {
+    return { correct_option_id: null, answer_text: '', accepted_alternatives: [] };
+  }
+
+  function newQuestion(type = 'mcq') {
+    return {
+      id: id(), question_type: type, question_text: '', explanation: '', hint: '', media_path: null,
+      points: type === 'poll' ? 0 : 1000, time_limit_sec: 30, word_bank_tiles: false,
+      options: type === 'true_false' ? [makeOption('true'), makeOption('false')]
+        : choiceType(type) ? [makeOption(), makeOption()] : [],
+      key: newKey()
+    };
+  }
+
+  function copyQuestion(q) {
+    const copy = structuredClone(q);
+    copy.id = id();
+    copy.options.forEach(option => {
+      const previous = option.id;
+      option.id = id();
+      if (copy.key.correct_option_id === previous) copy.key.correct_option_id = option.id;
+    });
+    return copy;
+  }
+
+  async function result(query) {
+    const { data, error } = await query;
+    if (error) throw error;
+    return data;
+  }
+
+  function mount(content, owner, preferredLanguage) {
+    let view = 'dashboard';
+    let cards = [];
+    let dashboardState = 'loading';
+    let quiz;
+    let index = 0;
+    let dirty = false;
+    let writing = false;
+    let busy = false;
+    let pending = Promise.resolve(true);
+    let debounce;
+    let previewTimer;
+    let preview;
+    let saveState = '';
+    let errors = [];
+    let statusNode;
+    let dashboardError = '';
+    const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
+
+    function warnUnsaved(event) {
+      if (dirty || writing) {
+        event.preventDefault();
+        event.returnValue = '';
+      }
+    }
+    window.addEventListener('beforeunload', warnUnsaved);
+
+    async function dashboard() {
+      clearTimeout(previewTimer);
+      view = 'dashboard';
+      dashboardState = 'loading';
+      dashboardError = '';
+      render(true);
+      try {
+        cards = await result(db().from('quizzes').select(summaryFields
+          + ',quiz_questions(points,time_limit_sec)').eq('teacher_id', owner).order('updated_at', { ascending: false })) || [];
+        dashboardState = '';
+      } catch {
+        dashboardState = 'error';
+      }
+      render();
+    }
+
+    async function load(row) {
+      const data = await result(db().from('quizzes').select(summaryFields
+        + ',quiz_questions(*,question_options(*),question_answer_keys(*))').eq('id', row.id).single());
+      const questions = sort(data.quiz_questions).map(q => {
+        const key = Array.isArray(q.question_answer_keys) ? q.question_answer_keys[0] : q.question_answer_keys;
+        const { question_options, question_answer_keys, ...fields } = q;
+        return { ...fields, options: sort(question_options), key: key || newKey() };
+      });
+      delete data.quiz_questions;
+      return { ...data, questions };
+    }
+
+
+    async function persist(snapshot, status, expected = snapshot.updated_at) {
+      return result(db().rpc('save_sensei_quiz', {
+        quiz_data: { ...snapshot, status }, expected_updated_at: expected
+      }));
+    }
+
+    function setSaveState(state) {
+      saveState = state;
+      if (statusNode?.isConnected) statusNode.textContent = state ? t(state) : '';
+    }
+
+    function changed() {
+      dirty = true;
+      errors = [];
+      content.querySelector('.quiz-errors')?.remove();
+      setSaveState('saving');
+      clearTimeout(debounce);
+      debounce = setTimeout(() => flush(), 650);
+    }
+
+    // Take snapshots in queue order, so a later write uses the last committed revision.
+    function flush(status) {
+      clearTimeout(debounce);
+      pending = pending.then(async () => {
+        if (!dirty && !status) return true;
+        const snapshot = structuredClone(quiz);
+        dirty = false;
+        writing = true;
+        setSaveState('saving');
+        try {
+          quiz.updated_at = await persist(snapshot, status || snapshot.status);
+          if (status) quiz.status = status;
+          setSaveState(dirty ? 'saving' : 'saved');
+          return true;
+        } catch (error) {
+          dirty = true;
+          setSaveState(error.message === 'quiz_conflict' ? 'conflict' : 'saveError');
+          return false;
+        } finally {
+          writing = false;
+        }
+      });
+      return pending;
+    }
+
+    function edit(next, step = 'settings') {
+      quiz = next;
+      index = 0;
+      dirty = false;
+      errors = [];
+      saveState = 'saved';
+      view = step;
+      render(true);
+    }
+
+    async function dashboardAction(action) {
+      if (busy) return;
+      busy = true;
+      dashboardError = '';
+      render();
+      try {
+        await action();
+      } catch {
+        dashboardError = 'error';
+      } finally {
+        busy = false;
+        render();
+      }
+    }
+
+    function create() {
+      const next = {
+        id: id(), title: '', description: '', category: '', jlpt_level: null, questions: [],
+        content_language: i18n.normalizeLanguage(preferredLanguage) || i18n.getLanguage(), status: 'draft', updated_at: null
+      };
+      edit(next);
+      changed();
+    }
+
+    function validate() {
+      const issues = [];
+      if (!quiz.title.trim()) issues.push({ key: 'needTitle' });
+      if (!quiz.questions.length) issues.push({ key: 'needQuestion' });
+      quiz.questions.forEach((q, questionIndex) => {
+        const add = key => issues.push({ key, index: questionIndex });
+        if (!q.question_text.trim()) add('needText');
+        if (choiceType(q.question_type) &&
+            (q.options.length < 2 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needOptions');
+        if (q.question_type === 'fill_blank' && !q.key.answer_text?.trim()) add('needAnswer');
+        if (['mcq', 'true_false'].includes(q.question_type) &&
+            !q.options.some((o, i) => o.id === q.key.correct_option_id && optionText(q, i).trim())) add('needAnswer');
+      });
+      return issues;
+    }
+
+    function renderDashboard() {
+      const header = group('quiz-toolbar', el('h2', sensei('quizzes')),
+        button(t('create'), create, { variant: 'primary', disabled: busy }));
+      const area = group('quiz-card quiz-view', header);
+      if (dashboardState) {
+        const status = el('p', sensei(dashboardState), { role: 'status' });
+        area.append(status);
+        if (dashboardState === 'error') area.append(button(sensei('retry'), dashboard));
+      } else if (!cards.length) {
+        area.append(el('p', t('empty'), { class: 'quiz-empty' }));
+      }
+      if (dashboardError) area.append(el('p', sensei(dashboardError), { role: 'alert' }));
+      const list = group('quiz-cards');
+      for (const row of cards) {
+        const questions = row.quiz_questions || [];
+        const seconds = questions.reduce((sum, q) => sum + (q.time_limit_sec ?? 30), 0);
+        const stats = el('dl', '', { class: 'quiz-stats' });
+        for (const [key, value] of [
+          ['questions', number(questions.length)],
+          ['points', number(questions.reduce((sum, q) => sum + q.points, 0))],
+          ['estimate', new Intl.NumberFormat(i18n.getLanguage(), {
+            style: 'unit', unit: 'second', unitDisplay: 'short'
+          }).format(seconds)]
+        ]) {
+          const item = group('quiz-stat', el('dt', t(key)), el('dd', value));
+          stats.append(item);
+        }
+        const actions = group('quiz-actions',
+          button(t('edit'), () => dashboardAction(async () => edit(await load(row))), { disabled: busy }),
+          button(t('duplicate'), () => dashboardAction(async () => {
+            const source = await load(row);
+            const copy = { ...source, id: id(), title: t('copy') + ' ' + source.title, updated_at: null,
+              questions: source.questions.map(copyQuestion) };
+            await persist(copy, 'draft');
+            await dashboard();
+          }), { disabled: busy }));
+        if (row.status !== 'archived') actions.append(button(t('archive'), () => dashboardAction(async () => {
+          const source = await load(row);
+          await persist(source, 'archived');
+          await dashboard();
+        }), { disabled: busy }));
+        actions.append(button(t('delete'), () => {
+          if (!window.confirm(t('confirmDelete'))) return;
+          dashboardAction(async () => {
+            await result(db().from('quizzes').delete().eq('id', row.id).eq('updated_at', row.updated_at).select('id').single());
+            await dashboard();
+          });
+        }, { disabled: busy, variant: 'danger' }));
+        list.append(group('quiz-entry',
+          group('quiz-toolbar', el('h3', row.title || t('untitled')), el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
+          ...(row.description ? [el('p', row.description)] : []), stats, actions));
+      }
+      area.append(list);
+      const more = el('ul', '', { class: 'sensei-hub-list' });
+      for (const key of ['classes', 'results', 'settings']) {
+        const item = el('li', '', { class: 'sensei-hub-entry' });
+        item.append(el('h2', sensei(key)), el('p', sensei('coming')));
+        more.append(item);
+      }
+      content.append(area, more);
+    }
+
+    function settings() {
+      const area = group('quiz-card quiz-view', el('h2', t('quizSettings')));
+      const update = key => value => { quiz[key] = value; changed(); };
+      area.append(
+        field('title', quiz.title, update('title'), { maxlength: 160 }),
+        field('description', quiz.description, update('description'), { multiline: true, maxlength: 3000 }),
+        field('category', quiz.category, update('category'), { maxlength: 120 }),
+        group('quiz-columns',
+          field('jlpt_level', quiz.jlpt_level, update('jlpt_level'), { choices: [['', '—'], ...['N5', 'N4', 'N3', 'N2', 'N1'].map(level => [level, level])] }),
+          field('content_language', quiz.content_language, update('content_language'), {
+            choices: Object.entries(i18n.languages).map(([code, entry]) => [code, entry.label])
+          })),
+        button(t('questions'), () => go('questions'), { variant: 'primary' })
+      );
+      return area;
+    }
+
+    function go(next) {
+      view = next;
+      render(true);
+    }
+
+    function mutateQuestions(action, focus = '[name=question_text]') {
+      action();
+      changed();
+      render();
+      content.querySelector(focus)?.focus({ preventScroll: true });
+    }
+
+    function questions() {
+      const add = () => mutateQuestions(() => {
+        quiz.questions.push(newQuestion());
+        index = quiz.questions.length - 1;
+      });
+      const list = el('ol', '', { class: 'quiz-question-list' });
+      quiz.questions.forEach((q, i) => {
+        const item = el('li');
+        const select = button(number(i + 1) + '. ' + (q.question_text.trim() || t(q.question_type)), () => {
+          index = i;
+          render();
+          content.querySelector('[name=question_text]')?.focus();
+        }, { pressed: i === index });
+        item.append(select);
+        list.append(item);
+      });
+      const side = group('quiz-card quiz-question-nav', el('h2', t('questions')), list,
+        button(t('addQuestion'), add, { variant: 'primary' }));
+      const q = quiz.questions[index];
+      const editor = group('quiz-card quiz-view');
+      const layout = group('quiz-editor', side, editor);
+      if (!q) {
+        editor.append(el('p', t('needQuestion')));
+        return layout;
+      }
+
+      const move = delta => mutateQuestions(() => {
+        const target = index + delta;
+        quiz.questions.splice(index, 1);
+        quiz.questions.splice(target, 0, q);
+        index = target;
+      });
+      const update = key => value => {
+        q[key] = value;
+        if (key === 'question_text') list.children[index].firstChild.textContent =
+          number(index + 1) + '. ' + (value.trim() || t(q.question_type));
+        changed();
+      };
+      editor.append(
+        group('quiz-toolbar', el('h2', t('question') + ' ' + number(index + 1)),
+          group('quiz-actions',
+            button('↑', () => move(-1), { label: t('up'), disabled: index === 0 }),
+            button('↓', () => move(1), { label: t('down'), disabled: index === quiz.questions.length - 1 }))),
+        field('question_type', q.question_type, type => mutateQuestions(() => {
+          const fresh = newQuestion(type);
+          Object.assign(q, {
+            question_type: type, options: fresh.options, key: fresh.key,
+            word_bank_tiles: false, points: q.question_type === 'poll' || type === 'poll' ? fresh.points : q.points
+          });
+        }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
+        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 })
+      );
+      if (q.question_type === 'fill_blank') {
+        editor.append(
+          field('answer_text', q.key.answer_text, value => { q.key.answer_text = value; changed(); }, { maxlength: 500 }),
+          field('accepted_alternatives', q.key.accepted_alternatives.join('\n'), value => {
+            q.key.accepted_alternatives = value.split('\n');
+            changed();
+          }, { multiline: true, maxlength: 3000 }),
+          field('word_bank_tiles', q.word_bank_tiles, update('word_bank_tiles'), { type: 'checkbox' }),
+          el('p', t('normalization'), { class: 'quiz-note' })
+        );
+      } else {
+        editor.append(renderOptions(q));
+      }
+      const limits = [['', t('off')], ...Array.from({ length: 51 }, (_, i) => {
+        const seconds = i + 10;
+        return [seconds, new Intl.NumberFormat(i18n.getLanguage(), { style: 'unit', unit: 'second', unitDisplay: 'short' }).format(seconds)];
+      })];
+      editor.append(
+        group('quiz-columns',
+          ...(q.question_type === 'poll' ? [] : [
+            field('points', q.points, value => update('points')(Math.max(0, Math.min(2147483647, Math.trunc(Number(value))))),
+              { type: 'number', min: 0, max: 2147483647, step: 1 })
+          ]),
+          field('time_limit_sec', q.time_limit_sec, value => update('time_limit_sec')(value ? Number(value) : null), { choices: limits })),
+        field('explanation', q.explanation, update('explanation'), { multiline: true, maxlength: 3000 }),
+        field('hint', q.hint, update('hint'), { maxlength: 1000 }),
+        group('quiz-actions',
+          button(t('duplicateQuestion'), () => mutateQuestions(() => {
+            quiz.questions.splice(index + 1, 0, copyQuestion(q));
+            index++;
+          })),
+          button(t('deleteQuestion'), () => mutateQuestions(() => {
+            quiz.questions.splice(index, 1);
+            index = Math.max(0, Math.min(index, quiz.questions.length - 1));
+          }), { variant: 'danger' }))
+      );
+      return layout;
+    }
+
+    function renderOptions(q) {
+      const choices = el('fieldset', '', { class: 'quiz-options' });
+      choices.append(el('legend', t('options')));
+      const keyButtons = [];
+      q.options.forEach((option, i) => {
+        const optionLabel = String.fromCharCode(65 + i);
+        const row = group('quiz-option-row');
+        if (choiceType(q.question_type)) {
+          const input = el('input', '', { type: 'text', maxlength: 500, 'aria-label': t('option') + ' ' + optionLabel });
+          input.value = option.option_text;
+          input.oninput = () => { option.option_text = input.value; changed(); };
+          row.append(el('span', optionLabel, { 'aria-hidden': 'true' }), input);
+        }
+        if (q.question_type !== 'poll') {
+          const mark = button(q.question_type === 'true_false' ? optionText(q, i) : '✓', () => {
+            q.key.correct_option_id = option.id;
+            keyButtons.forEach((control, index) => control.setAttribute('aria-pressed', String(index === i)));
+            changed();
+          }, { label: q.question_type === 'true_false' ? optionText(q, i) : t('mark') + ' ' + optionLabel,
+            pressed: q.key.correct_option_id === option.id });
+          keyButtons.push(mark);
+          row.append(mark);
+        }
+        if (choiceType(q.question_type) && q.options.length > 2) row.append(button('×', () => mutateQuestions(() => {
+          q.options.splice(i, 1);
+          if (q.key.correct_option_id === option.id) q.key.correct_option_id = null;
+        }), { label: t('removeOption') + ' ' + optionLabel, variant: 'danger' }));
+        choices.append(row);
+      });
+      if (choiceType(q.question_type) && q.options.length < 6) {
+        choices.append(button(t('addOption'), () => {
+          mutateQuestions(() => q.options.push(makeOption()), '.quiz-option-row:last-of-type input');
+        }));
+      }
+      return choices;
+    }
+
+    function startPreview() {
+      if (!quiz.questions.length) {
+        errors = [{ key: 'needQuestion' }];
+        render();
+        return;
+      }
+      clearTimeout(debounce);
+      preview = { questions: structuredClone(quiz.questions), index: 0, reveal: false, selection: '', from: view };
+      showPreviewQuestion();
+    }
+
+    function showPreviewQuestion() {
+      clearTimeout(previewTimer);
+      const question = preview.questions[preview.index];
+      preview.reveal = false;
+      preview.selection = '';
+      preview.startedAt = performance.now();
+      go('preview');
+      if (question?.time_limit_sec) {
+        previewTimer = setTimeout(reveal, question.time_limit_sec * 1000);
+      }
+    }
+
+    function reveal() {
+      clearTimeout(previewTimer);
+      preview.reveal = true;
+      render(true);
+    }
+
+    function renderPreview() {
+      const q = preview.questions[preview.index];
+      const area = group('quiz-card quiz-preview quiz-view');
+      const back = button(t('backEditor'), () => {
+        clearTimeout(previewTimer);
+        go(preview.from);
+        if (dirty) changed();
+      });
+      area.append(group('quiz-toolbar', el('h2', t('preview')), back));
+      if (!q) {
+        const sparks = el('div', '', { class: 'quiz-podium', 'aria-hidden': 'true' });
+        for (const shape of ['✦', '●', '★', '●', '✦']) sparks.append(el('span', shape));
+        area.append(group('quiz-finish', sparks, el('h3', t('finished')),
+          button(t('replay'), () => { preview.index = 0; showPreviewQuestion(); }, { variant: 'primary' })));
+        return area;
+      }
+      const progress = el('progress', '', { value: preview.index + 1, max: preview.questions.length, 'aria-label': t('questions') });
+      area.append(group('quiz-toolbar',
+        el('span', number(preview.index + 1) + ' / ' + number(preview.questions.length), { class: 'quiz-badge' }), progress));
+      if (q.time_limit_sec && !preview.reveal) {
+        const bar = el('div', '', { class: 'quiz-timer', role: 'img', 'aria-label': t('time_limit_sec') });
+        const fill = el('span');
+        fill.style.animationDuration = q.time_limit_sec + 's';
+        fill.style.animationDelay = -(performance.now() - preview.startedAt) + 'ms';
+        bar.append(fill);
+        const duration = new Intl.NumberFormat(i18n.getLanguage(), {
+          style: 'unit', unit: 'second', unitDisplay: 'short'
+        }).format(q.time_limit_sec);
+        area.append(group('quiz-toolbar', bar, el('span', duration, { class: 'quiz-note' })));
+      }
+      area.append(el('h3', q.question_text || t('untitled')));
+      if (!preview.reveal && q.hint?.trim()) {
+        const hint = el('details');
+        hint.append(el('summary', t('hint')), el('p', q.hint));
+        area.append(hint);
+      }
+      if (q.question_type === 'fill_blank' && !preview.reveal) {
+        area.append(field('yourAnswer', preview.selection, value => { preview.selection = value; }, { maxlength: 500 }));
+      }
+      if (q.options.length) {
+        const options = group('quiz-preview-options');
+        const controls = q.options.map((option, i) => button(optionText(q, i) || '—', () => {
+          preview.selection = option.id;
+          controls.forEach((control, j) => control.setAttribute('aria-pressed', String(j === i)));
+        }, {
+          pressed: preview.selection === option.id,
+          variant: preview.reveal && q.key.correct_option_id === option.id ? 'correct' : '',
+          disabled: preview.reveal
+        }));
+        options.append(...controls);
+        area.append(options);
+      }
+      if (!preview.reveal) {
+        area.append(button(t('reveal'), reveal, { variant: 'primary' }));
+      } else {
+        const correctIndex = q.options.findIndex(option => option.id === q.key.correct_option_id);
+        const answer = q.question_type === 'fill_blank' ? q.key.answer_text :
+          correctIndex >= 0 ? optionText(q, correctIndex) : '';
+        const result = group('quiz-reveal', el('strong', t(q.question_type === 'poll' ? 'pollReveal' : 'answer_text')));
+        if (q.question_type !== 'poll') result.append(el('p', answer?.trim() || t('needAnswer')));
+        if (q.explanation?.trim()) result.append(el('p', q.explanation));
+        area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
+          preview.index++;
+          showPreviewQuestion();
+        }, { variant: 'primary' }));
+      }
+      return area;
+    }
+
+    function renderEditor() {
+      const steps = group('quiz-steps');
+      for (const [step, key] of [['settings', 'quizSettings'], ['questions', 'questions']]) {
+        const control = button(t(key), () => go(step), { disabled: busy });
+        if (view === step) control.setAttribute('aria-current', 'step');
+        steps.append(control);
+      }
+      statusNode = el('p', saveState ? t(saveState) : '', { class: 'quiz-save-status', role: 'status' });
+      const back = button(sensei('quizzes'), async () => {
+        if (busy) return;
+        busy = true;
+        render();
+        const saved = await flush();
+        busy = false;
+        if (saved && !dirty) await dashboard();
+        else render();
+      }, { disabled: busy });
+      const actions = group('quiz-actions',
+        button(sensei('save'), () => flush(), { disabled: busy }),
+        button(t('preview'), startPreview, { disabled: busy }),
+        button(t('publish'), async () => {
+          if (busy) return;
+          errors = validate();
+          if (errors.length) {
+            render();
+            content.querySelector('.quiz-errors')?.focus();
+            return;
+          }
+          busy = true;
+          render();
+          await flush('published');
+          busy = false;
+          render();
+        }, { variant: 'primary', disabled: busy }));
+      content.append(group('quiz-card quiz-editor-top',
+        group('quiz-toolbar', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
+        steps, actions, statusNode));
+      if (errors.length) {
+        const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
+        for (const error of errors) {
+          const item = el('li');
+          if (error.index === undefined) item.textContent = t(error.key);
+          else item.append(button(t('question') + ' ' + number(error.index + 1) + ' · ' + t(error.key), () => {
+            index = error.index;
+            go('questions');
+          }));
+          errorList.append(item);
+        }
+        content.append(errorList);
+      }
+      const pane = view === 'settings' ? settings() : questions();
+      if (busy) pane.inert = true;
+      content.append(pane);
+    }
+
+    function render(focusHeading = false) {
+      const hero = el('header', '', { class: 'quiz-hero' });
+      const link = el('a', sensei('home'), { href: '/' });
+      const heading = el('h1', 'Sensei Hub');
+      hero.append(link, heading);
+      content.replaceChildren(hero);
+      if (view === 'dashboard') renderDashboard();
+      else if (view === 'preview') content.append(renderPreview());
+      else renderEditor();
+      if (focusHeading) {
+        const activeHeading = content.querySelector('h2') || heading;
+        activeHeading.tabIndex = -1;
+        activeHeading.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+      }
+    }
+
+    content.classList.add('quiz-hub');
+    window.addEventListener('aponar:languagechange', () => render());
+    dashboard();
+  }
+
+  window.ANSenseiQuiz = { mount };
+})();
