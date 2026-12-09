@@ -25,6 +25,7 @@ body[data-page="sensei-hub"] .sensei-page {
   box-shadow: 0 12px 28px #135c6d29, inset 0 1px #ffffff42;
 }
 
+.quiz-hero { margin-block-end: .85rem; }
 .quiz-hero h1 { margin: .45rem 0; font-size: clamp(1.85rem, 5vw, 2.7rem); line-height: 1.1; letter-spacing: -.025em; }
 .quiz-hero a { display: inline-flex; align-items: center; min-height: 36px; color: #e2faf4; font-weight: 700; text-underline-offset: .23em; }
 .quiz-hero a:focus-visible { outline-color: #ffd98a; }

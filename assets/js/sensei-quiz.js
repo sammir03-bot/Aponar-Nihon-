@@ -83,6 +83,9 @@
   }
 
   function mount(content, owner, preferredLanguage) {
+    const hero = document.querySelector('.quiz-hero');
+    const home = document.getElementById('senseiHubHome');
+    hero.hidden = false;
     let view = 'dashboard';
     let cards = [];
     let dashboardState = 'loading';
@@ -264,7 +267,8 @@
           button(t('edit'), () => dashboardAction(async () => edit(await load(row))), { disabled: busy }),
           button(t('duplicate'), () => dashboardAction(async () => {
             const source = await load(row);
-            const copy = { ...source, id: id(), title: t('copy') + ' ' + source.title, updated_at: null,
+            const title = [...(t('copy') + ' ' + source.title)].slice(0, 160).join('');
+            const copy = { ...source, id: id(), title, updated_at: null,
               questions: source.questions.map(copyQuestion) };
             await persist(copy, 'draft');
             await dashboard();
@@ -429,9 +433,13 @@
           row.append(el('span', optionLabel, { 'aria-hidden': 'true' }), input);
         }
         if (q.question_type !== 'poll') {
-          const mark = button(q.question_type === 'true_false' ? optionText(q, i) : '✓', () => {
+          const isTrueFalse = q.question_type === 'true_false';
+          const mark = button(isTrueFalse ? optionText(q, i) : q.key.correct_option_id === option.id ? '✓' : '○', () => {
             q.key.correct_option_id = option.id;
-            keyButtons.forEach((control, index) => control.setAttribute('aria-pressed', String(index === i)));
+            keyButtons.forEach((control, index) => {
+              control.setAttribute('aria-pressed', String(index === i));
+              if (!isTrueFalse) control.textContent = index === i ? '✓' : '○';
+            });
             changed();
           }, { label: q.question_type === 'true_false' ? optionText(q, i) : t('mark') + ' ' + optionLabel,
             pressed: q.key.correct_option_id === option.id });
@@ -606,16 +614,13 @@
     }
 
     function render(focusHeading = false) {
-      const hero = el('header', '', { class: 'quiz-hero' });
-      const link = el('a', sensei('home'), { href: '/' });
-      const heading = el('h1', 'Sensei Hub');
-      hero.append(link, heading);
-      content.replaceChildren(hero);
+      home.textContent = sensei('home');
+      content.replaceChildren();
       if (view === 'dashboard') renderDashboard();
       else if (view === 'preview') content.append(renderPreview());
       else renderEditor();
       if (focusHeading) {
-        const activeHeading = content.querySelector('h2') || heading;
+        const activeHeading = content.querySelector('h2') || hero.querySelector('h1');
         activeHeading.tabIndex = -1;
         activeHeading.focus({ preventScroll: true });
         window.scrollTo(0, 0);

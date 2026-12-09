@@ -351,6 +351,12 @@ test('teacher authors all question types, fixes publish errors, and autosaves a 
   await optionB.fill('Food');
   await expect(page.getByLabel('Points', { exact: true })).toHaveCount(0);
   await expect(page.getByRole('button', { name: /Mark correct/ })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Duplicate question' }).click();
+  await expect(page.locator('.quiz-question-list li')).toHaveCount(5);
+  await page.getByRole('button', { name: 'Move up' }).click();
+  await expect(page.getByRole('heading', { name: 'Question 4' })).toBeVisible();
+  await page.getByRole('button', { name: 'Delete question' }).click();
+  await expect(page.locator('.quiz-question-list li')).toHaveCount(4);
   await expect(page.locator('.quiz-save-status')).toHaveText('Saved');
   const savedDraft = [...state.quizzes.values()][0];
   expect(savedDraft.status).toBe('draft');
