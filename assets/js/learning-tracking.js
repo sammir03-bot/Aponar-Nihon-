@@ -2,10 +2,10 @@
   const accountScripts = [
     ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2', () => window.supabase],
     ['/supabase-config.js', () => window.AN_SUPABASE],
-    ['/account.js?v=20261208.learning', () => window.AN]
+    ['/account.js?v=20261209', () => window.AN]
   ];
   let loading;
-  async function account() {
+  async function loadAccount() {
     if (window.AN) return window.AN;
     for (const [src, ready] of accountScripts) {
       if (ready()) continue;
@@ -20,10 +20,14 @@
     return window.AN;
   }
 
+  function account() {
+    loading ??= loadAccount().catch(error => { loading = null; throw error; });
+    return loading;
+  }
+
   async function record(event, module, item_key, details) {
     try {
-      loading ??= account().catch(error => { loading = null; throw error; });
-      const an = await loading;
+      const an = await account();
       const metadata = {...details, tracking_version: 1, kind: event};
       await Promise.all([
         an.progress(module, item_key, 100, details.score ?? null, metadata, {silent: true}),
@@ -35,6 +39,7 @@
   }
 
   window.ANLearning = {
+    account,
     lesson(level, subject, id, score, max_score) {
       return record('lesson_complete', 'lesson', `${level}:${subject}:${id}`, {level, subject, score, max_score});
     },

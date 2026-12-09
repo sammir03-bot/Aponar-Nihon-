@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="bn" dir="ltr" data-language-preset="bn" data-source-language="bn">
+<head>
+  <script id="legacy-origin-redirect">
+  (function(){
+    var h = location.hostname;
+    if (h !== "sammir03-bot.github.io" && h !== "aponar-nihon.eu.cc") return;
+    var p = location.pathname || "/";
+    if (h === "sammir03-bot.github.io") {
+      var bases = ["/Aponar-Nihon-", "/Aponar-Nihon"];
+      for (var i = 0; i < bases.length; i++) {
+        var base = bases[i];
+        if (p === base || p === base + "/") { p = "/"; break; }
+        if (p.indexOf(base + "/") === 0) { p = p.slice(base.length) || "/"; break; }
+      }
+    }
+    if (p === "/index.html") p = "/";
+    else if (p.endsWith("/index.html")) p = p.slice(0, -10);
+    else if (p.endsWith(".html")) p = p.slice(0, -5);
+    location.replace("https://app.aponar-nihon.workers.dev" + p + location.search + location.hash);
+  })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Aponar Nihon</title>
+  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=1">
+</head>
+<body data-page="onboarding">
+  <main class="sensei-page" data-i18n-preserve>
+    <p id="senseiStatus" role="status"></p>
+    <section id="senseiContent" class="sensei-panel" hidden></section>
+  </main>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="/supabase-config.js"></script>
+  <script defer src="/account.js?v=20261209"></script>
+  <script defer src="/assets/js/sensei-i18n.js?v=1"></script>
+  <script defer src="/assets/js/sensei-mode.js?v=1"></script>
+</body>
+</html>

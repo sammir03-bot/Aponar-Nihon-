@@ -13,6 +13,8 @@ SKIP_NAMES = {
     "auth.html",
     "register.html",
     "profile.html",
+    "onboarding.html",
+    "sensei-hub.html",
     "delete-account.html",
     "refresh-site.html",
 }

@@ -31,7 +31,7 @@
   })();
   </script>
 </head>
-<body>
+<body data-page="auth">
   <main class="shell">
     <section class="auth-card" aria-label="Aponar Nihon account">
       <div class="brand"><img src="/logo.png" alt="Aponar Nihon"><div><div class="brand-title">APONAR NIHON</div><div class="brand-sub"><span class="status-dot"></span>Secure Student Account</div></div></div>
@@ -50,10 +50,11 @@
 
       <div id="regPane" class="pane">
         <form id="regForm" novalidate>
-          <div class="field"><label for="regName">আপনার নাম</label><input class="control" id="regName" autocomplete="name" required placeholder="যেমন: MD SAMMIR"></div>
+          <!-- The existing locale packs still reference the hidden fields. Profile setup collects them after authentication. -->
+          <div class="field" hidden><label for="regName">আপনার নাম</label><input class="control" id="regName" autocomplete="name" placeholder="যেমন: MD SAMMIR"></div>
           <div class="field"><label for="regEmail">Gmail / Email</label><input class="control" id="regEmail" type="email" autocomplete="email" inputmode="email" required placeholder="name@gmail.com"></div>
           <div class="field"><label for="regPass">Password</label><input class="control" id="regPass" type="password" minlength="8" autocomplete="new-password" required placeholder="কমপক্ষে 8 অক্ষর"></div>
-          <div class="field"><label for="regLevel">JLPT Target</label><select class="control" id="regLevel"><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select></div>
+          <div class="field" hidden><label for="regLevel">JLPT Target</label><select class="control" id="regLevel"><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select></div>
           <button class="primary" id="regBtn" type="submit">Account তৈরি করুন</button>
           <p class="helper">Account তৈরির পর Gmail-এ verification link যাবে। Link খুললে verification complete হয়ে Profile-এ যাবে।</p>
         </form>
@@ -68,7 +69,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="/supabase-config.js"></script>
-  <script src="/account.js?v=20260904-1"></script>
+  <script src="/account.js?v=20261209"></script>
   <script>
     const $=id=>document.getElementById(id);
     const els={loginTab:$('loginTab'),regTab:$('regTab'),loginPane:$('loginPane'),regPane:$('regPane'),msg:$('msg'),loginBtn:$('loginBtn'),regBtn:$('regBtn'),forgotBtn:$('forgotBtn'),verifyTools:$('verifyTools'),resendBtn:$('resendBtn')};
@@ -81,9 +82,9 @@
 
     els.loginTab.onclick=()=>show('login');els.regTab.onclick=()=>show('register');
 
-    $('loginForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('loginEmail').value.trim(),pass=$('loginPass').value;if(!emailOk(email)||!pass)return message('সঠিক Email এবং password দিন।',true);try{busy(els.loginBtn,true,'Login হচ্ছে...');const data=await AN.signInPassword(email,pass);if(!data?.user?.email_confirmed_at&&!data?.user?.confirmed_at){revealResend(email);throw new Error('Email not confirmed')}await AN.ensureProfile();await AN.log('login',{module:'auth'});message('Login সফল হয়েছে।');location.replace('/profile.html')}catch(err){if((err?.message||'').toLowerCase().includes('email not confirmed'))revealResend(email);message(friendly(err),true)}finally{busy(els.loginBtn,false)}});
+    $('loginForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('loginEmail').value.trim(),pass=$('loginPass').value;if(!emailOk(email)||!pass)return message('সঠিক Email এবং password দিন।',true);try{busy(els.loginBtn,true,'Login হচ্ছে...');const data=await AN.signInPassword(email,pass);if(!data?.user?.email_confirmed_at&&!data?.user?.confirmed_at){revealResend(email);throw new Error('Email not confirmed')}const profile=await AN.ensureProfile();await AN.log('login',{module:'auth'});message('Login সফল হয়েছে।');location.replace(AN.homeAfterAuth(profile))}catch(err){if((err?.message||'').toLowerCase().includes('email not confirmed'))revealResend(email);message(friendly(err),true)}finally{busy(els.loginBtn,false)}});
 
-    $('regForm').addEventListener('submit',async e=>{e.preventDefault();const full_name=$('regName').value.trim(),email=$('regEmail').value.trim(),password=$('regPass').value,jlpt_target=$('regLevel').value;if(!full_name||!emailOk(email)||password.length<8)return message('নাম, সঠিক Email এবং কমপক্ষে 8 অক্ষরের password দিন।',true);try{busy(els.regBtn,true,'Account তৈরি হচ্ছে...');const data=await AN.signUpEmail({email,password,full_name,jlpt_target});if(data.session){await AN.ensureProfile();location.replace('/profile.html')}else{revealResend(email);message('Account তৈরি হয়েছে। Gmail inbox-এ verification mail পাঠানো হয়েছে। Link খুলে verification complete করুন।')}}catch(err){message(friendly(err),true)}finally{busy(els.regBtn,false)}});
+    $('regForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('regEmail').value.trim(),password=$('regPass').value;if(!emailOk(email)||password.length<8)return message('সঠিক Email এবং password দিন।',true);try{busy(els.regBtn,true,'Account তৈরি হচ্ছে...');const data=await AN.signUpEmail({email,password});if(data.session){location.replace(AN.homeAfterAuth(await AN.ensureProfile()))}else{revealResend(email);message('Account তৈরি হয়েছে। Gmail inbox-এ verification mail পাঠানো হয়েছে। Link খুলে verification complete করুন।')}}catch(err){message(friendly(err),true)}finally{busy(els.regBtn,false)}});
 
     els.forgotBtn.onclick=async()=>{const email=$('loginEmail').value.trim();if(!emailOk(email))return message('আগে Login box-এ আপনার Email লিখুন।',true);try{busy(els.forgotBtn,true,'পাঠানো হচ্ছে...');await AN.requestPasswordReset(email);message('যদি এই Email-এর account থাকে, password reset link পাঠানো হয়েছে। Gmail ও Spam folder check করুন।')}catch(err){message(friendly(err),true)}finally{busy(els.forgotBtn,false)}};
 
@@ -91,7 +92,7 @@
 
     if(location.hash==='#register')show('register');
     if(AN.pendingVerificationEmail())revealResend();
-    (async()=>{try{if(await AN.session())location.replace('/profile.html')}catch(_){}})();
+    (async()=>{try{if(await AN.session())location.replace(AN.homeAfterAuth(await AN.ensureProfile()))}catch(_){}})();
   </script>
 </body>
 </html>
