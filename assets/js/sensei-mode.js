@@ -26,11 +26,20 @@
     return element('button', text, { className: 'sensei-button', type });
   }
 
-  function field(form, key, input, optional = true) {
-    const label = element('label', t(key) + (optional ? ' · ' + t('optional') : ''), { className: 'sensei-field' });
+  function translatedElement(tag, key) {
+    const node = element(tag, t(key));
+    node.dataset.i18n = 'sensei.' + key;
+    return node;
+  }
+
+  function field(form, key, input, optional = true, labelKey = key) {
+    const label = element('label', '', { className: 'sensei-field' });
+    const caption = element('span');
+    caption.append(translatedElement('span', labelKey));
+    if (optional) caption.append(' · ', translatedElement('span', 'optional'));
     input.name = key;
     if (!optional) input.required = true;
-    label.append(input);
+    label.append(caption, input);
     form.append(label);
   }
 
@@ -79,7 +88,7 @@
     if (currentStep === 'language') {
       const select = options(element('select'), Object.entries(i18n.languages).map(([code, entry]) => [code, entry.label]));
       select.value = stored || i18n.getLanguage();
-      field(form, 'language', select, false);
+      field(form, 'language', select, false, 'stepLanguage');
       form.append(save);
       form.onsubmit = event => {
         event.preventDefault();
@@ -301,14 +310,15 @@
       avatar.append(photo);
     }
     const title = element('div');
-    const verification = element('span', t('unverified'), { className: 'sensei-teacher-verification' });
-    title.append(element('p', t('teacherProfile')), element('h1', name), verification);
+    const verification = translatedElement('span', 'unverified');
+    verification.className = 'sensei-teacher-verification';
+    title.append(translatedElement('p', 'teacherProfile'), element('h1', name), verification);
     identity.append(avatar, title);
 
     const details = element('dl', '', { className: 'sensei-teacher-details' });
     const institution = element('dd', '—');
     const experience = element('dd', '—');
-    details.append(element('dt', t('institution')), institution, element('dt', t('experience')), experience);
+    details.append(translatedElement('dt', 'institution'), institution, translatedElement('dt', 'experience'), experience);
 
     // The Phase 1 Hub has no quiz, class, enrollment or session records.
     const stats = element('ul', '', { className: 'sensei-teacher-stats' });
@@ -316,7 +326,7 @@
     stats.setAttribute('aria-label', 'Sensei Hub');
     for (const key of ['quizzes', 'classes', 'students', 'sessions']) {
       const item = element('li');
-      item.append(element('strong', '0'), element('span', t(key)));
+      item.append(element('strong', '0'), translatedElement('span', key));
       stats.append(item);
     }
     hero.replaceChildren(identity, details, stats);
@@ -327,7 +337,9 @@
       institution.textContent = data?.institution || '—';
       experience.textContent = data?.teaching_experience || '—';
       const state = data?.verification_status || 'unverified';
-      verification.textContent = ['verified', 'unverified'].includes(state) ? t(state) : state;
+      const localized = ['verified', 'unverified'].includes(state);
+      verification.textContent = localized ? t(state) : state;
+      verification.dataset.i18n = localized ? 'sensei.' + state : '';
       verification.dataset.verification = state;
     }
 
@@ -338,10 +350,11 @@
       field(form, 'experience', element('textarea', '', { value: data?.teaching_experience || '', maxLength: 1000 }));
       field(form, 'bio', element('textarea', '', { value: data?.bio || '', maxLength: 1000 }));
       const save = button(t('save'), 'submit');
+      save.dataset.i18n = 'sensei.save';
       const status = element('p');
       status.setAttribute('role', 'status');
       form.append(save, status);
-      editor.replaceChildren(element('h2', t('teacherProfile')), form);
+      editor.replaceChildren(translatedElement('h2', 'teacherProfile'), form);
 
       let hasRow = Boolean(data);
       form.onsubmit = async event => {

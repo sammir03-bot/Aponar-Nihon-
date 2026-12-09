@@ -350,6 +350,11 @@
           $('studentSettings').removeAttribute('role');
           $('studentSettings').removeAttribute('aria-labelledby');
         }
+        const languagePicker = $('aponarLanguageButton');
+        if (languagePicker?.classList.contains('aponar-language-floating')) {
+          languagePicker.classList.remove('aponar-language-floating', 'aponar-language-compact');
+          $('accountMenuButton').before(languagePicker);
+        }
         window.ANSensei.mountTeacherProfile(profile, session, accountPhoto());
       } else {
         loadActivity().catch(()=>{});
