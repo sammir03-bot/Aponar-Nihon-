@@ -65,6 +65,7 @@
     "potentialAction":{"@type":"SearchAction","target":"https://app.aponar-nihon.workers.dev/?q={search_term_string}","query-input":"required name=search_term_string"}
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=1">
 </head>
 <body class="app-page" data-page="home">
   <header class="app-topbar">
@@ -174,11 +175,11 @@
         <a class="app-tool" href="/grammar-vs.html" data-label="Grammar VS" data-search="grammar vs compare difference n5 n4 n3 পার্থক্য" data-search-icon="fa-code-compare">
           <span class="app-tool-icon tone-purple"><i class="fa-solid fa-code-compare" aria-hidden="true"></i></span><b>Grammar VS</b><small>N5 · N4 · N3</small>
         </a>
-        <a class="app-tool" href="/muslim-japan.html" data-label="Muslim Japan" data-search="muslim japan halal mosque prayer নামাজ হালাল" data-search-icon="fa-mosque">
+        <a class="app-tool" data-student-home href="/muslim-japan.html" data-label="Muslim Japan" data-search="muslim japan halal mosque prayer নামাজ হালাল" data-search-icon="fa-mosque">
           <span class="app-tool-icon tone-deepgreen"><i class="fa-solid fa-mosque" aria-hidden="true"></i></span><b>Muslim Japan</b><small>নামাজ · হালাল</small>
         </a>
 
-        <a class="app-tool" href="/jpy-bdt-remittance.html" data-label="JPY থেকে BDT" data-search="jpy bdt yen taka rate remittance রেট রেমিট্যান্স" data-search-icon="fa-money-bill-transfer">
+        <a class="app-tool" data-student-home href="/jpy-bdt-remittance.html" data-label="JPY থেকে BDT" data-search="jpy bdt yen taka rate remittance রেট রেমিট্যান্স" data-search-icon="fa-money-bill-transfer">
           <span class="app-tool-icon tone-cyan"><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i></span><b>JPY ↔ BDT</b><small>রেট · রেমিট্যান্স</small>
         </a>
         <a class="app-tool" href="/study-guide.html" data-label="স্টাডি গাইড" data-search="study guide roadmap japan education coe visa cost রোডম্যাপ" data-search-icon="fa-compass">
@@ -263,8 +264,11 @@
     <button class="pwa-install-close" id="pwaInstallClose" type="button" aria-label="বন্ধ করুন">×</button>
   </aside>
 
+  <script defer src="/assets/js/learning-tracking.js?v=20261209"></script>
+  <script defer src="/assets/js/sensei-i18n.js?v=1"></script>
+  <script defer src="/assets/js/sensei-mode.js?v=1"></script>
   <script defer src="/home-auth-menu.js?v=20260914.2"></script>
-  <script defer src="/assets/js/app-shell.js?v=20261007.news2"></script>
+  <script defer src="/assets/js/app-shell.js?v=20261209"></script>
   <script defer src="/activity-tracker.js?v=20260911.4"></script>
 </body>
 </html>

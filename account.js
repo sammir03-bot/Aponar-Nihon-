@@ -79,6 +79,16 @@
     return data;
   }
 
+  function homeAfterAuth(profile){
+    if (!profile || profile.onboarding_completed === false ||
+        (profile.onboarding_completed === true && !profile.active_mode)) {
+      return '/onboarding.html';
+    }
+    const language = window.AponarI18n?.normalizeLanguage(profile.preferred_language);
+    if (language && !storage.get('aponarNihonLanguage')) storage.set('aponarNihonLanguage', language);
+    return '/';
+  }
+
   async function updateProfile(values={}){
     const s=await getSession();
     if(!s) throw new Error('Login required');
@@ -252,12 +262,13 @@
 
     // Email verification itself must not be reported as failed just because
     // profile initialization is temporarily unavailable.
-    try{await ensureProfile();}
+    let profile;
+    try{profile=await ensureProfile();}
     catch(error){console.warn('Aponar Nihon profile initialization deferred:',error);}
 
     storage.remove('an_pending_verify_email');
     cleanAuthUrl();
-    return {session,next:'/profile.html?verified=1'};
+    return {session,next:homeAfterAuth(profile)};
   }
 
   async function logout(){
@@ -301,6 +312,7 @@
     user:async()=>{const s=await getSession();return s?.user||null;},
     profile:getProfile,
     ensureProfile,
+    homeAfterAuth,
     updateProfile,
     signInGoogle,
     signInPassword,

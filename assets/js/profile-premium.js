@@ -339,6 +339,7 @@
       session=await AN.session();
       if(!session){location.replace('/auth.html');return}
       profile=await AN.ensureProfile();
+      if (window.ANSensei?.mountSettings(profile)) return;
       populate();
       loadActivity().catch(()=>{});
       AN.log('profile_view',{module:'profile'}).catch(()=>{});

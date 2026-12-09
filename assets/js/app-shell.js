@@ -137,6 +137,8 @@
       card.dataset.searchIcon = "fa-barcode";
       card.innerHTML = '<span class="app-tool-icon"><i class="fa-solid fa-barcode" aria-hidden="true"></i></span><b></b><small></small><em class="app-tool-halal-badge">NEW</em>';
     }
+    card.dataset.studentHome = "";
+    card.hidden = document.body.dataset.activeMode === "teacher";
     grid.appendChild(card);
 
     var copy = halalCopy();
@@ -241,16 +243,18 @@
     var results = document.getElementById("appSearchResults");
     if (!form || !input || !results) return;
 
-    var entries = Array.from(document.querySelectorAll("[data-search]"))
-      .map(function (element) {
-        return {
-          label: (element.dataset.label || element.textContent || "").replace(/\s+/g, " ").trim(),
-          keywords: (element.dataset.search || "").toLowerCase(),
-          href: element.getAttribute("href") || "#",
-          icon: element.dataset.searchIcon || "fa-arrow-right"
-        };
-      })
-      .filter(function (entry) { return entry.label && entry.href !== "#"; });
+    function searchableEntries() {
+      return Array.from(document.querySelectorAll("[data-search]:not([hidden])"))
+        .map(function (element) {
+          return {
+            label: (element.dataset.label || element.textContent || "").replace(/\s+/g, " ").trim(),
+            keywords: (element.dataset.search || "").toLowerCase(),
+            href: element.getAttribute("href") || "#",
+            icon: element.dataset.searchIcon || "fa-arrow-right"
+          };
+        })
+        .filter(function (entry) { return entry.label && entry.href !== "#"; });
+    }
 
     function closeResults() {
       results.hidden = true;
@@ -264,7 +268,7 @@
         return [];
       }
 
-      var matches = entries.filter(function (entry) {
+      var matches = searchableEntries().filter(function (entry) {
         return (entry.label + " " + entry.keywords).toLowerCase().includes(normalized);
       }).slice(0, 7);
 
@@ -281,6 +285,7 @@
       return matches;
     }
 
+    window.addEventListener("an-home-mode", closeResults);
     input.addEventListener("input", function () { render(input.value); });
     input.addEventListener("focus", function () {
       if (input.value.trim()) render(input.value);

@@ -41,6 +41,7 @@ export type Database = {
       }
       profiles: {
         Row: {
+          active_mode: string | null
           avatar_url: string | null
           bio: string | null
           city: string | null
@@ -52,6 +53,8 @@ export type Database = {
           jlpt_target: string | null
           last_active_at: string | null
           nationality: string | null
+          onboarding_completed: boolean
+          onboarding_language_selected: boolean
           phone: string | null
           preferred_language: string
           role: string
@@ -60,6 +63,7 @@ export type Database = {
           updated_at: string
         }
         Insert: {
+          active_mode?: string | null
           avatar_url?: string | null
           bio?: string | null
           city?: string | null
@@ -71,6 +75,8 @@ export type Database = {
           jlpt_target?: string | null
           last_active_at?: string | null
           nationality?: string | null
+          onboarding_completed?: boolean
+          onboarding_language_selected?: boolean
           phone?: string | null
           preferred_language?: string
           role?: string
@@ -79,6 +85,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          active_mode?: string | null
           avatar_url?: string | null
           bio?: string | null
           city?: string | null
@@ -90,6 +97,8 @@ export type Database = {
           jlpt_target?: string | null
           last_active_at?: string | null
           nationality?: string | null
+          onboarding_completed?: boolean
+          onboarding_language_selected?: boolean
           phone?: string | null
           preferred_language?: string
           role?: string
@@ -132,6 +141,38 @@ export type Database = {
         }
         Relationships: []
       }
+      teacher_profiles: {
+        Row: {
+          bio: string | null
+          institution: string | null
+          teaching_experience: string | null
+          user_id: string
+          verification_status: string
+        }
+        Insert: {
+          bio?: string | null
+          institution?: string | null
+          teaching_experience?: string | null
+          user_id: string
+          verification_status?: string
+        }
+        Update: {
+          bio?: string | null
+          institution?: string | null
+          teaching_experience?: string | null
+          user_id?: string
+          verification_status?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "teacher_profiles_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never
@@ -157,6 +198,19 @@ export type Database = {
           jlpt_level: string
           last_active_at: string
         }[]
+      }
+      complete_sensei_onboarding: {
+        Args: {
+          country?: string
+          display_name: string
+          expected_mode: string
+          jlpt_level?: string
+          photo_url?: string
+          profile_bio?: string
+          teacher_experience?: string
+          teacher_institution?: string
+        }
+        Returns: undefined
       }
       is_admin: { Args: never; Returns: boolean }
       touch_profile_activity: { Args: never; Returns: undefined }

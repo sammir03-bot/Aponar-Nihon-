@@ -1,0 +1,65 @@
+.sensei-page {
+  width: min(100% - 2rem, 42rem);
+  margin: 2rem auto;
+  color: #152740;
+  font-family: system-ui, sans-serif;
+}
+
+.sensei-panel {
+  border: 1px solid #d8e2ed;
+  border-radius: 1rem;
+  padding: clamp(1rem, 5vw, 2rem);
+  background: #fff;
+}
+
+.sensei-panel h1 { margin-block: 1rem; }
+
+.sensei-form, .sensei-field, .sensei-hub-entry {
+  display: grid;
+  gap: .55rem;
+}
+
+.sensei-form, .sensei-hub-list { gap: 1rem; }
+
+.sensei-form :is(input, select, textarea), .sensei-button {
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #7b91aa;
+  border-radius: .55rem;
+  padding: .65rem .8rem;
+  font: inherit;
+}
+
+.sensei-form textarea { min-height: 6rem; }
+
+.sensei-button {
+  min-height: 44px;
+  color: #fff;
+  background: #174b85;
+  cursor: pointer;
+}
+
+.sensei-button:disabled { opacity: .65; cursor: wait; }
+.sensei-exit { margin-block-start: 1rem; }
+
+.sensei-hub-list {
+  display: grid;
+  padding: 0;
+  list-style: none;
+}
+
+.sensei-hub-entry {
+  padding: .85rem 1rem;
+  background: #f2f6fb;
+  border-radius: .6rem;
+}
+
+.sensei-hub-entry h2, .sensei-hub-entry p { margin: 0; }
+.sensei-hub-entry h2 { font-size: 1rem; }
+.sensei-hub-entry p { color: #3e5269; }
+
+.sensei-mode-settings { display: grid; gap: .65rem; }
+.sensei-mode-settings h2, .sensei-mode-settings p { margin: 0; }
+.sensei-mode-settings[hidden] { display: none; }
+
+.app-tools-grid [data-student-home][hidden] { display: none !important; }
