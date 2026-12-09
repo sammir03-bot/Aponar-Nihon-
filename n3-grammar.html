@@ -588,7 +588,10 @@ html[dir="rtl"] :is(.part-heading h2, .head h2, .chip-title, .grammar-select [la
     --correct: #8be3a8;
     color-scheme: dark;
     color: var(--text);
-    background: linear-gradient(155deg, rgba(24, 38, 64, .88), rgba(16, 26, 45, .96) 68%) #080f20;
+    /* Bound the gradient paint on multi-screen cards and fill below with its end color. */
+    background: linear-gradient(155deg, rgba(24, 38, 64, .88), rgba(16, 26, 45, .96) 68%) no-repeat #080f20;
+    background-size: 100% min(34rem, 100%);
+    background-color: color-mix(in srgb, #101a2d 96%, #080f20);
     border: 1px solid var(--line);
     border-radius: 1.3rem;
     box-shadow: 0 12px 26px rgba(3, 8, 23, .26);
