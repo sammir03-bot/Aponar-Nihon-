@@ -380,3 +380,42 @@ body[data-active-mode="teacher"] #senseiModeSettings .sensei-button {
 }
 
 body[data-active-mode="teacher"] [role="tablist"][hidden] { display: none; }
+
+/* ============ SENSEI POLISH v2 — onboarding & teacher (Muse, 2026-12-10) ============ */
+.sensei-onboarding-hero { position: relative; overflow: hidden; }
+.sensei-onboarding-hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, #ffffff18 48%, transparent 62%);
+  transform: translateX(-70%);
+  animation: sensei-mode-sheen 6s ease-in-out infinite;
+}
+@keyframes sensei-mode-sheen { 0%, 55% { transform: translateX(-70%); } 85%, 100% { transform: translateX(70%); } }
+.sensei-progress [aria-current="step"] { animation: sensei-step-pulse 2.2s ease-in-out infinite; }
+@keyframes sensei-step-pulse { 0%, 100% { box-shadow: 0 4px 12px #032b407a; } 50% { box-shadow: 0 4px 18px #0b6269aa; } }
+.sensei-choice { transition: transform 150ms ease, box-shadow 150ms ease, opacity 150ms ease; }
+.sensei-choice:hover { transform: translateY(-2px); box-shadow: 0 10px 22px #20374726, inset 0 1px #fff; }
+.sensei-choice:active { transform: scale(.985); }
+.sensei-choice:has(:checked) { transform: translateY(-2px); }
+.sensei-choice:has(:checked) .sensei-role-icon { animation: sensei-mode-pop .35s cubic-bezier(.2,.9,.3,1.35) both; }
+@keyframes sensei-mode-pop { from { transform: scale(.7); } }
+.sensei-onboarding .sensei-button, .sensei-teacher .sensei-button {
+  transition: transform 120ms ease, filter 120ms ease;
+}
+.sensei-onboarding .sensei-button:not(:disabled):hover, .sensei-teacher .sensei-button:not(:disabled):hover { filter: brightness(1.1); }
+.sensei-onboarding .sensei-button:not(:disabled):active, .sensei-teacher .sensei-button:not(:disabled):active { transform: scale(.97); }
+.sensei-teacher-hero { position: relative; overflow: hidden; }
+.sensei-teacher-hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 32%, #ffffff30 48%, transparent 62%);
+  transform: translateX(-70%);
+  animation: sensei-mode-sheen 6.5s ease-in-out infinite;
+}
+.sensei-teacher-stats li { box-shadow: 0 4px 10px #7d510b14, inset 0 1px #fff; }
+.sensei-teacher-stats strong {
+  background: linear-gradient(120deg, #a75c21, #744117);
+  background-clip: text; -webkit-background-clip: text; color: transparent;
+}
+.sensei-teacher-avatar { box-shadow: 0 8px 18px #74411755, inset 0 1px #ffffff50; }
+@media (prefers-reduced-motion: reduce) {
+  .sensei-onboarding *, .sensei-teacher *, .sensei-onboarding-hero::after, .sensei-teacher-hero::after { animation: none !important; transition: none !important; }
+}

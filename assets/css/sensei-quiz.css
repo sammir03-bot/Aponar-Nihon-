@@ -274,3 +274,184 @@ body[data-page="sensei-play"] .sensei-page {
 
 .play-review { display: grid; gap: .85rem; }
 .play-rate-meter { width: 100%; height: .75rem; }
+
+/* ============ SENSEI POLISH v2 (Muse, 2026-12-10) ============
+   Visual layer only: game tiles, stage depth, lobby/rank/podium
+   presence, hero sheen. No selector used by tests was renamed. */
+
+/* --- Answer tiles: colour + shape, Kahoot-pattern language --- */
+.play-screen div.play-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem;
+}
+.play-screen div.play-options > .quiz-button {
+  --tile: #314977;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 5.4rem;
+  padding: .9rem 1rem .9rem 3.4rem;
+  border: 0;
+  border-radius: 1.1rem;
+  background: linear-gradient(160deg, var(--tile), var(--tile-deep, var(--tile)));
+  color: #fff;
+  font-size: 1.12rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: start;
+  box-shadow: 0 6px 0 var(--tile-shadow, #00000055), 0 14px 24px #02071966, inset 0 1px #ffffff38;
+  animation: sensei-tile-in .38s cubic-bezier(.2,.9,.3,1.25) both;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+.play-screen div.play-options > .quiz-button::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: 50%;
+  width: 1.45rem;
+  height: 1.45rem;
+  translate: 0 -50%;
+  background: #fff;
+  filter: drop-shadow(0 2px 3px #00000040);
+}
+.play-screen div.play-options > .quiz-button:nth-child(1) { --tile: #f43f5e; --tile-deep: #be123c; --tile-shadow: #881337; animation-delay: .02s; }
+.play-screen div.play-options > .quiz-button:nth-child(1)::before { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.play-screen div.play-options > .quiz-button:nth-child(2) { --tile: #3b82f6; --tile-deep: #1d4ed8; --tile-shadow: #1e3a8a; animation-delay: .07s; }
+.play-screen div.play-options > .quiz-button:nth-child(2)::before { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.play-screen div.play-options > .quiz-button:nth-child(3) { --tile: #f59e0b; --tile-deep: #b45309; --tile-shadow: #92400e; animation-delay: .12s; }
+.play-screen div.play-options > .quiz-button:nth-child(3)::before { border-radius: 50%; }
+.play-screen div.play-options > .quiz-button:nth-child(4) { --tile: #22c55e; --tile-deep: #15803d; --tile-shadow: #14532d; animation-delay: .17s; }
+.play-screen div.play-options > .quiz-button:nth-child(4)::before { border-radius: .3rem; }
+.play-screen div.play-options > .quiz-button:nth-child(5) { --tile: #a855f7; --tile-deep: #7e22ce; --tile-shadow: #581c87; animation-delay: .22s; }
+.play-screen div.play-options > .quiz-button:nth-child(5)::before { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.play-screen div.play-options > .quiz-button:nth-child(6) { --tile: #14b8a6; --tile-deep: #0f766e; --tile-shadow: #134e4a; animation-delay: .27s; }
+.play-screen div.play-options > .quiz-button:nth-child(6)::before { border-radius: 50%; }
+.play-screen div.play-options > .quiz-button:not(:disabled):hover { filter: brightness(1.1); transform: translateY(-2px); }
+.play-screen div.play-options > .quiz-button:not(:disabled):active { transform: translateY(3px) scale(.985); box-shadow: 0 2px 0 var(--tile-shadow, #00000055), 0 8px 16px #02071966, inset 0 1px #ffffff38; }
+.play-screen div.play-options > .quiz-button:disabled { opacity: .55; }
+@media (max-width: 26rem) {
+  .play-screen div.play-options { grid-template-columns: minmax(0, 1fr); }
+  .play-screen div.play-options > .quiz-button { min-height: 4.4rem; }
+}
+@keyframes sensei-tile-in { from { opacity: 0; transform: translateY(14px) scale(.94); } }
+
+/* --- Stage: question counter pill, prompt presence, timer --- */
+.play-screen > p:first-child {
+  justify-self: start;
+  padding: .35rem .85rem;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, #265ac5, #6748c5);
+  box-shadow: 0 4px 12px #02071980, inset 0 1px #ffffff40;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+.play-prompt { font-weight: 800; text-shadow: 0 3px 14px #00000055; }
+.play-screen .quiz-entry > span { font-size: 1.05rem; font-weight: 800; color: #bfe0ff; }
+.play-timer { height: .85rem; box-shadow: inset 0 2px 5px #00000090, 0 0 0 1px #ffffff14; }
+.play-timer span { background: linear-gradient(90deg, #38bdf8, #818cf8, #e879f9); box-shadow: 0 0 12px #818cf8aa; }
+
+/* --- Lobby roster: player chips that pop in --- */
+.play-roster { display: flex !important; flex-wrap: wrap; gap: .55rem; }
+.play-roster li {
+  padding: .5rem .55rem .5rem .6rem;
+  border: 1px solid #5b7bb5;
+  border-radius: 2rem;
+  background: linear-gradient(150deg, #2b4472, #16264c);
+  box-shadow: 0 5px 12px #02071970, inset 0 1px #ffffff26;
+  font-weight: 750;
+  animation: sensei-pop-in .35s cubic-bezier(.2,.9,.3,1.3) both;
+}
+.play-roster li::before {
+  content: "";
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; flex: 0 0 auto;
+  background: radial-gradient(circle at 35% 30%, #ffffff50, transparent 55%), linear-gradient(140deg, #f43f5e, #be123c);
+  box-shadow: inset 0 0 0 2px #ffffff30;
+}
+.play-roster li:nth-child(4n+2)::before { background: radial-gradient(circle at 35% 30%, #ffffff50, transparent 55%), linear-gradient(140deg, #3b82f6, #1d4ed8); }
+.play-roster li:nth-child(4n+3)::before { background: radial-gradient(circle at 35% 30%, #ffffff50, transparent 55%), linear-gradient(140deg, #f59e0b, #b45309); }
+.play-roster li:nth-child(4n)::before { background: radial-gradient(circle at 35% 30%, #ffffff50, transparent 55%), linear-gradient(140deg, #22c55e, #15803d); }
+.play-roster li:nth-child(2) { animation-delay: .05s; } .play-roster li:nth-child(3) { animation-delay: .1s; }
+.play-roster li:nth-child(4) { animation-delay: .15s; } .play-roster li:nth-child(5) { animation-delay: .2s; }
+.play-roster li:nth-child(6) { animation-delay: .25s; } .play-roster li:nth-child(7) { animation-delay: .3s; }
+.play-roster li:nth-child(8) { animation-delay: .35s; } .play-roster li:nth-child(n+9) { animation-delay: .4s; }
+@keyframes sensei-pop-in { from { opacity: 0; transform: scale(.6) translateY(8px); } }
+
+/* --- Leaderboard rows --- */
+.play-ranks li {
+  padding: .6rem .8rem;
+  border: 1px solid #42598a;
+  border-radius: .95rem;
+  background: linear-gradient(150deg, #22355e, #101c3a);
+  box-shadow: 0 5px 12px #02071960, inset 0 1px #ffffff1e;
+  animation: sensei-tile-in .35s ease both;
+}
+.play-ranks li > span:first-child {
+  display: grid; place-items: center; min-width: 2rem; height: 2rem; border-radius: 50%;
+  background: #0b1731; color: #bfe0ff; font-weight: 800;
+}
+.play-ranks li:first-child { border-color: #d9a92f; background: linear-gradient(150deg, #6b5316, #2c2144); }
+.play-ranks li:first-child > span:first-child { background: linear-gradient(140deg, #fbbf24, #b45309); color: #fff8e1; }
+
+/* --- Podium: medal steps --- */
+.play-podium li { border: 1px solid #42598a; box-shadow: 0 10px 20px #02071980, inset 0 1px #ffffff26; font-weight: 700; }
+.play-podium li > span:first-child { font-size: 1.6rem; font-weight: 900; line-height: 1; }
+.play-podium li:first-child {
+  min-height: 9.5rem;
+  border-color: #f5c542;
+  background: radial-gradient(ellipse at 50% 0, #ffe9a366, transparent 70%), linear-gradient(160deg, #a97b12, #57451f 60%, #38294b);
+  box-shadow: 0 16px 30px #02071990, 0 0 24px #f5c54233, inset 0 1px #ffffff40;
+}
+.play-podium li:first-child::before { content: "★"; font-size: 1.9rem; color: #ffd94d; text-shadow: 0 2px 10px #f5c54288; }
+.play-podium li:nth-child(2) { min-height: 6.5rem; background: linear-gradient(160deg, #5b6b8c, #232f52); }
+.play-podium li:nth-child(3) { min-height: 5.5rem; background: linear-gradient(160deg, #8a5a33, #33241f); }
+
+/* --- Share screen: QR stage + PIN --- */
+.play-share canvas { animation: sensei-float-in .5s cubic-bezier(.2,.9,.3,1.2) both; box-shadow: 0 18px 34px #030819b0, 0 0 0 6px #ffffff14, 0 0 34px #6748c555; }
+.play-pin strong {
+  background: linear-gradient(100deg, #fff, #b9e9ff, #e1ceff);
+  background-clip: text; -webkit-background-clip: text; color: transparent;
+  text-shadow: none; filter: drop-shadow(0 3px 10px #265ac566);
+}
+@keyframes sensei-float-in { from { opacity: 0; transform: translateY(16px) scale(.92); } }
+
+/* --- Hub surfaces: depth, sheen, press feedback --- */
+.quiz-hero { position: relative; overflow: hidden; }
+.quiz-hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, #ffffff14 48%, transparent 62%);
+  transform: translateX(-70%);
+  animation: sensei-sheen 5.5s ease-in-out infinite;
+}
+@keyframes sensei-sheen { 0%, 55% { transform: translateX(-70%); } 85%, 100% { transform: translateX(70%); } }
+.quiz-entry { transition: transform 150ms ease, box-shadow 150ms ease; }
+.quiz-entry:hover { transform: translateY(-2px); box-shadow: 0 14px 26px #03071e90, inset 0 1px #ffffff2a; }
+.quiz-button { transition: transform 120ms ease, filter 120ms ease, box-shadow 120ms ease; }
+.quiz-button:not(:disabled):active { transform: scale(.97); }
+.quiz-button.primary { box-shadow: 0 6px 16px #265ac566, inset 0 1px #ffffff40; }
+.quiz-button.primary:not(:disabled):hover { filter: brightness(1.12); }
+.quiz-hub :is(input:not([type="checkbox"]), select, textarea):focus {
+  border-color: #89d9ff; box-shadow: 0 0 0 3px #89d9ff33, inset 0 2px 5px #00000030; outline: none;
+}
+.quiz-badge { box-shadow: inset 0 1px #ffffff70, 0 2px 6px #00000022; }
+.play-score {
+  background: linear-gradient(100deg, #fff, #ffe9a3, #ffb3c8);
+  background-clip: text; -webkit-background-clip: text; color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-screen *, .play-share *, .quiz-hero::after { animation: none !important; transition: none !important; }
+}
+
+/* --- Sensei Hub section entries (teacher home) --- */
+.quiz-hub .sensei-hub-entry {
+  position: relative;
+  border: 1px solid #3c5581;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+.quiz-hub .sensei-hub-entry::before {
+  content: ""; position: absolute; inset-inline-start: 0; top: .7rem; bottom: .7rem; width: .28rem;
+  border-radius: 0 1rem 1rem 0;
+  background: linear-gradient(180deg, #f5c542, #e879f9);
+}
+.quiz-hub .sensei-hub-entry:hover { transform: translateY(-2px); border-color: #89d9ff; box-shadow: 0 10px 20px #02071970; }
