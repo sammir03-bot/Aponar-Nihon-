@@ -35,16 +35,8 @@ body.sensei-join {
 /* ============ SENSEI POLISH v2 — join screen (Muse, 2026-12-10) ============ */
 .sensei-join .sensei-page { animation: sensei-join-in .45s cubic-bezier(.2,.9,.3,1.15) both; }
 @keyframes sensei-join-in { from { opacity: 0; transform: translateY(18px); } }
-.sensei-join .quiz-hero { position: relative; overflow: hidden; }
-.sensei-join .quiz-hero::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(115deg, transparent 30%, #ffffff16 48%, transparent 62%);
-  transform: translateX(-70%);
-  animation: sensei-join-sheen 5.5s ease-in-out infinite;
-}
-@keyframes sensei-join-sheen { 0%, 55% { transform: translateX(-70%); } 85%, 100% { transform: translateX(70%); } }
 .sensei-join .join-form { box-shadow: 0 18px 36px #010611a8, inset 0 1px #ffffff2a; }
-.join-form label > span { font-weight: 750; color: #cfe2ff; letter-spacing: .01em; }
+.join-form label > span { font-weight: 750; color: #cfe2ff; }
 .join-form #joinPin {
   min-height: 4.6rem;
   font-size: 2.1rem;
@@ -71,10 +63,6 @@ body.sensei-join {
 }
 .join-form button:not(:disabled):hover { filter: brightness(1.12); }
 .join-form button:not(:disabled):active { transform: scale(.97); }
-.join-form #joinStatus:not(:empty) {
-  padding: .6rem .8rem; border-radius: .8rem;
-  background: #0b1731; border: 1px solid #44639c; color: #ffd9de;
-}
 @media (prefers-reduced-motion: reduce) {
   .sensei-join *, .sensei-join *::before, .sensei-join *::after { animation: none !important; transition: none !important; }
 }
