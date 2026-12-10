@@ -1,0 +1,33 @@
+body.sensei-join {
+  margin: 0;
+  min-height: 100vh;
+  color: #f7fbff;
+  color-scheme: dark;
+  font: 1rem/1.5 system-ui, sans-serif;
+  background: radial-gradient(ellipse at 5% 0, #203772, transparent 32rem),
+    radial-gradient(ellipse at 95% 0, #372365, transparent 32rem), #050b1c;
+}
+.sensei-join .sensei-page { width: min(100% - 1.5rem, 28rem); margin: 1rem auto; }
+.sensei-join .quiz-hero, .join-form {
+  padding: clamp(1rem, 5vw, 1.65rem);
+  border: 1px solid #607ece;
+  border-radius: 1.5rem;
+  box-shadow: 0 14px 30px #01061199, inset 0 1px #ffffff30;
+}
+.sensei-join .quiz-hero { margin-bottom: 1rem; background: linear-gradient(125deg, #1c2957, #3a3679, #503078); }
+.sensei-join h1 {
+  margin: 0; font-size: clamp(2rem, 10vw, 3rem);
+  background: linear-gradient(100deg, #fff, #b9e9ff, #e1ceff);
+  background-clip: text; color: transparent;
+}
+.join-form { display: grid; gap: .85rem; background: linear-gradient(140deg, #263967, #101a35); }
+.join-form div:not([hidden]), .join-form label { display: grid; gap: .6rem; }
+.join-form :is(input, select, button) {
+  box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px;
+  padding: .55rem .75rem; border: 1px solid #84a3dc; border-radius: .8rem; font: inherit;
+  color: #f7fbff; background: #0b1731;
+}
+.join-form button { font-weight: 750; background: linear-gradient(135deg, #265ac5, #6748c5); }
+.join-form :focus-visible { outline: 3px solid #89d9ff; outline-offset: 3px; }
+.join-form p { margin: 0; }
+.join-form p:empty { display: none; }

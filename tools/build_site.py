@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import shutil
+import subprocess
 from pathlib import Path
 
 from build_shin_bunka import build as build_shin_bunka
@@ -99,6 +100,8 @@ def rewrite_production_origin(destination: Path) -> tuple[int, int, int]:
 def inject_professional_assets(destination: Path) -> tuple[int, int]:
     changed = checked = 0
     for page in sorted(destination.rglob("*.html")):
+        if page == destination / "sensei-join.html":
+            continue
         html = page.read_text(encoding="utf-8")
         before_hash = visible_text_hash(html)
         enhanced = inject_assets(
@@ -133,6 +136,7 @@ def build(destination: Path, check_links: bool = False) -> int:
     build_shin_bunka()
     build_quartet_two()
     copied = copy_static_tree(destination)
+    subprocess.run(["node", str(ROOT / "tools/build_sensei_locales.mjs"), str(destination)], check=True)
     favicon_files = generate_favicons(ROOT, destination)
     origin_files, origin_replacements, origin_html_checks = rewrite_production_origin(destination)
     injected, injection_checked = inject_professional_assets(destination)

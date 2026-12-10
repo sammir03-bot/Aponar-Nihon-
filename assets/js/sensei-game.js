@@ -1,0 +1,194 @@
+import { el, group, button, field, prompt, panel, api, displayOption } from './sensei-play-shared.js';
+
+export function mountGame(root, initial) {
+  const { pin, token, i18n } = initial;
+  const t = key => i18n.t('play.' + key);
+  const quiz = key => i18n.t('quiz.' + key);
+  const sensei = key => i18n.t('sensei.' + key);
+  const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
+  let state = initial.state;
+  let signature = '';
+  let timeout;
+  let stopped = false;
+  let inFlight;
+  let busy = false;
+  let countdown;
+  const host = Boolean(initial.host);
+  const notice = el('p', '', { role: 'status', class: 'play-notice' });
+
+  function errorText(error) {
+    return ['missing', 'closed', 'removed', 'rate'].includes(error.message) ? t(error.message) : sensei('error');
+  }
+
+  async function send(action, values = {}) {
+    if (stopped) return;
+    inFlight = api({ action, pin, token, ...values });
+    try {
+      state = await inFlight;
+      if (stopped) return;
+      if (action !== 'state') notice.textContent = '';
+      const { now, ...visible } = state;
+      const nextSignature = JSON.stringify(visible);
+      if (signature !== nextSignature) {
+        signature = nextSignature;
+        render();
+      }
+      if (countdown) countdown(state.ends ? state.ends - now : 0);
+    } catch (error) {
+      if (stopped) return;
+      notice.textContent = errorText(error);
+      if (error.message === 'removed') {
+        stopped = true;
+        root.replaceChildren(panel(t('removed')));
+      }
+    } finally {
+      inFlight = null;
+      clearTimeout(timeout);
+      if (!stopped && (host || state?.joined) && state?.phase !== 'finished') {
+        timeout = setTimeout(() => send('state'), state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
+      }
+    }
+  }
+
+  async function command(action, values = {}) {
+    if (busy) return;
+    busy = true;
+    clearTimeout(timeout);
+    try {
+      if (inFlight) await inFlight.catch(() => {});
+      await send(action, values);
+    } finally {
+      busy = false;
+    }
+  }
+
+  function question() {
+    const q = state.question;
+    const index = state.index;
+    const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)), prompt(q.prompt));
+    if (state.ends) {
+      const timer = el('div', '', { class: 'play-timer', 'aria-hidden': 'true' });
+      const bar = el('span');
+      const seconds = el('span', '', { 'aria-label': t('timer') });
+      timer.append(bar);
+      body.append(group('quiz-entry', seconds, timer));
+      countdown = remaining => {
+        const time = Math.max(0, remaining);
+        seconds.textContent = number(Math.ceil(time / 1000)) + ' s';
+        if (bar.getAnimations().length) return;
+        const scale = Math.min(1, time / (q.seconds * 1000));
+        bar.style.transform = 'scaleX(' + scale + ')';
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && time) {
+          bar.animate([{ transform: 'scaleX(' + scale + ')' }, { transform: 'scaleX(0)' }],
+            { duration: time, fill: 'forwards' });
+        }
+      };
+    }
+    if (host || state.answered) {
+      body.append(el('p', t('waiting')));
+      return body;
+    }
+    const submit = answer => command('answer', { index, answer });
+    if (q.type !== 'fill_blank') {
+      body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+      return body;
+    }
+    const form = el('form', '', { class: 'play-options' });
+    const input = el('input', '', { maxlength: 500, autocomplete: 'off', required: '' });
+    const submitButton = el('button', t('submit'), { class: 'quiz-button primary', type: 'submit' });
+    const label = field(t('answer'), input);
+    form.append(label);
+    if (q.tiles.length) {
+      input.readOnly = true;
+      const tiles = q.tiles.map(tile => button(tile, event => {
+        input.value += tile;
+        event.currentTarget.disabled = true;
+        submitButton.disabled = false;
+      }));
+      submitButton.disabled = true;
+      form.append(group('quiz-actions', ...tiles), button(t('clear'), () => {
+        input.value = '';
+        tiles.forEach(tile => { tile.disabled = false; });
+        submitButton.disabled = true;
+      }));
+    }
+    form.append(submitButton);
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if (input.value.trim()) submit(input.value);
+    });
+    body.append(form);
+    return body;
+  }
+
+  function rankings(podium) {
+    const list = el('ol', '', { class: podium ? 'play-podium' : 'play-ranks' });
+    for (const rank of state.ranks) {
+      const entry = el('li');
+      entry.append(el('span', number(rank.rank)), el('strong', rank.nickname), el('span', number(rank.score)));
+      list.append(entry);
+    }
+    const area = group('quiz-entry', el('h3', t(podium ? 'podium' : 'leaderboard')), list);
+    if (state.ownRank) area.append(el('p', t('yourRank') + ' #' + number(state.ownRank)));
+    if (podium) import('./sensei-celebration.js').then(({ celebrate }) => celebrate(area)).catch(() => {});
+    return area;
+  }
+
+  function review(items) {
+    const container = group('play-review');
+    import('./sensei-review.js').then(({ revealCard }) => {
+      container.append(...items.map(item => revealCard(item, t, quiz)));
+    }).catch(() => container.append(el('p', sensei('error'))));
+    return container;
+  }
+
+  function render() {
+    countdown = null;
+    if (!state) { root.replaceChildren(panel(sensei('loading'), notice)); return; }
+    let body;
+    if (state.phase === 'lobby') {
+      const lobby = [el('h3', t('lobby'))];
+      if (host) {
+        lobby.push(initial.shareDetails(pin, true), el('strong', sensei('students') + ' · ' + number(state.players.length)));
+        const players = el('ul', '', { class: 'play-roster' });
+        for (const player of state.players) {
+          const item = el('li');
+          const remove = button(t('remove'), () => command('remove', { player: player.id }));
+          remove.setAttribute('aria-label', t('remove') + ' ' + player.nickname);
+          item.append(el('span', player.nickname), remove);
+          players.append(item);
+        }
+        const start = button(t('start'), () => command('start'), true);
+        start.disabled = !state.players.length;
+        lobby.push(players, group('quiz-actions', button(t(state.locked ? 'unlock' : 'lock'), () => command('lock')), start));
+      } else lobby.push(el('p', t('waiting')));
+      body = panel(state.title, ...lobby);
+    } else if (state.phase === 'question') body = question();
+    else if (state.phase === 'reveal') {
+      body = panel(t('correctAnswer'), review([state.reveal]), rankings(false));
+      if (host) body.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'), () => command('next', { index: state.index }), true));
+    } else {
+      body = panel(t('finished'));
+      if (state.result) body.append(el('p', t('score') + ' · ' + number(state.result.score) + ' / ' + number(state.result.possible), { class: 'play-score' }));
+      if (state.mode === 'live') body.append(rankings(true));
+      if (state.review) body.append(review(state.review));
+    }
+    body.append(notice);
+    if (host) body.append(button(t('back'), () => {
+      stopped = true;
+      clearTimeout(timeout);
+      initial.back();
+    }));
+    const firstQuestion = !root.querySelector('.play-prompt') &&
+      (state.phase === 'question' || state.phase === 'reveal');
+    root.replaceChildren(body);
+    if (firstQuestion) {
+      const heading = body.querySelector('h2');
+      heading.tabIndex = -1;
+      heading.focus();
+    }
+  }
+
+  render();
+  if (state?.phase !== 'finished') send('state');
+}
