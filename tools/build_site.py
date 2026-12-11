@@ -42,6 +42,8 @@ PRO_JS = '<script defer src="/assets/js/pro-core.js?v=20260825"></script>'
 PLATFORM_TS = '<script type="module" src="/assets/js/ts/platform.js?v=20260825"></script>'
 BOTTOM_NAV_CSS = '<link rel="stylesheet" href="/assets/css/bottom-navigation.css?v=20261020.3">'
 BOTTOM_NAV_JS = '<script defer src="/assets/js/bottom-navigation.js?v=20261020.3"></script>'
+COOKIE_CONSENT_CSS = '<link rel="stylesheet" href="/assets/css/cookie-consent.css">'
+COOKIE_CONSENT_JS = '<script defer src="/assets/js/cookie-consent.js"></script>'
 LEGACY_ORIGIN = "https://aponar-nihon.eu.cc"
 PRODUCTION_ORIGIN = "https://app.aponar-nihon.workers.dev"
 ORIGIN_REWRITE_SUFFIXES = {".html", ".js", ".json", ".xml", ".txt", ".webmanifest"}
@@ -100,15 +102,16 @@ def rewrite_production_origin(destination: Path) -> tuple[int, int, int]:
 def inject_professional_assets(destination: Path) -> tuple[int, int]:
     changed = checked = 0
     for page in sorted(destination.rglob("*.html")):
-        if page == destination / "sensei-join.html":
-            continue
         html = page.read_text(encoding="utf-8")
         before_hash = visible_text_hash(html)
-        enhanced = inject_assets(
-            html,
-            (I18N_CSS, HOME_BRAND_CSS, I18N_JS, I18N_UI_JS, I18N_CONTENT_JS, PRO_CSS, PRO_JS, PLATFORM_TS, BOTTOM_NAV_CSS, BOTTOM_NAV_JS),
-        )
-        enhanced = mark_bottom_navigation(enhanced)
+        enhanced = html
+        if page != destination / "sensei-join.html":
+            enhanced = inject_assets(
+                html,
+                (I18N_CSS, HOME_BRAND_CSS, I18N_JS, I18N_UI_JS, I18N_CONTENT_JS, PRO_CSS, PRO_JS, PLATFORM_TS, BOTTOM_NAV_CSS, BOTTOM_NAV_JS),
+            )
+            enhanced = mark_bottom_navigation(enhanced)
+        enhanced = inject_assets(enhanced, (COOKIE_CONSENT_CSS, COOKIE_CONSENT_JS))
         if enhanced == html:
             continue
         after_hash = visible_text_hash(enhanced)
