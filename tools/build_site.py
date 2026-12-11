@@ -102,15 +102,15 @@ def rewrite_production_origin(destination: Path) -> tuple[int, int, int]:
 def inject_professional_assets(destination: Path) -> tuple[int, int]:
     changed = checked = 0
     for page in sorted(destination.rglob("*.html")):
+        if page == destination / "sensei-join.html":
+            continue
         html = page.read_text(encoding="utf-8")
         before_hash = visible_text_hash(html)
-        enhanced = html
-        if page != destination / "sensei-join.html":
-            enhanced = inject_assets(
-                html,
-                (I18N_CSS, HOME_BRAND_CSS, I18N_JS, I18N_UI_JS, I18N_CONTENT_JS, PRO_CSS, PRO_JS, PLATFORM_TS, BOTTOM_NAV_CSS, BOTTOM_NAV_JS),
-            )
-            enhanced = mark_bottom_navigation(enhanced)
+        enhanced = inject_assets(
+            html,
+            (I18N_CSS, HOME_BRAND_CSS, I18N_JS, I18N_UI_JS, I18N_CONTENT_JS, PRO_CSS, PRO_JS, PLATFORM_TS, BOTTOM_NAV_CSS, BOTTOM_NAV_JS),
+        )
+        enhanced = mark_bottom_navigation(enhanced)
         enhanced = inject_assets(enhanced, (COOKIE_CONSENT_CSS, COOKIE_CONSENT_JS))
         if enhanced == html:
             continue

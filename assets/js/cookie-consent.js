@@ -53,7 +53,7 @@
     accept.textContent = acceptLabel;
   }
 
-  // Both the shared locale picker and the Sensei guest picker set the root language.
+  // The shared locale picker sets the root language.
   const observer = new MutationObserver(renderLanguage);
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   const listeners = new AbortController();
