@@ -70,6 +70,14 @@
   outline-offset: 2px;
 }
 
+/* Give readers and focused page controls the space. Keyboard focus on
+   the banner reveals it again. */
+body.an-nav-reading > .an-cookie-consent:not(:focus-within),
+body:has(:focus) > .an-cookie-consent:not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
+}
+
 @media (min-width: 801px) {
   .an-cookie-consent {
     inset-inline-start: auto;
