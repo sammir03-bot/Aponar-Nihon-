@@ -77,5 +77,10 @@
   window.addEventListener('storage', syncChoice, { signal: listeners.signal });
 
   renderLanguage();
-  document.body.append(banner);
+  if (document.body.classList.contains('an-has-bottom-nav')) {
+    document.body.append(banner);
+  } else {
+    // Keep the card in the page flow on screens with no dock.
+    document.body.prepend(banner);
+  }
 })();

@@ -1,14 +1,8 @@
 .an-cookie-consent {
-  --cookie-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  position: fixed;
-  z-index: 90;
-  left: max(12px, env(safe-area-inset-left, 0px));
-  right: max(12px, env(safe-area-inset-right, 0px));
-  bottom: var(--cookie-bottom);
+  width: calc(100% - 24px);
   max-width: 26rem;
-  max-height: max(5rem, calc(100dvh - var(--cookie-bottom) - 12px));
   box-sizing: border-box;
-  margin-inline: auto;
+  margin: .75rem auto;
   padding: .75rem;
   overflow: auto;
   border: 1px solid #31566a;
@@ -24,6 +18,14 @@
 
 .an-has-bottom-nav > .an-cookie-consent {
   --cookie-bottom: var(--an-bottom-nav-clearance);
+  position: fixed;
+  z-index: 90;
+  left: max(12px, env(safe-area-inset-left, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: var(--cookie-bottom);
+  width: auto;
+  max-height: max(5rem, calc(100dvh - var(--cookie-bottom) - 12px));
+  margin-block: 0;
 }
 
 .an-cookie-consent .an-cookie-consent-copy {
@@ -73,13 +75,13 @@
 /* Give readers and focused page controls the space. Keyboard focus on
    the banner reveals it again. */
 body.an-nav-reading > .an-cookie-consent:not(:focus-within),
-body:has(:focus) > .an-cookie-consent:not(:focus-within) {
+body.an-has-bottom-nav:has(:focus) > .an-cookie-consent:not(:focus-within) {
   opacity: 0;
   pointer-events: none;
 }
 
 @media (min-width: 801px) {
-  .an-cookie-consent {
+  .an-has-bottom-nav > .an-cookie-consent {
     inset-inline-start: auto;
     width: min(26rem, calc(100% - 24px));
   }
