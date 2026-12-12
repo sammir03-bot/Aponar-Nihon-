@@ -1,0 +1,92 @@
+.an-cookie-consent {
+  width: calc(100% - 24px);
+  max-width: 26rem;
+  box-sizing: border-box;
+  margin: .75rem auto;
+  padding: .75rem;
+  overflow: auto;
+  border: 1px solid #31566a;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #12283a, #0b172b 70%);
+  color: #e3eef6;
+  color-scheme: dark;
+  box-shadow: 0 8px 24px #02061780;
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.an-has-bottom-nav > .an-cookie-consent {
+  --cookie-bottom: var(--an-bottom-nav-clearance);
+  position: fixed;
+  z-index: 90;
+  left: max(12px, env(safe-area-inset-left, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: var(--cookie-bottom);
+  width: auto;
+  max-height: max(5rem, calc(100dvh - var(--cookie-bottom) - 12px));
+  margin-block: 0;
+}
+
+.an-cookie-consent .an-cookie-consent-copy {
+  margin: 0 0 .625rem;
+  color: inherit;
+  font: inherit;
+}
+
+.an-cookie-consent .an-cookie-consent-policy {
+  color: #80ead9;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.an-cookie-consent-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.an-cookie-consent .an-cookie-consent-choice {
+  min-height: 44px;
+  margin: 0;
+  padding: .375rem .5rem;
+  border: 1px solid #527886;
+  border-radius: 10px;
+  background: #142c3d;
+  color: #e3eef6;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.an-cookie-consent .an-cookie-consent-accept {
+  border-color: #68e2cf;
+  background: #68e2cf;
+  color: #082826;
+}
+
+.an-cookie-consent :is(a, button):focus-visible {
+  outline: 2px solid #b1fbec;
+  outline-offset: 2px;
+}
+
+/* Give readers and focused page controls the space. Keyboard focus on
+   the banner reveals it again. */
+body.an-nav-reading > .an-cookie-consent:not(:focus-within),
+body.an-has-bottom-nav:has(:focus) > .an-cookie-consent:not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (min-width: 801px) {
+  .an-has-bottom-nav > .an-cookie-consent {
+    inset-inline-start: auto;
+    width: min(26rem, calc(100% - 24px));
+  }
+}
+
+@media print {
+  .an-cookie-consent { display: none; }
+}
