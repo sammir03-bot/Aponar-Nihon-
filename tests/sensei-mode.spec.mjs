@@ -109,6 +109,31 @@ async function useAccount(page, initial, signedIn = true) {
       if (input.values?.delete) state.quizzes.delete(input.filters.id);
     }
     if (operation === 'sensei_sessions') data = [...(state.play?.sessions.values() || [])];
+    if (operation === 'quiz_questions') {
+      data = [...state.quizzes.values()].flatMap(quiz => quiz.questions.map((q, index) => {
+        const { options, key, ...fields } = q;
+        return { ...fields, quiz_id: quiz.id, sort_order: index,
+          question_options: options.map((option, i) => ({ ...option, sort_order: i })),
+          question_answer_keys: key?.correct_option_id || q.question_type === 'fill_blank' ? key : null };
+      }));
+    }
+    if (operation === 'create_sensei_share') {
+      state.shareQuizId = input.target_quiz;
+      data = 'ABCDEF0123456789ABCD';
+    }
+    if (operation === 'import_sensei_share') {
+      const source = state.quizzes.get(state.shareQuizId);
+      if (input.share_code !== 'ABCDEF0123456789ABCD' || !source) error = { message: 'share_not_found' };
+      else {
+        const copy = structuredClone(source);
+        copy.id = crypto.randomUUID();
+        copy.title = source.title + ' (imported)';
+        copy.status = 'draft';
+        copy.updated_at = new Date(Date.UTC(2026, 0, 2)).toISOString();
+        state.quizzes.set(copy.id, copy);
+        data = copy.id;
+      }
+    }
     if (operation === 'save_sensei_quiz') {
       const current = state.quizzes.get(input.quiz_data.id);
       if ((current?.updated_at ?? null) !== input.expected_updated_at) {
@@ -453,7 +478,8 @@ function seedPlayQuiz(state, live = false, pollTypes = false) {
   };
   const id = crypto.randomUUID();
   const first = question('mcq', 'Which <ruby>挨拶<rt>あいさつ</rt></ruby> means good morning?',
-    ['おはよう', 'こんばんは'], 'Use おはよう in the morning.');
+    ['おはよう', 'こんばんは'], 'Use おはよう in the morning.',
+    { media_path: 'https://example.com/morning.png' });
   state.quizzes.set(id, {
     id, title: live ? 'Japanese live challenge' : 'Everyday Japanese', description: 'Greetings and classroom Japanese',
     category: 'Conversation', jlpt_level: 'N5', content_language: 'ja',
@@ -719,4 +745,161 @@ test('poll types play self-paced and teacher results aggregate responses', async
     await student.context.close();
     backend.close();
   }
+});
+
+async function startLive(page, baseURL, options = {}) {
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state, true);
+  const backend = senseiBackend(state.quizzes);
+  state.play = backend;
+  await page.context().route('**/api/sensei', backend.route);
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Edit', exact: true }).click();
+  await page.getByRole('button', { name: 'Publish' }).click();
+  await expect(page.getByText('Published', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Share', exact: true }).click();
+  if (options.teams) {
+    await page.getByLabel('Team mode').check();
+    await page.getByLabel('Number of teams').selectOption(String(options.teams));
+  }
+  if (options.auto) await page.getByLabel('Auto-advance questions').check();
+  if (options.speed) await page.getByLabel('Speed bonus points').check();
+  if (options.hideAnswer) await page.getByLabel('Hide the correct answer until the end').check();
+  await page.getByRole('button', { name: 'Live class' }).click();
+  await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
+  const link = await page.locator('.play-link').getAttribute('href');
+  return { backend, pin: link.split('/').at(-1) };
+}
+
+async function joinLive(browser, baseURL, viewport, backend, pin, nickname) {
+  const student = await guest(browser, baseURL, viewport, backend);
+  await student.page.goto('/sensei-join.html');
+  await student.page.getByLabel('PIN', { exact: true }).fill(pin);
+  await student.page.getByRole('button', { name: 'Join quiz' }).click();
+  await student.page.getByLabel('Name or nickname').fill(nickname);
+  await student.page.getByRole('button', { name: 'Join quiz' }).click();
+  await expect(student.page.getByRole('heading', { name: 'Live lobby' })).toBeVisible();
+  return student;
+}
+
+test('team mode scores teams, image renders, and rematch resets with fresh attempts', async ({ page, browser, baseURL }) => {
+  test.setTimeout(180_000);
+  const { backend, pin } = await startLive(page, baseURL, { teams: 2 });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  try {
+    await expect(first.page.getByText('Your team · Team 1')).toBeVisible();
+    await expect(second.page.getByText('Your team · Team 2')).toBeVisible();
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.locator('img.play-question-image'))
+      .toHaveAttribute('src', 'https://example.com/morning.png');
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    // Early reveal: both answered, nobody waits for the timer.
+    await expect(first.page.getByRole('heading', { name: 'Team leaderboard' })).toBeVisible();
+    await expect(page.locator('.play-team-ranks li').first()).toContainText('Team 1');
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(page.getByRole('heading', { name: 'Team leaderboard' })).toBeVisible();
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(2);
+    const firstIds = [...backend.sessions.values()][0].sensei_attempts.map(attempt => attempt.id);
+    await page.getByRole('button', { name: 'Play again (rematch)' }).click();
+    await expect(first.page.getByRole('heading', { name: 'Live lobby' })).toBeVisible();
+    await expect(second.page.getByRole('heading', { name: 'Live lobby' })).toBeVisible();
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await first.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    await second.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(second.page.getByText('Correct', { exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(4);
+    const allIds = [...backend.sessions.values()][0].sensei_attempts.map(attempt => attempt.id);
+    expect(new Set(allIds).size).toBe(4);
+    expect(allIds.slice(2)).not.toEqual(firstIds);
+    // Retry-wrong practice for the student who missed it this time.
+    await first.page.getByRole('button', { name: 'Practice the ones I got wrong' }).click();
+    await expect(first.page.getByText(/Practice · 1 \/ 1/)).toBeVisible();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
+    await first.page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(first.page.getByText('Score · 1 / 1')).toBeVisible();
+  } finally {
+    await Promise.all([first.context.close(), second.context.close()]);
+    backend.close();
+  }
+});
+
+test('auto-advance reveals and finishes without host clicks', async ({ page, browser, baseURL }) => {
+  test.setTimeout(90_000);
+  const { backend, pin } = await startLive(page, baseURL, { auto: true });
+  const student = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Mina');
+  try {
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await student.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(student.page.getByText('Correct', { exact: true })).toBeVisible();
+    // Reveal holds ~5s, then the room finishes on its own (single question).
+    await expect(student.page.getByRole('heading', { name: 'Podium' })).toBeVisible({ timeout: 20_000 });
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
+  } finally {
+    await student.context.close();
+    backend.close();
+  }
+});
+
+test('hide-answer reveal shows counts only and speed bonus rewards the faster correct answer', async ({ page, browser, baseURL }) => {
+  test.setTimeout(90_000);
+  const { backend, pin } = await startLive(page, baseURL, { speed: true, hideAnswer: true });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  try {
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await second.page.waitForTimeout(2500);
+    await second.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(first.page.getByRole('heading', { name: 'Class answers' })).toBeVisible();
+    await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(first.page.locator('.poll-bar-row').first()).toContainText('おはよう');
+    for (const { body } of backend.payloads.filter(({ body }) => body.phase === 'reveal')) {
+      expect(JSON.stringify(body)).not.toContain('correct_option_id');
+      expect(body.reveal).not.toHaveProperty('answer');
+      expect(body.ranks).toEqual([]);
+      expect(body.reveal.correct).toBeNull();
+    }
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
+    await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(2);
+    const attempts = [...backend.sessions.values()][0].sensei_attempts;
+    const aki = attempts.find(attempt => attempt.nickname === 'Aki');
+    const ren = attempts.find(attempt => attempt.nickname === 'Ren');
+    expect(aki.score).toBeGreaterThan(ren.score);
+    expect(ren.score).toBeGreaterThanOrEqual(50);
+    expect(aki.score).toBeLessThanOrEqual(100);
+  } finally {
+    await Promise.all([first.context.close(), second.context.close()]);
+    backend.close();
+  }
+});
+
+test('builder sets an image, copies from the question bank, and shares/imports by code', async ({ page }) => {
+  test.setTimeout(60_000);
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state, true);
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Share code', exact: true }).click();
+  await expect(page.locator('.quiz-share-code')).toHaveText('ABCDEF0123456789ABCD');
+  await page.getByRole('button', { name: 'Import with a code' }).click();
+  await page.getByLabel('Enter share code').fill('ABCDEF0123456789ABCD');
+  await page.locator('form').getByRole('button', { name: 'Import with a code' }).click();
+  await expect(page.getByRole('heading', { name: 'Japanese live challenge (imported)' })).toBeVisible();
+  expect(state.quizzes.size).toBe(2);
+  // Open the imported quiz, add the original question from the bank, set an image.
+  const imported = page.locator('.quiz-entry', { hasText: '(imported)' });
+  await imported.getByRole('button', { name: 'Edit', exact: true }).click();
+  await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
+  await page.getByRole('button', { name: 'Take from my earlier questions' }).click();
+  await page.locator('.quiz-bank-list').getByRole('button').first().click();
+  await expect(page.getByRole('heading', { name: 'Question 2' })).toBeVisible();
+  await page.getByLabel('Image URL (https)').fill('https://example.com/station.png');
+  await expect(page.locator('.quiz-image-preview')).toHaveAttribute('src', 'https://example.com/station.png');
+  await expect.poll(() => [...state.quizzes.values()]
+    .some(quiz => quiz.questions.some(q => q.media_path === 'https://example.com/station.png'))).toBe(true);
 });

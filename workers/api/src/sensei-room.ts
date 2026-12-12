@@ -16,10 +16,10 @@ function database(path: string, auth?: string, body?: unknown) {
   });
 }
 
-type Phase = 'lobby' | 'question' | 'reveal' | 'finished';
+type Phase = 'lobby' | 'question' | 'reveal' | 'intermission' | 'finished';
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
   index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
-  text?: string; qa?: string };
+  text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean };
 
 interface Player {
   id: string;
@@ -29,6 +29,9 @@ interface Player {
   ends: number | null;
   finished: number | null;
   answers: (string | null)[];
+  bonuses: number[];
+  retries: Record<number, boolean>;
+  team: number | null;
   seed: number;
 }
 interface Attempt {
@@ -59,6 +62,32 @@ interface Room {
   pending: Attempt[];
   finishPending: boolean;
   qa: { id: string; playerId: string; nickname: string; text: string; shown: boolean; at: number }[];
+  teams: number;
+  auto: boolean;
+  speed: boolean;
+  hideAnswer: boolean;
+  paused: boolean;
+  remaining: number | null;
+}
+
+const validMedia = (value: unknown): string | null =>
+  typeof value === 'string' && value.length <= 2048 && /^https:\/\/[^\s]+$/.test(value) ? value : null;
+
+// Freeze speed points at submission so a later pause cannot change the score.
+function speedPoints(room: Room, index: number, answer: string, now: number) {
+  const q = room.questions[index];
+  if (UNGRADED.has(q.question_type) || !grade(q, answer)) return 0;
+  const duration = (q.time_limit_sec ?? 30) * 1000;
+  const fraction = Math.min(1, Math.max(0, (room.ends! - now) / duration));
+  const earlier = Object.values(room.players).filter(p => grade(q, p.answers[index] ?? null)).length;
+  return Math.round(q.points * (0.5 + 0.3 * fraction + 0.2 / (earlier + 1)));
+}
+
+function score(room: Room, player: Player) {
+  return room.questions.reduce((sum, q, i) => {
+    if (UNGRADED.has(q.question_type)) return sum;
+    return sum + (player.bonuses?.[i] ?? (grade(q, player.answers[i] ?? null) ? q.points : 0));
+  }, 0);
 }
 
 function summarize(room: Room, player: Player, finished: number): Attempt {
@@ -74,7 +103,7 @@ function summarize(room: Room, player: Player, finished: number): Attempt {
   }));
   return {
     id: player.id, nickname: player.nickname,
-    score: room.questions.reduce((sum, q, i) => sum + (questions[i].correct ? q.points : 0), 0),
+    score: score(room, player),
     possible: room.questions.reduce((sum, q) => sum + q.points, 0),
     elapsed_ms: finished - (room.started ?? player.started),
     completed_at: new Date(finished).toISOString(), questions
@@ -87,7 +116,7 @@ function publicQuestion(q: Question, i: number, player?: Player) {
     ? shuffle(q.question_options, seed)
     : [...q.question_options].sort((a, b) => a.sort_order - b.sort_order);
   return {
-    type: q.question_type, prompt: q.question_text,
+    type: q.question_type, prompt: q.question_text, media: validMedia(q.media_path),
     options: options.map(option => ({
       id: option.id, text: option.option_text,
       ...(q.question_type === 'true_false' ? { position: option.sort_order } : {})
@@ -141,9 +170,10 @@ function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
     return { kind: q.question_type, total: values.length, distribution,
       average: values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null };
   }
-  if (q.question_type === 'poll') {
+  if (['poll', 'mcq', 'true_false'].includes(q.question_type)) {
     return { kind: q.question_type, total, items: q.question_options.map(option => ({
-      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length })) };
+      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length,
+      ...(q.question_type === 'true_false' ? { position: option.sort_order } : {}) })) };
   }
   return undefined;
 }
@@ -174,14 +204,31 @@ function validAnswer(q: Question, answer: unknown): string | undefined {
 function revealed(room: Room, q: Question, index: number, viewer?: Player) {
   const answer = viewer?.answers[index] ?? null;
   const poll = UNGRADED.has(q.question_type);
+  const hidden = !poll && room.hideAnswer && room.phase !== 'finished';
   return {
-    prompt: q.question_text, type: q.question_type,
-    // Never copy answer labels, explanations or persisted attempts into guest JSON.
-    ...(!viewer && !poll ? { answer: answerLabel(q), explanation: q.explanation } : {}),
-    correct: poll || !viewer ? null : grade(q, answer),
+    prompt: q.question_text, type: q.question_type, media: validMedia(q.media_path), hidden,
+    ...(!viewer && !poll && !hidden ? { answer: answerLabel(q), explanation: q.explanation } : {}),
+    correct: poll || !viewer || hidden ? null : grade(q, answer),
     response: poll && answer ? selectedLabels(q, answer)?.join(' → ') ?? answer : undefined,
-    aggregate: poll ? aggregate(room, q, index, viewer) : undefined
+    aggregate: poll || hidden ? aggregate(room, q, index, viewer) : undefined
   };
+}
+
+function teamRanks(room: Room) {
+  if (!room.teams) return [];
+  const groups = new Map<number, { team: number; members: number; total: number }>();
+  for (const p of Object.values(room.players)) {
+    if (p.team == null) continue;
+    const entry = groups.get(p.team) || { team: p.team, members: 0, total: 0 };
+    entry.members++;
+    entry.total += score(room, p);
+    groups.set(p.team, entry);
+  }
+  // Average per member keeps uneven team sizes fair.
+  return [...groups.values()]
+    .map(entry => ({ team: entry.team, members: entry.members, score: Math.round(entry.total / entry.members) }))
+    .sort((a, b) => b.score - a.score || a.team - b.team)
+    .map((entry, i) => ({ ...entry, rank: i + 1 }));
 }
 
 function snapshot(room: Room, now: number, player?: Player, host = false) {
@@ -189,25 +236,37 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
   const ends = room.mode === 'self' && player ? player.ends : room.ends;
   const phase = room.mode === 'self' && player ? player.finished ? 'finished' : 'question' : room.phase;
   const question = room.questions[index];
-  const ranks = (host || player) && room.mode === 'live' && (phase === 'reveal' || phase === 'finished')
-    ? Object.values(room.players).map(p => summarize(room, p, p.finished ?? now))
+  // A running leaderboard would disclose correctness even in counts-only mode.
+  const ranks = (host || player) && (!room.hideAnswer || phase === 'finished') && room.mode === 'live' && ['reveal', 'intermission', 'finished'].includes(phase)
+    ? Object.values(room.players).map(p => ({ id: p.id, nickname: p.nickname, score: score(room, p) }))
       .sort((a, b) => b.score - a.score || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
       .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
     : [];
-  const result = player?.finished ? summarize(room, player, player.finished) : undefined;
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
   return {
     title: room.title, mode: room.mode, phase, index, ends, now, count: room.questions.length,
     locked: room.locked, closed: Boolean(room.deadline && now >= room.deadline),
     joined: Boolean(player), answered: player ? player.answers.length > index : false,
-    players: host ? Object.values(room.players).map(({ id, nickname }) => ({ id, nickname })) : undefined,
+    players: host ? Object.values(room.players).map(({ id, nickname, team }) => ({ id, nickname, team })) : undefined,
+    teams: room.teams || 0, auto: Boolean(room.auto), speed: Boolean(room.speed),
+    hideAnswer: Boolean(room.hideAnswer), paused: Boolean(room.paused),
+    remaining: room.paused ? room.remaining : null,
+    ownTeam: player?.team ?? null,
     question: phase === 'question' && (player || host) ? publicQuestion(question, index, player) : undefined,
-    reveal: phase === 'reveal' && (player || host) ? revealed(room, question, index, player) : undefined,
+    reveal: phase === 'reveal' && (player || host)
+      ? revealed(room, question, index, player) : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
+    teamRanks: ranks.length ? teamRanks(room) : [],
     ownRank,
-    result: result ? { score: result.score, possible: result.possible } : undefined,
+    result: player?.finished ? {
+      score: score(room, player), possible: room.questions.reduce((sum, q) => sum + q.points, 0)
+    } : undefined,
     review: phase === 'finished' && player
-      ? room.questions.map((q, i) => revealed(room, q, i, player)) : undefined,
+      ? room.questions.map((q, i) => {
+          const item = revealed(room, q, i, player);
+          if (item.correct !== false) return item;
+          return { ...item, options: publicQuestion(q, i, player).options, retryCorrect: player.retries[i] };
+        }) : undefined,
     qa: room.mode === 'live' && phase !== 'finished' && (host || player)
       ? (room.qa || []).filter(item => host || item.shown).map(({ id, nickname, text, shown }) => ({ id, nickname, text, shown }))
       : undefined
@@ -231,12 +290,48 @@ export class SenseiRoom extends DurableObject<Env> {
     if (room) await this.flush(room);
   }
 
+  private beginQuestion(room: Room, now: number) {
+    room.phase = 'question';
+    room.ends = now + (room.questions[room.index].time_limit_sec ?? 30) * 1000;
+    room.paused = false;
+    room.remaining = null;
+  }
+
+  private toReveal(room: Room, now: number) {
+    for (const p of Object.values(room.players)) {
+      if (p.answers.length <= room.index) { p.answers.push(null); }
+    }
+    room.phase = 'reveal';
+    room.ends = room.auto ? now + 5000 : null;
+    room.paused = false;
+    room.remaining = null;
+  }
+
+  private finishRoom(room: Room, now: number) {
+    room.phase = 'finished';
+    room.ends = null;
+    room.paused = false;
+    room.remaining = null;
+    room.finishPending = true;
+    for (const p of Object.values(room.players)) if (!p.finished) this.finish(room, p, now);
+  }
+
+  // Move past reveal/intermission: next question, or finish on the last one.
+  private pastReveal(room: Room, now: number) {
+    if (room.index + 1 === room.questions.length) { this.finishRoom(room, now); return; }
+    room.index++;
+    this.beginQuestion(room, now);
+  }
+
   private advance(room: Room, now: number) {
-    if (room.mode === 'live' && room.phase === 'question' && now >= room.ends!) {
-      room.phase = 'reveal';
-      room.ends = null;
+    if (room.mode !== 'live' || room.paused || room.ends === null || now < room.ends) return false;
+    if (room.phase === 'question') { this.toReveal(room, now); return true; }
+    if (room.auto && room.phase === 'reveal') {
+      if (room.index + 1 === room.questions.length) this.finishRoom(room, now);
+      else { room.phase = 'intermission'; room.ends = now + 5000; }
       return true;
     }
+    if (room.auto && room.phase === 'intermission') { this.pastReveal(room, now); return true; }
     return false;
   }
 
@@ -302,10 +397,13 @@ export class SenseiRoom extends DurableObject<Env> {
 
   private update(room: Room, input: Command, now: number): Response {
     room.qa ??= [];
+    room.teams ??= 0; room.auto ??= false; room.speed ??= false; room.hideAnswer ??= false;
+    room.paused ??= false; room.remaining ??= null;
+    for (const p of Object.values(room.players)) { p.bonuses ??= []; p.retries ??= {}; p.team ??= null; }
     let player = room.players[input.token];
     const host = input.token === room.host;
     if (room.removed.includes(input.token)) return fail('removed', 403);
-    if (['lock', 'remove', 'start', 'next', 'qaToggle'].includes(input.action) && !host) return fail('missing', 404);
+    if (['lock', 'remove', 'start', 'next', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action) && !host) return fail('missing', 404);
     if (input.action === 'join' && !player && !host) {
       const name = plainText(input.nickname, 40);
       if (!name) return fail('invalid');
@@ -314,7 +412,9 @@ export class SenseiRoom extends DurableObject<Env> {
       }
       if (Object.keys(room.players).length >= (room.mode === 'live' ? 100 : 250)) return fail('closed', 409);
       player = room.players[input.token] = {
-        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [],
+        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [], bonuses: [], retries: {},
+        team: room.mode === 'live' && room.teams
+          ? Object.keys(room.players).length % room.teams : null,
         ends: room.mode === 'self' && room.timed ? now + (room.questions[0].time_limit_sec ?? 30) * 1000 : null,
         seed: crypto.getRandomValues(new Uint32Array(1))[0]
       };
@@ -327,22 +427,32 @@ export class SenseiRoom extends DurableObject<Env> {
       result.headers.set('x-sensei-updated', '1');
       return result;
     }
+    if (input.action === 'retry') {
+      if (!player) return fail('missing', 404);
+      const index = input.index;
+      if (typeof index !== 'number' || !Number.isInteger(index) || !room.questions[index]) return fail('invalid');
+      const q = room.questions[index];
+      // Only one practice check per missed question, after this player's attempt is final.
+      if (!player.finished || UNGRADED.has(q.question_type) || grade(q, player.answers[index] ?? null)
+          || player.retries[index] !== undefined) return fail('closed', 409);
+      const answer = validAnswer(q, input.answer);
+      if (answer === undefined) return fail('invalid');
+      player.retries[index] = grade(q, answer);
+    }
     if (input.action === 'answer') {
       if (!player) return fail('missing', 404);
       const index = room.mode === 'live' ? room.index : player.index;
       if (!Number.isInteger(input.index) || input.index !== index) return fail('invalid');
-      if (player.finished || (room.mode === 'live' && (room.phase !== 'question' || player.answers.length > index))) {
+      if (player.finished || (room.mode === 'live' && (room.phase !== 'question' || room.paused || player.answers.length > index))) {
         return fail('closed', 409);
       }
       const answer = validAnswer(room.questions[index], input.answer);
       if (answer === undefined) return fail('invalid');
       if (room.mode === 'self') this.nextSelf(room, player, player.ends && now >= player.ends ? null : answer, now);
       else {
+        if (room.speed) player.bonuses[index] = speedPoints(room, index, answer, now);
         player.answers.push(answer);
-        if (Object.values(room.players).every(p => p.answers.length > index)) {
-          room.phase = 'reveal';
-          room.ends = null;
-        }
+        if (Object.values(room.players).every(p => p.answers.length > index)) this.toReveal(room, now);
       }
     }
     if (input.action === 'ask') {
@@ -375,19 +485,43 @@ export class SenseiRoom extends DurableObject<Env> {
         }
         if (input.action === 'start' && Object.keys(room.players).length) {
           room.started = now;
-          room.phase = 'question';
-          room.ends = now + (room.questions[0].time_limit_sec ?? 30) * 1000;
+          this.beginQuestion(room, now);
         }
-      } else if (room.phase === 'reveal' && input.action === 'next' && input.index === room.index) {
-        for (const p of Object.values(room.players)) if (p.answers.length <= room.index) p.answers.push(null);
-        if (room.index + 1 === room.questions.length) {
-          room.phase = 'finished';
-          room.finishPending = true;
-          for (const p of Object.values(room.players)) this.finish(room, p, now);
-        } else {
-          room.index++;
-          room.phase = 'question';
-          room.ends = now + (room.questions[room.index].time_limit_sec ?? 30) * 1000;
+      } else if (room.phase === 'question' && input.action === 'skip' && input.index === room.index) {
+        this.toReveal(room, now);
+      } else if (['reveal', 'intermission'].includes(room.phase) &&
+          input.action === 'next' && input.index === room.index) {
+        this.pastReveal(room, now);
+      } else if (room.phase === 'finished' && input.action === 'rematch') {
+        // Same players and quiz, fresh attempt ids so persistence stays idempotent.
+        room.phase = 'lobby';
+        room.index = 0;
+        room.started = null;
+        room.ends = null;
+        room.locked = false;
+        room.paused = false;
+        room.remaining = null;
+        room.qa = [];
+        for (const p of Object.values(room.players)) {
+          p.id = crypto.randomUUID();
+          p.answers = [];
+          p.bonuses = [];
+          p.retries = {};
+          p.index = 0;
+          p.finished = null;
+          p.ends = null;
+          p.started = now;
+        }
+      }
+      if (input.action === 'pause' && room.auto && input.index === room.index && ['question', 'reveal', 'intermission'].includes(room.phase)) {
+        if (room.paused) {
+          room.ends = room.remaining === null ? null : now + room.remaining;
+          room.paused = false;
+          room.remaining = null;
+        } else if (room.ends !== null) {
+          room.remaining = Math.max(0, room.ends - now);
+          room.ends = null;
+          room.paused = true;
         }
       }
     }
@@ -423,7 +557,7 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   } catch { return fail('invalid'); }
   if (!input || typeof input.token !== 'string' || !uuid.test(input.token)) return fail('invalid');
   const roomFor = (pin: string) => rooms.getByName(pin);
-  if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle'].includes(input.action)) return fail('invalid');
+  if (!['create', 'state', 'join', 'answer', 'retry', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action)) return fail('invalid');
   if (input.action !== 'create') {
     if (typeof input.pin !== 'string' || !/^\d{6}$/.test(input.pin)) return fail('invalid');
     if (input.action === 'join' && env.SENSEI_JOIN_LIMITER &&
@@ -435,6 +569,9 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   const auth = request.headers.get('authorization');
   if (!auth || typeof input.quiz !== 'string' || !uuid.test(input.quiz) ||
       (input.mode !== 'self' && input.mode !== 'live')) return fail('invalid');
+  const live = input.mode === 'live';
+  const teams = live && [2, 3, 4].includes(input.teams as number) ? input.teams as number : 0;
+  if (input.teams !== undefined && ![0, 2, 3, 4].includes(input.teams as number)) return fail('invalid');
   const deadline = input.mode === 'self' && input.deadline ? Date.parse(input.deadline) : null;
   if (deadline !== null && (!Number.isFinite(deadline) || deadline <= Date.now())) return fail('invalid');
   const query = new URLSearchParams({
@@ -469,7 +606,9 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       id: await created.json<string>(), secret, host: input.token,
       title: quiz.title, questions: quiz.quiz_questions.sort((a, b) => a.sort_order - b.sort_order),
       mode: input.mode, deadline, timed: input.mode === 'live' || input.timed === true, phase: 'lobby', started: null,
-      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: []
+      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: [],
+      teams, auto: live && input.auto === true, speed: live && input.speed === true,
+      hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null
     });
     return response({ pin });
   }

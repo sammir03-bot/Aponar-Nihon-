@@ -14,12 +14,14 @@ for (const name of ['sensei-i18n', 'sensei-quiz-i18n', 'sensei-play-i18n']) {
 const joinKeys = ['play.pin', 'play.join', 'play.nickname', 'sensei.language',
   'sensei.error', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
 const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.question', 'quiz.true', 'quiz.false',
-  'play.timer', 'play.answer', 'play.submit', 'play.clear', 'play.clear', 'play.lobby', 'play.waiting', 'play.finished',
+  'play.timer', 'play.answer', 'play.submit', 'play.clear', 'play.lobby', 'play.waiting', 'play.finished',
   'play.score', 'play.correctAnswer', 'play.correct', 'play.incorrect', 'play.leaderboard', 'play.podium',
   'play.yourRank', 'play.oneWord', 'play.yourSentence', 'play.tapInOrder', 'play.scaleHint',
   'play.responses', 'play.average', 'play.averageRank', 'play.yourResponse', 'play.classQuestions',
   'play.askQuestion', 'play.sendQuestion', 'play.showQuestion', 'play.hideQuestion', 'play.noQuestionsYet',
-  'play.pollResults', 'play.rankingNote', 'play.itemsRanked', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
+  'play.pollResults', 'play.rankingNote', 'play.itemsRanked', 'play.team', 'play.yourTeam',
+  'play.teamLeaderboard', 'play.retryWrong', 'play.practice', 'play.practiceDone', 'play.backToResults',
+  'play.paused', 'play.classAnswers', 'play.questionImage', 'play.next', 'play.finish', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
 function select(pack, keys) {
   return Object.fromEntries(keys.map(key => {
     if (!pack[key]) throw new Error('Missing Sensei Hub string ' + key);

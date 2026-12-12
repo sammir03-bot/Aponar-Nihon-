@@ -572,3 +572,10 @@ body[data-page="sensei-hub"] .quiz-hero h1 { font-size: clamp(2.6rem, 9vw, 4.2re
 .play-qa-row small { color: #9db9e8; font-weight: 650; }
 .play-qa-form { display: grid; gap: .55rem; }
 @media (prefers-reduced-motion: reduce) { .poll-bar-fill { transition: none; } }
+.play-question-image { display: block; width: 100%; max-height: 16rem; object-fit: contain; border-radius: 1rem; background: linear-gradient(150deg, #0d1b3e, #123a4a); }
+.play-host-controls { margin-top: .75rem; }
+.play-host-controls .quiz-button.primary { flex: 1; font-size: 1.05rem; padding: .9rem 1.2rem; }
+.play-team-podium li { text-align: center; }
+.quiz-bank-list { display: grid; gap: .5rem; max-height: 22rem; overflow: auto; }
+.quiz-bank-list .quiz-button { text-align: left; justify-content: flex-start; }
+.quiz-share-code { font-size: clamp(1rem, 3.5vw, 1.4rem); overflow-wrap: anywhere; letter-spacing: .06em; text-align: center; }
