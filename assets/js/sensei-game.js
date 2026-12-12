@@ -1,4 +1,4 @@
-import { el, group, button, field, prompt, panel, api, displayOption } from './sensei-play-shared.js';
+import { el, group, button, field, prompt, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
 
 export function mountGame(root, initial) {
   const { pin, token, i18n } = initial;
@@ -16,13 +16,12 @@ export function mountGame(root, initial) {
   let draft = '';
   let qaDraft = '';
   let ranked = [];
-  let draftIndex;
-  const usedTiles = new Set();
+  let practice = null;
   const host = Boolean(initial.host);
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
 
   function errorText(error) {
-    return ['missing', 'closed', 'removed', 'rate'].includes(error.message) ? t(error.message) : sensei('error');
+    return ['missing', 'closed', 'removed', 'rate', 'attempts'].includes(error.message) ? t(error.message) : sensei('error');
   }
 
   async function send(action, values = {}) {
@@ -32,18 +31,13 @@ export function mountGame(root, initial) {
       state = await inFlight;
       if (stopped) return;
       if (action !== 'state') notice.textContent = '';
-      if (action === 'ask') {
-        qaDraft = '';
-        const input = root.querySelector('.play-qa-form input');
-        if (input) input.value = '';
-      }
       const { now, ...visible } = state;
       const nextSignature = JSON.stringify(visible);
       if (signature !== nextSignature) {
         signature = nextSignature;
         render();
       }
-      if (countdown) countdown(state.ends ? state.ends - now : 0);
+      if (countdown) countdown(state.paused ? state.remaining ?? 0 : state.ends ? state.ends - now : 0);
     } catch (error) {
       if (stopped) return;
       notice.textContent = errorText(error);
@@ -54,8 +48,10 @@ export function mountGame(root, initial) {
     } finally {
       inFlight = null;
       clearTimeout(timeout);
-      if (!stopped && (host || state?.joined) && state?.phase !== 'finished') {
-        timeout = setTimeout(() => send('state'), state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
+      if (!stopped && (host || state?.joined) &&
+          (state?.phase !== 'finished' || state?.mode === 'live')) {
+        timeout = setTimeout(() => send('state'),
+          state?.phase === 'finished' ? 3000 : state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
       }
     }
   }
@@ -75,7 +71,18 @@ export function mountGame(root, initial) {
   function question() {
     const q = state.question;
     const index = state.index;
-    const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)), prompt(q.prompt));
+    // Projector mode: choice questions live on the big screen; the phone
+    // shows only coloured shape tiles (server strips prompt/option text).
+    const tiles = Boolean(state.projector && !host && ['mcq', 'true_false', 'poll'].includes(q.type));
+    const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)),
+      ...(tiles ? [el('p', t('lookAtScreen'), { class: 'poll-hint' })] : [prompt(q.prompt)]));
+    if (state.assignment && !host) {
+      body.append(el('p', t('assignment') + ': ' + state.assignment.title +
+        (state.assignment.deadline ? ' · ' + t('dueBy') + ': ' +
+          new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' })
+            .format(new Date(state.assignment.deadline)) : ''), { class: 'poll-hint' }));
+    }
+    if (q.media && !tiles) body.append(el('img', '', { src: q.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' }));
     if (state.ends) {
       const timer = el('div', '', { class: 'play-timer', 'aria-hidden': 'true' });
       const bar = el('span');
@@ -95,16 +102,11 @@ export function mountGame(root, initial) {
       };
     }
     if (host || state.answered) {
-      body.append(el('p', t('waiting')));
+      body.append(el('p', state.paused ? t('paused') : t('waiting')));
+      if (host) body.append(hostControls());
       return body;
     }
-    if (index !== draftIndex) {
-      draftIndex = index;
-      draft = '';
-      ranked = [];
-      usedTiles.clear();
-    }
-    const submit = answer => command('answer', { index, answer });
+    const submit = answer => { draft = ''; ranked = []; command('answer', { index, answer }); };
     if (q.type === 'scale') {
       body.append(el('p', t('scaleHint'), { class: 'poll-hint' }),
         group('play-scale', ...Array.from({ length: 10 }, (_, i) =>
@@ -131,7 +133,16 @@ export function mountGame(root, initial) {
       return body;
     }
     if (!['fill_blank', 'word_cloud', 'open_ended'].includes(q.type)) {
-      body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+      if (tiles) {
+        body.append(group('play-tiles', ...q.options.map((option, i) => {
+          const tile = button(tileShapes[i % tileShapes.length], () => submit(option.id));
+          tile.classList.add('play-tile', 'tile-' + (i % tileShapes.length));
+          tile.setAttribute('aria-label', t('choice') + ' ' + number(i + 1));
+          return tile;
+        })));
+      } else {
+        body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+      }
       return body;
     }
     const form = el('form', '', { class: 'play-options' });
@@ -145,20 +156,14 @@ export function mountGame(root, initial) {
     form.append(label);
     if (q.tiles.length) {
       input.readOnly = true;
-      const tiles = q.tiles.map((tile, i) => {
-        const control = button(tile, () => {
-          usedTiles.add(i);
-          draft = input.value += tile;
-          control.disabled = true;
-          submitButton.disabled = false;
-        });
-        control.disabled = usedTiles.has(i);
-        return control;
-      });
-      submitButton.disabled = !draft;
+      const tiles = q.tiles.map(tile => button(tile, event => {
+        input.value += tile;
+        event.currentTarget.disabled = true;
+        submitButton.disabled = false;
+      }));
+      submitButton.disabled = true;
       form.append(group('quiz-actions', ...tiles), button(t('clear'), () => {
-        draft = input.value = '';
-        usedTiles.clear();
+        input.value = '';
         tiles.forEach(tile => { tile.disabled = false; });
         submitButton.disabled = true;
       }));
@@ -170,6 +175,100 @@ export function mountGame(root, initial) {
     });
     body.append(form);
     return body;
+  }
+
+  // One primary button per phase: Start (lobby) / Skip (question) / Next (reveal, intermission).
+  function hostControls() {
+    const controls = group('quiz-actions play-host-controls');
+    if (state.phase === 'question') {
+      controls.append(button(t('skipQuestion'), () => command('skip'), true));
+    } else if (state.phase === 'reveal' || state.phase === 'intermission') {
+      controls.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'),
+        () => command('next', { index: state.index }), true));
+    }
+    if (state.auto && ['question', 'reveal', 'intermission'].includes(state.phase)) {
+      controls.append(button(t(state.paused ? 'resume' : 'pause'), () => command('pause')));
+    }
+    return controls;
+  }
+
+  function teamRankings(podium) {
+    if (!state.teams || !state.teamRanks?.length) return null;
+    const list = el('ol', '', { class: podium ? 'play-podium play-team-podium' : 'play-ranks play-team-ranks' });
+    for (const entry of state.teamRanks) {
+      const item = el('li');
+      item.append(el('span', number(entry.rank)),
+        el('strong', t('team') + ' ' + number(entry.team + 1)), el('span', number(entry.score)));
+      list.append(item);
+    }
+    const area = group('quiz-entry', el('h3', t('teamLeaderboard')), list);
+    if (state.ownTeam !== null && state.ownTeam !== undefined) {
+      area.append(el('p', t('yourTeam') + ' · ' + t('team') + ' ' + number(state.ownTeam + 1)));
+    }
+    return area;
+  }
+
+  function startPractice() {
+    const wrong = (state.review || []).filter(item => item.correct === false);
+    if (!wrong.length) return;
+    practice = { items: wrong, index: 0, picked: null, correct: 0 };
+    render();
+  }
+
+  function renderPractice() {
+    const item = practice.items[practice.index];
+    if (!item) {
+      const done = panel(t('practiceDone'),
+        el('p', t('score') + ' · ' + number(practice.correct) + ' / ' + number(practice.items.length),
+          { class: 'play-score' }),
+        button(t('backToResults'), () => { practice = null; render(); }, true));
+      root.replaceChildren(done);
+      return;
+    }
+    const body = group('quiz-card play-screen',
+      el('p', t('practice') + ' · ' + number(practice.index + 1) + ' / ' + number(practice.items.length)),
+      prompt(item.prompt));
+    if (item.media) body.append(el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' }));
+    const feedback = practice.picked === null ? null : practice.picked === true;
+    if (item.options?.length) {
+      body.append(group('play-options', ...item.options.map(option => {
+        const control = button(displayOption(option, quiz), () => {
+          if (practice.picked !== null) return;
+          practice.picked = option.id === item.correctId;
+          if (practice.picked) practice.correct++;
+          render();
+        });
+        if (practice.picked !== null) {
+          control.disabled = true;
+          if (option.id === item.correctId) control.classList.add('primary');
+        }
+        return control;
+      })));
+    } else {
+      const form = el('form', '', { class: 'play-options' });
+      const input = el('input', '', { maxlength: 500, autocomplete: 'off', required: '' });
+      form.append(field(t('answer'), input), button(t('submit'), () => {}, true));
+      form.querySelector('button').type = 'submit';
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (practice.picked !== null) return;
+        const normalize = value => value.normalize('NFKC').trim().toLowerCase().replace(/\s+/gu, '');
+        practice.picked = normalize(input.value) === normalize(item.answer?.text || '');
+        if (practice.picked) practice.correct++;
+        render();
+      });
+      body.append(form);
+    }
+    if (feedback !== null) {
+      body.append(el('p', feedback ? t('correct') : t('incorrect') + ' · ' + t('correctAnswer') + ' ' + (item.answer?.text || '')));
+      if (item.explanation) body.append(el('p', item.explanation));
+      body.append(button(t(practice.index + 1 === practice.items.length ? 'finish' : 'next'), () => {
+        practice.index++;
+        practice.picked = null;
+        render();
+      }, true));
+    }
+    root.replaceChildren(body);
   }
 
   function rankings(podium) {
@@ -209,20 +308,65 @@ export function mountGame(root, initial) {
       const input = el('input', '', { maxlength: 300, autocomplete: 'off', required: '' });
       input.value = qaDraft;
       input.addEventListener('input', () => { qaDraft = input.value; });
-      form.append(field(t('askQuestion'), input),
-        el('button', t('sendQuestion'), { class: 'quiz-button primary', type: 'submit' }));
+      form.append(field(t('askQuestion'), input), button(t('sendQuestion'), () => {}, true));
+      form.querySelector('button').type = 'submit';
       form.addEventListener('submit', event => {
         event.preventDefault();
         if (!input.value.trim()) return;
-        command('ask', { text: input.value.trim() });
+        const text = input.value.trim();
+        qaDraft = '';
+        command('ask', { text });
       });
       area.append(form);
     }
     return area;
   }
 
+  // Host-only live progress: who has answered how much, and current scores.
+  function progressPanel() {
+    if (!host || state.mode !== 'live' || !state.progress?.length) return null;
+    const area = group('quiz-entry play-progress', el('h3', t('progress')),
+      el('p', t('answered') + ' · ' + number(state.answeredCount ?? 0) + ' / ' +
+        number(state.progress.length), { class: 'poll-hint' }));
+    for (const entry of state.progress) {
+      const bar = el('span', '', { class: 'poll-bar-fill' });
+      bar.style.width = Math.round(entry.answered / Math.max(1, state.count) * 100) + '%';
+      area.append(group('poll-bar-row play-progress-row', el('span', entry.nickname),
+        group('poll-bar-track', bar),
+        el('strong', number(entry.answered) + ' / ' + number(state.count) + ' · ' + number(entry.score))));
+    }
+    return area;
+  }
+
+  function reportCard() {
+    const assignment = state.assignment;
+    const result = state.result;
+    if (!assignment || !result) return null;
+    const percent = new Intl.NumberFormat(i18n.getLanguage(),
+      { style: 'percent', maximumFractionDigits: 1 });
+    const area = group('quiz-entry play-report', el('h3', t('reportCard')),
+      el('p', t('assignment') + ': ' + assignment.title),
+      el('p', t('score') + ' · ' + number(result.score) + ' / ' + number(result.possible) +
+        (result.possible ? ' · ' + percent.format(result.score / result.possible) : ''),
+        { class: 'play-score' }));
+    if (state.classAverage?.percent != null) {
+      area.append(el('p', t('classAverage') + ' · ' + percent.format(state.classAverage.percent) +
+        ' (' + number(state.classAverage.count) + ')'));
+    }
+    area.append(el('p', t('attemptsUsed') + ' · ' + number(assignment.attemptsUsed ?? 1) +
+      (assignment.maxAttempts ? ' / ' + number(assignment.maxAttempts) : '')));
+    if (assignment.deadline) {
+      area.append(el('p', t('dueBy') + ': ' +
+        new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' })
+          .format(new Date(assignment.deadline))));
+    }
+    if (assignment.answersHidden) area.append(el('p', t('answersHiddenUntil'), { class: 'poll-hint' }));
+    return area;
+  }
+
   function render() {
     countdown = null;
+    if (practice) { renderPractice(); return; }
     if (!state) { root.replaceChildren(panel(sensei('loading'), notice)); return; }
     let body;
     if (state.phase === 'lobby') {
@@ -234,28 +378,62 @@ export function mountGame(root, initial) {
           const item = el('li');
           const remove = button(t('remove'), () => command('remove', { player: player.id }));
           remove.setAttribute('aria-label', t('remove') + ' ' + player.nickname);
-          item.append(el('span', player.nickname), remove);
+          item.append(el('span', player.nickname +
+            (state.teams && player.team !== null ? ' · ' + t('team') + ' ' + number(player.team + 1) : '')), remove);
           players.append(item);
         }
         const start = button(t('start'), () => command('start'), true);
         start.disabled = !state.players.length;
         lobby.push(players, group('quiz-actions', button(t(state.locked ? 'unlock' : 'lock'), () => command('lock')), start));
-      } else lobby.push(el('p', t('waiting')));
+      } else {
+        lobby.push(el('p', t('waiting')));
+        if (state.teams && state.ownTeam !== null && state.ownTeam !== undefined) {
+          lobby.push(el('strong', t('yourTeam') + ' · ' + t('team') + ' ' + number(state.ownTeam + 1)));
+        }
+      }
       body = panel(state.title, ...lobby);
     } else if (state.phase === 'question') body = question();
     else if (state.phase === 'reveal') {
-      const title = state.reveal.aggregate ? t('pollResults') : host ? t('correctAnswer') : quiz('question');
-      body = panel(title, review([state.reveal]), rankings(false));
-      if (host) body.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'), () => command('next', { index: state.index }), true));
+      body = panel(t(state.reveal?.hidden ? 'classAnswers' : 'correctAnswer'),
+        review([state.reveal]), rankings(false));
+      const teams = teamRankings(false);
+      if (teams) body.append(teams);
+      if (host) body.append(hostControls());
+    } else if (state.phase === 'intermission') {
+      body = panel(t('leaderboard'), rankings(false));
+      const teams = teamRankings(false);
+      if (teams) body.append(teams);
+      if (host) body.append(hostControls());
     } else {
       body = panel(t('finished'));
-      if (state.result) body.append(el('p', t('score') + ' · ' + number(state.result.score) + ' / ' + number(state.result.possible), { class: 'play-score' }));
-      if (state.mode === 'live') body.append(rankings(true));
+      const report = reportCard();
+      if (report) body.append(report);
+      else if (state.result) body.append(el('p', t('score') + ' · ' + number(state.result.score) + ' / ' + number(state.result.possible), { class: 'play-score' }));
+      if (state.mode === 'live') {
+        const teams = teamRankings(true);
+        if (teams) body.append(teams);
+        body.append(rankings(true));
+      }
+      if (!host && !state.assignment?.answersHidden &&
+          state.review?.some(item => item.correct === false)) {
+        body.append(button(t('retryWrong'), startPractice, true));
+      }
+      if (host && state.mode === 'live') {
+        body.append(button(t('rematch'), () => command('rematch'), true));
+      }
       if (state.review) body.append(review(state.review));
     }
+    const progress = progressPanel();
+    if (progress && state.phase !== 'lobby') body.append(progress);
     const qa = qaPanel();
     if (qa) body.append(qa);
     body.append(notice);
+    if (host && state.mode === 'live') {
+      body.append(button(t('openProjector'), () => {
+        try { localStorage.setItem('sensei-host:' + pin, token); } catch { /* Same-tab fallback below. */ }
+        window.open('/sensei-projector.html?pin=' + pin, '_blank');
+      }));
+    }
     if (host) body.append(button(t('back'), () => {
       stopped = true;
       clearTimeout(timeout);

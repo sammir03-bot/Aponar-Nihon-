@@ -70,4 +70,8 @@ function displayOption(option, quiz) {
 }
 
 
-export { el, group, button, field, prompt, panel, api, readToken, displayOption };
+// Projector answer tiles: same shape+colour order on the big screen and on
+// student phones, so a tile position means the same option on both.
+const tileShapes = ['▲', '◆', '●', '■', '★', '⬢'];
+
+export { el, group, button, field, prompt, panel, api, readToken, displayOption, tileShapes };

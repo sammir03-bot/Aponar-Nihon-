@@ -18,9 +18,9 @@ export async function results(root, row, back, i18n) {
     for (const attempt of attempts) for (const question of attempt.questions) {
       if (question.correct === null) {
         if (question.response) {
-          const key = JSON.stringify([question.id, question.prompt, question.type]);
+          const key = JSON.stringify([question.id, question.prompt]);
           const poll = polls.get(key) || { prompt: question.prompt, type: question.type || 'poll', responses: [] };
-          poll.responses.push({ nickname: attempt.nickname, value: question.response, labels: question.labels });
+          poll.responses.push({ nickname: attempt.nickname, value: question.response });
           polls.set(key, poll);
         }
         continue;
@@ -94,18 +94,19 @@ export async function results(root, row, back, i18n) {
               .format(values.reduce((sum, value) => sum + value, 0) / Math.max(1, values.length)) + ' / 10'));
         } else if (poll.type === 'ranking') {
           card.append(el('p', t('rankingNote'), { class: 'poll-hint' }),
-            ...poll.responses.map(({ nickname, value, labels }) =>
-              el('p', nickname + ' · ' + (labels?.join(' → ') || value.split(',').length + ' ' + t('itemsRanked')))));
+            ...poll.responses.map(({ nickname, value }) =>
+              el('p', nickname + ' · ' + value.split(',').length + ' ' + t('itemsRanked'))));
         } else {
-          card.append(group('poll-answers', ...poll.responses.map(({ nickname, value, labels }) =>
-            group('poll-answer-card', el('p', labels?.[0] ?? value), el('small', nickname)))));
+          card.append(group('poll-answers', ...poll.responses.map(({ nickname, value }) =>
+            group('poll-answer-card', el('p', value), el('small', nickname)))));
         }
         area.append(card);
       }
     }
-    area.append(done);
+    area.append(group('quiz-actions',
+      button(t('assignments'), () => window.ANSenseiPlay.assign(root, row, back)), done));
     root.replaceChildren(area);
   } catch {
-    root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back, i18n)), done));
+    root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back)), done));
   }
 }
