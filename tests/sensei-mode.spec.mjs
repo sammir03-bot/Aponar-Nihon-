@@ -12,7 +12,7 @@ const user = { id: 'sensei-test', email: 'sensei@example.test', email_confirmed_
 const tokenKey = 'sb-xgudgxnkolpqfovfmijl-auth-token';
 
 async function useAccount(page, initial, signedIn = true) {
-  const state = { profile: { id: user.id, ...initial }, teacher: null, quizzes: new Map(), quizWrites: 0 };
+  const state = { profile: { id: user.id, ...initial }, teacher: null, quizzes: new Map(), quizWrites: 0, assignments: new Map() };
   await page.addInitScript(({ signedIn, tokenKey, user }) => {
     if (!sessionStorage.getItem('test-auth-seeded')) {
       if (signedIn) localStorage.setItem(tokenKey, JSON.stringify({ access_token: 'test', user }));
@@ -109,6 +109,22 @@ async function useAccount(page, initial, signedIn = true) {
       if (input.values?.delete) state.quizzes.delete(input.filters.id);
     }
     if (operation === 'sensei_sessions') data = [...(state.play?.sessions.values() || [])];
+    if (operation === 'sensei_assignments') {
+      if (input.values?.id) {
+        state.assignments.set(input.values.id,
+          { ...input.values, created_at: new Date().toISOString() });
+        data = { id: input.values.id };
+      } else {
+        const sessions = [...(state.play?.sessions.values() || [])];
+        data = [...state.assignments.values()]
+          .filter(assignment => !input.filters.quiz_id || assignment.quiz_id === input.filters.quiz_id)
+          .map(assignment => ({ ...assignment,
+            sensei_attempts: sessions.flatMap(session => session.sensei_attempts)
+              .filter(attempt => attempt.assignment_id === assignment.id),
+            sensei_sessions: sessions.filter(session => session.assignment_id === assignment.id)
+              .map(({ pin, mode, deadline, created_at }) => ({ pin, mode, deadline, created_at })) }));
+      }
+    }
     if (operation === 'quiz_questions') {
       data = [...state.quizzes.values()].flatMap(quiz => quiz.questions.map((q, index) => {
         const { options, key, ...fields } = q;
@@ -519,7 +535,7 @@ async function setupPlay(page, baseURL, live = false, pollTypes = false) {
   }
   const state = await useQuizTeacher(page);
   seedPlayQuiz(state, live, pollTypes);
-  const backend = senseiBackend(state.quizzes);
+  const backend = senseiBackend(state.quizzes, state.assignments);
   state.play = backend;
   await page.context().route('**/api/sensei', backend.route);
   await page.goto('/sensei-hub.html');
@@ -572,16 +588,18 @@ test('published QR opens anonymous self-paced play and results show the complete
     play.on('response', response => {
       const url = new URL(response.url());
       assets.push(url.pathname);
-      if (['document', 'stylesheet', 'script'].includes(response.request().resourceType())) {
+      if (['document', 'stylesheet', 'script'].includes(response.request().resourceType()) ||
+          url.pathname === '/api/sensei' || url.pathname.includes('/sensei-locales/join-')) {
         initialPayload.push(response.body());
       }
     });
     await play.goto(link);
     await expect(play.getByRole('button', { name: 'Join quiz' })).toBeVisible();
     await expect(play.getByLabel('PIN', { exact: true })).toHaveValue(new URL(link).pathname.split('/').at(-1));
+    await expect.poll(() => assets).toContain('/api/sensei');
     expect(assets.sort()).toEqual([
-      new URL(link).pathname, '/assets/css/sensei-join.css', '/assets/js/sensei-join.js',
-      '/assets/js/sensei-locales/join.js', '/assets/js/sensei-play-shared.js'
+      new URL(link).pathname, '/api/sensei', '/assets/css/sensei-join.css', '/assets/js/sensei-join.js',
+      '/assets/js/sensei-locales/join-en.json', '/assets/js/sensei-play-shared.js'
     ].sort());
     const bytes = (await Promise.all(initialPayload)).reduce((total, item) => total + item.length, 0);
     expect(bytes).toBeLessThan(20_000);
@@ -590,7 +608,8 @@ test('published QR opens anonymous self-paced play and results show the complete
     await play.getByLabel('Name or nickname').fill('Aki');
     await play.getByRole('button', { name: 'Join quiz' }).click();
     await expect(play.locator('ruby rt')).toHaveText('あいさつ');
-    expect(assets.filter(path => path.endsWith('.json'))).toEqual(['/assets/js/sensei-locales/en.json']);
+    expect(assets.filter(path => path.endsWith('.json')).sort())
+      .toEqual(['/assets/js/sensei-locales/en.json', '/assets/js/sensei-locales/join-en.json']);
     expect(assets).not.toContain('/assets/js/sensei-results.js');
     expect(assets).not.toContain('/assets/js/sensei-review.js');
     expect(assets).not.toContain('/assets/js/sensei-celebration.js');
@@ -750,7 +769,7 @@ test('poll types play self-paced and teacher results aggregate responses', async
 async function startLive(page, baseURL, options = {}) {
   const state = await useQuizTeacher(page);
   seedPlayQuiz(state, true);
-  const backend = senseiBackend(state.quizzes);
+  const backend = senseiBackend(state.quizzes, state.assignments);
   state.play = backend;
   await page.context().route('**/api/sensei', backend.route);
   await page.goto('/sensei-hub.html');
@@ -765,6 +784,7 @@ async function startLive(page, baseURL, options = {}) {
   if (options.auto) await page.getByLabel('Auto-advance questions').check();
   if (options.speed) await page.getByLabel('Speed bonus points').check();
   if (options.hideAnswer) await page.getByLabel('Hide the correct answer until the end').check();
+  if (options.projector) await page.getByLabel(/Projector mode/).check();
   await page.getByRole('button', { name: 'Live class' }).click();
   await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
   const link = await page.locator('.play-link').getAttribute('href');
@@ -902,4 +922,199 @@ test('builder sets an image, copies from the question bank, and shares/imports b
   await expect(page.locator('.quiz-image-preview')).toHaveAttribute('src', 'https://example.com/station.png');
   await expect.poll(() => [...state.quizzes.values()]
     .some(quiz => quiz.questions.some(q => q.media_path === 'https://example.com/station.png'))).toBe(true);
+});
+
+async function createAssignment(page, baseURL, { title, max, showAfter = false }) {
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Edit', exact: true }).click();
+  await page.getByRole('button', { name: 'Publish' }).click();
+  await expect(page.getByText('Published', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'My Quizzes' }).click();
+  await page.getByRole('button', { name: 'Assign as homework' }).click();
+  await page.getByLabel('Assignment title').fill(title);
+  const due = await page.evaluate(() => {
+    const date = new Date(Date.now() + 86400000);
+    date.setMinutes(date.getMinutes() - date.getTimezoneOffset());
+    return date.toISOString().slice(0, 16);
+  });
+  await page.getByLabel('Due by').fill(due);
+  if (max) await page.getByLabel(/Max attempts/).fill(String(max));
+  if (showAfter) {
+    await page.getByLabel('Show correct answers only after the deadline').check();
+  }
+  await page.getByRole('button', { name: 'Create assignment' }).click();
+  await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
+  const link = await page.locator('.play-link').getAttribute('href');
+  expect(new URL(link).origin).toBe(baseURL);
+  return link;
+}
+
+async function signedInGuest(browser, baseURL, viewport, backend) {
+  const student = await guest(browser, baseURL, viewport, backend);
+  await student.page.addInitScript(key => {
+    localStorage.setItem(key, JSON.stringify({ access_token: 'student-token' }));
+  }, tokenKey);
+  return student;
+}
+
+test('assignment homework: student report card hides answers, teacher progress and CSV', async ({ page, browser, baseURL }) => {
+  test.setTimeout(90_000);
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state);
+  const backend = senseiBackend(state.quizzes, state.assignments);
+  state.play = backend;
+  await page.context().route('**/api/sensei', backend.route);
+  const link = await createAssignment(page, baseURL,
+    { title: 'Week 1 homework', max: 2, showAfter: true });
+  const student = await signedInGuest(browser, baseURL, page.viewportSize(), backend);
+  try {
+    const play = student.page;
+    await play.goto(link);
+    await expect(play.locator('#joinInfo')).toContainText('Week 1 homework');
+    await expect(play.locator('#joinInfo')).toContainText('Due by');
+    await play.getByLabel('Name or nickname').fill('Aki');
+    await play.getByRole('button', { name: 'Join quiz' }).click();
+    await play.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    await play.getByRole('button', { name: 'True', exact: true }).click();
+    await play.getByLabel('Your answer').fill('デンシャ');
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await play.getByLabel('Your answer').fill('食べる');
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await play.getByRole('button', { name: '駅', exact: true }).click();
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await play.getByRole('button', { name: 'Travel', exact: true }).click();
+    await expect(play.getByRole('heading', { name: 'Report card' })).toBeVisible();
+    await expect(play.getByText(/Score · 400 \/ 500/)).toBeVisible();
+    await expect(play.getByText(/Attempts used · 1 \/ 2/)).toBeVisible();
+    // Show-answers-after-deadline: correct/wrong stays, answers stay hidden.
+    await expect(play.getByText('Correct answers and explanations will appear after the deadline.'))
+      .toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
+    await expect(play.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(play.getByRole('button', { name: 'Practice the ones I got wrong' })).toHaveCount(0);
+    for (const { body } of backend.payloads.filter(({ body }) => body.review)) {
+      expect(JSON.stringify(body)).not.toContain('correct_option_id');
+      expect(body.review[0]).not.toHaveProperty('correctId');
+      expect(body.review[0]).not.toHaveProperty('answer');
+      expect(body.review[0]).not.toHaveProperty('explanation');
+    }
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
+    const attempt = [...backend.sessions.values()][0].sensei_attempts[0];
+    expect(attempt.assignment_id).toBe([...state.assignments.keys()][0]);
+    expect(attempt.student_id).toBe('11111111-1111-4111-8111-111111111111');
+    // Reloading reaches the same report card, now with the class average.
+    await play.reload();
+    await expect(play.getByRole('heading', { name: 'Report card' })).toBeVisible();
+    await expect(play.getByText(/Class average · 80%/)).toBeVisible();
+    // Teacher progress: who finished, best score, attempts, question rates.
+    await page.getByRole('button', { name: 'Assignments', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Week 1 homework' })).toBeVisible();
+    await expect(page.getByText(/Finished · 1/)).toBeVisible();
+    await page.getByRole('button', { name: 'Results', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Aki' })).toBeVisible();
+    await expect(page.getByText(/Best score · 80%/)).toBeVisible();
+    await expect(page.getByText(/Attempts used · 1 \/ 2/)).toBeVisible();
+    await expect(page.getByText('0% · 0 / 1')).toBeVisible();
+    const downloadPromise = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Export CSV' }).click();
+    const download = await downloadPromise;
+    const csv = await (await import('node:fs/promises'))
+      .readFile(await download.path(), 'utf8');
+    expect(csv).toContain('"Aki","400","500","80.0","1"');
+  } finally {
+    await student.context.close();
+    backend.close();
+  }
+});
+
+test('assignment max attempts blocks the signed-in student, nickname check stays soft', async ({ page, browser, baseURL }) => {
+  test.setTimeout(90_000);
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state, true);
+  const backend = senseiBackend(state.quizzes, state.assignments);
+  state.play = backend;
+  await page.context().route('**/api/sensei', backend.route);
+  const link = await createAssignment(page, baseURL, { title: 'One try only', max: 1 });
+  const first = await signedInGuest(browser, baseURL, page.viewportSize(), backend);
+  const second = await signedInGuest(browser, baseURL, page.viewportSize(), backend);
+  const guestStudent = await guest(browser, baseURL, page.viewportSize(), backend);
+  try {
+    await first.page.goto(link);
+    await first.page.getByLabel('Name or nickname').fill('Aki');
+    await first.page.getByRole('button', { name: 'Join quiz' }).click();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(first.page.getByRole('heading', { name: 'Report card' })).toBeVisible();
+    await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
+    // Same account, new device: the server refuses a second attempt.
+    await second.page.goto(link);
+    await second.page.getByLabel('Name or nickname').fill('Aki again');
+    await second.page.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(second.page.getByText('You have used all your attempts for this assignment.'))
+      .toBeVisible();
+    // A guest nickname is only a soft check and can still join.
+    await guestStudent.page.goto(link);
+    await guestStudent.page.getByLabel('Name or nickname').fill('Ren');
+    await guestStudent.page.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(guestStudent.page.getByRole('button', { name: 'おはよう', exact: true }))
+      .toBeVisible();
+  } finally {
+    await Promise.all([first.context.close(), second.context.close(),
+      guestStudent.context.close()]);
+    backend.close();
+  }
+});
+
+test('projector mode: tiles on phones, big screen view, live progress snapshot', async ({ page, browser, baseURL }) => {
+  test.setTimeout(90_000);
+  const { backend, pin } = await startLive(page, baseURL, { projector: true });
+  const student = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  await page.context().route(/^https:\/\//, route => route.abort());
+  try {
+    const [projector] = await Promise.all([
+      page.waitForEvent('popup'),
+      page.getByRole('button', { name: 'Open projector view' }).click()
+    ]);
+    await expect(projector.getByRole('heading', { name: 'Live lobby' })).toBeVisible();
+    await expect(projector.locator('.projector-pin strong')).toHaveText(pin);
+    expect(await page.evaluate(pin => localStorage.getItem('sensei-host:' + pin), pin)).toBeNull();
+    await page.getByRole('button', { name: 'Start game' }).click();
+    // Big screen shows the question and options; the phone shows tiles only.
+    await expect(projector.getByText(/means good morning/)).toBeVisible();
+    await expect(projector.locator('.projector-option')).toHaveCount(2);
+    await expect(projector.getByText(/Answered · 0 \/ 1/)).toBeVisible();
+    await expect(student.page.getByRole('button', { name: 'Choice 1' })).toBeVisible();
+    await expect(student.page.getByText('Look at the big screen, then tap your answer tile.'))
+      .toBeVisible();
+    await expect(student.page.getByText(/means good morning/)).toHaveCount(0);
+    await expect(student.page.getByText('おはよう')).toHaveCount(0);
+    const tilePayload = backend.payloads.map(({ body }) => body)
+      .find(body => body.phase === 'question' && body.question && !body.progress);
+    expect(tilePayload.question.prompt).toBe('');
+    expect(tilePayload.question.media).toBeNull();
+    expect(tilePayload).not.toHaveProperty('progress');
+    expect(tilePayload).not.toHaveProperty('answeredCount');
+    expect(tilePayload.question.options).toHaveLength(2);
+    for (const option of tilePayload.question.options) {
+      expect(Object.keys(option)).toEqual(['id']);
+    }
+    await student.page.getByRole('button', { name: 'Choice 1' }).click();
+    await expect(projector.getByText('Correct answer おはよう')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Live progress' })).toBeVisible();
+    await expect(page.locator('.play-progress-row').first()).toContainText('Aki');
+    await expect(page.locator('.play-progress-row').first()).toContainText('1 / 1 · 100');
+    const progressPayload = backend.payloads.map(({ body }) => body)
+      .filter(body => body.progress?.length).at(-1);
+    expect(progressPayload.answeredCount).toBe(1);
+    expect(progressPayload.progress[0]).toMatchObject(
+      { nickname: 'Aki', answered: 1, currentIndex: 0, score: 100, finished: false });
+    expect(JSON.stringify(progressPayload.progress)).not.toContain('correct');
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(projector.getByRole('heading', { name: 'Podium' })).toBeVisible();
+    await projector.close();
+  } finally {
+    await student.context.close();
+    backend.close();
+  }
 });

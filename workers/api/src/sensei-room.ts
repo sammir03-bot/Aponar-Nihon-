@@ -19,7 +19,10 @@ function database(path: string, auth?: string, body?: unknown) {
 type Phase = 'lobby' | 'question' | 'reveal' | 'intermission' | 'finished';
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
   index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
-  text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean };
+  text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean;
+  projector?: boolean; assignment?: string;
+  // Only populated after Auth verification.
+  studentId?: string };
 
 interface Player {
   id: string;
@@ -33,6 +36,8 @@ interface Player {
   retries: Record<number, boolean>;
   team: number | null;
   seed: number;
+  studentId: string | null;
+  priorAttempts: number;
 }
 interface Attempt {
   id: string;
@@ -41,6 +46,7 @@ interface Attempt {
   possible: number;
   elapsed_ms: number;
   completed_at: string;
+  student_id: string | null;
   questions: { id: string; prompt: string; type: string; correct: boolean | null; response?: string; labels?: string[] }[];
 }
 interface Room {
@@ -68,6 +74,8 @@ interface Room {
   hideAnswer: boolean;
   paused: boolean;
   remaining: number | null;
+  projector: boolean;
+  assignment: { id: string; title: string; maxAttempts: number | null; showAfter: boolean } | null;
 }
 
 const validMedia = (value: unknown): string | null =>
@@ -106,18 +114,21 @@ function summarize(room: Room, player: Player, finished: number): Attempt {
     score: score(room, player),
     possible: room.questions.reduce((sum, q) => sum + q.points, 0),
     elapsed_ms: finished - (room.started ?? player.started),
-    completed_at: new Date(finished).toISOString(), questions
+    completed_at: new Date(finished).toISOString(), student_id: player.studentId ?? null, questions
   };
 }
 
-function publicQuestion(q: Question, i: number, player?: Player) {
+function publicQuestion(q: Question, i: number, player?: Player, tilesOnly = false) {
   const seed = player ? player.seed ^ Math.imul(i + 1, 0x9e3779b9) : 0;
-  const options = player
+  // Projector mode: student phones get bare answer tiles in the same order
+  // the big screen shows (no per-player shuffle, no prompt/option text).
+  const options = player && !tilesOnly
     ? shuffle(q.question_options, seed)
     : [...q.question_options].sort((a, b) => a.sort_order - b.sort_order);
   return {
-    type: q.question_type, prompt: q.question_text, media: validMedia(q.media_path),
-    options: options.map(option => ({
+    type: q.question_type, prompt: tilesOnly ? '' : q.question_text,
+    media: tilesOnly ? null : validMedia(q.media_path),
+    options: options.map(option => tilesOnly ? { id: option.id } : ({
       id: option.id, text: option.option_text,
       ...(q.question_type === 'true_false' ? { position: option.sort_order } : {})
     })),
@@ -243,28 +254,63 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
       .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
     : [];
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
+  const tilesOnly = Boolean(room.projector && player && !host &&
+    ['mcq', 'true_false', 'poll'].includes(question.question_type));
+  const answersHidden = Boolean(room.assignment?.showAfter && room.deadline && now < room.deadline);
+  const possible = room.questions.reduce((sum, q) => sum + q.points, 0);
+  const completed = room.assignment && player?.finished && possible
+    ? Object.values(room.players).filter(p => p.finished) : [];
+  // Host-only live progress: counts and scores, never answers or keys.
+  const progress = host && room.mode === 'live' ? Object.values(room.players).map(p => ({
+    id: p.id, nickname: p.nickname, team: p.team,
+    answered: p.answers.filter(value => value !== null).length,
+    currentIndex: phase === 'finished' ? room.questions.length - 1 : room.index,
+    score: room.hideAnswer && phase !== 'finished' ? null : score(room, p),
+    finished: Boolean(p.finished)
+  })) : undefined;
   return {
     title: room.title, mode: room.mode, phase, index, ends, now, count: room.questions.length,
     locked: room.locked, closed: Boolean(room.deadline && now >= room.deadline),
     joined: Boolean(player), answered: player ? player.answers.length > index : false,
     players: host ? Object.values(room.players).map(({ id, nickname, team }) => ({ id, nickname, team })) : undefined,
+    progress,
+    classAverage: completed.length ? {
+      count: completed.length,
+      percent: completed.reduce((sum, p) => sum + score(room, p), 0) / (completed.length * possible)
+    } : undefined,
+    answeredCount: host && room.mode === 'live'
+      ? Object.values(room.players).filter(p => p.answers[room.index] != null).length : undefined,
     teams: room.teams || 0, auto: Boolean(room.auto), speed: Boolean(room.speed),
     hideAnswer: Boolean(room.hideAnswer), paused: Boolean(room.paused),
+    projector: Boolean(room.projector),
+    assignment: room.assignment ? {
+      title: room.assignment.title, deadline: room.deadline,
+      maxAttempts: room.assignment.maxAttempts, showAfter: room.assignment.showAfter,
+      answersHidden,
+      attemptsUsed: player ? (player.priorAttempts ?? 0) + (player.finished ? 1 : 0) : undefined
+    } : undefined,
     remaining: room.paused ? room.remaining : null,
     ownTeam: player?.team ?? null,
-    question: phase === 'question' && (player || host) ? publicQuestion(question, index, player) : undefined,
+    question: phase === 'question' && (player || host)
+      ? publicQuestion(question, index, player, tilesOnly) : undefined,
     reveal: phase === 'reveal' && (player || host)
       ? revealed(room, question, index, player) : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
     teamRanks: ranks.length ? teamRanks(room) : [],
     ownRank,
     result: player?.finished ? {
-      score: score(room, player), possible: room.questions.reduce((sum, q) => sum + q.points, 0)
+      score: score(room, player), possible
     } : undefined,
     review: phase === 'finished' && player
       ? room.questions.map((q, i) => {
           const item = revealed(room, q, i, player);
-          if (item.correct !== false) return item;
+          // Only an explicit homework release after its deadline authorizes
+          // showing a label. Never return key IDs or accepted alternatives.
+          if (room.assignment?.showAfter && room.deadline && now >= room.deadline && !UNGRADED.has(q.question_type)) {
+            item.answer = answerLabel(q);
+            item.explanation = q.explanation;
+          }
+          if (answersHidden || item.correct !== false) return item;
           return { ...item, options: publicQuestion(q, i, player).options, retryCorrect: player.retries[i] };
         }) : undefined,
     qa: room.mode === 'live' && phase !== 'finished' && (host || player)
@@ -399,7 +445,10 @@ export class SenseiRoom extends DurableObject<Env> {
     room.qa ??= [];
     room.teams ??= 0; room.auto ??= false; room.speed ??= false; room.hideAnswer ??= false;
     room.paused ??= false; room.remaining ??= null;
-    for (const p of Object.values(room.players)) { p.bonuses ??= []; p.retries ??= {}; p.team ??= null; }
+    room.projector ??= false; room.assignment ??= null;
+    for (const p of Object.values(room.players)) {
+      p.bonuses ??= []; p.retries ??= {}; p.team ??= null; p.studentId ??= null; p.priorAttempts ??= 0;
+    }
     let player = room.players[input.token];
     const host = input.token === room.host;
     if (room.removed.includes(input.token)) return fail('removed', 403);
@@ -411,8 +460,17 @@ export class SenseiRoom extends DurableObject<Env> {
         return fail('closed', 409);
       }
       if (Object.keys(room.players).length >= (room.mode === 'live' ? 100 : 250)) return fail('closed', 409);
+      // One assignment has one PIN (unique in Postgres). Reserve the slot in
+      // the same durable transaction as joining, including simultaneous joins.
+      const priorAttempts = room.assignment ? Object.values(room.players).filter(p =>
+        input.studentId ? p.studentId === input.studentId
+          : !p.studentId && p.nickname.toLowerCase() === name.toLowerCase()).length : 0;
+      if (room.assignment?.maxAttempts && priorAttempts >= room.assignment.maxAttempts) {
+        return fail('attempts', 409);
+      }
       player = room.players[input.token] = {
         id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [], bonuses: [], retries: {},
+        studentId: room.assignment ? input.studentId ?? null : null, priorAttempts,
         team: room.mode === 'live' && room.teams
           ? Object.keys(room.players).length % room.teams : null,
         ends: room.mode === 'self' && room.timed ? now + (room.questions[0].time_limit_sec ?? 30) * 1000 : null,
@@ -432,6 +490,7 @@ export class SenseiRoom extends DurableObject<Env> {
       const index = input.index;
       if (typeof index !== 'number' || !Number.isInteger(index) || !room.questions[index]) return fail('invalid');
       const q = room.questions[index];
+      if (room.assignment?.showAfter && room.deadline && now < room.deadline) return fail('closed', 409);
       // Only one practice check per missed question, after this player's attempt is final.
       if (!player.finished || UNGRADED.has(q.question_type) || grade(q, player.answers[index] ?? null)
           || player.retries[index] !== undefined) return fail('closed', 409);
@@ -556,6 +615,8 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
     input = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes.subarray(0, size)));
   } catch { return fail('invalid'); }
   if (!input || typeof input.token !== 'string' || !uuid.test(input.token)) return fail('invalid');
+  // Identity is server-derived, never client-supplied.
+  delete input.studentId;
   const roomFor = (pin: string) => rooms.getByName(pin);
   if (!['create', 'state', 'join', 'answer', 'retry', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action)) return fail('invalid');
   if (input.action !== 'create') {
@@ -563,6 +624,21 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
     if (input.action === 'join' && env.SENSEI_JOIN_LIMITER &&
         !(await env.SENSEI_JOIN_LIMITER.limit({ key: 'sensei:' + (request.headers.get('cf-connecting-ip') || 'local') })).success) {
       return fail('rate', 429);
+    }
+    if (input.action === 'join') {
+      // A signed-in student sends their Supabase access token; verify it
+      // against Auth so max-attempt enforcement keys on a real account.
+      // A failed verification must not silently switch an account to a nickname.
+      const auth = request.headers.get('authorization');
+      if (auth) {
+        const verified = await fetch(SUPABASE + '/auth/v1/user', {
+          headers: { apikey: KEY, authorization: auth }
+        }).catch(() => null);
+        if (!verified?.ok) return fail('unavailable', verified?.status === 401 ? 401 : 503);
+        const user = await verified.json<{ id?: string; is_anonymous?: boolean }>().catch(() => null);
+        if (!user?.id || !uuid.test(user.id)) return fail('invalid');
+        if (!user.is_anonymous) input.studentId = user.id;
+      }
     }
     return roomFor(input.pin).run(input);
   }
@@ -572,8 +648,31 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   const live = input.mode === 'live';
   const teams = live && [2, 3, 4].includes(input.teams as number) ? input.teams as number : 0;
   if (input.teams !== undefined && ![0, 2, 3, 4].includes(input.teams as number)) return fail('invalid');
-  const deadline = input.mode === 'self' && input.deadline ? Date.parse(input.deadline) : null;
+  let deadline = input.mode === 'self' && input.deadline ? Date.parse(input.deadline) : null;
   if (deadline !== null && (!Number.isFinite(deadline) || deadline <= Date.now())) return fail('invalid');
+  if (input.projector !== undefined && typeof input.projector !== 'boolean') return fail('invalid');
+  // Assignment rooms are self-paced; the assignment row (read with the
+  // teacher's own credentials, so RLS proves ownership) supplies the
+  // deadline, attempt limit and answer timing. The create RPC re-checks.
+  let assignment: Room['assignment'] = null;
+  if (input.assignment !== undefined) {
+    if (typeof input.assignment !== 'string' || !uuid.test(input.assignment) || input.mode !== 'self') {
+      return fail('invalid');
+    }
+    const query = new URLSearchParams({
+      id: 'eq.' + input.assignment,
+      select: 'id,quiz_id,title,deadline,max_attempts,show_answers_after'
+    });
+    const loadedAssignment = await database('sensei_assignments?' + query, auth);
+    if (!loadedAssignment.ok) return fail('unavailable', 503);
+    const [row] = await loadedAssignment.json<{ id: string; quiz_id: string; title: string;
+      deadline: string; max_attempts: number | null; show_answers_after: boolean }[]>();
+    if (!row || row.quiz_id !== input.quiz) return fail('missing', 404);
+    deadline = Date.parse(row.deadline);
+    if (!Number.isFinite(deadline) || deadline <= Date.now()) return fail('closed', 409);
+    assignment = { id: row.id, title: row.title, maxAttempts: row.max_attempts,
+      showAfter: row.show_answers_after === true };
+  }
   const query = new URLSearchParams({
     id: 'eq.' + input.quiz, status: 'eq.published',
     select: 'title,quiz_questions(*,question_options(*),question_answer_keys(*))'
@@ -596,10 +695,12 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   const secret = crypto.randomUUID();
   for (let i = 0; i < 8; i++) {
     const pin = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
-    const created = await database('rpc/sensei_create_room', auth, {
-      target: input.quiz, room_pin: pin, room_mode: input.mode, secret,
-      room_deadline: deadline === null ? null : new Date(deadline).toISOString(), use_timer: input.mode === 'live' || input.timed === true
-    });
+    const common = { target: input.quiz, room_pin: pin, secret, use_timer: live || input.timed === true };
+    const created = assignment
+      ? await database('rpc/sensei_create_assignment_room', auth, { ...common, assignment: assignment.id })
+      : await database('rpc/sensei_create_room', auth, {
+          ...common, room_mode: input.mode, room_deadline: deadline === null ? null : new Date(deadline).toISOString()
+        });
     if (created.status === 409) continue;
     if (!created.ok) return fail('unavailable', 503);
     await roomFor(pin).initialize({
@@ -608,7 +709,8 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       mode: input.mode, deadline, timed: input.mode === 'live' || input.timed === true, phase: 'lobby', started: null,
       index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: [],
       teams, auto: live && input.auto === true, speed: live && input.speed === true,
-      hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null
+      hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null,
+      projector: live && input.projector === true, assignment
     });
     return response({ pin });
   }

@@ -35,12 +35,17 @@ function roomObject() {
   return { room, stop: () => clearTimeout(alarm) };
 }
 
-export function senseiBackend(quizzes) {
+export function senseiBackend(quizzes, assignments = new Map()) {
   const rooms = new Map();
   const sessions = new Map();
   const originalFetch = globalThis.fetch;
   const payloads = [];
   globalThis.fetch = async (resource, options) => {
+    if (String(resource) === 'https://xgudgxnkolpqfovfmijl.supabase.co/auth/v1/user') {
+      return options.headers.authorization === 'Bearer student-token'
+        ? Response.json({ id: '11111111-1111-4111-8111-111111111111' })
+        : new Response('', { status: 401 });
+    }
     if (!String(resource).startsWith('https://xgudgxnkolpqfovfmijl.supabase.co/rest/v1/')) {
       return originalFetch(resource, options);
     }
@@ -57,18 +62,41 @@ export function senseiBackend(quizzes) {
         }))
       }] : []);
     }
+    if (url.pathname.endsWith('/sensei_assignments')) {
+      const id = url.searchParams.get('id').slice(3);
+      const assignment = assignments.get(id);
+      return Response.json(assignment ? [assignment] : []);
+    }
     const input = JSON.parse(options.body);
-    if (url.pathname.endsWith('/sensei_create_room')) {
+    if (url.pathname.endsWith('/sensei_create_assignment_room')) {
+      const assignment = assignments.get(input.assignment);
+      if (!assignment || assignment.quiz_id !== input.target) return new Response('', { status: 403 });
+      input.room_mode = 'self';
+      input.room_deadline = assignment.deadline;
+    }
+    if (/\/sensei_create_(assignment_)?room$/.test(url.pathname)) {
       if (auth !== 'Bearer test') return new Response('', { status: 403 });
       if ([...sessions.values()].some(session => session.pin === input.room_pin)) return new Response('', { status: 409 });
       const id = crypto.randomUUID();
-      sessions.set(id, { pin: input.room_pin, mode: input.room_mode, secret: input.secret, sensei_attempts: [] });
+      sessions.set(id, { pin: input.room_pin, mode: input.room_mode, secret: input.secret,
+        assignment_id: input.assignment || null, deadline: input.room_deadline,
+        created_at: new Date().toISOString(), sensei_attempts: [] });
       return Response.json(id);
     }
     const session = sessions.get(input.room_id);
     if (!session || session.secret !== input.secret) return new Response('', { status: 403 });
     for (const attempt of input.attempts) {
-      if (!session.sensei_attempts.some(item => item.id === attempt.id)) session.sensei_attempts.push(attempt);
+      if (session.sensei_attempts.some(item => item.id === attempt.id)) continue;
+      const limit = assignments.get(session.assignment_id)?.max_attempts;
+      if (limit) {
+        const used = [...sessions.values()].flatMap(item => item.sensei_attempts)
+          .filter(item => item.assignment_id === session.assignment_id &&
+            (attempt.student_id ? item.student_id === attempt.student_id
+              : !item.student_id && item.nickname.toLowerCase() === attempt.nickname.toLowerCase()))
+          .length;
+        if (used >= limit) continue;
+      }
+      session.sensei_attempts.push({ ...attempt, assignment_id: session.assignment_id });
     }
     session.finished = Boolean(input.finished);
     return new Response(null, { status: 204 });

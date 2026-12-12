@@ -103,7 +103,8 @@ export async function results(root, row, back, i18n) {
         area.append(card);
       }
     }
-    area.append(done);
+    area.append(group('quiz-actions',
+      button(t('assignments'), () => window.ANSenseiPlay.assign(root, row, back)), done));
     root.replaceChildren(area);
   } catch {
     root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back, i18n)), done));

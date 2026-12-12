@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="bn" dir="ltr" data-language-preset="bn" data-source-language="bn">
+<head>
+  <script id="legacy-origin-redirect">
+  (function(){
+    var h = location.hostname;
+    if (h !== "sammir03-bot.github.io" && h !== "aponar-nihon.eu.cc") return;
+    var p = location.pathname || "/";
+    if (h === "sammir03-bot.github.io") {
+      var bases = ["/Aponar-Nihon-", "/Aponar-Nihon"];
+      for (var i = 0; i < bases.length; i++) {
+        var base = bases[i];
+        if (p === base || p === base + "/") { p = "/"; break; }
+        if (p.indexOf(base + "/") === 0) { p = p.slice(base.length) || "/"; break; }
+      }
+    }
+    if (p === "/index.html") p = "/";
+    else if (p.endsWith("/index.html")) p = p.slice(0, -10);
+    else if (p.endsWith(".html")) p = p.slice(0, -5);
+    location.replace("https://app.aponar-nihon.workers.dev" + p + location.search + location.hash);
+  })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sensei Hub | Aponar Nihon</title>
+  <link rel="stylesheet" href="/assets/css/sensei-mode.css?v=3">
+  <link rel="stylesheet" href="/assets/css/sensei-quiz.css?v=5">
+</head>
+<body data-page="sensei-projector">
+  <main class="sensei-page" data-i18n-preserve>
+    <header class="quiz-hero"><h1>Sensei Hub</h1></header>
+    <section id="projectorRoot" class="quiz-hub sensei-panel"></section>
+  </main>
+  <script defer src="/assets/js/sensei-i18n.js?v=1"></script>
+  <script defer src="/assets/js/sensei-quiz-i18n.js?v=1"></script>
+  <script defer src="/assets/js/sensei-play-i18n.js?v=1"></script>
+  <script type="module">
+    import { mountProjector } from '/assets/js/sensei-projector.js';
+    const i18n = window.AponarI18n;
+    const pin = new URLSearchParams(location.search).get('pin') || '';
+    try {
+      const language = i18n.normalizeLanguage(
+        localStorage.getItem('aponarNihonLanguage') || localStorage.getItem('senseiGuestLanguage'));
+      if (language) i18n.setLanguage(language, { persistProfile: false });
+    } catch { /* The view below reports a missing session. */ }
+    const root = document.getElementById('projectorRoot');
+    if (/^\d{6}$/.test(pin) && window.opener) {
+      function receive(event) {
+        if (event.origin !== location.origin || event.source !== window.opener ||
+            event.data?.pin !== pin || !event.data.token) return;
+        window.removeEventListener('message', receive);
+        mountProjector(root, { pin, token: event.data.token, i18n });
+      }
+      window.addEventListener('message', receive);
+      window.opener.postMessage('projector-ready', location.origin);
+    } else {
+      const message = document.createElement('p');
+      message.textContent = i18n.t('play.missing');
+      root.replaceChildren(message);
+    }
+  </script>
+</body>
+</html>

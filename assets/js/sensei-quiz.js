@@ -339,7 +339,8 @@
           shareNotice = await result(db().rpc('create_sensei_share', { target_quiz: row.id }));
         }), { disabled: busy }));
         if (row.status === 'published') actions.append(
-          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy }));
+          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy }),
+          button(play('assignHomework'), () => openPlay('assign', row), { disabled: busy }));
         if (row.status !== 'draft') actions.append(
           button(sensei('results'), () => openPlay('results', row), { disabled: busy }));
         if (row.status !== 'archived') actions.append(button(t('archive'), () => dashboardAction(async () => {

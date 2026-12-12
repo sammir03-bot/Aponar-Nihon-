@@ -1,4 +1,4 @@
-import { el, group, button, field, prompt, panel, api, displayOption } from './sensei-play-shared.js';
+import { el, group, button, field, prompt, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
 
 export function mountGame(root, initial) {
   const { pin, token, i18n } = initial;
@@ -23,7 +23,7 @@ export function mountGame(root, initial) {
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
 
   function errorText(error) {
-    return ['missing', 'closed', 'removed', 'rate'].includes(error.message) ? t(error.message) : sensei('error');
+    return ['missing', 'closed', 'removed', 'rate', 'attempts'].includes(error.message) ? t(error.message) : sensei('error');
   }
 
   async function send(action, values = {}) {
@@ -57,7 +57,11 @@ export function mountGame(root, initial) {
     } finally {
       inFlight = null;
       clearTimeout(timeout);
-      if (!stopped && (host || state?.joined) &&
+      if (!stopped && state?.phase === 'finished' && state.assignment?.answersHidden) {
+        // Re-read server state at the release time, including for a long-open tab.
+        const delay = Math.max(1000, state.assignment.deadline - state.now);
+        timeout = setTimeout(() => send('state'), Math.min(delay, 2147483647));
+      } else if (!stopped && (host || state?.joined) &&
           (state?.phase !== 'finished' || state?.mode === 'live')) {
         timeout = setTimeout(() => send('state'),
           state?.phase === 'finished' ? 3000 : state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
@@ -80,8 +84,18 @@ export function mountGame(root, initial) {
   function question() {
     const q = state.question;
     const index = state.index;
-    const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)), prompt(q.prompt));
-    if (q.media) body.append(el('img', '', { src: q.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
+    // Projector mode: choice questions live on the big screen; the phone
+    // shows only coloured shape tiles (server strips prompt/option text).
+    const tiles = Boolean(state.projector && !host && ['mcq', 'true_false', 'poll'].includes(q.type));
+    const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)),
+      ...(tiles ? [el('p', t('lookAtScreen'), { class: 'poll-hint' })] : [prompt(q.prompt)]));
+    if (state.assignment && !host) {
+      body.append(el('p', t('assignment') + ': ' + state.assignment.title +
+        (state.assignment.deadline ? ' · ' + t('dueBy') + ': ' +
+          new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' })
+            .format(new Date(state.assignment.deadline)) : ''), { class: 'poll-hint' }));
+    }
+    if (q.media && !tiles) body.append(el('img', '', { src: q.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
     if (state.ends) {
       const timer = el('div', '', { class: 'play-timer', 'aria-hidden': 'true' });
       const bar = el('span');
@@ -138,7 +152,16 @@ export function mountGame(root, initial) {
       return body;
     }
     if (!['fill_blank', 'word_cloud', 'open_ended'].includes(q.type)) {
-      body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+      if (tiles) {
+        body.append(group('play-tiles', ...q.options.map((option, i) => {
+          const tile = button(tileShapes[i % tileShapes.length], () => submit(option.id));
+          tile.classList.add('play-tile', 'tile-' + (i % tileShapes.length));
+          tile.setAttribute('aria-label', t('choice') + ' ' + number(i + 1));
+          return tile;
+        })));
+      } else {
+        body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+      }
       return body;
     }
     const form = el('form', '', { class: 'play-options' });
@@ -306,6 +329,51 @@ export function mountGame(root, initial) {
     return area;
   }
 
+  // Host-only live progress: who has answered how much, and current scores.
+  function progressPanel() {
+    if (!host || state.mode !== 'live' || !state.progress?.length) return null;
+    const area = group('quiz-entry play-progress', el('h3', t('progress')),
+      el('p', t('answered') + ' · ' + number(state.answeredCount ?? 0) + ' / ' +
+        number(state.progress.length), { class: 'poll-hint' }));
+    for (const entry of state.progress) {
+      const bar = el('span', '', { class: 'poll-bar-fill' });
+      bar.style.width = Math.round(entry.answered / Math.max(1, state.count) * 100) + '%';
+      area.append(group('poll-bar-row play-progress-row', el('span', entry.nickname),
+        group('poll-bar-track', bar),
+        el('strong', number(entry.answered) + ' / ' + number(state.count) + (entry.score == null ? '' : ' · ' + number(entry.score)))));
+    }
+    return area;
+  }
+
+  function reportCard() {
+    const assignment = state.assignment;
+    const result = state.result;
+    if (!assignment || !result) return null;
+    const percent = new Intl.NumberFormat(i18n.getLanguage(),
+      { style: 'percent', maximumFractionDigits: 1 });
+    const area = group('quiz-entry play-report', el('h3', t('reportCard')),
+      el('p', t('assignment') + ': ' + assignment.title),
+      el('p', t('score') + ' · ' + number(result.score) + ' / ' + number(result.possible) +
+        (result.possible ? ' · ' + percent.format(result.score / result.possible) : ''),
+        { class: 'play-score' }));
+    if (state.classAverage?.percent != null) {
+      area.append(el('p', t('classAverage') + ' · ' + percent.format(state.classAverage.percent) +
+        ' (' + number(state.classAverage.count) + ')'));
+    }
+    area.append(el('p', t('attemptsUsed') + ' · ' + number(assignment.attemptsUsed ?? 1) +
+      (assignment.maxAttempts ? ' / ' + number(assignment.maxAttempts) : '')));
+    if (assignment.deadline) {
+      area.append(el('p', t('dueBy') + ': ' +
+        new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' })
+          .format(new Date(assignment.deadline))));
+    }
+    if (assignment.answersHidden) area.append(el('p', t('answersHiddenUntil'), { class: 'poll-hint' }));
+    if (!state.closed && initial.retake && (!assignment.maxAttempts || assignment.attemptsUsed < assignment.maxAttempts)) {
+      area.append(button(t('rematch'), initial.retake));
+    }
+    return area;
+  }
+
   function render() {
     countdown = null;
     if (practice) { renderPractice(); return; }
@@ -350,13 +418,15 @@ export function mountGame(root, initial) {
       if (host) body.append(hostControls());
     } else {
       body = panel(t('finished'));
-      if (state.result) body.append(el('p', t('score') + ' · ' + number(state.result.score) + ' / ' + number(state.result.possible), { class: 'play-score' }));
+      const report = reportCard();
+      if (report) body.append(report);
+      else if (state.result) body.append(el('p', t('score') + ' · ' + number(state.result.score) + ' / ' + number(state.result.possible), { class: 'play-score' }));
       if (state.mode === 'live') {
         const teams = teamRankings(true);
         if (teams) body.append(teams);
         body.append(rankings(true));
       }
-      if (!host && state.review?.some(item => item.correct === false && item.retryCorrect === undefined)) {
+      if (!host && !state.assignment?.answersHidden && state.review?.some(item => item.correct === false && item.retryCorrect === undefined)) {
         body.append(button(t('retryWrong'), startPractice, true));
       }
       if (host && state.mode === 'live') {
@@ -364,9 +434,26 @@ export function mountGame(root, initial) {
       }
       if (state.review) body.append(review(state.review));
     }
+    const progress = progressPanel();
+    if (progress && state.phase !== 'lobby') body.append(progress);
     const qa = qaPanel();
     if (qa) body.append(qa);
     body.append(notice);
+    if (host && state.mode === 'live') {
+      body.append(button(t('openProjector'), () => {
+        // Transfer the host capability only to this same-origin popup, in memory.
+        const popup = window.open('/sensei-projector.html?pin=' + pin, '_blank');
+        if (!popup) { notice.textContent = sensei('error'); return; }
+        const ready = event => {
+          if (event.source !== popup || event.origin !== location.origin ||
+              event.data !== 'projector-ready' || stopped) return;
+          window.removeEventListener('message', ready);
+          popup.postMessage({ pin, token }, location.origin);
+        };
+        window.addEventListener('message', ready);
+        setTimeout(() => window.removeEventListener('message', ready), 30000);
+      }));
+    }
     if (host) body.append(button(t('back'), () => {
       stopped = true;
       clearTimeout(timeout);
@@ -376,12 +463,14 @@ export function mountGame(root, initial) {
       (state.phase === 'question' || state.phase === 'reveal');
     root.replaceChildren(body);
     if (firstQuestion) {
-      const heading = body.querySelector('h2');
-      heading.tabIndex = -1;
-      heading.focus();
+      const heading = body.querySelector('h2, .poll-hint');
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus();
+      }
     }
   }
 
   render();
-  if (state?.phase !== 'finished' || state.mode === 'live') send('state');
+  if (state?.phase !== 'finished' || state.mode === 'live' || state.assignment?.answersHidden) send('state');
 }

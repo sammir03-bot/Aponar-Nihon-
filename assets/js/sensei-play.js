@@ -32,6 +32,7 @@ function share(root, row, back) {
   const autoAdvance = el('input', '', { type: 'checkbox' });
   const speedBonus = el('input', '', { type: 'checkbox' });
   const hideAnswer = el('input', '', { type: 'checkbox' });
+  const projector = el('input', '', { type: 'checkbox' });
   const deadline = el('input', '', { type: 'datetime-local' });
   const status = el('p', '', { role: 'status' });
   const token = crypto.randomUUID();
@@ -55,7 +56,8 @@ function share(root, row, back) {
         teams: mode === 'live' && teamMode.checked ? Number(teamCount.value) : 0,
         auto: mode === 'live' && autoAdvance.checked,
         speed: mode === 'live' && speedBonus.checked,
-        hideAnswer: mode === 'live' && hideAnswer.checked
+        hideAnswer: mode === 'live' && hideAnswer.checked,
+        projector: mode === 'live' && projector.checked
       }, 'Bearer ' + data.session.access_token);
       if (mode === 'live') {
         const { mountGame } = await import('./sensei-game.js');
@@ -73,12 +75,21 @@ function share(root, row, back) {
     group('quiz-entry', field(t('deadline'), deadline), field(t('timer'), on), self),
     group('quiz-entry', field(t('teamMode'), teamMode), field(t('teamCount'), teamCount),
       field(t('autoAdvance'), autoAdvance), field(t('speedBonus'), speedBonus),
-      field(t('hideAnswer'), hideAnswer), live), status, cancel));
+      field(t('hideAnswer'), hideAnswer), field(t('projectorMode'), projector), live), status, cancel));
 }
 
 
 window.ANSenseiPlay = {
   share,
+  async assign(root, row, back) {
+    root.replaceChildren(panel(t('assignments'), el('p', sensei('loading'))));
+    try {
+      const { assignments } = await import('./sensei-assign.js');
+      await assignments(root, row, back, i18n, shareDetails);
+    } catch {
+      root.replaceChildren(panel(t('assignments'), el('p', sensei('error')), button(t('back'), back)));
+    }
+  },
   async results(root, row, back) {
     root.replaceChildren(panel(sensei('results'), el('p', sensei('loading'))));
     try {
