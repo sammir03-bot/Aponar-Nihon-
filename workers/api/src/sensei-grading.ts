@@ -7,6 +7,7 @@ export interface Question {
   sort_order: number;
   time_limit_sec: number | null;
   word_bank_tiles: boolean;
+  media_path: string | null;
   question_options: { id: string; option_text: string; sort_order: number }[];
   question_answer_keys: { correct_option_id: string | null; answer_text: string | null; accepted_alternatives: string[] } | null;
 }

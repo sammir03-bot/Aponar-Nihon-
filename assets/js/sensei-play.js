@@ -24,6 +24,14 @@ function shareDetails(pin, large = false) {
 
 function share(root, row, back) {
   const on = el('input', '', { type: 'checkbox' });
+  const teamMode = el('input', '', { type: 'checkbox' });
+  const teamCount = el('select');
+  for (const count of [2, 3, 4]) teamCount.add(new Option(String(count), String(count)));
+  teamCount.disabled = true;
+  teamMode.addEventListener('change', () => { teamCount.disabled = !teamMode.checked; });
+  const autoAdvance = el('input', '', { type: 'checkbox' });
+  const speedBonus = el('input', '', { type: 'checkbox' });
+  const hideAnswer = el('input', '', { type: 'checkbox' });
   const deadline = el('input', '', { type: 'datetime-local' });
   const status = el('p', '', { role: 'status' });
   const token = crypto.randomUUID();
@@ -43,7 +51,11 @@ function share(root, row, back) {
       if (!data.session) throw new Error('unavailable');
       const { pin } = await api({
         action: 'create', token, quiz: row.id, mode, timed: mode === 'live' || on.checked,
-        deadline: mode === 'self' && date ? date.toISOString() : null
+        deadline: mode === 'self' && date ? date.toISOString() : null,
+        teams: mode === 'live' && teamMode.checked ? Number(teamCount.value) : 0,
+        auto: mode === 'live' && autoAdvance.checked,
+        speed: mode === 'live' && speedBonus.checked,
+        hideAnswer: mode === 'live' && hideAnswer.checked
       }, 'Bearer ' + data.session.access_token);
       if (mode === 'live') {
         const { mountGame } = await import('./sensei-game.js');
@@ -59,7 +71,9 @@ function share(root, row, back) {
   }
   root.replaceChildren(panel(t('share'), el('h3', row.title),
     group('quiz-entry', field(t('deadline'), deadline), field(t('timer'), on), self),
-    group('quiz-entry', live), status, cancel));
+    group('quiz-entry', field(t('teamMode'), teamMode), field(t('teamCount'), teamCount),
+      field(t('autoAdvance'), autoAdvance), field(t('speedBonus'), speedBonus),
+      field(t('hideAnswer'), hideAnswer), live), status, cancel));
 }
 
 

@@ -105,6 +105,9 @@
     let errors = [];
     let statusNode;
     let dashboardError = '';
+    let bank = null;
+    let shareNotice = '';
+    let importOpen = false;
     const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
 
     function warnUnsaved(event) {
@@ -234,6 +237,7 @@
             (q.options.length < 2 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needOptions');
         if (ungraded(q.question_type) && q.question_type !== 'poll' && q.question_type !== 'ranking' && q.options.length) add('needOptions');
         if (q.question_type === 'fill_blank' && !q.key.answer_text?.trim()) add('needAnswer');
+        if (q.media_path && !/^https:\/\/[^\s]+$/.test(q.media_path)) add('needImageUrl');
         if (['mcq', 'true_false'].includes(q.question_type) &&
             !q.options.some((o, i) => o.id === q.key.correct_option_id && optionText(q, i).trim())) add('needAnswer');
       });
@@ -246,10 +250,55 @@
       window.scrollTo(0, 0);
     }
 
+    async function openBank() {
+      bank = { items: null, query: '' };
+      render();
+      try {
+        const rows = await result(db().from('quiz_questions')
+          .select('*,question_options(*),question_answer_keys(*)').limit(200)) || [];
+        bank.items = rows.filter(row => row.quiz_id !== quiz.id).map(row => {
+          const key = Array.isArray(row.question_answer_keys) ? row.question_answer_keys[0] : row.question_answer_keys;
+          const { question_options, question_answer_keys, quiz_id, sort_order, ...fields } = row;
+          return { ...fields, options: sort(question_options || []), key: key || newKey() };
+        });
+      } catch {
+        bank.items = [];
+      }
+      render();
+    }
+
     function renderDashboard() {
       const header = group('quiz-toolbar', el('h2', sensei('quizzes')),
-        button(t('create'), create, { variant: 'primary', disabled: busy }));
+        group('quiz-actions',
+          button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy }),
+          button(t('create'), create, { variant: 'primary', disabled: busy })));
       const area = group('quiz-card quiz-view', header);
+      if (shareNotice) {
+        area.append(group('quiz-entry', el('p', t('shareCreated')),
+          el('strong', shareNotice, { class: 'quiz-share-code' }),
+          button(t('close'), () => { shareNotice = ''; render(); })));
+      }
+      if (importOpen) {
+        const codeInput = el('input', '', { maxlength: 32, autocomplete: 'off' });
+        const form = el('form', '', { class: 'quiz-entry' });
+        const label = el('label', '', { class: 'quiz-field' });
+        label.append(el('span', t('importCode')), codeInput);
+        form.append(label, button(t('importQuiz'), () => {}, { variant: 'primary', disabled: busy }));
+        form.querySelector('button').type = 'submit';
+        form.addEventListener('submit', event => {
+          event.preventDefault();
+          const code = codeInput.value.trim();
+          if (!code) return;
+          dashboardAction(async () => {
+            await result(db().rpc('import_sensei_share', { share_code: code }));
+            importOpen = false;
+            shareNotice = '';
+            dashboardError = '';
+            await dashboard();
+          });
+        });
+        area.append(form);
+      }
       if (dashboardState) {
         const status = el('p', sensei(dashboardState), { role: 'status' });
         area.append(status);
@@ -283,6 +332,9 @@
             await persist(copy, 'draft');
             await dashboard();
           }), { disabled: busy }));
+        actions.append(button(t('shareQuiz'), () => dashboardAction(async () => {
+          shareNotice = await result(db().rpc('create_sensei_share', { target_quiz: row.id }));
+        }), { disabled: busy }));
         if (row.status === 'published') actions.append(
           button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy }));
         if (row.status !== 'draft') actions.append(
@@ -365,7 +417,35 @@
         list.append(item);
       });
       const side = group('quiz-card quiz-question-nav', el('h2', t('questions')), list,
-        button(t('addQuestion'), add, { variant: 'primary' }));
+        button(t('addQuestion'), add, { variant: 'primary' }),
+        button(t('questionBank'), openBank));
+      if (bank) {
+        const panel = group('quiz-entry');
+        if (!bank.items) panel.append(el('p', sensei('loading')));
+        else if (!bank.items.length) panel.append(el('p', t('bankEmpty')));
+        else {
+          const search = el('input', '', { type: 'search', 'aria-label': t('bankSearch'), placeholder: t('bankSearch') });
+          search.value = bank.query;
+          const listNode = group('quiz-bank-list');
+          const draw = () => {
+            const query = bank.query.trim().toLowerCase();
+            listNode.replaceChildren(...bank.items
+              .filter(item => !query || item.question_text.toLowerCase().includes(query))
+              .slice(0, 50)
+              .map(item => button((item.question_text.trim() || t(item.question_type)) + ' · ' + t(item.question_type),
+                () => mutateQuestions(() => {
+                  quiz.questions.push(copyQuestion(item));
+                  index = quiz.questions.length - 1;
+                  bank = null;
+                }))));
+          };
+          search.addEventListener('input', () => { bank.query = search.value; draw(); });
+          draw();
+          panel.append(search, listNode);
+        }
+        panel.append(button(t('close'), () => { bank = null; render(); }));
+        side.append(panel);
+      }
       const q = quiz.questions[index];
       const editor = group('quiz-card quiz-view');
       const layout = group('quiz-editor', side, editor);
@@ -398,7 +478,19 @@
             word_bank_tiles: false, points: ungraded(q.question_type) || ungraded(type) ? fresh.points : q.points
           });
         }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
-        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 })
+        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 }),
+        field('imageUrl', q.media_path || '', value => {
+          q.media_path = value.trim() || null;
+          changed();
+          const preview = editor.querySelector('.quiz-image-preview');
+          if (preview) {
+            preview.hidden = !/^https:\/\/[^\s]+$/.test(q.media_path || '');
+            if (!preview.hidden) preview.src = q.media_path;
+          }
+        }, { maxlength: 2048, inputmode: 'url', placeholder: 'https://…' }),
+        el('p', t('imageUrlHint'), { class: 'quiz-note' }),
+        Object.assign(el('img', '', { class: 'play-question-image quiz-image-preview', alt: t('imageUrl'), loading: 'lazy' }),
+          { hidden: !/^https:\/\/[^\s]+$/.test(q.media_path || ''), src: q.media_path || '' })
       );
       if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
         editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
@@ -542,6 +634,9 @@
         area.append(group('quiz-toolbar', bar, el('span', duration, { class: 'quiz-note' })));
       }
       area.append(el('h3', q.question_text || t('untitled')));
+      if (/^https:\/\/[^\s]+$/.test(q.media_path || '')) {
+        area.append(el('img', '', { src: q.media_path, alt: t('imageUrl'), class: 'play-question-image', loading: 'lazy' }));
+      }
       if (!preview.reveal && q.hint?.trim()) {
         const hint = el('details');
         hint.append(el('summary', t('hint')), el('p', q.hint));
@@ -587,11 +682,7 @@
           correctIndex >= 0 ? optionText(q, correctIndex) : '';
         const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
         if (!ungraded(q.question_type)) result.append(el('p', answer?.trim() || t('needAnswer')));
-        else if (preview.selection) {
-          const selected = q.options.length ? preview.selection.split(',').map(id =>
-            q.options.find(option => option.id === id)?.option_text).join(' → ') : preview.selection;
-          result.append(el('p', selected));
-        }
+        else if (preview.selection) result.append(el('p', preview.selection));
         if (q.explanation?.trim()) result.append(el('p', q.explanation));
         area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
           preview.index++;

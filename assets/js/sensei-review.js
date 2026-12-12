@@ -1,6 +1,6 @@
 import { el, group, prompt, displayOption } from './sensei-play-shared.js';
 
-function aggregateView(item, t, number) {
+function aggregateView(item, t, number, quiz) {
   const data = item.aggregate;
   if (!data || !data.total) return null;
   const area = group('poll-aggregate', el('p', t('responses') + ' · ' + number(data.total), { class: 'poll-hint' }));
@@ -32,12 +32,12 @@ function aggregateView(item, t, number) {
         return group('poll-bar-row', el('span', String(i + 1)),
           group('poll-bar-track', bar), el('strong', number(count)));
       })));
-  } else if (data.kind === 'poll') {
+  } else if (['poll', 'mcq', 'true_false'].includes(data.kind)) {
     const max = Math.max(1, ...data.items.map(entry => entry.count));
     area.append(group('poll-bars', ...data.items.map(entry => {
       const bar = el('span', '', { class: 'poll-bar-fill' });
       bar.style.width = Math.round(entry.count / max * 100) + '%';
-      return group('poll-bar-row', el('span', entry.text),
+      return group('poll-bar-row', el('span', displayOption(entry, quiz)),
         group('poll-bar-track', bar), el('strong', number(entry.count)));
     })));
   }
@@ -45,12 +45,13 @@ function aggregateView(item, t, number) {
 }
 
 export function revealCard(item, t, quiz) {
-  const answer = item.answer && displayOption(item.answer, quiz);
+  const answer = displayOption(item.answer, quiz);
   const number = value => new Intl.NumberFormat().format(value);
-  const aggregate = aggregateView(item, t, number);
+  const aggregate = aggregateView(item, t, number, quiz);
   return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
+    ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' })] : []),
     ...(answer ? [el('strong', t('correctAnswer') + ' ' + answer)] : []),
-    ...(item.correct === null && item.response && item.type !== 'open_ended'
+    ...(item.correct === null && item.response && !['ranking'].includes(item.type)
       ? [el('p', t('yourResponse') + ' · ' + item.response)] : []),
     ...(aggregate ? [aggregate] : []),
     ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),

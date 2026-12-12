@@ -16,10 +16,10 @@ function database(path: string, auth?: string, body?: unknown) {
   });
 }
 
-type Phase = 'lobby' | 'question' | 'reveal' | 'finished';
+type Phase = 'lobby' | 'question' | 'reveal' | 'intermission' | 'finished';
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
   index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
-  text?: string; qa?: string };
+  text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean };
 
 interface Player {
   id: string;
@@ -29,6 +29,8 @@ interface Player {
   ends: number | null;
   finished: number | null;
   answers: (string | null)[];
+  times: (number | null)[];
+  team: number | null;
   seed: number;
 }
 interface Attempt {
@@ -38,7 +40,7 @@ interface Attempt {
   possible: number;
   elapsed_ms: number;
   completed_at: string;
-  questions: { id: string; prompt: string; type: string; correct: boolean | null; response?: string; labels?: string[] }[];
+  questions: { id: string; prompt: string; type: string; correct: boolean | null; response: string | null }[];
 }
 interface Room {
   id: string;
@@ -58,23 +60,49 @@ interface Room {
   removed: string[];
   pending: Attempt[];
   finishPending: boolean;
-  qa: { id: string; playerId: string; nickname: string; text: string; shown: boolean; at: number }[];
+  qa: { id: string; nickname: string; text: string; shown: boolean; at: number }[];
+  teams: number;
+  auto: boolean;
+  speed: boolean;
+  hideAnswer: boolean;
+  paused: boolean;
+  remaining: number | null;
+  questionStarted: (number | null)[];
+  questionEnds: (number | null)[];
+}
+
+const validMedia = (value: unknown): string | null =>
+  typeof value === 'string' && value.length <= 2048 && /^https:\/\/[^\s]+$/.test(value) ? value : null;
+
+// Speed bonus (opt-in, live only): a correct answer earns
+// points * (0.5 + 0.3 * timeFractionLeft + 0.2 / (correctOrder + 1)), rounded.
+// First correct answer with the full timer left = 100%; any correct answer >= 50%.
+function pointsFor(room: Room, player: Player, index: number): number {
+  const q = room.questions[index];
+  if (UNGRADED.has(q.question_type) || !grade(q, player.answers[index] ?? null)) return 0;
+  if (!room.speed || room.mode !== 'live') return q.points;
+  const time = player.times?.[index];
+  const end = room.questionEnds?.[index];
+  if (time == null || end == null) return q.points;
+  const duration = (q.time_limit_sec ?? 30) * 1000;
+  const timeFraction = Math.min(1, Math.max(0, (end - time) / duration));
+  const order = Object.values(room.players)
+    .filter(p => grade(q, p.answers[index] ?? null) && p.times?.[index] != null)
+    .sort((a, b) => (a.times[index]! - b.times[index]!) || a.id.localeCompare(b.id))
+    .findIndex(p => p.id === player.id);
+  const factor = 0.5 + 0.3 * timeFraction + 0.2 / (Math.max(0, order) + 1);
+  return Math.round(q.points * factor);
 }
 
 function summarize(room: Room, player: Player, finished: number): Attempt {
   const questions = room.questions.map((q, i) => ({
     id: q.id, prompt: q.question_text, type: q.question_type,
     correct: UNGRADED.has(q.question_type) ? null : grade(q, player.answers[i] ?? null),
-    // Only polls need a stored response. Snapshot labels so later quiz edits
-    // cannot change the meaning of previous rankings or votes.
-    ...(UNGRADED.has(q.question_type) && player.answers[i] ? {
-      response: player.answers[i]!,
-      labels: selectedLabels(q, player.answers[i]!)
-    } : {})
+    response: player.answers[i] ?? null
   }));
   return {
     id: player.id, nickname: player.nickname,
-    score: room.questions.reduce((sum, q, i) => sum + (questions[i].correct ? q.points : 0), 0),
+    score: room.questions.reduce((sum, q, i) => sum + pointsFor(room, player, i), 0),
     possible: room.questions.reduce((sum, q) => sum + q.points, 0),
     elapsed_ms: finished - (room.started ?? player.started),
     completed_at: new Date(finished).toISOString(), questions
@@ -87,7 +115,7 @@ function publicQuestion(q: Question, i: number, player?: Player) {
     ? shuffle(q.question_options, seed)
     : [...q.question_options].sort((a, b) => a.sort_order - b.sort_order);
   return {
-    type: q.question_type, prompt: q.question_text,
+    type: q.question_type, prompt: q.question_text, media: validMedia(q.media_path),
     options: options.map(option => ({
       id: option.id, text: option.option_text,
       ...(q.question_type === 'true_false' ? { position: option.sort_order } : {})
@@ -99,16 +127,8 @@ function publicQuestion(q: Question, i: number, player?: Player) {
   };
 }
 
-function selectedLabels(q: Question, value: string) {
-  if (q.question_type !== 'ranking' && q.question_type !== 'poll') return undefined;
-  return value.split(',').map(id => q.question_options.find(option => option.id === id)?.option_text ?? '');
-}
-
-function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
-  // Only the host may see classmates' free text. Self-paced reviews are individual.
-  const personal = room.mode === 'self' || q.question_type === 'open_ended' || q.question_type === 'word_cloud';
-  const participants = viewer && personal ? [viewer] : Object.values(room.players);
-  const answers = participants
+function aggregate(room: Room, q: Question, index: number) {
+  const answers = Object.values(room.players)
     .map(p => ({ nickname: p.nickname, value: p.answers[index] ?? null }))
     .filter((a): a is { nickname: string; value: string } => a.value !== null && a.value !== '');
   const total = answers.length;
@@ -141,47 +161,57 @@ function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
     return { kind: q.question_type, total: values.length, distribution,
       average: values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null };
   }
-  if (q.question_type === 'poll') {
+  if (['poll', 'mcq', 'true_false'].includes(q.question_type)) {
     return { kind: q.question_type, total, items: q.question_options.map(option => ({
-      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length })) };
+      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length,
+      ...(q.question_type === 'true_false' ? { position: option.sort_order } : {}) })) };
   }
   return undefined;
 }
 
-function plainText(value: unknown, limit: number): string | undefined {
-  // Check before normalization. PostgreSQL jsonb cannot store NUL or unpaired surrogates.
-  if (typeof value !== 'string' || [...value].length > limit ||
-      /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\p{Cs}\u202a-\u202e\u2066-\u2069]|<\s*[!/?a-z][^>]*>/iu.test(value)) return;
-  const text = value.trim().replace(/\s+/gu, ' ');
-  return /[^\s\p{Cf}\p{M}]/u.test(text) ? text : undefined;
-}
-
-function validAnswer(q: Question, answer: unknown): string | undefined {
-  if (typeof answer !== 'string') return;
-  if (q.question_type === 'word_cloud') return plainText(answer, 40);
-  if (q.question_type === 'open_ended') return plainText(answer, 300);
-  if (q.question_type === 'scale') return /^(?:[1-9]|10)$/.test(answer) ? answer : undefined;
+function validAnswer(q: Question, answer: string | null): string | null | undefined {
+  if (answer === null) return null;
+  if (typeof answer !== 'string') return undefined;
+  const text = answer.trim().replace(/\s+/gu, ' ');
+  if (q.question_type === 'word_cloud') return text && [...text].length <= 40 ? text : undefined;
+  if (q.question_type === 'open_ended') return text && [...text].length <= 300 ? text : undefined;
+  if (q.question_type === 'scale') return /^([1-9]|10)$/.test(text) ? text : undefined;
   if (q.question_type === 'ranking') {
-    const ids = answer.split(',');
-    const options = q.question_options;
-    return options.length >= 2 && options.length <= 6 && ids.length === options.length &&
-      new Set(ids).size === ids.length && ids.every(id => options.some(o => o.id === id)) ? answer : undefined;
+    const ids = text.split(',');
+    const optionIds = q.question_options.map(option => option.id);
+    return ids.length === optionIds.length && new Set(ids).size === ids.length &&
+      ids.every(id => optionIds.includes(id)) ? ids.join(',') : undefined;
   }
-  if (q.question_type === 'fill_blank') return answer.length <= 500 && answer.trim() ? answer : undefined;
+  if (q.question_type === 'fill_blank') return answer.length <= 500 ? answer : undefined;
   return q.question_options.some(option => option.id === answer) ? answer : undefined;
 }
 
-function revealed(room: Room, q: Question, index: number, viewer?: Player) {
-  const answer = viewer?.answers[index] ?? null;
-  const poll = UNGRADED.has(q.question_type);
+function revealed(room: Room, q: Question, index: number, answer: string | null, hidden = false) {
+  const hide = hidden && !UNGRADED.has(q.question_type);
   return {
-    prompt: q.question_text, type: q.question_type,
-    // Never copy answer labels, explanations or persisted attempts into guest JSON.
-    ...(!viewer && !poll ? { answer: answerLabel(q), explanation: q.explanation } : {}),
-    correct: poll || !viewer ? null : grade(q, answer),
-    response: poll && answer ? selectedLabels(q, answer)?.join(' → ') ?? answer : undefined,
-    aggregate: poll ? aggregate(room, q, index, viewer) : undefined
+    prompt: q.question_text, type: q.question_type, media: validMedia(q.media_path),
+    answer: hide ? { text: '', position: null } : answerLabel(q),
+    explanation: hide ? null : q.explanation,
+    correct: hide || UNGRADED.has(q.question_type) ? null : grade(q, answer),
+    response: answer, aggregate: aggregate(room, q, index), hidden: hide
   };
+}
+
+function teamRanks(room: Room, now: number) {
+  if (!room.teams) return [];
+  const groups = new Map<number, { team: number; members: number; total: number }>();
+  for (const p of Object.values(room.players)) {
+    if (p.team == null) continue;
+    const entry = groups.get(p.team) || { team: p.team, members: 0, total: 0 };
+    entry.members++;
+    entry.total += summarize(room, p, p.finished ?? now).score;
+    groups.set(p.team, entry);
+  }
+  // Average per member keeps uneven team sizes fair.
+  return [...groups.values()]
+    .map(entry => ({ team: entry.team, members: entry.members, score: Math.round(entry.total / entry.members) }))
+    .sort((a, b) => b.score - a.score || a.team - b.team)
+    .map((entry, i) => ({ ...entry, rank: i + 1 }));
 }
 
 function snapshot(room: Room, now: number, player?: Player, host = false) {
@@ -189,26 +219,35 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
   const ends = room.mode === 'self' && player ? player.ends : room.ends;
   const phase = room.mode === 'self' && player ? player.finished ? 'finished' : 'question' : room.phase;
   const question = room.questions[index];
-  const ranks = (host || player) && room.mode === 'live' && (phase === 'reveal' || phase === 'finished')
+  const ranks = (host || player) && room.mode === 'live' && ['reveal', 'intermission', 'finished'].includes(phase)
     ? Object.values(room.players).map(p => summarize(room, p, p.finished ?? now))
       .sort((a, b) => b.score - a.score || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
       .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
     : [];
-  const result = player?.finished ? summarize(room, player, player.finished) : undefined;
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
   return {
     title: room.title, mode: room.mode, phase, index, ends, now, count: room.questions.length,
     locked: room.locked, closed: Boolean(room.deadline && now >= room.deadline),
     joined: Boolean(player), answered: player ? player.answers.length > index : false,
-    players: host ? Object.values(room.players).map(({ id, nickname }) => ({ id, nickname })) : undefined,
+    players: host ? Object.values(room.players).map(({ id, nickname, team }) => ({ id, nickname, team })) : undefined,
+    teams: room.teams || 0, auto: Boolean(room.auto), speed: Boolean(room.speed),
+    hideAnswer: Boolean(room.hideAnswer), paused: Boolean(room.paused),
+    remaining: room.paused ? room.remaining : null,
+    ownTeam: player?.team ?? null,
     question: phase === 'question' && (player || host) ? publicQuestion(question, index, player) : undefined,
-    reveal: phase === 'reveal' && (player || host) ? revealed(room, question, index, player) : undefined,
+    reveal: phase === 'reveal' && (player || host)
+      ? revealed(room, question, index, player?.answers[index] ?? null, room.hideAnswer) : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
+    teamRanks: ranks.length ? teamRanks(room, now) : [],
     ownRank,
-    result: result ? { score: result.score, possible: result.possible } : undefined,
+    result: player?.finished ? summarize(room, player, player.finished) : undefined,
     review: phase === 'finished' && player
-      ? room.questions.map((q, i) => revealed(room, q, i, player)) : undefined,
-    qa: room.mode === 'live' && phase !== 'finished' && (host || player)
+      ? room.questions.map((q, i) => ({
+          ...revealed(room, q, i, player.answers[i] ?? null),
+          options: publicQuestion(q, i, player).options,
+          correctId: q.question_answer_keys?.correct_option_id ?? null
+        })) : undefined,
+    qa: room.mode === 'live' && (host || player)
       ? (room.qa || []).filter(item => host || item.shown).map(({ id, nickname, text, shown }) => ({ id, nickname, text, shown }))
       : undefined
   };
@@ -231,12 +270,50 @@ export class SenseiRoom extends DurableObject<Env> {
     if (room) await this.flush(room);
   }
 
+  private beginQuestion(room: Room, now: number) {
+    room.phase = 'question';
+    room.ends = now + (room.questions[room.index].time_limit_sec ?? 30) * 1000;
+    room.questionStarted[room.index] = now;
+    room.questionEnds[room.index] = room.ends;
+    room.paused = false;
+    room.remaining = null;
+  }
+
+  private toReveal(room: Room, now: number) {
+    for (const p of Object.values(room.players)) {
+      if (p.answers.length <= room.index) { p.answers.push(null); p.times.push(null); }
+    }
+    room.phase = 'reveal';
+    room.ends = room.auto ? now + 5000 : null;
+    room.paused = false;
+    room.remaining = null;
+  }
+
+  private finishRoom(room: Room, now: number) {
+    room.phase = 'finished';
+    room.ends = null;
+    room.paused = false;
+    room.remaining = null;
+    room.finishPending = true;
+    for (const p of Object.values(room.players)) if (!p.finished) this.finish(room, p, now);
+  }
+
+  // Move past reveal/intermission: next question, or finish on the last one.
+  private pastReveal(room: Room, now: number) {
+    if (room.index + 1 === room.questions.length) { this.finishRoom(room, now); return; }
+    room.index++;
+    this.beginQuestion(room, now);
+  }
+
   private advance(room: Room, now: number) {
-    if (room.mode === 'live' && room.phase === 'question' && now >= room.ends!) {
-      room.phase = 'reveal';
-      room.ends = null;
+    if (room.mode !== 'live' || room.paused || room.ends === null || now < room.ends) return false;
+    if (room.phase === 'question') { this.toReveal(room, now); return true; }
+    if (room.auto && room.phase === 'reveal') {
+      if (room.index + 1 === room.questions.length) this.finishRoom(room, now);
+      else { room.phase = 'intermission'; room.ends = now + 5000; }
       return true;
     }
+    if (room.auto && room.phase === 'intermission') { this.pastReveal(room, now); return true; }
     return false;
   }
 
@@ -276,6 +353,7 @@ export class SenseiRoom extends DurableObject<Env> {
 
   private nextSelf(room: Room, player: Player, answer: string | null, now: number) {
     player.answers.push(answer);
+    player.times.push(now);
     player.index++;
     player.ends = null;
     if (player.index >= room.questions.length) this.finish(room, player, now);
@@ -302,19 +380,25 @@ export class SenseiRoom extends DurableObject<Env> {
 
   private update(room: Room, input: Command, now: number): Response {
     room.qa ??= [];
+    room.teams ??= 0; room.auto ??= false; room.speed ??= false; room.hideAnswer ??= false;
+    room.paused ??= false; room.remaining ??= null;
+    room.questionStarted ??= []; room.questionEnds ??= [];
+    for (const p of Object.values(room.players)) { p.times ??= []; p.team ??= null; }
     let player = room.players[input.token];
     const host = input.token === room.host;
     if (room.removed.includes(input.token)) return fail('removed', 403);
-    if (['lock', 'remove', 'start', 'next', 'qaToggle'].includes(input.action) && !host) return fail('missing', 404);
+    if (['lock', 'remove', 'start', 'next', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action) && !host) return fail('missing', 404);
     if (input.action === 'join' && !player && !host) {
-      const name = plainText(input.nickname, 40);
-      if (!name) return fail('invalid');
+      const name = typeof input.nickname === 'string' ? input.nickname.trim() : '';
+      if (!name || [...name].length > 40) return fail('invalid');
       if (room.locked || (room.mode === 'live' && room.phase !== 'lobby') || (room.deadline && now >= room.deadline)) {
         return fail('closed', 409);
       }
       if (Object.keys(room.players).length >= (room.mode === 'live' ? 100 : 250)) return fail('closed', 409);
       player = room.players[input.token] = {
-        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [],
+        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [], times: [],
+        team: room.mode === 'live' && room.teams
+          ? Object.keys(room.players).length % room.teams : null,
         ends: room.mode === 'self' && room.timed ? now + (room.questions[0].time_limit_sec ?? 30) * 1000 : null,
         seed: crypto.getRandomValues(new Uint32Array(1))[0]
       };
@@ -330,37 +414,32 @@ export class SenseiRoom extends DurableObject<Env> {
     if (input.action === 'answer') {
       if (!player) return fail('missing', 404);
       const index = room.mode === 'live' ? room.index : player.index;
-      if (!Number.isInteger(input.index) || input.index !== index) return fail('invalid');
-      if (player.finished || (room.mode === 'live' && (room.phase !== 'question' || player.answers.length > index))) {
-        return fail('closed', 409);
-      }
-      const answer = validAnswer(room.questions[index], input.answer);
-      if (answer === undefined) return fail('invalid');
-      if (room.mode === 'self') this.nextSelf(room, player, player.ends && now >= player.ends ? null : answer, now);
-      else {
-        player.answers.push(answer);
-        if (Object.values(room.players).every(p => p.answers.length > index)) {
-          room.phase = 'reveal';
-          room.ends = null;
+      if (input.index === index && !player.finished &&
+          (room.mode === 'self' || (room.phase === 'question' && player.answers.length <= index))) {
+        const q = room.questions[index];
+        const answer = validAnswer(q, input.answer ?? null);
+        if (answer === undefined) return fail('invalid');
+        if (room.mode === 'self') this.nextSelf(room, player, player.ends && now >= player.ends ? null : answer, now);
+        else {
+          player.answers.push(answer);
+          player.times.push(now);
+          // Early reveal: everyone in has answered, no dead waiting.
+          if (Object.values(room.players).every(p => p.answers.length > index)) this.toReveal(room, now);
         }
       }
     }
     if (input.action === 'ask') {
       if (!player || room.mode !== 'live' || room.phase === 'finished') return fail('missing', 404);
-      const text = plainText(input.text, 300);
-      if (!text) return fail('invalid');
-      if (room.qa.length >= 100 || room.qa.filter(item => item.playerId === player.id).length >= 10) {
+      const text = typeof input.text === 'string' ? input.text.trim().replace(/\s+/gu, ' ') : '';
+      if (!text || [...text].length > 300) return fail('invalid');
+      if (room.qa.length >= 100 || room.qa.filter(item => item.nickname === player.nickname).length >= 10) {
         return fail('closed', 409);
       }
-      room.qa.push({ id: crypto.randomUUID(), playerId: player.id, nickname: player.nickname, text, shown: false, at: now });
+      room.qa.push({ id: crypto.randomUUID(), nickname: player.nickname, text, shown: false, at: now });
     }
     if (host && input.action === 'qaToggle') {
-      if (room.mode !== 'live' || room.phase === 'finished' || typeof input.qa !== 'string' || !uuid.test(input.qa)) {
-        return fail('invalid');
-      }
       const item = room.qa.find(entry => entry.id === input.qa);
-      if (!item) return fail('missing', 404);
-      item.shown = !item.shown;
+      if (item) item.shown = !item.shown;
     }
     if (host && room.mode === 'live') {
       if (room.phase === 'lobby') {
@@ -369,25 +448,50 @@ export class SenseiRoom extends DurableObject<Env> {
           const target = Object.entries(room.players).find(([, p]) => p.id === input.player);
           if (target) {
             room.removed.push(target[0]);
-            room.qa = room.qa.filter(item => item.playerId !== target[1].id);
             delete room.players[target[0]];
           }
         }
         if (input.action === 'start' && Object.keys(room.players).length) {
           room.started = now;
-          room.phase = 'question';
-          room.ends = now + (room.questions[0].time_limit_sec ?? 30) * 1000;
+          this.beginQuestion(room, now);
         }
-      } else if (room.phase === 'reveal' && input.action === 'next' && input.index === room.index) {
-        for (const p of Object.values(room.players)) if (p.answers.length <= room.index) p.answers.push(null);
-        if (room.index + 1 === room.questions.length) {
-          room.phase = 'finished';
-          room.finishPending = true;
-          for (const p of Object.values(room.players)) this.finish(room, p, now);
-        } else {
-          room.index++;
-          room.phase = 'question';
-          room.ends = now + (room.questions[room.index].time_limit_sec ?? 30) * 1000;
+      } else if (room.phase === 'question' && input.action === 'skip') {
+        this.toReveal(room, now);
+      } else if (['reveal', 'intermission'].includes(room.phase) &&
+          ['next', 'skip'].includes(input.action) && input.index === room.index) {
+        this.pastReveal(room, now);
+      } else if (room.phase === 'finished' && input.action === 'rematch') {
+        // Same players and quiz, fresh attempt ids so persistence stays idempotent.
+        room.phase = 'lobby';
+        room.index = 0;
+        room.started = null;
+        room.ends = null;
+        room.locked = false;
+        room.paused = false;
+        room.remaining = null;
+        room.qa = [];
+        room.questionStarted = [];
+        room.questionEnds = [];
+        for (const p of Object.values(room.players)) {
+          p.id = crypto.randomUUID();
+          p.answers = [];
+          p.times = [];
+          p.index = 0;
+          p.finished = null;
+          p.ends = null;
+          p.started = now;
+        }
+      }
+      if (input.action === 'pause' && ['question', 'reveal', 'intermission'].includes(room.phase)) {
+        if (room.paused) {
+          room.ends = room.remaining === null ? null : now + room.remaining;
+          if (room.phase === 'question' && room.ends !== null) room.questionEnds[room.index] = room.ends;
+          room.paused = false;
+          room.remaining = null;
+        } else if (room.ends !== null) {
+          room.remaining = Math.max(0, room.ends - now);
+          room.ends = null;
+          room.paused = true;
         }
       }
     }
@@ -403,27 +507,13 @@ export class SenseiRoom extends DurableObject<Env> {
 export async function handleSensei(request: Request, env: Env, rooms?: DurableObjectNamespace<SenseiRoom>) {
   if (request.method !== 'POST') return fail('invalid', 405);
   if (!rooms) return fail('unavailable', 503);
-  const reader = request.body?.getReader();
-  if (!reader) return fail('invalid');
+  const raw = await request.text();
+  if (raw.length > 4096) return fail('invalid');
   let input: Command;
-  try {
-    const bytes = new Uint8Array(4096);
-    let size = 0;
-    while (true) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      if (size + value.length > bytes.length) {
-        await reader.cancel();
-        return fail('invalid', 413);
-      }
-      bytes.set(value, size);
-      size += value.length;
-    }
-    input = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes.subarray(0, size)));
-  } catch { return fail('invalid'); }
+  try { input = JSON.parse(raw); } catch { return fail('invalid'); }
   if (!input || typeof input.token !== 'string' || !uuid.test(input.token)) return fail('invalid');
   const roomFor = (pin: string) => rooms.getByName(pin);
-  if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle'].includes(input.action)) return fail('invalid');
+  if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action)) return fail('invalid');
   if (input.action !== 'create') {
     if (typeof input.pin !== 'string' || !/^\d{6}$/.test(input.pin)) return fail('invalid');
     if (input.action === 'join' && env.SENSEI_JOIN_LIMITER &&
@@ -435,6 +525,9 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   const auth = request.headers.get('authorization');
   if (!auth || typeof input.quiz !== 'string' || !uuid.test(input.quiz) ||
       (input.mode !== 'self' && input.mode !== 'live')) return fail('invalid');
+  const live = input.mode === 'live';
+  const teams = live && [2, 3, 4].includes(input.teams as number) ? input.teams as number : 0;
+  if (input.teams !== undefined && ![0, 2, 3, 4].includes(input.teams as number)) return fail('invalid');
   const deadline = input.mode === 'self' && input.deadline ? Date.parse(input.deadline) : null;
   if (deadline !== null && (!Number.isFinite(deadline) || deadline <= Date.now())) return fail('invalid');
   const query = new URLSearchParams({
@@ -445,17 +538,6 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   if (!loaded.ok) return fail('unavailable', 503);
   const [quiz] = await loaded.json<{title: string; quiz_questions: Question[]}[]>();
   if (!quiz?.quiz_questions.length) return fail('missing', 404);
-  // Owners also have direct table grants. Validate poll shape even if the save RPC was bypassed.
-  for (const q of quiz.quiz_questions) {
-    if (!UNGRADED.has(q.question_type)) continue;
-    const options = q.question_options;
-    const choice = q.question_type === 'ranking' || q.question_type === 'poll';
-    if (q.points !== 0 || q.word_bank_tiles || !q.question_text.trim() ||
-        (choice ? options.length < 2 || options.length > 6 || options.some(o => !o.option_text.trim()) : options.length > 0)) {
-      return fail('invalid');
-    }
-    q.question_answer_keys = null;
-  }
   const secret = crypto.randomUUID();
   for (let i = 0; i < 8; i++) {
     const pin = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
@@ -469,7 +551,10 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       id: await created.json<string>(), secret, host: input.token,
       title: quiz.title, questions: quiz.quiz_questions.sort((a, b) => a.sort_order - b.sort_order),
       mode: input.mode, deadline, timed: input.mode === 'live' || input.timed === true, phase: 'lobby', started: null,
-      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: []
+      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: [],
+      teams, auto: live && input.auto === true, speed: live && input.speed === true,
+      hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null,
+      questionStarted: [], questionEnds: []
     });
     return response({ pin });
   }

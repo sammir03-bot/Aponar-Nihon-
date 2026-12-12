@@ -536,7 +536,6 @@ body[data-page="sensei-hub"] .quiz-hero h1 { font-size: clamp(2.6rem, 9vw, 4.2re
 }
 
 /* ============ Sensei Poll types (Phase A PR1) ============ */
-.poll-aggregate, .play-qa-row, .poll-answer-card { overflow-wrap: anywhere; min-width: 0; }
 .poll-hint { color: #9db9e8; font-weight: 650; margin: .35rem 0; }
 .poll-note { padding: .8rem 1rem; border: 1px solid #2dd4bf66; border-radius: 1rem;
   background: linear-gradient(140deg, #0b2b3a, #0a1730); color: #c9f5ec; font-weight: 650; }
@@ -572,3 +571,10 @@ body[data-page="sensei-hub"] .quiz-hero h1 { font-size: clamp(2.6rem, 9vw, 4.2re
 .play-qa-row small { color: #9db9e8; font-weight: 650; }
 .play-qa-form { display: grid; gap: .55rem; }
 @media (prefers-reduced-motion: reduce) { .poll-bar-fill { transition: none; } }
+.play-question-image { display: block; width: 100%; max-height: 16rem; object-fit: contain; border-radius: 1rem; background: linear-gradient(150deg, #0d1b3e, #123a4a); }
+.play-host-controls { margin-top: .75rem; }
+.play-host-controls .quiz-button.primary { flex: 1; font-size: 1.05rem; padding: .9rem 1.2rem; }
+.play-team-podium li { text-align: center; }
+.quiz-bank-list { display: grid; gap: .5rem; max-height: 22rem; overflow: auto; }
+.quiz-bank-list .quiz-button { text-align: left; justify-content: flex-start; }
+.quiz-share-code { font-size: 1.6rem; letter-spacing: .18em; text-align: center; }
