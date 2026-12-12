@@ -119,6 +119,7 @@
     window.addEventListener('beforeunload', warnUnsaved);
 
     async function dashboard() {
+      bank = null;
       clearTimeout(previewTimer);
       view = 'dashboard';
       dashboardState = 'loading';
@@ -251,17 +252,19 @@
     }
 
     async function openBank() {
-      bank = { items: null, query: '' };
+      const request = bank = { items: null, query: '' };
       render();
       try {
         const rows = await result(db().from('quiz_questions')
           .select('*,question_options(*),question_answer_keys(*)').limit(200)) || [];
+        if (bank !== request) return;
         bank.items = rows.filter(row => row.quiz_id !== quiz.id).map(row => {
           const key = Array.isArray(row.question_answer_keys) ? row.question_answer_keys[0] : row.question_answer_keys;
           const { question_options, question_answer_keys, quiz_id, sort_order, ...fields } = row;
           return { ...fields, options: sort(question_options || []), key: key || newKey() };
         });
       } catch {
+        if (bank !== request) return;
         bank.items = [];
       }
       render();
@@ -485,12 +488,13 @@
           const preview = editor.querySelector('.quiz-image-preview');
           if (preview) {
             preview.hidden = !/^https:\/\/[^\s]+$/.test(q.media_path || '');
-            if (!preview.hidden) preview.src = q.media_path;
+            if (preview.hidden) preview.removeAttribute('src');
+            else preview.src = q.media_path;
           }
         }, { maxlength: 2048, inputmode: 'url', placeholder: 'https://…' }),
         el('p', t('imageUrlHint'), { class: 'quiz-note' }),
-        Object.assign(el('img', '', { class: 'play-question-image quiz-image-preview', alt: t('imageUrl'), loading: 'lazy' }),
-          { hidden: !/^https:\/\/[^\s]+$/.test(q.media_path || ''), src: q.media_path || '' })
+        Object.assign(el('img', '', { class: 'play-question-image quiz-image-preview', alt: t('imageUrl'), loading: 'lazy', referrerpolicy: 'no-referrer' }),
+          { hidden: !/^https:\/\/[^\s]+$/.test(q.media_path || ''), ...(/^https:\/\/[^\s]+$/.test(q.media_path || '') ? { src: q.media_path } : {}) })
       );
       if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
         editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
@@ -635,7 +639,7 @@
       }
       area.append(el('h3', q.question_text || t('untitled')));
       if (/^https:\/\/[^\s]+$/.test(q.media_path || '')) {
-        area.append(el('img', '', { src: q.media_path, alt: t('imageUrl'), class: 'play-question-image', loading: 'lazy' }));
+        area.append(el('img', '', { src: q.media_path, alt: t('imageUrl'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
       }
       if (!preview.reveal && q.hint?.trim()) {
         const hint = el('details');
@@ -682,7 +686,11 @@
           correctIndex >= 0 ? optionText(q, correctIndex) : '';
         const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
         if (!ungraded(q.question_type)) result.append(el('p', answer?.trim() || t('needAnswer')));
-        else if (preview.selection) result.append(el('p', preview.selection));
+        else if (preview.selection) {
+          const selected = q.options.length ? preview.selection.split(',').map(id =>
+            q.options.find(option => option.id === id)?.option_text).join(' → ') : preview.selection;
+          result.append(el('p', selected));
+        }
         if (q.explanation?.trim()) result.append(el('p', q.explanation));
         area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
           preview.index++;

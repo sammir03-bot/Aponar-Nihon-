@@ -11,18 +11,22 @@ alter table public.quiz_questions
 -- through the API: RLS is on, no grants, and only the security-definer RPCs
 -- below touch it. Creating a share requires owning the quiz; importing
 -- requires a signed-in teacher account plus the code.
-create table public.quiz_shares (
-  code text primary key check (code ~ '^[A-Z2-9]{8}$'),
+create schema sensei_private;
+revoke all on schema sensei_private from public, anon, authenticated, service_role;
+grant usage on schema sensei_private to authenticated;
+
+create table sensei_private.quiz_shares (
+  code text primary key check (code ~ '^[0-9A-F]{20}$'),
   owner_id uuid not null references public.profiles(id) on delete cascade,
   quiz_id uuid not null references public.quizzes(id) on delete cascade,
   snapshot jsonb not null,
   created_at timestamptz not null default now()
 );
 
-alter table public.quiz_shares enable row level security;
-revoke all on public.quiz_shares from public, anon, authenticated;
+alter table sensei_private.quiz_shares enable row level security;
+revoke all on sensei_private.quiz_shares from public, anon, authenticated, service_role;
 
-create or replace function public.sensei_is_teacher()
+create or replace function sensei_private.sensei_is_teacher()
 returns boolean
 language sql
 stable
@@ -35,7 +39,7 @@ as $$
       where id = (select auth.uid()) and active_mode = 'teacher' and onboarding_completed);
 $$;
 
-create or replace function public.create_sensei_share(target_quiz uuid)
+create or replace function sensei_private.create_sensei_share(target_quiz uuid)
 returns text
 language plpgsql
 security definer
@@ -44,10 +48,8 @@ as $$
 declare
   snapshot jsonb;
   share_code text;
-  alphabet constant text := 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
-  i integer;
 begin
-  if not public.sensei_is_teacher() then
+  if not sensei_private.sensei_is_teacher() then
     raise exception 'not_teacher';
   end if;
 
@@ -64,9 +66,10 @@ begin
           select jsonb_agg(jsonb_build_object('id', o.id, 'option_text', o.option_text)
             order by o.sort_order)
           from public.question_options o where o.question_id = qq.id), '[]'::jsonb),
-        'key', jsonb_build_object(
+        'key', case when qq.question_type in ('mcq', 'true_false', 'fill_blank')
+          then jsonb_build_object(
           'correct_option_id', k.correct_option_id, 'answer_text', k.answer_text,
-          'accepted_alternatives', coalesce(to_jsonb(k.accepted_alternatives), '[]'::jsonb))
+          'accepted_alternatives', coalesce(to_jsonb(k.accepted_alternatives), '[]'::jsonb)) end
       ) order by qq.sort_order)
       from public.quiz_questions qq
       left join public.question_answer_keys k on k.question_id = qq.id
@@ -80,12 +83,10 @@ begin
   end if;
 
   for attempt in 1..20 loop
-    share_code := '';
-    for i in 1..8 loop
-      share_code := share_code || substr(alphabet, 1 + floor(random() * length(alphabet))::integer, 1);
-    end loop;
+    -- 80 random bits from a cryptographic UUID, without fixed version/variant bits.
+    share_code := upper(left(encode(sha256(uuid_send(gen_random_uuid())), 'hex'), 20));
     begin
-      insert into public.quiz_shares (code, owner_id, quiz_id, snapshot)
+      insert into sensei_private.quiz_shares (code, owner_id, quiz_id, snapshot)
       values (share_code, (select auth.uid()), target_quiz, snapshot);
       return share_code;
     exception when unique_violation then
@@ -96,7 +97,7 @@ begin
 end;
 $$;
 
-create or replace function public.import_sensei_share(share_code text)
+create or replace function sensei_private.import_sensei_share(share_code text)
 returns uuid
 language plpgsql
 security definer
@@ -113,12 +114,12 @@ declare
   new_correct uuid;
   questions jsonb := '[]'::jsonb;
 begin
-  if not public.sensei_is_teacher() then
+  if not sensei_private.sensei_is_teacher() then
     raise exception 'not_teacher';
   end if;
 
   select s.snapshot into snapshot
-  from public.quiz_shares s
+  from sensei_private.quiz_shares s
   where s.code = upper(btrim(share_code));
 
   if snapshot is null then
@@ -145,7 +146,11 @@ begin
     new_question := question || jsonb_build_object(
       'id', gen_random_uuid(),
       'options', new_options,
-      'key', (question->'key') || jsonb_build_object('correct_option_id', new_correct));
+      -- The save RPC rejects non-empty keys on polls, including JSON null
+      -- concatenated with an object (which would form a JSON array).
+      'key', case when question->>'question_type' in ('mcq', 'true_false')
+        then jsonb_build_object('correct_option_id', new_correct)
+        when question->>'question_type' = 'fill_blank' then question->'key' end);
     questions := questions || new_question;
   end loop;
 
@@ -156,7 +161,7 @@ begin
 end;
 $$;
 
-create or replace function public.delete_sensei_share(share_code text)
+create or replace function sensei_private.delete_sensei_share(share_code text)
 returns boolean
 language plpgsql
 security definer
@@ -165,19 +170,39 @@ as $$
 declare
   removed integer;
 begin
-  delete from public.quiz_shares
+  if not sensei_private.sensei_is_teacher() then
+    raise exception 'not_teacher';
+  end if;
+  delete from sensei_private.quiz_shares
   where code = upper(btrim(share_code)) and owner_id = (select auth.uid());
   get diagnostics removed = row_count;
   return removed > 0;
 end;
 $$;
 
-revoke all on function public.sensei_is_teacher() from public, anon;
-revoke all on function public.create_sensei_share(uuid) from public, anon;
-revoke all on function public.import_sensei_share(text) from public, anon;
-revoke all on function public.delete_sensei_share(text) from public, anon;
-grant execute on function public.create_sensei_share(uuid) to authenticated;
-grant execute on function public.import_sensei_share(text) to authenticated;
-grant execute on function public.delete_sensei_share(text) to authenticated;
+-- Keep privileged bodies outside the Data API. The only public entry points
+-- are invokers with scalar results, never a row or a snapshot.
+revoke all on all functions in schema sensei_private from public, anon, authenticated, service_role;
+
+create function public.create_sensei_share(target_quiz uuid)
+returns text language sql security invoker set search_path = ''
+as $$ select sensei_private.create_sensei_share($1) $$;
+
+revoke all on function public.create_sensei_share(uuid) from public, anon, authenticated, service_role;
+grant execute on function public.create_sensei_share(uuid), sensei_private.create_sensei_share(uuid) to authenticated;
+
+create function public.import_sensei_share(share_code text)
+returns uuid language sql security invoker set search_path = ''
+as $$ select sensei_private.import_sensei_share($1) $$;
+
+revoke all on function public.import_sensei_share(text) from public, anon, authenticated, service_role;
+grant execute on function public.import_sensei_share(text), sensei_private.import_sensei_share(text) to authenticated;
+
+create function public.delete_sensei_share(share_code text)
+returns boolean language sql security invoker set search_path = ''
+as $$ select sensei_private.delete_sensei_share($1) $$;
+
+revoke all on function public.delete_sensei_share(text) from public, anon, authenticated, service_role;
+grant execute on function public.delete_sensei_share(text), sensei_private.delete_sensei_share(text) to authenticated;
 
 commit;

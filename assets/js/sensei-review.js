@@ -45,13 +45,13 @@ function aggregateView(item, t, number, quiz) {
 }
 
 export function revealCard(item, t, quiz) {
-  const answer = displayOption(item.answer, quiz);
+  const answer = item.answer && displayOption(item.answer, quiz);
   const number = value => new Intl.NumberFormat().format(value);
   const aggregate = aggregateView(item, t, number, quiz);
   return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
-    ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' })] : []),
+    ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' })] : []),
     ...(answer ? [el('strong', t('correctAnswer') + ' ' + answer)] : []),
-    ...(item.correct === null && item.response && !['ranking'].includes(item.type)
+    ...(item.correct === null && item.response && item.type !== 'open_ended'
       ? [el('p', t('yourResponse') + ' · ' + item.response)] : []),
     ...(aggregate ? [aggregate] : []),
     ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
