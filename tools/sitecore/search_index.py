@@ -16,6 +16,9 @@ SKIP_NAMES = {
     "onboarding.html",
     "sensei-hub.html",
     "sensei-join.html",
+    "auth-callback.html",
+    "dashboard.html",
+    "reset-password.html",
     "delete-account.html",
     "refresh-site.html",
 }

@@ -11,6 +11,11 @@ from urllib.parse import quote, unquote, urlsplit, urlunsplit
 PRODUCTION_ORIGIN = "https://app.aponar-nihon.workers.dev"
 DEFAULT_LANGUAGE = "bn"
 SUPPORTED_LANGUAGES = ("ja", "en", "vi", "ne", "hi", "ur", "my", "zh", "si", "fil", "id", "ar", "ml")
+# Google only accepts ISO 639-1 (two-letter) hreflang values. Filipino's
+# ISO 639-1 code is "tl" (Tagalog); "fil" is ISO 639-2 and is ignored.
+# Only the emitted hreflang value changes — /fil/ URLs, language packs and
+# html lang="fil" (valid BCP 47) stay exactly as they are.
+HREFLANG_VALUE_OVERRIDES = {"fil": "tl"}
 RTL_LANGUAGES = {"ur", "ar"}
 BRAND_RE = re.compile(r"আপনার নিহোন|Aponar Nihon|あなたの日本(?!語)", re.IGNORECASE)
 BENGALI_RE = re.compile(r"[\u0980-\u09FF]")
@@ -555,7 +560,8 @@ def _localize_metadata(document: str, language: str, entries: dict[str, str]) ->
 def _inject_alternates(document: str, alternates: list[tuple[str, str]]) -> str:
     cleaned = ALTERNATE_RE.sub("", document)
     tags = "\n".join(
-        f'<link rel="alternate" hreflang="{html_lib.escape(language, quote=True)}" '
+        f'<link rel="alternate" '
+        f'hreflang="{html_lib.escape(HREFLANG_VALUE_OVERRIDES.get(language, language), quote=True)}" '
         f'href="{html_lib.escape(url, quote=True)}">'
         for language, url in alternates
     )
@@ -666,5 +672,25 @@ def build_localized_pages(root: Path) -> tuple[int, int, int]:
                 encoding="utf-8",
                 newline="\n",
             )
+
+    # Bangla-only pages (no reviewed packs, e.g. n3-passage, sensei-projector)
+    # still declare themselves: x-default + bn pointing at their own URL, so
+    # search engines see a complete, self-referencing cluster instead of none.
+    # Archive snapshots and the Google verification token file are not pages.
+    for source_page in page_by_key.values():
+        if source_page in clusters:
+            continue
+        rel = source_page.relative_to(root)
+        if "archive" in rel.parts or source_page.name.startswith("google"):
+            continue
+        url = _url_for(source_page, root)
+        document = source_page.read_text(encoding="utf-8")
+        source_page.write_text(
+            _inject_alternates(
+                document, [("x-default", url), (DEFAULT_LANGUAGE, url)]
+            ),
+            encoding="utf-8",
+            newline="\n",
+        )
 
     return generated, len(clusters), translated_nodes

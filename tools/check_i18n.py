@@ -4,7 +4,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from sitecore.locales import localized_route_for_page
+from sitecore.locales import HREFLANG_VALUE_OVERRIDES, localized_route_for_page
 
 ROOT = Path(__file__).resolve().parents[1]
 SUPPORTED = ("bn", "ja", "en", "vi", "ne", "hi", "ur", "my", "zh", "si", "fil", "id", "ar", "ml")
@@ -173,7 +173,8 @@ def main() -> int:
                 raise SystemExit(f"Wrong document locale on {localized.relative_to(site)}")
             if f'data-language-preset="{code}"' not in html:
                 raise SystemExit(f"Missing locale bootstrap on {localized.relative_to(site)}")
-            if f'hreflang="{code}"' not in html or 'hreflang="x-default"' not in html:
+            hreflang_value = HREFLANG_VALUE_OVERRIDES.get(code, code)
+            if f'hreflang="{hreflang_value}"' not in html or 'hreflang="x-default"' not in html:
                 raise SystemExit(f"Missing hreflang cluster on {localized.relative_to(site)}")
             localized_checked += 1
 
