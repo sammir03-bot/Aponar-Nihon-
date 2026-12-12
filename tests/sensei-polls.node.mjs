@@ -9,7 +9,7 @@ const question = (question_type, options = []) => ({
   key: null, explanation: 'private explanation'
 });
 
-async function setup(t, questions, mode = 'self') {
+async function setup(t, questions, mode = 'self', settings = {}) {
   const quiz = id(), host = id(), player = id();
   const backend = senseiBackend(new Map([[quiz, { title: 'Test', status: 'published', questions }]]));
   t.after(() => backend.close());
@@ -22,11 +22,11 @@ async function setup(t, questions, mode = 'self') {
     const result = await r.json();
     assert.equal(r.status, status, action + ' ' + JSON.stringify(result));
     if (token !== host) {
-      assert.doesNotMatch(JSON.stringify(result), /private |answer_text|question_answer_keys|correct_option_id|accepted_alternatives|playerId|"secret"|"host"|"players"|"explanation"|"answer":/);
+      assert.doesNotMatch(JSON.stringify(result), /private |answer_text|question_answer_keys|correct_option_id|correctId|accepted_alternatives|playerId|"secret"|"host"|"players"|"explanation"|"answer":/);
     }
     return result;
   }
-  pin = (await request(host, 'create', { quiz, mode })).pin;
+  pin = (await request(host, 'create', { quiz, mode, ...settings })).pin;
   await request(player, 'join', { nickname: 'Sam' });
   return { request, host, player, backend };
 }
@@ -128,4 +128,60 @@ test('self-paced reviews exclude previous players and Q&A, request cap counts UT
   await request(second, 'answer', { index: 0, answer: 'あ'.repeat(1500) }, 413);
   const state = await request(second, 'answer', { index: 0, answer: 'second' });
   assert.doesNotMatch(JSON.stringify(state), /first/);
+});
+
+test('practice checks only missed questions once and never changes the recorded grade', async t => {
+  const fill = { ...question('fill_blank'), points: 100,
+    key: { answer_text: 'private key', accepted_alternatives: ['でんしゃ'] } };
+  const options = ['Good', 'Bad'].map(option);
+  const mcq = { ...question('mcq', options), points: 100, key: { correct_option_id: options[0].id } };
+  const { request, player, backend } = await setup(t, [fill, mcq, question('scale')]);
+  const retry = { index: 0, answer: 'デンシャ' };
+  await request(player, 'retry', retry, 409);
+  await request(player, 'answer', { index: 0, answer: 'wrong' });
+  await request(player, 'answer', { index: 1, answer: options[0].id });
+  const finished = await request(player, 'answer', { index: 2, answer: '5' });
+  assert.deepEqual(finished.result, { score: 100, possible: 200 });
+  await request(id(), 'retry', retry, 404);
+  await request(player, 'retry', { index: 1, answer: options[1].id }, 409);
+  await request(player, 'retry', { index: 2, answer: '6' }, 409);
+  await request(player, 'retry', { index: 0, answer: '' }, 400);
+  const checked = await request(player, 'retry', retry);
+  assert.equal(checked.review[0].retryCorrect, true);
+  assert.equal(checked.review[0].correct, false);
+  assert.deepEqual(checked.result, finished.result);
+  await request(player, 'retry', retry, 409);
+  const attempts = [...backend.sessions.values()][0].sensei_attempts;
+  assert.equal(attempts.length, 1);
+  assert.equal(attempts[0].score, 100);
+  assert.equal(attempts[0].questions[0].response, undefined);
+});
+
+test('hidden reveal withholds ranks and keys and rematch resets practice and Q&A', async t => {
+  const options = ['First', 'Second'].map(option);
+  const mcq = { ...question('mcq', options), points: 100, key: { correct_option_id: options[0].id } };
+  const { request, player, host } = await setup(t, [mcq], 'live',
+    { teams: 2, auto: true, speed: true, hideAnswer: true });
+  for (const action of ['pause', 'skip', 'rematch']) await request(player, action, { index: 0 }, 404);
+  await request(player, 'ask', { text: 'Question' });
+  await request(host, 'start');
+  await request(host, 'pause', { index: 0 });
+  await request(player, 'answer', { index: 0, answer: options[0].id }, 409);
+  await request(host, 'pause', { index: 0 });
+  const state = await request(player, 'answer', { index: 0, answer: options[1].id });
+  assert.equal(state.reveal.correct, null);
+  assert.deepEqual(state.ranks, []);
+  assert.deepEqual(state.teamRanks, []);
+  assert.equal(state.ownRank, undefined);
+  assert.equal(state.reveal.aggregate.total, 1);
+  const retry = { index: 0, answer: options[0].id };
+  await request(player, 'retry', retry, 409);
+  await request(host, 'next', { index: 0 });
+  assert.equal((await request(player, 'retry', retry)).review[0].retryCorrect, true);
+  assert.deepEqual((await request(host, 'rematch')).qa, []);
+  await request(player, 'retry', retry, 409);
+  await request(host, 'start');
+  await request(host, 'skip', { index: 0 });
+  await request(host, 'next', { index: 0 });
+  assert.equal((await request(player, 'state')).review[0].retryCorrect, undefined);
 });

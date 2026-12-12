@@ -39,16 +39,21 @@
     import { mountProjector } from '/assets/js/sensei-projector.js';
     const i18n = window.AponarI18n;
     const pin = new URLSearchParams(location.search).get('pin') || '';
-    let token = '';
     try {
       const language = i18n.normalizeLanguage(
         localStorage.getItem('aponarNihonLanguage') || localStorage.getItem('senseiGuestLanguage'));
       if (language) i18n.setLanguage(language, { persistProfile: false });
-      token = localStorage.getItem('sensei-host:' + pin) || '';
     } catch { /* The view below reports a missing session. */ }
     const root = document.getElementById('projectorRoot');
-    if (/^\d{6}$/.test(pin) && token) {
-      mountProjector(root, { pin, token, i18n });
+    if (/^\d{6}$/.test(pin) && window.opener) {
+      function receive(event) {
+        if (event.origin !== location.origin || event.source !== window.opener ||
+            event.data?.pin !== pin || !event.data.token) return;
+        window.removeEventListener('message', receive);
+        mountProjector(root, { pin, token: event.data.token, i18n });
+      }
+      window.addEventListener('message', receive);
+      window.opener.postMessage('projector-ready', location.origin);
     } else {
       const message = document.createElement('p');
       message.textContent = i18n.t('play.missing');

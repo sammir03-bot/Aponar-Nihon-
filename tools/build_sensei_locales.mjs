@@ -27,7 +27,7 @@ const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.que
   'play.teamLeaderboard', 'play.retryWrong', 'play.practice', 'play.practiceDone', 'play.backToResults',
   'play.paused', 'play.classAnswers', 'play.questionImage', 'play.next', 'play.finish', 'play.missing', 'play.closed', 'play.removed', 'play.rate',
   'play.attempts', 'play.assignment', 'play.dueBy', 'play.maxAttempts', 'play.attemptsUsed',
-  'play.reportCard', 'play.classAverage', 'play.answersHiddenUntil', 'play.lookAtScreen',
+  'play.rematch', 'play.reportCard', 'play.classAverage', 'play.answersHiddenUntil', 'play.lookAtScreen',
   'play.choice', 'play.answered', 'play.progress', 'play.openProjector'];
 function select(pack, keys) {
   return Object.fromEntries(keys.map(key => {

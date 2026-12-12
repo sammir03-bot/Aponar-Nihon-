@@ -5,10 +5,8 @@ begin;
 -- change is assignments plus attempt linkage.
 --
 -- Rollout order: apply this migration BEFORE deploying the updated Worker.
--- The old Worker keeps working after it (sensei_create_room gains a defaulted
--- parameter and sensei_record_attempts ignores unknown attempt fields), but
--- the new Worker calls sensei_assignment_attempt_count /
--- sensei_assignment_average for assignment rooms, which only exist here.
+-- The existing six-argument room RPC stays intact. Homework uses a separate
+-- entry point and one durable room per assignment, including for retakes.
 
 create table public.sensei_assignments (
   id uuid primary key default gen_random_uuid(),
@@ -26,32 +24,30 @@ create index sensei_assignments_teacher on public.sensei_assignments(teacher_id)
 
 alter table public.sensei_assignments enable row level security;
 revoke all on public.sensei_assignments from public, anon, authenticated;
-grant select, insert, update, delete on public.sensei_assignments to authenticated;
+grant select, insert on public.sensei_assignments to authenticated;
 
 -- Teacher-owner only. Students never read this table (no anon grant); they
 -- see assignment title/deadline through the room snapshot instead, and
 -- answer keys stay in question_answer_keys as before.
 create policy read_own_assignments on public.sensei_assignments for select to authenticated
-  using (teacher_id = (select auth.uid()));
+  using (teacher_id = (select auth.uid())
+    and exists (select 1 from public.quizzes q where q.id = quiz_id and q.teacher_id = auth.uid()));
 create policy create_own_assignments on public.sensei_assignments for insert to authenticated
   with check (
     teacher_id = (select auth.uid())
-    and public.sensei_is_teacher()
+    -- The quizzes policy requires a non-anonymous, onboarded teacher owner.
     and deadline > now()
     and exists (select 1 from public.quizzes
       where id = quiz_id and teacher_id = (select auth.uid()) and status = 'published')
   );
-create policy update_own_assignments on public.sensei_assignments for update to authenticated
-  using (teacher_id = (select auth.uid()))
-  with check (teacher_id = (select auth.uid()));
-create policy delete_own_assignments on public.sensei_assignments for delete to authenticated
-  using (teacher_id = (select auth.uid()));
-
 -- A self-paced session can belong to one assignment. Existing sessions keep
 -- assignment_id null and behave exactly as before.
 alter table public.sensei_sessions
   add column assignment_id uuid references public.sensei_assignments(id) on delete set null;
-create index sensei_sessions_assignment on public.sensei_sessions(assignment_id);
+-- All assignment joins serialize in a single Durable Object. Do not expose
+-- an update grant that could change its quiz, deadline or attempt limit.
+create unique index sensei_sessions_assignment on public.sensei_sessions(assignment_id)
+  where assignment_id is not null;
 
 -- Attempts link back to the assignment and, when the student was signed in,
 -- to their account id (verified by the Worker against Supabase Auth).
@@ -63,49 +59,35 @@ alter table public.sensei_attempts
 create index sensei_attempts_assignment on public.sensei_attempts(assignment_id);
 create index sensei_attempts_student on public.sensei_attempts(student_id);
 
--- Room creation now optionally carries an assignment. The assignment must
--- belong to the calling teacher, match the quiz, and still be open; the
--- session deadline is taken from the assignment, never from the client.
--- The extra parameter has a default so the previous Worker (which does not
--- send it) keeps working unchanged.
-drop function public.sensei_create_room(uuid,text,text,timestamptz,boolean,uuid);
-create function public.sensei_create_room(target uuid, room_pin text, room_mode text,
-  room_deadline timestamptz, use_timer boolean, secret uuid, assignment uuid default null)
+-- This migration follows sensei_quiz_extras, which creates sensei_private.
+-- Reuse the existing teacher and quiz checks and keep the original API intact.
+create function sensei_private.create_assignment_room(target uuid, room_pin text,
+  use_timer boolean, secret uuid, assignment uuid)
 returns uuid language plpgsql security definer set search_path = '' as $$
-declare room_id uuid;
-declare assignment_deadline timestamptz;
+declare
+  room_id uuid;
+  due timestamptz;
 begin
-  if not exists (
-    select 1 from public.quizzes q join public.profiles p on p.id = q.teacher_id
-    where q.id = target and q.status = 'published' and q.teacher_id = auth.uid()
-      and p.active_mode = 'teacher' and p.onboarding_completed
-      and not coalesce((auth.jwt()->>'is_anonymous')::boolean, false)
-  ) then
+  select a.deadline into due from public.sensei_assignments a
+  where a.id = assignment and a.teacher_id = auth.uid() and a.quiz_id = target and a.deadline > now();
+  if due is null or not sensei_private.sensei_is_teacher() then
     raise insufficient_privilege;
   end if;
-  if assignment is not null then
-    if room_mode <> 'self' then
-      raise insufficient_privilege;
-    end if;
-    select a.deadline into assignment_deadline
-    from public.sensei_assignments a
-    where a.id = assignment and a.quiz_id = target and a.teacher_id = auth.uid()
-      and a.deadline > now();
-    if assignment_deadline is null then
-      raise insufficient_privilege;
-    end if;
-    room_deadline := assignment_deadline;
-  end if;
-  insert into public.sensei_sessions(quiz_id, pin, mode, deadline, timed, assignment_id)
-    values(target, room_pin, room_mode, room_deadline, use_timer, assignment)
-    returning id into room_id;
-  insert into public.sensei_room_credentials values (room_id, secret);
+  room_id := public.sensei_create_room(target, room_pin, 'self', due, use_timer, secret);
+  update public.sensei_sessions set assignment_id = assignment where id = room_id;
   return room_id;
 end;
 $$;
 
-revoke all on function public.sensei_create_room(uuid,text,text,timestamptz,boolean,uuid,uuid) from public, anon;
-grant execute on function public.sensei_create_room(uuid,text,text,timestamptz,boolean,uuid,uuid) to authenticated;
+create function public.sensei_create_assignment_room(target uuid, room_pin text,
+  use_timer boolean, secret uuid, assignment uuid)
+returns uuid language sql security invoker set search_path = ''
+as $$ select sensei_private.create_assignment_room($1, $2, $3, $4, $5) $$;
+
+revoke all on function sensei_private.create_assignment_room(uuid,text,boolean,uuid,uuid),
+  public.sensei_create_assignment_room(uuid,text,boolean,uuid,uuid) from public, anon, authenticated, service_role;
+grant execute on function sensei_private.create_assignment_room(uuid,text,boolean,uuid,uuid),
+  public.sensei_create_assignment_room(uuid,text,boolean,uuid,uuid) to authenticated;
 
 -- Attempt persistence: assignment_id is taken from the session row (never
 -- trusted from the payload), student_id comes from the Worker's verified
@@ -128,7 +110,8 @@ begin
   select s.assignment_id, a.max_attempts into session_assignment, attempt_limit
   from public.sensei_sessions s
   left join public.sensei_assignments a on a.id = s.assignment_id
-  where s.id = room_id;
+  where s.id = room_id
+  for update of s; -- serialize count and insert even on simultaneous flushes
   for attempt in
     select * from jsonb_to_recordset(attempts) a(id uuid, nickname text, score integer,
       possible integer, elapsed_ms bigint, completed_at timestamptz, questions jsonb,
@@ -150,7 +133,7 @@ begin
        assignment_id, student_id)
     values (attempt.id, room_id, attempt.nickname, attempt.score, attempt.possible,
       attempt.elapsed_ms, attempt.completed_at, attempt.questions,
-      session_assignment, attempt.student_id)
+      session_assignment, case when session_assignment is not null then attempt.student_id end)
     on conflict (id) do nothing;
   end loop;
   if finished then
@@ -159,34 +142,6 @@ begin
 end;
 $$;
 
--- How many attempts an identity has already used on an assignment. Called by
--- the Worker at join time (publishable key, no user session), so it is
--- security definer and returns only a count: no scores, no keys, no rows.
-create function public.sensei_assignment_attempt_count(
-  target_assignment uuid, target_student uuid, target_nickname text)
-returns integer language sql stable security definer set search_path = '' as $$
-  select count(*)::integer from public.sensei_attempts
-  where assignment_id = target_assignment
-    and case when target_student is not null
-      then student_id = target_student
-      else student_id is null
-        and lower(nickname) = lower(left(coalesce(target_nickname, ''), 40)) end;
-$$;
-
--- Class average for the student report card: aggregate only.
-create function public.sensei_assignment_average(target_assignment uuid)
-returns jsonb language sql stable security definer set search_path = '' as $$
-  select jsonb_build_object(
-    'count', count(*),
-    'percent', case when count(*) = 0 then null
-      else avg(score::double precision / possible) end)
-  from public.sensei_attempts
-  where assignment_id = target_assignment and possible > 0;
-$$;
-
-revoke all on function public.sensei_assignment_attempt_count(uuid,uuid,text) from public;
-revoke all on function public.sensei_assignment_average(uuid) from public;
-grant execute on function public.sensei_assignment_attempt_count(uuid,uuid,text) to anon, authenticated;
-grant execute on function public.sensei_assignment_average(uuid) to anon, authenticated;
-
+-- Counts and class averages come from the single durable assignment room.
+-- No anonymous identity lookup or class statistics RPC is needed.
 commit;

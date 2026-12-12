@@ -68,22 +68,13 @@ export function senseiBackend(quizzes, assignments = new Map()) {
       return Response.json(assignment ? [assignment] : []);
     }
     const input = JSON.parse(options.body);
-    if (url.pathname.endsWith('/sensei_assignment_attempt_count')) {
-      const attempts = [...sessions.values()].flatMap(session => session.sensei_attempts)
-        .filter(attempt => attempt.assignment_id === input.target_assignment &&
-          (input.target_student ? attempt.student_id === input.target_student
-            : !attempt.student_id &&
-              attempt.nickname.toLowerCase() === String(input.target_nickname).toLowerCase()));
-      return Response.json(attempts.length);
+    if (url.pathname.endsWith('/sensei_create_assignment_room')) {
+      const assignment = assignments.get(input.assignment);
+      if (!assignment || assignment.quiz_id !== input.target) return new Response('', { status: 403 });
+      input.room_mode = 'self';
+      input.room_deadline = assignment.deadline;
     }
-    if (url.pathname.endsWith('/sensei_assignment_average')) {
-      const attempts = [...sessions.values()].flatMap(session => session.sensei_attempts)
-        .filter(attempt => attempt.assignment_id === input.target_assignment && attempt.possible > 0);
-      return Response.json({ count: attempts.length,
-        percent: attempts.length
-          ? attempts.reduce((sum, a) => sum + a.score / a.possible, 0) / attempts.length : null });
-    }
-    if (url.pathname.endsWith('/sensei_create_room')) {
+    if (/\/sensei_create_(assignment_)?room$/.test(url.pathname)) {
       if (auth !== 'Bearer test') return new Response('', { status: 403 });
       if ([...sessions.values()].some(session => session.pin === input.room_pin)) return new Response('', { status: 409 });
       const id = crypto.randomUUID();
@@ -118,6 +109,7 @@ export function senseiBackend(quizzes, assignments = new Map()) {
   };
   return {
     sessions, payloads,
+    request: request => handleSensei(request, {}, namespace),
     async route(route) {
       const request = route.request();
       const result = await handleSensei(new Request(request.url(), {

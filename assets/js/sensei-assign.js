@@ -53,7 +53,11 @@ export async function assignments(root, row, back, i18n, shareDetails) {
   }
 
   function exportCsv(assignment) {
-    const escape = value => '"' + String(value ?? '').replaceAll('"', '""') + '"';
+    const escape = value => {
+      const text = String(value ?? '');
+      // Spreadsheet applications interpret formulas even in quoted CSV cells.
+      return '"' + (/^[\s\p{Cf}]*[=+@-]/u.test(text) ? "'" : '') + text.replaceAll('"', '""') + '"';
+    };
     const counts = new Map();
     const lines = [['student', 'score', 'possible', 'percent', 'attempt', 'completed_at']
       .map(escape).join(',')];
@@ -98,7 +102,7 @@ export async function assignments(root, row, back, i18n, shareDetails) {
           number(attempt.possible) + ' · ' + number(index + 1) + ' · ' + date(attempt.completed_at)));
         for (const question of attempt.questions || []) {
           detail.append(group('play-attempt-question', prompt(question.prompt, 'p'),
-            el('p', question.correct === null ? t('yourResponse') + ' · ' + (question.response || '—')
+            el('p', question.correct === null ? t('yourResponse') + ' · ' + (question.labels?.join(' → ') || question.response || '—')
               : question.correct ? t('correct') : t('incorrect'))));
         }
         card.append(detail);

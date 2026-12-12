@@ -16,6 +16,8 @@ export function mountGame(root, initial) {
   let draft = '';
   let qaDraft = '';
   let ranked = [];
+  let draftIndex;
+  const usedTiles = new Set();
   let practice = null;
   const host = Boolean(initial.host);
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
@@ -31,6 +33,13 @@ export function mountGame(root, initial) {
       state = await inFlight;
       if (stopped) return;
       if (action !== 'state') notice.textContent = '';
+      if (action === 'ask') {
+        qaDraft = '';
+        const input = root.querySelector('.play-qa-form input');
+        if (input) input.value = '';
+      }
+      if (state.phase !== 'finished') practice = null;
+      if (state.phase === 'lobby') draftIndex = undefined;
       const { now, ...visible } = state;
       const nextSignature = JSON.stringify(visible);
       if (signature !== nextSignature) {
@@ -48,7 +57,11 @@ export function mountGame(root, initial) {
     } finally {
       inFlight = null;
       clearTimeout(timeout);
-      if (!stopped && (host || state?.joined) &&
+      if (!stopped && state?.phase === 'finished' && state.assignment?.answersHidden) {
+        // Re-read server state at the release time, including for a long-open tab.
+        const delay = Math.max(1000, state.assignment.deadline - state.now);
+        timeout = setTimeout(() => send('state'), Math.min(delay, 2147483647));
+      } else if (!stopped && (host || state?.joined) &&
           (state?.phase !== 'finished' || state?.mode === 'live')) {
         timeout = setTimeout(() => send('state'),
           state?.phase === 'finished' ? 3000 : state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
@@ -82,7 +95,7 @@ export function mountGame(root, initial) {
           new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' })
             .format(new Date(state.assignment.deadline)) : ''), { class: 'poll-hint' }));
     }
-    if (q.media && !tiles) body.append(el('img', '', { src: q.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' }));
+    if (q.media && !tiles) body.append(el('img', '', { src: q.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
     if (state.ends) {
       const timer = el('div', '', { class: 'play-timer', 'aria-hidden': 'true' });
       const bar = el('span');
@@ -101,12 +114,18 @@ export function mountGame(root, initial) {
         }
       };
     }
-    if (host || state.answered) {
+    if (host || state.answered || state.paused) {
       body.append(el('p', state.paused ? t('paused') : t('waiting')));
       if (host) body.append(hostControls());
       return body;
     }
-    const submit = answer => { draft = ''; ranked = []; command('answer', { index, answer }); };
+    if (index !== draftIndex) {
+      draftIndex = index;
+      draft = '';
+      ranked = [];
+      usedTiles.clear();
+    }
+    const submit = answer => command('answer', { index, answer });
     if (q.type === 'scale') {
       body.append(el('p', t('scaleHint'), { class: 'poll-hint' }),
         group('play-scale', ...Array.from({ length: 10 }, (_, i) =>
@@ -156,14 +175,20 @@ export function mountGame(root, initial) {
     form.append(label);
     if (q.tiles.length) {
       input.readOnly = true;
-      const tiles = q.tiles.map(tile => button(tile, event => {
-        input.value += tile;
-        event.currentTarget.disabled = true;
-        submitButton.disabled = false;
-      }));
-      submitButton.disabled = true;
+      const tiles = q.tiles.map((tile, i) => {
+        const control = button(tile, () => {
+          usedTiles.add(i);
+          draft = input.value += tile;
+          control.disabled = true;
+          submitButton.disabled = false;
+        });
+        control.disabled = usedTiles.has(i);
+        return control;
+      });
+      submitButton.disabled = !draft;
       form.append(group('quiz-actions', ...tiles), button(t('clear'), () => {
-        input.value = '';
+        draft = input.value = '';
+        usedTiles.clear();
         tiles.forEach(tile => { tile.disabled = false; });
         submitButton.disabled = true;
       }));
@@ -181,13 +206,13 @@ export function mountGame(root, initial) {
   function hostControls() {
     const controls = group('quiz-actions play-host-controls');
     if (state.phase === 'question') {
-      controls.append(button(t('skipQuestion'), () => command('skip'), true));
+      controls.append(button(t('skipQuestion'), () => command('skip', { index: state.index }), true));
     } else if (state.phase === 'reveal' || state.phase === 'intermission') {
       controls.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'),
         () => command('next', { index: state.index }), true));
     }
     if (state.auto && ['question', 'reveal', 'intermission'].includes(state.phase)) {
-      controls.append(button(t(state.paused ? 'resume' : 'pause'), () => command('pause')));
+      controls.append(button(t(state.paused ? 'resume' : 'pause'), () => command('pause', { index: state.index })));
     }
     return controls;
   }
@@ -209,65 +234,49 @@ export function mountGame(root, initial) {
   }
 
   function startPractice() {
-    const wrong = (state.review || []).filter(item => item.correct === false);
-    if (!wrong.length) return;
-    practice = { items: wrong, index: 0, picked: null, correct: 0 };
+    const items = state.review.map((item, i) =>
+      item.correct === false && item.retryCorrect === undefined ? i : -1).filter(i => i >= 0);
+    if (!items.length) return;
+    practice = { items, index: 0 };
     render();
   }
 
   function renderPractice() {
-    const item = practice.items[practice.index];
-    if (!item) {
-      const done = panel(t('practiceDone'),
-        el('p', t('score') + ' · ' + number(practice.correct) + ' / ' + number(practice.items.length),
-          { class: 'play-score' }),
-        button(t('backToResults'), () => { practice = null; render(); }, true));
-      root.replaceChildren(done);
+    const { items, index } = practice;
+    if (index === items.length) {
+      const correct = items.filter(i => state.review[i].retryCorrect).length;
+      root.replaceChildren(panel(t('practiceDone'),
+        el('p', t('score') + ' · ' + number(correct) + ' / ' + number(items.length), { class: 'play-score' }),
+        button(t('backToResults'), () => { practice = null; render(); }, true)));
       return;
     }
+    const item = state.review[items[index]];
     const body = group('quiz-card play-screen',
-      el('p', t('practice') + ' · ' + number(practice.index + 1) + ' / ' + number(practice.items.length)),
+      el('p', t('practice') + ' · ' + number(index + 1) + ' / ' + number(items.length)),
       prompt(item.prompt));
-    if (item.media) body.append(el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy' }));
-    const feedback = practice.picked === null ? null : practice.picked === true;
-    if (item.options?.length) {
-      body.append(group('play-options', ...item.options.map(option => {
-        const control = button(displayOption(option, quiz), () => {
-          if (practice.picked !== null) return;
-          practice.picked = option.id === item.correctId;
-          if (practice.picked) practice.correct++;
+    if (item.media) body.append(el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', referrerpolicy: 'no-referrer' }));
+    const submit = answer => command('retry', { index: items[index], answer });
+    if (item.retryCorrect !== undefined) {
+      body.append(el('p', item.retryCorrect ? t('correct') : t('incorrect')),
+        button(t(index + 1 === items.length ? 'finish' : 'next'), () => {
+          practice.index++;
           render();
-        });
-        if (practice.picked !== null) {
-          control.disabled = true;
-          if (option.id === item.correctId) control.classList.add('primary');
-        }
-        return control;
-      })));
+        }, true));
+    } else if (item.options.length) {
+      body.append(group('play-options', ...item.options.map(option =>
+        button(displayOption(option, quiz), () => submit(option.id)))));
     } else {
       const form = el('form', '', { class: 'play-options' });
       const input = el('input', '', { maxlength: 500, autocomplete: 'off', required: '' });
-      form.append(field(t('answer'), input), button(t('submit'), () => {}, true));
-      form.querySelector('button').type = 'submit';
+      form.append(field(t('answer'), input),
+        el('button', t('submit'), { class: 'quiz-button primary', type: 'submit' }));
       form.addEventListener('submit', event => {
         event.preventDefault();
-        if (practice.picked !== null) return;
-        const normalize = value => value.normalize('NFKC').trim().toLowerCase().replace(/\s+/gu, '');
-        practice.picked = normalize(input.value) === normalize(item.answer?.text || '');
-        if (practice.picked) practice.correct++;
-        render();
+        if (input.value.trim()) submit(input.value);
       });
       body.append(form);
     }
-    if (feedback !== null) {
-      body.append(el('p', feedback ? t('correct') : t('incorrect') + ' · ' + t('correctAnswer') + ' ' + (item.answer?.text || '')));
-      if (item.explanation) body.append(el('p', item.explanation));
-      body.append(button(t(practice.index + 1 === practice.items.length ? 'finish' : 'next'), () => {
-        practice.index++;
-        practice.picked = null;
-        render();
-      }, true));
-    }
+    body.append(notice);
     root.replaceChildren(body);
   }
 
@@ -308,14 +317,12 @@ export function mountGame(root, initial) {
       const input = el('input', '', { maxlength: 300, autocomplete: 'off', required: '' });
       input.value = qaDraft;
       input.addEventListener('input', () => { qaDraft = input.value; });
-      form.append(field(t('askQuestion'), input), button(t('sendQuestion'), () => {}, true));
-      form.querySelector('button').type = 'submit';
+      form.append(field(t('askQuestion'), input),
+        el('button', t('sendQuestion'), { class: 'quiz-button primary', type: 'submit' }));
       form.addEventListener('submit', event => {
         event.preventDefault();
         if (!input.value.trim()) return;
-        const text = input.value.trim();
-        qaDraft = '';
-        command('ask', { text });
+        command('ask', { text: input.value.trim() });
       });
       area.append(form);
     }
@@ -333,7 +340,7 @@ export function mountGame(root, initial) {
       bar.style.width = Math.round(entry.answered / Math.max(1, state.count) * 100) + '%';
       area.append(group('poll-bar-row play-progress-row', el('span', entry.nickname),
         group('poll-bar-track', bar),
-        el('strong', number(entry.answered) + ' / ' + number(state.count) + ' · ' + number(entry.score))));
+        el('strong', number(entry.answered) + ' / ' + number(state.count) + (entry.score == null ? '' : ' · ' + number(entry.score)))));
     }
     return area;
   }
@@ -361,6 +368,9 @@ export function mountGame(root, initial) {
           .format(new Date(assignment.deadline))));
     }
     if (assignment.answersHidden) area.append(el('p', t('answersHiddenUntil'), { class: 'poll-hint' }));
+    if (!state.closed && initial.retake && (!assignment.maxAttempts || assignment.attemptsUsed < assignment.maxAttempts)) {
+      area.append(button(t('rematch'), initial.retake));
+    }
     return area;
   }
 
@@ -394,13 +404,15 @@ export function mountGame(root, initial) {
       body = panel(state.title, ...lobby);
     } else if (state.phase === 'question') body = question();
     else if (state.phase === 'reveal') {
-      body = panel(t(state.reveal?.hidden ? 'classAnswers' : 'correctAnswer'),
-        review([state.reveal]), rankings(false));
+      const title = state.reveal.hidden ? t('classAnswers') : state.reveal.aggregate ? t('pollResults')
+        : host ? t('correctAnswer') : quiz('question');
+      body = panel(title, review([state.reveal]));
+      if (state.ranks.length) body.append(rankings(false));
       const teams = teamRankings(false);
       if (teams) body.append(teams);
       if (host) body.append(hostControls());
     } else if (state.phase === 'intermission') {
-      body = panel(t('leaderboard'), rankings(false));
+      body = state.ranks.length ? panel(t('leaderboard'), rankings(false)) : panel(t('waiting'));
       const teams = teamRankings(false);
       if (teams) body.append(teams);
       if (host) body.append(hostControls());
@@ -414,8 +426,7 @@ export function mountGame(root, initial) {
         if (teams) body.append(teams);
         body.append(rankings(true));
       }
-      if (!host && !state.assignment?.answersHidden &&
-          state.review?.some(item => item.correct === false)) {
+      if (!host && !state.assignment?.answersHidden && state.review?.some(item => item.correct === false && item.retryCorrect === undefined)) {
         body.append(button(t('retryWrong'), startPractice, true));
       }
       if (host && state.mode === 'live') {
@@ -430,8 +441,17 @@ export function mountGame(root, initial) {
     body.append(notice);
     if (host && state.mode === 'live') {
       body.append(button(t('openProjector'), () => {
-        try { localStorage.setItem('sensei-host:' + pin, token); } catch { /* Same-tab fallback below. */ }
-        window.open('/sensei-projector.html?pin=' + pin, '_blank');
+        // Transfer the host capability only to this same-origin popup, in memory.
+        const popup = window.open('/sensei-projector.html?pin=' + pin, '_blank');
+        if (!popup) { notice.textContent = sensei('error'); return; }
+        const ready = event => {
+          if (event.source !== popup || event.origin !== location.origin ||
+              event.data !== 'projector-ready' || stopped) return;
+          window.removeEventListener('message', ready);
+          popup.postMessage({ pin, token }, location.origin);
+        };
+        window.addEventListener('message', ready);
+        setTimeout(() => window.removeEventListener('message', ready), 30000);
       }));
     }
     if (host) body.append(button(t('back'), () => {
@@ -443,12 +463,14 @@ export function mountGame(root, initial) {
       (state.phase === 'question' || state.phase === 'reveal');
     root.replaceChildren(body);
     if (firstQuestion) {
-      const heading = body.querySelector('h2');
-      heading.tabIndex = -1;
-      heading.focus();
+      const heading = body.querySelector('h2, .poll-hint');
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus();
+      }
     }
   }
 
   render();
-  if (state?.phase !== 'finished') send('state');
+  if (state?.phase !== 'finished' || state.mode === 'live' || state.assignment?.answersHidden) send('state');
 }

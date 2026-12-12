@@ -81,11 +81,16 @@ function report(error) {
 
 // Signed-in students are identified by their Supabase access token so the
 // server can enforce assignment attempt limits per account.
-function authHeader() {
+function session() {
   try {
     const session = JSON.parse(localStorage.getItem('sb-xgudgxnkolpqfovfmijl-auth-token'));
-    return session?.access_token ? 'Bearer ' + session.access_token : undefined;
+    return session?.access_token ? session : null;
   } catch { return undefined; }
+}
+
+function playerKey(pin) {
+  const account = session();
+  return 'sensei-player:' + pin + (account ? ':' + (account.user?.id || 'signed-in') : '');
 }
 
 let admitted;
@@ -107,7 +112,10 @@ async function openGame(pin, token, state) {
   const mode = state.mode === 'live' ? 'live' : 'play';
   history.replaceState(null, '', '/sensei/' + mode + '/' + pin);
   document.body.classList.remove('sensei-join');
-  mountGame(root, { pin, token, state, i18n: { t: key => text[key], getLanguage: () => language } });
+  mountGame(root, { pin, token, state, retake() {
+    try { localStorage.removeItem(playerKey(pin)); } catch { /* Storage may be disabled. */ }
+    location.reload();
+  }, i18n: { t: key => text[key], getLanguage: () => language } });
 }
 
 form.addEventListener('submit', async event => {
@@ -119,12 +127,13 @@ form.addEventListener('submit', async event => {
     return;
   }
   const pin = code.value;
-  const token = admitted?.pin === pin ? admitted.token : readToken('sensei-player:' + pin);
+  const token = admitted?.pin === pin ? admitted.token : readToken(playerKey(pin));
   submit.disabled = true;
   status.textContent = '';
   try {
+    const account = assignment && session();
     const state = admitted?.pin === pin ? admitted.state
-      : await api({ action: 'join', pin, token, nickname: nickname.value }, authHeader());
+      : await api({ action: 'join', pin, token, nickname: nickname.value }, account ? 'Bearer ' + account.access_token : undefined);
     await openGame(pin, token, state);
   } catch (error) {
     report(error);
@@ -137,15 +146,23 @@ form.addEventListener('submit', async event => {
 // this device already has a player token for the PIN.
 function peek(pin) {
   let previous;
-  try { previous = localStorage.getItem('sensei-player:' + pin); } catch { /* Rejoin manually. */ }
-  if (previous) submit.disabled = true;
+  try { previous = localStorage.getItem(playerKey(pin)); } catch { /* Rejoin manually. */ }
+  submit.disabled = true;
+  assignment = null;
   api({ action: 'state', pin, token: previous || crypto.randomUUID() }).then(state => {
+    if (pin !== code.value) return;
     if (state.joined && previous) return openGame(pin, previous, state);
     assignment = state.assignment;
     label();
   }).catch(error => { if (previous) report(error); })
     .finally(() => { submit.disabled = false; });
 }
+
+code.addEventListener('input', () => {
+  assignment = null;
+  label();
+  if (!details.hidden && /^\d{6}$/.test(code.value)) peek(code.value);
+});
 
 if (/^\d{6}$/.test(routePin ?? '')) {
   code.value = routePin;

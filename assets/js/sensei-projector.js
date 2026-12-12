@@ -2,7 +2,7 @@ import { el, group, button, prompt, panel, api, displayOption, tileShapes } from
 import { revealCard } from './sensei-review.js';
 
 // Host-only big-screen view for a live session. Opened with the host token
-// (handed over via localStorage by the host game view), it polls the same
+// (handed over by the host window), it polls the same
 // room state and renders large type: question + tiles, live answer count,
 // reveal distribution and leaderboard. Student phones never load this file.
 export function mountProjector(root, { pin, token, i18n }) {
@@ -45,7 +45,7 @@ export function mountProjector(root, { pin, token, i18n }) {
       start.disabled = !state.players?.length;
       area.append(start);
     } else if (state.phase === 'question') {
-      area.append(button(t('skipQuestion'), () => send('skip'), true));
+      area.append(button(t('skipQuestion'), () => send('skip', { index: state.index }), true));
     } else if (state.phase === 'reveal' || state.phase === 'intermission') {
       area.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'),
         () => send('next', { index: state.index }), true));
@@ -53,7 +53,7 @@ export function mountProjector(root, { pin, token, i18n }) {
       area.append(button(t('rematch'), () => send('rematch'), true));
     }
     if (state.auto && ['question', 'reveal', 'intermission'].includes(state.phase)) {
-      area.append(button(t(state.paused ? 'resume' : 'pause'), () => send('pause')));
+      area.append(button(t(state.paused ? 'resume' : 'pause'), () => send('pause', { index: state.index })));
     }
     return area;
   }
@@ -108,7 +108,7 @@ export function mountProjector(root, { pin, token, i18n }) {
         prompt(q.prompt));
       if (q.media) {
         body.append(el('img', '', { src: q.media, alt: t('questionImage'),
-          class: 'play-question-image projector-image', loading: 'lazy' }));
+          class: 'play-question-image projector-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
       }
       if (state.ends) body.append(el('p', '', { class: 'projector-timer' }));
       if (['mcq', 'true_false', 'poll', 'ranking'].includes(q.type)) {
@@ -126,8 +126,11 @@ export function mountProjector(root, { pin, token, i18n }) {
           el('span', entry.nickname, { class: 'poll-word' }))));
       }
     } else if (state.phase === 'reveal') {
-      body = panel(t(state.reveal?.hidden ? 'classAnswers' : 'correctAnswer'),
-        revealCard(state.reveal, t, quiz));
+      // The host can read free text privately. Never project unmoderated replies.
+      const item = state.reveal;
+      const personal = ['word_cloud', 'open_ended'].includes(item.type);
+      body = panel(t(item.hidden ? 'classAnswers' : item.aggregate ? 'pollResults' : 'correctAnswer'),
+        revealCard(personal ? { ...item, aggregate: undefined } : item, t, quiz));
       const board = ranks(false);
       if (board) body.append(board);
     } else if (state.phase === 'intermission') {
