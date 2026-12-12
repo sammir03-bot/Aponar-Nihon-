@@ -174,7 +174,8 @@ test('reviewed packs have crawlable locale URLs and hreflang metadata', async ({
     'href',
     'https://app.aponar-nihon.workers.dev/n5'
   );
-  await expect(page.locator('link[rel="alternate"][hreflang="fil"]')).toHaveAttribute(
+  // Google accepts only ISO 639-1 hreflang values: Filipino is "tl", URL stays /fil/.
+  await expect(page.locator('link[rel="alternate"][hreflang="tl"]')).toHaveAttribute(
     'href',
     'https://app.aponar-nihon.workers.dev/fil/n5/'
   );

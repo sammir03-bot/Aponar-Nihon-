@@ -4,6 +4,7 @@ import datetime
 import html as html_lib
 import os
 import re
+import subprocess
 from pathlib import Path
 from urllib.parse import quote
 
@@ -102,16 +103,26 @@ def apply_seo_metadata(root: Path) -> tuple[int, int, int, bool]:
                 updated = _inject_head_snippet(updated, snippet)
                 if updated != prior:
                     canonical_count += 1
-        elif not re.search(
-            r'<meta\b[^>]*name=["\']robots["\'][^>]*>', updated, flags=re.IGNORECASE
-        ):
-            prior = updated
-            updated = _inject_head_snippet(
+        else:
+            # Non-indexable pages must not declare a canonical: canonical +
+            # noindex are conflicting signals, and some source pages (e.g.
+            # dashboard) ship a self-canonical that would survive otherwise.
+            updated = re.sub(
+                r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>\s*',
+                "",
                 updated,
-                '<meta name="robots" content="noindex,nofollow">',
+                flags=re.IGNORECASE,
             )
-            if updated != prior:
-                noindex_count += 1
+            if not re.search(
+                r'<meta\b[^>]*name=["\']robots["\'][^>]*>', updated, flags=re.IGNORECASE
+            ):
+                prior = updated
+                updated = _inject_head_snippet(
+                    updated,
+                    '<meta name="robots" content="noindex,nofollow">',
+                )
+                if updated != prior:
+                    noindex_count += 1
 
         if page.name == "index.html" and page.parent == root and token:
             verification = (
@@ -160,21 +171,69 @@ def _declared_alternates(document: str) -> list[tuple[str, str]]:
     return alternates
 
 
+def _git_commit_dates(source_root: Path) -> dict[str, str]:
+    """Latest commit date (YYYY-MM-DD) per repo-relative path, from git log.
+
+    Source-file mtimes are useless in CI: checkout stamps every file with
+    the build date, so every page claimed to change on deploy day. Commit
+    dates survive checkout (the deploy workflow uses fetch-depth: 0).
+    Returns {} when git history is unavailable, so callers can fall back.
+    """
+    try:
+        result = subprocess.run(
+            [
+                "git",
+                "-C",
+                str(source_root),
+                "log",
+                "--date=short",
+                "--format=commit %cs",
+                "--name-only",
+            ],
+            capture_output=True,
+            text=True,
+            timeout=120,
+            check=False,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    if result.returncode != 0:
+        return {}
+    dates: dict[str, str] = {}
+    current = ""
+    for line in result.stdout.splitlines():
+        if line.startswith("commit "):
+            current = line[len("commit ") :].strip()
+        elif line.strip() and current:
+            # git log is newest-first: first sighting is the latest change.
+            dates.setdefault(line.strip(), current)
+    return dates
+
+
 def _lastmod_map(root: Path, source_root: Path) -> dict[Path, str]:
-    """Honest lastmod per built page, derived from source-file mtimes.
+    """Honest lastmod per built page, derived from source change dates.
 
     A page's content changes when its sources change: for a Bangla page that
     is the master HTML file itself; for a localized page it is the master or
-    that language's reviewed pack, whichever changed most recently. Build
-    timestamps are never used — localized files are rewritten on every build,
-    so their own mtimes would claim a change that did not happen.
+    that language's reviewed pack, whichever changed most recently. Dates come
+    from git commit history (see _git_commit_dates); file mtimes are only a
+    fallback for files git does not know. Build timestamps are never used —
+    localized files are rewritten on every build, so their own mtimes would
+    claim a change that did not happen.
     """
+    git_dates = _git_commit_dates(source_root)
 
-    def stamp(path: Path) -> float:
+    def stamp(path: Path) -> str:
         try:
-            return path.stat().st_mtime
+            rel = path.relative_to(source_root).as_posix()
+        except ValueError:
+            rel = ""
+        if rel in git_dates:
+            return git_dates[rel]
+        try:
+            return datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()
         except OSError:
-            return 0.0
+            return ""
 
     route_master: dict[str, tuple[Path, str]] = {}
     for page in sorted(source_root.rglob("*.html")):
@@ -212,10 +271,10 @@ def _lastmod_map(root: Path, source_root: Path) -> dict[Path, str]:
                     candidates.append(pack)
         else:
             candidates.append(source_root / rel)
-        mtimes = [stamp(candidate) for candidate in candidates]
-        mtimes = [mtime for mtime in mtimes if mtime > 0]
-        if mtimes:
-            lastmods[page] = datetime.date.fromtimestamp(max(mtimes)).isoformat()
+        dates = [stamp(candidate) for candidate in candidates]
+        dates = [date for date in dates if date]
+        if dates:
+            lastmods[page] = max(dates)
     return lastmods
 
 
@@ -250,13 +309,31 @@ def build_sitemap(root: Path, source_root: Path | None = None) -> int:
     return len(pages)
 
 
+AI_SEARCH_CRAWLERS = (
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "PerplexityBot",
+    "Google-Extended",
+)
+
+
 def build_robots(root: Path) -> None:
-    (root / "robots.txt").write_text(
-        "User-agent: *\n"
-        "Allow: /\n"
-        f"Sitemap: {PRODUCTION_ORIGIN}/sitemap.xml\n",
-        encoding="utf-8",
-    )
+    # Auth/account pages (auth-callback, dashboard, reset-password) are NOT
+    # disallowed here on purpose: they carry noindex meta tags, and a robots
+    # Disallow would stop crawlers from ever reading those tags. Allow crawl
+    # + noindex is Google's recommended combination for such pages.
+    lines = [
+        "User-agent: *",
+        "Allow: /",
+        "Disallow: /archive/",
+        "",
+    ]
+    for crawler in AI_SEARCH_CRAWLERS:
+        lines += [f"User-agent: {crawler}", "Allow: /", ""]
+    lines.append(f"Sitemap: {PRODUCTION_ORIGIN}/sitemap.xml")
+    (root / "robots.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def prepare_search_engine_files(
