@@ -1,5 +1,5 @@
 import { DurableObject } from 'cloudflare:workers';
-import { answerLabel, grade, shuffle, type Question } from './sensei-grading';
+import { answerLabel, grade, shuffle, UNGRADED, type Question } from './sensei-grading';
 
 const SUPABASE = 'https://xgudgxnkolpqfovfmijl.supabase.co';
 const KEY = 'sb_publishable_b9WQvx81-1YVhMFiI7T5XA_KE1mAbhd';
@@ -18,7 +18,8 @@ function database(path: string, auth?: string, body?: unknown) {
 
 type Phase = 'lobby' | 'question' | 'reveal' | 'finished';
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
-  index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null };
+  index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
+  text?: string; qa?: string };
 
 interface Player {
   id: string;
@@ -37,7 +38,7 @@ interface Attempt {
   possible: number;
   elapsed_ms: number;
   completed_at: string;
-  questions: { id: string; prompt: string; correct: boolean | null }[];
+  questions: { id: string; prompt: string; type: string; correct: boolean | null; response?: string; labels?: string[] }[];
 }
 interface Room {
   id: string;
@@ -57,12 +58,19 @@ interface Room {
   removed: string[];
   pending: Attempt[];
   finishPending: boolean;
+  qa: { id: string; playerId: string; nickname: string; text: string; shown: boolean; at: number }[];
 }
 
 function summarize(room: Room, player: Player, finished: number): Attempt {
   const questions = room.questions.map((q, i) => ({
-    id: q.id, prompt: q.question_text,
-    correct: q.question_type === 'poll' ? null : grade(q, player.answers[i] ?? null)
+    id: q.id, prompt: q.question_text, type: q.question_type,
+    correct: UNGRADED.has(q.question_type) ? null : grade(q, player.answers[i] ?? null),
+    // Only polls need a stored response. Snapshot labels so later quiz edits
+    // cannot change the meaning of previous rankings or votes.
+    ...(UNGRADED.has(q.question_type) && player.answers[i] ? {
+      response: player.answers[i]!,
+      labels: selectedLabels(q, player.answers[i]!)
+    } : {})
   }));
   return {
     id: player.id, nickname: player.nickname,
@@ -91,10 +99,88 @@ function publicQuestion(q: Question, i: number, player?: Player) {
   };
 }
 
-function revealed(q: Question, answer: string | null) {
+function selectedLabels(q: Question, value: string) {
+  if (q.question_type !== 'ranking' && q.question_type !== 'poll') return undefined;
+  return value.split(',').map(id => q.question_options.find(option => option.id === id)?.option_text ?? '');
+}
+
+function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
+  // Only the host may see classmates' free text. Self-paced reviews are individual.
+  const personal = room.mode === 'self' || q.question_type === 'open_ended' || q.question_type === 'word_cloud';
+  const participants = viewer && personal ? [viewer] : Object.values(room.players);
+  const answers = participants
+    .map(p => ({ nickname: p.nickname, value: p.answers[index] ?? null }))
+    .filter((a): a is { nickname: string; value: string } => a.value !== null && a.value !== '');
+  const total = answers.length;
+  if (q.question_type === 'word_cloud') {
+    const counts = new Map<string, { text: string; count: number }>();
+    for (const { value } of answers) {
+      const key = value.toLowerCase();
+      const entry = counts.get(key) || { text: value, count: 0 };
+      entry.count++;
+      counts.set(key, entry);
+    }
+    return { kind: q.question_type, total,
+      words: [...counts.values()].sort((a, b) => b.count - a.count || a.text.localeCompare(b.text)).slice(0, 60) };
+  }
+  if (q.question_type === 'open_ended') {
+    return { kind: q.question_type, total,
+      answers: answers.slice(0, 100).map(({ nickname, value }) => ({ nickname, text: value })) };
+  }
+  if (q.question_type === 'ranking') {
+    const items = q.question_options.map(option => {
+      const ranks = answers.map(({ value }) => value.split(',').indexOf(option.id) + 1).filter(rank => rank > 0);
+      return { text: option.option_text, count: ranks.length,
+        average: ranks.length ? ranks.reduce((sum, rank) => sum + rank, 0) / ranks.length : null };
+    }).sort((a, b) => (a.average ?? 99) - (b.average ?? 99));
+    return { kind: q.question_type, total, items };
+  }
+  if (q.question_type === 'scale') {
+    const values = answers.map(({ value }) => Number(value)).filter(value => value >= 1 && value <= 10);
+    const distribution = Array.from({ length: 10 }, (_, i) => values.filter(value => value === i + 1).length);
+    return { kind: q.question_type, total: values.length, distribution,
+      average: values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null };
+  }
+  if (q.question_type === 'poll') {
+    return { kind: q.question_type, total, items: q.question_options.map(option => ({
+      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length })) };
+  }
+  return undefined;
+}
+
+function plainText(value: unknown, limit: number): string | undefined {
+  // Check before normalization. PostgreSQL jsonb cannot store NUL or unpaired surrogates.
+  if (typeof value !== 'string' || [...value].length > limit ||
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\p{Cs}\u202a-\u202e\u2066-\u2069]|<\s*[!/?a-z][^>]*>/iu.test(value)) return;
+  const text = value.trim().replace(/\s+/gu, ' ');
+  return /[^\s\p{Cf}\p{M}]/u.test(text) ? text : undefined;
+}
+
+function validAnswer(q: Question, answer: unknown): string | undefined {
+  if (typeof answer !== 'string') return;
+  if (q.question_type === 'word_cloud') return plainText(answer, 40);
+  if (q.question_type === 'open_ended') return plainText(answer, 300);
+  if (q.question_type === 'scale') return /^(?:[1-9]|10)$/.test(answer) ? answer : undefined;
+  if (q.question_type === 'ranking') {
+    const ids = answer.split(',');
+    const options = q.question_options;
+    return options.length >= 2 && options.length <= 6 && ids.length === options.length &&
+      new Set(ids).size === ids.length && ids.every(id => options.some(o => o.id === id)) ? answer : undefined;
+  }
+  if (q.question_type === 'fill_blank') return answer.length <= 500 && answer.trim() ? answer : undefined;
+  return q.question_options.some(option => option.id === answer) ? answer : undefined;
+}
+
+function revealed(room: Room, q: Question, index: number, viewer?: Player) {
+  const answer = viewer?.answers[index] ?? null;
+  const poll = UNGRADED.has(q.question_type);
   return {
-    prompt: q.question_text, type: q.question_type, answer: answerLabel(q),
-    explanation: q.explanation, correct: q.question_type === 'poll' ? null : grade(q, answer)
+    prompt: q.question_text, type: q.question_type,
+    // Never copy answer labels, explanations or persisted attempts into guest JSON.
+    ...(!viewer && !poll ? { answer: answerLabel(q), explanation: q.explanation } : {}),
+    correct: poll || !viewer ? null : grade(q, answer),
+    response: poll && answer ? selectedLabels(q, answer)?.join(' → ') ?? answer : undefined,
+    aggregate: poll ? aggregate(room, q, index, viewer) : undefined
   };
 }
 
@@ -108,6 +194,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
       .sort((a, b) => b.score - a.score || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
       .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
     : [];
+  const result = player?.finished ? summarize(room, player, player.finished) : undefined;
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
   return {
     title: room.title, mode: room.mode, phase, index, ends, now, count: room.questions.length,
@@ -115,11 +202,15 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     joined: Boolean(player), answered: player ? player.answers.length > index : false,
     players: host ? Object.values(room.players).map(({ id, nickname }) => ({ id, nickname })) : undefined,
     question: phase === 'question' && (player || host) ? publicQuestion(question, index, player) : undefined,
-    reveal: phase === 'reveal' && (player || host) ? revealed(question, player?.answers[index] ?? null) : undefined,
+    reveal: phase === 'reveal' && (player || host) ? revealed(room, question, index, player) : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
     ownRank,
-    result: player?.finished ? summarize(room, player, player.finished) : undefined,
-    review: phase === 'finished' && player ? room.questions.map((q, i) => revealed(q, player.answers[i] ?? null)) : undefined
+    result: result ? { score: result.score, possible: result.possible } : undefined,
+    review: phase === 'finished' && player
+      ? room.questions.map((q, i) => revealed(room, q, i, player)) : undefined,
+    qa: room.mode === 'live' && phase !== 'finished' && (host || player)
+      ? (room.qa || []).filter(item => host || item.shown).map(({ id, nickname, text, shown }) => ({ id, nickname, text, shown }))
+      : undefined
   };
 }
 
@@ -210,13 +301,14 @@ export class SenseiRoom extends DurableObject<Env> {
   }
 
   private update(room: Room, input: Command, now: number): Response {
+    room.qa ??= [];
     let player = room.players[input.token];
     const host = input.token === room.host;
     if (room.removed.includes(input.token)) return fail('removed', 403);
-    if (['lock', 'remove', 'start', 'next'].includes(input.action) && !host) return fail('missing', 404);
+    if (['lock', 'remove', 'start', 'next', 'qaToggle'].includes(input.action) && !host) return fail('missing', 404);
     if (input.action === 'join' && !player && !host) {
-      const name = typeof input.nickname === 'string' ? input.nickname.trim() : '';
-      if (!name || [...name].length > 40) return fail('invalid');
+      const name = plainText(input.nickname, 40);
+      if (!name) return fail('invalid');
       if (room.locked || (room.mode === 'live' && room.phase !== 'lobby') || (room.deadline && now >= room.deadline)) {
         return fail('closed', 409);
       }
@@ -238,21 +330,37 @@ export class SenseiRoom extends DurableObject<Env> {
     if (input.action === 'answer') {
       if (!player) return fail('missing', 404);
       const index = room.mode === 'live' ? room.index : player.index;
-      if (input.index === index && !player.finished &&
-          (room.mode === 'self' || (room.phase === 'question' && player.answers.length <= index))) {
-        const q = room.questions[index];
-        const answer = input.answer ?? null;
-        if (answer !== null && (typeof answer !== 'string' || answer.length > 500 ||
-            (q.question_type !== 'fill_blank' && !q.question_options.some(o => o.id === answer)))) return fail('invalid');
-        if (room.mode === 'self') this.nextSelf(room, player, player.ends && now >= player.ends ? null : answer, now);
-        else {
-          player.answers.push(answer);
-          if (Object.values(room.players).every(p => p.answers.length > index)) {
-            room.phase = 'reveal';
-            room.ends = null;
-          }
+      if (!Number.isInteger(input.index) || input.index !== index) return fail('invalid');
+      if (player.finished || (room.mode === 'live' && (room.phase !== 'question' || player.answers.length > index))) {
+        return fail('closed', 409);
+      }
+      const answer = validAnswer(room.questions[index], input.answer);
+      if (answer === undefined) return fail('invalid');
+      if (room.mode === 'self') this.nextSelf(room, player, player.ends && now >= player.ends ? null : answer, now);
+      else {
+        player.answers.push(answer);
+        if (Object.values(room.players).every(p => p.answers.length > index)) {
+          room.phase = 'reveal';
+          room.ends = null;
         }
       }
+    }
+    if (input.action === 'ask') {
+      if (!player || room.mode !== 'live' || room.phase === 'finished') return fail('missing', 404);
+      const text = plainText(input.text, 300);
+      if (!text) return fail('invalid');
+      if (room.qa.length >= 100 || room.qa.filter(item => item.playerId === player.id).length >= 10) {
+        return fail('closed', 409);
+      }
+      room.qa.push({ id: crypto.randomUUID(), playerId: player.id, nickname: player.nickname, text, shown: false, at: now });
+    }
+    if (host && input.action === 'qaToggle') {
+      if (room.mode !== 'live' || room.phase === 'finished' || typeof input.qa !== 'string' || !uuid.test(input.qa)) {
+        return fail('invalid');
+      }
+      const item = room.qa.find(entry => entry.id === input.qa);
+      if (!item) return fail('missing', 404);
+      item.shown = !item.shown;
     }
     if (host && room.mode === 'live') {
       if (room.phase === 'lobby') {
@@ -261,6 +369,7 @@ export class SenseiRoom extends DurableObject<Env> {
           const target = Object.entries(room.players).find(([, p]) => p.id === input.player);
           if (target) {
             room.removed.push(target[0]);
+            room.qa = room.qa.filter(item => item.playerId !== target[1].id);
             delete room.players[target[0]];
           }
         }
@@ -294,13 +403,27 @@ export class SenseiRoom extends DurableObject<Env> {
 export async function handleSensei(request: Request, env: Env, rooms?: DurableObjectNamespace<SenseiRoom>) {
   if (request.method !== 'POST') return fail('invalid', 405);
   if (!rooms) return fail('unavailable', 503);
-  const raw = await request.text();
-  if (raw.length > 4096) return fail('invalid');
+  const reader = request.body?.getReader();
+  if (!reader) return fail('invalid');
   let input: Command;
-  try { input = JSON.parse(raw); } catch { return fail('invalid'); }
+  try {
+    const bytes = new Uint8Array(4096);
+    let size = 0;
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (size + value.length > bytes.length) {
+        await reader.cancel();
+        return fail('invalid', 413);
+      }
+      bytes.set(value, size);
+      size += value.length;
+    }
+    input = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes.subarray(0, size)));
+  } catch { return fail('invalid'); }
   if (!input || typeof input.token !== 'string' || !uuid.test(input.token)) return fail('invalid');
   const roomFor = (pin: string) => rooms.getByName(pin);
-  if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next'].includes(input.action)) return fail('invalid');
+  if (!['create', 'state', 'join', 'answer', 'lock', 'remove', 'start', 'next', 'ask', 'qaToggle'].includes(input.action)) return fail('invalid');
   if (input.action !== 'create') {
     if (typeof input.pin !== 'string' || !/^\d{6}$/.test(input.pin)) return fail('invalid');
     if (input.action === 'join' && env.SENSEI_JOIN_LIMITER &&
@@ -322,6 +445,17 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   if (!loaded.ok) return fail('unavailable', 503);
   const [quiz] = await loaded.json<{title: string; quiz_questions: Question[]}[]>();
   if (!quiz?.quiz_questions.length) return fail('missing', 404);
+  // Owners also have direct table grants. Validate poll shape even if the save RPC was bypassed.
+  for (const q of quiz.quiz_questions) {
+    if (!UNGRADED.has(q.question_type)) continue;
+    const options = q.question_options;
+    const choice = q.question_type === 'ranking' || q.question_type === 'poll';
+    if (q.points !== 0 || q.word_bank_tiles || !q.question_text.trim() ||
+        (choice ? options.length < 2 || options.length > 6 || options.some(o => !o.option_text.trim()) : options.length > 0)) {
+      return fail('invalid');
+    }
+    q.question_answer_keys = null;
+  }
   const secret = crypto.randomUUID();
   for (let i = 0; i < 8; i++) {
     const pin = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
@@ -335,7 +469,7 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       id: await created.json<string>(), secret, host: input.token,
       title: quiz.title, questions: quiz.quiz_questions.sort((a, b) => a.sort_order - b.sort_order),
       mode: input.mode, deadline, timed: input.mode === 'live' || input.timed === true, phase: 'lobby', started: null,
-      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false
+      index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: []
     });
     return response({ pin });
   }

@@ -13,6 +13,11 @@ export function mountGame(root, initial) {
   let inFlight;
   let busy = false;
   let countdown;
+  let draft = '';
+  let qaDraft = '';
+  let ranked = [];
+  let draftIndex;
+  const usedTiles = new Set();
   const host = Boolean(initial.host);
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
 
@@ -27,6 +32,11 @@ export function mountGame(root, initial) {
       state = await inFlight;
       if (stopped) return;
       if (action !== 'state') notice.textContent = '';
+      if (action === 'ask') {
+        qaDraft = '';
+        const input = root.querySelector('.play-qa-form input');
+        if (input) input.value = '';
+      }
       const { now, ...visible } = state;
       const nextSignature = JSON.stringify(visible);
       if (signature !== nextSignature) {
@@ -88,26 +98,67 @@ export function mountGame(root, initial) {
       body.append(el('p', t('waiting')));
       return body;
     }
+    if (index !== draftIndex) {
+      draftIndex = index;
+      draft = '';
+      ranked = [];
+      usedTiles.clear();
+    }
     const submit = answer => command('answer', { index, answer });
-    if (q.type !== 'fill_blank') {
+    if (q.type === 'scale') {
+      body.append(el('p', t('scaleHint'), { class: 'poll-hint' }),
+        group('play-scale', ...Array.from({ length: 10 }, (_, i) =>
+          button(String(i + 1), () => submit(String(i + 1))))));
+      return body;
+    }
+    if (q.type === 'ranking') {
+      const picked = ranked.filter(id => q.options.some(option => option.id === id));
+      const list = group('play-options play-ranking');
+      for (const option of q.options) {
+        const rank = picked.indexOf(option.id);
+        const control = button((rank >= 0 ? number(rank + 1) + '. ' : '') + displayOption(option, quiz), () => {
+          if (!ranked.includes(option.id)) ranked.push(option.id);
+          render();
+        });
+        control.disabled = rank >= 0;
+        control.setAttribute('aria-pressed', String(rank >= 0));
+        list.append(control);
+      }
+      const sendRank = button(t('submit'), () => submit(picked.join(',')), true);
+      sendRank.disabled = picked.length !== q.options.length;
+      body.append(el('p', t('tapInOrder'), { class: 'poll-hint' }), list,
+        group('quiz-actions', button(t('clear'), () => { ranked = []; render(); }), sendRank));
+      return body;
+    }
+    if (!['fill_blank', 'word_cloud', 'open_ended'].includes(q.type)) {
       body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
       return body;
     }
     const form = el('form', '', { class: 'play-options' });
-    const input = el('input', '', { maxlength: 500, autocomplete: 'off', required: '' });
+    const input = q.type === 'open_ended'
+      ? el('textarea', '', { maxlength: 300, required: '', rows: 3 })
+      : el('input', '', { maxlength: q.type === 'word_cloud' ? 40 : 500, autocomplete: 'off', required: '' });
+    input.value = draft;
+    input.addEventListener('input', () => { draft = input.value; });
     const submitButton = el('button', t('submit'), { class: 'quiz-button primary', type: 'submit' });
-    const label = field(t('answer'), input);
+    const label = field(t(q.type === 'word_cloud' ? 'oneWord' : q.type === 'open_ended' ? 'yourSentence' : 'answer'), input);
     form.append(label);
     if (q.tiles.length) {
       input.readOnly = true;
-      const tiles = q.tiles.map(tile => button(tile, event => {
-        input.value += tile;
-        event.currentTarget.disabled = true;
-        submitButton.disabled = false;
-      }));
-      submitButton.disabled = true;
+      const tiles = q.tiles.map((tile, i) => {
+        const control = button(tile, () => {
+          usedTiles.add(i);
+          draft = input.value += tile;
+          control.disabled = true;
+          submitButton.disabled = false;
+        });
+        control.disabled = usedTiles.has(i);
+        return control;
+      });
+      submitButton.disabled = !draft;
       form.append(group('quiz-actions', ...tiles), button(t('clear'), () => {
-        input.value = '';
+        draft = input.value = '';
+        usedTiles.clear();
         tiles.forEach(tile => { tile.disabled = false; });
         submitButton.disabled = true;
       }));
@@ -142,6 +193,34 @@ export function mountGame(root, initial) {
     return container;
   }
 
+  function qaPanel() {
+    if (state.mode !== 'live' || state.phase === 'finished') return null;
+    const area = group('quiz-entry play-qa', el('h3', t('classQuestions')));
+    const items = state.qa || [];
+    if (!items.length) area.append(el('p', t('noQuestionsYet'), { class: 'poll-hint' }));
+    for (const item of items) {
+      const row = group('play-qa-row', el('p', item.text), el('small', item.nickname));
+      if (host) row.append(button(t(item.shown ? 'hideQuestion' : 'showQuestion'),
+        () => command('qaToggle', { qa: item.id })));
+      area.append(row);
+    }
+    if (!host && state.joined) {
+      const form = el('form', '', { class: 'play-qa-form' });
+      const input = el('input', '', { maxlength: 300, autocomplete: 'off', required: '' });
+      input.value = qaDraft;
+      input.addEventListener('input', () => { qaDraft = input.value; });
+      form.append(field(t('askQuestion'), input),
+        el('button', t('sendQuestion'), { class: 'quiz-button primary', type: 'submit' }));
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!input.value.trim()) return;
+        command('ask', { text: input.value.trim() });
+      });
+      area.append(form);
+    }
+    return area;
+  }
+
   function render() {
     countdown = null;
     if (!state) { root.replaceChildren(panel(sensei('loading'), notice)); return; }
@@ -165,7 +244,8 @@ export function mountGame(root, initial) {
       body = panel(state.title, ...lobby);
     } else if (state.phase === 'question') body = question();
     else if (state.phase === 'reveal') {
-      body = panel(t('correctAnswer'), review([state.reveal]), rankings(false));
+      const title = state.reveal.aggregate ? t('pollResults') : host ? t('correctAnswer') : quiz('question');
+      body = panel(title, review([state.reveal]), rankings(false));
       if (host) body.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'), () => command('next', { index: state.index }), true));
     } else {
       body = panel(t('finished'));
@@ -173,6 +253,8 @@ export function mountGame(root, initial) {
       if (state.mode === 'live') body.append(rankings(true));
       if (state.review) body.append(review(state.review));
     }
+    const qa = qaPanel();
+    if (qa) body.append(qa);
     body.append(notice);
     if (host) body.append(button(t('back'), () => {
       stopped = true;

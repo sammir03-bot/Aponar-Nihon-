@@ -1,7 +1,7 @@
 export interface Question {
   id: string;
   question_text: string;
-  question_type: 'mcq' | 'true_false' | 'poll' | 'fill_blank';
+  question_type: 'mcq' | 'true_false' | 'poll' | 'fill_blank' | 'word_cloud' | 'open_ended' | 'ranking' | 'scale';
   explanation: string | null;
   points: number;
   sort_order: number;
@@ -27,6 +27,8 @@ export function matchesFill(response: string, expected: string) {
   const b = split(answer);
   return Boolean(a && b && a[1] === b[1] && (a[2].startsWith(b[2]) || b[2].startsWith(a[2])));
 }
+
+export const UNGRADED = new Set(['poll', 'word_cloud', 'open_ended', 'ranking', 'scale']);
 
 export function grade(question: Question, response: string | null) {
   const key = question.question_answer_keys;

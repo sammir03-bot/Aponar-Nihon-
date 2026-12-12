@@ -442,12 +442,12 @@ test('preview reveals the answer without saving and duplicate makes an independe
   expect(state.quizzes.size).toBe(1);
 });
 
-function seedPlayQuiz(state, live = false) {
+function seedPlayQuiz(state, live = false, pollTypes = false) {
   const option = option_text => ({ id: crypto.randomUUID(), option_text });
   const question = (question_type, question_text, labels, explanation, settings = {}) => {
     const options = labels.map(option);
     return { id: crypto.randomUUID(), question_type, question_text, options, explanation,
-      time_limit_sec: 10, points: question_type === 'poll' ? 0 : 100,
+      time_limit_sec: 10, points: ['poll', 'word_cloud', 'open_ended', 'ranking', 'scale'].includes(question_type) ? 0 : 100,
       key: question_type === 'mcq' || question_type === 'true_false'
         ? { correct_option_id: options[0].id, accepted_alternatives: [] } : null, ...settings };
   };
@@ -458,7 +458,12 @@ function seedPlayQuiz(state, live = false) {
     id, title: live ? 'Japanese live challenge' : 'Everyday Japanese', description: 'Greetings and classroom Japanese',
     category: 'Conversation', jlpt_level: 'N5', content_language: 'ja',
     status: 'draft', updated_at: '2026-01-01T00:00:00.000Z',
-    questions: live ? [first] : [
+    questions: pollTypes ? [
+      question('word_cloud', 'One word for Japan?', [], ''),
+      question('open_ended', 'What do you want to learn?', [], ''),
+      question('ranking', 'Rank these topics.', ['Grammar', 'Kanji', 'Speaking'], ''),
+      question('scale', 'How confident are you?', [], '')
+    ] : live ? [first] : [
       first,
       question('true_false', 'こんにちは is a daytime greeting.', ['True', 'False'], 'It is used during the day.'),
       question('fill_blank', 'How do you say train?', [], '電車 means train.', {
@@ -482,12 +487,12 @@ async function capture(page, name) {
   await page.screenshot({ path: dir + '/' + name + '.png', fullPage: true, animations: 'disabled', scale: 'css' });
 }
 
-async function setupPlay(page, baseURL, live = false) {
+async function setupPlay(page, baseURL, live = false, pollTypes = false) {
   if (process.env.SENSEI_PHASE3_SCREENSHOTS && test.info().project.name === 'chromium-mobile') {
     await page.setViewportSize({ width: 390, height: 844 });
   }
   const state = await useQuizTeacher(page);
-  seedPlayQuiz(state, live);
+  seedPlayQuiz(state, live, pollTypes);
   const backend = senseiBackend(state.quizzes);
   state.play = backend;
   await page.context().route('**/api/sensei', backend.route);
@@ -585,8 +590,16 @@ test('published QR opens anonymous self-paced play and results show the complete
     await play.getByRole('button', { name: 'Travel', exact: true }).click();
     await expect(play.getByText('Score · 500 / 500')).toBeVisible();
     await expect(play.locator('.play-reveal')).toHaveCount(6);
-    await expect(play.getByText('Correct answer おはよう')).toBeVisible();
-    await expect(play.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
+    await expect(play.getByText('Correct', { exact: true })).toHaveCount(5);
+    for (const { body } of backend.payloads.filter(({ body }) => body.phase === 'finished')) {
+      expect(Object.keys(body.result).sort()).toEqual(['possible', 'score']);
+      for (const item of body.review) {
+        expect(item).not.toHaveProperty('answer');
+        expect(item).not.toHaveProperty('explanation');
+      }
+    }
     for (const { body } of backend.payloads.filter(({ body }) => body.phase === 'question')) {
       expect(body).not.toHaveProperty('review');
       expect(body).not.toHaveProperty('reveal');
@@ -628,11 +641,21 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     await expect(page.getByRole('button', { name: 'Allow joining' })).toBeVisible();
     await capture(page, 'live-lobby');
     await page.getByRole('button', { name: 'Start game' }).click();
+    await first.page.getByLabel('Ask the teacher a question').fill('Can we practice speaking?');
+    await first.page.getByRole('button', { name: 'Send question' }).click();
+    await expect(page.getByText('Can we practice speaking?')).toBeVisible();
+    await expect(second.page.getByText('Can we practice speaking?')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Show to class' }).click();
+    await expect(second.page.getByText('Can we practice speaking?')).toBeVisible();
     await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(first.page.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
-    await expect(first.page.getByText('Correct answer おはよう')).toBeVisible();
-    await expect(second.page.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(page.getByText('Correct answer おはよう')).toBeVisible();
+    await expect(page.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
+    await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(second.page.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await expect(first.page.getByRole('heading', { name: 'Leaderboard' })).toBeVisible();
     await expect(second.page.getByText('Your rank #2')).toBeVisible();
     await page.getByRole('button', { name: 'Show podium' }).click();
@@ -649,6 +672,51 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     await expect(page.getByText('Live class', { exact: true })).toHaveCount(2);
   } finally {
     await Promise.all([first.context.close(), second.context.close()]);
+    backend.close();
+  }
+});
+
+test('poll types play self-paced and teacher results aggregate responses', async ({ page, browser, baseURL }) => {
+  test.setTimeout(60_000);
+  const { backend, link } = await setupPlay(page, baseURL, false, true);
+  const student = await guest(browser, baseURL, page.viewportSize(), backend);
+  try {
+    const play = student.page;
+    await play.goto(link);
+    await play.getByLabel('Name or nickname').fill('Mina');
+    await play.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(play.getByRole('heading', { name: 'One word for Japan?' })).toBeVisible();
+    await play.getByLabel('One word or short phrase').fill('Sakura');
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'What do you want to learn?' })).toBeVisible();
+    await play.getByLabel('Your sentence').fill('I want to speak with my teacher.');
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'Rank these topics.' })).toBeVisible();
+    await play.getByRole('button', { name: 'Grammar', exact: true }).click();
+    await play.getByRole('button', { name: 'Clear', exact: true }).click();
+    await play.getByRole('button', { name: 'Speaking', exact: true }).click();
+    await play.getByRole('button', { name: 'Grammar', exact: true }).click();
+    await play.getByRole('button', { name: 'Kanji', exact: true }).click();
+    await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'How confident are you?' })).toBeVisible();
+    await play.getByRole('button', { name: '8', exact: true }).click();
+    await expect(play.getByText('Score · 0 / 0')).toBeVisible();
+    await expect(play.locator('.poll-cloud .poll-word')).toHaveText(['Sakura']);
+    await expect(play.getByText('I want to speak with my teacher.', { exact: true })).toBeVisible();
+    await expect(play.getByText('Average · 8 / 10')).toBeVisible();
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
+    const attempt = [...backend.sessions.values()][0].sensei_attempts[0];
+    expect(attempt.questions.map(q => q.correct)).toEqual([null, null, null, null]);
+    expect(attempt.questions.map(q => q.type)).toEqual(['word_cloud', 'open_ended', 'ranking', 'scale']);
+    await page.getByRole('button', { name: 'Back', exact: true }).click();
+    await page.getByRole('button', { name: 'My Quizzes' }).click();
+    await page.getByRole('button', { name: 'Results', exact: true }).click();
+    await expect(page.getByRole('heading', { name: 'Poll results' })).toBeVisible();
+    await expect(page.locator('.poll-cloud .poll-word')).toHaveText(['Sakura']);
+    await expect(page.getByText('Average · 8 / 10')).toBeVisible();
+    await expect(page.getByText('Mina · Speaking → Grammar → Kanji')).toBeVisible();
+  } finally {
+    await student.context.close();
     backend.close();
   }
 });

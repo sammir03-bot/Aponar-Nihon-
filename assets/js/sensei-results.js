@@ -14,8 +14,17 @@ export async function results(root, row, back, i18n) {
     const attempts = (data || []).flatMap(session => (session.sensei_attempts || [])
       .map(attempt => ({ ...attempt, mode: session.mode, percent: attempt.possible ? attempt.score / attempt.possible : null })));
     const rates = new Map();
+    const polls = new Map();
     for (const attempt of attempts) for (const question of attempt.questions) {
-      if (question.correct === null) continue;
+      if (question.correct === null) {
+        if (question.response) {
+          const key = JSON.stringify([question.id, question.prompt, question.type]);
+          const poll = polls.get(key) || { prompt: question.prompt, type: question.type || 'poll', responses: [] };
+          poll.responses.push({ nickname: attempt.nickname, value: question.response, labels: question.labels });
+          polls.set(key, poll);
+        }
+        continue;
+      }
       const key = JSON.stringify([question.id, question.prompt]);
       const rate = rates.get(key) || { prompt: question.prompt, correct: 0, total: 0 };
       rate.correct += Number(question.correct);
@@ -59,9 +68,44 @@ export async function results(root, row, back, i18n) {
       ...[...rates.values()].map(rate => group('quiz-entry', prompt(rate.prompt, 'p'),
         el('strong', percent.format(rate.correct / rate.total) + ' · ' + number(rate.correct) + ' / ' + number(rate.total)),
         el('meter', '', { class: 'play-rate-meter', min: '0', max: rate.total, value: rate.correct, 'aria-hidden': 'true' }))));
+    if (polls.size) {
+      area.append(el('h3', t('pollResults')));
+      for (const poll of polls.values()) {
+        const card = group('quiz-entry', prompt(poll.prompt, 'p'),
+          el('p', t('responses') + ' · ' + number(poll.responses.length), { class: 'poll-hint' }));
+        if (poll.type === 'word_cloud') {
+          const counts = new Map();
+          for (const { value } of poll.responses) {
+            const entry = counts.get(value.toLowerCase()) || { text: value, count: 0 };
+            entry.count++; counts.set(value.toLowerCase(), entry);
+          }
+          const cloud = group('poll-cloud');
+          const max = Math.max(...[...counts.values()].map(word => word.count));
+          for (const word of [...counts.values()].sort((x, y) => y.count - x.count)) {
+            const chip = el('span', word.text, { class: 'poll-word' });
+            chip.style.fontSize = (0.95 + 1.5 * (word.count / max)).toFixed(2) + 'rem';
+            cloud.append(chip);
+          }
+          card.append(cloud);
+        } else if (poll.type === 'scale') {
+          const values = poll.responses.map(({ value }) => Number(value)).filter(value => value >= 1 && value <= 10);
+          card.append(el('strong', t('average') + ' · ' +
+            new Intl.NumberFormat(i18n.getLanguage(), { maximumFractionDigits: 1 })
+              .format(values.reduce((sum, value) => sum + value, 0) / Math.max(1, values.length)) + ' / 10'));
+        } else if (poll.type === 'ranking') {
+          card.append(el('p', t('rankingNote'), { class: 'poll-hint' }),
+            ...poll.responses.map(({ nickname, value, labels }) =>
+              el('p', nickname + ' · ' + (labels?.join(' → ') || value.split(',').length + ' ' + t('itemsRanked')))));
+        } else {
+          card.append(group('poll-answers', ...poll.responses.map(({ nickname, value, labels }) =>
+            group('poll-answer-card', el('p', labels?.[0] ?? value), el('small', nickname)))));
+        }
+        area.append(card);
+      }
+    }
     area.append(done);
     root.replaceChildren(area);
   } catch {
-    root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back)), done));
+    root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back, i18n)), done));
   }
 }
