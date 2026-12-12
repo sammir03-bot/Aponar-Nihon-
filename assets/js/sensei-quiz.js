@@ -4,10 +4,11 @@
   const sensei = key => i18n.t('sensei.' + key);
   const db = () => window.AN.sb;
   const play = key => i18n.t('play.' + key);
-  const types = ['mcq', 'true_false', 'fill_blank', 'poll'];
+  const types = ['mcq', 'true_false', 'fill_blank', 'poll', 'word_cloud', 'open_ended', 'ranking', 'scale'];
+  const ungraded = type => ['poll', 'word_cloud', 'open_ended', 'ranking', 'scale'].includes(type);
   const id = () => crypto.randomUUID();
   const makeOption = (option_text = '') => ({ id: id(), option_text });
-  const choiceType = type => type === 'mcq' || type === 'poll';
+  const choiceType = type => ['mcq', 'poll', 'ranking'].includes(type);
   const optionText = (q, index) => q.question_type === 'true_false'
     ? ['○ ' + t('true'), '× ' + t('false')][index]
     : q.options[index].option_text;
@@ -59,7 +60,7 @@
   function newQuestion(type = 'mcq') {
     return {
       id: id(), question_type: type, question_text: '', explanation: '', hint: '', media_path: null,
-      points: type === 'poll' ? 0 : 1000, time_limit_sec: 30, word_bank_tiles: false,
+      points: ungraded(type) ? 0 : 1000, time_limit_sec: 30, word_bank_tiles: false,
       options: type === 'true_false' ? [makeOption('true'), makeOption('false')]
         : choiceType(type) ? [makeOption(), makeOption()] : [],
       key: newKey()
@@ -231,6 +232,7 @@
         if (!q.question_text.trim()) add('needText');
         if (choiceType(q.question_type) &&
             (q.options.length < 2 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needOptions');
+        if (ungraded(q.question_type) && q.question_type !== 'poll' && q.question_type !== 'ranking' && q.options.length) add('needOptions');
         if (q.question_type === 'fill_blank' && !q.key.answer_text?.trim()) add('needAnswer');
         if (['mcq', 'true_false'].includes(q.question_type) &&
             !q.options.some((o, i) => o.id === q.key.correct_option_id && optionText(q, i).trim())) add('needAnswer');
@@ -393,12 +395,14 @@
           const fresh = newQuestion(type);
           Object.assign(q, {
             question_type: type, options: fresh.options, key: fresh.key,
-            word_bank_tiles: false, points: q.question_type === 'poll' || type === 'poll' ? fresh.points : q.points
+            word_bank_tiles: false, points: ungraded(q.question_type) || ungraded(type) ? fresh.points : q.points
           });
         }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
         field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 })
       );
-      if (q.question_type === 'fill_blank') {
+      if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
+        editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
+      } else if (q.question_type === 'fill_blank') {
         editor.append(
           field('answer_text', q.key.answer_text, value => { q.key.answer_text = value; changed(); }, { maxlength: 500 }),
           field('accepted_alternatives', q.key.accepted_alternatives.join('\n'), value => {
@@ -417,7 +421,7 @@
       })];
       editor.append(
         group('quiz-columns',
-          ...(q.question_type === 'poll' ? [] : [
+          ...(ungraded(q.question_type) ? [] : [
             field('points', q.points, value => update('points')(Math.max(0, Math.min(2147483647, Math.trunc(Number(value))))),
               { type: 'number', min: 0, max: 2147483647, step: 1 })
           ]),
@@ -450,7 +454,7 @@
           input.oninput = () => { option.option_text = input.value; changed(); };
           row.append(el('span', optionLabel, { 'aria-hidden': 'true' }), input);
         }
-        if (q.question_type !== 'poll') {
+        if (!ungraded(q.question_type)) {
           const isTrueFalse = q.question_type === 'true_false';
           const mark = button(isTrueFalse ? optionText(q, i) : q.key.correct_option_id === option.id ? '✓' : '○', () => {
             q.key.correct_option_id = option.id;
@@ -543,16 +547,32 @@
         hint.append(el('summary', t('hint')), el('p', q.hint));
         area.append(hint);
       }
-      if (q.question_type === 'fill_blank' && !preview.reveal) {
-        area.append(field('yourAnswer', preview.selection, value => { preview.selection = value; }, { maxlength: 500 }));
+      if (!preview.reveal && ['fill_blank', 'word_cloud', 'open_ended'].includes(q.question_type)) {
+        area.append(field('yourAnswer', preview.selection, value => { preview.selection = value; },
+          { maxlength: q.question_type === 'word_cloud' ? 40 : q.question_type === 'open_ended' ? 300 : 500,
+            multiline: q.question_type === 'open_ended' }));
+      }
+      if (!preview.reveal && q.question_type === 'scale') {
+        const scale = group('play-scale', ...Array.from({ length: 10 }, (_, i) => button(String(i + 1), () => {
+          preview.selection = String(i + 1); render();
+        }, { pressed: preview.selection === String(i + 1) })));
+        area.append(scale);
       }
       if (q.options.length) {
         const options = group('quiz-preview-options');
         const controls = q.options.map((option, i) => button(optionText(q, i) || '—', () => {
+          if (q.question_type === 'ranking') {
+            const picked = preview.selection ? preview.selection.split(',') : [];
+            if (!picked.includes(option.id)) picked.push(option.id);
+            preview.selection = picked.join(',');
+            render();
+            return;
+          }
           preview.selection = option.id;
           controls.forEach((control, j) => control.setAttribute('aria-pressed', String(j === i)));
         }, {
-          pressed: preview.selection === option.id,
+          pressed: q.question_type === 'ranking'
+            ? preview.selection.split(',').includes(option.id) : preview.selection === option.id,
           variant: preview.reveal && q.key.correct_option_id === option.id ? 'correct' : '',
           disabled: preview.reveal
         }));
@@ -565,8 +585,9 @@
         const correctIndex = q.options.findIndex(option => option.id === q.key.correct_option_id);
         const answer = q.question_type === 'fill_blank' ? q.key.answer_text :
           correctIndex >= 0 ? optionText(q, correctIndex) : '';
-        const result = group('quiz-reveal', el('strong', t(q.question_type === 'poll' ? 'pollReveal' : 'answer_text')));
-        if (q.question_type !== 'poll') result.append(el('p', answer?.trim() || t('needAnswer')));
+        const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
+        if (!ungraded(q.question_type)) result.append(el('p', answer?.trim() || t('needAnswer')));
+        else if (preview.selection) result.append(el('p', preview.selection));
         if (q.explanation?.trim()) result.append(el('p', q.explanation));
         area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
           preview.index++;

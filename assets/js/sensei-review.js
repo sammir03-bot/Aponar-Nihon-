@@ -1,9 +1,58 @@
 import { el, group, prompt, displayOption } from './sensei-play-shared.js';
 
+function aggregateView(item, t, number) {
+  const data = item.aggregate;
+  if (!data || !data.total) return null;
+  const area = group('poll-aggregate', el('p', t('responses') + ' · ' + number(data.total), { class: 'poll-hint' }));
+  if (data.kind === 'word_cloud') {
+    const cloud = group('poll-cloud');
+    const max = Math.max(...data.words.map(word => word.count));
+    for (const word of data.words) {
+      const chip = el('span', word.text, { class: 'poll-word' });
+      chip.style.fontSize = (0.95 + 1.5 * (word.count / max)).toFixed(2) + 'rem';
+      chip.title = number(word.count);
+      cloud.append(chip);
+    }
+    area.append(cloud);
+  } else if (data.kind === 'open_ended') {
+    area.append(group('poll-answers', ...data.answers.map(answer =>
+      group('poll-answer-card', el('p', answer.text), el('small', answer.nickname)))));
+  } else if (data.kind === 'ranking') {
+    area.append(group('poll-bars', ...data.items.map((entry, i) =>
+      group('poll-bar-row', el('span', number(i + 1) + '. ' + entry.text),
+        el('strong', entry.average === null ? '—' : t('averageRank') + ' ' +
+          new Intl.NumberFormat(undefined, { maximumFractionDigits: 1 }).format(entry.average))))));
+  } else if (data.kind === 'scale') {
+    const max = Math.max(1, ...data.distribution);
+    area.append(el('strong', t('average') + ' · ' +
+      new Intl.NumberFormat(undefined, { maximumFractionDigits: 1 }).format(data.average ?? 0) + ' / 10'),
+      group('poll-bars', ...data.distribution.map((count, i) => {
+        const bar = el('span', '', { class: 'poll-bar-fill' });
+        bar.style.width = Math.round(count / max * 100) + '%';
+        return group('poll-bar-row', el('span', String(i + 1)),
+          group('poll-bar-track', bar), el('strong', number(count)));
+      })));
+  } else if (data.kind === 'poll') {
+    const max = Math.max(1, ...data.items.map(entry => entry.count));
+    area.append(group('poll-bars', ...data.items.map(entry => {
+      const bar = el('span', '', { class: 'poll-bar-fill' });
+      bar.style.width = Math.round(entry.count / max * 100) + '%';
+      return group('poll-bar-row', el('span', entry.text),
+        group('poll-bar-track', bar), el('strong', number(entry.count)));
+    })));
+  }
+  return area;
+}
+
 export function revealCard(item, t, quiz) {
   const answer = displayOption(item.answer, quiz);
+  const number = value => new Intl.NumberFormat().format(value);
+  const aggregate = aggregateView(item, t, number);
   return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
     ...(answer ? [el('strong', t('correctAnswer') + ' ' + answer)] : []),
+    ...(item.correct === null && item.response && !['ranking'].includes(item.type)
+      ? [el('p', t('yourResponse') + ' · ' + item.response)] : []),
+    ...(aggregate ? [aggregate] : []),
     ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
     ...(item.explanation ? [el('p', item.explanation)] : []));
 }

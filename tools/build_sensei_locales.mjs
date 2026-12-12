@@ -16,7 +16,10 @@ const joinKeys = ['play.pin', 'play.join', 'play.nickname', 'sensei.language',
 const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.question', 'quiz.true', 'quiz.false',
   'play.timer', 'play.answer', 'play.submit', 'play.clear', 'play.lobby', 'play.waiting', 'play.finished',
   'play.score', 'play.correctAnswer', 'play.correct', 'play.incorrect', 'play.leaderboard', 'play.podium',
-  'play.yourRank', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
+  'play.yourRank', 'play.oneWord', 'play.yourSentence', 'play.tapInOrder', 'play.scaleHint',
+  'play.responses', 'play.average', 'play.averageRank', 'play.yourResponse', 'play.classQuestions',
+  'play.askQuestion', 'play.sendQuestion', 'play.showQuestion', 'play.hideQuestion', 'play.noQuestionsYet',
+  'play.pollResults', 'play.rankingNote', 'play.itemsRanked', 'play.missing', 'play.closed', 'play.removed', 'play.rate'];
 function select(pack, keys) {
   return Object.fromEntries(keys.map(key => {
     if (!pack[key]) throw new Error('Missing Sensei Hub string ' + key);
