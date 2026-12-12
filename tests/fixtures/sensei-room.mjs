@@ -81,6 +81,7 @@ export function senseiBackend(quizzes) {
   };
   return {
     sessions, payloads,
+    request: request => handleSensei(request, {}, namespace),
     async route(route) {
       const request = route.request();
       const result = await handleSensei(new Request(request.url(), {

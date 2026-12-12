@@ -3,22 +3,12 @@ begin;
 -- Sensei Hub Phase A (PR 1): ungraded poll question types.
 -- word_cloud / open_ended / scale carry no options and no answer key;
 -- ranking reuses question_options as the items to order. All are 0 points.
--- Drop the original inline checks whatever Postgres named them.
-do $$
-declare
-  target record;
-begin
-  for target in
-    select conname from pg_catalog.pg_constraint
-    where conrelid = 'public.quiz_questions'::regclass and contype = 'c'
-      and (pg_get_constraintdef(oid) like '%question_type%'
-        or pg_get_constraintdef(oid) like '%word_bank_tiles%')
-  loop
-    execute format('alter table public.quiz_questions drop constraint %I', target.conname);
-  end loop;
-end $$;
-
+-- Replace only the three checks defined by the quiz-builder migration.
+-- Keep unrelated and future constraints intact.
 alter table public.quiz_questions
+  drop constraint quiz_questions_question_type_check,
+  drop constraint quiz_questions_check,
+  drop constraint quiz_questions_check1,
   add constraint quiz_questions_question_type_check check (question_type in
     ('mcq', 'true_false', 'fill_blank', 'poll', 'word_cloud', 'open_ended', 'ranking', 'scale')),
   add constraint quiz_questions_ungraded_points check (
@@ -69,6 +59,17 @@ begin
   loop
     question_id := (question->>'id')::uuid;
     question_type := question->>'question_type';
+    if question_type in ('word_cloud', 'open_ended', 'ranking', 'scale') and (
+      jsonb_typeof(question->'question_text') is distinct from 'string'
+      or question->'points' is distinct from '0'::jsonb
+      or coalesce(question->'word_bank_tiles', 'false'::jsonb) <> 'false'::jsonb
+      or (question_type <> 'ranking' and coalesce(question->'options', '[]'::jsonb) <> '[]'::jsonb)
+      or (question_type = 'ranking' and jsonb_typeof(question->'options') is distinct from 'array')
+      or coalesce(question->'key', 'null'::jsonb) not in
+        ('null'::jsonb, '{}'::jsonb, '{"correct_option_id":null,"answer_text":"","accepted_alternatives":[]}'::jsonb)
+    ) then
+      raise exception 'quiz_invalid';
+    end if;
     insert into public.quiz_questions (id, quiz_id, question_type, question_text, media_path,
       explanation, hint, points, time_limit_sec, sort_order, word_bank_tiles)
     values (question_id, target_id, question_type, question->>'question_text', question->>'media_path',
@@ -80,6 +81,9 @@ begin
       for option_row, option_position in
         select value, ordinality from jsonb_array_elements(question->'options') with ordinality
       loop
+        if question_type = 'ranking' and jsonb_typeof(option_row->'option_text') is distinct from 'string' then
+          raise exception 'quiz_invalid';
+        end if;
         insert into public.question_options (id, question_id, option_text, sort_order)
         values ((option_row->>'id')::uuid, question_id, option_row->>'option_text', option_position - 1);
       end loop;
@@ -100,7 +104,7 @@ begin
     if target_status = 'published' and (
       coalesce(question->>'question_text', '') !~ '[^[:space:]]'
       or (question_type in ('mcq', 'true_false', 'poll', 'ranking') and (
-        jsonb_array_length(question->'options') not between 2 and 6
+        coalesce(jsonb_array_length(question->'options'), 0) not between 2 and 6
         or exists (select 1 from jsonb_array_elements(question->'options') as options(value)
           where coalesce(value->>'option_text', '') !~ '[^[:space:]]')
       ))

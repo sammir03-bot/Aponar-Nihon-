@@ -587,7 +587,11 @@
           correctIndex >= 0 ? optionText(q, correctIndex) : '';
         const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
         if (!ungraded(q.question_type)) result.append(el('p', answer?.trim() || t('needAnswer')));
-        else if (preview.selection) result.append(el('p', preview.selection));
+        else if (preview.selection) {
+          const selected = q.options.length ? preview.selection.split(',').map(id =>
+            q.options.find(option => option.id === id)?.option_text).join(' → ') : preview.selection;
+          result.append(el('p', selected));
+        }
         if (q.explanation?.trim()) result.append(el('p', q.explanation));
         area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
           preview.index++;
