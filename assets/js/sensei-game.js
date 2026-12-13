@@ -21,6 +21,35 @@ export function mountGame(root, initial) {
   let practice = null;
   const host = Boolean(initial.host);
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
+  // PR B stage + sound: lazy chunks, loaded after join (guest payload safe).
+  let stage = null;
+  let sound = null;
+  let lastPhase = state?.phase;
+  let lastPlayers = state?.players?.length ?? 0;
+  let lastTickSecond = -1;
+  if (state?.mode === 'live' || host) {
+    import('./sensei-stage.js').then(module => {
+      stage = module;
+      if (['intermission', 'finished'].includes(state?.phase)) render();
+    }).catch(() => {});
+    import('./sensei-sound.js').then(module => {
+      sound = module;
+      if (state?.mode === 'live') render();
+    }).catch(() => {});
+  }
+  const cue = name => sound?.cue(name);
+  // First tap anywhere unlocks WebAudio (browser gesture rule).
+  root.addEventListener('pointerdown', () => sound?.unlockSound(), { once: false });
+
+  function phaseCues(previous, next) {
+    if (!next || previous === next) return;
+    if (next === 'getready') cue('tick');
+    else if (next === 'question') cue('whoosh');
+    else if (next === 'reveal' && !host) {
+      const fb = state.reveal?.feedback;
+      if (fb) cue(fb.pointsEarned > 0 ? 'correct' : 'wrong');
+    } else if (next === 'intermission') cue('sting');
+  }
 
   function errorText(error) {
     return ['missing', 'closed', 'removed', 'rate', 'attempts', 'nameTaken'].includes(error.message) ? t(error.message) : sensei('error');
@@ -40,6 +69,10 @@ export function mountGame(root, initial) {
       }
       if (state.phase !== 'finished') practice = null;
       if (state.phase === 'lobby') draftIndex = undefined;
+      if (state.phase === 'lobby' && (state.players?.length ?? 0) > lastPlayers && host) cue('pop');
+      lastPlayers = state.players?.length ?? lastPlayers;
+      phaseCues(lastPhase, state.phase);
+      lastPhase = state.phase;
       const { now, ...visible } = state;
       const nextSignature = JSON.stringify(visible);
       if (signature !== nextSignature) {
@@ -104,7 +137,14 @@ export function mountGame(root, initial) {
       body.append(group('quiz-entry', seconds, timer));
       countdown = remaining => {
         const time = Math.max(0, remaining);
-        seconds.textContent = number(Math.ceil(time / 1000)) + ' s';
+        const secs = Math.ceil(time / 1000);
+        seconds.textContent = number(secs) + ' s';
+        // R7 urgency: last 5 seconds pulse + audible tick each second.
+        timer.classList.toggle('urgent', secs <= 5 && secs > 0);
+        if (secs <= 5 && secs > 0 && secs !== lastTickSecond) {
+          lastTickSecond = secs;
+          cue('tick');
+        }
         if (bar.getAnimations().length) return;
         const scale = Math.min(1, time / (q.seconds * 1000));
         bar.style.transform = 'scaleX(' + scale + ')';
@@ -125,7 +165,7 @@ export function mountGame(root, initial) {
       ranked = [];
       usedTiles.clear();
     }
-    const submit = answer => command('answer', { index, answer });
+    const submit = answer => { cue('lock'); command('answer', { index, answer }); };
     if (q.type === 'scale') {
       body.append(el('p', t('scaleHint'), { class: 'poll-hint' }),
         group('play-scale', ...Array.from({ length: 10 }, (_, i) =>
@@ -282,6 +322,14 @@ export function mountGame(root, initial) {
   }
 
   function rankings(podium) {
+    if (stage && state.ranks.length) {
+      const area = podium
+        ? stage.podium({ ranks: state.ranks, ownRank: state.ownRank, host, t, number,
+            onStep: place => cue(place === 1 ? 'fanfare' : 'drum') })
+        : stage.leaderboard({ ranks: state.ranks, ownEntry: state.ownEntry, t, number });
+      if (state.ownRank) area.append(el('p', t('yourRank') + ' #' + number(state.ownRank)));
+      return area;
+    }
     const list = el('ol', '', { class: podium ? 'play-podium' : 'play-ranks' });
     for (const rank of state.ranks) {
       const entry = el('li');
@@ -292,6 +340,20 @@ export function mountGame(root, initial) {
     if (state.ownRank) area.append(el('p', t('yourRank') + ' #' + number(state.ownRank)));
     if (podium) import('./sensei-celebration.js').then(({ celebrate }) => celebrate(area)).catch(() => {});
     return area;
+  }
+
+  function soundToggle() {
+    if (!sound) return null;
+    const muted = sound.soundMuted();
+    const toggle = button((muted ? '🔇 ' : '🔊 ') + t(muted ? 'soundOff' : 'soundOn'), () => {
+      sound.unlockSound();
+      sound.setSoundMuted(!sound.soundMuted());
+      if (!sound.soundMuted()) cue('pop');
+      render();
+    });
+    toggle.classList.add('stage-sound-toggle');
+    toggle.setAttribute('aria-pressed', String(!muted));
+    return toggle;
   }
 
   function review(items) {
@@ -397,15 +459,41 @@ export function mountGame(root, initial) {
         start.disabled = !state.players.length;
         lobby.push(players, group('quiz-actions', button(t(state.locked ? 'unlock' : 'lock'), () => command('lock')), start));
       } else {
-        lobby.push(el('p', t('waiting')));
+        // R1 lively lobby: own name big, class filling up around you.
+        if (state.ownNickname) {
+          lobby.push(el('p', t('youreIn'), { class: 'stage-youre-in' }),
+            el('p', state.ownNickname, { class: 'stage-own-name' }));
+        }
+        lobby.push(el('p', t('waiting')),
+          el('strong', sensei('students') + ' · ' + number(state.players?.length ?? 0)));
+        const names = el('ul', '', { class: 'play-roster stage-lobby-names' });
+        for (const player of state.players || []) {
+          const item = el('li', '', player.you ? { class: 'you' } : {});
+          item.append(el('span', player.nickname +
+            (state.teams && player.team !== null ? ' · ' + t('team') + ' ' + number(player.team + 1) : '')));
+          names.append(item);
+        }
+        if (names.children.length) lobby.push(names);
         if (state.teams && state.ownTeam !== null && state.ownTeam !== undefined) {
           lobby.push(el('strong', t('yourTeam') + ' · ' + t('team') + ' ' + number(state.ownTeam + 1)));
         }
       }
       body = panel(state.title, ...lobby);
     } else if (state.phase === 'getready') {
-      body = panel(t('getReady'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+      const count = el('p', '', { class: 'stage-countdown', 'aria-hidden': 'true' });
+      body = panel(t('getReady'), count, el('p', quiz('question') + ' ' + number(state.index + 1) +
         ' / ' + number(state.count), { class: 'poll-hint' }));
+      countdown = remaining => {
+        const secs = Math.max(1, Math.ceil(remaining / 1000));
+        if (count.textContent !== number(secs)) {
+          count.textContent = number(secs);
+          count.classList.remove('pulse');
+          void count.offsetWidth;
+          count.classList.add('pulse');
+          cue(secs <= 1 ? 'go' : 'tick');
+        }
+      };
+      if (state.ends) countdown(state.ends - state.now);
       if (host) body.append(hostControls());
     } else if (state.phase === 'reading') {
       // R5 reading beat: question only, options arrive with the timer.
@@ -432,7 +520,9 @@ export function mountGame(root, initial) {
       }
       if (host) body.append(hostControls());
     } else if (state.phase === 'intermission') {
-      body = state.ranks.length ? panel(t('leaderboard'), rankings(false)) : panel(t('waiting'));
+      body = state.ranks.length
+        ? group('quiz-card play-screen stage-screen', rankings(false))
+        : panel(t('waiting'));
       const teams = teamRankings(false);
       if (teams) body.append(teams);
       if (host) body.append(hostControls());
@@ -458,6 +548,10 @@ export function mountGame(root, initial) {
     if (progress && state.phase !== 'lobby') body.append(progress);
     const qa = qaPanel();
     if (qa) body.append(qa);
+    if (state.mode === 'live') {
+      const toggle = soundToggle();
+      if (toggle) body.append(toggle);
+    }
     body.append(notice);
     if (host && state.mode === 'live') {
       body.append(button(t('openProjector'), () => {

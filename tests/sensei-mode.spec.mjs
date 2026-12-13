@@ -1246,3 +1246,60 @@ test('rhythm PR A: duplicate name blocked, reading phase, disconnect tolerance, 
     backend.close();
   }
 });
+
+test('rhythm PR B: lively lobby, premium leaderboard, podium sequence, mute persists', async ({ page, browser, baseURL }) => {
+  test.setTimeout(150_000);
+  const { backend, pin } = await startLive(page, baseURL);
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  const third = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Mina');
+  try {
+    // R1 lively lobby: own name big, classmates listed, count grows.
+    await expect(first.page.getByText("You are in!")).toBeVisible();
+    await expect(first.page.locator('.stage-own-name')).toHaveText('Aki');
+    await expect(first.page.locator('.stage-lobby-names li')).toHaveCount(3);
+    await expect(first.page.locator('.stage-lobby-names li.you')).toContainText('Aki');
+    await expect(second.page.getByText('Mina')).toBeVisible();
+
+    // R18 mute toggle persists per device across reload.
+    await first.page.getByRole('button', { name: /Sound on/ }).click();
+    await expect(first.page.getByRole('button', { name: /Sound off/ })).toBeVisible();
+    expect(await first.page.evaluate(() => localStorage.getItem('senseiSoundMuted'))).toBe('1');
+    await first.page.reload();
+    await expect(first.page.getByRole('button', { name: /Sound off/ })).toBeVisible();
+    await first.page.getByRole('button', { name: /Sound off/ }).click();
+    await expect(first.page.getByRole('button', { name: /Sound on/ })).toBeVisible();
+
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.getByText(/means good morning/)).toBeVisible({ timeout: 10_000 });
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    await third.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible({ timeout: 25_000 });
+    await page.getByRole('button', { name: 'Next question' }).click();
+
+    // Premium leaderboard: medal rows, own row marked, payload carries
+    // prevRank/streak/you and no answer key.
+    await expect(first.page.locator('.stage-board .stage-row')).toHaveCount(3);
+    await expect(first.page.locator('.stage-row.medal-1')).toContainText('Aki');
+    await expect(first.page.locator('.stage-row.you')).toContainText('You');
+    await expect(second.page.locator('.stage-row.you')).not.toContainText('Aki');
+    const board = backend.payloads.map(({ body }) => body)
+      .find(body => body.phase === 'intermission' && body.ranks?.length === 3);
+    expect(board.ranks[0]).toMatchObject({ nickname: 'Aki', rank: 1, prevRank: 1, streak: 1 });
+    expect(JSON.stringify(board)).not.toContain('correct_option_id');
+
+    // R16/R17 podium: steps reveal 3 -> 2 -> 1, winner banner, own rank.
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(first.page.locator('.play-podium li')).toHaveCount(3);
+    await expect(first.page.locator('.stage-step.medal-3.shown')).toBeVisible({ timeout: 10_000 });
+    await expect(first.page.locator('.stage-step.medal-1.shown')).toBeVisible({ timeout: 10_000 });
+    await expect(first.page.getByText(/You won!/)).toBeVisible({ timeout: 10_000 });
+    await expect(second.page.getByText('Your rank #3')).toBeVisible();
+    await capture(first.page, 'stage-podium');
+  } finally {
+    await Promise.allSettled([first.context.close(), second.context.close(), third.context.close()]);
+    backend.close();
+  }
+});
