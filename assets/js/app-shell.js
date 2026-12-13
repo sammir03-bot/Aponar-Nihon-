@@ -377,6 +377,12 @@
     });
   }
 
+  function syncGameSectionLink() {
+    var tile = document.getElementById("game-section-tile");
+    if (!tile) return;
+    var language = window.AponarI18n ? window.AponarI18n.getLanguage() : "bn";
+    tile.href = "https://sammir03-bot.github.io/aponar-nihon-games/?lang=" + encodeURIComponent(language || "bn");
+  }
   redirectLegacyHash();
   registerServiceWorker();
   document.addEventListener("DOMContentLoaded", function () {
@@ -390,10 +396,12 @@
     setupPwaInstall();
     setupDailyNewsFeature();
     applyHomeLanguage();
+    syncGameSectionLink();
   });
   window.addEventListener("aponar:languagechange", function () {
     applyHomeLanguage();
     applyHalalLanguage();
     setActiveDock();
+    syncGameSectionLink();
   });
 })();
