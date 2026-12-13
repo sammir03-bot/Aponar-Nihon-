@@ -85,7 +85,13 @@
       "quiz.importCode": "Enter share code",
       "quiz.shareCreated": "Share this code with another teacher:",
       "quiz.importDone": "Quiz imported as a draft.",
-      "quiz.close": "Close"
+      "quiz.close": "Close",
+      "quiz.uploadImage": "Upload image",
+      "quiz.removeImage": "Remove image",
+      "quiz.uploadingImage": "Uploading image…",
+      "quiz.uploadImageError": "Couldn't upload the image. Try another image.",
+      "quiz.readyPublish": "Ready to publish",
+      "quiz.notReadyPublish": "Not ready to publish yet"
     },
     "bn": {
       "quiz.create": "কুইজ তৈরি করুন",
@@ -172,7 +178,13 @@
       "quiz.importCode": "শেয়ার কোড লিখুন",
       "quiz.shareCreated": "এই কোডটা অন্য শিক্ষককে দিন:",
       "quiz.importDone": "কুইজটা খসড়া হিসেবে এসেছে।",
-      "quiz.close": "বন্ধ করুন"
+      "quiz.close": "বন্ধ করুন",
+      "quiz.uploadImage": "ছবি আপলোড করুন",
+      "quiz.removeImage": "ছবি সরান",
+      "quiz.uploadingImage": "ছবি আপলোড হচ্ছে…",
+      "quiz.uploadImageError": "ছবি আপলোড করা যায়নি। অন্য ছবি চেষ্টা করুন।",
+      "quiz.readyPublish": "প্রকাশের জন্য তৈরি",
+      "quiz.notReadyPublish": "এখনো প্রকাশের জন্য তৈরি নয়"
     },
     "ja": {
       "quiz.create": "クイズを作成",
@@ -259,7 +271,13 @@
       "quiz.importCode": "共有コードを入力",
       "quiz.shareCreated": "このコードを他の先生に渡してください：",
       "quiz.importDone": "下書きとして取り込みました。",
-      "quiz.close": "閉じる"
+      "quiz.close": "閉じる",
+      "quiz.uploadImage": "画像をアップロード",
+      "quiz.removeImage": "画像を削除",
+      "quiz.uploadingImage": "画像をアップロード中…",
+      "quiz.uploadImageError": "画像をアップロードできませんでした。別の画像をお試しください。",
+      "quiz.readyPublish": "公開できます",
+      "quiz.notReadyPublish": "まだ公開できません"
     },
     "vi": {
       "quiz.create": "Tạo bài đố",
@@ -346,7 +364,13 @@
       "quiz.importCode": "Nhập mã chia sẻ",
       "quiz.shareCreated": "Chia sẻ mã này với một giáo viên khác:",
       "quiz.importDone": "Câu hỏi nhập khẩu như một bản thảo.",
-      "quiz.close": "Gần"
+      "quiz.close": "Gần",
+      "quiz.uploadImage": "Tải ảnh lên",
+      "quiz.removeImage": "Xóa ảnh",
+      "quiz.uploadingImage": "Đang tải ảnh lên…",
+      "quiz.uploadImageError": "Không tải được ảnh. Hãy thử ảnh khác.",
+      "quiz.readyPublish": "Sẵn sàng xuất bản",
+      "quiz.notReadyPublish": "Chưa sẵn sàng xuất bản"
     },
     "ne": {
       "quiz.create": "क्विज बनाउनुहोस्",
@@ -433,7 +457,13 @@
       "quiz.importCode": "साझा कोड प्रविष्ट गर्नुहोस्",
       "quiz.shareCreated": "यो कोड अर्को शिक्षकसँग साझा गर्नुहोस्:",
       "quiz.importDone": "क्विज ड्राफ्टको रूपमा आयात गरियो।",
-      "quiz.close": "नजिक"
+      "quiz.close": "नजिक",
+      "quiz.uploadImage": "तस्बिर अपलोड गर्नुहोस्",
+      "quiz.removeImage": "तस्बिर हटाउनुहोस्",
+      "quiz.uploadingImage": "तस्बिर अपलोड हुँदैछ…",
+      "quiz.uploadImageError": "तस्बिर अपलोड गर्न सकिएन। अर्को तस्बिर प्रयास गर्नुहोस्।",
+      "quiz.readyPublish": "प्रकाशनका लागि तयार",
+      "quiz.notReadyPublish": "अहिलेसम्म प्रकाशनका लागि तयार छैन"
     },
     "hi": {
       "quiz.create": "क्विज़ बनाएँ",
@@ -520,7 +550,13 @@
       "quiz.importCode": "शेयर कोड दर्ज करें",
       "quiz.shareCreated": "इस कोड को किसी अन्य शिक्षक के साथ साझा करें:",
       "quiz.importDone": "एक मसौदा के रूप में आयात क्विज़.",
-      "quiz.close": "निकट"
+      "quiz.close": "निकट",
+      "quiz.uploadImage": "छवि अपलोड करें",
+      "quiz.removeImage": "छवि हटाएँ",
+      "quiz.uploadingImage": "छवि अपलोड हो रही है…",
+      "quiz.uploadImageError": "छवि अपलोड नहीं हो सकी। दूसरी छवि आज़माएँ।",
+      "quiz.readyPublish": "प्रकाशित करने के लिए तैयार",
+      "quiz.notReadyPublish": "अभी प्रकाशित करने के लिए तैयार नहीं"
     },
     "ur": {
       "quiz.create": "کوئز بنائیں",
@@ -607,7 +643,13 @@
       "quiz.importCode": "شیئر کوڈ درج کریں",
       "quiz.shareCreated": "اس کوڈ کو کسی دوسرے استاد کے ساتھ شیئر کریں:",
       "quiz.importDone": "ایک مسودہ کے طور پر درآمد سوالنامہ.",
-      "quiz.close": "قریب"
+      "quiz.close": "قریب",
+      "quiz.uploadImage": "تصویر اپ لوڈ کریں",
+      "quiz.removeImage": "تصویر ہٹائیں",
+      "quiz.uploadingImage": "تصویر اپ لوڈ ہو رہی ہے…",
+      "quiz.uploadImageError": "تصویر اپ لوڈ نہیں ہو سکی۔ دوسری تصویر آزمائیں۔",
+      "quiz.readyPublish": "شائع کرنے کے لیے تیار",
+      "quiz.notReadyPublish": "ابھی شائع کرنے کے لیے تیار نہیں"
     },
     "my": {
       "quiz.create": "ဉာဏ်စမ်းဖန်တီးရန်",
@@ -694,7 +736,13 @@
       "quiz.importCode": "Share code ကိုထည့်ပါ",
       "quiz.shareCreated": "ဒီကုဒ်ကို အခြားဆရာတစ်ယောက်နဲ့ မျှဝေပါ။",
       "quiz.importDone": "စာမေးပွဲကို မူကြမ်းအဖြစ် တင်သွင်းခဲ့တယ်။",
-      "quiz.close": "အနီးကပ်"
+      "quiz.close": "အနီးကပ်",
+      "quiz.uploadImage": "ပုံ တင်ရန်",
+      "quiz.removeImage": "ပုံ ဖယ်ရှားရန်",
+      "quiz.uploadingImage": "ပုံ တင်နေသည်…",
+      "quiz.uploadImageError": "ပုံ တင်၍ မရပါ။ အခြားပုံ စမ်းကြည့်ပါ။",
+      "quiz.readyPublish": "ထုတ်ဝေရန် အဆင်သင့်",
+      "quiz.notReadyPublish": "ထုတ်ဝေရန် အဆင်သင့် မဖြစ်သေးပါ"
     },
     "zh": {
       "quiz.create": "创建测验",
@@ -781,7 +829,13 @@
       "quiz.importCode": "输入共享代码",
       "quiz.shareCreated": "与另一个老师分享这个代码:",
       "quiz.importDone": "问卷作为一个草稿.",
-      "quiz.close": "接近"
+      "quiz.close": "接近",
+      "quiz.uploadImage": "上传图片",
+      "quiz.removeImage": "删除图片",
+      "quiz.uploadingImage": "正在上传图片…",
+      "quiz.uploadImageError": "无法上传图片。请换一张图片。",
+      "quiz.readyPublish": "可以发布",
+      "quiz.notReadyPublish": "尚不能发布"
     },
     "si": {
       "quiz.create": "ප්‍රශ්නාවලියක් සාදන්න",
@@ -868,7 +922,13 @@
       "quiz.importCode": "කොටස් කේතය ඇතුලත් කරන්න",
       "quiz.shareCreated": "මේ කේතය වෙන ගුරුවරයෙක් එක්ක බෙදාගන්න:",
       "quiz.importDone": "ප් රශ්නාවලිය පිටපතක් විදියට ආනයනය කළා.",
-      "quiz.close": "සමීපයි"
+      "quiz.close": "සමීපයි",
+      "quiz.uploadImage": "රූපය උඩුගත කරන්න",
+      "quiz.removeImage": "රූපය ඉවත් කරන්න",
+      "quiz.uploadingImage": "රූපය උඩුගත වෙමින්…",
+      "quiz.uploadImageError": "රූපය උඩුගත කළ නොහැකි විය. වෙනත් රූපයක් උත්සාහ කරන්න.",
+      "quiz.readyPublish": "ප්‍රකාශයට සූදානම්",
+      "quiz.notReadyPublish": "තවම ප්‍රකාශයට සූදානම් නැත"
     },
     "fil": {
       "quiz.create": "Gumawa ng pagsusulit",
@@ -955,7 +1015,13 @@
       "quiz.importCode": "Ipasok ang share code",
       "quiz.shareCreated": "Ibahagi ang code na ito sa isa pang guro:",
       "quiz.importDone": "Nag-import ng quiz bilang draft.",
-      "quiz.close": "Malapit"
+      "quiz.close": "Malapit",
+      "quiz.uploadImage": "Mag-upload ng larawan",
+      "quiz.removeImage": "Alisin ang larawan",
+      "quiz.uploadingImage": "Ina-upload ang larawan…",
+      "quiz.uploadImageError": "Hindi ma-upload ang larawan. Subukan ang ibang larawan.",
+      "quiz.readyPublish": "Handa nang i-publish",
+      "quiz.notReadyPublish": "Hindi pa handang i-publish"
     },
     "id": {
       "quiz.create": "Buat kuis",
@@ -1042,7 +1108,13 @@
       "quiz.importCode": "Masukkan kode berbagi",
       "quiz.shareCreated": "Berikan kode ini kepada guru lain:",
       "quiz.importDone": "Kuis itu adalah draf.",
-      "quiz.close": "Hentikan"
+      "quiz.close": "Hentikan",
+      "quiz.uploadImage": "Unggah gambar",
+      "quiz.removeImage": "Hapus gambar",
+      "quiz.uploadingImage": "Mengunggah gambar…",
+      "quiz.uploadImageError": "Gambar tidak dapat diunggah. Coba gambar lain.",
+      "quiz.readyPublish": "Siap diterbitkan",
+      "quiz.notReadyPublish": "Belum siap diterbitkan"
     },
     "ar": {
       "quiz.create": "إنشاء اختبار",
@@ -1129,7 +1201,13 @@
       "quiz.importCode": "أدخل رمز المشاركة",
       "quiz.shareCreated": "شارك هذا الرمز مع معلم آخر:",
       "quiz.importDone": "تم استيراد الاختبار كمسودة.",
-      "quiz.close": "إغلاق"
+      "quiz.close": "إغلاق",
+      "quiz.uploadImage": "رفع صورة",
+      "quiz.removeImage": "إزالة الصورة",
+      "quiz.uploadingImage": "جارٍ رفع الصورة…",
+      "quiz.uploadImageError": "تعذّر رفع الصورة. جرّب صورة أخرى.",
+      "quiz.readyPublish": "جاهز للنشر",
+      "quiz.notReadyPublish": "ليس جاهزًا للنشر بعد"
     },
     "ml": {
       "quiz.create": "ക്വിസ് സൃഷ്ടിക്കുക",
@@ -1216,7 +1294,13 @@
       "quiz.importCode": "പങ്കിടൽ കോഡ് നൽകുക",
       "quiz.shareCreated": "ഈ കോഡ് മറ്റൊരു അധ്യാപകന് കൊടുക്കുക.",
       "quiz.importDone": "ക്വിസ് ഒരു ഡ്രാഫ്റ്റായി വന്നു.",
-      "quiz.close": "അടയ്ക്കുക."
+      "quiz.close": "അടയ്ക്കുക.",
+      "quiz.uploadImage": "ചിത്രം അപ്‌ലോഡ് ചെയ്യുക",
+      "quiz.removeImage": "ചിത്രം നീക്കം ചെയ്യുക",
+      "quiz.uploadingImage": "ചിത്രം അപ്‌ലോഡ് ചെയ്യുന്നു…",
+      "quiz.uploadImageError": "ചിത്രം അപ്‌ലോഡ് ചെയ്യാനായില്ല. മറ്റൊരു ചിത്രം ശ്രമിക്കുക.",
+      "quiz.readyPublish": "പ്രസിദ്ധീകരിക്കാൻ തയ്യാർ",
+      "quiz.notReadyPublish": "ഇതുവരെ പ്രസിദ്ധീകരിക്കാൻ തയ്യാറല്ല"
     }
   };
   for (const [locale, strings] of Object.entries(messages)) window.AponarI18n.register(locale, strings);

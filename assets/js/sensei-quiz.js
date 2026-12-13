@@ -12,6 +12,8 @@
   const optionText = (q, index) => q.question_type === 'true_false'
     ? ['○ ' + t('true'), '× ' + t('false')][index]
     : q.options[index].option_text;
+  const typeIcons = { mcq: '▲', true_false: '○×', fill_blank: '✎', poll: '▦',
+    word_cloud: '☁', open_ended: '✍', ranking: '⇅', scale: '1–10' };
   const summaryFields = 'id,title,description,category,jlpt_level,content_language,status,updated_at';
   const sort = rows => rows.sort((a, b) => a.sort_order - b.sort_order);
 
@@ -233,6 +235,14 @@
       if (!quiz.questions.length) issues.push({ key: 'needQuestion' });
       quiz.questions.forEach((q, questionIndex) => {
         const add = key => issues.push({ key, index: questionIndex });
+        questionIssues(q).forEach(add);
+      });
+      return issues;
+    }
+
+    function questionIssues(q) {
+      const issues = [];
+      const add = key => issues.push(key);
         if (!q.question_text.trim()) add('needText');
         if (choiceType(q.question_type) &&
             (q.options.length < 2 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needOptions');
@@ -241,7 +251,6 @@
         if (q.media_path && !/^https:\/\/[^\s]+$/.test(q.media_path)) add('needImageUrl');
         if (['mcq', 'true_false'].includes(q.question_type) &&
             !q.options.some((o, i) => o.id === q.key.correct_option_id && optionText(q, i).trim())) add('needAnswer');
-      });
       return issues;
     }
 
@@ -404,15 +413,91 @@
       content.querySelector(focus)?.focus({ preventScroll: true });
     }
 
+    // Upload a question image from the device: resize/compress in the
+    // browser, store in the existing public avatars bucket under the
+    // teacher's own folder, and keep only the https URL on the question.
+    async function uploadImage(q, file, note) {
+      if (!file || !file.type.startsWith('image/')) { note.textContent = t('uploadImageError'); return; }
+      note.textContent = t('uploadingImage');
+      try {
+        const bitmap = await createImageBitmap(file);
+        const scale = Math.min(1, 1280 / Math.max(bitmap.width, bitmap.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(bitmap.width * scale));
+        canvas.height = Math.max(1, Math.round(bitmap.height * scale));
+        canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+        let blob = null;
+        for (const quality of [0.85, 0.7, 0.55, 0.4]) {
+          blob = await new Promise(done => canvas.toBlob(done, 'image/jpeg', quality));
+          if (blob && blob.size <= 250 * 1024) break;
+        }
+        if (!blob) throw new Error('encode');
+        const bucket = db().storage.from('avatars');
+        const path = owner + '/quiz/' + id() + '.jpg';
+        const { error } = await bucket.upload(path, blob, { contentType: 'image/jpeg', cacheControl: '31536000' });
+        if (error) throw error;
+        q.media_path = bucket.getPublicUrl(path).data.publicUrl;
+        changed();
+        render();
+      } catch (error) {
+        console.error('quiz image upload failed', error);
+        note.textContent = t('uploadImageError');
+      }
+    }
+
+    function imageEditor(q) {
+      const wrap = group('quiz-image-editor');
+      const note = el('p', '', { class: 'quiz-note', role: 'status' });
+      const picker = el('input', '', { type: 'file', accept: 'image/*', class: 'quiz-file-picker',
+        'aria-label': t('uploadImage') });
+      picker.addEventListener('change', () => uploadImage(q, picker.files[0], note));
+      const valid = /^https:\/\/[^\s]+$/.test(q.media_path || '');
+      const preview = Object.assign(
+        el('img', '', { class: 'play-question-image quiz-image-preview', alt: t('imageUrl'), loading: 'lazy', referrerpolicy: 'no-referrer' }),
+        { hidden: !valid, ...(valid ? { src: q.media_path } : {}) });
+      const actions = group('quiz-actions',
+        button('⬆ ' + t('uploadImage'), () => picker.click(), { variant: 'primary' }));
+      if (q.media_path) actions.append(button(t('removeImage'), () => {
+        q.media_path = null;
+        changed();
+        render();
+      }, { variant: 'danger' }));
+      wrap.append(actions, picker, preview, note,
+        field('imageUrl', q.media_path || '', value => {
+          q.media_path = value.trim() || null;
+          changed();
+          const ok = /^https:\/\/[^\s]+$/.test(q.media_path || '');
+          preview.hidden = !ok;
+          if (ok) preview.src = q.media_path; else preview.removeAttribute('src');
+        }, { maxlength: 2048, inputmode: 'url', placeholder: 'https://…' }),
+        el('p', t('imageUrlHint'), { class: 'quiz-note' }));
+      wrap.addEventListener('dragover', event => event.preventDefault());
+      wrap.addEventListener('drop', event => {
+        event.preventDefault();
+        uploadImage(q, event.dataTransfer.files[0], note);
+      });
+      return wrap;
+    }
+
     function questions() {
+      // A new question is always blank. Only the type, points and time limit
+      // carry over from the current question — never its text or options.
       const add = () => mutateQuestions(() => {
-        quiz.questions.push(newQuestion());
+        const current = quiz.questions[index];
+        const fresh = newQuestion(current?.question_type || 'mcq');
+        if (current) {
+          fresh.time_limit_sec = current.time_limit_sec;
+          if (!ungraded(fresh.question_type)) fresh.points = current.points;
+        }
+        quiz.questions.push(fresh);
         index = quiz.questions.length - 1;
       });
       const list = el('ol', '', { class: 'quiz-question-list' });
       quiz.questions.forEach((q, i) => {
         const item = el('li');
-        const select = button(number(i + 1) + '. ' + (q.question_text.trim() || t(q.question_type)), () => {
+        const incomplete = questionIssues(q).length > 0;
+        const select = button(number(i + 1) + '. ' + typeIcons[q.question_type] + ' ' +
+          (q.question_text.trim() || t(q.question_type)) + (incomplete ? ' ⚠' : ''), () => {
           index = i;
           render();
           content.querySelector('[name=question_text]')?.focus();
@@ -467,7 +552,8 @@
       const update = key => value => {
         q[key] = value;
         if (key === 'question_text') list.children[index].firstChild.textContent =
-          number(index + 1) + '. ' + (value.trim() || t(q.question_type));
+          number(index + 1) + '. ' + typeIcons[q.question_type] + ' ' + (value.trim() || t(q.question_type)) +
+          (questionIssues(q).length ? ' ⚠' : '');
         changed();
       };
       editor.append(
@@ -483,19 +569,7 @@
           });
         }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
         field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 }),
-        field('imageUrl', q.media_path || '', value => {
-          q.media_path = value.trim() || null;
-          changed();
-          const preview = editor.querySelector('.quiz-image-preview');
-          if (preview) {
-            preview.hidden = !/^https:\/\/[^\s]+$/.test(q.media_path || '');
-            if (preview.hidden) preview.removeAttribute('src');
-            else preview.src = q.media_path;
-          }
-        }, { maxlength: 2048, inputmode: 'url', placeholder: 'https://…' }),
-        el('p', t('imageUrlHint'), { class: 'quiz-note' }),
-        Object.assign(el('img', '', { class: 'play-question-image quiz-image-preview', alt: t('imageUrl'), loading: 'lazy', referrerpolicy: 'no-referrer' }),
-          { hidden: !/^https:\/\/[^\s]+$/.test(q.media_path || ''), ...(/^https:\/\/[^\s]+$/.test(q.media_path || '') ? { src: q.media_path } : {}) })
+        imageEditor(q)
       );
       if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
         editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
@@ -533,8 +607,10 @@
           button(t('deleteQuestion'), () => mutateQuestions(() => {
             quiz.questions.splice(index, 1);
             index = Math.max(0, Math.min(index, quiz.questions.length - 1));
-          }), { variant: 'danger' }))
+          }), { variant: 'danger' })),
+        button('+ ' + t('addQuestion'), add, { variant: 'primary', label: t('addQuestion') })
       );
+      editor.lastChild.classList.add('quiz-add-next');
       return layout;
     }
 
@@ -741,9 +817,13 @@
           openPlay('share', quiz, () => go(step));
         }
       }, { disabled: busy }));
+      const issues = validate();
+      const readiness = el('p', quiz.status === 'published' ? '✓ ' + t('published')
+        : issues.length ? '⚠ ' + t('notReadyPublish') + ' (' + number(issues.length) + ')'
+        : '✓ ' + t('readyPublish'), { class: 'quiz-note quiz-readiness' });
       content.append(group('quiz-card quiz-editor-top',
         group('quiz-toolbar', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
-        steps, actions, statusNode));
+        steps, actions, statusNode, readiness));
       if (errors.length) {
         const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
         for (const error of errors) {

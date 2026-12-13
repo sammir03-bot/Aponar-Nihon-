@@ -118,11 +118,14 @@ function summarize(room: Room, player: Player, finished: number): Attempt {
   };
 }
 
-function publicQuestion(q: Question, i: number, player?: Player, tilesOnly = false) {
+function publicQuestion(q: Question, i: number, player?: Player, tilesOnly = false, shuffleOptions = false) {
   const seed = player ? player.seed ^ Math.imul(i + 1, 0x9e3779b9) : 0;
   // Projector mode: student phones get bare answer tiles in the same order
   // the big screen shows (no per-player shuffle, no prompt/option text).
-  const options = player && !tilesOnly
+  // Live class: every phone shows options in the same order, so the colour/
+  // shape a sensei names ("the red one") matches on all screens. Self-paced
+  // keeps the per-student shuffle.
+  const options = player && !tilesOnly && shuffleOptions
     ? shuffle(q.question_options, seed)
     : [...q.question_options].sort((a, b) => a.sort_order - b.sort_order);
   return {
@@ -292,7 +295,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     remaining: room.paused ? room.remaining : null,
     ownTeam: player?.team ?? null,
     question: phase === 'question' && (player || host)
-      ? publicQuestion(question, index, player, tilesOnly) : undefined,
+      ? publicQuestion(question, index, player, tilesOnly, room.mode === 'self') : undefined,
     reveal: phase === 'reveal' && (player || host)
       ? revealed(room, question, index, player) : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
@@ -311,7 +314,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
             item.explanation = q.explanation;
           }
           if (answersHidden || item.correct !== false) return item;
-          return { ...item, options: publicQuestion(q, i, player).options, retryCorrect: player.retries[i] };
+          return { ...item, options: publicQuestion(q, i, player, false, true).options, retryCorrect: player.retries[i] };
         }) : undefined,
     qa: room.mode === 'live' && phase !== 'finished' && (host || player)
       ? (room.qa || []).filter(item => host || item.shown).map(({ id, nickname, text, shown }) => ({ id, nickname, text, shown }))

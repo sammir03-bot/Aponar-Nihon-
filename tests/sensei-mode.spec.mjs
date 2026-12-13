@@ -12,7 +12,7 @@ const user = { id: 'sensei-test', email: 'sensei@example.test', email_confirmed_
 const tokenKey = 'sb-xgudgxnkolpqfovfmijl-auth-token';
 
 async function useAccount(page, initial, signedIn = true) {
-  const state = { profile: { id: user.id, ...initial }, teacher: null, quizzes: new Map(), quizWrites: 0, assignments: new Map() };
+  const state = { profile: { id: user.id, ...initial }, teacher: null, quizzes: new Map(), quizWrites: 0, assignments: new Map(), uploads: [] };
   await page.addInitScript(({ signedIn, tokenKey, user }) => {
     if (!sessionStorage.getItem('test-auth-seeded')) {
       if (signedIn) localStorage.setItem(tokenKey, JSON.stringify({ access_token: 'test', user }));
@@ -64,7 +64,11 @@ async function useAccount(page, initial, signedIn = true) {
           };
           return query;
         },
-        rpc: (name, values) => request(name, values || {})
+        rpc: (name, values) => request(name, values || {}),
+        storage: { from: () => ({
+          upload: async (path, blob) => { await request('storage_upload', { path, type: blob.type, size: blob.size }); return { error: null }; },
+          getPublicUrl: path => ({ data: { publicUrl: 'https://example.test/' + path } })
+        }) }
       };
     }};`
   }));
@@ -108,6 +112,7 @@ async function useAccount(page, initial, signedIn = true) {
       data = input.filters.id ? rows.find(row => row.id === input.filters.id) : rows;
       if (input.values?.delete) state.quizzes.delete(input.filters.id);
     }
+    if (operation === 'storage_upload') { state.uploads.push(input); data = { path: input.path }; }
     if (operation === 'sensei_sessions') data = [...(state.play?.sessions.values() || [])];
     if (operation === 'sensei_assignments') {
       if (input.values?.id) {
@@ -358,7 +363,7 @@ test('teacher authors all question types, fixes publish errors, and autosaves a 
   await page.getByLabel('Content language').selectOption('ja');
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
 
-  const add = page.getByRole('button', { name: 'Add question' });
+  const add = page.getByRole('button', { name: 'Add question' }).first();
   const type = page.getByLabel('Question type');
   const text = page.getByLabel('Question text');
   const optionA = page.getByRole('textbox', { name: 'Option A' });
@@ -430,7 +435,7 @@ test('preview reveals the answer without saving and duplicate makes an independe
   await page.getByLabel('Title', { exact: true }).fill('Greetings in Japanese');
   await page.getByLabel('Description').fill('Choose the right greeting for the time of day.');
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
-  await page.getByRole('button', { name: 'Add question' }).click();
+  await page.getByRole('button', { name: 'Add question' }).first().click();
   await page.getByLabel('Question text').fill('What do you say in the morning?');
   await page.getByRole('textbox', { name: 'Option A' }).fill('おはようございます');
   await page.getByRole('textbox', { name: 'Option B' }).fill('こんばんは');
@@ -1117,4 +1122,50 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     await student.context.close();
     backend.close();
   }
+});
+
+test('builder: new question is blank, duplicate copies, image uploads from device', async ({ page }) => {
+  test.setTimeout(60_000);
+  const state = await useQuizTeacher(page);
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Create quiz' }).click();
+  await page.getByLabel('Title', { exact: true }).fill('Builder fix');
+  await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
+  await page.getByRole('button', { name: 'Add question' }).first().click();
+  await page.getByLabel('Question text').fill('First question?');
+  await page.getByRole('textbox', { name: 'Option A' }).fill('Alpha');
+  await page.getByRole('textbox', { name: 'Option B' }).fill('Beta');
+  await page.getByRole('button', { name: 'Mark correct A' }).click();
+
+  // The big bottom button adds a BLANK question — no carried-over text.
+  await page.locator('.quiz-add-next').click();
+  await expect(page.getByRole('heading', { name: 'Question 2' })).toBeVisible();
+  await expect(page.getByLabel('Question text')).toHaveValue('');
+  await expect(page.getByRole('textbox', { name: 'Option A' })).toHaveValue('');
+  await expect(page.getByRole('textbox', { name: 'Option B' })).toHaveValue('');
+
+  // Duplicate is the explicit way to copy.
+  await page.locator('.quiz-question-list li').first().getByRole('button').click();
+  await page.getByRole('button', { name: 'Duplicate question' }).click();
+  await expect(page.getByLabel('Question text')).toHaveValue('First question?');
+  await expect(page.locator('.quiz-question-list li')).toHaveCount(3);
+
+  // Upload an image from the device (no link needed).
+  const png = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAFElEQVR4nGP4z8DAAMIM////ZwAAHu8E/KPItPcAAAAASUVORK5CYII=',
+    'base64');
+  await page.locator('.quiz-file-picker').setInputFiles(
+    { name: 'station.png', mimeType: 'image/png', buffer: png });
+  await expect(page.locator('.quiz-image-preview')).toHaveAttribute('src', /example\.test\/sensei-test\/quiz\/.+\.jpg/);
+  await expect.poll(() => state.uploads.length).toBe(1);
+  expect(state.uploads[0]).toMatchObject({ type: 'image/jpeg' });
+  expect(state.uploads[0].path).toMatch(/^sensei-test\/quiz\/.+\.jpg$/);
+  await expect.poll(() => [...state.quizzes.values()]
+    .some(quiz => quiz.questions.some(q => /example\.test\/sensei-test\/quiz\//.test(q.media_path || '')))).toBe(true);
+
+  // Preview (what students see) renders the uploaded image.
+  await page.getByRole('button', { name: 'Preview', exact: true }).click();
+  await page.getByRole('button', { name: 'Reveal answer' }).click();
+  await page.getByRole('button', { name: 'Next question' }).click();
+  await expect(page.locator('img.play-question-image')).toHaveAttribute('src', /example\.test\/sensei-test\/quiz\//);
 });
