@@ -30,7 +30,8 @@ const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.que
   'play.rematch', 'play.reportCard', 'play.classAverage', 'play.answersHiddenUntil', 'play.lookAtScreen',
   'play.choice', 'play.answered', 'play.progress', 'play.openProjector',
   'play.getReady', 'play.nameTaken', 'play.streak', 'play.pointsEarned',
-  'play.you', 'play.youreIn', 'play.soundOn', 'play.soundOff', 'play.youWon'];
+  'play.you', 'play.youreIn', 'play.soundOn', 'play.soundOff', 'play.youWon',
+  'play.seeResults', 'play.thanksAnswer', 'play.answerLocked', 'play.pointsBehind', 'play.youLead'];
 function select(pack, keys) {
   return Object.fromEntries(keys.map(key => {
     if (!pack[key]) throw new Error('Missing Sensei Hub string ' + key);

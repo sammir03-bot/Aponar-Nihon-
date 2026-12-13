@@ -27,14 +27,14 @@ export function mountGame(root, initial) {
   let lastPhase = state?.phase;
   let lastPlayers = state?.players?.length ?? 0;
   let lastTickSecond = -1;
-  if (state?.mode === 'live' || host) {
+  if (state?.mode === 'live' || state?.mode === 'self' || host) {
     import('./sensei-stage.js').then(module => {
       stage = module;
       if (['intermission', 'finished'].includes(state?.phase)) render();
     }).catch(() => {});
     import('./sensei-sound.js').then(module => {
       sound = module;
-      if (state?.mode === 'live') render();
+      render();
     }).catch(() => {});
   }
   const cue = name => sound?.cue(name);
@@ -155,7 +155,17 @@ export function mountGame(root, initial) {
       };
     }
     if (host || state.answered || state.paused) {
-      body.append(el('p', state.paused ? t('paused') : t('waiting')));
+      if (!host && state.answered && !state.paused) {
+        // R8 locked-in: own choice confirmed + live class count.
+        body.append(el('p', '✓ ' + t('answerLocked') +
+          (state.ownAnswer ? ' · ' + state.ownAnswer : ''), { class: 'play-score' }));
+        if (state.answeredCount != null && state.playerCount) {
+          body.append(el('p', t('answered') + ' · ' + number(state.answeredCount) +
+            ' / ' + number(state.playerCount), { class: 'poll-hint' }));
+        }
+      } else {
+        body.append(el('p', state.paused ? t('paused') : t('waiting')));
+      }
       if (host) body.append(hostControls());
       return body;
     }
@@ -508,20 +518,38 @@ export function mountGame(root, initial) {
     else if (state.phase === 'reveal') {
       const title = state.reveal.hidden ? t('classAnswers') : state.reveal.aggregate ? t('pollResults')
         : t('correctAnswer');
-      body = panel(title, review([state.reveal]));
+      body = panel(title,
+        el('p', quiz('question') + ' ' + number(state.index + 1) + ' / ' + number(state.count),
+          { class: 'poll-hint' }),
+        review([state.reveal]));
       const fb = state.reveal.feedback;
       if (fb && !host) {
-        const move = fb.prevRank > fb.rank ? ' ▲' + number(fb.prevRank - fb.rank)
-          : fb.prevRank < fb.rank ? ' ▼' + number(fb.rank - fb.prevRank) : '';
+        const move = fb.rank && fb.prevRank > fb.rank ? ' ▲' + number(fb.prevRank - fb.rank)
+          : fb.rank && fb.prevRank < fb.rank ? ' ▼' + number(fb.rank - fb.prevRank) : '';
         body.append(group('quiz-entry play-feedback',
           el('p', t('pointsEarned') + ' +' + number(fb.pointsEarned), { class: 'play-score' }),
           ...(fb.streak >= 2 ? [el('p', '🔥 ' + t('streak') + ' ×' + number(fb.streak))] : []),
-          el('p', t('yourRank') + ' #' + number(fb.rank) + move)));
+          ...(fb.rank ? [el('p', t('yourRank') + ' #' + number(fb.rank) + move)] : []),
+          ...(fb.rank ? [el('p', fb.pointsBehind
+            ? number(fb.pointsBehind) + ' ' + t('pointsBehind') : t('youLead'),
+            { class: 'poll-hint' })] : [])));
+      }
+      if (!host && state.reveal.correct === null && !state.reveal.hidden) {
+        body.append(el('p', t('thanksAnswer'), { class: 'poll-hint' }));
       }
       if (host) body.append(hostControls());
+      // R20: self-paced feedback waits for the student's own Next tap.
+      if (!host && state.mode === 'self') {
+        body.append(group('quiz-actions', button(
+          t(state.index + 1 === state.count ? 'seeResults' : 'next'),
+          () => command('continue', { index: state.index }), true)));
+      }
     } else if (state.phase === 'intermission') {
       body = state.ranks.length
-        ? group('quiz-card play-screen stage-screen', rankings(false))
+        ? group('quiz-card play-screen stage-screen',
+            el('p', quiz('question') + ' ' + number(state.index + 1) + ' / ' + number(state.count),
+              { class: 'poll-hint' }),
+            rankings(false))
         : panel(t('waiting'));
       const teams = teamRankings(false);
       if (teams) body.append(teams);
@@ -548,7 +576,7 @@ export function mountGame(root, initial) {
     if (progress && state.phase !== 'lobby') body.append(progress);
     const qa = qaPanel();
     if (qa) body.append(qa);
-    if (state.mode === 'live') {
+    if (state.mode === 'live' || state.mode === 'self') {
       const toggle = soundToggle();
       if (toggle) body.append(toggle);
     }

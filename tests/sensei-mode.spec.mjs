@@ -488,7 +488,7 @@ test('preview reveals the answer without saving and duplicate makes an independe
   expect(state.quizzes.size).toBe(1);
 });
 
-function seedPlayQuiz(state, live = false, pollTypes = false) {
+function seedPlayQuiz(state, live = false, pollTypes = false, liveQuestions = 1) {
   const option = option_text => ({ id: crypto.randomUUID(), option_text });
   const question = (question_type, question_text, labels, explanation, settings = {}) => {
     const options = labels.map(option);
@@ -510,7 +510,10 @@ function seedPlayQuiz(state, live = false, pollTypes = false) {
       question('open_ended', 'What do you want to learn?', [], ''),
       question('ranking', 'Rank these topics.', ['Grammar', 'Kanji', 'Speaking'], ''),
       question('scale', 'How confident are you?', [], '')
-    ] : live ? [first] : [
+    ] : live ? [first,
+      question('true_false', 'こんにちは is a daytime greeting.', ['True', 'False'], 'It is used during the day.'),
+      question('mcq', 'How do you say station?', ['駅', '電車'], '駅 means station.')
+    ].slice(0, liveQuestions) : [
       first,
       question('true_false', 'こんにちは is a daytime greeting.', ['True', 'False'], 'It is used during the day.'),
       question('fill_blank', 'How do you say train?', [], '電車 means train.', {
@@ -622,22 +625,44 @@ test('published QR opens anonymous self-paced play and results show the complete
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await capture(play, 'student-question');
     await play.getByRole('button', { name: 'おはよう', exact: true }).click();
+    // R20 instant feedback: correct, correct answer, explanation, +points.
+    await expect(play.getByText('Correct', { exact: true })).toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toBeVisible();
+    await expect(play.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(play.getByText('Points earned +100')).toBeVisible();
+    await expect(play.getByText(/Question 1 \/ 6/)).toBeVisible();
+    // Feedback survives reload; Next is the student's own tap.
+    await play.reload();
+    await expect(play.getByText('Correct answer おはよう')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     const trueOrFalse = play.getByRole('heading', { name: 'こんにちは is a daytime greeting.' });
     await expect(trueOrFalse).toBeVisible();
     await play.reload();
     await expect(trueOrFalse).toBeVisible();
     await play.getByRole('button', { name: 'True', exact: true }).click();
+    await expect(play.getByText('It is used during the day.')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'How do you say train?' })).toBeVisible();
     await play.getByLabel('Your answer').fill('デンシャ');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByText('電車 means train.')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'Write the word for to eat.' })).toBeVisible();
     await play.getByLabel('Your answer').fill('食べ');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByText('食べる means to eat.')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'Build the word for a station.' })).toBeVisible();
     await play.getByRole('button', { name: '駅', exact: true }).click();
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByText('駅 means station.')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'Which topic should we practice next?' })).toBeVisible();
     await play.getByRole('button', { name: 'Travel', exact: true }).click();
+    // Ungraded feedback: thanks, no fake correct/points, then results.
+    await expect(play.getByText('Thanks — your answer is in!')).toBeVisible();
+    await expect(play.getByText(/Points earned/)).toHaveCount(0);
+    await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 500 / 500')).toBeVisible();
     await expect(play.locator('.play-reveal')).toHaveCount(6);
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
@@ -742,9 +767,12 @@ test('poll types play self-paced and teacher results aggregate responses', async
     await expect(play.getByRole('heading', { name: 'One word for Japan?' })).toBeVisible();
     await play.getByLabel('One word or short phrase').fill('Sakura');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByText('Thanks — your answer is in!')).toBeVisible();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'What do you want to learn?' })).toBeVisible();
     await play.getByLabel('Your sentence').fill('I want to speak with my teacher.');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'Rank these topics.' })).toBeVisible();
     await play.getByRole('button', { name: 'Grammar', exact: true }).click();
     await play.getByRole('button', { name: 'Clear', exact: true }).click();
@@ -752,8 +780,10 @@ test('poll types play self-paced and teacher results aggregate responses', async
     await play.getByRole('button', { name: 'Grammar', exact: true }).click();
     await play.getByRole('button', { name: 'Kanji', exact: true }).click();
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await play.getByRole('button', { name: 'Next question' }).click();
     await expect(play.getByRole('heading', { name: 'How confident are you?' })).toBeVisible();
     await play.getByRole('button', { name: '8', exact: true }).click();
+    await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 0 / 0')).toBeVisible();
     await expect(play.locator('.poll-cloud .poll-word')).toHaveText(['Sakura']);
     await expect(play.getByText('I want to speak with my teacher.', { exact: true })).toBeVisible();
@@ -777,7 +807,7 @@ test('poll types play self-paced and teacher results aggregate responses', async
 
 async function startLive(page, baseURL, options = {}) {
   const state = await useQuizTeacher(page);
-  seedPlayQuiz(state, true);
+  seedPlayQuiz(state, true, false, options.questions || 1);
   const backend = senseiBackend(state.quizzes, state.assignments);
   state.play = backend;
   await page.context().route('**/api/sensei', backend.route);
@@ -867,7 +897,7 @@ test('auto-advance reveals and finishes without host clicks', async ({ page, bro
     await page.getByRole('button', { name: 'Start game' }).click();
     await student.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(student.page.getByText('Correct', { exact: true })).toBeVisible();
-    // Reveal holds ~5s, then the room finishes on its own (single question).
+    // Auto beats: reveal ~4s -> leaderboard ~5s -> podium, no host clicks.
     await expect(student.page.getByRole('heading', { name: 'Podium' })).toBeVisible({ timeout: 30_000 });
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
   } finally {
@@ -989,6 +1019,10 @@ test('assignment homework: student report card hides answers, teacher progress a
     await play.getByLabel('Name or nickname').fill('Aki');
     await play.getByRole('button', { name: 'Join quiz' }).click();
     await play.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    // Answers hidden until deadline: no feedback beat, no correct answer.
+    await expect(play.getByRole('heading', { name: 'こんにちは is a daytime greeting.' })).toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(play.getByRole('button', { name: 'Next question' })).toHaveCount(0);
     await play.getByRole('button', { name: 'True', exact: true }).click();
     await play.getByLabel('Your answer').fill('デンシャ');
     await play.getByRole('button', { name: 'Submit answer' }).click();
@@ -1058,6 +1092,9 @@ test('assignment max attempts blocks the signed-in student, nickname check stays
     await first.page.getByLabel('Name or nickname').fill('Aki');
     await first.page.getByRole('button', { name: 'Join quiz' }).click();
     await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    // No answer-hiding on this assignment: instant feedback, then results.
+    await expect(first.page.getByText('Correct answer おはよう')).toBeVisible();
+    await first.page.getByRole('button', { name: 'See results' }).click();
     await expect(first.page.getByRole('heading', { name: 'Report card' })).toBeVisible();
     await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
@@ -1111,7 +1148,9 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     expect(tilePayload.question.prompt).toBe('');
     expect(tilePayload.question.media).toBeNull();
     expect(tilePayload).not.toHaveProperty('progress');
-    expect(tilePayload).not.toHaveProperty('answeredCount');
+    // R8 count is public in-room; tile mode still hides the choice text.
+    expect(tilePayload.answeredCount).toBe(0);
+    expect(tilePayload).not.toHaveProperty('ownAnswer');
     expect(tilePayload.question.options).toHaveLength(2);
     for (const option of tilePayload.question.options) {
       expect(Object.keys(option)).toEqual(['id']);
@@ -1300,6 +1339,70 @@ test('rhythm PR B: lively lobby, premium leaderboard, podium sequence, mute pers
     await capture(first.page, 'stage-podium');
   } finally {
     await Promise.allSettled([first.context.close(), second.context.close(), third.context.close()]);
+    backend.close();
+  }
+});
+
+test('rhythm regression: full 3-question live game beats in order, no key leak', async ({ page, browser, baseURL }) => {
+  test.setTimeout(180_000);
+  const { backend, pin } = await startLive(page, baseURL, { questions: 3 });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  const rounds = [
+    { prompt: /means good morning/, correct: 'おはよう', wrong: 'こんばんは' },
+    { prompt: 'こんにちは is a daytime greeting.', correct: 'True', wrong: 'False' },
+    { prompt: 'How do you say station?', correct: '駅', wrong: '電車' }
+  ];
+  try {
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.getByText('Get ready…')).toBeVisible();
+    for (const [i, round] of rounds.entries()) {
+      // Reading beat: prompt only, options withheld.
+      await expect(first.page.getByText(round.prompt)).toBeVisible({ timeout: 10_000 });
+      await expect(first.page.getByRole('button', { name: round.correct, exact: true })).toHaveCount(0);
+      await page.getByRole('button', { name: 'Skip', exact: true }).click();
+      await first.page.getByRole('button', { name: round.correct, exact: true }).click();
+      if (i === 0) {
+        // R8 locked-in choice + live answered count.
+        await expect(first.page.getByText(/Answer locked in/)).toBeVisible();
+        await expect(first.page.getByText(/Answered · 1 \/ 2/)).toBeVisible();
+      }
+      await second.page.getByRole('button', { name: round.wrong, exact: true }).click();
+      // Reveal beat, then leaderboard as its own moment.
+      await expect(first.page.getByText('Correct', { exact: true })).toBeVisible({ timeout: 25_000 });
+      await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible();
+      await page.getByRole('button', { name: 'Next question' }).click();
+      await expect(first.page.getByRole('heading', { name: 'Leaderboard' }).first()).toBeVisible();
+      await page.getByRole('button',
+        { name: i + 1 === rounds.length ? 'Show podium' : 'Next question' }).click();
+    }
+    await expect(first.page.getByRole('heading', { name: 'Podium' })).toBeVisible();
+    await expect(first.page.locator('.play-podium li')).toHaveCount(2);
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(2);
+
+    // Beat order as one student actually received it (deduped polls).
+    const beats = [];
+    for (const { body } of backend.payloads) {
+      if (body.ownNickname !== 'Aki') continue;
+      const beat = body.phase + ':' + body.index;
+      if (beats.at(-1) !== beat) beats.push(beat);
+    }
+    expect(beats).toEqual([
+      'lobby:0', 'getready:0', 'reading:0', 'question:0', 'reveal:0', 'intermission:0',
+      'reading:1', 'question:1', 'reveal:1', 'intermission:1',
+      'reading:2', 'question:2', 'reveal:2', 'intermission:2', 'finished:2'
+    ]);
+    // Answer keys never leak before reveal, in any payload to anyone.
+    for (const { body } of backend.payloads.filter(({ body }) =>
+      ['lobby', 'getready', 'reading', 'question'].includes(body.phase))) {
+      const json = JSON.stringify(body);
+      expect(json).not.toContain('correct_option_id');
+      expect(json).not.toContain('Use おはよう in the morning.');
+      expect(body).not.toHaveProperty('reveal');
+      if (body.phase === 'reading' && body.question) expect(body.question.options).toEqual([]);
+    }
+  } finally {
+    await Promise.allSettled([first.context.close(), second.context.close()]);
     backend.close();
   }
 });

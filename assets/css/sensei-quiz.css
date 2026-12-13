@@ -730,3 +730,13 @@ body[data-page="sensei-projector"] .sensei-page { width: min(100% - 2rem, 80rem)
   .stage-podium .stage-step, .stage-winner { transition: none !important; }
   .stage-podium .stage-step.waiting { opacity: 1; transform: none; }
 }
+
+/* R11 reveal sequencing: chart lands first, correct highlight pulses in. */
+.poll-bar-correct { animation: sensei-correct-in .45s ease .9s both; }
+@keyframes sensei-correct-in {
+  from { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+  to { box-shadow: 0 0 0 3px rgba(46, 204, 113, .85); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .poll-bar-correct { animation: none; box-shadow: 0 0 0 3px rgba(46, 204, 113, .85); }
+}

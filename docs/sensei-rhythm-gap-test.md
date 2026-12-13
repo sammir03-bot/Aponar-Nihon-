@@ -185,3 +185,49 @@ Exit code 0. Worker typecheck also green:
 So the current game is *correct* by its existing tests — the gap is
 rhythm/feedback the tests never asserted, which is why T12 adds a
 beat-by-beat regression test.
+
+## Final re-score after PR A + B + C (2026-12-13)
+
+PR A (#198, server rhythm core), PR B (#199, premium leaderboard /
+sound / lobby / podium), PR C (self-paced feedback + polish).
+Re-scored against the same R1–R25 by code inspection + Playwright.
+
+**25 requirements: 20 PASS · 5 PARTIAL · 0 FAIL** (was 3 · 12 · 10).
+
+| Req | Verdict | Evidence after PR A+B+C |
+|---|---|---|
+| R1 Lobby alive | PASS | Own name big, roster + count live on student phone, team shown (PR B). |
+| R2 Duplicate nickname | PASS | Case-insensitive block, `nameTaken` ×14 (PR A). |
+| R3 Late join | PASS | Join mid-game, missed = null-padded 0, on leaderboard (PR A). |
+| R4 Get-ready | PASS | 3 s 3·2·1 first question only, all screens (PR A/B). |
+| R5 Reading phase | PASS | Question only, options withheld server-side; time scales with prompt length, capped 3–8 s (PR A, tuned PR C). |
+| R6 Same options | PASS | Same order/colour/shape live (PR #197, kept). |
+| R7 Timer urgency | PARTIAL | Seconds + bar + last-5 s pulse/tick; no distinct "Time's up" beat before reveal. |
+| R8 Locked-in + count | PASS | Own choice confirmed + live X/Y answered for students (PR C). |
+| R9 Early reveal | PASS | Last present answer reveals immediately (PR A). |
+| R10 Disconnect tolerance | PASS | `lastSeen` heartbeat, >10 s silent = absent (PR A). |
+| R11 Sequenced reveal | PARTIAL | Chart + correct highlight + own pick ✓/✗ + explanation; highlight pulses in after chart, but ✓ label is immediate — not a strict two-step sequence. |
+| R12 Personal feedback | PASS | +points, streak, rank + ▲/▼, points behind / "You're leading" (PR A, gap PR C). |
+| R13 Leaderboard moment | PASS | Separate premium board, manual + auto, own row pinned (PR A/B). |
+| R14 Teacher pacing | PASS | One button per beat; auto reveal ~4 s → leaderboard ~5 s, pause covers all beats, host can advance manually in auto (PR A/C). |
+| R15 Progress visible | PASS | "Question X / Y" on get-ready/reading/answer/reveal/leaderboard (PR C completed). |
+| R16 Podium step-by-step | PASS | 3→2→1 steps with cues + confetti (PR B). |
+| R17 Winner + own result | PARTIAL | Winner banner, own rank/score, rematch/retry; review still renders under the podium instead of behind a tap. |
+| R18 Sound | PASS | WebAudio synth cues per beat, mute toggle persisted, no files (PR B; self-paced cues PR C). |
+| R19 Speed points default | PASS | Pre-checked, `round(points × (1 − 0.5 × elapsed/timeLimit))` from options-appear (PR A). |
+| R20 Self-paced feedback | PASS | Instant correct/wrong + correct answer + explanation + points + streak, Next tap; assignment hide-until-deadline skips the beat entirely (PR C). |
+| R21 Sync ≤1 s | PASS | 500 ms live polling (kept). |
+| R22 Projector rhythm | PASS | Projector follows beats large; phones tiles → personal feedback (PR A/B). |
+| R23 Accessible + localized | PARTIAL | Shape+text, icon+text, reduced-motion, timer text, all strings ×14; RTL (ar/ur) layout not explicitly phone-tested. |
+| R24 Reconnect/refresh | PARTIAL | Student + teacher refresh restore state (feedback beat too, PR C); no teacher-absent waiting state in manual mode. |
+| R25 Ungraded rhythm | PASS | Same beats, chart reveal, "Thanks — your answer is in", no fake correct/points (PR A/C). |
+
+Remaining partials are polish, not classroom blockers: a time-up
+beat (R7), strict reveal sequencing (R11), review behind a tap
+(R17), RTL phone check (R23), teacher-absent state (R24).
+
+PR C verification: typecheck pass, build pass, quality pass
+(Warnings 0 / Critical 0, i18n 14 languages), Playwright sensei
+chromium-mobile **21 passed** including the new 3-question rhythm
+regression test (beat order + no key leak) and self-paced feedback
+tests; guest initial payload 15,185 bytes (< 20,000 guard).
