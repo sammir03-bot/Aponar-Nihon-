@@ -23,7 +23,7 @@ export function mountGame(root, initial) {
   const notice = el('p', '', { role: 'status', class: 'play-notice' });
 
   function errorText(error) {
-    return ['missing', 'closed', 'removed', 'rate', 'attempts'].includes(error.message) ? t(error.message) : sensei('error');
+    return ['missing', 'closed', 'removed', 'rate', 'attempts', 'nameTaken'].includes(error.message) ? t(error.message) : sensei('error');
   }
 
   async function send(action, values = {}) {
@@ -205,13 +205,14 @@ export function mountGame(root, initial) {
   // One primary button per phase: Start (lobby) / Skip (question) / Next (reveal, intermission).
   function hostControls() {
     const controls = group('quiz-actions play-host-controls');
-    if (state.phase === 'question') {
+    if (['getready', 'reading', 'question'].includes(state.phase)) {
       controls.append(button(t('skipQuestion'), () => command('skip', { index: state.index }), true));
     } else if (state.phase === 'reveal' || state.phase === 'intermission') {
-      controls.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'),
+      const last = state.phase === 'intermission' && state.index + 1 === state.count;
+      controls.append(button(t(last ? 'finish' : 'next'),
         () => command('next', { index: state.index }), true));
     }
-    if (state.auto && ['question', 'reveal', 'intermission'].includes(state.phase)) {
+    if (state.auto && ['getready', 'reading', 'question', 'reveal', 'intermission'].includes(state.phase)) {
       controls.append(button(t(state.paused ? 'resume' : 'pause'), () => command('pause', { index: state.index })));
     }
     return controls;
@@ -402,14 +403,33 @@ export function mountGame(root, initial) {
         }
       }
       body = panel(state.title, ...lobby);
+    } else if (state.phase === 'getready') {
+      body = panel(t('getReady'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+        ' / ' + number(state.count), { class: 'poll-hint' }));
+      if (host) body.append(hostControls());
+    } else if (state.phase === 'reading') {
+      // R5 reading beat: question only, options arrive with the timer.
+      const q = state.question;
+      body = group('quiz-card play-screen',
+        el('p', quiz('question') + ' ' + number(state.index + 1) + ' / ' + number(state.count)),
+        prompt(q.prompt));
+      if (q.media) body.append(el('img', '', { src: q.media, alt: t('questionImage'),
+        class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
+      if (host) body.append(hostControls());
     } else if (state.phase === 'question') body = question();
     else if (state.phase === 'reveal') {
       const title = state.reveal.hidden ? t('classAnswers') : state.reveal.aggregate ? t('pollResults')
-        : host ? t('correctAnswer') : quiz('question');
+        : t('correctAnswer');
       body = panel(title, review([state.reveal]));
-      if (state.ranks.length) body.append(rankings(false));
-      const teams = teamRankings(false);
-      if (teams) body.append(teams);
+      const fb = state.reveal.feedback;
+      if (fb && !host) {
+        const move = fb.prevRank > fb.rank ? ' ▲' + number(fb.prevRank - fb.rank)
+          : fb.prevRank < fb.rank ? ' ▼' + number(fb.rank - fb.prevRank) : '';
+        body.append(group('quiz-entry play-feedback',
+          el('p', t('pointsEarned') + ' +' + number(fb.pointsEarned), { class: 'play-score' }),
+          ...(fb.streak >= 2 ? [el('p', '🔥 ' + t('streak') + ' ×' + number(fb.streak))] : []),
+          el('p', t('yourRank') + ' #' + number(fb.rank) + move)));
+      }
       if (host) body.append(hostControls());
     } else if (state.phase === 'intermission') {
       body = state.ranks.length ? panel(t('leaderboard'), rankings(false)) : panel(t('waiting'));

@@ -572,6 +572,7 @@ body[data-page="sensei-hub"] .quiz-hero h1 { font-size: clamp(2.6rem, 9vw, 4.2re
 .play-qa-row small { color: #9db9e8; font-weight: 650; }
 .play-qa-form { display: grid; gap: .55rem; }
 @media (prefers-reduced-motion: reduce) { .poll-bar-fill { transition: none; } }
+.play-question-image[hidden] { display: none; }
 .play-question-image { display: block; width: 100%; max-height: 16rem; object-fit: contain; border-radius: 1rem; background: linear-gradient(150deg, #0d1b3e, #123a4a); }
 .play-host-controls { margin-top: .75rem; }
 .play-host-controls .quiz-button.primary { flex: 1; font-size: 1.05rem; padding: .9rem 1.2rem; }
@@ -638,3 +639,5 @@ body[data-page="sensei-projector"] .sensei-page { width: min(100% - 2rem, 80rem)
 .quiz-file-picker { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .quiz-add-next { width: 100%; min-height: 3.25rem; font-size: 1.05rem; font-weight: 750; }
 .quiz-readiness { margin: 0; font-weight: 650; }
+
+.poll-bar-correct { outline: 2px solid #2ecc71; border-radius: .5rem; }
