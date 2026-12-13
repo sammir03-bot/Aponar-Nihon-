@@ -2,7 +2,7 @@ import { api, readToken } from './sensei-play-shared.js';
 
 // Values-only locale arrays, one small file per language fetched on demand
 // (see tools/build_sensei_locales.mjs joinKeys for the order).
-const keys = 'pin join nickname language error missing closed removed rate attempts assignment dueBy maxAttempts'.split(' ');
+const keys = 'pin join nickname language error missing closed removed rate attempts assignment dueBy maxAttempts nameTaken'.split(' ');
 const languages = 'bn ja en vi ne hi ur my zh si fil id ar ml'.split(' ');
 const $ = id => document.getElementById(id);
 const root = $('senseiPlay');

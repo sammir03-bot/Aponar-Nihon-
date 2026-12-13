@@ -44,15 +44,16 @@ export function mountProjector(root, { pin, token, i18n }) {
       const start = button(t('start'), () => send('start'), true);
       start.disabled = !state.players?.length;
       area.append(start);
-    } else if (state.phase === 'question') {
+    } else if (['getready', 'reading', 'question'].includes(state.phase)) {
       area.append(button(t('skipQuestion'), () => send('skip', { index: state.index }), true));
     } else if (state.phase === 'reveal' || state.phase === 'intermission') {
-      area.append(button(t(state.index + 1 === state.count ? 'finish' : 'next'),
+      const last = state.phase === 'intermission' && state.index + 1 === state.count;
+      area.append(button(t(last ? 'finish' : 'next'),
         () => send('next', { index: state.index }), true));
     } else if (state.phase === 'finished') {
       area.append(button(t('rematch'), () => send('rematch'), true));
     }
-    if (state.auto && ['question', 'reveal', 'intermission'].includes(state.phase)) {
+    if (state.auto && ['getready', 'reading', 'question', 'reveal', 'intermission'].includes(state.phase)) {
       area.append(button(t(state.paused ? 'resume' : 'pause'), () => send('pause', { index: state.index })));
     }
     return area;
@@ -101,7 +102,10 @@ export function mountProjector(root, { pin, token, i18n }) {
           { class: 'projector-answered' }),
         group('projector-names', ...(state.players || []).map(player =>
           el('span', player.nickname, { class: 'poll-word' }))));
-    } else if (state.phase === 'question') {
+    } else if (state.phase === 'getready') {
+      body = panel(t('getReady'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+        ' / ' + number(state.count), { class: 'projector-answered' }));
+    } else if (state.phase === 'reading' || state.phase === 'question') {
       const q = state.question;
       body = group('quiz-card play-screen projector-screen',
         el('p', quiz('question') + ' ' + number(state.index + 1) + ' / ' + number(state.count)),
@@ -110,8 +114,8 @@ export function mountProjector(root, { pin, token, i18n }) {
         body.append(el('img', '', { src: q.media, alt: t('questionImage'),
           class: 'play-question-image projector-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
       }
-      if (state.ends) body.append(el('p', '', { class: 'projector-timer' }));
-      if (['mcq', 'true_false', 'poll', 'ranking'].includes(q.type)) {
+      if (state.ends && state.phase === 'question') body.append(el('p', '', { class: 'projector-timer' }));
+      if (state.phase === 'question' && ['mcq', 'true_false', 'poll', 'ranking'].includes(q.type)) {
         body.append(group('projector-options', ...q.options.map((option, i) => {
           const tile = group('projector-option tile-' + (i % tileShapes.length),
             el('span', tileShapes[i % tileShapes.length], { class: 'projector-shape', 'aria-hidden': 'true' }),
@@ -131,8 +135,6 @@ export function mountProjector(root, { pin, token, i18n }) {
       const personal = ['word_cloud', 'open_ended'].includes(item.type);
       body = panel(t(item.hidden ? 'classAnswers' : item.aggregate ? 'pollResults' : 'correctAnswer'),
         revealCard(personal ? { ...item, aggregate: undefined } : item, t, quiz));
-      const board = ranks(false);
-      if (board) body.append(board);
     } else if (state.phase === 'intermission') {
       body = panel(t('leaderboard'));
       const board = ranks(false);

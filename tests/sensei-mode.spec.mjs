@@ -704,9 +704,13 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     await expect(page.getByText('Use おはよう in the morning.')).toBeVisible();
     await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
     await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible();
-    await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
-    await expect(second.page.getByText('Use おはよう in the morning.')).toHaveCount(0);
-    await expect(first.page.getByRole('heading', { name: 'Leaderboard' })).toBeVisible();
+    // R11/R12: reveal teaches the correct answer + personal feedback.
+    await expect(second.page.getByText('Correct answer おはよう')).toBeVisible();
+    await expect(second.page.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(first.page.getByText(/Points earned \+\d+/)).toBeVisible();
+    await expect(first.page.getByRole('heading', { name: 'Leaderboard' })).toHaveCount(0);
+    await page.getByRole('button', { name: 'Next question' }).click();
+    await expect(first.page.getByRole('heading', { name: 'Leaderboard' }).first()).toBeVisible();
     await expect(second.page.getByText('Your rank #2')).toBeVisible();
     await page.getByRole('button', { name: 'Show podium' }).click();
     await expect(page.getByRole('heading', { name: 'Podium' })).toBeVisible();
@@ -821,6 +825,8 @@ test('team mode scores teams, image renders, and rematch resets with fresh attem
     await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
     // Early reveal: both answered, nobody waits for the timer.
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Next question' }).click();
     await expect(first.page.getByRole('heading', { name: 'Team leaderboard' })).toBeVisible();
     await expect(page.locator('.play-team-ranks li').first()).toContainText('Team 1');
     await page.getByRole('button', { name: 'Show podium' }).click();
@@ -834,6 +840,7 @@ test('team mode scores teams, image renders, and rematch resets with fresh attem
     await first.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
     await second.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(second.page.getByText('Correct', { exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Next question' }).click();
     await page.getByRole('button', { name: 'Show podium' }).click();
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(4);
     const allIds = [...backend.sessions.values()][0].sensei_attempts.map(attempt => attempt.id);
@@ -861,7 +868,7 @@ test('auto-advance reveals and finishes without host clicks', async ({ page, bro
     await student.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(student.page.getByText('Correct', { exact: true })).toBeVisible();
     // Reveal holds ~5s, then the room finishes on its own (single question).
-    await expect(student.page.getByRole('heading', { name: 'Podium' })).toBeVisible({ timeout: 20_000 });
+    await expect(student.page.getByRole('heading', { name: 'Podium' })).toBeVisible({ timeout: 30_000 });
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(1);
   } finally {
     await student.context.close();
@@ -885,9 +892,11 @@ test('hide-answer reveal shows counts only and speed bonus rewards the faster co
     for (const { body } of backend.payloads.filter(({ body }) => body.phase === 'reveal')) {
       expect(JSON.stringify(body)).not.toContain('correct_option_id');
       expect(body.reveal).not.toHaveProperty('answer');
+      expect(body.reveal).not.toHaveProperty('feedback');
       expect(body.ranks).toEqual([]);
       expect(body.reveal.correct).toBeNull();
     }
+    await page.getByRole('button', { name: 'Next question' }).click();
     await page.getByRole('button', { name: 'Show podium' }).click();
     await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
     await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
@@ -1085,8 +1094,11 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     await expect(projector.locator('.projector-pin strong')).toHaveText(pin);
     expect(await page.evaluate(pin => localStorage.getItem('sensei-host:' + pin), pin)).toBeNull();
     await page.getByRole('button', { name: 'Start game' }).click();
+    // Reading beat: question on big screen, no options yet; host skips ahead.
+    await expect(projector.getByText(/means good morning/)).toBeVisible({ timeout: 10_000 });
+    await expect(projector.locator('.projector-option')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
     // Big screen shows the question and options; the phone shows tiles only.
-    await expect(projector.getByText(/means good morning/)).toBeVisible();
     await expect(projector.locator('.projector-option')).toHaveCount(2);
     await expect(projector.getByText(/Answered · 0 \/ 1/)).toBeVisible();
     await expect(student.page.getByRole('button', { name: 'Choice 1' })).toBeVisible();
@@ -1108,13 +1120,15 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     await expect(projector.getByText('Correct answer おはよう')).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Live progress' })).toBeVisible();
     await expect(page.locator('.play-progress-row').first()).toContainText('Aki');
-    await expect(page.locator('.play-progress-row').first()).toContainText('1 / 1 · 100');
+    await expect(page.locator('.play-progress-row').first()).toContainText(/1 \/ 1 · ([89]\d|100)/);
     const progressPayload = backend.payloads.map(({ body }) => body)
       .filter(body => body.progress?.length).at(-1);
     expect(progressPayload.answeredCount).toBe(1);
     expect(progressPayload.progress[0]).toMatchObject(
-      { nickname: 'Aki', answered: 1, currentIndex: 0, score: 100, finished: false });
+      { nickname: 'Aki', answered: 1, currentIndex: 0, finished: false });
+    expect(progressPayload.progress[0].score).toBeGreaterThan(80);
     expect(JSON.stringify(progressPayload.progress)).not.toContain('correct');
+    await page.getByRole('button', { name: 'Next question' }).click();
     await page.getByRole('button', { name: 'Show podium' }).click();
     await expect(projector.getByRole('heading', { name: 'Podium' })).toBeVisible();
     await projector.close();
@@ -1168,4 +1182,67 @@ test('builder: new question is blank, duplicate copies, image uploads from devic
   await page.getByRole('button', { name: 'Reveal answer' }).click();
   await page.getByRole('button', { name: 'Next question' }).click();
   await expect(page.locator('img.play-question-image')).toHaveAttribute('src', /example\.test\/sensei-test\/quiz\//);
+});
+
+test('rhythm PR A: duplicate name blocked, reading phase, disconnect tolerance, late join', async ({ page, browser, baseURL }) => {
+  test.setTimeout(150_000);
+  const { backend, pin } = await startLive(page, baseURL);
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  const ghost = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ghost');
+  const dupe = await guest(browser, baseURL, page.viewportSize(), backend);
+  let late;
+  try {
+    // R2: duplicate nickname (case-insensitive) refused, stays on join form.
+    await dupe.page.goto('/sensei-join.html');
+    await dupe.page.getByLabel('PIN', { exact: true }).fill(pin);
+    await dupe.page.getByRole('button', { name: 'Join quiz' }).click();
+    await dupe.page.getByLabel('Name or nickname').fill('aki');
+    await dupe.page.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(dupe.page.getByText('That name is already taken. Pick another.')).toBeVisible();
+    await dupe.context.close();
+
+    await page.getByRole('button', { name: 'Start game' }).click();
+    // R4 get-ready, then R5 reading: question only, no options.
+    await expect(first.page.getByText('Get ready…')).toBeVisible();
+    await expect(first.page.getByText(/means good morning/)).toBeVisible({ timeout: 10_000 });
+    await expect(first.page.getByRole('button', { name: 'おはよう', exact: true })).toHaveCount(0);
+    for (const { body } of backend.payloads.filter(({ body }) =>
+      ['getready', 'reading', 'question'].includes(body.phase))) {
+      expect(JSON.stringify(body)).not.toContain('correct_option_id');
+      if (body.phase === 'reading' && body.question) expect(body.question.options).toEqual([]);
+    }
+    // Host skip jumps reading -> answer options.
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await expect(first.page.getByRole('button', { name: 'おはよう', exact: true })).toBeVisible();
+
+    // R10: ghost disconnects; remaining answers still trigger early reveal.
+    await ghost.context.close();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible({ timeout: 25_000 });
+    await expect(second.page.getByText('Correct answer おはよう')).toBeVisible();
+    const revealPayload = backend.payloads.map(({ body }) => body)
+      .find(body => body.phase === 'reveal' && body.reveal?.feedback?.pointsEarned > 50);
+    expect(revealPayload.reveal.feedback).toMatchObject({ streak: 1, rank: 1, prevRank: 1 });
+    expect(revealPayload.reveal.feedback.pointsEarned).toBeGreaterThan(50);
+    expect(revealPayload.reveal.aggregate.items.some(item => item.correct)).toBe(true);
+
+    // R3: late join after start lands in the game, appears on leaderboard.
+    late = await guest(browser, baseURL, page.viewportSize(), backend);
+    await late.page.goto('/sensei-join.html');
+    await late.page.getByLabel('PIN', { exact: true }).fill(pin);
+    await late.page.getByRole('button', { name: 'Join quiz' }).click();
+    await late.page.getByLabel('Name or nickname').fill('Mina');
+    await late.page.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(late.page.getByText('Correct answer おはよう')).toBeVisible();
+    await page.getByRole('button', { name: 'Next question' }).click();
+    await expect(late.page.getByRole('heading', { name: 'Leaderboard' }).first()).toBeVisible();
+    await expect(late.page.getByText('Mina')).toBeVisible();
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(4);
+  } finally {
+    await Promise.allSettled([first.context.close(), second.context.close(), late?.context.close()]);
+    backend.close();
+  }
 });

@@ -16,7 +16,7 @@ function database(path: string, auth?: string, body?: unknown) {
   });
 }
 
-type Phase = 'lobby' | 'question' | 'reveal' | 'intermission' | 'finished';
+type Phase = 'lobby' | 'getready' | 'reading' | 'question' | 'reveal' | 'intermission' | 'finished';
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
   index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
   text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean;
@@ -38,6 +38,7 @@ interface Player {
   seed: number;
   studentId: string | null;
   priorAttempts: number;
+  lastSeen: number;
 }
 interface Attempt {
   id: string;
@@ -75,6 +76,7 @@ interface Room {
   paused: boolean;
   remaining: number | null;
   projector: boolean;
+  answerStarted: number | null;
   assignment: { id: string; title: string; maxAttempts: number | null; showAfter: boolean } | null;
 }
 
@@ -86,9 +88,10 @@ function speedPoints(room: Room, index: number, answer: string, now: number) {
   const q = room.questions[index];
   if (UNGRADED.has(q.question_type) || !grade(q, answer)) return 0;
   const duration = (q.time_limit_sec ?? 30) * 1000;
-  const fraction = Math.min(1, Math.max(0, (room.ends! - now) / duration));
-  const earlier = Object.values(room.players).filter(p => grade(q, p.answers[index] ?? null)).length;
-  return Math.round(q.points * (0.5 + 0.3 * fraction + 0.2 / (earlier + 1)));
+  // R19: elapsed from options appearing (end of reading), so reading
+  // time never costs points. Instant ~= full, buzzer ~= half.
+  const elapsed = Math.min(duration, Math.max(0, now - (room.answerStarted ?? (room.ends! - duration))));
+  return Math.round(q.points * (1 - 0.5 * elapsed / duration));
 }
 
 function score(room: Room, player: Player) {
@@ -147,7 +150,7 @@ function selectedLabels(q: Question, value: string) {
   return value.split(',').map(id => q.question_options.find(option => option.id === id)?.option_text ?? '');
 }
 
-function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
+function aggregate(room: Room, q: Question, index: number, viewer?: Player, markCorrect = false) {
   // Only the host may see classmates' free text. Self-paced reviews are individual.
   const personal = room.mode === 'self' || q.question_type === 'open_ended' || q.question_type === 'word_cloud';
   const participants = viewer && personal ? [viewer] : Object.values(room.players);
@@ -187,6 +190,9 @@ function aggregate(room: Room, q: Question, index: number, viewer?: Player) {
   if (['poll', 'mcq', 'true_false'].includes(q.question_type)) {
     return { kind: q.question_type, total, items: q.question_options.map(option => ({
       text: option.option_text, count: answers.filter(({ value }) => value === option.id).length,
+      // Correct flag only ever set on the reveal payload (never hidden mode).
+      ...(markCorrect && q.question_type !== 'poll' &&
+        q.question_answer_keys?.correct_option_id === option.id ? { correct: true } : {}),
       ...(q.question_type === 'true_false' ? { position: option.sort_order } : {}) })) };
   }
   return undefined;
@@ -219,12 +225,19 @@ function revealed(room: Room, q: Question, index: number, viewer?: Player) {
   const answer = viewer?.answers[index] ?? null;
   const poll = UNGRADED.has(q.question_type);
   const hidden = !poll && room.hideAnswer && room.phase !== 'finished';
+  const ownLabel = answer ? (selectedLabels(q, answer)?.join(' → ') ??
+    q.question_options.find(option => option.id === answer)?.option_text ?? answer) : undefined;
   return {
     prompt: q.question_text, type: q.question_type, media: validMedia(q.media_path), hidden,
-    ...(!viewer && !poll && !hidden ? { answer: answerLabel(q), explanation: q.explanation } : {}),
+    // R11: at reveal the student learns which answer was correct.
+    // Finished review keeps its previous no-label guarantee.
+    ...(!poll && !hidden && (room.phase === 'reveal' || !viewer)
+      ? { answer: answerLabel(q), explanation: q.explanation } : {}),
     correct: poll || !viewer || hidden ? null : grade(q, answer),
-    response: poll && answer ? selectedLabels(q, answer)?.join(' → ') ?? answer : undefined,
-    aggregate: poll || hidden ? aggregate(room, q, index, viewer) : undefined
+    response: answer ? ownLabel : undefined,
+    aggregate: poll || hidden ||
+        (room.phase === 'reveal' && ['mcq', 'true_false'].includes(q.question_type))
+      ? aggregate(room, q, index, viewer, !hidden && !poll && room.phase === 'reveal') : undefined
   };
 }
 
@@ -257,6 +270,28 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
       .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
     : [];
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
+  // R12 personal feedback, reveal only, suppressed in hide-answer mode.
+  let feedback: { pointsEarned: number; streak: number; rank: number; prevRank: number } | undefined;
+  if (phase === 'reveal' && player && room.mode === 'live' && !room.hideAnswer &&
+      !UNGRADED.has(question.question_type)) {
+    const earned = grade(question, player.answers[index] ?? null)
+      ? player.bonuses?.[index] ?? question.points : 0;
+    let streak = 0;
+    for (let i = index; i >= 0; i--) {
+      if (UNGRADED.has(room.questions[i].question_type)) continue;
+      if (!grade(room.questions[i], player.answers[i] ?? null)) break;
+      streak++;
+    }
+    const order = (adjust: boolean) => Object.values(room.players)
+      .map(p => ({ id: p.id, nickname: p.nickname,
+        total: score(room, p) - (adjust && p.id === player.id ? earned : 0) -
+          (adjust && p.id !== player.id && grade(question, p.answers[index] ?? null)
+            ? p.bonuses?.[index] ?? question.points : 0) }))
+      .sort((a, b) => b.total - a.total || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id));
+    feedback = { pointsEarned: earned, streak,
+      rank: order(false).findIndex(entry => entry.id === player.id) + 1,
+      prevRank: order(true).findIndex(entry => entry.id === player.id) + 1 };
+  }
   const tilesOnly = Boolean(room.projector && player && !host &&
     ['mcq', 'true_false', 'poll'].includes(question.question_type));
   const answersHidden = Boolean(room.assignment?.showAfter && room.deadline && now < room.deadline);
@@ -294,10 +329,12 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     } : undefined,
     remaining: room.paused ? room.remaining : null,
     ownTeam: player?.team ?? null,
-    question: phase === 'question' && (player || host)
-      ? publicQuestion(question, index, player, tilesOnly, room.mode === 'self') : undefined,
+    question: (phase === 'question' || phase === 'reading') && (player || host)
+      ? phase === 'reading'
+        ? { ...publicQuestion(question, index, player, false, false), options: [], tiles: [] }
+        : publicQuestion(question, index, player, tilesOnly, room.mode === 'self') : undefined,
     reveal: phase === 'reveal' && (player || host)
-      ? revealed(room, question, index, player) : undefined,
+      ? { ...revealed(room, question, index, player), ...(feedback ? { feedback } : {}) } : undefined,
     ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
     teamRanks: ranks.length ? teamRanks(room) : [],
     ownRank,
@@ -339,8 +376,18 @@ export class SenseiRoom extends DurableObject<Env> {
     if (room) await this.flush(room);
   }
 
+  // R5: reading beat first — question only, answer timer not running.
   private beginQuestion(room: Room, now: number) {
+    room.phase = 'reading';
+    room.ends = now + (room.questions[room.index].question_type === 'true_false' ? 3000 : 5000);
+    room.answerStarted = null;
+    room.paused = false;
+    room.remaining = null;
+  }
+
+  private beginAnswer(room: Room, now: number) {
     room.phase = 'question';
+    room.answerStarted = now;
     room.ends = now + (room.questions[room.index].time_limit_sec ?? 30) * 1000;
     room.paused = false;
     room.remaining = null;
@@ -374,10 +421,14 @@ export class SenseiRoom extends DurableObject<Env> {
 
   private advance(room: Room, now: number) {
     if (room.mode !== 'live' || room.paused || room.ends === null || now < room.ends) return false;
+    if (room.phase === 'getready' || room.phase === 'reading') {
+      if (room.phase === 'getready') this.beginQuestion(room, now);
+      else this.beginAnswer(room, now);
+      return true;
+    }
     if (room.phase === 'question') { this.toReveal(room, now); return true; }
     if (room.auto && room.phase === 'reveal') {
-      if (room.index + 1 === room.questions.length) this.finishRoom(room, now);
-      else { room.phase = 'intermission'; room.ends = now + 5000; }
+      room.phase = 'intermission'; room.ends = now + 5000;
       return true;
     }
     if (room.auto && room.phase === 'intermission') { this.pastReveal(room, now); return true; }
@@ -448,19 +499,28 @@ export class SenseiRoom extends DurableObject<Env> {
     room.qa ??= [];
     room.teams ??= 0; room.auto ??= false; room.speed ??= false; room.hideAnswer ??= false;
     room.paused ??= false; room.remaining ??= null;
-    room.projector ??= false; room.assignment ??= null;
+    room.projector ??= false; room.assignment ??= null; room.answerStarted ??= null;
     for (const p of Object.values(room.players)) {
-      p.bonuses ??= []; p.retries ??= {}; p.team ??= null; p.studentId ??= null; p.priorAttempts ??= 0;
+      p.bonuses ??= []; p.retries ??= {}; p.team ??= null; p.studentId ??= null; p.priorAttempts ??= 0; p.lastSeen ??= now;
     }
     let player = room.players[input.token];
     const host = input.token === room.host;
+    // R10 heartbeat: any player command/poll proves presence.
+    let heartbeat = false;
+    if (player && now - (player.lastSeen ?? 0) > 2000) { player.lastSeen = now; heartbeat = true; }
     if (room.removed.includes(input.token)) return fail('removed', 403);
     if (['lock', 'remove', 'start', 'next', 'qaToggle', 'skip', 'pause', 'rematch'].includes(input.action) && !host) return fail('missing', 404);
     if (input.action === 'join' && !player && !host) {
       const name = plainText(input.nickname, 40);
       if (!name) return fail('invalid');
-      if (room.locked || (room.mode === 'live' && room.phase !== 'lobby') || (room.deadline && now >= room.deadline)) {
+      // R3 late join: live rooms accept joiners until finished (unless locked).
+      if (room.locked || (room.mode === 'live' && room.phase === 'finished') || (room.deadline && now >= room.deadline)) {
         return fail('closed', 409);
+      }
+      // R2 duplicate nickname block (live only; assignment attempts reuse names).
+      if (room.mode === 'live' && Object.values(room.players)
+          .some(p => p.nickname.toLowerCase() === name.toLowerCase())) {
+        return fail('nameTaken', 409);
       }
       if (Object.keys(room.players).length >= (room.mode === 'live' ? 100 : 250)) return fail('closed', 409);
       // One assignment has one PIN (unique in Postgres). Reserve the slot in
@@ -471,8 +531,12 @@ export class SenseiRoom extends DurableObject<Env> {
       if (room.assignment?.maxAttempts && priorAttempts >= room.assignment.maxAttempts) {
         return fail('attempts', 409);
       }
+      // Late joiners pad missed questions with nulls (score 0, shown missed).
+      const missed = room.mode === 'live'
+        ? ['reveal', 'intermission'].includes(room.phase) ? room.index + 1 : room.index : 0;
       player = room.players[input.token] = {
-        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null, answers: [], bonuses: [], retries: {},
+        id: crypto.randomUUID(), nickname: name, started: now, index: 0, finished: null,
+        answers: Array(missed).fill(null), bonuses: [], retries: {}, lastSeen: now,
         studentId: room.assignment ? input.studentId ?? null : null, priorAttempts,
         team: room.mode === 'live' && room.teams
           ? Object.keys(room.players).length % room.teams : null,
@@ -514,7 +578,9 @@ export class SenseiRoom extends DurableObject<Env> {
       else {
         if (room.speed) player.bonuses[index] = speedPoints(room, index, answer, now);
         player.answers.push(answer);
-        if (Object.values(room.players).every(p => p.answers.length > index)) this.toReveal(room, now);
+        player.lastSeen = now;
+        const present = Object.values(room.players).filter(p => now - (p.lastSeen ?? now) <= 10000);
+        if (present.every(p => p.answers.length > index)) this.toReveal(room, now);
       }
     }
     if (input.action === 'ask') {
@@ -547,11 +613,24 @@ export class SenseiRoom extends DurableObject<Env> {
         }
         if (input.action === 'start' && Object.keys(room.players).length) {
           room.started = now;
-          this.beginQuestion(room, now);
+          // R4 get-ready countdown, first question only.
+          room.phase = 'getready';
+          room.ends = now + 3000;
+          room.paused = false;
+          room.remaining = null;
         }
+      } else if (['getready', 'reading'].includes(room.phase) &&
+          input.action === 'skip' && input.index === room.index) {
+        this.beginAnswer(room, now);
       } else if (room.phase === 'question' && input.action === 'skip' && input.index === room.index) {
         this.toReveal(room, now);
-      } else if (['reveal', 'intermission'].includes(room.phase) &&
+      } else if (room.phase === 'reveal' && input.action === 'next' && input.index === room.index) {
+        // R13 leaderboard is its own moment, even after the last question.
+        room.phase = 'intermission';
+        room.ends = room.auto ? now + 5000 : null;
+        room.paused = false;
+        room.remaining = null;
+      } else if (room.phase === 'intermission' &&
           input.action === 'next' && input.index === room.index) {
         this.pastReveal(room, now);
       } else if (room.phase === 'finished' && input.action === 'rematch') {
@@ -564,7 +643,9 @@ export class SenseiRoom extends DurableObject<Env> {
         room.paused = false;
         room.remaining = null;
         room.qa = [];
+        room.answerStarted = null;
         for (const p of Object.values(room.players)) {
+          p.lastSeen = now;
           p.id = crypto.randomUUID();
           p.answers = [];
           p.bonuses = [];
@@ -575,7 +656,7 @@ export class SenseiRoom extends DurableObject<Env> {
           p.started = now;
         }
       }
-      if (input.action === 'pause' && room.auto && input.index === room.index && ['question', 'reveal', 'intermission'].includes(room.phase)) {
+      if (input.action === 'pause' && room.auto && input.index === room.index && ['getready', 'reading', 'question', 'reveal', 'intermission'].includes(room.phase)) {
         if (room.paused) {
           room.ends = room.remaining === null ? null : now + room.remaining;
           room.paused = false;
@@ -590,8 +671,17 @@ export class SenseiRoom extends DurableObject<Env> {
     const expired = Boolean(room.mode === 'self' && player && player.ends && now >= player.ends);
     if (expired && player) this.nextSelf(room, player, null, now);
     if (!host && !player && input.action !== 'state') return fail('missing', 404);
+    // R10: if everyone present has answered, absent phones don't block.
+    let earlyReveal = false;
+    if (room.mode === 'live' && room.phase === 'question' && !room.paused) {
+      const present = Object.values(room.players).filter(p => now - (p.lastSeen ?? now) <= 10000);
+      if (present.length && present.every(p => p.answers.length > room.index)) {
+        this.toReveal(room, now);
+        earlyReveal = true;
+      }
+    }
     const result = response(snapshot(room, now, player, host));
-    if (expired) result.headers.set('x-sensei-updated', '1');
+    if (expired || heartbeat || earlyReveal) result.headers.set('x-sensei-updated', '1');
     return result;
   }
 }
@@ -713,7 +803,7 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: [],
       teams, auto: live && input.auto === true, speed: live && input.speed === true,
       hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null,
-      projector: live && input.projector === true, assignment
+      projector: live && input.projector === true, answerStarted: null, assignment
     });
     return response({ pin });
   }

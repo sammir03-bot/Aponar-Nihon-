@@ -30,7 +30,7 @@ function share(root, row, back) {
   teamCount.disabled = true;
   teamMode.addEventListener('change', () => { teamCount.disabled = !teamMode.checked; });
   const autoAdvance = el('input', '', { type: 'checkbox' });
-  const speedBonus = el('input', '', { type: 'checkbox' });
+  const speedBonus = el('input', '', { type: 'checkbox', checked: '' }); // R19 speed points default ON
   const hideAnswer = el('input', '', { type: 'checkbox' });
   const projector = el('input', '', { type: 'checkbox' });
   const deadline = el('input', '', { type: 'datetime-local' });

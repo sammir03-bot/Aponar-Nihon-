@@ -37,8 +37,10 @@ function aggregateView(item, t, number, quiz) {
     area.append(group('poll-bars', ...data.items.map(entry => {
       const bar = el('span', '', { class: 'poll-bar-fill' });
       bar.style.width = Math.round(entry.count / max * 100) + '%';
-      return group('poll-bar-row', el('span', displayOption(entry, quiz)),
+      const row = group('poll-bar-row' + (entry.correct ? ' poll-bar-correct' : ''),
+        el('span', (entry.correct ? '✓ ' : '') + displayOption(entry, quiz)),
         group('poll-bar-track', bar), el('strong', number(entry.count)));
+      return row;
     })));
   }
   return area;
@@ -51,8 +53,9 @@ export function revealCard(item, t, quiz) {
   return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
     ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' })] : []),
     ...(answer ? [el('strong', t('correctAnswer') + ' ' + answer)] : []),
-    ...(item.correct === null && item.response && item.type !== 'open_ended'
-      ? [el('p', t('yourResponse') + ' · ' + item.response)] : []),
+    ...(item.response && item.type !== 'open_ended'
+      ? [el('p', t('yourResponse') + ' · ' + item.response +
+          (item.correct === true ? ' ✓' : item.correct === false ? ' ✗' : ''))] : []),
     ...(aggregate ? [aggregate] : []),
     ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
     ...(item.explanation ? [el('p', item.explanation)] : []));
