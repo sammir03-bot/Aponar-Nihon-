@@ -14,11 +14,30 @@ export function mountProjector(root, { pin, token, i18n }) {
   let signature = '';
   let stopped = false;
   let timeout;
+  let stage = null;
+  let sound = null;
+  let lastPhase;
+  let lastPlayers = 0;
+  import('./sensei-stage.js').then(module => {
+    stage = module;
+    if (['intermission', 'finished'].includes(state?.phase)) render();
+  }).catch(() => {});
+  import('./sensei-sound.js').then(module => { sound = module; render(); }).catch(() => {});
+  const cue = name => sound?.cue(name);
+  root.addEventListener('pointerdown', () => sound?.unlockSound());
 
   async function send(action, values = {}) {
     if (stopped) return;
     try {
       state = await api({ action, pin, token, ...values });
+      if (state.phase === 'lobby' && (state.players?.length ?? 0) > lastPlayers) cue('pop');
+      lastPlayers = state.players?.length ?? lastPlayers;
+      if (lastPhase && lastPhase !== state.phase) {
+        if (state.phase === 'question') cue('whoosh');
+        else if (state.phase === 'intermission') cue('sting');
+        else if (state.phase === 'getready') cue('tick');
+      }
+      lastPhase = state.phase;
       const { now, ...visible } = state;
       const next = JSON.stringify(visible);
       if (signature !== next) {
@@ -61,6 +80,25 @@ export function mountProjector(root, { pin, token, i18n }) {
 
   function ranks(podium) {
     if (!state.ranks?.length && !state.teamRanks?.length) return null;
+    // Premium stage board, big-screen size (PR B).
+    if (stage && state.ranks?.length) {
+      const area = podium
+        ? stage.podium({ ranks: state.ranks, host: true, t, number, big: true,
+            onStep: place => cue(place === 1 ? 'fanfare' : 'drum') })
+        : stage.leaderboard({ ranks: state.ranks, t, number, big: true });
+      area.classList.add('projector-ranks');
+      if (state.teamRanks?.length) {
+        const teams = el('ol', '', { class: 'play-ranks play-team-ranks' });
+        for (const entry of state.teamRanks) {
+          const item = el('li');
+          item.append(el('span', number(entry.rank)),
+            el('strong', t('team') + ' ' + number(entry.team + 1)), el('span', number(entry.score)));
+          teams.append(item);
+        }
+        area.append(el('h3', t('teamLeaderboard')), teams);
+      }
+      return area;
+    }
     const area = group('quiz-entry projector-ranks', el('h3', t(podium ? 'podium' : 'leaderboard')));
     const list = el('ol', '', { class: podium ? 'play-podium' : 'play-ranks' });
     for (const rank of state.ranks || []) {
@@ -136,15 +174,26 @@ export function mountProjector(root, { pin, token, i18n }) {
       body = panel(t(item.hidden ? 'classAnswers' : item.aggregate ? 'pollResults' : 'correctAnswer'),
         revealCard(personal ? { ...item, aggregate: undefined } : item, t, quiz));
     } else if (state.phase === 'intermission') {
-      body = panel(t('leaderboard'));
       const board = ranks(false);
-      if (board) body.append(board);
+      body = board ? group('quiz-card play-screen stage-screen projector-screen', board)
+        : panel(t('leaderboard'));
     } else {
       body = panel(t('finished'));
       const board = ranks(true);
       if (board) body.append(board);
     }
     body.append(controls());
+    if (sound) {
+      const muted = sound.soundMuted();
+      const toggle = button((muted ? '🔇 ' : '🔊 ') + t(muted ? 'soundOff' : 'soundOn'), () => {
+        sound.unlockSound();
+        sound.setSoundMuted(!sound.soundMuted());
+        render();
+      });
+      toggle.classList.add('stage-sound-toggle');
+      toggle.setAttribute('aria-pressed', String(!muted));
+      body.append(toggle);
+    }
     root.replaceChildren(body);
   }
 

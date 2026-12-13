@@ -265,11 +265,38 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
   const question = room.questions[index];
   // A running leaderboard would disclose correctness even in counts-only mode.
   const ranks = (host || player) && (!room.hideAnswer || phase === 'finished') && room.mode === 'live' && ['reveal', 'intermission', 'finished'].includes(phase)
-    ? Object.values(room.players).map(p => ({ id: p.id, nickname: p.nickname, score: score(room, p) }))
+    ? Object.values(room.players).map(p => ({ id: p.id, nickname: p.nickname, score: score(room, p), player: p }))
       .sort((a, b) => b.score - a.score || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
-      .map(({ id, nickname, score }, i) => ({ id, nickname, score, rank: i + 1 }))
+      .map((entry, i) => ({ ...entry, rank: i + 1 }))
     : [];
   const ownRank = ranks.find(rank => rank.id === player?.id)?.rank;
+  // Premium leaderboard (PR B): previous rank (before the current/last
+  // question's points) and current streak per player, so the client can
+  // animate movement. Reveal/intermission/finished only — ranks is empty
+  // before reveal, so nothing leaks early; hide-answer suppresses ranks.
+  const streakOf = (p: Player) => {
+    let streak = 0;
+    for (let i = Math.min(index, room.questions.length - 1); i >= 0; i--) {
+      if (UNGRADED.has(room.questions[i].question_type)) continue;
+      if (!grade(room.questions[i], p.answers[i] ?? null)) break;
+      streak++;
+    }
+    return streak;
+  };
+  const prevOrder = ranks.length ? Object.values(room.players)
+    .map(p => ({ id: p.id, nickname: p.nickname,
+      total: score(room, p) - (grade(question, p.answers[index] ?? null)
+        ? p.bonuses?.[index] ?? question.points : 0) }))
+    .sort((a, b) => b.total - a.total || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
+    .map((entry, i) => [entry.id, i + 1] as const) : [];
+  const prevRankOf = new Map(prevOrder);
+  const stageEntry = (rank: typeof ranks[number]) => ({
+    nickname: rank.nickname, rank: rank.rank, score: rank.score,
+    prevRank: prevRankOf.get(rank.id) ?? rank.rank,
+    streak: streakOf(rank.player),
+    you: rank.id === player?.id
+  });
+  const ownEntry = ranks.find(rank => rank.id === player?.id);
   // R12 personal feedback, reveal only, suppressed in hide-answer mode.
   let feedback: { pointsEarned: number; streak: number; rank: number; prevRank: number } | undefined;
   if (phase === 'reveal' && player && room.mode === 'live' && !room.hideAnswer &&
@@ -310,7 +337,14 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     title: room.title, mode: room.mode, phase, index, ends, now, count: room.questions.length,
     locked: room.locked, closed: Boolean(room.deadline && now >= room.deadline),
     joined: Boolean(player), answered: player ? player.answers.length > index : false,
-    players: host ? Object.values(room.players).map(({ id, nickname, team }) => ({ id, nickname, team })) : undefined,
+    // Lobby roster is public inside the room (R1 lively lobby); player ids
+    // stay host-only (needed for remove).
+    players: phase === 'lobby' && (host || player)
+      ? Object.values(room.players).map(p => host
+        ? { id: p.id, nickname: p.nickname, team: p.team, you: p.id === player?.id }
+        : { nickname: p.nickname, team: p.team, you: p.id === player?.id })
+      : undefined,
+    ownNickname: player?.nickname,
     progress,
     classAverage: completed.length ? {
       count: completed.length,
@@ -335,7 +369,10 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
         : publicQuestion(question, index, player, tilesOnly, room.mode === 'self') : undefined,
     reveal: phase === 'reveal' && (player || host)
       ? { ...revealed(room, question, index, player), ...(feedback ? { feedback } : {}) } : undefined,
-    ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(({ nickname, rank, score }) => ({ nickname, rank, score })),
+    ranks: ranks.slice(0, phase === 'finished' ? 3 : 5).map(stageEntry),
+    // Own row pinned under the board when outside the shown slice.
+    ownEntry: ownEntry && ownEntry.rank > (phase === 'finished' ? 3 : 5)
+      ? stageEntry(ownEntry) : undefined,
     teamRanks: ranks.length ? teamRanks(room) : [],
     ownRank,
     result: player?.finished ? {
