@@ -64,7 +64,7 @@ export function mountGame(root, initial) {
       } else if (!stopped && (host || state?.joined) &&
           (state?.phase !== 'finished' || state?.mode === 'live')) {
         timeout = setTimeout(() => send('state'),
-          state?.phase === 'finished' ? 3000 : state?.mode === 'live' ? 1500 : state?.ends ? 500 : 15000);
+          state?.phase === 'finished' ? 3000 : state?.mode === 'live' ? 500 : state?.ends ? 500 : 15000);
       }
     }
   }

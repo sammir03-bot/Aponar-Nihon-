@@ -633,3 +633,8 @@ body[data-page="sensei-projector"] .sensei-page { width: min(100% - 2rem, 80rem)
 @media (max-width: 40rem) {
   .projector-options { grid-template-columns: minmax(0, 1fr); }
 }
+
+.quiz-image-editor { display: grid; gap: .5rem; }
+.quiz-file-picker { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.quiz-add-next { width: 100%; min-height: 3.25rem; font-size: 1.05rem; font-weight: 750; }
+.quiz-readiness { margin: 0; font-weight: 650; }
