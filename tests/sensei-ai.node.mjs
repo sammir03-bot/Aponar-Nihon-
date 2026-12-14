@@ -42,3 +42,92 @@ test('unauthenticated generation is refused before any AI call', async () => {
   assert.equal(response.status, 401);
   assert.equal(aiCalled, false);
 });
+
+// --- Quality chain: draft -> verify -> regenerate/drop (mocked providers) ---
+const { parseVerdicts } = await import('../workers/api/src/sensei-ai.ts');
+
+test('verdict parsing is strict', () => {
+  assert.deepEqual(parseVerdicts('{"verdicts":[{"index":0,"ok":true,"reason":""},{"index":1,"ok":false,"reason":"two correct"}]}', 2), [true, false]);
+  assert.equal(parseVerdicts('{"verdicts":[{"index":0,"ok":true,"reason":""}]}', 2), null);
+  assert.equal(parseVerdicts('{"verdicts":[{"index":0,"ok":true,"reason":""},{"index":0,"ok":true,"reason":""}]}', 2), null);
+  assert.equal(parseVerdicts('nope', 1), null);
+});
+
+const reqBody = { topic: '〜てから', level: 'N4', count: 5, type: 'mcq',
+  quizLanguage: 'ja', explanationLanguage: 'bn', difficulty: 'normal' };
+const draftJson = n => JSON.stringify({ questions: Array.from({ length: n }, (_, i) => ({
+  question_text: 'Q' + Math.random() + '-' + i + '?',
+  options: ['a' + i, 'b' + i, 'c' + i, 'd' + i], correct_index: 0, explanation: 'ব্যাখ্যা'
+})) });
+const verdictJson = oks => JSON.stringify({ verdicts: oks.map((ok, index) => ({ index, ok, reason: ok ? '' : 'bad' })) });
+const geminiReply = text => new Response(JSON.stringify({
+  candidates: [{ content: { parts: [{ text }] } }]
+}), { status: 200, headers: { 'content-type': 'application/json' } });
+
+async function runHandle({ gemini, aiRun }) {
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (url, init) => {
+    if (String(url).includes('/auth/v1/user')) {
+      return new Response(JSON.stringify({ id: 'teacher-1' }), { status: 200 });
+    }
+    assert.match(String(url), /gemini-3\.5-flash:generateContent/);
+    const body = JSON.parse(init.body);
+    assert.ok(body.generationConfig.responseSchema, 'strict schema sent');
+    return gemini(body.contents[0].parts[0].text);
+  };
+  try {
+    const env = { GEMINI_API_KEY: 'test-key', AI: { run: aiRun }, TUTOR_RATE_LIMITER: null };
+    const response = await handleSenseiAi(new Request('https://example.test/api/sensei-ai', {
+      method: 'POST', headers: { authorization: 'Bearer token' }, body: JSON.stringify(reqBody)
+    }), env, 'https://example.test');
+    return { status: response.status, payload: await response.json() };
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+}
+const draftCount = prompt => Number(prompt.match(/exactly (\d+)/)[1]);
+
+test('verify rejects one, regenerate replaces it', async () => {
+  let verifyCalls = 0;
+  const { status, payload } = await runHandle({
+    gemini: prompt => prompt.includes('strict checker')
+      ? geminiReply(verdictJson(++verifyCalls === 1 ? [true, true, true, true, false] : [true]))
+      : geminiReply(draftJson(draftCount(prompt))),
+    aiRun: async () => { throw new Error('fallback must not run'); }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.requested, 5);
+  assert.equal(payload.returned, 5);
+  assert.equal(payload.questions.length, 5);
+});
+
+test('still-failing regeneration is dropped, honest fewer count', async () => {
+  let verifyCalls = 0;
+  const { status, payload } = await runHandle({
+    gemini: prompt => prompt.includes('strict checker')
+      ? geminiReply(verdictJson(++verifyCalls === 1 ? [true, true, true, true, false] : [false]))
+      : geminiReply(draftJson(draftCount(prompt))),
+    aiRun: async () => { throw new Error('fallback must not run'); }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.requested, 5);
+  assert.equal(payload.returned, 4);
+  assert.equal(payload.questions.length, 4);
+});
+
+test('Gemini quota overflow falls back to Workers AI Gemma', async () => {
+  const models = [];
+  const { status, payload } = await runHandle({
+    gemini: () => new Response('quota', { status: 429 }),
+    aiRun: async (model, request) => {
+      models.push(model);
+      const prompt = request.messages[1].content;
+      return { response: prompt.includes('strict checker')
+        ? verdictJson([true, true, true, true, true])
+        : draftJson(draftCount(prompt)) };
+    }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.returned, 5);
+  assert.ok(models.every(m => m === '@cf/google/gemma-4-26b-a4b-it'));
+});
