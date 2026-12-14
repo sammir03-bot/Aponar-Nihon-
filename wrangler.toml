@@ -69,6 +69,14 @@ namespace_id = "2026121001"
   limit = 120
   period = 60
 
+[[ratelimits]]
+name = "SENSEI_AI_LIMITER"
+namespace_id = "2026121401"
+
+  [ratelimits.simple]
+  limit = 6
+  period = 60
+
 [observability.logs]
 enabled = true
 head_sampling_rate = 1
