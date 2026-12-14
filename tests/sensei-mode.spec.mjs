@@ -499,7 +499,7 @@ function seedPlayQuiz(state, live = false, pollTypes = false, liveQuestions = 1)
   };
   const id = crypto.randomUUID();
   const first = question('mcq', 'Which <ruby>挨拶<rt>あいさつ</rt></ruby> means good morning?',
-    ['おはよう', 'こんばんは'], 'Use おはよう in the morning.',
+    ['おはよう', 'こんばんは'], 'Use おはよう in the morning. 朝{あさ}の挨拶{あいさつ}です。',
     { media_path: 'https://example.com/morning.png' });
   state.quizzes.set(id, {
     id, title: live ? 'Japanese live challenge' : 'Everyday Japanese', description: 'Greetings and classroom Japanese',
@@ -616,6 +616,26 @@ test('published QR opens anonymous self-paced play and results show the complete
     await play.getByLabel('Name or nickname').fill('Aki');
     await play.getByRole('button', { name: 'Join quiz' }).click();
     await expect(play.locator('ruby rt')).toHaveText('あいさつ');
+    // Furigana brace notation renders in options/explanations too, kanji-only
+    // base, and authored HTML never injects.
+    const rendered = await play.evaluate(async () => {
+      const m = await import('/assets/js/sensei-play-shared.js');
+      const btn = m.richButton('宿題{しゅくだい}を終わって', () => {});
+      const line = m.prompt('映画を見たあとで、食事{しょくじ}をしました。', 'p');
+      const xss = m.rich('<script>alert(1)</' + 'script>漢字{かんじ}');
+      return {
+        btnRt: [...btn.querySelectorAll('rt')].map(n => n.textContent),
+        btnBase: btn.querySelector('ruby').firstChild.textContent,
+        lineRt: [...line.querySelectorAll('rt')].map(n => n.textContent),
+        noScript: xss.querySelector('script') === null,
+        xssText: xss.textContent
+      };
+    });
+    expect(rendered.btnRt).toEqual(['しゅくだい']);
+    expect(rendered.btnBase).toBe('宿題');
+    expect(rendered.lineRt).toEqual(['しょくじ']);
+    expect(rendered.noScript).toBe(true);
+    expect(rendered.xssText).toContain('<script>');
     expect(assets.filter(path => path.endsWith('.json')).sort())
       .toEqual(['/assets/js/sensei-locales/en.json', '/assets/js/sensei-locales/join-en.json']);
     expect(assets).not.toContain('/assets/js/sensei-results.js');
@@ -629,6 +649,7 @@ test('published QR opens anonymous self-paced play and results show the complete
     await expect(play.getByText('Correct', { exact: true })).toBeVisible();
     await expect(play.getByText('Correct answer おはよう')).toBeVisible();
     await expect(play.getByText('Use おはよう in the morning.')).toBeVisible();
+    await expect(play.locator('ruby rt', { hasText: 'あさ' })).toBeVisible();
     await expect(play.getByText('Points earned +100')).toBeVisible();
     await expect(play.getByText(/Question 1 \/ 6/)).toBeVisible();
     // Feedback survives reload; Next is the student's own tap.

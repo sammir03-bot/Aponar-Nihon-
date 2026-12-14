@@ -1,4 +1,4 @@
-import { el, group, prompt, displayOption } from './sensei-play-shared.js';
+import { el, group, prompt, rich, displayOption } from './sensei-play-shared.js';
 
 function aggregateView(item, t, number, quiz) {
   const data = item.aggregate;
@@ -37,8 +37,10 @@ function aggregateView(item, t, number, quiz) {
     area.append(group('poll-bars', ...data.items.map(entry => {
       const bar = el('span', '', { class: 'poll-bar-fill' });
       bar.style.width = Math.round(entry.count / max * 100) + '%';
+      const label = el('span', entry.correct ? '✓ ' : '');
+      label.append(rich(displayOption(entry, quiz)));
       const row = group('poll-bar-row' + (entry.correct ? ' poll-bar-correct' : ''),
-        el('span', (entry.correct ? '✓ ' : '') + displayOption(entry, quiz)),
+        label,
         group('poll-bar-track', bar), el('strong', number(entry.count)));
       return row;
     })));
@@ -52,11 +54,11 @@ export function revealCard(item, t, quiz) {
   const aggregate = aggregateView(item, t, number, quiz);
   return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
     ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' })] : []),
-    ...(answer ? [el('strong', t('correctAnswer') + ' ' + answer)] : []),
+    ...(answer ? [(() => { const line = el('strong', t('correctAnswer') + ' '); line.append(rich(answer)); return line; })()] : []),
     ...(item.response && item.type !== 'open_ended'
       ? [el('p', t('yourResponse') + ' · ' + item.response +
           (item.correct === true ? ' ✓' : item.correct === false ? ' ✗' : ''))] : []),
     ...(aggregate ? [aggregate] : []),
     ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
-    ...(item.explanation ? [el('p', item.explanation)] : []));
+    ...(item.explanation ? [prompt(item.explanation, 'p')] : []));
 }

@@ -92,7 +92,28 @@ function parseRequest(raw: unknown): GenerateRequest {
   };
 }
 
-function instruction(input: GenerateRequest): string {
+// Owner rule (2026-12-14): furigana sometimes, by level — never poured over
+// everything. Easy kanji get none; harder ones may. Format is the site
+// convention 漢字{かんじ}, which the play/builder screens render as ruby.
+export function furiganaPolicy(level: GenerateRequest['level']): string {
+  const format = 'Write furigana ONLY in the format 漢字{かんじ} (kanji word, then its kana reading in braces), never in parentheses and never as HTML.';
+  switch (level) {
+    case 'N5':
+      return `${format} N5 learners are beginners: add furigana to most kanji words EXCEPT these very basic ones, which never get furigana: 日人大小山川田月火水木金土本語学生先今何時分円万年行来見食飲話読書聞買新古高安多少長早白黒赤青雨電車駅店家国外国前後上下中左右東西南北男女子友父母毎週曜午半. Example: 学校{がっこう}へ行きます (学校 gets furigana, 行 does not).`;
+    case 'N4':
+      return `${format} N4 learners already read all N5 kanji, so add furigana ONLY to kanji words above N5 level or with an uncommon reading. Common words (学校, 先生, 電車, 食べる, 行く, 今日, 明日, 昨日, 午前, 午後, 時間, 友達, 家族, 会社, 病院, 図書館, 映画, 音楽, 天気, 旅行, 勉強, 質問, 問題, 宿題 is above N5 so 宿題{しゅくだい} is allowed) mostly need none; when unsure whether a word is N5, leave furigana off. Never annotate every kanji.`;
+    case 'N3':
+      return `${format} N3 learners read N5+N4 kanji, so add furigana ONLY to N2-or-higher kanji words or genuinely uncommon readings (e.g. 宿題{しゅくだい} is borderline, 曖昧{あいまい} clearly gets it). Everyday words like 映画, 食事, 学校, 会社, 経験, 準備, 説明, 必要, 特別, 安全, 便利 get NO furigana. Most questions should have zero or one furigana.`;
+    case 'N2':
+      return `${format} N2 learners read almost all common kanji: add furigana ONLY to rare kanji, unusual readings, or names. A normal N2 question has no furigana at all.`;
+    case 'N1':
+      return `${format} N1 is near-native: almost never add furigana — only for truly rare kanji or name readings a native speaker might also need. Default is none.`;
+    default:
+      return `${format} Match furigana to the level implied by the teacher request: beginners get furigana on harder kanji words, advanced learners almost none. Never annotate every kanji, and never annotate very basic kanji (日, 人, 大, 小, 山, 川, 本, 語, 学, 生, 先, 今, 何, 時, 分, 年, 行, 来, 見, 食, 飲, 話, 読, 書, 聞, 買, 新, 古, 高, 安, 雨, 電, 車, 駅, 店, 家, 国, 前, 後, 上, 下, 中, 男, 女, 子, 友, 父, 母).`;
+  }
+}
+
+export function instruction(input: GenerateRequest): string {
   const optionCount = input.type === 'true_false' ? 2 : 4;
   const levelLine = input.level === 'custom'
     ? 'Match the level implied by the teacher request.'
@@ -103,16 +124,17 @@ Teacher request (topic / rules / name, exactly as the teacher wants): ${input.to
 ${levelLine}
 Difficulty: ${input.difficulty}.
 Write exactly ${input.count} ${input.type === 'true_false' ? 'true/false' : 'multiple-choice'} questions.
-Question and option text language: ${LANGUAGES[input.quizLanguage]} (Japanese learning material itself stays Japanese; add kana readings in parentheses after kanji when the quiz language is not Japanese).
+Question and option text language: ${LANGUAGES[input.quizLanguage]} (Japanese learning material itself stays Japanese).
+FURIGANA RULE: ${furiganaPolicy(input.level)} Apply the same rule to Japanese words inside the explanation. Furigana is a reading aid, not decoration: if in doubt, leave it off.
 Explanation language: ${LANGUAGES[input.explanationLanguage]}.
 Each question has exactly ${optionCount} options${input.type === 'true_false' ? ' (the two options are the true/false labels in the quiz language)' : ''}, exactly one correct, plausible wrong options, and a short explanation of why the correct answer is right.
 DISTRACTOR RULE (critical): wrong options must be wrong in FORM or clearly wrong in meaning for this exact sentence. NEVER offer a synonym pattern that also fits the blank — for example 〜てから and 〜たあとで can both be correct in the same sentence, so they must never appear as rival options for one blank; the same applies to any pair of patterns, particles, or words a native speaker could defend. Before finalising each question, test every wrong option in the blank: if it makes a natural, correct sentence, replace it.
 Write every explanation ONLY in ${LANGUAGES[input.explanationLanguage]}, even if the examples below use another language.
 Vary the position of the correct option. Keep content educational and safe for a classroom. Never invent grammar rules or readings; if unsure, choose a simpler certain question.
 
-Gold examples of the required quality (N3 style, Bengali explanations; note the wrong options are wrong in form, never a second correct pattern):
-{"question_text":"宿題（しゅくだい）を（　）から、遊（あそ）びに行（い）きます。","options":["終（お）わって","終（お）わるて","終（お）わったて","終（お）わりて"],"correct_index":0,"explanation":"〜てから মানে 'করে তারপর'। から-এর আগে ক্রিয়ার て-form বসে: 終わる → 終わって। বাকি তিনটি て-form-এর ভুল রূপ, তাই কোনোটাই বসে না।"}
-{"question_text":"映画（えいが）を見（み）た（　）、食事（しょくじ）をしました。","options":["あとで","まえに","ながら","ために"],"correct_index":0,"explanation":"〜たあとで মানে 'করার পরে'। 映画を見たあとで = সিনেমা দেখার পরে খাবার খেলাম। まえに হলে 'আগে' বোঝাত এবং তার আগে অভিধান রূপ লাগে, ながら ও ために-র গঠনও এখানে বসে না।"}
+Gold examples of the required quality (N3 style, Bengali explanations; note the wrong options are wrong in form, never a second correct pattern, and furigana follows the level rule — only the harder word 宿題{しゅくだい} gets it, common kanji like 終, 遊, 行, 映画, 食事 get none):
+{"question_text":"宿題{しゅくだい}を（　）から、遊びに行きます。","options":["終わって","終わるて","終わったて","終わりて"],"correct_index":0,"explanation":"〜てから মানে 'করে তারপর'। から-এর আগে ক্রিয়ার て-form বসে: 終わる → 終わって। বাকি তিনটি て-form-এর ভুল রূপ, তাই কোনোটাই বসে না।"}
+{"question_text":"映画を見た（　）、食事をしました。","options":["あとで","まえに","ながら","ために"],"correct_index":0,"explanation":"〜たあとで মানে 'করার পরে'। 映画を見たあとで = সিনেমা দেখার পরে খাবার খেলাম। まえに হলে 'আগে' বোঝাত এবং তার আগে অভিধান রূপ লাগে, ながら ও ために-র গঠনও এখানে বসে না।"}
 
 Return valid JSON only, no Markdown, no commentary, exactly this shape:
 {"questions":[{"question_text":"...","options":[${Array.from({ length: optionCount }, () => '"..."').join(',')}],"correct_index":0,"explanation":"..."}]}`;
@@ -288,12 +310,13 @@ async function draftBatch(env: Env, input: GenerateRequest): Promise<{ questions
   throw lastError instanceof AiError ? lastError : new AiError(502, 'ai_unavailable');
 }
 
-function verifyInstruction(input: GenerateRequest, questions: GeneratedQuestion[]): string {
+export function verifyInstruction(input: GenerateRequest, questions: GeneratedQuestion[]): string {
   return `You are a strict checker for Japanese-language quiz questions. Judge each question independently and be harsh: a question is ok ONLY if all of these hold:
 1. Exactly ONE option is correct in this exact sentence; no other option makes a natural, correct sentence (watch synonym patterns such as 〜てから vs 〜たあとで both fitting one blank).
 2. correct_index points at that one correct option.
 3. The Japanese is natural and the readings/grammar are right for JLPT ${input.level === 'custom' ? 'the requested level' : input.level}.
 4. The explanation is written in ${LANGUAGES[input.explanationLanguage]} and its reasoning is correct.
+5. Furigana follows this level rule and every reading is correct: ${furiganaPolicy(input.level)} Fail the question if furigana is poured over easy/common kanji for this level, if a reading in braces is wrong, or if readings use parentheses/HTML instead of the 漢字{かんじ} format. A missing furigana on a hard word alone is NOT a failure.
 If any point fails, ok=false with a one-line reason.
 
 Questions (JSON):

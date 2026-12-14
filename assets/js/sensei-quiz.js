@@ -39,6 +39,28 @@
     return node;
   }
 
+  // Furigana markup 漢字{かんじ} (or <ruby>…<rt>…</rt></ruby>) renders as ruby;
+  // everything else stays a text node, so authored content cannot inject HTML.
+  function richText(text) {
+    const node = el('span');
+    let offset = 0;
+    for (const match of String(text).matchAll(/<ruby>([^<>]+)<rt>([^<>]+)<\/rt><\/ruby>|([㐀-鿿豈-﫿々]+)\{([^{}]+)\}/gu)) {
+      node.append(document.createTextNode(text.slice(offset, match.index)));
+      const ruby = el('ruby', match[1] || match[3]);
+      ruby.append(el('rt', match[2] || match[4]));
+      node.append(ruby);
+      offset = match.index + match[0].length;
+    }
+    node.append(document.createTextNode(text.slice(offset)));
+    return node;
+  }
+
+  function richEl(tag, text) {
+    const node = el(tag);
+    node.append(richText(text));
+    return node;
+  }
+
   function field(key, value, update, config = {}) {
     const { choices, multiline, type = 'text', ...attrs } = config;
     const input = choices ? el('select') : multiline ? el('textarea') : el('input', '', { type });
@@ -886,13 +908,13 @@
         }).format(q.time_limit_sec);
         area.append(group('quiz-toolbar', bar, el('span', duration, { class: 'quiz-note' })));
       }
-      area.append(el('h3', q.question_text || t('untitled')));
+      area.append(richEl('h3', q.question_text || t('untitled')));
       if (/^https:\/\/[^\s]+$/.test(q.media_path || '')) {
         area.append(el('img', '', { src: q.media_path, alt: t('imageUrl'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
       }
       if (!preview.reveal && q.hint?.trim()) {
         const hint = el('details');
-        hint.append(el('summary', t('hint')), el('p', q.hint));
+        hint.append(el('summary', t('hint')), richEl('p', q.hint));
         area.append(hint);
       }
       if (!preview.reveal && ['fill_blank', 'word_cloud', 'open_ended'].includes(q.question_type)) {
@@ -908,7 +930,7 @@
       }
       if (q.options.length) {
         const options = group('quiz-preview-options');
-        const controls = q.options.map((option, i) => button(optionText(q, i) || '—', () => {
+        const controls = q.options.map((option, i) => { const control = button('', () => {
           if (q.question_type === 'ranking') {
             const picked = preview.selection ? preview.selection.split(',') : [];
             if (!picked.includes(option.id)) picked.push(option.id);
@@ -923,7 +945,7 @@
             ? preview.selection.split(',').includes(option.id) : preview.selection === option.id,
           variant: preview.reveal && q.key.correct_option_id === option.id ? 'correct' : '',
           disabled: preview.reveal
-        }));
+        }); control.append(richText(optionText(q, i) || '—')); return control; });
         options.append(...controls);
         area.append(options);
       }
@@ -934,13 +956,13 @@
         const answer = q.question_type === 'fill_blank' ? q.key.answer_text :
           correctIndex >= 0 ? optionText(q, correctIndex) : '';
         const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
-        if (!ungraded(q.question_type)) result.append(el('p', answer?.trim() || t('needAnswer')));
+        if (!ungraded(q.question_type)) result.append(richEl('p', answer?.trim() || t('needAnswer')));
         else if (preview.selection) {
           const selected = q.options.length ? preview.selection.split(',').map(id =>
             q.options.find(option => option.id === id)?.option_text).join(' → ') : preview.selection;
-          result.append(el('p', selected));
+          result.append(richEl('p', selected));
         }
-        if (q.explanation?.trim()) result.append(el('p', q.explanation));
+        if (q.explanation?.trim()) result.append(richEl('p', q.explanation));
         area.append(result, button(t(preview.index + 1 === preview.questions.length ? 'finish' : 'next'), () => {
           preview.index++;
           showPreviewQuestion();
