@@ -64,11 +64,22 @@ const geminiReply = text => new Response(JSON.stringify({
   candidates: [{ content: { parts: [{ text }] } }]
 }), { status: 200, headers: { 'content-type': 'application/json' } });
 
-async function runHandle({ gemini, aiRun }) {
+async function runHandle({ gemini, aiRun, groq, body = reqBody }) {
   const realFetch = globalThis.fetch;
   globalThis.fetch = async (url, init) => {
     if (String(url).includes('/auth/v1/user')) {
       return new Response(JSON.stringify({ id: 'teacher-1' }), { status: 200 });
+    }
+    if (String(url).includes('api.groq.com')) {
+      assert.ok(groq, 'groq called only when expected');
+      const gbody = JSON.parse(init.body);
+      assert.equal(gbody.model, 'qwen/qwen3.8-27b');
+      assert.match(gbody.messages[0].content, /EXACTLY ONE correct option/);
+      assert.match(gbody.messages[0].content, /strict JSON only/);
+      assert.match(init.headers['user-agent'], /Mozilla/);
+      const text = groq(gbody.messages[1].content);
+      return new Response(JSON.stringify({ choices: [{ message: { content: text } }] }),
+        { status: 200, headers: { 'content-type': 'application/json' } });
     }
     assert.match(String(url), /gemini-3\.5-flash:generateContent/);
     const body = JSON.parse(init.body);
@@ -76,9 +87,9 @@ async function runHandle({ gemini, aiRun }) {
     return gemini(body.contents[0].parts[0].text);
   };
   try {
-    const env = { GEMINI_API_KEY: 'test-key', AI: { run: aiRun }, TUTOR_RATE_LIMITER: null };
+    const env = { GEMINI_API_KEY: 'test', ...(groq ? { GROQ_API_KEY: 'test-groq' } : {}), AI: { run: aiRun }, TUTOR_RATE_LIMITER: null };
     const response = await handleSenseiAi(new Request('https://example.test/api/sensei-ai', {
-      method: 'POST', headers: { authorization: 'Bearer token' }, body: JSON.stringify(reqBody)
+      method: 'POST', headers: { authorization: 'Bearer token' }, body: JSON.stringify(body)
     }), env, 'https://example.test');
     return { status: response.status, payload: await response.json() };
   } finally {
@@ -161,4 +172,58 @@ test('draft and verify prompts carry the level furigana rule', () => {
   assert.match(verify, /Furigana follows this level rule/);
   assert.match(verify, /reading in braces is wrong/);
   assert.match(verify, /missing furigana on a hard word alone is NOT a failure/);
+});
+
+// --- Groq secondary: Gemini quota dead -> Groq draft + verify, chunked ---
+test('Gemini quota overflow uses Groq before Workers AI', async () => {
+  const groqPrompts = [];
+  const { status, payload } = await runHandle({
+    gemini: () => new Response('quota', { status: 429 }),
+    groq: prompt => {
+      groqPrompts.push(prompt);
+      return prompt.includes('strict checker')
+        ? verdictJson([true, true, true, true, true])
+        : draftJson(draftCount(prompt));
+    },
+    aiRun: async () => { throw new Error('workers fallback must not run'); }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.returned, 5);
+  assert.equal(groqPrompts.length, 2, 'one draft + one verify on Groq');
+  assert.match(groqPrompts[0], /DISTRACTOR RULE/);
+  assert.match(groqPrompts[0], /FURIGANA RULE/);
+});
+
+test('Groq drafts are chunked to max 5 questions per call', async () => {
+  const draftCounts = [];
+  const { status, payload } = await runHandle({
+    body: { ...reqBody, count: 10 },
+    gemini: () => new Response('quota', { status: 429 }),
+    groq: prompt => {
+      if (prompt.includes('strict checker')) {
+        const n = JSON.parse(prompt.match(/Questions \(JSON\):\n(\[[\s\S]*\])\n/)[1]).length;
+        assert.ok(n <= 5, 'verify chunk <= 5');
+        return verdictJson(Array(n).fill(true));
+      }
+      draftCounts.push(draftCount(prompt));
+      return draftJson(draftCount(prompt));
+    },
+    aiRun: async () => { throw new Error('workers fallback must not run'); }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.returned, 10);
+  assert.deepEqual(draftCounts, [5, 5]);
+});
+
+test('Groq verify rejection drops bad question, regenerate on Groq', async () => {
+  let verifyCalls = 0;
+  const { status, payload } = await runHandle({
+    gemini: () => new Response('quota', { status: 429 }),
+    groq: prompt => prompt.includes('strict checker')
+      ? verdictJson(++verifyCalls === 1 ? [true, true, true, true, false] : [true])
+      : draftJson(draftCount(prompt)),
+    aiRun: async () => { throw new Error('workers fallback must not run'); }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.returned, 5);
 });
