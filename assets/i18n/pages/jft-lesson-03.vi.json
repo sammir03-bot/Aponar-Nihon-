@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-03",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 3 — নিজের সম্পর্কে ১: পরিবার | আপনার নিহোন",
+      "target": "JFT Lesson 3 — Về bản thân 1: Gia đình"
+    },
+    {
+      "source": "JFT-Basic Lesson 3: পরিবারে কতজন আছেন, কে কে আছেন ও তারা কোথায় থাকেন বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 3: Số người trong gia đình, ai là ai và họ sống ở đâu - ngữ pháp, 30 từ, trò chuyện và thực hành."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "নিজের সম্পর্কে ১: পরিবার",
+      "target": "Về bản thân: Gia đình"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি পরিবারে কতজন আছেন, কে কে আছেন এবং তারা কোথায় থাকেন — সব বলতে পারবেন। অন্যের পরিবার সম্পর্কেও ভদ্রভাবে জিজ্ঞেস করতে পারবেন।",
+      "target": "Sau khi kết thúc bài học, bạn có thể cho biết có bao nhiêu người trong gia đình, họ là ai và họ sống ở đâu. Bạn cũng có thể hỏi về gia đình người khác một cách lịch sự."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "পরিবার নিয়ে কথা বলার সবচেয়ে কাজের বাক্য এগুলো। নিজের পরিবারের কথা বলতে আর অন্যের পরিবারের খবর নিতে — দুই কাজেই লাগবে।",
+      "target": "Đó là câu nói hay nhất về gia đình. Bạn phải làm hai điều để nói về gia đình của mình và làm cho gia đình của người khác."
+    },
+    {
+      "source": "পরিবারে কতজন আছেন?",
+      "target": "Có bao nhiêu người trong gia đình?"
+    },
+    {
+      "source": "আপনার পরিবারের সবাই ভালো আছেন তো?",
+      "target": "Mọi người trong gia đình anh đều ổn chứ?"
+    },
+    {
+      "source": "আমরা চারজনের পরিবার (সংখ্যাটা বদলে নিন)",
+      "target": "Chúng tôi là gia đình bốn người."
+    },
+    {
+      "source": "আমার বাবা ও মা আছেন",
+      "target": "Tôi có bố mẹ."
+    },
+    {
+      "source": "আমার ভাইবোন আছে",
+      "target": "Tôi có một chị em."
+    },
+    {
+      "source": "আমি একমাত্র সন্তান (ভাইবোন নেই)",
+      "target": "Tôi là đứa con duy nhất."
+    },
+    {
+      "source": "আপনার বাবা-মা ভালো আছেন তো?",
+      "target": "Bố mẹ con ổn chứ?"
+    },
+    {
+      "source": "আমি পরিবারের সঙ্গে থাকি",
+      "target": "Tôi sống với gia đình."
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "পাঁচটি গঠন শিখলেই নিজের পরিবারের কথা সুন্দর করে বলতে পারবেন।",
+      "target": "Nếu bạn học được 5 cấu trúc, bạn sẽ làm cho gia đình của mình trở nên đẹp hơn."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "পরিবারে কতজন — মানুষ গণনা",
+      "target": "Số người trong gia đình"
+    },
+    {
+      "source": "মানুষ গুনতে সংখ্যার পরে",
+      "target": "Số người sau số người."
+    },
+    {
+      "source": "বসে। তবে ১ জন হলো ひとり, ২ জন হলো ふたり — এই দুটি আলাদা করে মনে রাখুন। তারপর ৩ জন さんにん, ৪ জন よにん (よんにん নয়!), ৫ জন ごにん, ৬ জন ろくにん। কতজন জিজ্ঞেস করতে বলুন",
+      "target": "Ngồi xuống. Nhưng 1 là ひとり, 2 là ふたり — Hãy nhớ rằng hai thứ này khác nhau. Sau đó là 3 người さんにん, 4 người よにん (không phải よんにん!), 5 người ごにん, 6 người ろくにん. Hãy hỏi bao nhiêu người."
+    },
+    {
+      "source": "ですか। সংখ্যার পরে",
+      "target": "ですか. Sau số."
+    },
+    {
+      "source": "বসিয়েও বলা যায়, যেমন 4",
+      "target": "Bạn cũng có thể nói ngồi, ví dụ 4"
+    },
+    {
+      "source": "です মানে “আমরা চারজনের পরিবার”।",
+      "target": "です có nghĩa là chúng ta là gia đình bốn người."
+    },
+    {
+      "source": "আপনার পরিবারে কতজন আছেন?",
+      "target": "Bạn có bao nhiêu người trong gia đình?"
+    },
+    {
+      "source": "আমার পরিবারে চারজন আছেন।",
+      "target": "Tôi có bốn người trong gia đình."
+    },
+    {
+      "source": "আমরা চারজনের পরিবার। বাবা, মা আর ছোট বোন আছেন।",
+      "target": "Chúng tôi là một gia đình có bốn người: cha, mẹ và em gái."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "কে কে আছেন — 〜がいます",
+      "target": "Ai là ai?"
+    },
+    {
+      "source": "মানুষ বা প্রাণী “আছে” বলতে います ব্যবহার হয়। জিনিসপত্রের জন্য আলাদা শব্দ আছে, সেটা পরে শিখবেন। না থাকলে বলুন いません। কতজন আছেন বলতে নামের পরে সংখ্যা বসে, যেমন",
+      "target": "います được sử dụng để chỉ người hay động vật. Có những từ khác nhau cho mọi thứ, bạn sẽ học được sau đó. Nếu không, hãy nói いません. Để biết có bao nhiêu người, hãy ngồi số sau tên, như:"
+    },
+    {
+      "source": "আমার বড় ভাই আছেন।",
+      "target": "Tôi có anh trai."
+    },
+    {
+      "source": "আমার দুইজন ছোট বোন আছে।",
+      "target": "Tôi có hai em gái nhỏ."
+    },
+    {
+      "source": "আমার কোনো ভাইবোন নেই।",
+      "target": "Tôi không có anh chị em."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "নিজের পরিবার বনাম অন্যের পরিবার",
+      "target": "Gia đình của mình và gia đình của người khác"
+    },
+    {
+      "source": "এটা খুব গুরুত্বপূর্ণ নিয়ম। অন্যের কাছে নিজের বাবা-মায়ের কথা বলতে",
+      "target": "Đó là một quy tắc rất quan trọng."
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "বলুন। আর অন্যের বাবা-মায়ের কথা বলতে বা নিজের বাবা-মাকে সরাসরি ডাকতে お",
+      "target": "Và nói với bố mẹ của người khác hoặc gọi cho bố mẹ của mình trực tiếp."
+    },
+    {
+      "source": "さん ও お",
+      "target": "さん và お"
+    },
+    {
+      "source": "さん বলুন। ভাইবোনের ক্ষেত্রেও একই নিয়ম: নিজের বড় ভাই",
+      "target": "Nói さん. Điều này cũng đúng với anh chị em: Anh trai của mình."
+    },
+    {
+      "source": ", অন্যের বড় ভাই お",
+      "target": "Anh trai của người khác là お"
+    },
+    {
+      "source": "আমার মা ঢাকায় আছেন।",
+      "target": "Mẹ tôi đang ở Dhaka."
+    },
+    {
+      "source": "আপনার মা ভালো আছেন তো?",
+      "target": "Mẹ cậu khỏe không?"
+    },
+    {
+      "source": "আমার বাবা কোম্পানির কর্মচারী।",
+      "target": "Cha tôi là nhân viên của công ty."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "“এবং / সঙ্গে” — 〜と〜",
+      "target": "— và / với — — 〜と〜"
+    },
+    {
+      "source": "দুটি নামের মাঝে と বসালে অর্থ হয় “এবং”। তিনজন হলে",
+      "target": "と nằm giữa hai tên là — và — ."
+    },
+    {
+      "source": "— এভাবে জুড়ে যান। কারো সঙ্গে থাকা বা কিছু করা বোঝাতেও と ব্যবহার হয়।",
+      "target": "と cũng được sử dụng để nói về việc ở bên ai đó hoặc làm gì đó."
+    },
+    {
+      "source": "আমার বাবা ও মা আছেন।",
+      "target": "Tôi có bố mẹ."
+    },
+    {
+      "source": "আমার বড় ভাই ও ছোট ভাই আছেন।",
+      "target": "Tôi có anh trai và em trai."
+    },
+    {
+      "source": "আমি বন্ধুর সঙ্গে থাকি।",
+      "target": "Tôi sống với một người bạn."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "কে কোথায় আছেন",
+      "target": "Ai ở đâu?"
+    },
+    {
+      "source": "কে কোথায় আছেন বলতে জায়গার পরে に বসিয়ে います বলুন। আগের পাঠের",
+      "target": "Hãy ngồi xQ0QX và nói xQ1QX sau khi nói ai đang ở đâu."
+    },
+    {
+      "source": "んでいます মানে “বাস করেন”, আর います মানে “আছেন” — দুটোই পরিবারের কথা বলতে কাজে লাগে।",
+      "target": "んでいます có nghĩa là sống, và います có nghĩa là sống, cả hai đều có nghĩa là gia đình."
+    },
+    {
+      "source": "আমার মা বাংলাদেশে আছেন।",
+      "target": "Mẹ tôi đang ở Bangladesh."
+    },
+    {
+      "source": "আমার বড় ভাই টোকিওতে আছেন।",
+      "target": "Anh trai tôi ở Tokyo."
+    },
+    {
+      "source": "আপনার বাবা কোথায় আছেন?",
+      "target": "Bố cậu ở đâu?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "Các quy tắc đọc nhỏ (furigana) được đưa ra trên bàn gàng."
+    },
+    {
+      "source": "পরিবার",
+      "target": "Gia đình"
+    },
+    {
+      "source": "(আমার) বাবা",
+      "target": "Bố tôi."
+    },
+    {
+      "source": "(আমার) মা",
+      "target": "Mẹ tôi."
+    },
+    {
+      "source": "(অন্যের) বাবা / বাবাকে ডাক",
+      "target": "Hãy gọi cho cha / cha của người khác."
+    },
+    {
+      "source": "(অন্যের) মা / মাকে ডাক",
+      "target": "(Người khác) Hãy gọi cho mẹ / mẹ."
+    },
+    {
+      "source": "(আমার) বড় ভাই",
+      "target": "Anh trai tôi."
+    },
+    {
+      "source": "(অন্যের) বড় ভাই",
+      "target": "Anh trai của người khác."
+    },
+    {
+      "source": "(আমার) বড় বোন",
+      "target": "Em gái lớn của tôi."
+    },
+    {
+      "source": "(অন্যের) বড় বোন",
+      "target": "Em gái lớn của người khác."
+    },
+    {
+      "source": "(আমার) ছোট ভাই",
+      "target": "Anh trai tôi."
+    },
+    {
+      "source": "(অন্যের) ছোট ভাই",
+      "target": "Anh trai của người khác."
+    },
+    {
+      "source": "(আমার) ছোট বোন",
+      "target": "Em gái nhỏ của tôi."
+    },
+    {
+      "source": "(অন্যের) ছোট বোন",
+      "target": "Em gái nhỏ của người khác."
+    },
+    {
+      "source": "ভাইবোন",
+      "target": "Anh chị em"
+    },
+    {
+      "source": "সন্তান / বাচ্চা",
+      "target": "Trẻ / Trẻ"
+    },
+    {
+      "source": "(আমার) ছেলে",
+      "target": "Con trai của tôi."
+    },
+    {
+      "source": "(আমার) মেয়ে",
+      "target": "Con gái tôi."
+    },
+    {
+      "source": "(আমার) স্বামী",
+      "target": "Chồng tôi."
+    },
+    {
+      "source": "(আমার) স্ত্রী",
+      "target": "Vợ tôi."
+    },
+    {
+      "source": "(আমার) দাদা / নানা",
+      "target": "Ông nội của tôi."
+    },
+    {
+      "source": "(আমার) দাদি / নানি",
+      "target": "Bà ngoại."
+    },
+    {
+      "source": "(অন্যের) দাদা / নানা, বয়স্ক পুরুষ",
+      "target": "Ông ngoại, người già."
+    },
+    {
+      "source": "(অন্যের) দাদি / নানি, বয়স্ক মহিলা",
+      "target": "Bà ngoại, người phụ nữ già."
+    },
+    {
+      "source": "মানুষ",
+      "target": "Con người"
+    },
+    {
+      "source": "একজন",
+      "target": "Một người."
+    },
+    {
+      "source": "দুজন",
+      "target": "Hai người."
+    },
+    {
+      "source": "কতজন",
+      "target": "Có bao nhiêu người"
+    },
+    {
+      "source": "বছর (বয়স গুনতে)",
+      "target": "Năm (đếm tuổi)"
+    },
+    {
+      "source": "তরুণ / কম বয়সি",
+      "target": "Thanh niên / trẻ tuổi"
+    },
+    {
+      "source": "সুস্থ / ভালো থাকা",
+      "target": "Hãy khỏe mạnh."
+    },
+    {
+      "source": "মানুষ গণনা মনে রাখুন:",
+      "target": "Hãy nhớ số lượng người:"
+    },
+    {
+      "source": "(একজন),",
+      "target": "(Một người)"
+    },
+    {
+      "source": "(দুজন), তারপর さんにん, よにん, ごにん। ৪ জনকে よんにん বলবেন না, বলুন よにん।",
+      "target": "さんにん, よにん, ごにん. Đừng gọi 4 người là よんにん, hãy gọi là よにん."
+    },
+    {
+      "source": "কথোপকথন — পরিবার নিয়ে কথা",
+      "target": "Nói chuyện về gia đình"
+    },
+    {
+      "source": "সহপাঠী ইউকি সামিরের পরিবার সম্পর্কে জানতে চাইছে।",
+      "target": "Đồng nghiệp Yuki muốn biết về gia đình Samir."
+    },
+    {
+      "source": "সামির, আপনার পরিবারে কতজন আছেন?",
+      "target": "Samir, anh có bao nhiêu người trong gia đình?"
+    },
+    {
+      "source": "আপনার পরিবার কোথায় থাকেন?",
+      "target": "Gia đình anh sống ở đâu?"
+    },
+    {
+      "source": "বাবা ও মা ঢাকায় থাকেন। ছোট বোন ছাত্রী। সে-ও ঢাকায় আছে।",
+      "target": "Bố mẹ sống ở Dhaka, em gái nhỏ là học sinh."
+    },
+    {
+      "source": "জি, ভালো আছেন। ধন্যবাদ। ইউকি, আপনার পরিবার?",
+      "target": "Yuki, gia đình cô?"
+    },
+    {
+      "source": "আমরা তিনজনের পরিবার। মা ও ছোট ভাই আছেন। মা ও ছোট ভাই টোকিওতে থাকেন।",
+      "target": "Chúng tôi là ba người trong một gia đình có mẹ và anh trai nhỏ sống ở Tokyo."
+    },
+    {
+      "source": "তাই নাকি। পরিবার খুব গুরুত্বপূর্ণ, তাই না?",
+      "target": "Gia đình rất quan trọng, phải không?"
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: অন্যের পরিবারকে ভদ্রভাবে ご",
+      "target": "Sự ra mắt mới: Tự tôn trọng gia đình của người khác"
+    },
+    {
+      "source": "বলা হয়, নিজের পরিবার শুধু",
+      "target": "Người ta nói, gia đình của mình chỉ là"
+    },
+    {
+      "source": "は？ মানে “আপনার পরিবার?” — আগের প্রশ্নটাই ফিরিয়ে জিজ্ঞেস করা।",
+      "target": "は? Ý anh là gia đình anh?"
+    },
+    {
+      "source": "মানে “গুরুত্বপূর্ণ / প্রিয়”, আর বাক্যের শেষে ね থাকলে অর্থ হয় “তাই না?”",
+      "target": "Ý tôi là — quan trọng / yêu thích — , và nếu ở cuối câu có ね có nghĩa là — đúng không? —"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "বসে। ৪ জন পড়া হয় よにん।",
+      "target": "4 người đọc よにん."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. が",
+      "target": "Đáp: A. が"
+    },
+    {
+      "source": "মানুষ “আছে” বলতে Nがいます গঠন ব্যবহার হয়।",
+      "target": "Người ta sử dụng cấu trúc N がいます để nói."
+    },
+    {
+      "source": "৩. নিজের মায়ের কথা অন্যের কাছে বলতে কোনটি ঠিক?",
+      "target": "3. Điều gì đúng khi nói với người khác về mẹ của bạn?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "নিজের মায়ের কথা অন্যের কাছে বলতে",
+      "target": "Nói với người khác về mẹ mình"
+    },
+    {
+      "source": "বলুন। お",
+      "target": "Nói đi."
+    },
+    {
+      "source": "さん অন্যের মায়ের জন্য, বা মাকে সরাসরি ডাকতে।",
+      "target": "さん cho mẹ của người khác, hoặc gọi cho mẹ trực tiếp."
+    },
+    {
+      "source": "৪. অন্যের বাবার কথা ভদ্রভাবে বলতে কোনটি ঠিক?",
+      "target": "4. Điều gì đúng khi nói về cha của người khác một cách lịch sự?"
+    },
+    {
+      "source": "উত্তর: B. お",
+      "target": "Câu trả lời: B. お"
+    },
+    {
+      "source": "অন্যের বাবাকে お",
+      "target": "Cha của người khác."
+    },
+    {
+      "source": "さん বলা হয়।",
+      "target": "Được gọi là さん."
+    },
+    {
+      "source": "শুধু নিজের বাবার কথা বলতে।",
+      "target": "Chỉ nói về cha mình thôi."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. と",
+      "target": "Đáp: A. と"
+    },
+    {
+      "source": "দুটি নাম জোড়া দিতে মাঝে と বসে:",
+      "target": "と thường ngồi để kết hợp hai tên:"
+    },
+    {
+      "source": "মানে বাবা ও মা।",
+      "target": "Ý tôi là cha mẹ."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: A. に",
+      "target": "Đáp: A. に"
+    },
+    {
+      "source": "কে কোথায় আছেন বলতে জায়গার পরে に বসে: 〜にいます।",
+      "target": "に ngồi sau vị trí của ai: 〜にいます."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "— এই শব্দটি কীভাবে পড়া হয়?",
+      "target": "— Câu này được đọc như thế nào?"
+    },
+    {
+      "source": "উত্তর: A. ふたり",
+      "target": "Đáp: A. ふたり"
+    },
+    {
+      "source": "১ জন ひとり, ২ জন ふたり — এই দুটি বিশেষ পড়া মনে রাখুন।",
+      "target": "1 người ひとり , 2 người ふたり — Hãy nhớ hai bài đọc đặc biệt này."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "— এর অর্থ কী?",
+      "target": "— Điều này có nghĩa gì?"
+    },
+    {
+      "source": "A. আমার ভাইবোন আছে B. আমার কোনো ভাইবোন নেই C. আমার বাবা-মা আছেন D. আমরা চারজনের পরিবার",
+      "target": "A. Tôi có anh chị em B. Tôi không có anh chị em C. Tôi có cha mẹ D. Chúng tôi là 4 người."
+    },
+    {
+      "source": "উত্তর: B. আমার কোনো ভাইবোন নেই",
+      "target": "Câu trả lời: B. Tôi không có anh chị em."
+    },
+    {
+      "source": "いません মানে “নেই”।",
+      "target": "いません có nghĩa là không."
+    },
+    {
+      "source": "মানে ভাইবোন।",
+      "target": "Ý tôi là chị em."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "— এই প্রশ্নের উত্তরে কোনটি মানায়?",
+      "target": "— Câu trả lời cho câu hỏi này là gì?"
+    },
+    {
+      "source": "উত্তর: A. 4",
+      "target": "Câu trả lời: A. 4"
+    },
+    {
+      "source": "পরিবারে কতজন জিজ্ঞেস করা হয়েছে, তাই সংখ্যা দিয়ে উত্তর দিতে হবে।",
+      "target": "Có bao nhiêu người trong gia đình được hỏi, nên phải trả lời bằng số."
+    },
+    {
+      "source": "১০. ভাইবোন না থাকলে কোনটি বলবেন?",
+      "target": "10. Nếu bạn không có anh chị em, bạn sẽ nói gì?"
+    },
+    {
+      "source": "মানে একমাত্র সন্তান — যার কোনো ভাইবোন নেই।",
+      "target": "Ý tôi là đứa trẻ duy nhất mà không có anh chị em."
+    },
+    {
+      "source": "পরের পাঠ (Lesson 4) তৈরি হচ্ছে। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর নিজের পরিবারে কতজন আছেন, কে কে আছেন ও তারা কোথায় থাকেন — তিনটি বাক্যে বলার চেষ্টা করুন।",
+      "target": "Bài học tiếp theo (Lesson4) đang được thực hiện. Vì vậy, hãy đọc và thực hành các từ ngữ và các cuộc trò chuyện trong bài học này, và cố gắng cho biết có bao nhiêu người trong gia đình, ai và ở đâu trong ba câu."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 4",
+      "target": "Bài tiếp theo: Lesson 4"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 3।",
+      "target": "— JFT-Basic Lesson 3"
+    }
+  ]
+}

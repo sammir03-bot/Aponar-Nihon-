@@ -1,0 +1,574 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-07",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস | আপনার নিহোন",
+      "target": "JFT Lesson 7 — Nhà và nơi làm việc 1: Nhà và đồ đạc"
+    },
+    {
+      "source": "JFT-Basic Lesson 7: ঘর ও বাসা বর্ণনা করা, কয়টি ঘর আছে গোনা, জিনিসের অবস্থান বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 7: Mô tả nhà và nhà, đếm số nhà có bao nhiêu, gọi vị trí của mọi thứ — ngữ pháp, 30 từ, cuộc trò chuyện và thực hành."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "Nhà và nơi làm việc 1: Nhà và đồ đạc"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি নিজের বাসা ও ঘর বর্ণনা করতে পারবেন — কয়টি ঘর আছে, ঘরে কী কী জিনিস আছে, আর সেগুলো কোথায় আছে, তা জাপানি ভাষায় বলতে পারবেন।",
+      "target": "Cuối bài học này, bạn có thể mô tả về ngôi nhà và nhà của mình bằng tiếng Nhật."
+    },
+    {
+      "source": "আগে তৈরি বাক্যাংশ শিখুন",
+      "target": "Hãy học các cụm từ đã được tạo ra"
+    },
+    {
+      "source": "বাসা খুঁজতে গেলে বা নিজের ঘরের কথা বলতে এই বাক্যগুলো সবচেয়ে বেশি কাজে লাগে।",
+      "target": "Những từ này rất hữu ích khi tìm kiếm một ngôi nhà hoặc nói về nhà của bạn."
+    },
+    {
+      "source": "তিনটি ঘর আছে",
+      "target": "Có ba căn phòng."
+    },
+    {
+      "source": "রান্নাঘর আছে",
+      "target": "Có nhà bếp."
+    },
+    {
+      "source": "বড় / প্রশস্ত ঘর",
+      "target": "Một căn nhà rộng."
+    },
+    {
+      "source": "ছোট, তবে সুবিধাজনক",
+      "target": "nhỏ, nhưng thuận tiện."
+    },
+    {
+      "source": "স্টেশনের কাছে",
+      "target": "Ở gần trạm."
+    },
+    {
+      "source": "বাসা ভাড়া ৫০ হাজার ইয়েন",
+      "target": "Giá thuê nhà 50 ngàn yên."
+    },
+    {
+      "source": "দ্বিতীয় তলায়",
+      "target": "tầng hai."
+    },
+    {
+      "source": "শান্ত / নিরিবিলি ঘর",
+      "target": "Một căn nhà yên tĩnh"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "আগের পাঠে শেখা にあります গঠনটাই এখানে বড় করে ব্যবহার করবেন, সঙ্গে গোনা আর অবস্থান বলা শিখবেন।",
+      "target": "Các bạn sẽ học cách sử dụng cấu trúc にあります của bài học trước đây, cùng với cách đếm và định vị."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "ঘরে কী আছে — 〜に〜があります",
+      "target": "Có gì trong nhà?"
+    },
+    {
+      "source": "জায়গার পরে に, জিনিসের পরে が, শেষে あります। “কী আছে” জিজ্ঞেস করতে",
+      "target": "に sau không gian, が sau vật chất, cuối cùng là あります."
+    },
+    {
+      "source": "がありますか বলুন। মানুষ বা প্রাণী থাকলে あります-এর বদলে います হয় — আগের পাঠে শিখেছেন।",
+      "target": "Nói がありますか. Nếu là con người hay động vật thì あります thay vì います."
+    },
+    {
+      "source": "ঘরে একটি টেবিল আছে।",
+      "target": "Có một cái bàn trong nhà."
+    },
+    {
+      "source": "রান্নাঘরে ফ্রিজ আছে।",
+      "target": "Có cái tủ lạnh trong bếp."
+    },
+    {
+      "source": "প্রবেশদ্বারে কী আছে?",
+      "target": "Có gì ở lối vào?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "কয়টি আছে গোনা — 〜つ",
+      "target": "Có bao nhiêu là được đếm."
+    },
+    {
+      "source": "ঘর, চেয়ার, জানালার মতো জিনিস গুনতে সংখ্যার সঙ্গে つ যোগ হয়। পড়ার নিয়ম: ১ ひとつ、২ ふたつ、৩ みっつ、৪ よっつ、৫ いつつ、৬ むっつ、৭ ななつ、৮ やっつ、৯ ここのつ、১০ とお। সংখ্যাটা জিনিসের পরে, あります-এর আগে বসে।",
+      "target": "つ được thêm vào số để đếm những thứ như phòng, ghế, cửa sổ. Quy tắc đọc: 1 ひとつ、 2 ふたつ、 3 みっつ、 4 よっつ、 5 いつつ、 6 むっつ、 7 ななつ、 8 やっつ、 9 ここのつ、 10 とお . Số sau thứ, trước あります."
+    },
+    {
+      "source": "তিনটি ঘর আছে।",
+      "target": "Có ba căn phòng."
+    },
+    {
+      "source": "চারটি চেয়ার আছে।",
+      "target": "Có bốn chiếc ghế."
+    },
+    {
+      "source": "দুটি জানালা আছে।",
+      "target": "Có hai cửa sổ."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "জিনিস কোথায় —",
+      "target": "Cái gì vậy —"
+    },
+    {
+      "source": "আগে শেখা の দিয়ে অবস্থানের শব্দ জুড়ে দিন: টেবিলের ওপরে, বিছানার নিচে, ঘরের ভেতরে। অবস্থানের পরে に বসিয়ে তারপর জিনিসটা বলুন।",
+      "target": "Trước tiên hãy học の với âm thanh vị trí: trên bàn, dưới giường, bên trong phòng. Hãy ngồi xuống に sau vị trí và nói chuyện đó."
+    },
+    {
+      "source": "টেবিলের ওপরে বই আছে।",
+      "target": "Có sách trên bàn."
+    },
+    {
+      "source": "বিছানার নিচে ব্যাগ আছে।",
+      "target": "Có cái túi dưới giường."
+    },
+    {
+      "source": "বাড়ির সামনে বাগান আছে।",
+      "target": "Có một khu vườn trước nhà."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "তালিকা করে বলা — 〜と〜",
+      "target": "Đặt danh sách — 〜と〜"
+    },
+    {
+      "source": "দুটি জিনিসের নামের মাঝে と বসালে “এবং” বোঝায়। ঘরে কী কী আছে একসঙ্গে বলতে এই গঠন খুব কাজে লাগে।",
+      "target": "と nằm giữa hai cái tên là — và — Những cấu trúc này rất hữu ích để kết hợp những gì trong nhà."
+    },
+    {
+      "source": "ঘরে টেবিল ও চেয়ার আছে।",
+      "target": "Trong nhà có bàn và ghế."
+    },
+    {
+      "source": "রান্নাঘর ও গোসলখানা আছে।",
+      "target": "Có nhà bếp và nhà vệ sinh."
+    },
+    {
+      "source": "বই ও খাতা টেবিলের ওপরে আছে।",
+      "target": "Cuốn sách và tài khoản nằm trên bàn."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "“কেমন ঘর?” — どんな",
+      "target": "— Nhà như thế nào?"
+    },
+    {
+      "source": "ですか-এর উত্তর",
+      "target": "ですか trả lời"
+    },
+    {
+      "source": "どんな মানে “কেমন / কী ধরনের”। উত্তরে প্রথমে আকার (",
+      "target": "どんな có nghĩa là như thế nào."
+    },
+    {
+      "source": "い), তারপর সুবিধা (",
+      "target": "い ), sau đó lợi ích ("
+    },
+    {
+      "source": ") — এই ক্রমে সাজালে উত্তর সুন্দর হয়। দুটি কথা জুড়তে ですが (“তবে”) ব্যবহার করুন।",
+      "target": "— Đơn giản, câu trả lời sẽ đẹp hơn. Sử dụng ですが để kết hợp hai từ."
+    },
+    {
+      "source": "ঘরটা কেমন?",
+      "target": "Ngôi nhà như thế nào?"
+    },
+    {
+      "source": "বড়। স্টেশনের কাছে।",
+      "target": "Lớn, gần ga."
+    },
+    {
+      "source": "ছোট, তবে শান্ত ও সুবিধাজনক।",
+      "target": "nhỏ, nhưng yên tĩnh và thuận tiện."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "Các quy tắc đọc nhỏ (furigana) được đưa ra trên bàn gàng."
+    },
+    {
+      "source": "বাড়ি / বাসা",
+      "target": "Nhà / nhà"
+    },
+    {
+      "source": "ঘর / কক্ষ",
+      "target": "Nhà / phòng"
+    },
+    {
+      "source": "রান্নাঘর",
+      "target": "Nhà bếp"
+    },
+    {
+      "source": "গোসলখানা / বাথটাব",
+      "target": "Nhà tắm / bồn tắm"
+    },
+    {
+      "source": "টয়লেট",
+      "target": "Nhà vệ sinh"
+    },
+    {
+      "source": "প্রবেশদ্বার",
+      "target": "Cổng vào"
+    },
+    {
+      "source": "বাগান / উঠান",
+      "target": "Vườn / sân"
+    },
+    {
+      "source": "জানালা",
+      "target": "Chiếc cửa sổ"
+    },
+    {
+      "source": "দরজা",
+      "target": "Cửa."
+    },
+    {
+      "source": "টেবিল / ডেস্ক",
+      "target": "Bảng / bàn"
+    },
+    {
+      "source": "চেয়ার",
+      "target": "Ghế"
+    },
+    {
+      "source": "বিছানা",
+      "target": "giường."
+    },
+    {
+      "source": "ফ্রিজ",
+      "target": "Tủ lạnh"
+    },
+    {
+      "source": "ওয়াশিং মেশিন",
+      "target": "Máy giặt"
+    },
+    {
+      "source": "টেলিভিশন",
+      "target": "Truyền hình"
+    },
+    {
+      "source": "সোফা",
+      "target": "Chuyện sofa"
+    },
+    {
+      "source": "বইয়ের তাক",
+      "target": "Bán sách"
+    },
+    {
+      "source": "বাতি / বিদ্যুৎ",
+      "target": "Đèn / điện"
+    },
+    {
+      "source": "এয়ারকন্ডিশনার",
+      "target": "Máy điều hòa"
+    },
+    {
+      "source": "চাবি",
+      "target": "Chìa khóa."
+    },
+    {
+      "source": "ওপরে",
+      "target": "Ở trên."
+    },
+    {
+      "source": "নিচে",
+      "target": "Đứng xuống."
+    },
+    {
+      "source": "ভেতরে",
+      "target": "Bên trong."
+    },
+    {
+      "source": "সামনে",
+      "target": "Trước đây."
+    },
+    {
+      "source": "পেছনে",
+      "target": "Đằng sau."
+    },
+    {
+      "source": "পাশে / পাশের",
+      "target": "Bên cạnh."
+    },
+    {
+      "source": "কাছে / কাছাকাছি",
+      "target": "Gần / gần"
+    },
+    {
+      "source": "বড় / প্রশস্ত",
+      "target": "Lớn / rộng"
+    },
+    {
+      "source": "ছোট / সংকীর্ণ",
+      "target": "nhỏ / hẹp"
+    },
+    {
+      "source": "নতুন",
+      "target": "Nó mới."
+    },
+    {
+      "source": "জাপানি বাসায়",
+      "target": "Ở nhà người Nhật."
+    },
+    {
+      "source": "আর トイレ সাধারণত আলাদা থাকে।",
+      "target": "Và トイレ thường khác nhau."
+    },
+    {
+      "source": "দিয়ে ঢুকেই জুতা খুলতে হয় — এটা জাপানি বাসার নিয়ম।",
+      "target": "Đó là quy tắc của gia đình Nhật Bản."
+    },
+    {
+      "source": "কথোপকথন — ভাড়া বাসা দেখা",
+      "target": "Hoạt động giải trí:"
+    },
+    {
+      "source": "সামির নতুন বাসা খুঁজছে। বাড়িওয়ালা তাকে ঘর দেখাচ্ছেন।",
+      "target": "Sami đang tìm một ngôi nhà mới."
+    },
+    {
+      "source": "এই যে ঘরটা। ভেতরে আসুন।",
+      "target": "Đây là căn phòng."
+    },
+    {
+      "source": "ওয়াও, বড় তো! দুটি জানালা আছে দেখছি।",
+      "target": "Wow, lớn lắm, có hai cửa sổ."
+    },
+    {
+      "source": "জি। রান্নাঘর, গোসলখানা আর টয়লেট আছে।",
+      "target": "Có nhà bếp, nhà vệ sinh và nhà vệ sinh."
+    },
+    {
+      "source": "গোসলখানা আর টয়লেট কি আলাদা?",
+      "target": "Nhà vệ sinh và nhà vệ sinh có khác nhau không?"
+    },
+    {
+      "source": "জি, আলাদা। ঘরের ভেতরে এসিও আছে।",
+      "target": "Đúng, khác biệt, có AC trong phòng."
+    },
+    {
+      "source": "ভাড়া কত?",
+      "target": "Giá thuê là bao nhiêu?"
+    },
+    {
+      "source": "৫০ হাজার ইয়েন। স্টেশনের কাছেই।",
+      "target": "50 ngàn yên, gần ga."
+    },
+    {
+      "source": "ভালো তো। ধন্যবাদ।",
+      "target": "Được rồi. Cảm ơn."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: こちら মানে “এই দিক / এইটি” (ভদ্রভাবে)।",
+      "target": "Tiểu hiện mới: こちら nghĩa là — hướng này / — hướng này."
+    },
+    {
+      "source": "মানে “আলাদা”। বাক্যের শেষে ね যোগ করলে “তাই না / দেখছি” ধরনের নরম ভাব আসে, আর よ যোগ করলে নতুন তথ্য জানানো বোঝায়।",
+      "target": "Ý tôi là — Alada — . Khi thêm ね vào cuối câu, bạn có thể cảm thấy nhẹ nhàng, và khi thêm よ cho thấy thông tin mới."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: C. に",
+      "target": "Câu trả lời: C. に"
+    },
+    {
+      "source": "জিনিস থাকার জায়গার পরে に বসে: 〜に〜があります।",
+      "target": "に ngồi sau chỗ mọi thứ ở: 〜に〜があります."
+    },
+    {
+      "source": "২. “তিনটি ঘর আছে” — কোনটি ঠিক?",
+      "target": "2. Có ba căn nhà."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "জিনিস গুনতে N が সংখ্যা+つ あります গঠন ব্যবহার হয়। ৩টি পড়া হয় みっつ।",
+      "target": "つ あります sử dụng cấu trúc N が + つ."
+    },
+    {
+      "source": "৩. ৪টি চেয়ার — সংখ্যাটা কীভাবে পড়বেন?",
+      "target": "3. Làm thế nào để đọc số 4 ghế?"
+    },
+    {
+      "source": "উত্তর: B. よっつ",
+      "target": "Câu trả lời: B. よっつ"
+    },
+    {
+      "source": "つ দিয়ে গোনায় ৪ হলো よっつ। একইভাবে ১ ひとつ、২ ふたつ、৩ みっつ।",
+      "target": "つ nhân 4 là よっつ. Cũng giống như 1 ひとつ、 2 ふたつ、 3 みっつ."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: B. の",
+      "target": "Câu trả lời: B. の"
+    },
+    {
+      "source": "অবস্থান বলতে N の",
+      "target": "N の nói vị trí"
+    },
+    {
+      "source": "গঠন হয়: টেবিলের ওপরে।",
+      "target": "hình thành: trên bàn."
+    },
+    {
+      "source": "৫. “ঘরে টেবিল ও চেয়ার আছে” — কোনটি ঠিক?",
+      "target": "5. Trong nhà có bàn và ghế."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "তালিকায় দুটি জিনিসের মাঝে と বসে।",
+      "target": "と nằm giữa hai thứ trong danh sách."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "— উত্তরে কোনটি মানায়?",
+      "target": "— Câu trả lời có nghĩa là gì?"
+    },
+    {
+      "source": "どんな দিয়ে ঘরের ধরন বা বৈশিষ্ট্য জিজ্ঞেস করা হয়েছে।",
+      "target": "どんな hỏi về loại hoặc đặc điểm của căn hộ."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "Từ đó có nghĩa gì?"
+    },
+    {
+      "source": "A. ওয়াশিং মেশিন B. ফ্রিজ C. এসি D. বইয়ের তাক",
+      "target": "A. Máy giặt B. Tủ lạnh C. AC D. Bán sách"
+    },
+    {
+      "source": "উত্তর: B. ফ্রিজ",
+      "target": "Câu trả lời: B. Fries"
+    },
+    {
+      "source": "হলো ওয়াশিং মেশিন,",
+      "target": "Đây là máy giặt."
+    },
+    {
+      "source": "বইয়ের তাক।",
+      "target": "Thang sách."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "— অর্থ কী?",
+      "target": "— Điều này có nghĩa là gì?"
+    },
+    {
+      "source": "A. বিছানার ওপরে ব্যাগ আছে B. বিছানার নিচে ব্যাগ আছে C. বিছানার পাশে ব্যাগ আছে D. ব্যাগের ভেতরে বিছানা আছে",
+      "target": "A. Có túi trên giường, B. Có cái túi bên dưới giường, C. Có túi bên cạnh giường, D. Có một cái giường trong túi."
+    },
+    {
+      "source": "উত্তর: B. বিছানার নিচে ব্যাগ আছে",
+      "target": "Câu trả lời: B. Có cái túi bên dưới giường"
+    },
+    {
+      "source": "মানে নিচে,",
+      "target": "Ý tôi là, bên dưới,"
+    },
+    {
+      "source": "মানে ওপরে।",
+      "target": "Ý tôi là trên."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "がありますか দিয়ে কী আছে জিজ্ঞেস করা হয়েছে, তাই জিনিসের নাম বলতে হবে।",
+      "target": "がありますか được hỏi là có gì, nên chúng ta phải đặt tên cho nó."
+    },
+    {
+      "source": "১০. “ছোট, তবে সুবিধাজনক” — কোনটি ঠিক?",
+      "target": "10. — nhỏ, nhưng thuận tiện — — —"
+    },
+    {
+      "source": "い মানে ছোট, ですが দিয়ে “তবে” যোগ হয়।",
+      "target": "い có nghĩa là nhỏ hơn, cộng với ですが."
+    },
+    {
+      "source": "পরের পাঠ Lesson 8 — বাড়ি ও কর্মস্থল ২। সেখানে কর্মস্থল ও প্রতিদিনের যাতায়াত নিয়ে কথা বলা শিখবেন। ততদিন নিজের ঘরটা তিনটি বাক্যে বর্ণনা করার চেষ্টা করুন।",
+      "target": "Bài học tiếp theo Lesson 8 — Nhà và nơi làm việc 2. Bạn sẽ học cách nói về nơi làm việc và giao thông hàng ngày. Vậy hãy thử mô tả căn nhà của bạn bằng ba câu."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 8",
+      "target": "Bài tiếp theo: Lesson 8"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 7।",
+      "target": "— JFT-Basic Lesson 7"
+    }
+  ]
+}

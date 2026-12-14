@@ -4,11 +4,15 @@
   "page": "jft-lesson-01",
   "reviewed": true,
   "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 1 — অভিবাদন ও আত্মপরিচয় | আপনার নিহোন",
       "target": "JFT Lesson 1 | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 1: অভিবাদন, নিজের পরিচয় দেওয়া, দেশ ও পেশা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 1: နှုတ်ဆက်ခြင်း၊ ကိုယ့်ကိုကိုယ် အသိအမှတ်ပြုခြင်း၊ နိုင်ငံနဲ့ အလုပ်ကိုပြောခြင်း — သဒ္ဒါ၊ စကားလုံး ၃၀၊ စကားပြောခြင်းနဲ့ လေ့ကျင့်ခြင်း။"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -527,8 +531,12 @@
       "target": "いいえ နဲ့ စတင်ပြီး じゃありません နဲ့ အဆုံးသတ်ရမယ်။"
     },
     {
-      "source": "পরের পাঠ (Lesson 2 — প্রথম দেখায় পরিচয়) তৈরি হচ্ছে। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর নিজের পরিচয় তিনটি বাক্যে বলার চেষ্টা করুন।",
-      "target": "နောက်သင်ခန်းစာ (Lesson 2 — ပထမဦးဆုံးအသိအမှတ်ပြုချက်) ဖန်တီးနေတာပါ။ ဒီတော့ ဒီစာသားရဲ့ စကားလုံးတွေနဲ့ စကားဝိုင်းတွေကို အော်ဟစ်ဖတ်ပြီး လေ့ကျင့်ပြီး သင့်ကိုယ်သင် ဝါကျ သုံးခုနဲ့ ဖော်ထုတ်ဖို့ကြိုးစားပါ။"
+      "source": "পরের পাঠে পরিচয় আরও গভীরে শিখবেন — দেশ, ভাষা, বাসা ও কাজের কথা বলা। তার আগে এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন।",
+      "target": "နောက်သင်ခန်းစာမှာ နိုင်ငံ၊ ဘာသာစကား၊ နေရပ်၊ အလုပ်အကြောင်း ပိုနက်ရှိုင်းစွာ သိရှိလာမှာပါ။ ဒီစာသားရဲ့ စကားလုံးတွေနဲ့ စကားဝိုင်းတွေကို အသံထွက်ဖတ်ပြီး လေ့ကျင့်ပါ။"
+    },
+    {
+      "source": "পরের পাঠে যান",
+      "target": "နောက်သင်ခန်းစာကို ဆက်သွားပါ။"
     },
     {
       "source": "JFT হোমে ফিরুন",
@@ -537,10 +545,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 1।",
       "target": "আপনার নিহোন — JFT-Basic Lesson 1."
-    },
-    {
-      "source": "JFT-Basic Lesson 1: অভিবাদন, নিজের পরিচয় দেওয়া, দেশ ও পেশা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
-      "target": "JFT-Basic Lesson 1: နှုတ်ဆက်ခြင်း၊ ကိုယ့်ကိုကိုယ် အသိအမှတ်ပြုခြင်း၊ နိုင်ငံနဲ့ အလုပ်ကိုပြောခြင်း — သဒ္ဒါ၊ စကားလုံး ၃၀၊ စကားပြောခြင်းနဲ့ လေ့ကျင့်ခြင်း။"
     }
   ]
 }

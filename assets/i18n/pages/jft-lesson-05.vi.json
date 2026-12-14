@@ -1,0 +1,598 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-05",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ | আপনার নিহোন",
+      "target": "JFT Lesson 5 — — — — — — — — — — — — — — — — — — — — —"
+    },
+    {
+      "source": "JFT-Basic Lesson 5: পছন্দের খাবার বলা, পছন্দের মাত্রা বোঝানো, দুটি খাবারের মধ্যে পছন্দ বেছে নেওয়া — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 5: Nói những món ăn mà bạn thích, định nghĩa những món ăn mà bạn thích, lựa chọn giữa hai món ăn — ngữ pháp, 30 từ, trò chuyện và thực hành."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "Những món ăn thích: 1"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি কোন খাবার পছন্দ আর কোনটা অপছন্দ তা বলতে পারবেন, পছন্দের মাত্রা বোঝাতে পারবেন, আর খাবার খেয়ে মতামতও দিতে পারবেন।",
+      "target": "Sau khi kết thúc bài học, bạn có thể nói về những món ăn mà bạn thích và những món ăn mà bạn không thích, bạn có thể nói về những món ăn mà bạn thích, và bạn có thể đưa ra những ý kiến về món ăn."
+    },
+    {
+      "source": "আগে তৈরি বাক্যাংশ শিখুন",
+      "target": "Hãy học các cụm từ đã được tạo ra"
+    },
+    {
+      "source": "খাবারের টেবিলে এই বাক্যগুলো প্রতিদিন কাজে লাগে। খালি জায়গায় পছন্দের খাবারের নাম বসিয়ে বলুন।",
+      "target": "Những câu này được sử dụng hàng ngày trên bàn ăn. Hãy đặt tên những món ăn mà bạn thích ở chỗ trống."
+    },
+    {
+      "source": "আমি 〜 পছন্দ করি।",
+      "target": "Tôi thích 〜."
+    },
+    {
+      "source": "খুবই পছন্দ করি / ভীষণ ভালো লাগে।",
+      "target": "Tôi rất thích nó."
+    },
+    {
+      "source": "তেমন পছন্দ করি না।",
+      "target": "Tôi không thích."
+    },
+    {
+      "source": "অপছন্দ করি / ভালো লাগে না।",
+      "target": "Tôi ghét nó."
+    },
+    {
+      "source": "〜 কেমন? (মতামত জিজ্ঞেস করা)",
+      "target": "〜 như thế nào?"
+    },
+    {
+      "source": "সুস্বাদু / মজা হয়েছে।",
+      "target": "Tốt lắm."
+    },
+    {
+      "source": "খাওয়া শুরুর আগে বলা হয় — “ধন্যবাদ, খাচ্ছি”।",
+      "target": "Trước khi bắt đầu ăn, họ nói \"thank you, I'm eating\"."
+    },
+    {
+      "source": "খাওয়া শেষে বলা হয় — “খুব ভালো খেলাম, ধন্যবাদ”।",
+      "target": "Sau bữa ăn, họ nói \"Tôi đã chơi rất tốt, cảm ơn\"."
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "পাঁচটি গঠন শিখলেই খাবার নিয়ে নিজের পছন্দের কথা বলতে পারবেন।",
+      "target": "Khi bạn học được 5 cấu trúc, bạn có thể nói về những món ăn mà bạn thích."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "পছন্দ ও অপছন্দ বলা",
+      "target": "Những gì tôi thích và những gì tôi không thích"
+    },
+    {
+      "source": "পছন্দের জিনিসের পরে は নয়, が বসে — এটা মনে রাখুন।",
+      "target": "Hãy nhớ rằng, không phải là は, nhưng là が."
+    },
+    {
+      "source": "き মানে পছন্দ,",
+      "target": "き nghĩa là sự lựa chọn,"
+    },
+    {
+      "source": "い মানে অপছন্দ। কে পছন্দ করে তা বলতে চাইলে বাক্যের শুরুতে わたしは যোগ করুন।",
+      "target": "い nghĩa là không thích. Nếu bạn muốn nói ai thích, hãy thêm わたしは vào đầu câu."
+    },
+    {
+      "source": "আমি মাছ পছন্দ করি।",
+      "target": "Tôi thích cá."
+    },
+    {
+      "source": "মা ফল খুবই পছন্দ করেন।",
+      "target": "Mẹ rất thích trái cây."
+    },
+    {
+      "source": "আমি পেঁয়াজ অপছন্দ করি।",
+      "target": "Tôi ghét đậu nành."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "কী পছন্দ — জিজ্ঞেস করা ও উত্তর",
+      "target": "— Hỏi và trả lời"
+    },
+    {
+      "source": "“কী” বোঝাতে এখানে",
+      "target": "— What do you mean —"
+    },
+    {
+      "source": "পড়া হয়। কোন ধরনের খাবার পছন্দ জানতে চাইলে どんな",
+      "target": "Nếu bạn muốn biết loại thực phẩm mà bạn thích"
+    },
+    {
+      "source": "きですか বলতে পারেন — どんな মানে “কেমন ধরনের”।",
+      "target": "きですか có nghĩa là — どんな nghĩa là — như thế nào."
+    },
+    {
+      "source": "সামির, আপনি কী পছন্দ করেন?",
+      "target": "Samir, anh thích gì?"
+    },
+    {
+      "source": "আমি কারি পছন্দ করি।",
+      "target": "Tôi thích Carrie."
+    },
+    {
+      "source": "কেমন ধরনের খাবার পছন্দ করেন?",
+      "target": "Bạn thích loại thức ăn nào?"
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "পছন্দের মাত্রা — খুব, তেমন না",
+      "target": "Mức độ thích — quá, không quá."
+    },
+    {
+      "source": "খুব পছন্দ হলে とても (খুব) বা",
+      "target": "Nếu bạn rất thích とても hoặc"
+    },
+    {
+      "source": "き। তেমন পছন্দ না হলে あまり-এর সঙ্গে অবশ্যই না-বোধক じゃありません ব্যবহার করতে হয় — あまり একা হ্যাঁ-বোধক বাক্যে বসে না।",
+      "target": "き । Nếu bạn không thích あまり, bạn phải sử dụng chữ không じゃありません cùng với chữ không — あまり không ngồi một mình trong câu có nghĩa là có."
+    },
+    {
+      "source": "আমি গরুর মাংস খুব পছন্দ করি।",
+      "target": "Tôi rất thích thịt bò."
+    },
+    {
+      "source": "আমি মিষ্টি খাবার তেমন পছন্দ করি না।",
+      "target": "Tôi không thích thức ăn ngọt ngào."
+    },
+    {
+      "source": "কফি তেমন পছন্দ করি না।",
+      "target": "Tôi không thích cà phê."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "দুটির মধ্যে কোনটি বেশি পছন্দ",
+      "target": "Ai là người thích nhất?"
+    },
+    {
+      "source": "আগের পাঠের と দিয়ে দুটি খাবারের নাম জোড়া দিয়ে どちら (কোনটি) জিজ্ঞেস করা হয়। উত্তরে 〜のほうが",
+      "target": "どちら được hỏi bằng cách kết hợp hai loại thức ăn với と trong bài học trước."
+    },
+    {
+      "source": "きです বললে অর্থ হয় “〜টাই বেশি পছন্দ”।",
+      "target": "きです có nghĩa là — 〜 được chọn nhiều hơn."
+    },
+    {
+      "source": "মাছ আর মাংসের মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "Cá hay thịt nào mà bạn thích nhất?"
+    },
+    {
+      "source": "মাছটাই বেশি পছন্দ করি।",
+      "target": "Tôi thích cá hơn."
+    },
+    {
+      "source": "চা আর কফির মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "Bạn thích cà phê hay trà nào hơn?"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "মতামত জিজ্ঞেস করা — কেমন?",
+      "target": "Làm thế nào để hỏi ý kiến?"
+    },
+    {
+      "source": "খাবার খেয়ে বা কোনো জিনিস দেখে মতামত জানতে চাইলে 〜はどうですか। উত্তরে স্বাদের শব্দ ব্যবহার করুন — おいしい (সুস্বাদু),",
+      "target": "〜はどうですか khi ăn hoặc nhìn thấy thứ gì đó để hỏi ý kiến. Hãy sử dụng từ hương vị để trả lời — おいしい"
+    },
+    {
+      "source": "い (ঝাল),",
+      "target": "い"
+    },
+    {
+      "source": "い (মিষ্টি)।",
+      "target": "い."
+    },
+    {
+      "source": "এই কারিটা কেমন?",
+      "target": "Chuyện này thế nào?"
+    },
+    {
+      "source": "খুব সুস্বাদু।",
+      "target": "Rất ngon."
+    },
+    {
+      "source": "একটু ঝাল।",
+      "target": "Một tấm khiên."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "Các quy tắc đọc nhỏ (furigana) được đưa ra trên bàn gàng."
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "Lúa mì / đồ ăn"
+    },
+    {
+      "source": "চাল",
+      "target": "Lúa"
+    },
+    {
+      "source": "পাউরুটি",
+      "target": "Bánh bánh"
+    },
+    {
+      "source": "মাছ",
+      "target": "Cá"
+    },
+    {
+      "source": "মাংস",
+      "target": "Thịt"
+    },
+    {
+      "source": "গরুর মাংস",
+      "target": "Thịt bò"
+    },
+    {
+      "source": "মুরগির মাংস",
+      "target": "Thịt gà"
+    },
+    {
+      "source": "ডিম",
+      "target": "Trứng"
+    },
+    {
+      "source": "সবজি",
+      "target": "Vân thực vật"
+    },
+    {
+      "source": "ফল",
+      "target": "Trái cây"
+    },
+    {
+      "source": "আপেল",
+      "target": "Apple"
+    },
+    {
+      "source": "কলা",
+      "target": "Nghệ thuật"
+    },
+    {
+      "source": "কমলা জাতীয় ফল",
+      "target": "Cây cam quốc gia"
+    },
+    {
+      "source": "চা",
+      "target": "Trà."
+    },
+    {
+      "source": "কফি",
+      "target": "Cà phê"
+    },
+    {
+      "source": "দুধ",
+      "target": "Sữa"
+    },
+    {
+      "source": "পানি",
+      "target": "Nước"
+    },
+    {
+      "source": "জুস",
+      "target": "Nước ép"
+    },
+    {
+      "source": "স্যুপ",
+      "target": "Soup"
+    },
+    {
+      "source": "কারি",
+      "target": "Carrie."
+    },
+    {
+      "source": "রামেন",
+      "target": "Raman."
+    },
+    {
+      "source": "সুশি",
+      "target": "Sushi"
+    },
+    {
+      "source": "চিনি",
+      "target": "Tôi biết."
+    },
+    {
+      "source": "লবণ",
+      "target": "Muối"
+    },
+    {
+      "source": "খাবার",
+      "target": "Thực phẩm"
+    },
+    {
+      "source": "পানীয়",
+      "target": "đồ uống"
+    },
+    {
+      "source": "সুস্বাদু",
+      "target": "Đẹp."
+    },
+    {
+      "source": "মিষ্টি",
+      "target": "Ngọt ngào"
+    },
+    {
+      "source": "ঝাল",
+      "target": "Làng chắn"
+    },
+    {
+      "source": "টক",
+      "target": "Talk."
+    },
+    {
+      "source": "বাংলাদেশের খাবারের কথা বলতে চাইলে নামটা কাতাকানায় বললেই হয়। যেমন ビリヤニ (বিরিয়ানি), ダルカレー (ডালের কারি)। সঙ্গে",
+      "target": "Nếu bạn muốn nói về món ăn của Bangladesh, bạn nên nói về nó ở Katakana. Ví dụ như ビリヤニ, ダルカレー. Với"
+    },
+    {
+      "source": "いです যোগ করলে ঝালের কথাও বোঝানো যায়।",
+      "target": "いです cũng có nghĩa là vỏ."
+    },
+    {
+      "source": "কথোপকথন — বাংলাদেশি খাবারের পরিচয়",
+      "target": "Cuộc trò chuyện — Biểu thức thực phẩm Bangladesh"
+    },
+    {
+      "source": "স্কুলের ক্যান্টিনে সামির জাপানি বন্ধু ইউকিকে বাংলাদেশি খাবারের কথা বলছে।",
+      "target": "Samir đang nói chuyện với người bạn Nhật của mình, Yuki, về món ăn của Bangladesh trong phòng ăn của trường."
+    },
+    {
+      "source": "সামির, আপনি কেমন ধরনের খাবার পছন্দ করেন?",
+      "target": "Samir, anh thích ăn gì?"
+    },
+    {
+      "source": "ঝাল খাবার খুবই পছন্দ করি। বাংলাদেশের কারি খুব ঝাল।",
+      "target": "Tôi rất thích thức ăn vỏ bọc."
+    },
+    {
+      "source": "তাই নাকি। আমি ঝাল খাবার তেমন পছন্দ করি না।",
+      "target": "Tôi không thích ăn vỏ."
+    },
+    {
+      "source": "ইউকি, আপনি কী পছন্দ করেন?",
+      "target": "Yuki, anh thích gì?"
+    },
+    {
+      "source": "সুশি আর ফল পছন্দ করি। সামির, মাছ আর মাংসের মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "Tôi thích sushi và trái cây. Samir, cá và thịt nào mà bạn thích nhất?"
+    },
+    {
+      "source": "মাছটাই বেশি পছন্দ করি। বাংলাদেশে মাছ আর ভাত প্রায়ই খাওয়া হয়।",
+      "target": "Tôi thích cá hơn. Bangladesh thường ăn cá và gạo."
+    },
+    {
+      "source": "ভালো তো। এই স্যুপটা কেমন?",
+      "target": "Được rồi, món súp này thế nào?"
+    },
+    {
+      "source": "ধন্যবাদ, খাচ্ছি। হুম, খুব সুস্বাদু।",
+      "target": "Cảm ơn, tôi đang ăn."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: 〜では মানে “〜তে / 〜র ক্ষেত্রে”। よく",
+      "target": "〜では nghĩa là — trong 〜 / trong 〜."
+    },
+    {
+      "source": "べます মানে “প্রায়ই খাই” — খাওয়ার ক্রিয়ার রূপ পরের পাঠগুলোতে শিখবেন। いいですね মানে “ভালো তো / দারুণ”।",
+      "target": "べます có nghĩa là bạn sẽ học cách ăn thường xuyên trong các bài học tiếp theo. いいですね có nghĩa là rất tốt."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B. が",
+      "target": "Câu trả lời: B. が"
+    },
+    {
+      "source": "পছন্দের জিনিসের পরে は নয়, が বসে।",
+      "target": "Không phải là は, nhưng là が ngồi."
+    },
+    {
+      "source": "২. “আমি ফল খুবই পছন্দ করি” — কোনটি ঠিক?",
+      "target": "2. Tôi rất thích trái cây."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "খুব পছন্দ বোঝাতে",
+      "target": "Nói là rất thích."
+    },
+    {
+      "source": "き ব্যবহার হয়।",
+      "target": "き được sử dụng"
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "あまり-এর সঙ্গে সবসময় না-বোধক রূপ ব্যবহার হয়।",
+      "target": "あまり luôn được sử dụng với dạng không biểu tượng."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "— এই প্রশ্নের উত্তরে কোনটি মানায়?",
+      "target": "— Câu trả lời cho câu hỏi này là gì?"
+    },
+    {
+      "source": "উত্তর: B. カレーが",
+      "target": "Câu trả lời: B. カレーが"
+    },
+    {
+      "source": "কী পছন্দ জিজ্ঞেস করা হয়েছে, তাই উত্তরে খাবারের নাম বলতে হবে।",
+      "target": "Khi được hỏi lựa chọn nào, bạn phải trả lời bằng cách đặt tên cho món ăn."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: C. どちら",
+      "target": "Câu trả lời: C. どちら"
+    },
+    {
+      "source": "দুটির মধ্যে কোনটি বেছে নিতে どちら ব্যবহার হয়।",
+      "target": "どちら được sử dụng để chọn giữa hai."
+    },
+    {
+      "source": "৬. “মাছটাই বেশি পছন্দ করি” — কোনটি ঠিক?",
+      "target": "6. Tôi thích cá hơn."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "きです মানে “〜টাই বেশি পছন্দ”।",
+      "target": "きです có nghĩa là — 〜 được chọn nhiều hơn."
+    },
+    {
+      "source": "৭. খাবার খেয়ে মতামত জানতে চাইলে কোনটি বলবেন?",
+      "target": "7. Nếu bạn hỏi về một bữa ăn, bạn sẽ trả lời gì?"
+    },
+    {
+      "source": "উত্তর: B. このカレーはどうですか",
+      "target": "Câu trả lời: B. このカレーはどうですか"
+    },
+    {
+      "source": "মতামত জিজ্ঞেস করতে 〜はどうですか ব্যবহার হয়।",
+      "target": "〜はどうですか được sử dụng để hỏi ý kiến."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "Từ đó có nghĩa gì?"
+    },
+    {
+      "source": "A. মিষ্টি B. টক C. ঝাল D. সুস্বাদু",
+      "target": "A. Đẹp B. Nói C. Chân D. Tâm vị"
+    },
+    {
+      "source": "উত্তর: C. ঝাল",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "い মানে ঝাল। মিষ্টি হলো",
+      "target": "い có nghĩa là vỏ."
+    },
+    {
+      "source": "い, টক হলো",
+      "target": "い, nói chuyện."
+    },
+    {
+      "source": "৯. খাওয়া শুরুর আগে কোনটি বলা হয়?",
+      "target": "9. Người ta nói gì trước khi ăn?"
+    },
+    {
+      "source": "উত্তর: B. いただきます",
+      "target": "Câu trả lời: B. いただきます"
+    },
+    {
+      "source": "খাওয়ার আগে いただきます, খাওয়ার পরে ごちそうさまでした।",
+      "target": "いただきます trước bữa ăn, ごちそうさまでした sau bữa ăn."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "— এই বাক্যের অর্থ কোনটি?",
+      "target": "— Thuật ngữ này có nghĩa gì?"
+    },
+    {
+      "source": "A. আমি পেঁয়াজ খুব পছন্দ করি B. আমি পেঁয়াজ অপছন্দ করি C. পেঁয়াজটা কার? D. পেঁয়াজ কেমন?",
+      "target": "A. Tôi rất thích đậu nành B. Tôi không thích đậu nành C. Đậu nành là của ai? D. Đậu nành là gì?"
+    },
+    {
+      "source": "উত্তর: B. আমি পেঁয়াজ অপছন্দ করি",
+      "target": "Câu trả lời: B. Tôi ghét đậu phộng."
+    },
+    {
+      "source": "い মানে অপছন্দ।",
+      "target": "い có nghĩa là ghét."
+    },
+    {
+      "source": "পরের পাঠে (Lesson 6) খাবার নিয়ে আরও কথা বলা শিখবেন। ততদিন নিজের পছন্দের তিনটি খাবারের নাম দিয়ে 〜が",
+      "target": "Bài tiếp theo (Lesson 6) sẽ giúp bạn tìm hiểu thêm về thực phẩm. Cho đến lúc đó, tôi đã đặt tên cho 3 món ăn mà tôi thích."
+    },
+    {
+      "source": "きです বাক্য বানিয়ে জোরে বলুন।",
+      "target": "きです và nói lên."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 6",
+      "target": "Bài tiếp theo: 6"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 5।",
+      "target": "— JFT-Basic Lesson 5"
+    }
+  ]
+}

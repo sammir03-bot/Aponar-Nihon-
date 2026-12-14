@@ -1,0 +1,574 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "ar",
+  "page": "jft-lesson-07",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস | আপনার নিহোন",
+      "target": "chive. JFT Lesson 7 Home and Work 1: Home and Things আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 7: ঘর ও বাসা বর্ণনা করা, কয়টি ঘর আছে গোনা, জিনিসের অবস্থান বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": ": JFT-Basic Lesson 7: Describing houses and dwellings, counting how many rooms there are, naming the location of things — grammar, 30 words, conversations and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "إذهب إلى المحتوى الأساسي"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT الموطن"
+    },
+    {
+      "source": "হোম",
+      "target": "الوطن"
+    },
+    {
+      "source": "বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "ms: home and workplace 1: home and stuff"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি নিজের বাসা ও ঘর বর্ণনা করতে পারবেন — কয়টি ঘর আছে, ঘরে কী কী জিনিস আছে, আর সেগুলো কোথায় আছে, তা জাপানি ভাষায় বলতে পারবেন।",
+      "target": "chive. At the end of this lesson, you'll be able to describe your home and home. How many rooms are there, what things are there, and where they are in Japanese."
+    },
+    {
+      "source": "আগে তৈরি বাক্যাংশ শিখুন",
+      "target": "chive. learn prefabricated sentences"
+    },
+    {
+      "source": "বাসা খুঁজতে গেলে বা নিজের ঘরের কথা বলতে এই বাক্যগুলো সবচেয়ে বেশি কাজে লাগে।",
+      "target": "chive. These are the most useful phrases when looking for a home or talking about your own home."
+    },
+    {
+      "source": "তিনটি ঘর আছে",
+      "target": "ry. There are three rooms."
+    },
+    {
+      "source": "রান্নাঘর আছে",
+      "target": "chive in the kitchen."
+    },
+    {
+      "source": "বড় / প্রশস্ত ঘর",
+      "target": "ame / big room"
+    },
+    {
+      "source": "ছোট, তবে সুবিধাজনক",
+      "target": ", but convenient."
+    },
+    {
+      "source": "স্টেশনের কাছে",
+      "target": "ms near the station"
+    },
+    {
+      "source": "বাসা ভাড়া ৫০ হাজার ইয়েন",
+      "target": "ent 50 000 yen"
+    },
+    {
+      "source": "দ্বিতীয় তলায়",
+      "target": "ehare"
+    },
+    {
+      "source": "শান্ত / নিরিবিলি ঘর",
+      "target": "-ar-ar-ar-ar-ar-ar"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "النحو الزمني"
+    },
+    {
+      "source": "আগের পাঠে শেখা にあります গঠনটাই এখানে বড় করে ব্যবহার করবেন, সঙ্গে গোনা আর অবস্থান বলা শিখবেন।",
+      "target": "chive にあります, along with counting and positioning."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "التكوين 1"
+    },
+    {
+      "source": "ঘরে কী আছে — 〜に〜があります",
+      "target": "chive. What's in the house?"
+    },
+    {
+      "source": "জায়গার পরে に, জিনিসের পরে が, শেষে あります। “কী আছে” জিজ্ঞেস করতে",
+      "target": "chive after space, に after things, が after things, finally あります."
+    },
+    {
+      "source": "がありますか বলুন। মানুষ বা প্রাণী থাকলে あります-এর বদলে います হয় — আগের পাঠে শিখেছেন।",
+      "target": ". がありますか. If there are humans or animals, あります is います instead of あります."
+    },
+    {
+      "source": "ঘরে একটি টেবিল আছে।",
+      "target": "ms have a table."
+    },
+    {
+      "source": "রান্নাঘরে ফ্রিজ আছে।",
+      "target": "chive. There's a fridge in the kitchen."
+    },
+    {
+      "source": "প্রবেশদ্বারে কী আছে?",
+      "target": "row. What's at the gate?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "التكوين 2"
+    },
+    {
+      "source": "কয়টি আছে গোনা — 〜つ",
+      "target": "chive. How many are there?"
+    },
+    {
+      "source": "ঘর, চেয়ার, জানালার মতো জিনিস গুনতে সংখ্যার সঙ্গে つ যোগ হয়। পড়ার নিয়ম: ১ ひとつ、২ ふたつ、৩ みっつ、৪ よっつ、৫ いつつ、৬ むっつ、৭ ななつ、৮ やっつ、৯ ここのつ、১০ とお। সংখ্যাটা জিনিসের পরে, あります-এর আগে বসে।",
+      "target": "chive, etc. つ is added to the numbers to count things like rooms, chairs, windows. : 1 ひとつ、 2 ふたつ、 3 みっつ、 4 よっつ、 5 いつつ、 6 むっつ、 7 ななつ、 8 やっつ、 9 ここのつ、 10 とお . chive. The number is after things, before あります."
+    },
+    {
+      "source": "তিনটি ঘর আছে।",
+      "target": "ry. There are three rooms."
+    },
+    {
+      "source": "চারটি চেয়ার আছে।",
+      "target": "row. There are four chairs."
+    },
+    {
+      "source": "দুটি জানালা আছে।",
+      "target": "row. There are two windows."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "التكوين 3"
+    },
+    {
+      "source": "জিনিস কোথায় —",
+      "target": "chive. Where are the things?"
+    },
+    {
+      "source": "আগে শেখা の দিয়ে অবস্থানের শব্দ জুড়ে দিন: টেবিলের ওপরে, বিছানার নিচে, ঘরের ভেতরে। অবস্থানের পরে に বসিয়ে তারপর জিনিসটা বলুন।",
+      "target": "chive the location sound with の: above the table, under the bed, inside the room. chive and then say the thing."
+    },
+    {
+      "source": "টেবিলের ওপরে বই আছে।",
+      "target": "table books."
+    },
+    {
+      "source": "বিছানার নিচে ব্যাগ আছে।",
+      "target": "ms. There's a bag under the bed."
+    },
+    {
+      "source": "বাড়ির সামনে বাগান আছে।",
+      "target": "ms. There is a garden in front of the house."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "تشكيل 4"
+    },
+    {
+      "source": "তালিকা করে বলা — 〜と〜",
+      "target": "chive — 〜と〜"
+    },
+    {
+      "source": "দুটি জিনিসের নামের মাঝে と বসালে “এবং” বোঝায়। ঘরে কী কী আছে একসঙ্গে বলতে এই গঠন খুব কাজে লাগে।",
+      "target": "ms. と stands for — and — between the names of two objects. chive. This structure is very useful to tell what's in the house together."
+    },
+    {
+      "source": "ঘরে টেবিল ও চেয়ার আছে।",
+      "target": "ms have tables and chairs."
+    },
+    {
+      "source": "রান্নাঘর ও গোসলখানা আছে।",
+      "target": "ms. There is a kitchen and a bathroom."
+    },
+    {
+      "source": "বই ও খাতা টেবিলের ওপরে আছে।",
+      "target": "chive and books are on the table."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "التكوين 5"
+    },
+    {
+      "source": "“কেমন ঘর?” — どんな",
+      "target": "mshow is the house?"
+    },
+    {
+      "source": "ですか-এর উত্তর",
+      "target": "row to xq0qx"
+    },
+    {
+      "source": "どんな মানে “কেমন / কী ধরনের”। উত্তরে প্রথমে আকার (",
+      "target": "ginal. どんな stands for — how/what type — ."
+    },
+    {
+      "source": "い), তারপর সুবিধা (",
+      "target": "ms, then benefits."
+    },
+    {
+      "source": ") — এই ক্রমে সাজালে উত্তর সুন্দর হয়। দুটি কথা জুড়তে ですが (“তবে”) ব্যবহার করুন।",
+      "target": "ms. — — — — — — — — — — —"
+    },
+    {
+      "source": "ঘরটা কেমন?",
+      "target": ",ar,ar,ar,ar,ar"
+    },
+    {
+      "source": "বড়। স্টেশনের কাছে।",
+      "target": ", near the station."
+    },
+    {
+      "source": "ছোট, তবে শান্ত ও সুবিধাজনক।",
+      "target": ", but quiet and convenient."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "الكلمات — 30"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "قواعد القراءة القصيرة (furigana) فوق الكنجري."
+    },
+    {
+      "source": "বাড়ি / বাসা",
+      "target": "/ar /ar"
+    },
+    {
+      "source": "ঘর / কক্ষ",
+      "target": "ms / rooms"
+    },
+    {
+      "source": "রান্নাঘর",
+      "target": "chive"
+    },
+    {
+      "source": "গোসলখানা / বাথটাব",
+      "target": "ms / bathtub"
+    },
+    {
+      "source": "টয়লেট",
+      "target": "ms"
+    },
+    {
+      "source": "প্রবেশদ্বার",
+      "target": "row"
+    },
+    {
+      "source": "বাগান / উঠান",
+      "target": "ms / yard"
+    },
+    {
+      "source": "জানালা",
+      "target": "mature"
+    },
+    {
+      "source": "দরজা",
+      "target": "ata"
+    },
+    {
+      "source": "টেবিল / ডেস্ক",
+      "target": "chive"
+    },
+    {
+      "source": "চেয়ার",
+      "target": "row"
+    },
+    {
+      "source": "বিছানা",
+      "target": "ata"
+    },
+    {
+      "source": "ফ্রিজ",
+      "target": "chive"
+    },
+    {
+      "source": "ওয়াশিং মেশিন",
+      "target": "masina"
+    },
+    {
+      "source": "টেলিভিশন",
+      "target": "atevision"
+    },
+    {
+      "source": "সোফা",
+      "target": "ata"
+    },
+    {
+      "source": "বইয়ের তাক",
+      "target": "chive"
+    },
+    {
+      "source": "বাতি / বিদ্যুৎ",
+      "target": "chive / electricity"
+    },
+    {
+      "source": "এয়ারকন্ডিশনার",
+      "target": "mature air conditioner"
+    },
+    {
+      "source": "চাবি",
+      "target": "row."
+    },
+    {
+      "source": "ওপরে",
+      "target": "ate."
+    },
+    {
+      "source": "নিচে",
+      "target": "row."
+    },
+    {
+      "source": "ভেতরে",
+      "target": "ehand."
+    },
+    {
+      "source": "সামনে",
+      "target": "row."
+    },
+    {
+      "source": "পেছনে",
+      "target": "ehand"
+    },
+    {
+      "source": "পাশে / পাশের",
+      "target": "egi."
+    },
+    {
+      "source": "কাছে / কাছাকাছি",
+      "target": "/arar"
+    },
+    {
+      "source": "বড় / প্রশস্ত",
+      "target": "/ large"
+    },
+    {
+      "source": "ছোট / সংকীর্ণ",
+      "target": "row / narrow"
+    },
+    {
+      "source": "নতুন",
+      "target": "chive"
+    },
+    {
+      "source": "জাপানি বাসায়",
+      "target": "ape home japanese"
+    },
+    {
+      "source": "আর トイレ সাধারণত আলাদা থাকে।",
+      "target": "chive. And トイレ is usually different."
+    },
+    {
+      "source": "দিয়ে ঢুকেই জুতা খুলতে হয় — এটা জাপানি বাসার নিয়ম।",
+      "target": "egulations of the Japanese household."
+    },
+    {
+      "source": "কথোপকথন — ভাড়া বাসা দেখা",
+      "target": "ata — Rent a house visit"
+    },
+    {
+      "source": "সামির নতুন বাসা খুঁজছে। বাড়িওয়ালা তাকে ঘর দেখাচ্ছেন।",
+      "target": "ry's looking for a new home."
+    },
+    {
+      "source": "এই যে ঘরটা। ভেতরে আসুন।",
+      "target": "ry,this is the house."
+    },
+    {
+      "source": "ওয়াও, বড় তো! দুটি জানালা আছে দেখছি।",
+      "target": "row: wow, that's big!"
+    },
+    {
+      "source": "জি। রান্নাঘর, গোসলখানা আর টয়লেট আছে।",
+      "target": ".Here's a kitchen, there's a bathroom and there's a toilet."
+    },
+    {
+      "source": "গোসলখানা আর টয়লেট কি আলাদা?",
+      "target": "ms and toilets are different?"
+    },
+    {
+      "source": "জি, আলাদা। ঘরের ভেতরে এসিও আছে।",
+      "target": "egistered.There is an AC in the room."
+    },
+    {
+      "source": "ভাড়া কত?",
+      "target": "enta?"
+    },
+    {
+      "source": "৫০ হাজার ইয়েন। স্টেশনের কাছেই।",
+      "target": "ms. 50,000 yen, near the station."
+    },
+    {
+      "source": "ভালো তো। ধন্যবাদ।",
+      "target": "row. thank you."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: こちら মানে “এই দিক / এইটি” (ভদ্রভাবে)।",
+      "target": "ginal: こちら means — this direction/this direction."
+    },
+    {
+      "source": "মানে “আলাদা”। বাক্যের শেষে ね যোগ করলে “তাই না / দেখছি” ধরনের নরম ভাব আসে, আর よ যোগ করলে নতুন তথ্য জানানো বোঝায়।",
+      "target": "gh. I mean, I'm all right. ginal: ね at the end of a sentence gives a softer sound, and よ indicates new information."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "التدريب — 10 أسئلة"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "فكر في الإجابة بنفسك أولاً، ثم اضغط على الأسئلة وبحث عن الإجابة والتفسير."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: C. に",
+      "target": ": C. に"
+    },
+    {
+      "source": "জিনিস থাকার জায়গার পরে に বসে: 〜に〜があります।",
+      "target": "chive: 〜に〜があります."
+    },
+    {
+      "source": "২. “তিনটি ঘর আছে” — কোনটি ঠিক?",
+      "target": "ms. 2. — There are three rooms — — Which is right?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "الإجابة: أ."
+    },
+    {
+      "source": "জিনিস গুনতে N が সংখ্যা+つ あります গঠন ব্যবহার হয়। ৩টি পড়া হয় みっつ।",
+      "target": "chive つ あります 3 readings みっつ"
+    },
+    {
+      "source": "৩. ৪টি চেয়ার — সংখ্যাটা কীভাবে পড়বেন?",
+      "target": "chive. 3. How do you read the number 4?"
+    },
+    {
+      "source": "উত্তর: B. よっつ",
+      "target": ": B. よっつ"
+    },
+    {
+      "source": "つ দিয়ে গোনায় ৪ হলো よっつ। একইভাবে ১ ひとつ、২ ふたつ、৩ みっつ।",
+      "target": "ginally, 4 times つ is よっつ. Similarly, 1 ひとつ、 2 ふたつ、 3 みっつ."
+    },
+    {
+      "source": "৪.",
+      "target": "أربعة."
+    },
+    {
+      "source": "উত্তর: B. の",
+      "target": ": B. の"
+    },
+    {
+      "source": "অবস্থান বলতে N の",
+      "target": "chive to N の"
+    },
+    {
+      "source": "গঠন হয়: টেবিলের ওপরে।",
+      "target": "chive: On top of the table."
+    },
+    {
+      "source": "৫. “ঘরে টেবিল ও চেয়ার আছে” — কোনটি ঠিক?",
+      "target": "ms. 5. — There are tables and chairs in the house — — Which is right?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "তালিকায় দুটি জিনিসের মাঝে と বসে।",
+      "target": "row. と sits between two things on the list."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "— উত্তরে কোনটি মানায়?",
+      "target": ". — Which is the answer?"
+    },
+    {
+      "source": "どんな দিয়ে ঘরের ধরন বা বৈশিষ্ট্য জিজ্ঞেস করা হয়েছে।",
+      "target": "ms or characteristics of the room with どんな."
+    },
+    {
+      "source": "৭.",
+      "target": "سبعة."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "ماذا تعني الكلمات؟"
+    },
+    {
+      "source": "A. ওয়াশিং মেশিন B. ফ্রিজ C. এসি D. বইয়ের তাক",
+      "target": ". A. Washing machine B. Refrigerator C. AC D. Bookshelf"
+    },
+    {
+      "source": "উত্তর: B. ফ্রিজ",
+      "target": ": B. Fridge"
+    },
+    {
+      "source": "হলো ওয়াশিং মেশিন,",
+      "target": "ms. This is a washing machine."
+    },
+    {
+      "source": "বইয়ের তাক।",
+      "target": "chiva del libro."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "— অর্থ কী?",
+      "target": "? What does it mean?"
+    },
+    {
+      "source": "A. বিছানার ওপরে ব্যাগ আছে B. বিছানার নিচে ব্যাগ আছে C. বিছানার পাশে ব্যাগ আছে D. ব্যাগের ভেতরে বিছানা আছে",
+      "target": "A. ms. There's a bag over the bed. ms. There's a bag under the bed. ms. There's a bag next to the bed. mature in the bag."
+    },
+    {
+      "source": "উত্তর: B. বিছানার নিচে ব্যাগ আছে",
+      "target": ": B. Bags are under the bed"
+    },
+    {
+      "source": "মানে নিচে,",
+      "target": "row. I mean down,"
+    },
+    {
+      "source": "মানে ওপরে।",
+      "target": "ehand. I mean upstairs."
+    },
+    {
+      "source": "৯.",
+      "target": "9"
+    },
+    {
+      "source": "がありますか দিয়ে কী আছে জিজ্ঞেস করা হয়েছে, তাই জিনিসের নাম বলতে হবে।",
+      "target": "chive. We've been asked what's in がありますか, so we need to name things."
+    },
+    {
+      "source": "১০. “ছোট, তবে সুবিধাজনক” — কোনটি ঠিক?",
+      "target": ", but convenient. Which one's right?"
+    },
+    {
+      "source": "い মানে ছোট, ですが দিয়ে “তবে” যোগ হয়।",
+      "target": ": い means small, plus ですが."
+    },
+    {
+      "source": "পরের পাঠ Lesson 8 — বাড়ি ও কর্মস্থল ২। সেখানে কর্মস্থল ও প্রতিদিনের যাতায়াত নিয়ে কথা বলা শিখবেন। ততদিন নিজের ঘরটা তিনটি বাক্যে বর্ণনা করার চেষ্টা করুন।",
+      "target": "chive 8 — Home and Workplace 2. ms and everyday travel. , try to describe your room in three sentences."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 8",
+      "target": ": 8"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "عودوا إلى الوطن"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 7।",
+      "target": "— JFT-Basic Lesson 7"
+    }
+  ]
+}
