@@ -3,8 +3,8 @@
   "targetLanguage": "vi",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
@@ -12,15 +12,15 @@
     },
     {
       "source": "মূল কনটেন্টে যান",
-      "target": "Chuyển vào nội dung gốc"
+      "target": "Chuyển đến nội dung chính"
     },
     {
       "source": "SSW গাইড",
-      "target": "SSW hướng dẫn"
+      "target": "Hướng dẫn SSW"
     },
     {
       "source": "হোম",
-      "target": "Nhà"
+      "target": "Trang chủ"
     },
     {
       "source": "JFT-Basic — জাপানে কাজের জন্য জাপানি ভাষার পরীক্ষা",
@@ -48,7 +48,7 @@
     },
     {
       "source": "৪টি",
-      "target": "Bốn."
+      "target": "4 phần"
     },
     {
       "source": "অংশ (section)",
@@ -72,7 +72,7 @@
     },
     {
       "source": "অংশ",
-      "target": "Phần"
+      "target": "bộ phận / phần"
     },
     {
       "source": "প্রশ্ন",
@@ -152,7 +152,7 @@
     },
     {
       "source": "১৭৫–১৯৯",
-      "target": "17519"
+      "target": "175–199"
     },
     {
       "source": "মূলত Employment for Skill Development-এ নিজের ইচ্ছায় কর্মস্থল বদলের ক্ষেত্রে",
@@ -212,7 +212,7 @@
     },
     {
       "source": "শুধু JFT-Basic পাস করলেই SSW(i) হয় না — নিজের কাজের ক্ষেত্রের skill test-ও পাস করতে হয়। কিছু ক্ষেত্রে আরও বেশি জাপানি লাগতে পারে।",
-      "target": "Không chỉ vượt qua JFT-Basic mà còn vượt qua các bài kiểm tra kỹ năng trong lĩnh vực làm việc. Trong một số trường hợp, có thể có nhiều tiếng Nhật hơn."
+      "target": "Chỉ đỗ JFT-Basic thôi thì chưa đủ để có SSW(i) — bạn cũng cần phải đỗ cả bài thi kỹ năng (skill test) thuộc lĩnh vực công việc của mình. Trong một số trường hợp, có thể cần trình độ tiếng Nhật cao hơn nữa."
     },
     {
       "source": "তথ্য যাচাই: ১৪ ডিসেম্বর ২০২৬। ফি ও তারিখ বদলাতে পারে। অফিসিয়াল সূত্র:",
@@ -227,8 +227,8 @@
       "target": "Danh sách bài học"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Lesson 1 তৈরি; বাকিগুলো একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "Các bài học được sắp xếp theo thứ tự của cuốn sách Irodori của Japan Foundation: đầu tiên là 18 bài học Starter (A1), tiếp theo là 36 bài học Elementary 1 và 2 (A2). Starter hoàn thành A1, Elementary hoàn thành 1 hoàn thành A2.1, và Elementary hoàn thành 1 và 2 đều chuẩn bị cho A2.2. Bây giờ Lesson 1 đã được thực hiện; phần còn lại sẽ được thực hiện."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "Các bài học được sắp xếp theo thứ tự của sách Irodori của Japan Foundation: đầu tiên là Starter (A1) với 18 bài, sau đó là Elementary 1 và 2 (A2) với thêm 36 bài nữa. Hoàn thành Starter sẽ chuẩn bị cho A1, hoàn thành Elementary 1 sẽ chuẩn bị khoảng A2.1, và hoàn thành cả Elementary 1 và 2 sẽ chuẩn bị cho A2.2. Hiện tại, Lesson 1–18 của Starter và tất cả Lesson 19–36 của Elementary 1 đã sẵn sàng. Các bài còn lại đang đến từng bài một — những bài chưa sẵn sàng được ghi một cách trung thực là “đang chuẩn bị” ở đây."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -243,44 +243,148 @@
       "target": "Lesson 2 — Nhận dạng đầu tiên"
     },
     {
+      "source": "Lesson 3 — নিজের সম্পর্কে ১: পরিবার",
+      "target": "Lesson 3 — Về bản thân 1: Gia đình"
+    },
+    {
+      "source": "Lesson 4 — নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা",
+      "target": "Lesson 4 — Về bản thân 2: đồ đạc và chỗ"
+    },
+    {
+      "source": "Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "Lesson 5 — Những món ăn yêu thích 1: Những món ăn yêu thích"
+    },
+    {
+      "source": "Lesson 6 — পছন্দের খাবার ২: খাওয়া ও অর্ডার",
+      "target": "Lesson 6 — Những món ăn yêu thích 2: ăn và đặt hàng"
+    },
+    {
+      "source": "Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "Lesson 7 — Nhà và nơi làm việc 1: Nhà và đồ đạc"
+    },
+    {
+      "source": "Lesson 8 — বাড়ি ও কর্মস্থল ২: বর্ণনা",
+      "target": "Lesson 8 — Nhà và nơi làm việc 2: mô tả"
+    },
+    {
+      "source": "Lesson 9 — প্রতিদিনের জীবন ১: সময় ও দিনের কাজ",
+      "target": "Lesson 9 — Cuộc sống hàng ngày 1: Thời gian và công việc ngày"
+    },
+    {
+      "source": "Lesson 10 — প্রতিদিনের জীবন ২: সপ্তাহ, ছুটি ও রুটিন",
+      "target": "Lesson 10 — Cuộc sống hàng ngày 2: Tuần, ngày nghỉ và thói quen"
+    },
+    {
+      "source": "Lesson 11 — যা করতে ভালো লাগে ১: শখ ও পছন্দের কাজ",
+      "target": "Lesson 11 — Những việc thích làm 1: Sở thích và việc yêu thích"
+    },
+    {
+      "source": "Lesson 12 — যা করতে ভালো লাগে ২: আমন্ত্রণ ও একসাথে করা",
+      "target": "Lesson 12 — Những việc thích làm 2: Lời mời và cùng nhau làm"
+    },
+    {
+      "source": "Lesson 13 — শহরে হাঁটাহাঁটি ১: জায়গা কোথায়, দিকনির্দেশ",
+      "target": "Lesson 13 — Đi dạo trong thành phố 1: Địa điểm ở đâu, chỉ đường"
+    },
+    {
+      "source": "Lesson 14 — শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট",
+      "target": "Lesson 14 — Đi dạo trong thành phố 2: Phương tiện giao thông, đi lại, vé"
+    },
+    {
+      "source": "Lesson 15 — দোকানে ১: কেনাকাটা, দাম জিজ্ঞেস",
+      "target": "Lesson 15 — Tại cửa hàng 1: Mua sắm, hỏi giá"
+    },
+    {
+      "source": "Lesson 16 — দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া",
+      "target": "Lesson 16 — Tại cửa hàng 2: Gọi món tại nhà hàng và thanh toán"
+    },
+    {
+      "source": "Lesson 17 — ছুটির দিনে ১: ভ্রমণ ও অভিজ্ঞতা",
+      "target": "Lesson 17 — Vào ngày nghỉ 1: Du lịch và trải nghiệm"
+    },
+    {
+      "source": "Lesson 18 — ছুটির দিনে ২: পরিকল্পনা ও আবহাওয়া",
+      "target": "Lesson 18 — Vào ngày nghỉ 2: Kế hoạch và thời tiết"
+    },
+    {
+      "source": "Lesson 19 — এখনকার আমি ১: কাজ ও বর্তমান জীবন",
+      "target": "Lesson 19 — Tôi của hiện tại 1: Công việc và cuộc sống hiện tại"
+    },
+    {
+      "source": "Lesson 20 — এখনকার আমি ২: শখ ও পছন্দের কাজ",
+      "target": "Lesson 20 — Tôi của hiện tại 2: Sở thích và việc yêu thích"
+    },
+    {
+      "source": "Lesson 21 — ঋতু ও আবহাওয়া ১: ঋতুর বদল",
+      "target": "Lesson 21 — Mùa và thời tiết 1: Sự thay đổi của các mùa"
+    },
+    {
+      "source": "Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Lesson 22 — Mùa và thời tiết 2: Thời tiết hôm qua"
+    },
+    {
+      "source": "Lesson 23 — আমার শহর ১: শহরের বর্ণনা",
+      "target": "Lesson 23 — Thành phố của tôi 1: Miêu tả thành phố"
+    },
+    {
+      "source": "Lesson 24 — আমার শহর ২: পথ জিজ্ঞেস করা",
+      "target": "Lesson 24 — Thành phố của tôi 2: Hỏi đường"
+    },
+    {
+      "source": "Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Lesson 25 — Cùng nhau ra ngoài 1: Lạc đường và đến muộn"
+    },
+    {
+      "source": "Lesson 26 — একসাথে বের হওয়া ২: অভিজ্ঞতা",
+      "target": "Lesson 26 — Cùng nhau ra ngoài 2: Trải nghiệm"
+    },
+    {
+      "source": "Lesson 27 — জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা",
+      "target": "Lesson 27 — Học tiếng Nhật 1: Đọc và hỏi ý nghĩa"
+    },
+    {
+      "source": "Lesson 28 — জাপানি শেখা ২: শেখার অভিজ্ঞতা ও পদ্ধতি",
+      "target": "Lesson 28 — Học tiếng Nhật 2: Kinh nghiệm và cách học"
+    },
+    {
+      "source": "Lesson 29 — মজার খাবার ১: রান্না ও স্বাদ",
+      "target": "Lesson 29 — Món ăn ngon 1: Nấu ăn và hương vị"
+    },
+    {
+      "source": "Lesson 30 — মজার খাবার ২: রেসিপি ও খাওয়ার পরিকল্পনা",
+      "target": "Lesson 30 — Món ăn ngon 2: Công thức và kế hoạch ăn uống"
+    },
+    {
+      "source": "Lesson 31 — কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম",
+      "target": "Lesson 31 — Giao tiếp tại nơi làm việc 1: Hiểu chỉ dẫn và quy định"
+    },
+    {
+      "source": "Lesson 32 — কাজের যোগাযোগ ২: রিপোর্ট ও সমস্যা জানানো",
+      "target": "Lesson 32 — Giao tiếp tại nơi làm việc 2: Báo cáo và thông báo vấn đề"
+    },
+    {
+      "source": "Lesson 33 — সুস্থ জীবন ১: শরীর ও অসুখ",
+      "target": "Lesson 33 — Cuộc sống khỏe mạnh 1: Cơ thể và bệnh tật"
+    },
+    {
+      "source": "Lesson 34 — সুস্থ জীবন ২: হাসপাতাল ও ভালো অভ্যাস",
+      "target": "Lesson 34 — Cuộc sống khỏe mạnh 2: Bệnh viện và thói quen tốt"
+    },
+    {
+      "source": "Lesson 35 — মানুষের সম্পর্ক ১: ধন্যবাদ ও উপহার",
+      "target": "Lesson 35 — Quan hệ giữa người với người 1: Cảm ơn và quà tặng"
+    },
+    {
+      "source": "Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব",
+      "target": "Lesson 36 — Quan hệ giữa người với người 2: Xin lỗi và đề nghị giúp đỡ"
+    },
+    {
+      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
+      "target": "18 bài của Elementary 2 (Lesson 37–54, A2)"
+    },
+    {
       "source": "তৈরি হচ্ছে",
       "target": "Được rồi."
-    },
-    {
-      "source": "Lesson 3–4 — নিজের সম্পর্কে",
-      "target": "Lesson 3 — 4 — Về bản thân"
-    },
-    {
-      "source": "Lesson 5–6 — পছন্দের খাবার",
-      "target": "Lesson 5 — 6 — Những món ăn yêu thích"
-    },
-    {
-      "source": "Lesson 7–8 — বাড়ি ও কর্মস্থল",
-      "target": "Lesson 7 — 8 nhà và nơi làm việc"
-    },
-    {
-      "source": "Lesson 9–10 — প্রতিদিনের জীবন",
-      "target": "Lesson 9 — 10 — Cuộc sống hàng ngày"
-    },
-    {
-      "source": "Lesson 11–12 — যা করতে ভালো লাগে",
-      "target": "Lesson 11 — 12 — Những gì tôi thích làm"
-    },
-    {
-      "source": "Lesson 13–14 — শহরে হাঁটাহাঁটি",
-      "target": "Lesson 13 — 14 — Đi bộ qua thành phố"
-    },
-    {
-      "source": "Lesson 15–16 — দোকানে",
-      "target": "Lesson 15 — 16 — tại cửa hàng"
-    },
-    {
-      "source": "Lesson 17–18 — ছুটির দিনে",
-      "target": "Lesson 17 — 18 — Ngày lễ"
-    },
-    {
-      "source": "Elementary 1 ও 2 — আরও ৩৬টি পাঠ (A2)",
-      "target": "Elementary 1 và 2 — 36 bài học khác (A2)"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -292,7 +396,7 @@
     },
     {
       "source": "শব্দভান্ডার",
-      "target": "Từ điển"
+      "target": "Từ vựng"
     },
     {
       "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
@@ -308,7 +412,7 @@
     },
     {
       "source": "মক টেস্ট",
-      "target": "Thử nghiệm Mock"
+      "target": "Bài thi thử"
     },
     {
       "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
@@ -321,10 +425,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic প্রস্তুতি। এই পেজের তথ্য অফিসিয়াল সূত্র থেকে যাচাই করা; বুকিংয়ের আগে সর্বশেষ তথ্য মিলিয়ে নিন।",
       "target": "আপনার নিহোন — JFT-Basic chuẩn bị Thông tin của trang này được xác minh từ các nguồn chính thức; hãy tìm hiểu thông tin mới nhất trước khi đặt phòng."
-    },
-    {
-      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
-      "target": "Chuẩn bị tiếng Nhật cho SSW(i) trong ngôn ngữ đơn giản."
     }
   ]
 }

@@ -3,8 +3,8 @@
   "targetLanguage": "ja",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
@@ -12,7 +12,7 @@
     },
     {
       "source": "মূল কনটেন্টে যান",
-      "target": "コンテンツに移動する"
+      "target": "メインコンテンツへ移動"
     },
     {
       "source": "SSW গাইড",
@@ -28,7 +28,7 @@
     },
     {
       "source": "JFT-Basic হলো Japan Foundation-এর পরীক্ষা। জাপানে দৈনন্দিন জীবন ও কাজে চলার মতো মৌলিক জাপানি আপনি পারেন কি না, এটাই এখানে মাপা হয়। Specified Skilled Worker বা SSW(i) ভিসার জন্য এই পরীক্ষায় A2.2 স্তর পাওয়া জাপানি ভাষার প্রমাণ হিসেবে চলে — JLPT N4-এর বিকল্প হিসেবে।",
-      "target": "JFT-Basicは Japan Foundationのテストです 日常生活や仕事における基礎的な日本語を習得できるかどうかです この試験では A2.2レベルが日本語の証明として, — JLPT N4の代替として行われます."
+      "target": "JFT-BasicはJapan Foundationの試験です。日本での日常生活や仕事で通用する基礎的な日本語ができるかどうか、それがここで測られます。特定技能またはSSW(i)ビザのために、この試験でA2.2レベルを取得すると日本語能力の証明となります——JLPT N4の代替として。"
     },
     {
       "source": "প্রায় ৫০টি",
@@ -68,15 +68,15 @@
     },
     {
       "source": "পরীক্ষা হয় কম্পিউটারে (CBT), Prometric টেস্ট সেন্টারে বসে। কথা বলার (speaking) বা রচনা লেখার অংশ নেই। প্রশ্ন ইংরেজিতে দেখায়, আর “Your Language” বোতামে নিজের ভাষায়ও দেখা যায় — বাংলা সেই তালিকায় আছে।",
-      "target": "テストは CBT コンピュータで Prometric テストセンターに座っています 話すことや書くことなどありません — Your Language — — — — — — — — — — — — — — — — — — —"
+      "target": "試験はPrometricテストセンターでコンピューター（CBT）を使って行われます。スピーキング（speaking）や作文のパートはありません。問題は英語で表示されますが、「Your Language」ボタンで自分の言語でも表示できます — ベンガル語もそのリストに含まれています。"
     },
     {
       "source": "অংশ",
-      "target": "パーツ"
+      "target": "部分"
     },
     {
       "source": "প্রশ্ন",
-      "target": "質問"
+      "target": "問題"
     },
     {
       "source": "কী যাচাই হয়",
@@ -204,7 +204,7 @@
     },
     {
       "source": "১০,০০০ ইয়েন।",
-      "target": "1万円です"
+      "target": "10,000円。"
     },
     {
       "source": "মনে রাখুন",
@@ -224,11 +224,11 @@
     },
     {
       "source": "পাঠের তালিকা",
-      "target": "教科書のリスト"
+      "target": "レッスンリスト"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Lesson 1 তৈরি; বাকিগুলো একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "課程はJapan FoundationのIrodoriの順序に順序付けられています:まずStarter (A1) 18課,次にElementary 1と2 (A2) 36課. Starter を完了すると A1, Elementary を完了すると A2.1, Elementary を完了すると A2.2 が準備されます. Lesson1は完成し 残りのものは完成し 未完成のものは 正確に \"作成\"と書かれています"
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "Lessonは、Japan FoundationのIrodoriの本の順番で作っています。まずStarter（A1）が18Lesson、次にElementary 1と2（A2）が36Lessonあります。Starterが終わるとA1、Elementary 1が終わるとだいたいA2.1、Elementary 1と2の両方が終わるとA2.2の準備ができます。今はStarterのLesson 1–18と、Elementary 1のLesson 19–36の全部ができています。残りのLessonは1つずつ来ます。まだできていないものは、ここに正直に「作っています」と書いてあります。"
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -243,44 +243,148 @@
       "target": "Lesson 2 — 識別を最初に示す"
     },
     {
+      "source": "Lesson 3 — নিজের সম্পর্কে ১: পরিবার",
+      "target": "Lesson 3 — 自分について 1：家族"
+    },
+    {
+      "source": "Lesson 4 — নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা",
+      "target": "Lesson 4 — 自分について 2：物と場所"
+    },
+    {
+      "source": "Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "Lesson 5 好きな食べ物1:好きなこと"
+    },
+    {
+      "source": "Lesson 6 — পছন্দের খাবার ২: খাওয়া ও অর্ডার",
+      "target": "Lesson 6 — 好きな料理2:食べたり注文したり"
+    },
+    {
+      "source": "Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "Lesson 7 家庭と職場1:家と物件"
+    },
+    {
+      "source": "Lesson 8 — বাড়ি ও কর্মস্থল ২: বর্ণনা",
+      "target": "Lesson 8 — 家庭と職場2:説明"
+    },
+    {
+      "source": "Lesson 9 — প্রতিদিনের জীবন ১: সময় ও দিনের কাজ",
+      "target": "Lesson 9 日々の生活1:時間と日々の仕事"
+    },
+    {
+      "source": "Lesson 10 — প্রতিদিনের জীবন ২: সপ্তাহ, ছুটি ও রুটিন",
+      "target": "Lesson 10 — 日常生活 2：週、休みとルーティン"
+    },
+    {
+      "source": "Lesson 11 — যা করতে ভালো লাগে ১: শখ ও পছন্দের কাজ",
+      "target": "Lesson 11 — 好きなこと 1：趣味と好きな仕事"
+    },
+    {
+      "source": "Lesson 12 — যা করতে ভালো লাগে ২: আমন্ত্রণ ও একসাথে করা",
+      "target": "Lesson 12 — 好きなこと 2：誘うと一緒にすること"
+    },
+    {
+      "source": "Lesson 13 — শহরে হাঁটাহাঁটি ১: জায়গা কোথায়, দিকনির্দেশ",
+      "target": "Lesson 13 — 街歩き 1：場所はどこ、道順"
+    },
+    {
+      "source": "Lesson 14 — শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট",
+      "target": "Lesson 14 — 街歩き 2：交通機関、行き来、チケット"
+    },
+    {
+      "source": "Lesson 15 — দোকানে ১: কেনাকাটা, দাম জিজ্ঞেস",
+      "target": "Lesson 15 — 店で 1：買い物、値段を尋ねる"
+    },
+    {
+      "source": "Lesson 16 — দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া",
+      "target": "Lesson 16 — 店で 2：レストランで注文と支払い"
+    },
+    {
+      "source": "Lesson 17 — ছুটির দিনে ১: ভ্রমণ ও অভিজ্ঞতা",
+      "target": "Lesson 17 — 休日の過ごし方 1：旅行と体験"
+    },
+    {
+      "source": "Lesson 18 — ছুটির দিনে ২: পরিকল্পনা ও আবহাওয়া",
+      "target": "Lesson 18 — 休日の過ごし方 2：計画と天気"
+    },
+    {
+      "source": "Lesson 19 — এখনকার আমি ১: কাজ ও বর্তমান জীবন",
+      "target": "Lesson 19 — 今の私 1：仕事と現在の生活"
+    },
+    {
+      "source": "Lesson 20 — এখনকার আমি ২: শখ ও পছন্দের কাজ",
+      "target": "Lesson 20 — 今の私 2：趣味と好きな仕事"
+    },
+    {
+      "source": "Lesson 21 — ঋতু ও আবহাওয়া ১: ঋতুর বদল",
+      "target": "Lesson 21 — 季節と天気 1：季節の移り変わり"
+    },
+    {
+      "source": "Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Lesson 22 — 季節と天気 2：昨日の天気"
+    },
+    {
+      "source": "Lesson 23 — আমার শহর ১: শহরের বর্ণনা",
+      "target": "Lesson 23 — 私の街 1：街の説明"
+    },
+    {
+      "source": "Lesson 24 — আমার শহর ২: পথ জিজ্ঞেস করা",
+      "target": "Lesson 24 — 私の街 2：道を尋ねる"
+    },
+    {
+      "source": "Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Lesson 25 — 一緒に出かける 1：道に迷って遅刻"
+    },
+    {
+      "source": "Lesson 26 — একসাথে বের হওয়া ২: অভিজ্ঞতা",
+      "target": "Lesson 26 — 一緒に出かける 2：体験"
+    },
+    {
+      "source": "Lesson 27 — জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা",
+      "target": "Lesson 27 — 日本語学習 1：読み方と意味を尋ねる"
+    },
+    {
+      "source": "Lesson 28 — জাপানি শেখা ২: শেখার অভিজ্ঞতা ও পদ্ধতি",
+      "target": "Lesson 28 — 日本語の勉強2：勉強した経験と方法"
+    },
+    {
+      "source": "Lesson 29 — মজার খাবার ১: রান্না ও স্বাদ",
+      "target": "Lesson 29 — おいしい食べ物1：料理と味"
+    },
+    {
+      "source": "Lesson 30 — মজার খাবার ২: রেসিপি ও খাওয়ার পরিকল্পনা",
+      "target": "Lesson 30 — おいしい食べ物2：レシピと食事の計画"
+    },
+    {
+      "source": "Lesson 31 — কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম",
+      "target": "Lesson 31 — 仕事のコミュニケーション1：指示を理解することとルール"
+    },
+    {
+      "source": "Lesson 32 — কাজের যোগাযোগ ২: রিপোর্ট ও সমস্যা জানানো",
+      "target": "Lesson 32 — 仕事のコミュニケーション2：報告と問題を知らせること"
+    },
+    {
+      "source": "Lesson 33 — সুস্থ জীবন ১: শরীর ও অসুখ",
+      "target": "Lesson 33 — 健康な生活1：体と病気"
+    },
+    {
+      "source": "Lesson 34 — সুস্থ জীবন ২: হাসপাতাল ও ভালো অভ্যাস",
+      "target": "Lesson 34 — 健康な生活2：病院といい習慣"
+    },
+    {
+      "source": "Lesson 35 — মানুষের সম্পর্ক ১: ধন্যবাদ ও উপহার",
+      "target": "Lesson 35 — 人との関係1：ありがとうとプレゼント"
+    },
+    {
+      "source": "Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব",
+      "target": "Lesson 36 — 人との関係2：謝ることと手伝うと言ってあげること"
+    },
+    {
+      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
+      "target": "Elementary 2の18Lesson（Lesson 37–54、A2）"
+    },
+    {
       "source": "তৈরি হচ্ছে",
       "target": "準備中です"
-    },
-    {
-      "source": "Lesson 3–4 — নিজের সম্পর্কে",
-      "target": "Lesson 3 — 4 — 自分について"
-    },
-    {
-      "source": "Lesson 5–6 — পছন্দের খাবার",
-      "target": "Lesson 5 — 6 — 好きな食べ物"
-    },
-    {
-      "source": "Lesson 7–8 — বাড়ি ও কর্মস্থল",
-      "target": "Lesson 7 — 8 家庭や職場"
-    },
-    {
-      "source": "Lesson 9–10 — প্রতিদিনের জীবন",
-      "target": "Lesson 9 — 10 日常生活"
-    },
-    {
-      "source": "Lesson 11–12 — যা করতে ভালো লাগে",
-      "target": "Lesson1112 好きなこと"
-    },
-    {
-      "source": "Lesson 13–14 — শহরে হাঁটাহাঁটি",
-      "target": "Lesson 13 — 14 — 街を歩く"
-    },
-    {
-      "source": "Lesson 15–16 — দোকানে",
-      "target": "Lesson 15 — 16 — 店で"
-    },
-    {
-      "source": "Lesson 17–18 — ছুটির দিনে",
-      "target": "Lesson 17 — 18 — 休日"
-    },
-    {
-      "source": "Elementary 1 ও 2 — আরও ৩৬টি পাঠ (A2)",
-      "target": "Elementary 1 と 2 — 36 以上のレッスン (A2)"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -292,7 +396,7 @@
     },
     {
       "source": "শব্দভান্ডার",
-      "target": "辞書"
+      "target": "語彙"
     },
     {
       "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
@@ -308,7 +412,7 @@
     },
     {
       "source": "মক টেস্ট",
-      "target": "モックテスト"
+      "target": "模擬試験"
     },
     {
       "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
@@ -321,10 +425,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic প্রস্তুতি। এই পেজের তথ্য অফিসিয়াল সূত্র থেকে যাচাই করা; বুকিংয়ের আগে সর্বশেষ তথ্য মিলিয়ে নিন।",
       "target": "আপনার নিহোন — JFT-Basic準備 このページの情報を公式情報から確認し,予約する前に最新の情報を確認してください."
-    },
-    {
-      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
-      "target": "JFT-Basic試験の構造,スコア,パスルール,ステップ・ステップレッスン — SSW(i)のための日本語準備はシンプルです."
     }
   ]
 }

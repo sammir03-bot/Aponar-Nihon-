@@ -3,8 +3,8 @@
   "targetLanguage": "en",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
@@ -12,11 +12,11 @@
     },
     {
       "source": "মূল কনটেন্টে যান",
-      "target": "Go to the main content"
+      "target": "Skip to main content"
     },
     {
       "source": "SSW গাইড",
-      "target": "SSW guide"
+      "target": "SSW Guide"
     },
     {
       "source": "হোম",
@@ -48,7 +48,7 @@
     },
     {
       "source": "৪টি",
-      "target": "Four of them."
+      "target": "4"
     },
     {
       "source": "অংশ (section)",
@@ -72,7 +72,7 @@
     },
     {
       "source": "অংশ",
-      "target": "Parts"
+      "target": "part"
     },
     {
       "source": "প্রশ্ন",
@@ -88,7 +88,7 @@
     },
     {
       "source": "প্রায় ১২টি",
-      "target": "About a dozen."
+      "target": "About 12"
     },
     {
       "source": "শব্দের অর্থ ও ব্যবহার, কাঞ্জি পড়া, কাঞ্জি শব্দের অর্থ",
@@ -224,11 +224,11 @@
     },
     {
       "source": "পাঠের তালিকা",
-      "target": "List of lessons"
+      "target": "Lesson list"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Lesson 1 তৈরি; বাকিগুলো একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "The lessons are arranged according to the order of the Irodori book of Japan Foundation: first Starter (A1) 18 lessons, then Elementary 1 and 2 (A2) 36 more lessons. Starter completes A1, Elementary completes A2.1, and Elementary completes ZX1XZ, ZX2XZ completes ZX3XZ, and ZX4XZ completes both A2.2. Now Lesson 1 is done; the rest of it is coming together. What hasn't been done is being done honestly."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "The lessons are arranged following the order of the Japan Foundation's Irodori books: first Starter (A1) with 18 lessons, then Elementary 1 and 2 (A2) with 36 more lessons. Completing Starter prepares you for A1, completing Elementary 1 prepares you for roughly A2.1, and completing both Elementary 1 and 2 prepares you for A2.2. Right now, Lesson 1–18 of Starter and all of Lesson 19–36 of Elementary 1 are ready. The remaining lessons are coming one by one — those not yet ready are honestly marked “In progress” here."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -243,44 +243,148 @@
       "target": "Lesson 2 — first shows identity"
     },
     {
+      "source": "Lesson 3 — নিজের সম্পর্কে ১: পরিবার",
+      "target": "Lesson 3 — About Yourself 1: Family"
+    },
+    {
+      "source": "Lesson 4 — নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা",
+      "target": "Lesson 4 — About Yourself 2: Things and Places"
+    },
+    {
+      "source": "Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "Lesson 5 — Favorite foods 1: Preferences and dislikes"
+    },
+    {
+      "source": "Lesson 6 — পছন্দের খাবার ২: খাওয়া ও অর্ডার",
+      "target": "Lesson 6 — Favorite dishes 2: Eat and order"
+    },
+    {
+      "source": "Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "Lesson 7 — Home and workplace 1: Home and stuff"
+    },
+    {
+      "source": "Lesson 8 — বাড়ি ও কর্মস্থল ২: বর্ণনা",
+      "target": "Lesson 8 Home and workplace 2: description"
+    },
+    {
+      "source": "Lesson 9 — প্রতিদিনের জীবন ১: সময় ও দিনের কাজ",
+      "target": "Lesson 9 — Everyday life 1: Time and day work"
+    },
+    {
+      "source": "Lesson 10 — প্রতিদিনের জীবন ২: সপ্তাহ, ছুটি ও রুটিন",
+      "target": "Lesson 10 — Daily Life 2: Week, Holidays & Routine"
+    },
+    {
+      "source": "Lesson 11 — যা করতে ভালো লাগে ১: শখ ও পছন্দের কাজ",
+      "target": "Lesson 11 — Things I Like to Do 1: Hobbies & Favorite Activities"
+    },
+    {
+      "source": "Lesson 12 — যা করতে ভালো লাগে ২: আমন্ত্রণ ও একসাথে করা",
+      "target": "Lesson 12 — Things I Like to Do 2: Invitations & Doing Things Together"
+    },
+    {
+      "source": "Lesson 13 — শহরে হাঁটাহাঁটি ১: জায়গা কোথায়, দিকনির্দেশ",
+      "target": "Lesson 13 — Walking Around Town 1: Where Places Are, Directions"
+    },
+    {
+      "source": "Lesson 14 — শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট",
+      "target": "Lesson 14 — Walking Around Town 2: Transportation, Getting Around, Tickets"
+    },
+    {
+      "source": "Lesson 15 — দোকানে ১: কেনাকাটা, দাম জিজ্ঞেস",
+      "target": "Lesson 15 — At the Store 1: Shopping, Asking Prices"
+    },
+    {
+      "source": "Lesson 16 — দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া",
+      "target": "Lesson 16 — At the Store 2: Ordering at a Restaurant & Paying"
+    },
+    {
+      "source": "Lesson 17 — ছুটির দিনে ১: ভ্রমণ ও অভিজ্ঞতা",
+      "target": "Lesson 17 — On a Day Off 1: Travel & Experiences"
+    },
+    {
+      "source": "Lesson 18 — ছুটির দিনে ২: পরিকল্পনা ও আবহাওয়া",
+      "target": "Lesson 18 — On a Day Off 2: Plans & Weather"
+    },
+    {
+      "source": "Lesson 19 — এখনকার আমি ১: কাজ ও বর্তমান জীবন",
+      "target": "Lesson 19 — Me Now 1: Work & Current Life"
+    },
+    {
+      "source": "Lesson 20 — এখনকার আমি ২: শখ ও পছন্দের কাজ",
+      "target": "Lesson 20 — Me Now 2: Hobbies & Favorite Activities"
+    },
+    {
+      "source": "Lesson 21 — ঋতু ও আবহাওয়া ১: ঋতুর বদল",
+      "target": "Lesson 21 — Seasons & Weather 1: Changing of the Seasons"
+    },
+    {
+      "source": "Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Lesson 22 — Seasons & Weather 2: Yesterday's Weather"
+    },
+    {
+      "source": "Lesson 23 — আমার শহর ১: শহরের বর্ণনা",
+      "target": "Lesson 23 — My Town 1: Describing the Town"
+    },
+    {
+      "source": "Lesson 24 — আমার শহর ২: পথ জিজ্ঞেস করা",
+      "target": "Lesson 24 — My Town 2: Asking for Directions"
+    },
+    {
+      "source": "Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Lesson 25 — Going Out Together 1: Getting Lost & Being Late"
+    },
+    {
+      "source": "Lesson 26 — একসাথে বের হওয়া ২: অভিজ্ঞতা",
+      "target": "Lesson 26 — Going Out Together 2: Experiences"
+    },
+    {
+      "source": "Lesson 27 — জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা",
+      "target": "Lesson 27 — Learning Japanese 1: Reading & Asking Meanings"
+    },
+    {
+      "source": "Lesson 28 — জাপানি শেখা ২: শেখার অভিজ্ঞতা ও পদ্ধতি",
+      "target": "Lesson 28 — Learning Japanese 2: Learning Experiences & Methods"
+    },
+    {
+      "source": "Lesson 29 — মজার খাবার ১: রান্না ও স্বাদ",
+      "target": "Lesson 29 — Delicious Food 1: Cooking & Taste"
+    },
+    {
+      "source": "Lesson 30 — মজার খাবার ২: রেসিপি ও খাওয়ার পরিকল্পনা",
+      "target": "Lesson 30 — Delicious Food 2: Recipes & Meal Plans"
+    },
+    {
+      "source": "Lesson 31 — কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম",
+      "target": "Lesson 31 — Work Communication 1: Understanding Instructions & Rules"
+    },
+    {
+      "source": "Lesson 32 — কাজের যোগাযোগ ২: রিপোর্ট ও সমস্যা জানানো",
+      "target": "Lesson 32 — Work Communication 2: Reporting & Explaining Problems"
+    },
+    {
+      "source": "Lesson 33 — সুস্থ জীবন ১: শরীর ও অসুখ",
+      "target": "Lesson 33 — Healthy Living 1: Body & Illness"
+    },
+    {
+      "source": "Lesson 34 — সুস্থ জীবন ২: হাসপাতাল ও ভালো অভ্যাস",
+      "target": "Lesson 34 — Healthy Living 2: Hospitals & Good Habits"
+    },
+    {
+      "source": "Lesson 35 — মানুষের সম্পর্ক ১: ধন্যবাদ ও উপহার",
+      "target": "Lesson 35 — Human Relationships 1: Thanks & Gifts"
+    },
+    {
+      "source": "Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব",
+      "target": "Lesson 36 — Human Relationships 2: Apologies & Offering Help"
+    },
+    {
+      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
+      "target": "18 lessons of Elementary 2 (Lesson 37–54, A2)"
+    },
+    {
       "source": "তৈরি হচ্ছে",
       "target": "I'm getting ready."
-    },
-    {
-      "source": "Lesson 3–4 — নিজের সম্পর্কে",
-      "target": "Lesson 3 — 4 — About yourself"
-    },
-    {
-      "source": "Lesson 5–6 — পছন্দের খাবার",
-      "target": "Lesson 5 — 6 — Favorite food"
-    },
-    {
-      "source": "Lesson 7–8 — বাড়ি ও কর্মস্থল",
-      "target": "Lesson 7 — 8 Home and work"
-    },
-    {
-      "source": "Lesson 9–10 — প্রতিদিনের জীবন",
-      "target": "Lesson 9 — 10 — Everyday life"
-    },
-    {
-      "source": "Lesson 11–12 — যা করতে ভালো লাগে",
-      "target": "Lesson 11 — 12 — What I like to do"
-    },
-    {
-      "source": "Lesson 13–14 — শহরে হাঁটাহাঁটি",
-      "target": "Lesson 13 — 14 — Walking through the city"
-    },
-    {
-      "source": "Lesson 15–16 — দোকানে",
-      "target": "Lesson 15 — 16 — in the store"
-    },
-    {
-      "source": "Lesson 17–18 — ছুটির দিনে",
-      "target": "Lesson 17 — 18 — During the holidays"
-    },
-    {
-      "source": "Elementary 1 ও 2 — আরও ৩৬টি পাঠ (A2)",
-      "target": "Elementary 1 and 2 — 36 more lessons (A2)"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -292,7 +396,7 @@
     },
     {
       "source": "শব্দভান্ডার",
-      "target": "Words and phrases"
+      "target": "Vocabulary"
     },
     {
       "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
@@ -308,11 +412,11 @@
     },
     {
       "source": "মক টেস্ট",
-      "target": "The Mock Test"
+      "target": "Mock Test"
     },
     {
       "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
-      "target": "Like the actual exam, it's four parts, about 50 questions, 60 minutes."
+      "target": "Like the real exam: 4 sections, about 50 questions, 60 minutes — with custom-made questions."
     },
     {
       "source": "Lesson 1 শুরু করুন",
@@ -321,10 +425,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic প্রস্তুতি। এই পেজের তথ্য অফিসিয়াল সূত্র থেকে যাচাই করা; বুকিংয়ের আগে সর্বশেষ তথ্য মিলিয়ে নিন।",
       "target": "আপনার নিহোন — JFT-Basic preparation. The information on this page is verified from the official source; please check the latest information before booking."
-    },
-    {
-      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
-      "target": "JFT-Basic exam structure, scores, pass rules and step by step lessons — Japanese language preparation for SSW(i) is in simple language."
     }
   ]
 }

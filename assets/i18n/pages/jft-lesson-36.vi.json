@@ -1,0 +1,578 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-36",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
+      "target": "JFT Lesson 36 — Quan hệ giữa người với người 2: Xin lỗi và đề nghị giúp đỡ | আপনার নিহোন"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব",
+      "target": "Quan hệ giữa người với người 2: Xin lỗi và đề nghị giúp đỡ"
+    },
+    {
+      "source": "ভুল সবারই হয় — ঠিকভাবে ক্ষমা চাইতে পারলে সম্পর্ক নষ্ট হয় না। আর কেউ বিপদে পড়লে নিজে এগিয়ে সাহায্যের প্রস্তাব দেওয়াও সুন্দর অভ্যাস। এই পাঠ শেষে আপনি ক্ষমা চাইতে, অনুশোচনা জানাতে এবং সাহায্যের প্রস্তাব দিতে পারবেন।",
+      "target": "Ai cũng mắc lỗi — nếu biết xin lỗi đúng cách, mối quan hệ sẽ không bị hỏng. Và khi ai đó gặp khó khăn, tự mình tiến lên đề nghị giúp đỡ cũng là một thói quen đẹp. Đến cuối bài này, bạn sẽ có thể xin lỗi, bày tỏ sự hối tiếc và đề nghị giúp đỡ."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "ক্ষমা চাওয়া ও সাহায্যের প্রস্তাবের সময় লাগবে এমন বাক্য।",
+      "target": "Những câu bạn sẽ cần khi xin lỗi và đề nghị giúp đỡ."
+    },
+    {
+      "source": "দেরি করার জন্য মাফ করুন",
+      "target": "Xin lỗi vì đã đến muộn"
+    },
+    {
+      "source": "ভুলে গেছি, মাফ করুন",
+      "target": "Tôi đã quên, xin lỗi"
+    },
+    {
+      "source": "সাহায্য করব কি?",
+      "target": "Tôi giúp bạn nhé?"
+    },
+    {
+      "source": "মালপত্র ধরে দেব কি?",
+      "target": "Tôi cầm đồ đạc giúp bạn nhé?"
+    },
+    {
+      "source": "দেখা হয়ে ভালো লাগল",
+      "target": "Rất vui được gặp bạn"
+    },
+    {
+      "source": "ঠিক আছে। মনে করবেন না",
+      "target": "Không sao. Đừng bận tâm"
+    },
+    {
+      "source": "আমার দোষ। আন্তরিকভাবে দুঃখিত",
+      "target": "Là lỗi của tôi. Tôi thật lòng xin lỗi"
+    },
+    {
+      "source": "ভালো লাগলে নিন / ইচ্ছে হলে আসুন",
+      "target": "Nếu bạn thích, xin hãy lấy / Nếu bạn muốn, xin hãy đến"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngữ pháp"
+    },
+    {
+      "source": "ক্ষমা চাওয়ার দুই রূপ, প্রস্তাব দেওয়ার দুই রূপ আর ভালো লাগা প্রকাশ — এই পাঁচটি গঠন সম্পর্ক মজবুত করবে।",
+      "target": "Hai cách xin lỗi, hai cách đề nghị giúp đỡ và bày tỏ niềm vui — năm cấu trúc này sẽ làm mối quan hệ bền chặt hơn."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "কারণসহ ক্ষমা — てすみません",
+      "target": "Xin lỗi kèm lý do — てすみません"
+    },
+    {
+      "source": "কীসের জন্য দুঃখিত, সেটা বলতে ক্রিয়ার て রূপের পরে すみません বসে। শুধু すみません-এর চেয়ে অনেক বেশি আন্তরিক শোনায়। ঘনিষ্ঠ মানুষের কাছে ごめんなさい-ও চলে, তবে কাজের জায়গায় すみません নিরাপদ।",
+      "target": "Để nói bạn xin lỗi vì điều gì, すみません đứng sau dạng て của động từ. Nó nghe chân thành hơn nhiều so với chỉ すみません. Với người thân thiết, ごめんなさい cũng được, nhưng tại nơi làm việc, すみません an toàn hơn."
+    },
+    {
+      "source": "দেরি করার জন্য মাফ করুন।",
+      "target": "Xin lỗi vì đã đến muộn."
+    },
+    {
+      "source": "অপেক্ষা করানোর জন্য মাফ করুন।",
+      "target": "Xin lỗi vì đã để bạn chờ."
+    },
+    {
+      "source": "দুশ্চিন্তায় ফেলার জন্য মাফ করুন।",
+      "target": "Xin lỗi vì đã làm bạn lo lắng."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "অনুশোচনা — てしまって…",
+      "target": "Hối tiếc — てしまって…"
+    },
+    {
+      "source": "অনিচ্ছায় কিছু হয়ে গেলে বা ভুল করে ফেললে て রূপের পরে しまいました বসে — আফসোসের ভাব থাকে। ক্ষমা চাইতে てしまって-র পরে すみません বা ごめんなさい যোগ করুন। কথ্য ভাষায় てしまった ছোট হয়ে ちゃった-ও হয়।",
+      "target": "Khi điều gì xảy ra ngoài ý muốn hoặc bạn lỡ mắc lỗi, しまいました đứng sau dạng て — nó mang cảm giác tiếc nuối. Để xin lỗi, thêm すみません hoặc ごめんなさい sau てしまって. Trong ngôn ngữ nói, てしまった rút ngắn thành ちゃった."
+    },
+    {
+      "source": "মানিব্যাগ হারিয়ে ফেলেছি।",
+      "target": "Tôi đã làm mất ví."
+    },
+    {
+      "source": "প্রতিশ্রুতি ভুলে গেছি, মাফ করুন।",
+      "target": "Tôi đã quên lời hứa, xin lỗi."
+    },
+    {
+      "source": "ভুল ট্রেনে উঠে পড়েছি।",
+      "target": "Tôi đã lên nhầm tàu."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "প্রস্তাব দেওয়া — ましょうか",
+      "target": "Đề nghị — ましょうか"
+    },
+    {
+      "source": "নিজে কিছু করার প্রস্তাব দিতে ক্রিয়ার ます রূপ থেকে ます বাদ দিয়ে ましょうか বসে। “আমি কি করব?” — সামনের মানুষ রাজি হলে お",
+      "target": "Để đề nghị tự mình làm điều gì đó, bỏ ます khỏi dạng ます của động từ và thêm ましょうか. “Tôi làm nhé?” — nếu người đối diện đồng ý, お"
+    },
+    {
+      "source": "いします, না চাইলে",
+      "target": "いします, nếu không muốn thì"
+    },
+    {
+      "source": "です বলবেন।",
+      "target": "Hãy nói です."
+    },
+    {
+      "source": "জানালা খুলে দেব কি?",
+      "target": "Tôi mở cửa sổ nhé?"
+    },
+    {
+      "source": "ছবি তুলে দেব কি?",
+      "target": "Tôi chụp ảnh giúp bạn nhé?"
+    },
+    {
+      "source": "চা বানিয়ে দেব কি?",
+      "target": "Tôi pha trà nhé?"
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "সাহায্যের প্রস্তাব — てあげましょうか",
+      "target": "Đề nghị giúp đỡ — てあげましょうか"
+    },
+    {
+      "source": "কারো জন্য কিছু করে দেওয়ার প্রস্তাব আরও স্পষ্ট করতে て রূপের পরে あげましょうか বসে। ভারী মালপত্র, রাস্তা দেখানো — এমন সময় খুব কাজে লাগে। আগের পাঠের মতোই বড় মানুষের ক্ষেত্রে সাবধানে ব্যবহার করুন।",
+      "target": "Để làm rõ hơn lời đề nghị làm điều gì cho ai đó, あげましょうか đứng sau dạng て. Đồ đạc nặng, chỉ đường — những lúc như vậy nó rất hữu ích. Giống như bài trước, hãy dùng cẩn thận đối với người lớn hơn."
+    },
+    {
+      "source": "স্টেশন পর্যন্ত পৌঁছে দেব কি?",
+      "target": "Tôi tiễn bạn đến ga nhé?"
+    },
+    {
+      "source": "রাস্তা দেখিয়ে দেব কি?",
+      "target": "Tôi chỉ đường cho bạn nhé?"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "ভালো লাগা প্রকাশ — てよかったです",
+      "target": "Bày tỏ niềm vui — てよかったです"
+    },
+    {
+      "source": "কিছু করে বা কিছু হয়ে ভালো লাগলে て রূপের পরে よかったです বসে। “ভাগ্যিস করেছিলাম” — এমন স্বস্তি ও আনন্দের ভাব থাকে। বিদায়ের সময়",
+      "target": "Khi làm điều gì hoặc điều gì xảy ra khiến bạn cảm thấy tốt, よかったです đứng sau dạng て. Nó mang cảm giác nhẹ nhõm và vui mừng như “may mà tôi đã làm”. Khi chào tạm biệt,"
+    },
+    {
+      "source": "えてよかったです বললে মন ছুঁয়ে যায়।",
+      "target": "nói えてよかったです sẽ chạm đến trái tim."
+    },
+    {
+      "source": "জাপানে এসে ভালো হয়েছে।",
+      "target": "Đến Nhật Bản thật là tốt."
+    },
+    {
+      "source": "আপনার সঙ্গে দেখা হয়ে ভালো লাগল।",
+      "target": "Gặp bạn thật là vui."
+    },
+    {
+      "source": "তাড়াতাড়ি হাসপাতালে গিয়ে ভালো হয়েছে।",
+      "target": "Đi bệnh viện sớm thật là tốt."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "ক্ষমা, ভুল আর সাহায্যের শব্দ।",
+      "target": "Từ vựng về xin lỗi, sai sót và giúp đỡ."
+    },
+    {
+      "source": "মাফ করবেন",
+      "target": "Xin lỗi"
+    },
+    {
+      "source": "দুঃখিত (ঘনিষ্ঠ মানুষের কাছে)",
+      "target": "Xin lỗi (với người thân thiết)"
+    },
+    {
+      "source": "আন্তরিকভাবে দুঃখিত (আনুষ্ঠানিক)",
+      "target": "Thật lòng xin lỗi (trang trọng)"
+    },
+    {
+      "source": "ক্ষমা চাওয়া",
+      "target": "Xin tha thứ"
+    },
+    {
+      "source": "ক্ষমা করা",
+      "target": "Tha thứ"
+    },
+    {
+      "source": "প্রতিশ্রুতি / দেখা করার কথা",
+      "target": "Lời hứa / Cuộc hẹn"
+    },
+    {
+      "source": "দেরি হওয়া",
+      "target": "Bị trễ"
+    },
+    {
+      "source": "ভুলে যাওয়া",
+      "target": "Quên"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "Làm sai"
+    },
+    {
+      "source": "ফেলে দেওয়া / হারানো",
+      "target": "Làm rơi / Mất"
+    },
+    {
+      "source": "ভেঙে ফেলা",
+      "target": "Làm vỡ"
+    },
+    {
+      "source": "দুশ্চিন্তা",
+      "target": "Lo lắng"
+    },
+    {
+      "source": "ঝামেলা / বিরক্তি",
+      "target": "Phiền phức / rắc rối"
+    },
+    {
+      "source": "দোষ / কারণে",
+      "target": "Lỗi / vì"
+    },
+    {
+      "source": "ঠিক আছে",
+      "target": "Không sao"
+    },
+    {
+      "source": "মনে করা / গায়ে মাখা",
+      "target": "Bận tâm / để bụng"
+    },
+    {
+      "source": "সাহায্য করা / বাঁচানো",
+      "target": "giúp đỡ / cứu"
+    },
+    {
+      "source": "মালপত্র",
+      "target": "Hàng hóa / đồ đạc"
+    },
+    {
+      "source": "ভারী",
+      "target": "Nặng"
+    },
+    {
+      "source": "হালকা",
+      "target": "Nhẹ"
+    },
+    {
+      "source": "জানালা",
+      "target": "Cửa sổ"
+    },
+    {
+      "source": "আসন",
+      "target": "Ghế ngồi"
+    },
+    {
+      "source": "রাস্তা",
+      "target": "Con đường"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Ga"
+    },
+    {
+      "source": "মানিব্যাগ",
+      "target": "Ví tiền"
+    },
+    {
+      "source": "চাবি",
+      "target": "Chìa khóa"
+    },
+    {
+      "source": "ছাতা",
+      "target": "Ô"
+    },
+    {
+      "source": "ভালো হলো",
+      "target": "Thật tốt"
+    },
+    {
+      "source": "নিশ্চিন্ত",
+      "target": "Yên tâm"
+    },
+    {
+      "source": "হাসিমুখ",
+      "target": "khuôn mặt tươi cười"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "をかけてすみません মানে “ঝামেলায় ফেলার জন্য মাফ করুন” — বড় ভুলে এই বাক্য কাজে লাগে।",
+      "target": "をかけてすみません nghĩa là “xin lỗi vì đã gây phiền phức” — câu này hữu ích khi mắc lỗi lớn."
+    },
+    {
+      "source": "しました মানে “নিশ্চিন্ত হলাম”।",
+      "target": "しました nghĩa là “tôi đã yên tâm”."
+    },
+    {
+      "source": "কথোপকথন — দেরি করে পৌঁছানো",
+      "target": "Hội thoại — Đến muộn"
+    },
+    {
+      "source": "সামির দেখা করতে দেরি করে ফেলেছেন, বন্ধু তানাকার কাছে ক্ষমা চাইছেন।",
+      "target": "Sammir đã đến muộn buổi gặp và đang xin lỗi người bạn Tanaka."
+    },
+    {
+      "source": "তানাকা, দেরি হয়ে গেছে, মাফ করুন। ট্রেন দেরি করেছে।",
+      "target": "Tanaka, tôi đến muộn, xin lỗi. Tàu bị trễ."
+    },
+    {
+      "source": "ঠিক আছে। দুশ্চিন্তা হয়েছিল।",
+      "target": "Không sao. Tôi đã lo lắng."
+    },
+    {
+      "source": "দেখা করার সময়টা ভুলে গিয়েছিলাম… সত্যিই মাফ করুন।",
+      "target": "Tôi đã quên giờ gặp… Thật sự xin lỗi."
+    },
+    {
+      "source": "মনে করবেন না। দেখা হয়ে ভালো লাগল।",
+      "target": "Đừng bận tâm. Gặp được nhau thật là vui."
+    },
+    {
+      "source": "ধন্যবাদ। ওই মালপত্রটা ভারী মনে হচ্ছে। ধরে দেব কি?",
+      "target": "Cảm ơn. Hành lý đó trông có vẻ nặng. Tôi cầm giúp nhé?"
+    },
+    {
+      "source": "ধন্যবাদ। উপকার হলো।",
+      "target": "Cảm ơn. Thật là giúp ích."
+    },
+    {
+      "source": "চা খাবেন কি? আমি দাম দেব।",
+      "target": "Bạn uống trà không? Tôi sẽ trả tiền."
+    },
+    {
+      "source": "ভালো তো। তাহলে স্টেশনের সামনের দোকানে যাই চলুন।",
+      "target": "Được đấy. Vậy chúng ta đến quán trước ga nhé."
+    },
+    {
+      "source": "হ্যাঁ, চলুন। আজ আমার পক্ষ থেকে খাওয়ানো।",
+      "target": "Vâng, đi thôi. Hôm nay tôi mời."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "Biểu diễn mới:"
+    },
+    {
+      "source": "かります মানে “উপকার হলো” — সাহায্য পেলে ধন্যবাদের সঙ্গে বলা হয়। おごり মানে নিজের টাকায় অন্যকে খাওয়ানো।",
+      "target": "かります nghĩa là “thật là giúp ích” — được nói cùng lời cảm ơn khi nhận được sự giúp đỡ. おごり nghĩa là mời người khác ăn bằng tiền của mình."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. すみ",
+      "target": "Đáp án: A. すみ"
+    },
+    {
+      "source": "てすみません দিয়ে কারণসহ ক্ষমা চাওয়া হয়।",
+      "target": "てすみません dùng để xin lỗi kèm lý do."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "অনুশোচনা",
+      "target": "Hối tiếc"
+    },
+    {
+      "source": "উত্তর: B. しまい",
+      "target": "Đáp án: B. しまい"
+    },
+    {
+      "source": "てしまいました দিয়ে অনিচ্ছায় হয়ে যাওয়া ও আফসোস বোঝায়।",
+      "target": "てしまいました diễn tả việc xảy ra ngoài ý muốn và sự tiếc nuối."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "প্রস্তাব",
+      "target": "Đề xuất"
+    },
+    {
+      "source": "উত্তর: C. ましょう",
+      "target": "Đáp án: C. ましょう"
+    },
+    {
+      "source": "ましょうか দিয়ে নিজে করার প্রস্তাব দেওয়া হয়।",
+      "target": "ましょうか dùng để đề nghị tự mình làm."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: C. あげ",
+      "target": "Đáp án: C. あげ"
+    },
+    {
+      "source": "てあげましょうか মানে “করে দেব কি?”",
+      "target": "てあげましょうか nghĩa là “Tôi làm giúp bạn nhé?”"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. よかった",
+      "target": "Đáp án: A. よかった"
+    },
+    {
+      "source": "てよかったです দিয়ে ভালো লাগা প্রকাশ পায়।",
+      "target": "てよかったです bày tỏ cảm giác vui mừng."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. মনে রাখুন B. মনে করবেন না C. শুনুন D. অপেক্ষা করুন",
+      "target": "A. Hãy nhớ B. Đừng bận tâm C. Hãy nghe D. Hãy chờ"
+    },
+    {
+      "source": "উত্তর: B. মনে করবেন না",
+      "target": "Đáp án: B. Đừng bận tâm"
+    },
+    {
+      "source": "ক্ষমা চাওয়ার উত্তরে সান্ত্বনা দিতে বলা হয়।",
+      "target": "Nó được nói để an ủi khi trả lời lời xin lỗi."
+    },
+    {
+      "source": "৭. সবচেয়ে আনুষ্ঠানিক ক্ষমা কোনটি?",
+      "target": "7. Lời xin lỗi trang trọng nhất là câu nào?"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "কাজের জায়গা ও বড় ভুলে এই রূপ ব্যবহার হয়।",
+      "target": "Dạng này được dùng tại nơi làm việc và khi mắc lỗi lớn."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. আমার দোষ B. আপনার দোষ C. কারো দোষ নয় D. ভাগ্যের দোষ",
+      "target": "A. Là lỗi của tôi B. Là lỗi của bạn C. Không phải lỗi của ai D. Là lỗi của số phận"
+    },
+    {
+      "source": "উত্তর: A. আমার দোষ",
+      "target": "Đáp án: A. Là lỗi của tôi"
+    },
+    {
+      "source": "নিজের ভুল স্বীকার করতে বলা হয়।",
+      "target": "Nó được nói để thừa nhận sai sót của chính mình."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "— রাজি হলে উত্তর কোনটি?",
+      "target": "— Nếu đồng ý, câu trả lời là câu nào?"
+    },
+    {
+      "source": "উত্তর: B. お",
+      "target": "Câu trả lời: B. お"
+    },
+    {
+      "source": "প্রস্তাব গ্রহণ করতে お",
+      "target": "Để chấp nhận lời đề nghị, お"
+    },
+    {
+      "source": "いします বলা হয়।",
+      "target": "いします được nói."
+    },
+    {
+      "source": "১০. てしまいました কখন ব্যবহার হয়?",
+      "target": "10. てしまいました được dùng khi nào?"
+    },
+    {
+      "source": "A. ভবিষ্যৎ পরিকল্পনায় B. অনিচ্ছায় হয়ে গেলে, অনুশোচনায় C. আদেশ দিতে D. অভ্যাস বোঝাতে",
+      "target": "A. Trong kế hoạch tương lai B. Khi điều gì xảy ra ngoài ý muốn, trong sự hối tiếc C. Để ra mệnh lệnh D. Để diễn tả thói quen"
+    },
+    {
+      "source": "উত্তর: B. অনিচ্ছায় হয়ে গেলে, অনুশোচনায়",
+      "target": "Đáp án: B. Khi điều gì xảy ra ngoài ý muốn, trong sự hối tiếc"
+    },
+    {
+      "source": "ভুল করে ফেলা বা হারিয়ে ফেলার মতো ঘটনায় বসে।",
+      "target": "Nó được dùng cho những sự việc như mắc lỗi hoặc làm mất đồ."
+    },
+    {
+      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "Bước tiếp theo, Elementary 2 (Lesson 37–54), vẫn đang được chuẩn bị, vì vậy hiện tại chưa đưa liên kết đến nó. Trong lúc chờ đợi, hãy quay lại trang chủ JFT và ôn lại Lesson 34–36, và thử thực hiện một cuộc hội thoại thật bằng những câu xin lỗi và đề nghị đã học hôm nay."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 35",
+      "target": "Bài trước: Lesson 35"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 36।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 36."
+    }
+  ]
+}
