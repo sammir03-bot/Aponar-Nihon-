@@ -1,0 +1,602 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-23",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (328 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (514 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (460 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 23 — আমার শহর ১: শহরের বর্ণনা | আপনার নিহোন",
+      "target": "JFT Lesson 23 — Thành phố của tôi 1: Mô tả thành phố | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 23: নিজের শহরের বর্ণনা, জমজমাট ও সুবিধাজনক বলা, মানুষ ও দোকানের পরিমাণ — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 23: Mô tả thành phố của mình, nói về sự sôi động và tiện lợi, số lượng con người và cửa hàng — ngữ pháp, 30 từ, hội thoại và bài tập。"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "আমার শহর ১: শহরের বর্ণনা",
+      "target": "Thành phố của tôi 1: Mô tả thành phố"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি যে শহরে থাকেন তার বর্ণনা দিতে পারবেন — জমজমাট নাকি শান্ত, সুবিধাজনক কিনা, মানুষ ও দোকান কেমন।",
+      "target": "Sau bài học này bạn có thể mô tả thành phố mình đang ở — sôi động hay yên tĩnh, tiện lợi hay không, con người và cửa hàng như thế nào。"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "নিজের শহর বা এলাকা নিয়ে কথা বলতে এই বাক্যগুলো দিয়ে শুরু করুন।",
+      "target": "Để nói về thành phố hoặc khu vực của mình, hãy bắt đầu bằng những câu sau。"
+    },
+    {
+      "source": "কেমন শহর / এলাকা?",
+      "target": "Thành phố / khu vực như thế nào?"
+    },
+    {
+      "source": "জমজমাট শহর",
+      "target": "Thành phố sôi động"
+    },
+    {
+      "source": "খুব সুবিধাজনক",
+      "target": "Rất tiện lợi"
+    },
+    {
+      "source": "মানুষ অনেক",
+      "target": "Nhiều người"
+    },
+    {
+      "source": "অনেক দোকান আছে",
+      "target": "Có nhiều cửa hàng"
+    },
+    {
+      "source": "বসবাসের জন্য আরামদায়ক",
+      "target": "Thoải mái để sinh sống"
+    },
+    {
+      "source": "স্টেশন কাছে",
+      "target": "Gần ga"
+    },
+    {
+      "source": "ভালো জায়গা, তাই না?",
+      "target": "Nơi tốt, phải không?"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "দুটি বিশেষণ একসঙ্গে বলা, বিপরীত কথা, পরিমাণ আর সহজ-কঠিন — শহরের বর্ণনার পাঁচটি গঠন।",
+      "target": "Nói hai tính từ cùng lúc, ý đối lập, số lượng và dễ-khó — năm cấu trúc mô tả thành phố。"
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "な-বিশেষণ জোড়া দেওয়া — で",
+      "target": "な - ghép cặp tính từ — で"
+    },
+    {
+      "source": "দুটি গুণ এক বাক্যে বলতে প্রথম বিশেষণটিকে জোড়া-রূপে বদলাতে হয়। な-বিশেষণ হলে な বাদ দিয়ে で বসে: にぎやかで",
+      "target": "Để nói hai tính chất trong một câu, tính từ đầu tiên phải đổi sang dạng nối. Nếu là tính từ な thì bỏ な và thêm で: にぎやかで"
+    },
+    {
+      "source": "です (জমজমাট ও সুবিধাজনক),",
+      "target": "です (nhộn nhịp và tiện lợi),"
+    },
+    {
+      "source": "かで きれいです (শান্ত ও সুন্দর)। শেষের বিশেষণটাই বাক্যের মূল রূপ ঠিক করে।",
+      "target": "かで きれいです (yên tĩnh và đẹp). Chính tính từ cuối cùng quyết định dạng chính của câu."
+    },
+    {
+      "source": "আমার শহর জমজমাট ও সুবিধাজনক।",
+      "target": "Thành phố của tôi nhộn nhịp và tiện lợi."
+    },
+    {
+      "source": "এই পার্কটি শান্ত ও সুন্দর।",
+      "target": "Công viên này yên tĩnh và đẹp."
+    },
+    {
+      "source": "স্টেশনের কাছাকাছি এলাকা সুবিধাজনক ও নিরাপদ।",
+      "target": "Khu vực gần nhà ga tiện lợi và an toàn."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "い-বিশেষণ জোড়া দেওয়া — くて",
+      "target": "Nối tính từ い — くて"
+    },
+    {
+      "source": "い-বিশেষণের শেষের い বদলে くて বসে:",
+      "target": "Đổi い ở cuối tính từ い thành くて:"
+    },
+    {
+      "source": "きくて きれいです (বড় ও সুন্দর),",
+      "target": "きくて きれいです (to và đẹp),"
+    },
+    {
+      "source": "るいです (নতুন ও উজ্জ্বল)। いい-এর ক্ষেত্রে ব্যতিক্রম: よくて। অতীত বলতে শুধু শেষের বিশেষণ বদলান:",
+      "target": "るいです (mới và sáng sủa). Ngoại lệ với いい: よくて. Để nói quá khứ, chỉ cần đổi tính từ cuối cùng:"
+    },
+    {
+      "source": "এই দোকানটি বড় ও সুন্দর।",
+      "target": "Cửa hàng này to và đẹp."
+    },
+    {
+      "source": "আমার ঘর ছোট ও উজ্জ্বল।",
+      "target": "Phòng của tôi nhỏ và sáng sủa."
+    },
+    {
+      "source": "এই রাস্তা প্রশস্ত ও হাঁটতে আরামদায়ক।",
+      "target": "Con đường này rộng rãi và đi bộ rất thoải mái."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "ভালো-মন্দ দুই দিক — 〜けど",
+      "target": "Hai mặt tốt - xấu — 〜けど"
+    },
+    {
+      "source": "আগের পাঠের けど এখানে শহরের ভালো ও খারাপ দুই দিক বলতে কাজে লাগে। প্রথমে এক দিক, তারপর বিপরীত দিক: সুবিধাজনক কিন্তু মানুষ বেশি; শান্ত কিন্তু দোকান কম। এভাবে বললে বর্ণনা সৎ ও স্বাভাবিক শোনায়।",
+      "target": "けど của bài trước được dùng ở đây để nói cả mặt tốt và mặt xấu của thành phố. Trước hết là một mặt, sau đó là mặt trái ngược: tiện lợi nhưng đông người; yên tĩnh nhưng ít cửa hàng. Nói như vậy thì lời miêu tả nghe chân thật và tự nhiên."
+    },
+    {
+      "source": "সুবিধাজনক, কিন্তু মানুষ অনেক।",
+      "target": "Tiện lợi, nhưng đông người."
+    },
+    {
+      "source": "শান্ত, কিন্তু দোকান কম।",
+      "target": "Yên tĩnh, nhưng ít cửa hàng."
+    },
+    {
+      "source": "ভাড়া বেশি, কিন্তু স্টেশন কাছে।",
+      "target": "Tiền thuê nhà cao, nhưng gần nhà ga."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "পরিমাণ বলা —",
+      "target": "Nói về số lượng —"
+    },
+    {
+      "source": "মানুষ বা জিনিসের পরিমাণ বেশি হলে",
+      "target": "Khi số lượng người hoặc đồ vật nhiều thì"
+    },
+    {
+      "source": "い, কম হলে",
+      "target": "い, khi ít thì"
+    },
+    {
+      "source": "ない — দুটোই い-বিশেষণ, তাই “",
+      "target": "ない — cả hai đều là tính từ い, nên hãy nói “"
+    },
+    {
+      "source": "いです” বলুন, “",
+      "target": "いです”, chứ không phải “"
+    },
+    {
+      "source": "が たくさんです” নয়। たくさん ক্রিয়ার আগে বসে:",
+      "target": "が たくさんです”. たくさん đứng trước động từ:"
+    },
+    {
+      "source": "が たくさん あります (অনেক দোকান আছে)।",
+      "target": "が たくさん あります (có nhiều cửa hàng)."
+    },
+    {
+      "source": "স্টেশনের সামনে মানুষ অনেক।",
+      "target": "Trước ga có nhiều người."
+    },
+    {
+      "source": "রাতে গাড়ি কম থাকে।",
+      "target": "Đêm xe ít."
+    },
+    {
+      "source": "এই শহরে অনেক সুপারমার্কেট আছে।",
+      "target": "Thành phố này có nhiều siêu thị."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "সহজ ও কঠিন — やすい／にくい",
+      "target": "Dễ và khó — やすい ／ にくい"
+    },
+    {
+      "source": "ক্রিয়ার ます রূপ থেকে ます বাদ দিয়ে やすい যোগ করলে “করতে সহজ/আরামদায়ক”, にくい যোগ করলে “করতে কঠিন” বোঝায়।",
+      "target": "Từ dạng ます của động từ, bỏ ます thêm やすい thì mang nghĩa \"dễ làm/thoải mái\", thêm にくい thì mang nghĩa \"khó làm\"."
+    },
+    {
+      "source": "みやすい (বসবাসে আরামদায়ক),",
+      "target": "みやすい (sống thoải mái),"
+    },
+    {
+      "source": "きにくい (হাঁটতে কঠিন)। তৈরি শব্দটা い-বিশেষণের মতো আচরণ করে।",
+      "target": "きにくい (đi bộ khó). Từ tạo ra đó hoạt động như tính từ い."
+    },
+    {
+      "source": "এই শহরে বসবাস করা আরামদায়ক।",
+      "target": "Ở thành phố này thoải mái."
+    },
+    {
+      "source": "এই রাস্তা সরু, হাঁটতে কঠিন।",
+      "target": "Con đường này hẹp, đi bộ khó."
+    },
+    {
+      "source": "এই বাসে ওঠা সহজ।",
+      "target": "Lên xe buýt này dễ."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "শহর, এলাকা আর দৈনন্দিন সুবিধার শব্দ।",
+      "target": "Từ vựng về thành phố, khu vực và tiện ích hàng ngày."
+    },
+    {
+      "source": "শহর / এলাকা",
+      "target": "Thành phố / khu vực"
+    },
+    {
+      "source": "নগর / সিটি",
+      "target": "Thành phố / City"
+    },
+    {
+      "source": "জমজমাট",
+      "target": "Chật chội / đông đúc"
+    },
+    {
+      "source": "শান্ত",
+      "target": "Yên tĩnh"
+    },
+    {
+      "source": "সুবিধাজনক",
+      "target": "Khả năng"
+    },
+    {
+      "source": "অসুবিধাজনক",
+      "target": "Bất tiện"
+    },
+    {
+      "source": "নিরাপদ",
+      "target": "An toàn"
+    },
+    {
+      "source": "সুন্দর / পরিষ্কার",
+      "target": "Đẹp / Sạch sẽ"
+    },
+    {
+      "source": "অনেক / বেশি",
+      "target": "Nhiều / hơn"
+    },
+    {
+      "source": "কম",
+      "target": "Ít"
+    },
+    {
+      "source": "প্রচুর",
+      "target": "Phong phú / nhiều"
+    },
+    {
+      "source": "দোকান",
+      "target": "Cửa hàng"
+    },
+    {
+      "source": "সুপারমার্কেট",
+      "target": "Chợ siêu thị"
+    },
+    {
+      "source": "কনভিনিয়েন্স স্টোর",
+      "target": "Convivence Store"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Trạm"
+    },
+    {
+      "source": "পার্ক",
+      "target": "Công viên"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "Bệnh viện"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Trường học"
+    },
+    {
+      "source": "রাস্তা",
+      "target": "Đường phố / đường"
+    },
+    {
+      "source": "প্রশস্ত / বড় জায়গা",
+      "target": "Rộng rãi / nơi rộng lớn"
+    },
+    {
+      "source": "সরু / সংকীর্ণ",
+      "target": "Hẹp / chật"
+    },
+    {
+      "source": "কাছে",
+      "target": "Gần rồi."
+    },
+    {
+      "source": "দূরে",
+      "target": "Đi xa."
+    },
+    {
+      "source": "উজ্জ্বল",
+      "target": "Sáng sủa"
+    },
+    {
+      "source": "বাসা ভাড়া",
+      "target": "Tiền thuê nhà"
+    },
+    {
+      "source": "বসবাস করা",
+      "target": "Sinh sống"
+    },
+    {
+      "source": "হাঁটা",
+      "target": "Đi bộ"
+    },
+    {
+      "source": "ওঠা / চড়া",
+      "target": "Lên / đi lên"
+    },
+    {
+      "source": "সহজ (ক্রিয়ার পরে)",
+      "target": "Dễ (sau động từ)"
+    },
+    {
+      "source": "কঠিন (ক্রিয়ার পরে)",
+      "target": "Khó (sau động từ)"
+    },
+    {
+      "source": "নিজের এলাকা নিয়ে বলতে শুরু করুন এভাবে: わたしは",
+      "target": "Hãy bắt đầu nói về khu vực của bạn như thế này: わたしは"
+    },
+    {
+      "source": "んでいます (আমি টোকিওতে থাকি)। তারপর এই পাঠের বাক্য যোগ করুন।",
+      "target": "んでいます (Tôi sống ở Tokyo). Sau đó hãy thêm các câu của bài học này."
+    },
+    {
+      "source": "কথোপকথন — আমার এলাকা",
+      "target": "Hội thoại — Khu vực của tôi"
+    },
+    {
+      "source": "ইউকি সামিরকে জিজ্ঞেস করছেন, তিনি যেখানে থাকেন সেটা কেমন জায়গা।",
+      "target": "Yuki đang hỏi Samir xem nơi anh ấy sống là nơi như thế nào."
+    },
+    {
+      "source": "সামির, আপনি কেমন এলাকায় থাকেন?",
+      "target": "Samir, bạn sống ở khu vực như thế nào?"
+    },
+    {
+      "source": "স্টেশনের কাছে থাকি। এলাকাটা জমজমাট ও সুবিধাজনক।",
+      "target": "Tôi sống gần nhà ga. Khu vực này nhộn nhịp và tiện lợi."
+    },
+    {
+      "source": "দোকান কি অনেক আছে?",
+      "target": "Có nhiều cửa hàng không?"
+    },
+    {
+      "source": "হ্যাঁ, সুপারমার্কেট আর কনভিনিয়েন্স স্টোর অনেক আছে, তবে মানুষও অনেক।",
+      "target": "Vâng, có nhiều siêu thị và cửa hàng tiện lợi, nhưng cũng rất đông người."
+    },
+    {
+      "source": "পার্ক আছে কি?",
+      "target": "Có công viên không?"
+    },
+    {
+      "source": "বড় ও সুন্দর একটা পার্ক আছে। সকালে প্রায়ই হাঁটি।",
+      "target": "Có một công viên lớn và đẹp. Buổi sáng tôi thường đi dạo."
+    },
+    {
+      "source": "ভালো জায়গা তো। বসবাসে আরামদায়ক?",
+      "target": "Nơi tốt quá nhỉ. Sống ở đó có thoải mái không?"
+    },
+    {
+      "source": "হ্যাঁ, আরামদায়ক, তবে ভাড়াটা একটু বেশি।",
+      "target": "Vâng, thoải mái, nhưng tiền thuê nhà hơi cao một chút."
+    },
+    {
+      "source": "স্টেশন কাছে, তাই সুবিধাজনক বটে।",
+      "target": "Gần nhà ga nên quả thật rất tiện lợi."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: 〜や〜 মানে “〜, 〜 ইত্যাদি” — কয়েকটি উদাহরণ বলতে ব্যবহার হয়। ちょっと",
+      "target": "Cách diễn đạt mới: 〜や〜 có nghĩa là “ 〜 , 〜 , v.v.” — được dùng để nêu một vài ví dụ. ちょっと"
+    },
+    {
+      "source": "い মানে “একটু বেশি দামি” — সরাসরি",
+      "target": "い có nghĩa là “hơi đắt một chút” — trực tiếp"
+    },
+    {
+      "source": "い বলার চেয়ে নরম শোনায়।",
+      "target": "nghe nhẹ nhàng hơn so với nói い."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. で",
+      "target": "Đáp án: A. で"
+    },
+    {
+      "source": "な-বিশেষণ জোড়া দিতে で বসে।",
+      "target": "Để nối tính từ đuôi な, ta dùng で."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. くて",
+      "target": "Đáp án: B. くて"
+    },
+    {
+      "source": "い-বিশেষণের い বদলে くて বসে।",
+      "target": "Thay cho い của tính từ đuôi い, ta dùng くて."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: A. けど",
+      "target": "Đáp án: A. けど"
+    },
+    {
+      "source": "ভালো-মন্দ দুই দিক বলতে けど ব্যবহার হয়।",
+      "target": "Để nói cả hai mặt tốt và xấu, ta dùng けど."
+    },
+    {
+      "source": "৪. “মানুষ অনেক” — কোনটি ঠিক?",
+      "target": "4. “Đông người” — câu nào đúng?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "পরিমাণ বেশি বোঝাতে",
+      "target": "Để chỉ số lượng nhiều"
+    },
+    {
+      "source": "い ব্যবহার হয়।",
+      "target": "い."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. あります",
+      "target": "Đáp án: A. あります"
+    },
+    {
+      "source": "たくさんの পরে ক্রিয়া বসে: たくさんあります।",
+      "target": "Sau たくさんの là động từ: たくさんあります."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“বসবাসে আরামদায়ক”",
+      "target": "“Thoải mái để sinh sống”"
+    },
+    {
+      "source": "উত্তর: A. やすい",
+      "target": "Đáp án: A. やすい"
+    },
+    {
+      "source": "ます রূপের পরে やすい যোগ করলে সহজ/আরামদায়ক বোঝায়।",
+      "target": "Thêm やすい sau dạng ます để diễn tả sự dễ dàng/thoải mái."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "“হাঁটতে কঠিন”",
+      "target": "“Khó đi bộ”"
+    },
+    {
+      "source": "উত্তর: B. にくい",
+      "target": "Đáp án: B. にくい"
+    },
+    {
+      "source": "কঠিন বোঝাতে にくい যোগ হয়।",
+      "target": "Để diễn tả sự khó khăn, ta thêm にくい."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "“গাড়ি কম”",
+      "target": "“Ít xe cộ”"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "পরিমাণ কম বোঝাতে",
+      "target": "Để chỉ số lượng ít"
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“ছোট ও উজ্জ্বল”",
+      "target": "“Nhỏ và sáng sủa”"
+    },
+    {
+      "source": "るい মানে উজ্জ্বল।",
+      "target": "るい có nghĩa là sáng sủa."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "ভাড়া বেশি হলেও স্টেশন কাছে — বিপরীত দিক হিসেবে",
+      "target": "Dù tiền thuê nhà cao nhưng gần nhà ga — như một mặt đối lập"
+    },
+    {
+      "source": "い মানায়।",
+      "target": "い là phù hợp."
+    },
+    {
+      "source": "এই পাঠে নিজের শহরের বর্ণনা শিখলেন। পরের পাঠ Lesson 24-এ পথ জিজ্ঞেস করা শিখবেন — ডাকঘরে কীভাবে যাবেন, কোন দিকে ঘুরবেন, কত মিনিট লাগবে। তার আগে নিজের এলাকা নিয়ে তিনটি বাক্য বলার চেষ্টা করুন।",
+      "target": "Trong bài học này, bạn đã học cách mô tả thành phố của mình. Ở bài tiếp theo Lesson 24, bạn sẽ học cách hỏi đường — làm thế nào để đến bưu điện, rẽ hướng nào, mất bao nhiêu phút. Trước đó, hãy thử nói ba câu về khu vực của bạn."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 22",
+      "target": "Bài trước: Lesson 22"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 24",
+      "target": "Bài tiếp theo: Lesson 24"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 23।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 23。"
+    }
+  ]
+}

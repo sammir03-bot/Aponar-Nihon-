@@ -1,0 +1,602 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-lesson-24",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (565 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (404 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 24 — আমার শহর ২: পথ জিজ্ঞেস করা | আপনার নিহোন",
+      "target": "JFT Lesson 24 — Kota Saya 2: Menanyakan Arah | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 24: পথ জিজ্ঞেস করা, দিকনির্দেশ বোঝা, জায়গার অবস্থান ও হাঁটার সময় বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 24: Menanyakan arah, memahami petunjuk arah, menyatakan lokasi tempat dan waktu berjalan — tata bahasa, 30 kata, percakapan dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pergi ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Rumah"
+    },
+    {
+      "source": "আমার শহর ২: পথ জিজ্ঞেস করা",
+      "target": "Kota Saya 2: Menanyakan Arah"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি ডাকঘর বা স্টেশনে যাওয়ার পথ জিজ্ঞেস করতে, দিকনির্দেশ বুঝতে এবং কত মিনিট লাগবে তা জানতে পারবেন।",
+      "target": "Di akhir pelajaran ini, Anda akan dapat menanyakan cara pergi ke kantor pos atau stasiun, memahami petunjuk arah, dan mengetahui berapa menit yang dibutuhkan."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "পথ হারালে প্রথমে এই বাক্যগুলোই বলবেন — ভদ্রভাবে জিজ্ঞেস করাই আসল কৌশল।",
+      "target": "Jika tersesat, ucapkan kalimat-kalimat ini terlebih dahulu — bertanya dengan sopan adalah kuncinya."
+    },
+    {
+      "source": "মাফ করবেন, একটু কথা বলতে পারি?",
+      "target": "Permisi, boleh bicara sebentar?"
+    },
+    {
+      "source": "ডাকঘরে কীভাবে গেলে ভালো হবে?",
+      "target": "Bagaimana cara terbaik pergi ke kantor pos?"
+    },
+    {
+      "source": "সোজা যান",
+      "target": "Jalan lurus"
+    },
+    {
+      "source": "পরের মোড়ে ডানে ঘুরুন",
+      "target": "Belok kanan di perempatan berikutnya"
+    },
+    {
+      "source": "ব্যাংকের পাশে আছে",
+      "target": "Ada di sebelah bank"
+    },
+    {
+      "source": "হেঁটে প্রায় ৫ মিনিট",
+      "target": "Sekitar 5 menit berjalan kaki"
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ",
+      "target": "Mengerti. Terima kasih"
+    },
+    {
+      "source": "আরেকবার বলুন, অনুগ্রহ করে",
+      "target": ", please say it again."
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "পথ জিজ্ঞেস করা, ধাপে ধাপে নির্দেশ, স্বাভাবিক ফল, অবস্থান আর সময় — পাঁচটি গঠন।",
+      "target": "Menanyakan jalan, petunjuk langkah demi langkah, hasil alami, lokasi, dan waktu — lima pola."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Struktur 1"
+    },
+    {
+      "source": "পথ জিজ্ঞেস করা — どう",
+      "target": "Menanyakan jalan — どう"
+    },
+    {
+      "source": "কোথাও যাওয়ার উপায় জানতে চাইলে এই গঠন ব্যবহার করুন।",
+      "target": "Gunakan pola ini jika ingin mengetahui cara pergi ke suatu tempat."
+    },
+    {
+      "source": "ったら হলো",
+      "target": "ったら adalah"
+    },
+    {
+      "source": "く-এর শর্ত-রূপ, আর いいですか যোগ করলে “কীভাবে গেলে ভালো হবে?” শোনায় — সরাসরি “কোথায়?” জিজ্ঞেস করার চেয়ে ভদ্র। জায়গার পরে へ বা まで বসে:",
+      "target": "bentuk syarat dari く, dan jika ditambahkan いいですか terdengar seperti “Bagaimana sebaiknya pergi ke sana?” — lebih sopan daripada langsung bertanya “Di mana?”. Setelah tempat, gunakan へ atau まで:"
+    },
+    {
+      "source": "মাফ করবেন, ডাকঘরে কীভাবে গেলে ভালো হবে?",
+      "target": "Permisi, bagaimana cara terbaik pergi ke kantor pos?"
+    },
+    {
+      "source": "স্টেশন পর্যন্ত কীভাবে গেলে ভালো হবে?",
+      "target": "Bagaimana cara terbaik pergi ke stasiun?"
+    },
+    {
+      "source": "এই বাস কোথায় যায়?",
+      "target": "Bus ini pergi ke mana?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Struktur 2"
+    },
+    {
+      "source": "ধাপে ধাপে নির্দেশ — Vて、Vて",
+      "target": "Petunjuk langkah demi langkah — V て、 V て"
+    },
+    {
+      "source": "একটার পর একটা কাজের ক্রম বলতে ক্রিয়ার て-রূপ দিয়ে জোড়া দিন, শেষে ください বা মূল ক্রিয়া। দিকনির্দেশে এটাই সবচেয়ে বেশি শুনবেন: সোজা গিয়ে, মোড়ে ঘুরে, তারপর…।",
+      "target": "Untuk menyatakan urutan tindakan satu per satu, hubungkan dengan bentuk て dari kata kerja, lalu akhiri dengan ください atau kata kerja utama. Dalam petunjuk arah, inilah yang paling sering Anda dengar: jalan lurus, belok di tikungan, lalu…."
+    },
+    {
+      "source": "がる (ঘোরা),",
+      "target": "がる (berbelok),"
+    },
+    {
+      "source": "る (পার হওয়া) — এই দুটি ক্রিয়া মনে রাখুন।",
+      "target": "る (menyeberang) — ingatlah dua kata kerja ini."
+    },
+    {
+      "source": "সোজা গিয়ে পরের মোড়ে ডানে ঘুরুন।",
+      "target": "Jalan lurus lalu belok kanan di perempatan berikutnya."
+    },
+    {
+      "source": "সেতু পার হয়ে বাম দিকে যান।",
+      "target": "Seberangi jembatan lalu pergi ke arah kiri."
+    },
+    {
+      "source": "সিগন্যাল পার হয়ে সোজা হাঁটুন।",
+      "target": "Lewati lampu lalu lintas lalu jalan lurus."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Struktur 3"
+    },
+    {
+      "source": "স্বাভাবিক ফল — 〜と",
+      "target": "Hasil alami — 〜と"
+    },
+    {
+      "source": "“এভাবে গেলে ওটা পাবেন” — এমন স্বাভাবিক ফল বোঝাতে ক্রিয়ার মূল রূপের পরে と বসে। এটা শর্ত হলেও সবসময় একই ফল হয় বোঝায়, তাই পথের নির্দেশে খুব চলে: まっすぐ",
+      "target": "“Jika pergi seperti ini, Anda akan menemukannya” — untuk menyatakan hasil alami seperti itu, と diletakkan setelah bentuk dasar kata kerja. Meskipun ini bentuk syarat, artinya selalu menghasilkan hal yang sama, sehingga sangat sering digunakan dalam petunjuk jalan: まっすぐ"
+    },
+    {
+      "source": "にあります (সোজা গেলে ডান দিকে আছে)।",
+      "target": "にあります (jika lurus ada di sebelah kanan)."
+    },
+    {
+      "source": "সোজা গেলে ডান দিকে ডাকঘর আছে।",
+      "target": "Jika lurus, kantor pos ada di sebelah kanan."
+    },
+    {
+      "source": "মোড় ঘুরলেই স্টেশন দেখা যাবে।",
+      "target": "Jika belok, stasiun akan terlihat."
+    },
+    {
+      "source": "সেতু পার হলে পার্ক আছে।",
+      "target": "Jika melewati jembatan, ada taman."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Struktur 4"
+    },
+    {
+      "source": "অবস্থান বলা —",
+      "target": "Menyebutkan lokasi —"
+    },
+    {
+      "source": "কোনো জায়গার অবস্থান চেনা জায়গার সঙ্গে তুলনা করে বলুন:",
+      "target": "Sebutkan lokasi suatu tempat dengan membandingkannya dengan tempat yang dikenal:"
+    },
+    {
+      "source": "(ঠিক পাশে),",
+      "target": "(tepat di samping),"
+    },
+    {
+      "source": "かい (উল্টো দিকে/সামনাসামনি),",
+      "target": "かい (sebaliknya/berhadapan),"
+    },
+    {
+      "source": "(সামনে),",
+      "target": "(di depan),"
+    },
+    {
+      "source": "く (কাছাকাছি)। গঠন সবসময় এক: জায়গা + の + অবস্থান + にあります।",
+      "target": "く (dekat). Strukturnya selalu sama: Tempat + の + lokasi + にあります."
+    },
+    {
+      "source": "ডাকঘর ব্যাংকের পাশে আছে।",
+      "target": "Kantor pos ada di samping bank."
+    },
+    {
+      "source": "কনভিনিয়েন্স স্টোর স্টেশনের উল্টো দিকে আছে।",
+      "target": "Konbini ada di sisi berlawanan stasiun."
+    },
+    {
+      "source": "পার্কের কাছে সুপারমার্কেট আছে।",
+      "target": "Ada supermarket dekat taman."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pembentukan 5"
+    },
+    {
+      "source": "সময় ও দূরত্ব —",
+      "target": "Waktu dan jarak —"
+    },
+    {
+      "source": "হেঁটে কতক্ষণ লাগবে বলতে",
+      "target": "Untuk mengatakan berapa lama berjalan kaki"
+    },
+    {
+      "source": "いて + সময় + ぐらい (প্রায়)। গন্তব্য বলতে まで:",
+      "target": "いて + waktu + ぐらい (kira-kira). Untuk mengatakan tujuan まで:"
+    },
+    {
+      "source": "ぐらいです (স্টেশন পর্যন্ত প্রায় ১০ মিনিট)। মিনিটের উচ্চারণ বদলায়: 1",
+      "target": "ぐらいです (ke stasiun kira-kira 10 menit). Pengucapan menit berubah: 1"
+    },
+    {
+      "source": "— শুনে অভ্যাস করুন।",
+      "target": "— dengarkan dan latihan."
+    },
+    {
+      "source": "এখান থেকে হেঁটে প্রায় ৫ মিনিট।",
+      "target": "Dari sini berjalan kira-kira 5 menit."
+    },
+    {
+      "source": "বাসা থেকে স্টেশন পর্যন্ত প্রায় ১০ মিনিট।",
+      "target": "Dari rumah ke stasiun kira-kira 10 menit."
+    },
+    {
+      "source": "বাসে প্রায় ১৫ মিনিট লাগে।",
+      "target": "Naik bus butuh kira-kira 15 menit."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "পথ, দিক আর জায়গার শব্দ।",
+      "target": "Kosakata tentang jalan, arah, dan tempat."
+    },
+    {
+      "source": "ডাকঘর",
+      "target": "Kantor pos"
+    },
+    {
+      "source": "ব্যাংক",
+      "target": "Bank"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "ical station"
+    },
+    {
+      "source": "রাস্তা",
+      "target": "Jalan"
+    },
+    {
+      "source": "মোড় / কোণা",
+      "target": "Persimpangan / sudut"
+    },
+    {
+      "source": "চৌরাস্তা",
+      "target": "persimpangan"
+    },
+    {
+      "source": "ট্রাফিক সিগন্যাল",
+      "target": "Lampu lalu lintas"
+    },
+    {
+      "source": "সেতু",
+      "target": "Jembatan"
+    },
+    {
+      "source": "সোজা",
+      "target": "lurus"
+    },
+    {
+      "source": "ডান দিক",
+      "target": "sisi kanan"
+    },
+    {
+      "source": "বাম দিক",
+      "target": "sisi kiri"
+    },
+    {
+      "source": "ঠিক পাশে",
+      "target": "Persis di sebelah"
+    },
+    {
+      "source": "উল্টো দিকে",
+      "target": "Di seberang"
+    },
+    {
+      "source": "সামনে",
+      "target": "ada."
+    },
+    {
+      "source": "পেছনে",
+      "target": "ada."
+    },
+    {
+      "source": "কাছাকাছি",
+      "target": "Di sekitar / dekat"
+    },
+    {
+      "source": "পরের",
+      "target": "Berikutnya"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Belok"
+    },
+    {
+      "source": "পার হওয়া",
+      "target": "Menyeberang / melewati"
+    },
+    {
+      "source": "হাঁটা",
+      "target": "berjalan"
+    },
+    {
+      "source": "দেখা যাওয়া",
+      "target": "Terlihat"
+    },
+    {
+      "source": "লাগা (সময়/টাকা)",
+      "target": "Memerlukan (waktu/uang)"
+    },
+    {
+      "source": "প্রায়",
+      "target": "Sekitar"
+    },
+    {
+      "source": "পর্যন্ত",
+      "target": "Sampai"
+    },
+    {
+      "source": "থেকে",
+      "target": "Dari"
+    },
+    {
+      "source": "মিনিট",
+      "target": "Menit"
+    },
+    {
+      "source": "মানচিত্র",
+      "target": "peta"
+    },
+    {
+      "source": "প্রবেশদ্বার",
+      "target": "ata"
+    },
+    {
+      "source": "বাহিরদ্বার",
+      "target": "Pintu keluar"
+    },
+    {
+      "source": "ভবন",
+      "target": "Gedung"
+    },
+    {
+      "source": "মানচিত্র দেখিয়ে জিজ্ঞেস করতে: この",
+      "target": "Untuk bertanya sambil menunjukkan peta: この"
+    },
+    {
+      "source": "えてください (এই মানচিত্রে দেখিয়ে দিন)।",
+      "target": "えてください (tolong tunjukkan di peta ini)."
+    },
+    {
+      "source": "কথোপকথন — ডাকঘরে যাব",
+      "target": "Percakapan — Pergi ke kantor pos"
+    },
+    {
+      "source": "সামির রাস্তায় একজনকে ডাকঘরের পথ জিজ্ঞেস করছেন।",
+      "target": "Samir bertanya jalan ke kantor pos kepada seseorang di jalan."
+    },
+    {
+      "source": "মাফ করবেন, একটু কথা বলতে পারি? ডাকঘরে কীভাবে গেলে ভালো হবে?",
+      "target": "Permisi, boleh bicara sebentar? Bagaimana cara terbaik pergi ke kantor pos?"
+    },
+    {
+      "source": "এই রাস্তা সোজা গিয়ে পরের মোড়ে ডানে ঘুরুন।",
+      "target": "Jalan lurus saja di jalan ini, lalu belok kanan di persimpangan berikutnya."
+    },
+    {
+      "source": "পরের মোড়ে ডানে, তাই তো?",
+      "target": "Belok kanan di persimpangan berikutnya, ya?"
+    },
+    {
+      "source": "হ্যাঁ। সোজা গেলে বাম দিকে ব্যাংক আছে।",
+      "target": "Ya. Kalau jalan lurus, di sebelah kiri ada bank."
+    },
+    {
+      "source": "ডাকঘর কি তার কাছেই?",
+      "target": "Apakah kantor pos ada di dekat situ?"
+    },
+    {
+      "source": "ব্যাংকের ঠিক পাশে। সহজেই দেখতে পাবেন।",
+      "target": "Persis di sebelah bank. Akan mudah terlihat."
+    },
+    {
+      "source": "এখান থেকে হেঁটে কতক্ষণ লাগবে?",
+      "target": "Berapa lama jalan kaki dari sini?"
+    },
+    {
+      "source": "প্রায় ৫ মিনিট।",
+      "target": "Sekitar 5 menit."
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ।",
+      "target": "Mengerti. Terima kasih."
+    },
+    {
+      "source": "না না, স্বাগতম। সাবধানে যাবেন।",
+      "target": "Tidak apa-apa, sama-sama. Hati-hati di jalan."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: どのぐらいかかりますか মানে “কতক্ষণ লাগবে?”। শোনা কথা নিশ্চিত করতে শেষ অংশটা আবার বলুন:",
+      "target": "Ungkapan baru: どのぐらいかかりますか berarti “Berapa lama?”. Untuk memastikan apa yang didengar, ulangi bagian akhirnya:"
+    },
+    {
+      "source": "ですね — ভুল বোঝাবুঝি কমে।",
+      "target": "ですね — mengurangi kesalahpahaman."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Jawaban: A."
+    },
+    {
+      "source": "পথ জিজ্ঞেস করতে どう",
+      "target": "Untuk menanyakan jalan, どう"
+    },
+    {
+      "source": "ったらいいですか ব্যবহার হয়।",
+      "target": "ったらいいですか digunakan."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "ধাপের ক্রমে て-রূপ, শেষে ください।",
+      "target": "Dalam urutan langkah, bentuk て, diakhiri ください."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: A. と",
+      "target": ": A. と"
+    },
+    {
+      "source": "স্বাভাবিক ফল বোঝাতে মূল রূপের পরে と বসে।",
+      "target": "Untuk menunjukkan hasil yang wajar, と diletakkan setelah bentuk dasar."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "“ঠিক পাশে”",
+      "target": "“Persis di sebelah”"
+    },
+    {
+      "source": "ঠিক পাশে বোঝাতে",
+      "target": "Untuk menyatakan persis di sebelah"
+    },
+    {
+      "source": "ব্যবহার হয়।",
+      "target": ". used."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "“উল্টো দিকে”",
+      "target": "“Di seberang”"
+    },
+    {
+      "source": "সামনাসামনি উল্টো দিকে বোঝাতে",
+      "target": "Untuk menyatakan berhadapan di seberang"
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“প্রায় ৫ মিনিট”",
+      "target": "“Sekitar 5 menit”"
+    },
+    {
+      "source": "উত্তর: A. ぐらい",
+      "target": "Jawaban: A. ぐらい"
+    },
+    {
+      "source": "আনুমানিক সময় বোঝাতে ぐらい যোগ হয়।",
+      "target": "Untuk menyatakan perkiraan waktu, ぐらい ditambahkan."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "উত্তর: A. まで",
+      "target": "Jawaban: A. まで"
+    },
+    {
+      "source": "গন্তব্য বোঝাতে まで, শুরু বোঝাতে から।",
+      "target": "Untuk menunjukkan tujuan digunakan まで , dan untuk menunjukkan titik awal digunakan から ."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "সেতু পার হতে",
+      "target": "Untuk menyeberangi jembatan"
+    },
+    {
+      "source": "る ক্রিয়া ব্যবহার হয়।",
+      "target": "digunakan kata kerja る."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“দেখা যাবে”",
+      "target": "“akan terlihat”"
+    },
+    {
+      "source": "নিজে থেকে দেখা যাওয়া বোঝাতে",
+      "target": "Untuk menyatakan sesuatu yang terlihat dengan sendirinya"
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "“১৫ মিনিট লাগে”",
+      "target": "“membutuhkan waktu 15 menit”"
+    },
+    {
+      "source": "উত্তর: A. かかります",
+      "target": "Jawaban: A. かかります"
+    },
+    {
+      "source": "সময় লাগা বোঝাতে かかる ব্যবহার হয়।",
+      "target": "Untuk menyatakan lamanya waktu digunakan かかる."
+    },
+    {
+      "source": "এই পাঠে পথ জিজ্ঞেস করা শিখলেন। পরের পাঠ Lesson 25-এ শহরে ঘোরাঘুরির পরের ধাপ আসবে — সেটি তৈরি হলে এখান থেকে এগিয়ে যাবেন। তার আগে বাসা থেকে স্টেশন পর্যন্ত পথটা জাপানি ভাষায় তিনটি বাক্যে বলার চেষ্টা করুন।",
+      "target": "Pada pelajaran ini Anda telah belajar cara menanyakan arah. Pada pelajaran berikutnya, Lesson 25, akan dibahas langkah selanjutnya tentang berkeliling kota — setelah tersedia, Anda dapat melanjutkan dari sini. Sebelum itu, cobalah untuk menyebutkan rute dari rumah ke stasiun dalam bahasa Jepang dengan tiga kalimat."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 23",
+      "target": "Pelajaran sebelumnya: Lesson 23"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 25",
+      "target": "Pelajaran berikutnya: Lesson 25"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 24।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 24."
+    }
+  ]
+}

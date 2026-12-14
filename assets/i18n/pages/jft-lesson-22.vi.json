@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-22",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (328 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (514 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (460 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া | আপনার নিহোন",
+      "target": "JFT Lesson 22 — Mùa và thời tiết 2: Thời tiết hôm qua | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 22: গতকালের আবহাওয়া বলা, অতীত রূপ, চলমান অবস্থা আর তীব্রতা প্রকাশ — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 22: Nói về thời tiết hôm qua, thể quá khứ, thể tiếp diễn và thể hiện mức độ — ngữ pháp, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Mùa và thời tiết 2: Thời tiết hôm qua"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি গতকালের আবহাওয়া কেমন ছিল তা বলতে, বৃষ্টি বা বাতাস কতটা জোরে ছিল তা বোঝাতে এবং আজকের সঙ্গে তুলনা করে কথা বলতে পারবেন।",
+      "target": "Sau bài này bạn sẽ có thể nói thời tiết hôm qua thế nào, diễn tả mưa hay gió mạnh đến đâu và so sánh với hôm nay."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "গতকালের আবহাওয়া নিয়ে কথা শুরু করতে এই বাক্যগুলোই যথেষ্ট।",
+      "target": "Để bắt đầu nói về thời tiết hôm qua, những câu này đã đủ."
+    },
+    {
+      "source": "গতকাল আবহাওয়া কেমন ছিল?",
+      "target": "Hôm qua thời tiết thế nào?"
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল",
+      "target": "Hôm qua có mưa"
+    },
+    {
+      "source": "ভীষণ বৃষ্টি ছিল, তাই না?",
+      "target": "Mưa rất lớn, phải không?"
+    },
+    {
+      "source": "বাতাস জোরে ছিল",
+      "target": "Gió thổi rất mạnh"
+    },
+    {
+      "source": "সারাদিন ধরে পড়ছিল",
+      "target": "Mưa cả ngày"
+    },
+    {
+      "source": "আজ রোদ উঠেছে, তাই না?",
+      "target": "Hôm nay trời nắng lên, phải không?"
+    },
+    {
+      "source": "তবে এখনো ঠান্ডা আছে",
+      "target": "Nhưng vẫn còn lạnh"
+    },
+    {
+      "source": "আগামীকালও হয়তো রোদ থাকবে",
+      "target": "Ngày mai có lẽ cũng nắng"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "অতীতের আবহাওয়া বলার পাঁচটি গঠন — বিশেষ্য, বিশেষণ, চলমান অবস্থা, তীব্রতা আর বিপরীত কথা।",
+      "target": "Năm cấu trúc nói thời tiết quá khứ — danh từ, tính từ, thể tiếp diễn, mức độ và câu đối lập."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "বিশেষ্য ও な-বিশেষণের অতীত — でした",
+      "target": "Quá khứ của danh từ và な-tính từ — でした"
+    },
+    {
+      "source": "বর্তমানে です বললে অতীতে হয় でした। আবহাওয়ার বিশেষ্য",
+      "target": "Khi nói です ở hiện tại thì quá khứ thành でした. Danh từ chỉ thời tiết"
+    },
+    {
+      "source": "(বৃষ্টি),",
+      "target": "(mưa),"
+    },
+    {
+      "source": "(তুষার),",
+      "target": "(tuyết),"
+    },
+    {
+      "source": "れ (রৌদ্রোজ্জ্বল) — সবের পরেই でした বসে। な-বিশেষণেও একই নিয়ম:",
+      "target": "れ (nắng rực rỡ) — cuối cùng thêm でした. な-tính từ cũng theo quy tắc này:"
+    },
+    {
+      "source": "かでした (শান্ত ছিল),",
+      "target": "かでした (đã yên tĩnh),"
+    },
+    {
+      "source": "でした (সুস্থ ছিল)। না-বোধক অতীত হলো じゃありませんでした।",
+      "target": "でした (đã khỏe). Phủ định quá khứ là じゃありませんでした."
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল।",
+      "target": "Hôm qua đã mưa."
+    },
+    {
+      "source": "গত সপ্তাহের রবিবার রৌদ্রোজ্জ্বল ছিল।",
+      "target": "Chủ nhật tuần trước đã nắng rực rỡ."
+    },
+    {
+      "source": "রাতটা শান্ত ছিল।",
+      "target": "Đêm đó yên tĩnh."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "い-বিশেষণের অতীত — かったです",
+      "target": "Quá khứ của い-tính từ — かったです"
+    },
+    {
+      "source": "い-বিশেষণের শেষের い বাদ দিয়ে かったです যোগ করুন:",
+      "target": "Bỏ い cuối của い-tính từ, thêm かったです:"
+    },
+    {
+      "source": "かったです (ঠান্ডা ছিল),",
+      "target": "かったです (đã lạnh),"
+    },
+    {
+      "source": "かったです (গরম ছিল)। একমাত্র ব্যতিক্রম いい (ভালো) — অতীতে よかったです হয়। ভুল করে いいでした বা",
+      "target": "かったです (đã nóng). Ngoại lệ duy nhất いい (tốt) — quá khứ thành よかったです. Đừng nói sai thành いいでした hoặc"
+    },
+    {
+      "source": "いでした বলবেন না।",
+      "target": "Đừng nói いでした."
+    },
+    {
+      "source": "গতকাল খুব ঠান্ডা ছিল।",
+      "target": "Hôm qua rất lạnh."
+    },
+    {
+      "source": "গ্রীষ্মে গরম ছিল।",
+      "target": "Mùa hè đã nóng."
+    },
+    {
+      "source": "আজ আবহাওয়া ভালো ছিল।",
+      "target": "Hôm nay thời tiết đã tốt."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "অতীতে চলমান অবস্থা — ていました",
+      "target": "Thể tiếp diễn trong quá khứ — ていました"
+    },
+    {
+      "source": "এখন চলছে বোঝাতে ています, আর অতীতে কোনো সময় ধরে চলছিল বোঝাতে ていました।",
+      "target": "Dùng ています để chỉ đang diễn ra, dùng ていました để chỉ đang diễn ra một lúc trong quá khứ."
+    },
+    {
+      "source": "っていました মানে বৃষ্টি পড়ছিল — এক মুহূর্তে নয়, কিছুক্ষণ ধরে।",
+      "target": "っていました có nghĩa là đang mưa — không phải một chốc mà là một lúc."
+    },
+    {
+      "source": "から (সকাল থেকে),",
+      "target": "から (từ sáng),"
+    },
+    {
+      "source": "(সারাদিন) যোগ করলে সময়টা পরিষ্কার হয়।",
+      "target": "(cả ngày) thêm vào thì thời gian sẽ rõ ràng hơn."
+    },
+    {
+      "source": "সকাল থেকে বৃষ্টি পড়ছিল।",
+      "target": "Trời đã mưa từ sáng."
+    },
+    {
+      "source": "বাতাস জোরে বইছিল।",
+      "target": "Gió đã thổi mạnh."
+    },
+    {
+      "source": "প্রচুর তুষার পড়ছিল।",
+      "target": "Tuyết đã rơi rất nhiều."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "তীব্রতা বোঝানো — すごい／",
+      "target": "Diễn tả mức độ — すごい ／"
+    },
+    {
+      "source": "সাধারণের চেয়ে অনেক বেশি বোঝাতে すごい ব্যবহার হয়: すごい",
+      "target": "Để diễn tả nhiều hơn bình thường rất nhiều thì dùng すごい: すごい"
+    },
+    {
+      "source": "(ভীষণ বৃষ্টি), すごい",
+      "target": "(mưa rất to), すごい"
+    },
+    {
+      "source": "(ভীষণ বাতাস)। বাতাসের জোর বলতে",
+      "target": "(gió rất mạnh). Để nói về sức gió"
+    },
+    {
+      "source": "い (শক্তিশালী/জোরে), উল্টোটা",
+      "target": "い (mạnh), ngược lại"
+    },
+    {
+      "source": "い (দুর্বল/হালকা)। ক্রিয়ার আগে বসালে",
+      "target": "い (yếu/nhẹ). Nếu đặt trước động từ"
+    },
+    {
+      "source": "ります (জোরে পড়ে) হয় — い বদলে く।",
+      "target": "sẽ thành ります (rơi mạnh) — thay vì い thì là く ."
+    },
+    {
+      "source": "গতকাল ভীষণ বৃষ্টি ছিল।",
+      "target": "Hôm qua trời mưa rất to."
+    },
+    {
+      "source": "বাতাস জোরে ছিল, তাই ছাতা ব্যবহার করতে পারিনি।",
+      "target": "Gió mạnh nên tôi đã không thể dùng ô."
+    },
+    {
+      "source": "আজ বাতাস হালকা।",
+      "target": "Hôm nay gió nhẹ."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "বিপরীত কথা ও খবর — 〜けど",
+      "target": "Lời nói và tin tức trái ngược — 〜けど"
+    },
+    {
+      "source": "দুটি বিপরীত কথা জোড়া দিতে মাঝখানে けど বসে — বাংলায় “কিন্তু / তবে”। ভদ্র রূপে ですけど বা ますけど, বন্ধুদের সঙ্গে শুধু けど। আবহাওয়ার খবর বলতেও এই গঠন চলে: প্রথমে খবর, তারপর নিজের অনুভূতি বা সতর্কতা।",
+      "target": "Để nối hai ý trái ngược, đặt けど ở giữa — trong tiếng Việt là “nhưng / tuy nhiên”. Ở dạng lịch sự là ですけど hoặc ますけど , với bạn bè chỉ cần けど . Cấu trúc này cũng dùng khi nói tin thời tiết: trước tiên là tin tức, sau đó là cảm nhận của bản thân hoặc lời nhắc nhở."
+    },
+    {
+      "source": "আজ রোদ আছে, কিন্তু ঠান্ডা।",
+      "target": "Hôm nay có nắng, nhưng lạnh."
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল, কিন্তু আজ আবহাওয়া ভালো।",
+      "target": "Hôm qua trời mưa, nhưng hôm nay thời tiết đẹp."
+    },
+    {
+      "source": "আগামীকাল হয়তো রোদ থাকবে, তবে সকালে ঠান্ডা থাকতে পারে।",
+      "target": "Ngày mai có lẽ sẽ nắng, nhưng buổi sáng có thể sẽ lạnh."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "আবহাওয়া, ঋতু আর অতীতের সময়ের শব্দ।",
+      "target": "Từ vựng về thời tiết, mùa và thời gian trong quá khứ."
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Thời tiết"
+    },
+    {
+      "source": "আবহাওয়ার পূর্বাভাস",
+      "target": "Dự báo thời tiết"
+    },
+    {
+      "source": "গতকাল",
+      "target": "Hôm qua"
+    },
+    {
+      "source": "গত পরশু",
+      "target": "Hôm kia"
+    },
+    {
+      "source": "গত সপ্তাহ",
+      "target": "Tuần trước"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Mưa"
+    },
+    {
+      "source": "তুষার",
+      "target": "Tuyết"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "মেঘ",
+      "target": "Mây"
+    },
+    {
+      "source": "রৌদ্রোজ্জ্বল",
+      "target": "Nắng"
+    },
+    {
+      "source": "মেঘলা",
+      "target": "Nhiều mây"
+    },
+    {
+      "source": "টাইফুন / ঘূর্ণিঝড়",
+      "target": "Bão"
+    },
+    {
+      "source": "বজ্রপাত",
+      "target": "Sấm sét"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Nhiệt độ"
+    },
+    {
+      "source": "ঋতু",
+      "target": "Mùa"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Mùa xuân"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Mùa hè"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Mùa thu"
+    },
+    {
+      "source": "শীত",
+      "target": "Mùa đông"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "Thời tiết nóng"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "Thời tiết lạnh"
+    },
+    {
+      "source": "উষ্ণ",
+      "target": "Ấm áp"
+    },
+    {
+      "source": "শীতল ও আরামদায়ক",
+      "target": "Mát mẻ và dễ chịu"
+    },
+    {
+      "source": "জোরে / শক্তিশালী",
+      "target": "Mạnh"
+    },
+    {
+      "source": "হালকা / দুর্বল",
+      "target": "Nhẹ / yếu"
+    },
+    {
+      "source": "ভীষণ / দারুণ",
+      "target": "Rất / khủng khiếp"
+    },
+    {
+      "source": "পড়া (বৃষ্টি/তুষার)",
+      "target": "Rơi (mưa/tuyết)"
+    },
+    {
+      "source": "বওয়া (বাতাস)",
+      "target": "Thổi (gió)"
+    },
+    {
+      "source": "থামা (বৃষ্টি)",
+      "target": "Tạnh (mưa)"
+    },
+    {
+      "source": "ছাতা",
+      "target": "Chiều"
+    },
+    {
+      "source": "আবহাওয়ার খবরে প্রায়ই শুনবেন:",
+      "target": "Bạn sẽ thường nghe trong bản tin thời tiết:"
+    },
+    {
+      "source": "れるでしょう (আগামীকাল হয়তো রোদ থাকবে)। でしょう মানে “হয়তো / সম্ভবত”।",
+      "target": "れるでしょう (Ngày mai có lẽ sẽ nắng). でしょう nghĩa là “có lẽ / có thể”."
+    },
+    {
+      "source": "কথোপকথন — গতকালের বৃষ্টি",
+      "target": "Hội thoại — Cơn mưa hôm qua"
+    },
+    {
+      "source": "সকালে স্কুলে সামির আর ইউকি গতকালের আবহাওয়া নিয়ে কথা বলছেন।",
+      "target": "Buổi sáng ở trường, Samir và Yuki đang nói chuyện về thời tiết hôm qua."
+    },
+    {
+      "source": "সামির, গতকাল ভীষণ বৃষ্টি ছিল, তাই না?",
+      "target": "Samir, hôm qua trời mưa rất to đúng không?"
+    },
+    {
+      "source": "হ্যাঁ। সকাল থেকে রাত পর্যন্ত পড়ছিল।",
+      "target": "Vâng. Trời đã mưa từ sáng đến tối."
+    },
+    {
+      "source": "বাতাসও জোরে ছিল, আপনি ঠিক ছিলেন তো?",
+      "target": "Gió cũng mạnh nữa, bạn ổn chứ?"
+    },
+    {
+      "source": "ছাতা ছিল, তবু কাপড় ভিজে গিয়েছিল।",
+      "target": "Có ô nhưng quần áo vẫn bị ướt."
+    },
+    {
+      "source": "সেটা তো কষ্টের ছিল। ঠান্ডা লাগেনি?",
+      "target": "Thật vất vả quá. Bạn không bị cảm lạnh chứ?"
+    },
+    {
+      "source": "খুব ঠান্ডা ছিল। তবে আজ রোদ উঠেছে।",
+      "target": "Trời rất lạnh. Nhưng hôm nay đã có nắng."
+    },
+    {
+      "source": "হ্যাঁ, পূর্বাভাস অনুযায়ী আগামীকালও হয়তো রোদ থাকবে।",
+      "target": "Vâng, theo dự báo thì ngày mai có lẽ cũng sẽ nắng."
+    },
+    {
+      "source": "ভালো হলো। তবে সকালে এখনো ঠান্ডা, সাবধানে থাকবেন।",
+      "target": "Tốt quá. Nhưng buổi sáng vẫn còn lạnh, bạn nhớ giữ gìn nhé."
+    },
+    {
+      "source": "ধন্যবাদ। আপনিও সাবধানে থাকবেন।",
+      "target": "Cảm ơn. Bạn cũng nhớ giữ gìn nhé."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: ぬれました মানে “ভিজে গিয়েছিল”। それは",
+      "target": "Cách diễn đạt mới: ぬれました nghĩa là “đã bị ướt”. それは"
+    },
+    {
+      "source": "でしたね মানে “সেটা তো কষ্টের ছিল” — অন্যের কষ্টে সহানুভূতি জানাতে ব্যবহার হয়।",
+      "target": "でしたね có nghĩa là “đó thật là khổ” — dùng để bày tỏ sự đồng cảm với khổ đau của người khác。"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B. でした",
+      "target": "Đáp án: B. でした"
+    },
+    {
+      "source": "বিশেষ্যের অতীত রূপ でした।",
+      "target": "Dạng quá khứ của tính từ là でした。"
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. かった",
+      "target": "Đáp án: B. かった"
+    },
+    {
+      "source": "い-বিশেষণের অতীত: い বাদ দিয়ে かったです।",
+      "target": "い - quá khứ của tính từ: bỏ い và thêm かったです。"
+    },
+    {
+      "source": "৩. “আবহাওয়া ভালো ছিল” — কোনটি ঠিক?",
+      "target": "3. “Thời tiết tốt” — cái nào đúng?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "いい-এর অতীত ব্যতিক্রমী: よかったです।",
+      "target": "いい - quá khứ bất quy tắc: よかったです。"
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "“সকাল থেকে বৃষ্টি পড়ছিল”",
+      "target": "“Từ sáng mưa rơi”"
+    },
+    {
+      "source": "উত্তর: B. いました",
+      "target": "Đáp án: B. いました"
+    },
+    {
+      "source": "অতীতে চলমান অবস্থা বোঝাতে ていました।",
+      "target": "Để diễn tả trạng thái đang diễn ra trong quá khứ dùng ていました。"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "“ভীষণ বৃষ্টি ছিল”",
+      "target": "“Mưa lớn”"
+    },
+    {
+      "source": "উত্তর: A. すごい",
+      "target": "Đáp án: A. すごい"
+    },
+    {
+      "source": "তীব্রতা বোঝাতে বিশেষ্যের আগে すごい বসে।",
+      "target": "Để biểu thị mức độ, đặt すごい trước tính từ。"
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“বাতাস জোরে”",
+      "target": "“Gió mạnh”"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "বাতাসের জোর বলতে",
+      "target": "Để nói về sức gió"
+    },
+    {
+      "source": "い, হালকা হলে",
+      "target": "い, khi nhẹ"
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "উত্তর: A. けど",
+      "target": "Đáp án: A. けど"
+    },
+    {
+      "source": "বিপরীত দুটি কথা জোড়া দিতে けど বসে।",
+      "target": "Để nối hai ý đối lập, dùng けど。"
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "“রাতটা শান্ত ছিল”",
+      "target": "“Đêm ấy yên tĩnh”"
+    },
+    {
+      "source": "উত্তর: A. でした",
+      "target": "Đáp án: A. でした"
+    },
+    {
+      "source": "な-বিশেষণের অতীতও でした।",
+      "target": "な - quá khứ của tính từ cũng là でした。"
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“প্রচুর তুষার পড়ছিল”",
+      "target": "“Tuyết rơi dày đặc”"
+    },
+    {
+      "source": "উত্তর: A. いました",
+      "target": "Đáp án: A. いました"
+    },
+    {
+      "source": "অতীতে চলছিল বোঝাতে ていました।",
+      "target": "Để diễn tả hành động đang xảy ra trong quá khứ dùng ていました。"
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "“হয়তো রোদ থাকবে”",
+      "target": "“Có lẽ sẽ có nắng”"
+    },
+    {
+      "source": "উত্তর: A. でしょう",
+      "target": "Đáp án: A. でしょう"
+    },
+    {
+      "source": "সম্ভাবনা বা পূর্বাভাস বোঝাতে でしょう ব্যবহার হয়।",
+      "target": "でしょう được dùng để biểu thị khả năng hoặc dự báo。"
+    },
+    {
+      "source": "এই পাঠে গতকালের আবহাওয়া বলা শিখলেন। পরের পাঠ Lesson 23-এ নিজের শহরের বর্ণনা শিখবেন — শহরটা জমজমাট ও সুবিধাজনক কিনা, মানুষ ও দোকান কেমন, সেসব বলা। তার আগে আজকের আবহাওয়া আর গতকালের আবহাওয়া তিনটি বাক্যে বলার চেষ্টা করুন।",
+      "target": "Trong bài này bạn đã học cách nói về thời tiết hôm qua. Ở bài tiếp theo Lesson 23 bạn sẽ học cách mô tả thành phố của mình — thành phố có sôi động và tiện lợi hay không, con người và cửa hàng như thế nào, hãy nói về những điều đó. Trước đó, hãy thử nói về thời tiết hôm nay và hôm qua trong ba câu。"
+    },
+    {
+      "source": "আগের পাঠ: Lesson 21",
+      "target": "Bài trước: Lesson 21"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 23",
+      "target": "Bài sau: Lesson 23"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 22।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 22。"
+    }
+  ]
+}

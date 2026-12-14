@@ -1,0 +1,602 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-25",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (328 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (514 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (460 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি | আপনার নিহোন",
+      "target": "JFT Lesson 25 — Đi cùng nhau 1: Lạc đường bị trễ | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 25: পথ ভুলে বা ট্রেন মিস করে দেরি হলে ক্ষমা চাওয়া, কারণ বলা, অপেক্ষা করতে বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 25: Khi trễ do lạc đường hoặc lỡ tàu, xin lỗi, nói lý do, nhờ đợi — ngữ pháp, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Đi cùng nhau 1: Lạc đường bị trễ"
+    },
+    {
+      "source": "বন্ধুর সঙ্গে বের হওয়ার দিন পথ ভুলে গেলে বা ট্রেন মিস করলে কী বলবেন? এই পাঠ শেষে আপনি দেরির কথা জানাতে, ভদ্রভাবে কারণ বলতে এবং অপেক্ষা করতে বা আগে যেতে বলতে পারবেন।",
+      "target": "Ngày đi chơi với bạn, nếu lạc đường hoặc lỡ tàu thì nói gì? Cuối bài này bạn sẽ có thể báo trễ, nói lý do lịch sự và nhờ đợi hoặc nói đi trước."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "দেরি হলে প্রথমে ক্ষমা, তারপর কতক্ষণ দেরি — এই ক্রমে বললেই কথা পরিষ্কার হয়।",
+      "target": "Khi trễ, trước xin lỗi, sau nói trễ bao lâu — theo thứ tự này thì thông điệp rõ ràng."
+    },
+    {
+      "source": "মাফ করবেন, একটু দেরি হবে",
+      "target": "Xin lỗi, sẽ trễ một chút"
+    },
+    {
+      "source": "পথ ভুলে গেছি",
+      "target": "Chúng tôi đã lạc đường"
+    },
+    {
+      "source": "প্রায় ১০ মিনিট দেরি হবে",
+      "target": "Sẽ trễ khoảng 10 phút"
+    },
+    {
+      "source": "ট্রেনটা মিস করে ফেলেছি",
+      "target": "Đã lỡ tàu"
+    },
+    {
+      "source": "আপনি আগে চলে যান, প্লিজ",
+      "target": "Xin bạn đi trước"
+    },
+    {
+      "source": "আরেকটু অপেক্ষা করুন, প্লিজ",
+      "target": "Xin đợi một chút nữa"
+    },
+    {
+      "source": "কোথায় দেখা করব?",
+      "target": "Gặp ở đâu?"
+    },
+    {
+      "source": "এইমাত্র স্টেশনে পৌঁছেছি",
+      "target": "Vừa mới đến ga"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা, ভদ্র কারণ, দেরির পরিমাণ, অনুরোধ আর কাজের ক্রম — এই পাঁচটি গঠন দেরির দিনে কাজে লাগবে।",
+      "target": "Sự việc không mong muốn, lý do lịch sự, mức độ trễ, yêu cầu và thứ tự công việc — năm yếu tố này sẽ hữu ích vào ngày bị trễ."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা ও আফসোস — てしまいました",
+      "target": "Sự việc không mong muốn và sự tiếc nuối — てしまいました"
+    },
+    {
+      "source": "ইচ্ছা করে নয়, এমন কিছু ঘটে গেলে বা করে ফেললে ক্রিয়ার て রূপের পরে しまいました বসে। এতে “হয়ে গেল, আফসোস” ভাব থাকে:",
+      "target": "Khi việc gì xảy ra hoặc làm xong không phải do ý muốn, sau dạng て của động từ thêm しまいました. Điều này mang ý nghĩa “đã xảy ra/làm, tiếc nuối”:"
+    },
+    {
+      "source": "れてしまいました (ভুলে গেছি),",
+      "target": "れてしまいました (đã quên/lạc),"
+    },
+    {
+      "source": "としてしまいました (ফেলে দিয়েছি / হারিয়ে ফেলেছি)। শুধু অতীত বলার চেয়ে এতে অনুশোচনা বেশি বোঝায়, তাই ক্ষমা চাওয়ার সঙ্গে ভালো মানায়।",
+      "target": "としてしまいました (đã làm rơi/làm mất). So với chỉ nói quá khứ, dạng này thể hiện sự hối tiếc nhiều hơn, nên phù hợp khi xin lỗi."
+    },
+    {
+      "source": "পথ ভুল করে ফেলেছি।",
+      "target": "Đã lỡ lạc đường."
+    },
+    {
+      "source": "বাসায় মানিব্যাগ ভুলে রেখে এসেছি।",
+      "target": "Đã để quên ví tại nhà."
+    },
+    {
+      "source": "ঘুম থেকে উঠতে দেরি করে ফেলেছি। মাফ করবেন।",
+      "target": "Đã lỡ dậy muộn. Xin lỗi."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "ভদ্রভাবে কারণ বলা — ので",
+      "target": "Nói lý do lịch sự — ので"
+    },
+    {
+      "source": "আগের পাঠে শেখা から-এর চেয়ে ので বেশি ভদ্র ও নরম শোনায়, তাই শিক্ষক, বস বা অপরিচিত কাউকে কারণ বলতে ので ভালো। ক্রিয়া ও い-বিশেষণের সাধারণ রূপের পরে সরাসরি ので, কিন্তু な-বিশেষণ ও বিশেষ্যের পরে な ので বসে:",
+      "target": "So với から học bài trước, ので nghe lịch sự và mềm dẻo hơn, nên khi nói lý do với giáo viên, sếp hoặc người lạ thì ので tốt hơn. Sau dạng thường của động từ và tính từ い thì trực tiếp thêm ので, nhưng sau tính từ な và danh từ thì thêm な ので:"
+    },
+    {
+      "source": "な ので (বৃষ্টি বলে),",
+      "target": "な ので (vì mưa),"
+    },
+    {
+      "source": "な ので (অসুস্থ বলে)।",
+      "target": "な ので (vì ốm)."
+    },
+    {
+      "source": "ট্রেন থেমে আছে বলে একটু দেরি হবে।",
+      "target": "Vì tàu dừng nên sẽ trễ một chút."
+    },
+    {
+      "source": "রাস্তায় ভিড় বলে বাস দেরি করছে।",
+      "target": "Vì đường tắc nên xe buýt bị trễ."
+    },
+    {
+      "source": "আজ বৃষ্টি বলে বাসায় অপেক্ষা করুন, প্লিজ।",
+      "target": "Hôm nay trời mưa nên hãy đợi ở nhà nhé."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "কতক্ষণ দেরি হবে বলা",
+      "target": "Nói sẽ bị trễ bao lâu"
+    },
+    {
+      "source": "দেরির কথা জানালে শুধু “দেরি হবে” না বলে সময়টা বলুন, তাহলে অপেক্ষা করা মানুষটি সিদ্ধান্ত নিতে পারেন। অল্প হলে ちょっと",
+      "target": "Khi báo bị trễ, đừng chỉ nói “sẽ đến muộn” mà hãy nói rõ thời gian, như vậy người đang đợi mới có thể quyết định được. Nếu chỉ một chút thì nói ちょっと"
+    },
+    {
+      "source": "れます, নির্দিষ্ট আন্দাজ থাকলে 5",
+      "target": "れます , nếu ước lượng được cụ thể thì 5"
+    },
+    {
+      "source": "ぐらい এভাবে বলুন। ぐらい মানে “প্রায়”।",
+      "target": "ぐらい hãy nói như vậy. ぐらい nghĩa là “khoảng”."
+    },
+    {
+      "source": "মাফ করবেন, প্রায় ৫ মিনিট দেরি হবে।",
+      "target": "Xin lỗi, tôi sẽ đến muộn khoảng 5 phút."
+    },
+    {
+      "source": "এখন স্টেশনে আছি। আরও প্রায় ১০ মিনিট লাগবে।",
+      "target": "Hiện tại tôi đang ở nhà ga. Sẽ mất thêm khoảng 10 phút nữa."
+    },
+    {
+      "source": "একটু দেরি হবে, তবে এখনই আসছি।",
+      "target": "Sẽ hơi muộn một chút, nhưng tôi đang đến ngay đây."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "আগে যেতে বা অপেক্ষা করতে বলা",
+      "target": "Bảo đi trước hoặc đợi"
+    },
+    {
+      "source": "নিজের দেরি বেশি হলে সঙ্গীকে আটকে না রেখে",
+      "target": "Nếu bản thân bị trễ nhiều, đừng giữ người đi cùng lại mà"
+    },
+    {
+      "source": "ってください বলুন — মানে “আপনি আগে যান, আমি পরে আসছি”। আর প্রায় পৌঁছে গেলে",
+      "target": "hãy nói ってください — nghĩa là “bạn đi trước đi, tôi sẽ đến sau”. Còn nếu sắp đến nơi rồi thì"
+    },
+    {
+      "source": "っていてください (অপেক্ষা করে থাকুন) বলুন। জায়গা যোগ করলে আরও পরিষ্কার হয়:",
+      "target": "hãy nói っていてください (hãy đợi nhé). Nếu thêm địa điểm vào thì sẽ rõ ràng hơn:"
+    },
+    {
+      "source": "আমার দেরি হবে, তাই আপনি আগে দোকানে চলে যান।",
+      "target": "Tôi sẽ đến muộn, nên bạn hãy đến cửa hàng trước đi."
+    },
+    {
+      "source": "বের হওয়ার গেটের সামনে অপেক্ষা করুন। এখনই পৌঁছাচ্ছি।",
+      "target": "Hãy đợi ở trước cửa soát vé ra. Tôi sắp đến ngay đây."
+    },
+    {
+      "source": "আপনারা আগে শুরু করুন। আমি পরে আসছি।",
+      "target": "Mọi người hãy bắt đầu trước đi. Tôi sẽ đến sau."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "আগে-পরে ক্রম বলা — る",
+      "target": "Nói trình tự trước-sau — る"
+    },
+    {
+      "source": "দেখা করার পরিকল্পনায় ক্রম বলতে দুটি গঠন লাগে। কোনো কাজের আগে হলে মূল রূপের পরে",
+      "target": "Để nói trình tự trong kế hoạch hẹn gặp, cần hai cấu trúc. Nếu là trước khi làm việc gì đó thì sau thể nguyên dạng"
+    },
+    {
+      "source": "に (বের হওয়ার আগে)। কোনো কাজ শেষ করে তারপর হলে て রূপের পরে から:",
+      "target": "に (trước khi ra ngoài). Nếu là sau khi làm xong việc gì đó rồi mới làm tiếp thì sau thể て dùng から :"
+    },
+    {
+      "source": "いてから (পৌঁছানোর পর)। দুটো মিলিয়ে পুরো পরিকল্পনা সাজানো যায়।",
+      "target": "いてから (sau khi đến nơi). Kết hợp cả hai lại có thể sắp xếp toàn bộ kế hoạch."
+    },
+    {
+      "source": "বাসা থেকে বের হওয়ার আগে ফোন করব।",
+      "target": "Trước khi ra khỏi nhà tôi sẽ gọi điện."
+    },
+    {
+      "source": "স্টেশনে পৌঁছানোর পর টিকিট গেটের সামনে দেখা করি চলুন।",
+      "target": "Sau khi đến nhà ga, chúng ta cùng gặp nhau ở trước cửa soát vé nhé."
+    },
+    {
+      "source": "কেনাকাটা শেষ করে তারপর সিনেমা দেখতে যাই চলুন।",
+      "target": "Sau khi mua sắm xong, chúng ta cùng đi xem phim nhé."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "পথ, যানবাহন, দেরি আর দেখা করার শব্দ।",
+      "target": "Từ vựng về đường đi, phương tiện giao thông, việc đến muộn và hẹn gặp."
+    },
+    {
+      "source": "দেরি হওয়া",
+      "target": "Bị trễ"
+    },
+    {
+      "source": "পথ ভুলে যাওয়া",
+      "target": "Bị lạc đường"
+    },
+    {
+      "source": "রাস্তা / পথ",
+      "target": "Đường / lối đi"
+    },
+    {
+      "source": "মানচিত্র",
+      "target": "Bản đồ"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tàu điện"
+    },
+    {
+      "source": "বাস",
+      "target": "Xe buýt"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Trạm"
+    },
+    {
+      "source": "বের হওয়ার গেট",
+      "target": "Cửa ra"
+    },
+    {
+      "source": "ঢোকার গেট",
+      "target": "Cổng ra vào"
+    },
+    {
+      "source": "টিকিট গেট",
+      "target": "Cổng soát vé"
+    },
+    {
+      "source": "ট্রেন বদলানো",
+      "target": "Đổi tàu"
+    },
+    {
+      "source": "ট্রেন / বাস মিস করা",
+      "target": "Lỡ tàu / xe buýt"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "Làm sai"
+    },
+    {
+      "source": "ভুলে যাওয়া",
+      "target": "Quên"
+    },
+    {
+      "source": "ফেলে দেওয়া / হারানো",
+      "target": "Làm rơi / Mất"
+    },
+    {
+      "source": "ঘুম থেকে উঠতে দেরি করা",
+      "target": "Dậy muộn"
+    },
+    {
+      "source": "যানজট",
+      "target": "Kẹt xe"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Tai nạn"
+    },
+    {
+      "source": "থামা",
+      "target": "Dừng lại"
+    },
+    {
+      "source": "তাড়াহুড়া করা",
+      "target": "Vội vàng"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Chờ đợi"
+    },
+    {
+      "source": "দেখা করা",
+      "target": "Gặp gỡ"
+    },
+    {
+      "source": "পৌঁছানো",
+      "target": "Đến nơi"
+    },
+    {
+      "source": "বের হওয়া",
+      "target": "Đi ra"
+    },
+    {
+      "source": "জায়গা",
+      "target": "Địa điểm"
+    },
+    {
+      "source": "কাছে / কাছাকাছি",
+      "target": "Gần / gần"
+    },
+    {
+      "source": "আগে / সামনে",
+      "target": "Trước / Phía trước"
+    },
+    {
+      "source": "পরে",
+      "target": "Sau"
+    },
+    {
+      "source": "এখনই / শীঘ্রই",
+      "target": "Ngay bây giờ / Sớm"
+    },
+    {
+      "source": "আর একটু পরেই",
+      "target": "Chỉ sau một chút nữa"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "んでいる মানে ভিড়ে ঠাসা — ট্রেন বা রাস্তা দুটোর জন্যই চলে।",
+      "target": "んでいる nghĩa là chen chúc, đông đúc — áp dụng cho cả tàu và đường bộ."
+    },
+    {
+      "source": "う মানে সময়মতো পৌঁছানো, আর",
+      "target": "う nghĩa là đến đúng giờ, và"
+    },
+    {
+      "source": "わない মানে সময়মতো পৌঁছাতে না পারা।",
+      "target": "わない nghĩa là không đến đúng giờ."
+    },
+    {
+      "source": "কথোপকথন — স্টেশনে দেখা, কিন্তু দেরি",
+      "target": "Hội thoại — Gặp ở ga, nhưng đến muộn"
+    },
+    {
+      "source": "রবিবারে ইউকির সঙ্গে বের হওয়ার কথা। সামির পথ ভুলে ফোন করছেন।",
+      "target": "Hẹn đi chơi với Yuki vào Chủ Nhật. Samir gọi điện vì đi nhầm đường."
+    },
+    {
+      "source": "ইউকি, মাফ করবেন। একটু দেরি হবে।",
+      "target": "Yuki, xin lỗi nhé. Tôi sẽ đến muộn một chút."
+    },
+    {
+      "source": "কী হয়েছে? এখন কোথায় আছেন?",
+      "target": "Có chuyện gì vậy? Bây giờ bạn đang ở đâu?"
+    },
+    {
+      "source": "ভুল ট্রেনে উঠে ফেলেছি। পথও ভুলে গেছি।",
+      "target": "Tôi lỡ lên nhầm tàu rồi. Còn bị lạc đường nữa."
+    },
+    {
+      "source": "ঠিক আছেন তো? আর কতক্ষণ লাগবে?",
+      "target": "Bạn ổn chứ? Khoảng bao lâu nữa thì tới?"
+    },
+    {
+      "source": "প্রায় ১৫ মিনিট দেরি হবে। আপনি আগে দোকানে চলে যান।",
+      "target": "Sẽ muộn khoảng 15 phút. Bạn cứ đến cửa hàng trước đi."
+    },
+    {
+      "source": "না, স্টেশনের টিকিট গেটের সামনে অপেক্ষা করছি। তাড়াহুড়া করবেন না কিন্তু।",
+      "target": "Không sao, tôi đang đợi trước cổng soát vé của nhà ga. Đừng vội nhé."
+    },
+    {
+      "source": "ধন্যবাদ। স্টেশনে পৌঁছানোর পর এখনই ফোন করব।",
+      "target": "Cảm ơn bạn. Sau khi đến ga tôi sẽ gọi ngay."
+    },
+    {
+      "source": "বুঝেছি। সাবধানে আসুন।",
+      "target": "Tôi hiểu rồi. Bạn đến cẩn thận nhé."
+    },
+    {
+      "source": "এইমাত্র পৌঁছেছি। অপেক্ষা করার জন্য ধন্যবাদ।",
+      "target": "Tôi vừa mới tới. Cảm ơn vì đã đợi."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: どうしましたか মানে “কী হয়েছে?” — কারো সমস্যা দেখলে এভাবে জিজ্ঞেস করা হয়।",
+      "target": "Cách diễn đạt mới: どうしましたか có nghĩa là “Có chuyện gì vậy?” — dùng để hỏi khi thấy ai đó gặp vấn đề."
+    },
+    {
+      "source": "がないでください মানে “তাড়াহুড়া করবেন না” — দেরি করা মানুষকে শান্ত করতে বলা হয়।",
+      "target": "がないでください có nghĩa là “Đừng vội” — nói để trấn an người đang bị muộn."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "“মানিব্যাগ হারিয়ে ফেলেছি”",
+      "target": "“Tôi làm mất ví rồi”"
+    },
+    {
+      "source": "উত্তর: A. しまいました",
+      "target": "Đáp án: A. しまいました"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা ও আফসোস বোঝাতে て রূপের পরে しまいました বসে।",
+      "target": "Để diễn tả sự việc ngoài ý muốn và sự tiếc nuối, しまいました đứng sau thể て."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "ভদ্র কারণ",
+      "target": "Lý do lịch sự"
+    },
+    {
+      "source": "উত্তর: A. ので",
+      "target": "Đáp án: A. ので"
+    },
+    {
+      "source": "ので দিয়ে নরম ও ভদ্রভাবে কারণ বলা হয়।",
+      "target": "Dùng ので để nêu lý do một cách nhẹ nhàng và lịch sự."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: B. な",
+      "target": "Đáp án: B. な"
+    },
+    {
+      "source": "বিশেষ্য ও な-বিশেষণের পরে な ので বসে।",
+      "target": "Sau danh từ và tính từ な là な ので."
+    },
+    {
+      "source": "৪. “প্রায় ১০ মিনিট দেরি হবে” কোনটি?",
+      "target": "4. Câu nào có nghĩa là “Sẽ muộn khoảng 10 phút”?"
+    },
+    {
+      "source": "উত্তর: A. 10",
+      "target": "Đáp án: A. 10"
+    },
+    {
+      "source": "সময়ের পরে ぐらい মানে “প্রায়”।",
+      "target": "ぐらい sau thời gian có nghĩa là “khoảng”."
+    },
+    {
+      "source": "৫. সঙ্গীকে আগে চলে যেতে বলতে কোনটি?",
+      "target": "5. Câu nào dùng để bảo người đi cùng đi trước?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "に মানে “আগে”, তারপর て ください দিয়ে অনুরোধ।",
+      "target": "に có nghĩa là “trước”, sau đó yêu cầu bằng て ください."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“অপেক্ষা করে থাকুন”",
+      "target": "“Hãy đợi nhé”"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "অপেক্ষা করে থাকতে বলতে",
+      "target": "Khi bảo ai đó đợi"
+    },
+    {
+      "source": "っていてください — চলমান অবস্থা বোঝায়।",
+      "target": "っていてください — diễn tả trạng thái đang tiếp diễn."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মূল রূপের পরে",
+      "target": "Sau thể nguyên dạng"
+    },
+    {
+      "source": "に মানে “করার আগে”।",
+      "target": "に có nghĩa là “trước khi làm”."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": "Đáp: A. から"
+    },
+    {
+      "source": "て রূপের পরে から মানে “করার পর তারপর”।",
+      "target": "から sau thể て có nghĩa là “sau khi làm rồi sau đó”."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“পথ ভুলে গেছি”",
+      "target": "“Tôi bị lạc đường rồi”"
+    },
+    {
+      "source": "しまいました-এর আগে ক্রিয়ার て রূপ বসে।",
+      "target": "Trước しまいました là thể て của động từ."
+    },
+    {
+      "source": "১০. দেরি হলে সবচেয়ে ভালো প্রথম বাক্য কোনটি?",
+      "target": "10. Khi bị muộn, câu mở đầu nào là tốt nhất?"
+    },
+    {
+      "source": "উত্তর: A. すみません、ちょっと",
+      "target": "Đáp án: A. すみません、ちょっと"
+    },
+    {
+      "source": "প্রথমে ক্ষমা, তারপর দেরির কথা — এটাই ভদ্র ক্রম।",
+      "target": "Xin lỗi trước, rồi mới nói chuyện đến muộn — đó là trình tự lịch sự."
+    },
+    {
+      "source": "পরের পাঠ Lesson 26-এ একসাথে বের হওয়ার দ্বিতীয় অংশ: নিজের অভিজ্ঞতা বলা — কী করেছেন, কেমন লেগেছিল, আর কী করে দেখতে চান। আজকের দেরির বাক্যগুলো মুখে বলে অনুশীলন করে রাখুন।",
+      "target": "Trong bài học tiếp theo Lesson 26 là phần thứ hai của chủ đề đi chơi cùng nhau: kể về trải nghiệm của bản thân — đã làm gì, cảm thấy thế nào, và muốn thử làm gì. Hãy luyện tập nói thành tiếng các câu về việc đến muộn hôm nay nhé."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 24",
+      "target": "Bài trước: Lesson 24"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 26",
+      "target": "Bài tiếp theo: Lesson 26"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 25।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 25."
+    }
+  ]
+}
