@@ -1,4 +1,4 @@
-import { el, group, button, prompt, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
+import { el, group, button, prompt, rich, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
 import { revealCard } from './sensei-review.js';
 
 // Host-only big-screen view for a live session. Opened with the host token
@@ -157,7 +157,7 @@ export function mountProjector(root, { pin, token, i18n }) {
         body.append(group('projector-options', ...q.options.map((option, i) => {
           const tile = group('projector-option tile-' + (i % tileShapes.length),
             el('span', tileShapes[i % tileShapes.length], { class: 'projector-shape', 'aria-hidden': 'true' }),
-            el('strong', displayOption(option, quiz)));
+            (() => { const line = el('strong'); line.append(rich(displayOption(option, quiz))); return line; })());
           return tile;
         })));
       }

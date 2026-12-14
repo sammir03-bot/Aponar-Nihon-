@@ -1,4 +1,4 @@
-import { el, group, button, field, prompt, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
+import { el, group, button, richButton, rich, field, prompt, panel, api, displayOption, tileShapes } from './sensei-play-shared.js';
 
 export function mountGame(root, initial) {
   const { pin, token, i18n } = initial;
@@ -157,8 +157,10 @@ export function mountGame(root, initial) {
     if (host || state.answered || state.paused) {
       if (!host && state.answered && !state.paused) {
         // R8 locked-in: own choice confirmed + live class count.
-        body.append(el('p', '✓ ' + t('answerLocked') +
-          (state.ownAnswer ? ' · ' + state.ownAnswer : ''), { class: 'play-score' }));
+        const locked = el('p', '✓ ' + t('answerLocked') + (state.ownAnswer ? ' · ' : ''),
+          { class: 'play-score' });
+        if (state.ownAnswer) locked.append(rich(state.ownAnswer));
+        body.append(locked);
         if (state.answeredCount != null && state.playerCount) {
           body.append(el('p', t('answered') + ' · ' + number(state.answeredCount) +
             ' / ' + number(state.playerCount), { class: 'poll-hint' }));
@@ -187,7 +189,7 @@ export function mountGame(root, initial) {
       const list = group('play-options play-ranking');
       for (const option of q.options) {
         const rank = picked.indexOf(option.id);
-        const control = button((rank >= 0 ? number(rank + 1) + '. ' : '') + displayOption(option, quiz), () => {
+        const control = richButton((rank >= 0 ? number(rank + 1) + '. ' : '') + displayOption(option, quiz), () => {
           if (!ranked.includes(option.id)) ranked.push(option.id);
           render();
         });
@@ -210,7 +212,7 @@ export function mountGame(root, initial) {
           return tile;
         })));
       } else {
-        body.append(group('play-options', ...q.options.map(option => button(displayOption(option, quiz), () => submit(option.id)))));
+        body.append(group('play-options', ...q.options.map(option => richButton(displayOption(option, quiz), () => submit(option.id)))));
       }
       return body;
     }
@@ -315,7 +317,7 @@ export function mountGame(root, initial) {
         }, true));
     } else if (item.options.length) {
       body.append(group('play-options', ...item.options.map(option =>
-        button(displayOption(option, quiz), () => submit(option.id)))));
+        richButton(displayOption(option, quiz), () => submit(option.id)))));
     } else {
       const form = el('form', '', { class: 'play-options' });
       const input = el('input', '', { maxlength: 500, autocomplete: 'off', required: '' });

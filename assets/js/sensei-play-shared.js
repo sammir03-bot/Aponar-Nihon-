@@ -23,11 +23,14 @@ function field(label, control) {
   return wrapper;
 }
 
-function prompt(text, tag = 'h2') {
-  const node = el(tag, '', { class: 'play-prompt' });
-  // Only ruby and its annotation are interpreted. All authored strings become text nodes.
+// Furigana markup: 漢字{かんじ} (site convention) or <ruby>漢字<rt>かんじ</rt></ruby>.
+// Only ruby and its annotation are interpreted; every other authored string
+// becomes a text node, so quiz content can never inject HTML. The brace base
+// is kanji-only, so 遊{あそ}び annotates 遊 alone, never preceding kana.
+function rich(text) {
+  const node = el('span');
   let offset = 0;
-  for (const match of text.matchAll(/<ruby>([^<>]+)<rt>([^<>]+)<\/rt><\/ruby>|([^\s{}|]+)\{([^{}]+)\}/gu)) {
+  for (const match of String(text).matchAll(/<ruby>([^<>]+)<rt>([^<>]+)<\/rt><\/ruby>|([㐀-鿿豈-﫿々]+)\{([^{}]+)\}/gu)) {
     node.append(document.createTextNode(text.slice(offset, match.index)));
     const ruby = el('ruby', match[1] || match[3]);
     ruby.append(el('rt', match[2] || match[4]));
@@ -35,6 +38,18 @@ function prompt(text, tag = 'h2') {
     offset = match.index + match[0].length;
   }
   node.append(document.createTextNode(text.slice(offset)));
+  return node;
+}
+
+function prompt(text, tag = 'h2') {
+  const node = el(tag, '', { class: 'play-prompt' });
+  node.append(rich(text));
+  return node;
+}
+
+function richButton(label, action, primary = false) {
+  const node = button('', action, primary);
+  node.append(rich(label));
   return node;
 }
 
@@ -74,4 +89,4 @@ function displayOption(option, quiz) {
 // student phones, so a tile position means the same option on both.
 const tileShapes = ['▲', '◆', '●', '■', '★', '⬢'];
 
-export { el, group, button, field, prompt, panel, api, readToken, displayOption, tileShapes };
+export { el, group, button, richButton, rich, field, prompt, panel, api, readToken, displayOption, tileShapes };

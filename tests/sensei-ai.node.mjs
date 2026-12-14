@@ -131,3 +131,34 @@ test('Gemini quota overflow falls back to Workers AI Gemma', async () => {
   assert.equal(payload.returned, 5);
   assert.ok(models.every(m => m === '@cf/google/gemma-4-26b-a4b-it'));
 });
+
+// --- Furigana by level (owner rule 2026-12-14) ---
+const { furiganaPolicy, instruction, verifyInstruction } = await import('../workers/api/src/sensei-ai.ts');
+
+test('furigana policy is level-appropriate, never pour-everything', () => {
+  for (const level of ['N5', 'N4', 'N3', 'N2', 'N1', 'custom']) {
+    assert.match(furiganaPolicy(level), /漢字\{かんじ\}/, level + ' uses brace format');
+    assert.match(furiganaPolicy(level), /never/i, level + ' has a never rule');
+  }
+  assert.match(furiganaPolicy('N5'), /most kanji words EXCEPT/);
+  assert.match(furiganaPolicy('N5'), /日人大小山川/);
+  assert.match(furiganaPolicy('N4'), /ONLY to kanji words above N5/);
+  assert.match(furiganaPolicy('N3'), /zero or one furigana/);
+  assert.match(furiganaPolicy('N2'), /no furigana at all/);
+  assert.match(furiganaPolicy('N1'), /almost never/);
+  // Higher level = less furigana, in the wording itself.
+  assert.ok(!furiganaPolicy('N1').includes('most kanji'));
+});
+
+test('draft and verify prompts carry the level furigana rule', () => {
+  const n5 = instruction({ ...input, level: 'N5' });
+  const n1 = instruction({ ...input, level: 'N1' });
+  assert.match(n5, /FURIGANA RULE:.*N5 learners/);
+  assert.match(n1, /FURIGANA RULE:.*almost never/);
+  assert.match(n5, /宿題\{しゅくだい\}/, 'gold example uses brace furigana');
+  assert.ok(!n5.includes('宿題（しゅくだい）'), 'no parenthesis readings in prompt');
+  const verify = verifyInstruction({ ...input, level: 'N3' }, []);
+  assert.match(verify, /Furigana follows this level rule/);
+  assert.match(verify, /reading in braces is wrong/);
+  assert.match(verify, /missing furigana on a hard word alone is NOT a failure/);
+});
