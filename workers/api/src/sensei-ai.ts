@@ -33,6 +33,9 @@ const GROQ_ENDPOINT = 'https://api.groq.com/openai/v1/chat/completions';
 // Groq free-tier tokens-per-minute: >5 questions/call risks a 429.
 const GROQ_MAX_BATCH = 5;
 const FALLBACK_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+// Workers AI fallback also chunks at 5: 10 Bengali questions in one call
+// overran the output cap and truncated the JSON (2026-12-15 owner failure).
+const FALLBACK_MAX_BATCH = 5;
 const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models';
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1', 'custom'] as const;
 // 1 exists only for regenerating a single preview question.
@@ -150,40 +153,81 @@ Return valid JSON only, no Markdown, no commentary, exactly this shape:
 {"questions":[{"question_text":"...","options":[${Array.from({ length: optionCount }, () => '"..."').join(',')}],"correct_index":0,"explanation":"..."}]}`;
 }
 
-// Strict validation: a malformed or partial model answer is rejected whole,
-// never patched into the teacher's quiz.
+// Validation with salvage (2026-12-15 fallback failure): the Workers AI
+// fallback was asked for 10 Bengali questions in one call with a 3000-token
+// cap; the JSON truncated mid-array and strict whole-batch rejection turned
+// 7-8 good questions into total failure on the owner's phone. Now every
+// entry is validated on its own: valid unique questions are kept (the
+// verify pass still judges each one), invalid/duplicate entries are dropped,
+// and complete question objects are recovered even from truncated JSON.
+// Fewer honest questions beats zero.
+function salvageQuestionObjects(raw: string): unknown[] {
+  const start = raw.indexOf('"questions"');
+  if (start < 0) return [];
+  const objects: unknown[] = [];
+  // Scan starts inside the outer object (at "questions"), so depth 1 is
+  // the outer level and question objects open at depth 2.
+  let depth = 1;
+  let objectStart = -1;
+  let inString = false;
+  let escaped = false;
+  for (let i = start; i < raw.length; i++) {
+    const ch = raw[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inString = false;
+      continue;
+    }
+    if (ch === '"') inString = true;
+    else if (ch === '{') {
+      if (depth === 1) objectStart = i;
+      depth++;
+    } else if (ch === '}') {
+      depth--;
+      if (depth === 1 && objectStart >= 0) {
+        try { objects.push(JSON.parse(raw.slice(objectStart, i + 1))); } catch { /* skip */ }
+        objectStart = -1;
+      }
+      if (depth <= 0) break;
+    }
+  }
+  return objects;
+}
+
 export function validateQuestions(raw: string, input: GenerateRequest): GeneratedQuestion[] | null {
   const trimmed = raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '');
   const objectText = trimmed.startsWith('{') ? trimmed : trimmed.match(/\{[\s\S]*\}/)?.[0] || '';
-  let parsed: unknown;
+  let entries: unknown[] = [];
   try {
-    parsed = JSON.parse(objectText);
+    const parsed: unknown = JSON.parse(objectText);
+    if (isRecord(parsed) && Array.isArray(parsed.questions)) entries = parsed.questions;
   } catch {
-    return null;
+    entries = salvageQuestionObjects(trimmed);
   }
-  if (!isRecord(parsed) || !Array.isArray(parsed.questions)) return null;
-  if (parsed.questions.length !== input.count) return null;
+  if (!entries.length) entries = salvageQuestionObjects(trimmed);
   const optionCount = input.type === 'true_false' ? 2 : 4;
   const seen = new Set<string>();
   const questions: GeneratedQuestion[] = [];
-  for (const entry of parsed.questions) {
-    if (!isRecord(entry)) return null;
+  for (const entry of entries) {
+    if (questions.length >= input.count) break;
+    if (!isRecord(entry)) continue;
     const questionText = typeof entry.question_text === 'string' ? entry.question_text.trim() : '';
     const explanation = typeof entry.explanation === 'string' ? entry.explanation.trim() : '';
-    if (!questionText || questionText.length > 1000 || explanation.length > 1000) return null;
-    if (seen.has(questionText)) return null;
-    seen.add(questionText);
-    if (!Array.isArray(entry.options) || entry.options.length !== optionCount) return null;
+    if (!questionText || questionText.length > 1000 || !explanation || explanation.length > 1000) continue;
+    if (seen.has(questionText)) continue;
+    if (!Array.isArray(entry.options) || entry.options.length !== optionCount) continue;
     const options = entry.options.map(option => typeof option === 'string' ? option.trim() : '');
-    if (options.some(option => !option || option.length > 300)) return null;
-    if (new Set(options).size !== options.length) return null;
+    if (options.some(option => !option || option.length > 300)) continue;
+    if (new Set(options).size !== options.length) continue;
     const correct = entry.correct_index;
     if (typeof correct !== 'number' || !Number.isInteger(correct) || correct < 0 || correct >= optionCount) {
-      return null;
+      continue;
     }
+    seen.add(questionText);
     questions.push({ question_text: questionText, options, correct_index: correct, explanation });
   }
-  return questions;
+  return questions.length ? questions : null;
 }
 
 function extractText(value: unknown): string | null {
@@ -274,6 +318,7 @@ async function callGemini(env: Env, prompt: string, schema: unknown, timeoutMs =
     signal: AbortSignal.timeout(timeoutMs)
   });
   if (!response.ok) {
+    console.warn(JSON.stringify({ event: 'sensei_ai_provider_http', provider: GEMINI_QUALITY_MODEL, status: response.status }));
     throw new AiError(response.status === 429 ? 503 : 502,
       response.status === 429 ? 'ai_quota_exceeded' : 'ai_provider_error');
   }
@@ -322,8 +367,12 @@ async function callGroq(env: Env, prompt: string, timeoutMs = 20_000, maxTokens 
     signal: AbortSignal.timeout(timeoutMs)
   });
   if (!response.ok) {
+    // Diagnostic: status distinguishes bad secret (401), edge block (403),
+    // rate limit (429) and bad request (400) in worker logs. No key logged.
+    console.warn(JSON.stringify({ event: 'sensei_ai_provider_http', provider: GROQ_MODEL, status: response.status }));
     throw new AiError(response.status === 429 ? 503 : 502,
-      response.status === 429 ? 'ai_quota_exceeded' : 'ai_provider_error');
+      response.status === 429 ? 'ai_quota_exceeded'
+        : response.status === 401 || response.status === 403 ? 'ai_key_rejected' : 'ai_provider_error');
   }
   const text = extractText(await response.json().catch(() => null));
   if (!text) throw new AiError(502, 'empty_ai_response');
@@ -377,6 +426,7 @@ function providers(env: Env, budget: Budget): Provider[] {
   }
   list.push({
     name: FALLBACK_MODEL,
+    maxBatch: FALLBACK_MAX_BATCH,
     call: (prompt, _schema, timeoutMs, maxTokens) => callFallback(env, prompt, timeoutMs, maxTokens)
   });
   return list;
@@ -386,25 +436,45 @@ function providers(env: Env, budget: Budget): Provider[] {
 // cap), Workers AI last. Any provider failure/invalid answer falls through.
 async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
   let lastError: unknown = null;
+  // Best partial batch from any provider: if every provider fails to fill
+  // the full count, verified partial questions still beat total failure.
+  let bestPartial: { questions: GeneratedQuestion[]; provider: string } | null = null;
   for (const provider of providers(env, budget)) {
+    const questions: GeneratedQuestion[] = [];
     try {
       const chunkSize = provider.maxBatch ?? input.count;
-      const questions: GeneratedQuestion[] = [];
       const seen = new Set<string>();
       for (let done = 0; done < input.count; done += chunkSize) {
         const chunkInput = { ...input, count: Math.min(chunkSize, input.count - done) };
-        const timeoutMs = Math.max(5_000, Math.min(30_000, remaining(budget) - 15_000));
+        const timeoutMs = Math.max(5_000, Math.min(25_000, remaining(budget) - 10_000));
+        // Bengali question+explanation pairs are token-heavy: scale the
+        // output cap with chunk size instead of a flat 3000 that truncated
+        // 10-question batches mid-JSON.
+        const maxTokens = Math.min(4096, 500 + 650 * chunkInput.count);
         const chunk = validateQuestions(
-          await provider.call(instruction(chunkInput), QUESTIONS_SCHEMA, timeoutMs, 3000), chunkInput);
-        if (!chunk || chunk.some(q => seen.has(q.question_text))) {
-          throw new AiError(502, 'invalid_ai_response');
+          await provider.call(instruction(chunkInput), QUESTIONS_SCHEMA, timeoutMs, maxTokens), chunkInput);
+        if (!chunk) throw new AiError(502, 'invalid_ai_response');
+        for (const q of chunk) {
+          if (!seen.has(q.question_text)) {
+            seen.add(q.question_text);
+            questions.push(q);
+          }
         }
-        chunk.forEach(q => seen.add(q.question_text));
-        questions.push(...chunk);
+        // Salvage may return fewer than the chunk asked for; if this
+        // provider is producing, one top-up chunk is attempted by the
+        // loop only when full chunks landed — otherwise keep partial.
+        if (chunk.length < chunkInput.count) break;
       }
-      return { questions, provider: provider.name };
+      if (questions.length >= input.count) return { questions, provider: provider.name };
+      if (questions.length && (!bestPartial || questions.length > bestPartial.questions.length)) {
+        bestPartial = { questions, provider: provider.name };
+      }
+      throw new AiError(502, 'invalid_ai_response');
     } catch (error) {
       lastError = error;
+      if (questions.length && (!bestPartial || questions.length > bestPartial.questions.length)) {
+        bestPartial = { questions, provider: provider.name };
+      }
       if (provider.name === GEMINI_QUALITY_MODEL
           && error instanceof AiError && error.code === 'ai_quota_exceeded') {
         budget.geminiQuotaSpent = true;
@@ -414,6 +484,12 @@ async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Pro
         reason: error instanceof AiError ? error.code : 'request_failed'
       }));
     }
+  }
+  if (bestPartial) return bestPartial;
+  // Honest specific error: quota spent and no Groq secret yet is a setup
+  // state the teacher/owner can fix, not a generic failure.
+  if (budget.geminiQuotaSpent && !(env as Env & { GROQ_API_KEY?: string }).GROQ_API_KEY?.trim()) {
+    throw new AiError(503, 'ai_quota_no_groq');
   }
   throw lastError instanceof AiError ? lastError : new AiError(502, 'ai_unavailable');
 }
@@ -571,6 +647,7 @@ export async function handleSenseiAi(request: Request, env: Env, origin: string)
     const { questions, provider } = await generate(env, input);
     console.log(JSON.stringify({
       event: 'sensei_ai_generate_ok', provider, count: questions.length,
+      groq_configured: Boolean((env as Env & { GROQ_API_KEY?: string }).GROQ_API_KEY?.trim()),
       level: input.level, type: input.type, duration_ms: Date.now() - startedAt
     }));
     return reply({ ok: true, questions, requested: input.count, returned: questions.length });

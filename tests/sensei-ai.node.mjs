@@ -19,18 +19,26 @@ test('valid AI output passes validation', () => {
   assert.equal(questions[0].correct_index, 1);
 });
 
-test('invalid AI output is rejected whole', () => {
+test('invalid entries are dropped, valid ones salvaged', () => {
   assert.equal(validateQuestions('not json', input), null);
   assert.equal(validateQuestions(JSON.stringify({ questions: [] }), input), null);
   const badIndex = JSON.parse(good);
   badIndex.questions[0].correct_index = 9;
-  assert.equal(validateQuestions(JSON.stringify(badIndex), input), null);
+  assert.equal(validateQuestions(JSON.stringify(badIndex), input).length, 1);
   const dupOptions = JSON.parse(good);
   dupOptions.questions[0].options = ['a', 'a', 'c', 'd'];
-  assert.equal(validateQuestions(JSON.stringify(dupOptions), input), null);
+  assert.equal(validateQuestions(JSON.stringify(dupOptions), input).length, 1);
   const shortOptions = JSON.parse(good);
   shortOptions.questions[0].options = ['a', 'b'];
-  assert.equal(validateQuestions(JSON.stringify(shortOptions), input), null);
+  assert.equal(validateQuestions(JSON.stringify(shortOptions), input).length, 1);
+});
+
+test('truncated JSON salvages complete question objects', () => {
+  const full = JSON.parse(good);
+  const truncated = '{"questions":[' + JSON.stringify(full.questions[0]) + ',{"question_text":"Q2?","opt';
+  const salvaged = validateQuestions(truncated, input);
+  assert.equal(salvaged.length, 1);
+  assert.equal(salvaged[0].question_text, 'Q1?');
 });
 
 test('unauthenticated generation is refused before any AI call', async () => {
@@ -225,5 +233,47 @@ test('Groq verify rejection drops bad question, regenerate on Groq', async () =>
     aiRun: async () => { throw new Error('workers fallback must not run'); }
   });
   assert.equal(status, 200);
+  assert.equal(payload.returned, 5);
+});
+
+test('Workers AI fallback chunks 10 questions 5+5 (owner 2026-12-15)', async () => {
+  const draftCounts = [];
+  const { status, payload } = await runHandle({
+    body: { ...reqBody, count: 10, quizLanguage: 'bn' },
+    gemini: () => new Response('quota', { status: 429 }),
+    aiRun: async (model, request) => {
+      const prompt = request.messages[1].content;
+      if (prompt.includes('strict checker')) {
+        const n = JSON.parse(prompt.match(/Questions \(JSON\):\n(\[[\s\S]*\])\n/)[1]).length;
+        assert.ok(n <= 5, 'fallback verify chunk <= 5');
+        return { response: verdictJson(Array(n).fill(true)) };
+      }
+      draftCounts.push(draftCount(prompt));
+      assert.ok(request.max_completion_tokens >= 3000, 'token cap scaled for Bengali chunk');
+      return { response: draftJson(draftCount(prompt)) };
+    }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.returned, 10);
+  assert.deepEqual(draftCounts, [5, 5]);
+});
+
+test('fallback second chunk failure returns honest partial, not total failure', async () => {
+  let drafts = 0;
+  const { status, payload } = await runHandle({
+    body: { ...reqBody, count: 10, quizLanguage: 'bn' },
+    gemini: () => new Response('quota', { status: 429 }),
+    aiRun: async (model, request) => {
+      const prompt = request.messages[1].content;
+      if (prompt.includes('strict checker')) {
+        const n = JSON.parse(prompt.match(/Questions \(JSON\):\n(\[[\s\S]*\])\n/)[1]).length;
+        return { response: verdictJson(Array(n).fill(true)) };
+      }
+      if (++drafts === 2) throw new Error('workers ai down');
+      return { response: draftJson(draftCount(prompt)) };
+    }
+  });
+  assert.equal(status, 200);
+  assert.equal(payload.requested, 10);
   assert.equal(payload.returned, 5);
 });

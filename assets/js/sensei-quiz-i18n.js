@@ -111,6 +111,7 @@
       "quiz.aiDiscard": "Discard",
       "quiz.aiRegenerate": "↻ New question",
       "quiz.aiError": "AI couldn't make questions. Try again.",
+      "quiz.aiQuota": "Today's free AI quota is finished. Try again tomorrow, or ask the admin to add the Groq key.",
       "quiz.aiRate": "Too many AI requests. Wait a minute and try again.",
       "quiz.aiSignIn": "Sign in as a teacher to use AI."
     },
@@ -225,6 +226,7 @@
       "quiz.aiDiscard": "বাদ দিন",
       "quiz.aiRegenerate": "↻ নতুন প্রশ্ন",
       "quiz.aiError": "AI প্রশ্ন বানাতে পারেনি। আবার চেষ্টা করুন।",
+      "quiz.aiQuota": "আজকের free AI quota শেষ। কাল আবার চেষ্টা করুন, অথবা admin-কে Groq key বসাতে বলুন।",
       "quiz.aiRate": "অনেক AI অনুরোধ হয়েছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।",
       "quiz.aiSignIn": "AI ব্যবহার করতে সেনসেই হিসেবে সাইন ইন করুন।"
     },
@@ -339,6 +341,7 @@
       "quiz.aiDiscard": "破棄",
       "quiz.aiRegenerate": "↻ 新しい問題",
       "quiz.aiError": "AIが問題を作れませんでした。もう一度お試しください。",
+      "quiz.aiQuota": "本日の無料AI枠が終了しました。明日もう一度お試しいただくか、管理者にGroqキーの設定を依頼してください。",
       "quiz.aiRate": "AIリクエストが多すぎます。1分待ってからお試しください。",
       "quiz.aiSignIn": "AIを使うには先生としてサインインしてください。"
     },
@@ -453,6 +456,7 @@
       "quiz.aiDiscard": "Hủy bỏ",
       "quiz.aiRegenerate": "↻ Câu hỏi mới",
       "quiz.aiError": "AI không tạo được câu hỏi. Hãy thử lại.",
+      "quiz.aiQuota": "Hạn mức AI miễn phí hôm nay đã hết. Hãy thử lại ngày mai hoặc nhờ quản trị viên thêm khóa Groq.",
       "quiz.aiRate": "Quá nhiều yêu cầu AI. Đợi một phút rồi thử lại.",
       "quiz.aiSignIn": "Đăng nhập với tư cách giáo viên để dùng AI."
     },
@@ -567,6 +571,7 @@
       "quiz.aiDiscard": "छोड्नुहोस्",
       "quiz.aiRegenerate": "↻ नयाँ प्रश्न",
       "quiz.aiError": "AI ले प्रश्न बनाउन सकेन। फेरि प्रयास गर्नुहोस्।",
+      "quiz.aiQuota": "आजको निःशुल्क AI कोटा सकियो। भोलि फेरि प्रयास गर्नुहोस् वा admin लाई Groq key राख्न भन्नुहोस्।",
       "quiz.aiRate": "धेरै AI अनुरोध भए। एक मिनेट पर्खेर फेरि प्रयास गर्नुहोस्।",
       "quiz.aiSignIn": "AI प्रयोग गर्न शिक्षकका रूपमा साइन इन गर्नुहोस्।"
     },
@@ -681,6 +686,7 @@
       "quiz.aiDiscard": "छोड़ें",
       "quiz.aiRegenerate": "↻ नया प्रश्न",
       "quiz.aiError": "AI प्रश्न नहीं बना सका। फिर कोशिश करें।",
+      "quiz.aiQuota": "आज का मुफ़्त AI कोटा खत्म हो गया। कल फिर कोशिश करें या admin से Groq key जोड़ने को कहें।",
       "quiz.aiRate": "बहुत ज़्यादा AI अनुरोध हुए। एक मिनट रुककर फिर कोशिश करें।",
       "quiz.aiSignIn": "AI इस्तेमाल करने के लिए शिक्षक के रूप में साइन इन करें।"
     },
@@ -795,6 +801,7 @@
       "quiz.aiDiscard": "چھوڑ دیں",
       "quiz.aiRegenerate": "↻ نیا سوال",
       "quiz.aiError": "AI سوالات نہیں بنا سکا۔ دوبارہ کوشش کریں۔",
+      "quiz.aiQuota": "آج کا مفت AI کوٹہ ختم ہو گیا۔ کل دوبارہ کوشش کریں یا admin سے Groq key لگانے کو کہیں۔",
       "quiz.aiRate": "بہت زیادہ AI درخواستیں ہو گئیں۔ ایک منٹ انتظار کر کے دوبارہ کوشش کریں۔",
       "quiz.aiSignIn": "AI استعمال کرنے کے لیے استاد کے طور پر سائن ان کریں۔"
     },
@@ -909,6 +916,7 @@
       "quiz.aiDiscard": "စွန့်ပစ်ရန်",
       "quiz.aiRegenerate": "↻ မေးခွန်းအသစ်",
       "quiz.aiError": "AI မေးခွန်းမလုပ်နိုင်ပါ။ ထပ်ကြိုးစားပါ။",
+      "quiz.aiQuota": "ယနေ့ အခမဲ့ AI quota ကုန်သွားပါပြီ။ မနက်ဖြန် ထပ်ကြိုးစားပါ သို့မဟုတ် admin ကို Groq key ထည့်ခိုင်းပါ။",
       "quiz.aiRate": "AI တောင်းဆိုမှု များလွန်းသည်။ တစ်မိနစ်စောင့်ပြီး ထပ်ကြိုးစားပါ။",
       "quiz.aiSignIn": "AI သုံးရန် ဆရာအဖြစ် ဆိုင်းအင်ဝင်ပါ။"
     },
@@ -1023,6 +1031,7 @@
       "quiz.aiDiscard": "放弃",
       "quiz.aiRegenerate": "↻ 换一题",
       "quiz.aiError": "AI 无法生成题目，请重试。",
+      "quiz.aiQuota": "今天的免费 AI 配额已用完。请明天再试，或请管理员添加 Groq 密钥。",
       "quiz.aiRate": "AI 请求过多，请等一分钟再试。",
       "quiz.aiSignIn": "请以教师身份登录后使用 AI。"
     },
@@ -1137,6 +1146,7 @@
       "quiz.aiDiscard": "අතහරින්න",
       "quiz.aiRegenerate": "↻ නව ප්‍රශ්නය",
       "quiz.aiError": "AI ට ප්‍රශ්න හැදීමට නොහැකි විය. නැවත උත්සාහ කරන්න.",
+      "quiz.aiQuota": "අද නොමිලේ AI quota එක අවසන්. හෙට නැවත උත්සාහ කරන්න, නැතහොත් admin ට Groq key එක දාන්න කියන්න.",
       "quiz.aiRate": "AI ඉල්ලීම් වැඩියි. විනාඩියක් රැඳී නැවත උත්සාහ කරන්න.",
       "quiz.aiSignIn": "AI භාවිතයට ගුරුවරයෙකු ලෙස පිවිසෙන්න."
     },
@@ -1251,6 +1261,7 @@
       "quiz.aiDiscard": "Itapon",
       "quiz.aiRegenerate": "↻ Bagong tanong",
       "quiz.aiError": "Hindi nakagawa ang AI ng tanong. Subukan ulit.",
+      "quiz.aiQuota": "Tapos na ang libreng AI quota ngayon. Subukan ulit bukas, o ipadagdag sa admin ang Groq key.",
       "quiz.aiRate": "Masyadong maraming AI request. Maghintay ng isang minuto at subukan ulit.",
       "quiz.aiSignIn": "Mag-sign in bilang guro para gumamit ng AI."
     },
@@ -1365,6 +1376,7 @@
       "quiz.aiDiscard": "Buang",
       "quiz.aiRegenerate": "↻ Soal baru",
       "quiz.aiError": "AI tidak bisa membuat soal. Coba lagi.",
+      "quiz.aiQuota": "Kuota AI gratis hari ini habis. Coba lagi besok, atau minta admin menambahkan kunci Groq.",
       "quiz.aiRate": "Terlalu banyak permintaan AI. Tunggu semenit lalu coba lagi.",
       "quiz.aiSignIn": "Masuk sebagai guru untuk memakai AI."
     },
@@ -1479,6 +1491,7 @@
       "quiz.aiDiscard": "تجاهل",
       "quiz.aiRegenerate": "↻ سؤال جديد",
       "quiz.aiError": "تعذر على الذكاء الاصطناعي إنشاء الأسئلة. حاول مرة أخرى.",
+      "quiz.aiQuota": "انتهت حصة AI المجانية اليوم. حاول غدًا، أو اطلب من المسؤول إضافة مفتاح Groq.",
       "quiz.aiRate": "طلبات ذكاء اصطناعي كثيرة جدًا. انتظر دقيقة وحاول مرة أخرى.",
       "quiz.aiSignIn": "سجّل الدخول كمعلم لاستخدام الذكاء الاصطناعي."
     },
@@ -1593,6 +1606,7 @@
       "quiz.aiDiscard": "ഉപേക്ഷിക്കുക",
       "quiz.aiRegenerate": "↻ പുതിയ ചോദ്യം",
       "quiz.aiError": "AI-ക്ക് ചോദ്യങ്ങൾ ഉണ്ടാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+      "quiz.aiQuota": "ഇന്നത്തെ സൗജന്യ AI ക്വാട്ട തീർന്നു. നാളെ വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ admin-നോട് Groq key ചേർക്കാൻ പറയുക.",
       "quiz.aiRate": "AI അഭ്യർത്ഥനകൾ കൂടുതലാണ്. ഒരു മിനിറ്റ് കാത്തിരുന്ന് വീണ്ടും ശ്രമിക്കുക.",
       "quiz.aiSignIn": "AI ഉപയോഗിക്കാൻ അധ്യാപകനായി സൈൻ ഇൻ ചെയ്യുക."
     }
