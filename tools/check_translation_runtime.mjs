@@ -7,6 +7,7 @@ import { stripTypeScriptTypes } from 'node:module';
 const worker = fs.readFileSync('workers/api/src/index.ts', 'utf8')
   .replace(/^import \{ handleSensei \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^export \{ SenseiRoom \} from "\.?\/sensei-room";\s*/m, '')
+  .replace(/^import \{ handleSenseiAi \} from "\.\/sensei-ai";\s*/m, '')
   .replace(/^import \{ handlePublicData \} from "\.\/public-data";\s*/m, '')
   .replace(/^import \{ newsFeed \} from "\.\/daily-news";\s*/m, '')
   .replace(/^export \{ DailyNewsFeed \} from "\.\/daily-news";\s*/m, '');

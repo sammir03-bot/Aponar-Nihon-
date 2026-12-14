@@ -119,11 +119,13 @@ try{
 const workerCode = fs.readFileSync('workers/api/src/index.ts', 'utf8')
   .replace(/^import \{ handleSensei \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^export \{ SenseiRoom \} from "\.?\/sensei-room";\s*/m, '')
+  .replace(/^import \{ handleSenseiAi \} from "\.\/sensei-ai";\s*/m, '')
   .replace(/^import \{ handlePublicData \} from "\.\/public-data";\s*/m, '')
   .replace(/^import \{ newsFeed \} from "\.\/daily-news";\s*/m, '')
   .replace(/^export \{ DailyNewsFeed \} from "\.\/daily-news";\s*/m, '')
   .replace('export default {', 'this.worker = {');
 const workerContext = vm.createContext({Request, Response, URL, TextDecoder, TextEncoder, crypto, console,
+  handleSenseiAi: async () => new Response('{}', {status: 501}),
   newsFeed: () => ({fetch: () => nativeFetch('data:application/json,' + encodeURIComponent(JSON.stringify({ok: true, articles: []})))})});
 vm.runInContext(stripTypeScriptTypes(workerCode), workerContext);
 const publicResponse = await workerContext.worker.fetch(new Request('https://app.aponar-nihon.workers.dev/api/public/news'), {APP_ORIGIN:'https://app.aponar-nihon.workers.dev'});

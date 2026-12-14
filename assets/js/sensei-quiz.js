@@ -108,6 +108,7 @@
     let statusNode;
     let dashboardError = '';
     let bank = null;
+    let aiGen = null;
     let shareNotice = '';
     let importOpen = false;
     const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
@@ -479,6 +480,175 @@
       return wrap;
     }
 
+    // AI question drafting: the teacher states topic/rules, level, count,
+    // type and languages; the server drafts questions; every generated
+    // question is fully editable in the preview (text, options, correct
+    // answer, explanation, delete, reorder, regenerate) before it is added
+    // to the quiz, where normal builder editing takes over. Nothing is
+    // saved or published by generation itself.
+    function openAiGen() {
+      aiGen = aiGen || {
+        topic: '', level: quiz.jlpt_level || 'N5', count: 10, type: 'mcq',
+        quizLanguage: quiz.content_language || i18n.getLanguage(),
+        explanationLanguage: i18n.getLanguage(), difficulty: 'normal',
+        busy: false, error: '', preview: null
+      };
+      render();
+      content.querySelector('[name=aiTopic]')?.focus();
+    }
+
+    async function callAiGen(count) {
+      const session = (await db().auth.getSession()).data.session;
+      if (!session?.access_token) throw new Error('sign_in_required');
+      const response = await fetch('/api/sensei-ai', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', authorization: 'Bearer ' + session.access_token },
+        body: JSON.stringify({
+          topic: aiGen.topic, level: aiGen.level, count, type: aiGen.type,
+          quizLanguage: aiGen.quizLanguage, explanationLanguage: aiGen.explanationLanguage,
+          difficulty: aiGen.difficulty
+        })
+      });
+      const payload = await response.json().catch(() => null);
+      if (!response.ok || !payload?.ok || !Array.isArray(payload.questions)) {
+        throw new Error(payload?.error || 'ai_error');
+      }
+      return payload.questions;
+    }
+
+    async function generateAi() {
+      if (aiGen.busy || aiGen.topic.trim().length < 2) return;
+      aiGen.busy = true;
+      aiGen.error = '';
+      render();
+      try {
+        aiGen.preview = await callAiGen(aiGen.count);
+      } catch (error) {
+        aiGen.error = error.message === 'rate_limited' ? 'aiRate'
+          : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
+      } finally {
+        aiGen.busy = false;
+        render();
+      }
+    }
+
+    async function regenerateAi(questionIndex) {
+      if (aiGen.busy) return;
+      aiGen.busy = true;
+      aiGen.error = '';
+      render();
+      try {
+        const [fresh] = await callAiGen(1);
+        if (fresh) aiGen.preview[questionIndex] = fresh;
+      } catch (error) {
+        aiGen.error = error.message === 'rate_limited' ? 'aiRate'
+          : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
+      } finally {
+        aiGen.busy = false;
+        render();
+      }
+    }
+
+    function addAiQuestions() {
+      const drafted = aiGen.preview.filter(q => q.question_text.trim()
+        && q.options.every(option => option.trim()));
+      if (!drafted.length) return;
+      mutateQuestions(() => {
+        for (const draft of drafted) {
+          const fresh = newQuestion(aiGen.type);
+          fresh.question_text = draft.question_text.trim();
+          fresh.explanation = draft.explanation.trim();
+          fresh.options = draft.options.map(text => makeOption(text.trim()));
+          fresh.key.correct_option_id = fresh.options[draft.correct_index]?.id || fresh.options[0].id;
+          quiz.questions.push(fresh);
+        }
+        index = quiz.questions.length - drafted.length;
+        aiGen.preview = null;
+      });
+    }
+
+    function aiPanel() {
+      const panel = group('quiz-entry quiz-ai-panel');
+      const set = key => value => { aiGen[key] = value; };
+      const languageChoices = Object.entries(i18n.languages).map(([code, entry]) => [code, entry.label]);
+      panel.append(
+        el('h3', t('aiGenerate')),
+        field('aiTopic', aiGen.topic, set('topic'),
+          { multiline: true, maxlength: 500, placeholder: t('aiTopicHint') }),
+        group('quiz-columns',
+          field('aiLevel', aiGen.level, set('level'), {
+            choices: [...['N5', 'N4', 'N3', 'N2', 'N1'].map(level => [level, level]),
+              ['custom', t('aiCustom')]]
+          }),
+          field('aiCount', aiGen.count, value => set('count')(Number(value)), {
+            choices: [5, 10, 15, 20].map(count => [count, number(count)])
+          })),
+        group('quiz-columns',
+          field('question_type', aiGen.type, set('type'), {
+            choices: [['mcq', t('mcq')], ['true_false', t('true_false')]]
+          }),
+          field('aiDifficulty', aiGen.difficulty, set('difficulty'), {
+            choices: [['easy', t('aiEasy')], ['normal', t('aiNormal')], ['hard', t('aiHard')]]
+          })),
+        group('quiz-columns',
+          field('aiQuizLanguage', aiGen.quizLanguage, set('quizLanguage'), { choices: languageChoices }),
+          field('aiExplanationLanguage', aiGen.explanationLanguage, set('explanationLanguage'),
+            { choices: languageChoices })),
+        group('quiz-actions',
+          button(aiGen.busy ? t('aiMaking') : t('aiMake'), generateAi,
+            { variant: 'primary', disabled: aiGen.busy }),
+          button(t('close'), () => { aiGen = null; render(); }, { disabled: aiGen.busy }))
+      );
+      if (aiGen.error) panel.append(el('p', t(aiGen.error), { class: 'quiz-note', role: 'alert' }));
+      if (aiGen.preview) {
+        panel.append(el('p', t('aiPreviewNote'), { class: 'quiz-note' }));
+        aiGen.preview.forEach((draft, questionIndex) => {
+          const card = group('quiz-entry quiz-ai-question');
+          const move = delta => {
+            const target = questionIndex + delta;
+            [aiGen.preview[questionIndex], aiGen.preview[target]] =
+              [aiGen.preview[target], aiGen.preview[questionIndex]];
+            render();
+          };
+          card.append(
+            group('quiz-toolbar', el('strong', t('question') + ' ' + number(questionIndex + 1)),
+              group('quiz-actions',
+                button('↑', () => move(-1), { label: t('up'), disabled: questionIndex === 0 || aiGen.busy }),
+                button('↓', () => move(1), {
+                  label: t('down'), disabled: questionIndex === aiGen.preview.length - 1 || aiGen.busy
+                }),
+                button(t('aiRegenerate'), () => regenerateAi(questionIndex), { disabled: aiGen.busy }),
+                button(t('deleteQuestion'), () => { aiGen.preview.splice(questionIndex, 1); render(); },
+                  { variant: 'danger', disabled: aiGen.busy }))),
+            field('question_text', draft.question_text,
+              value => { draft.question_text = value; }, { multiline: true, maxlength: 1000 })
+          );
+          draft.options.forEach((option, optionIndex) => {
+            const optionLabel = String.fromCharCode(65 + optionIndex);
+            const input = el('input', '', {
+              type: 'text', maxlength: 300, 'aria-label': t('option') + ' ' + optionLabel
+            });
+            input.value = option;
+            input.oninput = () => { draft.options[optionIndex] = input.value; };
+            const mark = button(draft.correct_index === optionIndex ? '✓' : '○', () => {
+              draft.correct_index = optionIndex;
+              render();
+            }, { label: t('mark') + ' ' + optionLabel, pressed: draft.correct_index === optionIndex });
+            card.append(group('quiz-option-row',
+              el('span', optionLabel, { 'aria-hidden': 'true' }), input, mark));
+          });
+          card.append(field('explanation', draft.explanation,
+            value => { draft.explanation = value; }, { multiline: true, maxlength: 1000 }));
+          panel.append(card);
+        });
+        panel.append(group('quiz-actions',
+          button(t('aiAddToQuiz') + ' (' + number(aiGen.preview.length) + ')', addAiQuestions,
+            { variant: 'primary', disabled: aiGen.busy || !aiGen.preview.length }),
+          button(t('aiDiscard'), () => { aiGen.preview = null; render(); }, { disabled: aiGen.busy })));
+      }
+      return panel;
+    }
+
     function questions() {
       // A new question is always blank. Only the type, points and time limit
       // carry over from the current question — never its text or options.
@@ -507,7 +677,9 @@
       });
       const side = group('quiz-card quiz-question-nav', el('h2', t('questions')), list,
         button(t('addQuestion'), add, { variant: 'primary' }),
+        button(t('aiGenerate'), openAiGen),
         button(t('questionBank'), openBank));
+      if (aiGen) side.append(aiPanel());
       if (bank) {
         const panel = group('quiz-entry');
         if (!bank.items) panel.append(el('p', sensei('loading')));

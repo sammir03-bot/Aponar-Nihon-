@@ -1406,3 +1406,79 @@ test('rhythm regression: full 3-question live game beats in order, no key leak',
     backend.close();
   }
 });
+
+test('AI generation: panel, editable preview, regenerate, add to builder', async ({ page }) => {
+  test.setTimeout(90_000);
+  const state = await useQuizTeacher(page);
+  const requests = [];
+  let attempt = 0;
+  await page.route('**/api/sensei-ai', async route => {
+    const input = route.request().postDataJSON();
+    requests.push(input);
+    attempt++;
+    // First call simulates invalid AI output rejected by the server.
+    if (attempt === 1) {
+      return route.fulfill({ status: 502, json: { ok: false, error: 'invalid_ai_response' } });
+    }
+    const make = i => ({
+      question_text: 'AI question ' + i + '?',
+      options: ['Alpha ' + i, 'Beta ' + i, 'Gamma ' + i, 'Delta ' + i],
+      correct_index: i % 4,
+      explanation: 'Because ' + i
+    });
+    const questions = input.count === 1
+      ? [{ question_text: 'Regenerated question?', options: ['One', 'Two', 'Three', 'Four'],
+          correct_index: 2, explanation: 'Fresh explanation' }]
+      : Array.from({ length: input.count }, (_, i) => make(i + 1));
+    return route.fulfill({ json: { ok: true, questions } });
+  });
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Create quiz' }).click();
+  await page.getByLabel('Title', { exact: true }).fill('AI quiz');
+  await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
+  await page.getByRole('button', { name: '✨ Make questions with AI' }).click();
+  await page.getByLabel('Topic / rules / name').fill('〜てから grammar');
+  await page.locator('[name=aiLevel]').selectOption('N4');
+  await page.locator('[name=aiCount]').selectOption('5');
+
+  // Invalid AI output is rejected gracefully, nothing added.
+  await page.getByRole('button', { name: 'Make questions', exact: true }).click();
+  await expect(page.getByText("AI couldn't make questions. Try again.")).toBeVisible();
+  await expect(page.locator('.quiz-question-list li')).toHaveCount(0);
+
+  // Valid generation lands in an editable preview.
+  await page.getByRole('button', { name: 'Make questions', exact: true }).click();
+  await expect(page.locator('.quiz-ai-question')).toHaveCount(5);
+  expect(requests.at(-1)).toMatchObject({ topic: '〜てから grammar', level: 'N4', count: 5, type: 'mcq' });
+
+  // Edit text + option + correct answer in the preview.
+  const first = page.locator('.quiz-ai-question').first();
+  await first.getByLabel('Question text').fill('Edited AI question?');
+  await first.getByRole('textbox', { name: 'Option A' }).fill('Edited alpha');
+  await first.getByRole('button', { name: 'Mark correct C' }).click();
+  await expect(first.getByRole('button', { name: 'Mark correct C' })).toHaveAttribute('aria-pressed', 'true');
+
+  // Regenerate one question, delete one, reorder.
+  await page.locator('.quiz-ai-question').nth(1)
+    .getByRole('button', { name: '↻ New question' }).click();
+  await expect(page.locator('.quiz-ai-question').nth(1).getByLabel('Question text'))
+    .toHaveValue('Regenerated question?');
+  await page.locator('.quiz-ai-question').nth(4)
+    .getByRole('button', { name: 'Delete question' }).click();
+  await expect(page.locator('.quiz-ai-question')).toHaveCount(4);
+  await page.locator('.quiz-ai-question').nth(1).getByRole('button', { name: 'Move up' }).click();
+  await expect(page.locator('.quiz-ai-question').first().getByLabel('Question text'))
+    .toHaveValue('Regenerated question?');
+
+  // Add: questions land in the normal builder, fully editable, autosaved.
+  await page.getByRole('button', { name: /Add to quiz/ }).click();
+  await expect(page.locator('.quiz-question-list li')).toHaveCount(4);
+  await expect(page.getByLabel('Question text')).toHaveValue('Regenerated question?');
+  await page.locator('.quiz-question-list li').nth(1).getByRole('button').click();
+  await expect(page.getByLabel('Question text')).toHaveValue('Edited AI question?');
+  await expect(page.getByRole('textbox', { name: 'Option A' })).toHaveValue('Edited alpha');
+  await expect(page.getByRole('button', { name: 'Mark correct C' })).toHaveAttribute('aria-pressed', 'true');
+  await expect.poll(() => [...state.quizzes.values()]
+    .some(quiz => quiz.questions.length === 4
+      && quiz.questions[1].key.correct_option_id === quiz.questions[1].options[2].id)).toBe(true);
+});

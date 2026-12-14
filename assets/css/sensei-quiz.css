@@ -740,3 +740,8 @@ body[data-page="sensei-projector"] .sensei-page { width: min(100% - 2rem, 80rem)
 @media (prefers-reduced-motion: reduce) {
   .poll-bar-correct { animation: none; box-shadow: 0 0 0 3px rgba(46, 204, 113, .85); }
 }
+
+/* AI question drafting panel (builder only). */
+.quiz-ai-panel { margin-top: .8rem; }
+.quiz-ai-panel h3 { margin: 0; }
+.quiz-ai-question { background: transparent; }

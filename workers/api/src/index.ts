@@ -1,4 +1,5 @@
 import { handleSensei } from "./sensei-room";
+import { handleSenseiAi } from "./sensei-ai";
 export { SenseiRoom } from "./sensei-room";
 import { handlePublicData } from "./public-data";
 import { newsFeed } from "./daily-news";
@@ -148,7 +149,7 @@ function securityHeaders(origin: string): HeadersInit {
   return {
     "access-control-allow-origin": origin,
     "access-control-allow-methods": "GET,POST,OPTIONS",
-    "access-control-allow-headers": "content-type,x-client-id,x-requested-with",
+    "access-control-allow-headers": "content-type,x-client-id,x-requested-with,authorization",
     "access-control-max-age": "86400",
     "cache-control": "no-store",
     "content-type": "application/json; charset=utf-8",
@@ -1250,6 +1251,7 @@ export default {
         return env.ASSETS.fetch(new Request(new URL("/sensei-join", url), request));
       }
       if (url.pathname === "/api/sensei") return await handleSensei(request, env, ctx.exports.SenseiRoom);
+      if (url.pathname === "/api/sensei-ai") return await handleSenseiAi(request, env, origin);
       if (url.pathname.startsWith("/api/public/")) {
         if (env.PUBLIC_DATA_RATE_LIMITER && !(await env.PUBLIC_DATA_RATE_LIMITER.limit({key: request.headers.get("cf-connecting-ip") || "local"})).success) {
           return json({ok: false, error: "rate_limited"}, 429, origin);
