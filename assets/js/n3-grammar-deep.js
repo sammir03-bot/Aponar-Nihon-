@@ -813,17 +813,29 @@
     return out + esc(String(s).slice(last));
   }
 
-  function makeCell(label, text, extraClass) {
-    const cell = document.createElement('div');
-    cell.className = `deep-mastery-cell${extraClass ? ` ${extraClass}` : ''}`;
-    const heading = document.createElement('b');
-    heading.textContent = label;
-    const paragraph = document.createElement('p');
-    paragraph.innerHTML = rubyHtml(text);
-    cell.append(heading, paragraph);
-    return cell;
+  function dynT(key, fallback) {
+    try {
+      if (window.AponarDyn) {
+        const v = window.AponarDyn(key);
+        if (v && v !== key) return v;
+      }
+    } catch (e) { /* fall through */ }
+    return fallback;
   }
 
+  function labeled(label, text) {
+    const p = document.createElement('p');
+    const b = document.createElement('b');
+    b.textContent = label;
+    const span = document.createElement('span');
+    span.innerHTML = rubyHtml(text);
+    p.append(b, document.createTextNode(' '), span);
+    return p;
+  }
+
+  // 2026-12-14 restructure (user-approved Rule 34 demo): no separate
+  // DEEP RULE box. core/nuance/compare merge into section 1 (কেন ও কখন),
+  // drill joins the self-check, memory stays as the single trick at the end.
   function enhance() {
     const heroTitle = document.querySelector('header h1');
     const heroSubtitle = document.querySelector('header .sub');
@@ -831,43 +843,48 @@
     if (heroSubtitle) heroSubtitle.textContent = '১১৩টি Grammar • Rule-specific গভীর ব্যাখ্যা • সূক্ষ্ম ব্যবহার • confusing “VS” • মনে রাখার ছবি • ১,১৩০টি উদাহরণ';
 
     const cards = [...document.querySelectorAll('article.card[id^="rule-"]')];
-    cards.forEach(card => {
+    cards.forEach((card, idx) => {
       const id = Number(card.id.replace('rule-', ''));
       const note = notes[id];
-      if (!note || card.querySelector('.deep-mastery')) return;
+      if (!note || card.querySelector('.rule-end')) return;
 
-      const section = document.createElement('section');
-      section.className = 'deep-mastery';
-      section.setAttribute('aria-label', 'Rule-এর গভীর ব্যাখ্যা');
+      const merge = card.querySelector('.deep-merge');
+      if (merge) {
+        merge.append(
+          labeled('🧠 অর্থের মেরুদণ্ড', note.core),
+          labeled('🎯 সূক্ষ্ম ব্যবহার', note.nuance),
+          labeled('⚖️ সবচেয়ে বেশি গুলিয়ে যায়', note.compare)
+        );
+      }
 
-      const head = document.createElement('div');
-      head.className = 'deep-mastery-head';
-      const title = document.createElement('b');
-      title.textContent = 'একবার বুঝে সারাজীবন মনে রাখো';
-      const badge = document.createElement('span');
-      badge.textContent = `DEEP RULE ${String(id).padStart(3, '0')}`;
-      head.append(title, badge);
-
-      const grid = document.createElement('div');
-      grid.className = 'deep-mastery-grid';
-      grid.append(
-        makeCell('🧠 অর্থের মেরুদণ্ড', note.core),
-        makeCell('🎯 সূক্ষ্ম ব্যবহার', note.nuance),
-        makeCell('⚖️ সবচেয়ে বেশি গুলিয়ে যায়', note.compare),
-        makeCell('🖼️ মনে রাখার ছবি', note.memory, 'deep-mastery-cell--memory')
-      );
-
-      const prompt = document.createElement('p');
-      prompt.className = 'deep-study-prompt';
-      prompt.innerHTML = rubyHtml(note.drill);
-      section.append(head, grid, prompt);
-
-      const decision = card.querySelector('.decision');
-      if (decision) decision.insertAdjacentElement('beforebegin', section);
-      else card.appendChild(section);
+      const check = card.querySelector('.teacher-check');
+      if (check) {
+        const prompt = document.createElement('p');
+        prompt.className = 'deep-study-prompt';
+        prompt.innerHTML = rubyHtml(note.drill);
+        check.appendChild(prompt);
+      }
 
       const memory = card.querySelector('.memory-trick p');
       if (memory) memory.innerHTML = rubyHtml(note.memory);
+
+      const end = document.createElement('div');
+      end.className = 'rule-end';
+      const endText = document.createElement('div');
+      endText.textContent = dynT('n3.ruleEnd', 'Rule {n} শেষ').replace('{n}', String(id));
+      end.appendChild(endText);
+      const next = cards[idx + 1];
+      if (next) {
+        const a = document.createElement('a');
+        a.href = '#' + next.id;
+        const nextTitle = next.querySelector('.head h2');
+        a.textContent = dynT('n3.nextRule', 'পরের Rule') + ' ' +
+          next.id.replace('rule-', '') +
+          (nextTitle ? ' ' + nextTitle.textContent.trim() : '') + ' →';
+        end.appendChild(a);
+      }
+      card.appendChild(end);
+
       card.dataset.search = `${card.dataset.search || ''} ${note.core} ${note.nuance} ${note.compare} ${note.memory}`;
     });
 

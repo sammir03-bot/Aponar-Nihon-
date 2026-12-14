@@ -31,8 +31,8 @@
    (favicon.ico, favicon-48x48.png, apple-touch-icon.png) + true-size
    manifest icons + WebSite JSON-LD name fix on the home pages, so
    phones flush the cached home shell and manifest. */
-const STATIC_CACHE = "aponar-nihon-static-v54";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v54";
+const STATIC_CACHE = "aponar-nihon-static-v56";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v56";
 
 const STATIC_ASSETS = [
   "/",

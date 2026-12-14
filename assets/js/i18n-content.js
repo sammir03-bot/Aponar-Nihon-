@@ -3,8 +3,8 @@
 
   if (!window.AponarI18n) return;
 
-  var RUNTIME_VERSION = "20261121.1";
-  var CACHE_VERSION = "20261121.1";
+  var RUNTIME_VERSION = "20261214.1";
+  var CACHE_VERSION = "20261214.1";
   var API_PATH = "/api/i18n/translate";
   var CACHE_NAME = "aponar-nihon-i18n-" + CACHE_VERSION;
   // Retained for compatibility with existing checks/callers. The runtime no
