@@ -12,16 +12,26 @@
 // Gemini 3.1 Flash-Lite fallback) produced a question with TWO correct
 // options and weak Bengali. Sensei generation therefore uses its own chain,
 // independent of the AI Tutor route:
-//   1. Gemini 3.5 Flash, strict responseSchema JSON.
-//   2. Workers AI @cf/google/gemma-4-26b-a4b-it (overflow fallback).
+//   1. Gemini 3.5 Flash, strict responseSchema JSON (primary, owner rule
+//      2026-12-15: Gemini first).
+//   2. Groq qwen/qwen3.8-27b (secondary: Gemini quota শেষ হলে Groq).
+//      Benchmarked 2026-12-14: 4/5 usable, ~3.7s, clean JSON; free tier
+//      ~1,000 requests/day vs Gemini's ~20. Token-per-minute cap means at
+//      most 5 questions per call, so larger batches are chunked.
+//   3. Workers AI @cf/google/gemma-4-26b-a4b-it (last fallback).
 // Quota reality: Gemini Flash free tier is only ~20 requests/day, and each
-// generation costs 2 calls (draft + verify, more on regenerate), so the
-// fallback covers overflow once the daily quota is spent. Never ship a
-// question the verify pass rejected.
+// generation costs 2 calls (draft + verify, more on regenerate), so Groq
+// covers overflow once the daily quota is spent. GROQ_API_KEY is an
+// optional worker secret: absent, the chain skips Groq gracefully. Never
+// ship a question the verify pass rejected.
 
 const SUPABASE = 'https://xgudgxnkolpqfovfmijl.supabase.co';
 const KEY = 'sb_publishable_b9WQvx81-1YVhMFiI7T5XA_KE1mAbhd';
 const GEMINI_QUALITY_MODEL = 'gemini-3.5-flash';
+const GROQ_MODEL = 'qwen/qwen3.8-27b';
+const GROQ_ENDPOINT = 'https://api.groq.com/openai/v1/chat/completions';
+// Groq free-tier tokens-per-minute: >5 questions/call risks a 429.
+const GROQ_MAX_BATCH = 5;
 const FALLBACK_MODEL = '@cf/google/gemma-4-26b-a4b-it';
 const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models';
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1', 'custom'] as const;
@@ -272,6 +282,54 @@ async function callGemini(env: Env, prompt: string, schema: unknown, timeoutMs =
   return text;
 }
 
+// Owner rule (2026-12-15): "groq strict নির্দেশনা দিও" — Groq gets a hard
+// system instruction on top of the shared prompt (which already carries the
+// distractor-form rule, furigana-by-level rule, explanation language and
+// gold examples). Qwen on Groq benchmarked 4/5 with Bengali typos, so the
+// strictness that matters is spelled out again here, and the verify pass
+// below must catch any violation before a question ships.
+const GROQ_STRICT_SYSTEM = `You draft and check classroom quiz questions. Output strict JSON only — no Markdown, no code fences, no commentary, no text before or after the JSON.
+STRICT RULES, no exceptions:
+1. EXACTLY ONE correct option per question. Before finalising, test every wrong option in the blank: if it makes a natural, correct sentence, it is a second correct answer and you MUST replace it. Wrong options must be wrong in FORM or clearly wrong in meaning. Synonym patterns that both fit (e.g. 〜てから vs 〜たあとで in one blank) must NEVER appear as rival options.
+2. correct_index must point at that one correct option, and correct positions must vary across questions.
+3. Follow the furigana level rule in the user prompt exactly: 漢字{かんじ} brace format only, never parentheses or HTML, never poured over easy/common kanji for the level, every reading correct.
+4. Write every explanation ONLY in the explanation language named in the user prompt, short and correct. No other language in explanations.
+5. Match the JSON shape in the user prompt exactly: same keys, same option count, exactly the requested number of questions/verdicts, no extra keys, no missing keys.
+6. Never invent grammar rules, readings, or facts. If unsure, choose a simpler question you are certain about.
+When checking questions, be harsh: any violation of the rules above means ok=false.`;
+
+async function callGroq(env: Env, prompt: string, timeoutMs = 20_000, maxTokens = 3000): Promise<string> {
+  const key = (env as Env & { GROQ_API_KEY?: string }).GROQ_API_KEY?.trim();
+  if (!key) throw new AiError(502, 'ai_unavailable');
+  const response = await fetch(GROQ_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'content-type': 'application/json',
+      authorization: `Bearer ${key}`,
+      // Groq's edge 403s non-browser user agents (seen 2026-12-14).
+      'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
+    },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      messages: [
+        { role: 'system', content: GROQ_STRICT_SYSTEM },
+        { role: 'user', content: prompt }
+      ],
+      temperature: 0.4,
+      max_completion_tokens: maxTokens,
+      response_format: { type: 'json_object' }
+    }),
+    signal: AbortSignal.timeout(timeoutMs)
+  });
+  if (!response.ok) {
+    throw new AiError(response.status === 429 ? 503 : 502,
+      response.status === 429 ? 'ai_quota_exceeded' : 'ai_provider_error');
+  }
+  const text = extractText(await response.json().catch(() => null));
+  if (!text) throw new AiError(502, 'empty_ai_response');
+  return text;
+}
+
 async function callFallback(env: Env, prompt: string, timeoutMs = 30_000, maxTokens = 3000): Promise<string> {
   const output = await env.AI.run(FALLBACK_MODEL, {
     messages: [
@@ -288,6 +346,8 @@ async function callFallback(env: Env, prompt: string, timeoutMs = 30_000, maxTok
 
 type Provider = {
   name: string;
+  // Max questions per call (Groq token cap); undefined = whole batch.
+  maxBatch?: number;
   call: (prompt: string, schema: unknown, timeoutMs: number, maxTokens: number) => Promise<string>;
 };
 
@@ -306,6 +366,15 @@ function providers(env: Env, budget: Budget): Provider[] {
       call: (prompt, schema, timeoutMs) => callGemini(env, prompt, schema, timeoutMs)
     });
   }
+  // Secondary: Groq, only when the owner has added the secret. Absent key
+  // skips gracefully to Workers AI — never a hard failure.
+  if ((env as Env & { GROQ_API_KEY?: string }).GROQ_API_KEY?.trim()) {
+    list.push({
+      name: GROQ_MODEL,
+      maxBatch: GROQ_MAX_BATCH,
+      call: (prompt, _schema, timeoutMs, maxTokens) => callGroq(env, prompt, timeoutMs, maxTokens)
+    });
+  }
   list.push({
     name: FALLBACK_MODEL,
     call: (prompt, _schema, timeoutMs, maxTokens) => callFallback(env, prompt, timeoutMs, maxTokens)
@@ -313,20 +382,33 @@ function providers(env: Env, budget: Budget): Provider[] {
   return list;
 }
 
-// Draft one batch: primary first, fallback covers quota/provider failure or
-// a structurally invalid answer.
+// Draft one batch: Gemini primary, Groq secondary (chunked to its token
+// cap), Workers AI last. Any provider failure/invalid answer falls through.
 async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
   let lastError: unknown = null;
   for (const provider of providers(env, budget)) {
     try {
-      const timeoutMs = Math.max(5_000, Math.min(30_000, remaining(budget) - 15_000));
-      const questions = validateQuestions(
-        await provider.call(instruction(input), QUESTIONS_SCHEMA, timeoutMs, 3000), input);
-      if (questions) return { questions, provider: provider.name };
-      lastError = new AiError(502, 'invalid_ai_response');
+      const chunkSize = provider.maxBatch ?? input.count;
+      const questions: GeneratedQuestion[] = [];
+      const seen = new Set<string>();
+      for (let done = 0; done < input.count; done += chunkSize) {
+        const chunkInput = { ...input, count: Math.min(chunkSize, input.count - done) };
+        const timeoutMs = Math.max(5_000, Math.min(30_000, remaining(budget) - 15_000));
+        const chunk = validateQuestions(
+          await provider.call(instruction(chunkInput), QUESTIONS_SCHEMA, timeoutMs, 3000), chunkInput);
+        if (!chunk || chunk.some(q => seen.has(q.question_text))) {
+          throw new AiError(502, 'invalid_ai_response');
+        }
+        chunk.forEach(q => seen.add(q.question_text));
+        questions.push(...chunk);
+      }
+      return { questions, provider: provider.name };
     } catch (error) {
       lastError = error;
-      if (error instanceof AiError && error.code === 'ai_quota_exceeded') budget.geminiQuotaSpent = true;
+      if (provider.name === GEMINI_QUALITY_MODEL
+          && error instanceof AiError && error.code === 'ai_quota_exceeded') {
+        budget.geminiQuotaSpent = true;
+      }
       console.warn(JSON.stringify({
         event: 'sensei_ai_attempt_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
@@ -380,13 +462,25 @@ export function parseVerdicts(raw: string, count: number): boolean[] | null {
 async function verifyBatch(env: Env, input: GenerateRequest, questions: GeneratedQuestion[], budget: Budget): Promise<boolean[] | null> {
   for (const provider of providers(env, budget)) {
     try {
-      const timeoutMs = Math.max(5_000, Math.min(20_000, remaining(budget) - 5_000));
-      const verdicts = parseVerdicts(
-        await provider.call(verifyInstruction(input, questions), VERDICTS_SCHEMA, timeoutMs, 1000),
-        questions.length);
-      if (verdicts) return verdicts;
+      // Same chunking as drafting: when Gemini quota is dead, Groq verifies
+      // too (strict system prompt applies), 5 questions per call.
+      const chunkSize = provider.maxBatch ?? questions.length;
+      const verdicts: boolean[] = [];
+      for (let done = 0; done < questions.length; done += chunkSize) {
+        const chunk = questions.slice(done, done + chunkSize);
+        const timeoutMs = Math.max(5_000, Math.min(20_000, remaining(budget) - 5_000));
+        const chunkVerdicts = parseVerdicts(
+          await provider.call(verifyInstruction(input, chunk), VERDICTS_SCHEMA, timeoutMs, 1000),
+          chunk.length);
+        if (!chunkVerdicts) throw new AiError(502, 'invalid_ai_response');
+        verdicts.push(...chunkVerdicts);
+      }
+      return verdicts;
     } catch (error) {
-      if (error instanceof AiError && error.code === 'ai_quota_exceeded') budget.geminiQuotaSpent = true;
+      if (provider.name === GEMINI_QUALITY_MODEL
+          && error instanceof AiError && error.code === 'ai_quota_exceeded') {
+        budget.geminiQuotaSpent = true;
+      }
       console.warn(JSON.stringify({
         event: 'sensei_ai_verify_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
