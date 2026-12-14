@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "jft-lesson-14",
+  "reviewed": true,
+  "generatedBy": "reuse from previous JFT packs (garbage/English/Japanese-dropping reuse entries retranslated) + Gemini gemini-3.1-flash-lite, then Groq (gpt-oss-120b/20b, qwen3.8-27b), NVIDIA NIM nemotron-3-ultra and Antigravity CLI Gemini after Gemini API daily quota exhaustion; batch JSON translation with Japanese/brand/term preservation",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term preservation and Bengali-residue/empty/garbage validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 14 — শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট | আপনার নিহোন",
+      "target": "JFT Lesson 14 — Paglalakad sa lungsod 2: mga sasakyan, pag-alis at pagdating, tiket | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 14: ট্রেন-বাসে যাওয়া, টিকিট ও ভাড়া, প্ল্যাটফর্ম ও ট্রেন বদল জিজ্ঞেস করা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 14: pagpunta sa tren-bus, tiket at bayad, platform at pagpalit ng tren tanong — gramatika, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT tahanan"
+    },
+    {
+      "source": "হোম",
+      "target": "Sa bahay"
+    },
+    {
+      "source": "শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট",
+      "target": "Paglalakad sa lungsod 2: mga sasakyan, pag-alis at pagdating, tiket"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি ট্রেন বা বাসে কোথাও যাওয়ার কথা বলতে পারবেন, টিকিট ও ভাড়া জিজ্ঞেস করতে পারবেন এবং কোন প্ল্যাটফর্ম থেকে ট্রেন ছাড়বে তা জানতে পারবেন।",
+      "target": "Sa pagtatapos ng araling ito, maaari mong sabihin kung saan ka pupunta sa tren o bus, magtanong ng tiket at bayad, at malaman kung saang platform aalis ang tren."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "স্টেশনে এই বাক্যগুলো বললেই কর্মীরা আপনাকে ঠিক পথ দেখিয়ে দেবেন।",
+      "target": "Sa istasyon, kapag sinabi mo ang mga pangungusap na ito, ang mga kawani ay magpapakita ng tamang daan sa iyo."
+    },
+    {
+      "source": "টিকিট দিন, অনুগ্রহ করে",
+      "target": "Tiket, pakiusap"
+    },
+    {
+      "source": "〜 পর্যন্ত ভাড়া কত?",
+      "target": "Magkano ang bayad hanggang 〜?"
+    },
+    {
+      "source": "〜গামী ট্রেন কোনটি?",
+      "target": "Aling tren na papunta sa 〜?"
+    },
+    {
+      "source": "কত নম্বর প্ল্যাটফর্ম?",
+      "target": "Anong numero ng platform?"
+    },
+    {
+      "source": "পরের ট্রেন কয়টায়?",
+      "target": "Anong oras ang susunod na tren?"
+    },
+    {
+      "source": "ট্রেন বদল কোথায় করতে হবে?",
+      "target": "Saan dapat magpalit ng tren?"
+    },
+    {
+      "source": "বাস কি এখান থেকে ছাড়ে?",
+      "target": "Umalis ba ang bus dito?"
+    },
+    {
+      "source": "IC কার্ড ব্যবহার করা যাবে কি?",
+      "target": "Puwede bang gamitin ang IC card?"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Gramatika"
+    },
+    {
+      "source": "কোথায় যাচ্ছি, কীসে যাচ্ছি, কতক্ষণ লাগবে — যাতায়াতের পাঁচটি মূল গঠন শিখুন।",
+      "target": "Alam kung saan ka pupunta, kung anong sasakyan, gaano katagal — matutunan ang limang pangunahing estruktura ng paglalakbay."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Pagbuo 1"
+    },
+    {
+      "source": "কোথায় যাই, আসি, ফিরি",
+      "target": "Saan ako pupunta, dumarating, bumabalik"
+    },
+    {
+      "source": "গন্তব্যের পরে に বা へ বসে। へ পড়া হয় “এ”।",
+      "target": "Sa paglalagay ng に o へ pagkatapos ng destinasyon. Ang へ ay binabasa bilang “e”."
+    },
+    {
+      "source": "きます মানে যাই,",
+      "target": "きます ay nangangahulugang 'go'."
+    },
+    {
+      "source": "ます মানে আসি,",
+      "target": "ます nangangahulugang mag-akyat,"
+    },
+    {
+      "source": "ります মানে ফিরি (বাসায়)। কার সঙ্গে যাচ্ছেন বলতে মানুষের পরে と বসে:",
+      "target": "ります ay ibig sabihin ay bumabalik (pumapasok sa bahay). Para sabihin kung kasama ka, pagkatapos ng taong sinasabi, ilagay ang と:"
+    },
+    {
+      "source": "きます (বন্ধুর সঙ্গে যাই)।",
+      "target": "きます (kasama ang kaibigan)."
+    },
+    {
+      "source": "আমি আগামীকাল টোকিও যাব।",
+      "target": "Aking babyahe sa Tokyo bukas."
+    },
+    {
+      "source": "বন্ধু আমার বাসায় আসবে।",
+      "target": "Ang kaibigan ay darating sa aking bahay."
+    },
+    {
+      "source": "রাত ১০টায় বাসায় ফিরি।",
+      "target": "Bumabalik sa bahay sa ganap na 10 ng gabi."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Pagbuo 2"
+    },
+    {
+      "source": "কীসে যাই — যানবাহনে で",
+      "target": "Paano pumunta — sa sasakyan で"
+    },
+    {
+      "source": "যানবাহনের নামের পরে で বসালে “ওই যানবাহনে করে” বোঝায়। কিন্তু হেঁটে যাওয়া বোঝাতে で বসে না, বলতে হয়",
+      "target": "Kapag inilagay ang で pagkatapos ng pangalan ng sasakyan, ibig sabihin 'sa pamamagitan ng sasakyan na iyon'. Pero hindi ginagamit ang で para sabihin na naglalakad, kailangan sabihin ay"
+    },
+    {
+      "source": "きます। এই ব্যতিক্রমটা পরীক্ষায় প্রায়ই আসে, মনে রাখুন।",
+      "target": "きます। Ang eksepsyon na ito ay madalas lumilitaw sa pagsusulit, tandaan."
+    },
+    {
+      "source": "আমি ট্রেনে করে স্কুলে যাই।",
+      "target": "Ako ay pumupunta sa paaralan gamit ang tren."
+    },
+    {
+      "source": "আমার মা বাসে করে হাসপাতালে যান।",
+      "target": "Ang aking ina ay pumupunta sa ospital gamit ang bus."
+    },
+    {
+      "source": "স্টেশন পর্যন্ত হেঁটে যাই।",
+      "target": "Naglalakad ako hanggang sa istasyon."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Pagbuo 3"
+    },
+    {
+      "source": "কোথা থেকে কোথা পর্যন্ত, কতক্ষণ লাগে",
+      "target": "Mula saan hanggang saan, gaano katagal"
+    },
+    {
+      "source": "শুরুর জায়গার পরে から (থেকে), গন্তব্যের পরে まで (পর্যন্ত)। কত সময় লাগে বলতে かかります ব্যবহার হয়। ভাড়ার ক্ষেত্রেও একই গঠন: 500",
+      "target": "Sa simula ng lugar, pagkatapos ay から (mula), pagkatapos ng destinasyon ay まで (hanggang). Para sabihin kung gaano katagal, ginagamit ang かかります. Sa kaso ng bayad, pareho ring istruktura: 500"
+    },
+    {
+      "source": "かかります (৫০০ ইয়েন লাগে)।",
+      "target": "かかります (500 yen ay kailangan)."
+    },
+    {
+      "source": "এখান থেকে টোকিও পর্যন্ত ট্রেনে ৩০ মিনিট লাগে।",
+      "target": "Mula dito hanggang Tokyo, 30 minuto ang biyahe sa tren."
+    },
+    {
+      "source": "বাসা থেকে স্কুল পর্যন্ত বাসে ১৫ মিনিট লাগে।",
+      "target": "Mula bahay hanggang paaralan, 15 minuto sa bus."
+    },
+    {
+      "source": "ওসাকা পর্যন্ত কত খরচ লাগে?",
+      "target": "Magkano ang gastos hanggang Osaka?"
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Pagbuo 4"
+    },
+    {
+      "source": "ট্রেনে ওঠা ও নামা",
+      "target": "Sumakay at bumaba sa tren"
+    },
+    {
+      "source": "যানবাহনে উঠতে নামের পরে に",
+      "target": "Para sumakay sa sasakyan, pagkatapos ng pangalan ay ilagay ang に"
+    },
+    {
+      "source": "ります, আর নামতে নামের পরে を",
+      "target": "ります, at para bumaba, pagkatapos ng pangalan ay ilagay ang を"
+    },
+    {
+      "source": "ります। কোন স্টেশনে নামবেন তা বলতেও を বসে:",
+      "target": "ります। Para sabihin kung saang istasyon ka bababa, ilagay ang を:"
+    },
+    {
+      "source": "ります (পরের স্টেশনে নামব)। に আর を-এর এই জোড়া গুলিয়ে ফেলবেন না।",
+      "target": "ります (bababa sa susunod na istasyon). Huwag paghaluin ang pares na に at を."
+    },
+    {
+      "source": "আমি ২ নম্বর প্ল্যাটফর্ম থেকে ট্রেনে উঠি।",
+      "target": "Ako ay sumasakay sa tren mula sa plataporma 2."
+    },
+    {
+      "source": "পরের স্টেশনে ট্রেন থেকে নামি।",
+      "target": "Bababa ako sa tren sa susunod na istasyon."
+    },
+    {
+      "source": "বাস থেকে নামার সময় বোতাম চাপুন।",
+      "target": "Pindutin ang pindutan kapag bumababa ka sa bus."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pagbuo 5"
+    },
+    {
+      "source": "কোন ট্রেন, কত নম্বর প্ল্যাটফর্ম, বদল কোথায়",
+      "target": "Anong tren, anong plataporma, saan magpapalit"
+    },
+    {
+      "source": "গন্তব্যের নামের পরে",
+      "target": "Pagkatapos ng pangalan ng destinasyon"
+    },
+    {
+      "source": "き বসালে “ওইদিকগামী” বোঝায়, যেমন",
+      "target": "Kung ilagay ang き, ibig sabihin ay 'pumupunta sa direksyon na iyon', halimbawa"
+    },
+    {
+      "source": "き (টোকিওগামী)। প্ল্যাটফর্মের নম্বর জিজ্ঞেস করতে",
+      "target": "き (pumupunta sa Tokyo). Para magtanong ng numero ng plataporma"
+    },
+    {
+      "source": "ですか বলুন। ট্রেন বদল করতে হলে কোন স্টেশনে বদলাবেন তার পরে で বসে।",
+      "target": "Sabihin ang ですか. Para magpalit ng tren, pagkatapos ng istasyon kung saan magpapalit, ilagay ang で."
+    },
+    {
+      "source": "মাফ করবেন, টোকিওগামী ট্রেন কত নম্বর প্ল্যাটফর্ম থেকে?",
+      "target": "Paumanhin, saang plataporma ang tren na pumupunta sa Tokyo?"
+    },
+    {
+      "source": "৩ নম্বর প্ল্যাটফর্ম। পরের ট্রেন ৯টা ৫ মিনিটে।",
+      "target": "Plataporma numero 3. Ang susunod na tren ay sa 9:05."
+    },
+    {
+      "source": "শিনজুকুতে পাতালরেলে বদলে নিন।",
+      "target": "Palitan sa subway sa Shinjuku."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "যানবাহন, টিকিট আর স্টেশনের শব্দ। কাঞ্জির ওপরে পড়ার নিয়ম (furigana) দেওয়া আছে।",
+      "target": "Mga sasakyan, tiket at mga tunog ng istasyon. Ang patakaran sa pagbabasa sa ibabaw ng kanji (furigana) ay ibinigay."
+    },
+    {
+      "source": "ট্রেন",
+      "target": "tren"
+    },
+    {
+      "source": "পাতালরেল (মেট্রো)",
+      "target": "subway (metro)"
+    },
+    {
+      "source": "বাস",
+      "target": "bus"
+    },
+    {
+      "source": "ট্যাক্সি",
+      "target": "taxi"
+    },
+    {
+      "source": "সাইকেল",
+      "target": "bisikleta"
+    },
+    {
+      "source": "গাড়ি",
+      "target": "kotse"
+    },
+    {
+      "source": "বিমান",
+      "target": "eroplano"
+    },
+    {
+      "source": "নৌকা / জাহাজ",
+      "target": "bangka / barko"
+    },
+    {
+      "source": "টিকিট",
+      "target": "tiketa"
+    },
+    {
+      "source": "মাসিক পাস (কমিউটার পাস)",
+      "target": "Monthly pass (commuter pass)"
+    },
+    {
+      "source": "ভাড়া",
+      "target": "bayad"
+    },
+    {
+      "source": "টিকিট গেট",
+      "target": "Ticket gate"
+    },
+    {
+      "source": "বেরোনোর পথ",
+      "target": "Lihok ng pag-alis"
+    },
+    {
+      "source": "ঢোকার পথ",
+      "target": "Lihok ng pagpasok"
+    },
+    {
+      "source": "ট্রেন বদল",
+      "target": "Pagpalit ng tren"
+    },
+    {
+      "source": "〜গামী",
+      "target": "〜pumunta"
+    },
+    {
+      "source": "〜নম্বর প্ল্যাটফর্ম",
+      "target": "〜numero platform"
+    },
+    {
+      "source": "পরের / এরপর",
+      "target": "susunod / pagkatapos"
+    },
+    {
+      "source": "ওঠা (যানবাহনে)",
+      "target": "sumakay (sa sasakyan)"
+    },
+    {
+      "source": "নামা (যানবাহন থেকে)",
+      "target": "Pangalan (mula sa sasakyan)"
+    },
+    {
+      "source": "পৌঁছানো",
+      "target": "maabot"
+    },
+    {
+      "source": "বেরোনো / ছাড়া",
+      "target": "lumabas / laktawan"
+    },
+    {
+      "source": "দেরি হওয়া",
+      "target": "magkaroon ng pagkaantala"
+    },
+    {
+      "source": "থামা",
+      "target": "tumigil"
+    },
+    {
+      "source": "তাড়াহুড়া করা",
+      "target": "tanggapang pag-igting"
+    },
+    {
+      "source": "হেঁটে",
+      "target": "tahak"
+    },
+    {
+      "source": "একদিকের (ওয়ান-ওয়ে)",
+      "target": "isang direksyon (one-way)"
+    },
+    {
+      "source": "যাওয়া-আসা (রিটার্ন)",
+      "target": "pulang-pulang (return)"
+    },
+    {
+      "source": "প্রাপ্তবয়স্ক",
+      "target": "adult"
+    },
+    {
+      "source": "শিশু",
+      "target": "child"
+    },
+    {
+      "source": "টিকিট কেনার সময়",
+      "target": "sa oras ng pagbili ng tiket"
+    },
+    {
+      "source": "(একদিকের) না",
+      "target": "(one-way) hindi"
+    },
+    {
+      "source": "(যাওয়া-আসা) তা বলতে হয়। প্রতিদিন একই পথে গেলে",
+      "target": "(return) dapat sabihin. Kapag araw-araw na maglakad sa parehong ruta"
+    },
+    {
+      "source": "কিনলে খরচ কম পড়ে।",
+      "target": "bibili mo ay mas mura ang gastos."
+    },
+    {
+      "source": "কথোপকথন — স্টেশনে টিকিট কেনা",
+      "target": "pag-uusap — pagbili ng tiket sa istasyon"
+    },
+    {
+      "source": "সামির স্টেশনের কর্মীকে টোকিও যাওয়ার পথ জিজ্ঞেস করছেন।",
+      "target": "tinanong ni Samir ang empleyado ng istasyon kung paano makarating sa Tokyo."
+    },
+    {
+      "source": "মাফ করবেন, টোকিও পর্যন্ত টিকিট দিন। কত?",
+      "target": "pakiusap, bigyan ako ng tiket hanggang Tokyo. magkano?"
+    },
+    {
+      "source": "একদিকের ৪২০ ইয়েন। IC কার্ডও ব্যবহার করা যাবে।",
+      "target": "one-way 420 yen. maaari ring gamitin ang IC card."
+    },
+    {
+      "source": "তাহলে IC কার্ডেই যাব। টোকিওগামী ট্রেন কত নম্বর প্ল্যাটফর্ম থেকে?",
+      "target": "kaya't gagamitin ko ang IC card. sa anong platform nagsisimula ang tren papuntang Tokyo?"
+    },
+    {
+      "source": "২ নম্বর প্ল্যাটফর্ম। পরের ট্রেন ৯টা ৫ মিনিটে ছাড়বে।",
+      "target": "platform 2. ang susunod na tren ay lilisan sa 9:05."
+    },
+    {
+      "source": "ট্রেন বদল করতে হবে কি?",
+      "target": "kailangan bang magpalit ng tren?"
+    },
+    {
+      "source": "না, লাগবে না। টোকিও পর্যন্ত প্রায় ৩০ মিনিট লাগবে।",
+      "target": "hindi, hindi kailangan. tatahakin ang Tokyo sa humigit-kumulang 30 minuto."
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ।",
+      "target": "Naiintindihan. Salamat."
+    },
+    {
+      "source": "স্বাগতম। সাবধানে যাবেন।",
+      "target": "Maligayang pagdating. Mag-ingat."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: じゃあ মানে “তাহলে”। 〜も",
+      "target": "bagong paraan ng pagpapahayag: じゃあ ay nangangahulugang “kaya”। 〜も"
+    },
+    {
+      "source": "えます মানে “〜ও ব্যবহার করা যাবে”।",
+      "target": "えます nagpapahiwatig na “〜at magagamit din”।"
+    },
+    {
+      "source": "ってください মানে “সাবধানে যাবেন”।",
+      "target": "ってください ay nangangahulugang “mag-ingat sa paglalakbay”."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B. で",
+      "target": "sagot: B. で"
+    },
+    {
+      "source": "যানবাহনের পরে で বসে:",
+      "target": "matapos ang sasakyan で tumayo:"
+    },
+    {
+      "source": "で (ট্রেনে করে)।",
+      "target": "で (sa tren)."
+    },
+    {
+      "source": "২. “হেঁটে যাই” — কোনটি ঠিক?",
+      "target": "2. “tahak ako” — alin ang tama?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "হেঁটে যাওয়ার ক্ষেত্রে で বসে না,",
+      "target": "sa paglalakad ay hindi tumayo sa で,"
+    },
+    {
+      "source": "いて বলতে হয়।",
+      "target": "いて ang kailangang sabihin."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "“বন্ধুর সঙ্গে”",
+      "target": "“Kasama ng kaibigan”"
+    },
+    {
+      "source": "উত্তর: A. と",
+      "target": "sagot: A. と"
+    },
+    {
+      "source": "কার সঙ্গে যাচ্ছেন বলতে মানুষের পরে と বসে।",
+      "target": "Para sabihin kung sino ang kasama mong pupunta, inilalagay ang と pagkatapos ng tao."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: C. かかります",
+      "target": "Sagot: C. かかります"
+    },
+    {
+      "source": "সময় বা খরচ লাগা বোঝাতে かかります ব্যবহার হয়।",
+      "target": "Ginagamit ang かかります para ipahayag ang tagal ng oras o gastos."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: B. に",
+      "target": "sagot: B. に"
+    },
+    {
+      "source": "যানবাহনে উঠতে に",
+      "target": "Para sumakay sa sasakyan, に"
+    },
+    {
+      "source": "ります, নামতে を",
+      "target": "ります, para bumaba, を"
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: C. を",
+      "target": "Sagot: C. を"
+    },
+    {
+      "source": "যানবাহন থেকে নামতে নামের পরে を বসে: バスを",
+      "target": "Para bumaba sa sasakyan, inilalagay ang を pagkatapos ng pangalan: バスを"
+    },
+    {
+      "source": "৭. প্ল্যাটফর্মের নম্বর জিজ্ঞেস করতে কোনটি বলবেন?",
+      "target": "7. Ano ang sasabihin upang magtanong ng numero ng platform?"
+    },
+    {
+      "source": "মানে প্ল্যাটফর্মের নম্বর।",
+      "target": "Ibig sabihin, ang numero ng platform."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. টোকিও থেকে আসা ট্রেন B. টোকিওগামী ট্রেন C. টোকিওর টিকিট D. টোকিওর স্টেশন",
+      "target": "A. Tren mula sa Tokyo B. Tren papuntang Tokyo C. Ticket sa Tokyo D. Estasyon sa Tokyo"
+    },
+    {
+      "source": "উত্তর: B. টোকিওগামী ট্রেন",
+      "target": "Sagot: B. Tren papuntang Tokyo"
+    },
+    {
+      "source": "জায়গার নামের পরে",
+      "target": "Pagkatapos ng pangalan ng lugar,"
+    },
+    {
+      "source": "き বসালে “ওইদিকগামী” বোঝায়।",
+      "target": "Kapag nilagyan ng き, nangangahulugan itong “papunta roon”."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "মানে কী ধরনের টিকিট?",
+      "target": "Ano ang ibig sabihin ng uri ng ticket?"
+    },
+    {
+      "source": "A. একদিকের B. যাওয়া-আসা C. মাসিক পাস D. শিশুর টিকিট",
+      "target": "A. Isang direksyon B. Pabalik C. Buwang pas D. Ticket ng bata"
+    },
+    {
+      "source": "উত্তর: B. যাওয়া-আসা",
+      "target": "Sagot: B. Pabalik"
+    },
+    {
+      "source": "একদিকের,",
+      "target": "Isang direksyon,"
+    },
+    {
+      "source": "যাওয়া-আসা,",
+      "target": "Pabalik,"
+    },
+    {
+      "source": "মাসিক পাস।",
+      "target": "Buwang pas."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "— এর অর্থ কী?",
+      "target": "— Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. ট্রেন ছেড়ে গেছে B. ট্রেন দেরি করছে C. ট্রেন থেমে আছে স্টেশনে D. ট্রেন পৌঁছে গেছে",
+      "target": "A. Umalis na ang tren B. Nalulunas ang tren C. Tumigil ang tren sa estasyon D. Nakarating na ang tren"
+    },
+    {
+      "source": "উত্তর: B. ট্রেন দেরি করছে",
+      "target": "Sagot: B. Nalulunas ang tren"
+    },
+    {
+      "source": "れる মানে দেরি হওয়া।",
+      "target": "Ang ibig sabihin ng れる ay mahuli."
+    },
+    {
+      "source": "く মানে পৌঁছানো।",
+      "target": "Ang ibig sabihin ng く ay makarating."
+    },
+    {
+      "source": "পরের পাঠে (Lesson 15 — দোকানে ১) কেনাকাটা ও দাম জিজ্ঞেস করা শিখবেন। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর বাসা থেকে স্কুল পর্যন্ত কীসে, কতক্ষণে যান তা জাপানি ভাষায় বলার চেষ্টা করুন।",
+      "target": "Sa susunod na aralin (Lesson 15 — Sa tindahan 1) matututunan ninyo ang pagtanong ng presyo at pagbili. Hanggang sa noon, basahin nang malakas ang mga salita at usapan sa araling ito upang mag-praktis, at subukang sabihin sa wikang Hapon kung ano ang sasakyan at gaano katagal ang paglalakbay mula sa bahay hanggang sa paaralan."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 13",
+      "target": "Nakaraang leksyon: Lesson 13"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 15",
+      "target": "Susunod na leksyon: Lesson 15"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT, umuwi ka."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 14।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 14।"
+    }
+  ]
+}

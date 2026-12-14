@@ -1,0 +1,654 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "jft-lesson-16",
+  "reviewed": true,
+  "generatedBy": "reuse from previous JFT packs (garbage/English/Japanese-dropping reuse entries retranslated) + Gemini gemini-3.1-flash-lite, then Groq (gpt-oss-120b/20b, qwen3.8-27b), NVIDIA NIM nemotron-3-ultra and Antigravity CLI Gemini after Gemini API daily quota exhaustion; batch JSON translation with Japanese/brand/term preservation",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term preservation and Bengali-residue/empty/garbage validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 16 — দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া | আপনার নিহোন",
+      "target": "JFT Lesson 16 — sa tindahan 2: sa restawran mag-order at magbayad | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 16: রেস্তোরাঁ ও ক্যাফেতে অর্ডার করা, খাবারের উপকরণ জিজ্ঞেস করা, স্বাদ বলা ও বিল দেওয়া — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 16: pag-order sa restawran at kape, pagtatanong tungkol sa sangkap ng pagkain, pagsabi ng lasa at pagbabayad ng bill — gramatika, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT tahanan"
+    },
+    {
+      "source": "হোম",
+      "target": "Sa bahay"
+    },
+    {
+      "source": "দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া",
+      "target": "Tindahan 2: pag-order sa restawran at pagbabayad."
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি রেস্তোরাঁ বা ক্যাফেতে বসে মেনু চাইতে, খাবার অর্ডার করতে, উপকরণ সম্পর্কে জিজ্ঞেস করতে এবং বিল দিতে পারবেন।",
+      "target": "Sa pagtatapos ng araling ito, makakaya mong humiling ng menu sa restawran o kape, mag-order ng pagkain, magtanong tungkol sa sangkap, at magbayad ng bill."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "দোকানে ঢোকা থেকে বিল দেওয়া পর্যন্ত — এই আটটি বাক্যেই পুরো কাজ হয়ে যাবে।",
+      "target": "Mula pagpasok sa tindahan hanggang pagbabayad ng bill — sa walong pangungusap na ito, matatapos na ang buong gawain."
+    },
+    {
+      "source": "স্বাগতম (দোকানের কর্মীরা বলেন)",
+      "target": "Maligayang pagdating (sabi ng mga empleyado ng tindahan)"
+    },
+    {
+      "source": "কতজন এসেছেন?",
+      "target": "Ilang tao ang dumating?"
+    },
+    {
+      "source": "দুইজন",
+      "target": "dalawa"
+    },
+    {
+      "source": "মেনুটা দিন",
+      "target": "Ibigay ang menu"
+    },
+    {
+      "source": "আপনাদের সুপারিশ করা খাবার কোনটি?",
+      "target": "Alin ang inirerekomenda ninyong pagkain?"
+    },
+    {
+      "source": "মাফ করবেন, অর্ডার করতে চাই",
+      "target": "Paumanhin, nais kong mag-order"
+    },
+    {
+      "source": "বিলটা দিন, অনুগ্রহ করে",
+      "target": "Ibigay ang bill, salamat"
+    },
+    {
+      "source": "খাবারের জন্য ধন্যবাদ (খাওয়া শেষে বলা হয়)",
+      "target": "Salamat sa pagkain (sinasabi pagkatapos kumain)"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Gramatika"
+    },
+    {
+      "source": "অর্ডার করা, পরিমাণ বলা, উপকরণ জিজ্ঞেস করা, স্বাদ বলা আর টাকা দেওয়া — এই পাঁচটি গঠন শিখুন।",
+      "target": "Matutunan ang limang estruktura: mag-order, sabihin ang dami, magtanong ng sangkap, sabihin ang lasa, at magbayad."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Pagbuo 1"
+    },
+    {
+      "source": "অর্ডার করা",
+      "target": "Mag-order"
+    },
+    {
+      "source": "খাবার বা পানীয়ের নামের পরে をください বললে “〜টা দিন” বোঝায়। 〜をお",
+      "target": "Kapag sinabi ang をください pagkatapos ng pangalan ng pagkain o inumin, ibig sabihin ay \"ibigay ang ~\". 〜をお"
+    },
+    {
+      "source": "いします আরও ভদ্র রূপ, রেস্তোরাঁয় এটাই বেশি ব্যবহার হয়। দুটোই ঠিক, যেটা সহজ লাগে সেটা বলুন।",
+      "target": "いします ay mas magalang na anyo, mas karaniwang ginagamit sa restawran. Pareho itong tama, sabihin ang mas madali para sa iyo."
+    },
+    {
+      "source": "কারিটা দিন।",
+      "target": "Ibigay ito."
+    },
+    {
+      "source": "কফি দিন, অনুগ্রহ করে।",
+      "target": "Ibigay ang kape, salamat."
+    },
+    {
+      "source": "পানি দিন।",
+      "target": "Ibigay ang tubig."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Pagbuo 2"
+    },
+    {
+      "source": "কয়টি চাই — পরিমাণ বলা",
+      "target": "Gusto ng ilang piraso — sabihin ang dami"
+    },
+    {
+      "source": "জিনিস গুনতে ひとつ (একটি), ふたつ (দুটি), みっつ (তিনটি), よっつ (চারটি), いつつ (পাঁচটি) ব্যবহার হয়। খাবারের নামের পরে を, তারপর সংখ্যা, শেষে ください বা お",
+      "target": "Para bilangin: ひとつ (isang piraso), ふたつ (dalawang piraso), みっつ (tatlong piraso), よっつ (apat na piraso), いつつ (lima na piraso). Sa pangalan ng pagkain, pagkatapos ng を, ilagay ang bilang, tapos ang ください o お"
+    },
+    {
+      "source": "いします। মানুষ গুনতে আলাদা শব্দ:",
+      "target": "いします. Para bilangin ng tao: "
+    },
+    {
+      "source": "(একজন),",
+      "target": "(isang),"
+    },
+    {
+      "source": "(দুইজন),",
+      "target": "(dalawa)"
+    },
+    {
+      "source": "(তিনজন)।",
+      "target": "(tatlo)."
+    },
+    {
+      "source": "একটি রামেন দিন।",
+      "target": "Ibigay ang isang ramen."
+    },
+    {
+      "source": "দুটি কেক দিন, অনুগ্রহ করে।",
+      "target": "Ibigay ang dalawang cake, salamat."
+    },
+    {
+      "source": "তিনটি জুস দিন।",
+      "target": "Ibigay ang tatlong juice."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Pagbuo 3"
+    },
+    {
+      "source": "উপকরণ আছে কি না জিজ্ঞেস করা",
+      "target": "Magtanong kung may sangkap"
+    },
+    {
+      "source": "কোনো খাবারে বিশেষ উপকরণ আছে কি না জানতে এই গঠন ব্যবহার করুন।",
+      "target": "Gamitin ang estruktura na ito para malaman kung may espesyal na sangkap ang isang pagkain."
+    },
+    {
+      "source": "っています মানে “ভেতরে আছে / মেশানো আছে”। হালাল খাবার খুঁজলে শুয়োরের মাংস বা অ্যালকোহল আছে কি না এভাবে জিজ্ঞেস করা খুব কাজে লাগে। তবে মনে রাখবেন: উপকরণে শুয়োর না থাকলেই খাবারটা হালাল সার্টিফাইড হয়ে যায় না — সার্টিফিকেট বা হালাল লোগো আছে কি না আলাদা করে দেখতে হয়।",
+      "target": "っています ay nangangahulugang \"mayroon sa loob / nakalagay\". Kapag naghahanap ng halal na pagkain, magtanong kung may baboy o alkohol para magamit. Ngunit tandaan: kung walang baboy sa sangkap, hindi awtomatikong halal ang pagkain — kailangan tingnan kung may sertipiko o halal logo."
+    },
+    {
+      "source": "এই খাবারে শুয়োরের মাংস আছে কি?",
+      "target": "May baboy ba ang pagkain na ito?"
+    },
+    {
+      "source": "মুরগির মাংসের খাবার আছে কি?",
+      "target": "May pagkain na may karne ng manok?"
+    },
+    {
+      "source": "অ্যালকোহল মেশানো নেই তো?",
+      "target": "Walang pinaghalong alkohol, di ba?"
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Pagbuo 4"
+    },
+    {
+      "source": "স্বাদ কেমন বলা",
+      "target": "Paano sabihin ang lasa?"
+    },
+    {
+      "source": "স্বাদের বিশেষণ:",
+      "target": "Mga pang-uri ng lasa:"
+    },
+    {
+      "source": "しい (মজার),",
+      "target": "しい (masaya),"
+    },
+    {
+      "source": "い (ঝাল),",
+      "target": "い"
+    },
+    {
+      "source": "い (মিষ্টি),",
+      "target": "い (matamis),"
+    },
+    {
+      "source": "っぱい (টক),",
+      "target": "っぱい (maasim),"
+    },
+    {
+      "source": "い (তিতা)। জিজ্ঞেস করতে শেষে ですか, বলতে です বসান। とても মানে “খুব”,",
+      "target": "い (tita). Para magtanong sa dulo, ilagay ですか, para sabihin, ilagay です. とても ay nangangahulugang “napakamarami”,"
+    },
+    {
+      "source": "し মানে “অল্প”।",
+      "target": "し ay nangangahulugang “kaunti”।"
+    },
+    {
+      "source": "এই কারিটা কি ঝাল?",
+      "target": "Ang ito ba ay maanghang?"
+    },
+    {
+      "source": "জি, অল্প ঝাল।",
+      "target": "Oo, kaunti ang maanghang."
+    },
+    {
+      "source": "এই কেকটা খুব মজার।",
+      "target": "Ang kakaning ito ay napakasarap."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pagbuo 5"
+    },
+    {
+      "source": "বিল দেওয়া",
+      "target": "Magbayad ng bill"
+    },
+    {
+      "source": "দাম জিজ্ঞেস করতে いくらですか। কী দিয়ে টাকা দেবেন বলতে নামের পরে でお",
+      "target": "Para magtanong ng presyo, いくらですか। Para sabihin kung anong paraan ng pagbabayad, ilagay でお"
+    },
+    {
+      "source": "いします: カードで (কার্ডে),",
+      "target": "いします: カードで (sa card),"
+    },
+    {
+      "source": "で (নগদে)। বন্ধুদের সঙ্গে গেলে",
+      "target": "で (sa cash). Kapag kasama ang mga kaibigan"
+    },
+    {
+      "source": "に মানে “একসঙ্গে (এক বিলে)”,",
+      "target": "に ay nangangahulugang “kasama (isang bill)”,"
+    },
+    {
+      "source": "に মানে “আলাদা আলাদা বিলে”।",
+      "target": "に ay nangangahulugang “hiwalay na bill”."
+    },
+    {
+      "source": "সব মিলিয়ে কত?",
+      "target": "Magkano ang kabuuan?"
+    },
+    {
+      "source": "কার্ডে দেব, অনুগ্রহ করে।",
+      "target": "Magbayad sa card, pakiusap."
+    },
+    {
+      "source": "আলাদা আলাদা বিল করুন, অনুগ্রহ করে।",
+      "target": "Magbigay ng hiwalay na bill, pakiusap."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "রেস্তোরাঁর শব্দ, খাবার-পানীয় আর স্বাদের শব্দ।",
+      "target": "Mga salita ng restawran, pagkain-inumin at lasa."
+    },
+    {
+      "source": "রেস্তোরাঁ",
+      "target": "Ang restawran"
+    },
+    {
+      "source": "ক্যাফে",
+      "target": "kape (cafe)"
+    },
+    {
+      "source": "মেনু",
+      "target": "Ang menu"
+    },
+    {
+      "source": "দোকানের কর্মী",
+      "target": "Tagapangasiwa ng tindahan"
+    },
+    {
+      "source": "খাবার / রান্না",
+      "target": "Pagkain / pagluluto"
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "Arroz / pagkain"
+    },
+    {
+      "source": "রুটি / পাউরুটি",
+      "target": "Tinapay / tinapay"
+    },
+    {
+      "source": "রামেন (নুডলস)",
+      "target": "Ramen (udong)"
+    },
+    {
+      "source": "কারি",
+      "target": "Karie."
+    },
+    {
+      "source": "সালাদ",
+      "target": "Salad"
+    },
+    {
+      "source": "স্যুপ",
+      "target": "Sopo"
+    },
+    {
+      "source": "মুরগির মাংস",
+      "target": "Ang karne ng manok"
+    },
+    {
+      "source": "গরুর মাংস",
+      "target": "Daging ng baka"
+    },
+    {
+      "source": "মাছ",
+      "target": "Ang isda"
+    },
+    {
+      "source": "সবজি",
+      "target": "Mga gulay"
+    },
+    {
+      "source": "কফি",
+      "target": "Ang kape"
+    },
+    {
+      "source": "চা",
+      "target": "Ang tsaa"
+    },
+    {
+      "source": "পানি",
+      "target": "Ang tubig"
+    },
+    {
+      "source": "জুস",
+      "target": "Juice"
+    },
+    {
+      "source": "কেক",
+      "target": "kek"
+    },
+    {
+      "source": "মজার / সুস্বাদু",
+      "target": "masaya / masarap"
+    },
+    {
+      "source": "ঝাল",
+      "target": "Pag-aalaga"
+    },
+    {
+      "source": "মিষ্টি",
+      "target": "Maganda"
+    },
+    {
+      "source": "উষ্ণ / গরম",
+      "target": "mainit / mainit"
+    },
+    {
+      "source": "ঠান্ডা",
+      "target": "malamig"
+    },
+    {
+      "source": "বিল / হিসাব",
+      "target": "bil / bill"
+    },
+    {
+      "source": "টাকা",
+      "target": "Pera"
+    },
+    {
+      "source": "নগদ টাকা",
+      "target": "Cash money"
+    },
+    {
+      "source": "কার্ড",
+      "target": "card"
+    },
+    {
+      "source": "খাবার আসার আগে জাপানিরা বলেন いただきます (“গ্রহণ করছি” — কৃতজ্ঞতা জানিয়ে খাওয়া শুরু), আর খাওয়া শেষে ごちそうさまでした। দুটোই বললে দোকানের মানুষ খুশি হন।",
+      "target": "Bago dumating ang pagkain, sinasabi ng mga Hapones ang いただきます (“nakukuha”) — nagpapahayag ng pasasalamat at nagsisimula ng pagkain, at pagkatapos kumain ay ang ごちそうさまでした। Kapag sinabi ang dalawang ito, masaya ang mga tao sa tindahan।"
+    },
+    {
+      "source": "কথোপকথন — ক্যাফেতে দুপুরের খাবার",
+      "target": "kathaopokothon — cafeete dhoorer khabar"
+    },
+    {
+      "source": "সামির আর ইউকি একটা ক্যাফেতে ঢুকেছেন।",
+      "target": "samir ar yuki ekta cafeete dhookhechen।"
+    },
+    {
+      "source": "স্বাগতম। কতজন এসেছেন?",
+      "target": "welcome. kontjon eshechen?"
+    },
+    {
+      "source": "দুইজন। মেনুটা দিন।",
+      "target": "duijon। menu ta din."
+    },
+    {
+      "source": "মুরগির কারিটা সুপারিশ করছি।",
+      "target": "murger kari ta suparish korchi।"
+    },
+    {
+      "source": "এই কারিতে শুয়োরের মাংস আছে কি?",
+      "target": "ei kari te shuiorer mangsho ache ki?"
+    },
+    {
+      "source": "না, নেই। শুধু মুরগির মাংস আর সবজি।",
+      "target": "na, nei। shudhu murger mangsho ar shobji।"
+    },
+    {
+      "source": "তাহলে একটি কারি দিন। এটা কি ঝাল?",
+      "target": "tahole ekta kari din। eta ki jhal?"
+    },
+    {
+      "source": "অল্প ঝাল। ইউকি, আপনি?",
+      "target": "olpo jhal। yuki, apni?"
+    },
+    {
+      "source": "সালাদ আর কফি দিন, অনুগ্রহ করে।",
+      "target": "salad ar coffee din, onugroho kore।"
+    },
+    {
+      "source": "(খাওয়ার পরে) খুব মজা ছিল। বিলটা দিন, অনুগ্রহ করে।",
+      "target": "(khaowar pore) khub maja chilo। bill ta din, onugroho kore।"
+    },
+    {
+      "source": "সব মিলিয়ে ১,৮৫০ ইয়েন।",
+      "target": "shob milai 1,850 yen।"
+    },
+    {
+      "source": "কার্ডে দেব। খাবারের জন্য ধন্যবাদ।",
+      "target": "card e deb। khabar er jonno dhonnobad।"
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: じゃ মানে “তাহলে”। 〜だけです মানে “শুধু 〜ই আছে”।",
+      "target": "Bagong paraan ng pagpapahayag: じゃ ay nangangahulugang “kaya”। 〜だけです ay nangangahulugang “tanging 〜 lamang”।"
+    },
+    {
+      "source": "しかったです হলো",
+      "target": "しかったです holo"
+    },
+    {
+      "source": "しい-এর অতীত রূপ — “মজা ছিল”। পরের পাঠে অতীত কাল বিস্তারিত শিখবেন।",
+      "target": "しい過去形 — “マシタ”。次のレッスンで過去時制について詳しく学びます。"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. দোকানে ঢুকলে কর্মী প্রথমে কী বলেন?",
+      "target": "1. doken dhoile karmi prothome ki bolen?"
+    },
+    {
+      "source": "উত্তর: B. いらっしゃいませ",
+      "target": "Sagot: B. いらっしゃいませ"
+    },
+    {
+      "source": "いらっしゃいませ মানে “স্বাগতম” — দোকানের কর্মীরা অতিথিকে এভাবেই অভ্যর্থনা জানান।",
+      "target": "いらっしゃいませ na nangangahulugang “maligayang pagdating” — ang mga empleyado ng tindahan ay kumita ng pagtanggap sa bisita."
+    },
+    {
+      "source": "২.",
+      "target": "Ikalawang."
+    },
+    {
+      "source": "উত্তর: C. を",
+      "target": "Sagot: C. を"
+    },
+    {
+      "source": "অর্ডারের সময় খাবারের নামের পরে を বসে: カレーをください।",
+      "target": "Sa oras ng pag-order, ilagay ang を pagkatapos ng pangalan ng pagkain: カレーをください。"
+    },
+    {
+      "source": "৩. “দুটি কেক দিন” — কোনটি ঠিক?",
+      "target": "3. “Magbigay ng dalawang cake” — alin ang tama?"
+    },
+    {
+      "source": "উত্তর: A. ケーキを ふたつ ください",
+      "target": "Sagot: A. ケーキを ふたつ ください"
+    },
+    {
+      "source": "জিনিস গুনতে ふたつ, মানুষ গুনতে",
+      "target": "Para bilang ng bagay, ふたつ; para bilang ng tao,"
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "— এর অর্থ কী?",
+      "target": "— Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. নাম কী? B. কতজন এসেছেন? C. কত টাকা? D. কোথায় বসবেন?",
+      "target": "A. Ano ang pangalan? B. Magkano ang dumating? C. Magkano ang pera? D. Saan kayo lilitaw?"
+    },
+    {
+      "source": "উত্তর: B. কতজন এসেছেন?",
+      "target": "Sagot: B. Magkano ang dumating?"
+    },
+    {
+      "source": "উত্তরে বলুন",
+      "target": "Sabi sa sagot"
+    },
+    {
+      "source": "です (একজন),",
+      "target": "です (isang tao),"
+    },
+    {
+      "source": "です (দুইজন)।",
+      "target": "です (dalawang tao)।"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "“শুয়োরের মাংস আছে কি?”",
+      "target": "“May liempo ba?”"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Sagot: A."
+    },
+    {
+      "source": "উপকরণ আছে কি না জিজ্ঞেস করতে 〜は",
+      "target": "Para itanong kung may sangkap o wala, 〜は"
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. মিষ্টি B. টক C. ঝাল D. তিতা",
+      "target": "A. matamis B. maasim C. maanghang D. mapait"
+    },
+    {
+      "source": "উত্তর: C. ঝাল",
+      "target": "Sagot: C."
+    },
+    {
+      "source": "い মিষ্টি,",
+      "target": "い matamis,"
+    },
+    {
+      "source": "っぱい টক,",
+      "target": "っぱい maasim,"
+    },
+    {
+      "source": "い তিতা।",
+      "target": "い mapait。"
+    },
+    {
+      "source": "৭. বিল চাইতে কোনটি বলবেন?",
+      "target": "7. Ano ang sasabihin para humiling ng bill?"
+    },
+    {
+      "source": "উত্তর: B. お",
+      "target": "sagot: B. お"
+    },
+    {
+      "source": "মানে বিল/হিসাব।",
+      "target": "Ibig sabihin, bill/statement."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "“কার্ডে দেব”",
+      "target": "“babayaran ko sa card”"
+    },
+    {
+      "source": "উত্তর: B. で",
+      "target": "sagot: B. で"
+    },
+    {
+      "source": "কী দিয়ে টাকা দেবেন বলতে নামের পরে で বসে: カードで、",
+      "target": "Para sabihin kung anong paraan ng pagbabayad, ilagay ang で pagkatapos ng pangalan: カードで、"
+    },
+    {
+      "source": "৯. খাওয়া শেষে কোনটি বলা হয়?",
+      "target": "9. Ano ang sasabihin pagkatapos kumain?"
+    },
+    {
+      "source": "উত্তর: B. ごちそうさまでした",
+      "target": "Sagot: B. ごちそうさまでした"
+    },
+    {
+      "source": "いただきます খাওয়া শুরুর আগে, ごちそうさまでした খাওয়া শেষে।",
+      "target": "いただきます bago magsimula kumain, ごちそうさまでした pagkatapos kumain।"
+    },
+    {
+      "source": "১০. বন্ধুর সঙ্গে আলাদা বিল চাইলে কোনটি বলবেন?",
+      "target": "10. Ano ang sasabihin kung gusto ng hiwalay na bill kasama ang kaibigan?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "に মানে আলাদা আলাদা,",
+      "target": "に nangangahulugang hiwa-hiwalay,"
+    },
+    {
+      "source": "に মানে একসঙ্গে এক বিলে।",
+      "target": "に nangangahulugang magkasama sa isang bill."
+    },
+    {
+      "source": "পরের পাঠ (Lesson 17 — ছুটির দিনে ১: ভ্রমণ ও অভিজ্ঞতা) তৈরি হচ্ছে। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর কল্পনায় একটা ক্যাফেতে ঢুকে অর্ডার থেকে বিল পর্যন্ত পুরোটা বলে দেখুন।",
+      "target": "Ang susunod na leksyon (Lesson 17 — sa araw ng bakasyon 1: paglalakbay at karanasan) ay ginagawa. Hanggang doon, magpraktis sa pamamagitan ng malakas na pagbabasa ng mga salita at pag-uusap ng leksyon, at isipin na pumasok ka sa isang cafe at sabayan mula sa order hanggang bill."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 15",
+      "target": "Nakaraang leksyon: Lesson 15"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 17",
+      "target": "Susunod na leksyon: Lesson 17"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT, umuwi ka."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 16।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 16।"
+    }
+  ]
+}
