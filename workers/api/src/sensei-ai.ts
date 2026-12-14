@@ -241,7 +241,7 @@ const VERDICTS_SCHEMA = {
   required: ['verdicts']
 } as const;
 
-async function callGemini(env: Env, prompt: string, schema: unknown): Promise<string> {
+async function callGemini(env: Env, prompt: string, schema: unknown, timeoutMs = 25_000): Promise<string> {
   if (!env.GEMINI_API_KEY?.trim()) throw new AiError(502, 'ai_unavailable');
   // Deliberately NOT env.GEMINI_MODEL: that points at the Tutor's cheap
   // Flash-Lite model, which produced the two-correct-answers bug.
@@ -253,10 +253,15 @@ async function callGemini(env: Env, prompt: string, schema: unknown): Promise<st
       generationConfig: {
         responseMimeType: 'application/json',
         responseSchema: schema,
-        temperature: 0.4
+        temperature: 0.4,
+        // Bounded thinking + output: unbounded defaults measured 32s+ for a
+        // 5-question draft, and draft+verify+regenerate stacked past a minute
+        // on the owner's phone (2026-12-15).
+        thinkingConfig: { thinkingBudget: 1024 },
+        maxOutputTokens: 4096
       }
     }),
-    signal: AbortSignal.timeout(60_000)
+    signal: AbortSignal.timeout(timeoutMs)
   });
   if (!response.ok) {
     throw new AiError(response.status === 429 ? 503 : 502,
@@ -267,40 +272,61 @@ async function callGemini(env: Env, prompt: string, schema: unknown): Promise<st
   return text;
 }
 
-async function callFallback(env: Env, prompt: string): Promise<string> {
+async function callFallback(env: Env, prompt: string, timeoutMs = 30_000, maxTokens = 3000): Promise<string> {
   const output = await env.AI.run(FALLBACK_MODEL, {
     messages: [
       { role: 'system' as const, content: 'Draft and check classroom quiz questions. Output strict JSON only.' },
       { role: 'user' as const, content: prompt }
     ],
-    max_completion_tokens: 6000,
+    max_completion_tokens: maxTokens,
     temperature: 0.4
-  }, { signal: AbortSignal.timeout(75_000) });
+  }, { signal: AbortSignal.timeout(timeoutMs) });
   const text = extractText(output);
   if (!text) throw new AiError(502, 'empty_ai_response');
   return text;
 }
 
-type Provider = { name: string; call: (prompt: string, schema: unknown) => Promise<string> };
+type Provider = {
+  name: string;
+  call: (prompt: string, schema: unknown, timeoutMs: number, maxTokens: number) => Promise<string>;
+};
 
-function providers(env: Env): Provider[] {
-  return [
-    { name: GEMINI_QUALITY_MODEL, call: (prompt, schema) => callGemini(env, prompt, schema) },
-    { name: FALLBACK_MODEL, call: prompt => callFallback(env, prompt) }
-  ];
+// Per-request clock: the whole generation must answer well inside a minute
+// even when Gemini's ~20/day free quota is spent and every stage falls to
+// the slower Workers AI model (the 2026-12-15 stuck-button bug).
+type Budget = { startedAt: number; geminiQuotaSpent: boolean };
+const DEADLINE_MS = 55_000;
+const remaining = (budget: Budget) => DEADLINE_MS - (Date.now() - budget.startedAt);
+
+function providers(env: Env, budget: Budget): Provider[] {
+  const list: Provider[] = [];
+  if (!budget.geminiQuotaSpent) {
+    list.push({
+      name: GEMINI_QUALITY_MODEL,
+      call: (prompt, schema, timeoutMs) => callGemini(env, prompt, schema, timeoutMs)
+    });
+  }
+  list.push({
+    name: FALLBACK_MODEL,
+    call: (prompt, _schema, timeoutMs, maxTokens) => callFallback(env, prompt, timeoutMs, maxTokens)
+  });
+  return list;
 }
 
 // Draft one batch: primary first, fallback covers quota/provider failure or
 // a structurally invalid answer.
-async function draftBatch(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
+async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
   let lastError: unknown = null;
-  for (const provider of providers(env)) {
+  for (const provider of providers(env, budget)) {
     try {
-      const questions = validateQuestions(await provider.call(instruction(input), QUESTIONS_SCHEMA), input);
+      const timeoutMs = Math.max(5_000, Math.min(30_000, remaining(budget) - 15_000));
+      const questions = validateQuestions(
+        await provider.call(instruction(input), QUESTIONS_SCHEMA, timeoutMs, 3000), input);
       if (questions) return { questions, provider: provider.name };
       lastError = new AiError(502, 'invalid_ai_response');
     } catch (error) {
       lastError = error;
+      if (error instanceof AiError && error.code === 'ai_quota_exceeded') budget.geminiQuotaSpent = true;
       console.warn(JSON.stringify({
         event: 'sensei_ai_attempt_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
@@ -351,13 +377,16 @@ export function parseVerdicts(raw: string, count: number): boolean[] | null {
 
 // Second pass: returns per-question ok flags, or null when no provider could
 // run the check at all (infrastructure failure, not a quality verdict).
-async function verifyBatch(env: Env, input: GenerateRequest, questions: GeneratedQuestion[]): Promise<boolean[] | null> {
-  for (const provider of providers(env)) {
+async function verifyBatch(env: Env, input: GenerateRequest, questions: GeneratedQuestion[], budget: Budget): Promise<boolean[] | null> {
+  for (const provider of providers(env, budget)) {
     try {
+      const timeoutMs = Math.max(5_000, Math.min(20_000, remaining(budget) - 5_000));
       const verdicts = parseVerdicts(
-        await provider.call(verifyInstruction(input, questions), VERDICTS_SCHEMA), questions.length);
+        await provider.call(verifyInstruction(input, questions), VERDICTS_SCHEMA, timeoutMs, 1000),
+        questions.length);
       if (verdicts) return verdicts;
     } catch (error) {
+      if (error instanceof AiError && error.code === 'ai_quota_exceeded') budget.geminiQuotaSpent = true;
       console.warn(JSON.stringify({
         event: 'sensei_ai_verify_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
@@ -368,9 +397,10 @@ async function verifyBatch(env: Env, input: GenerateRequest, questions: Generate
 }
 
 async function generate(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
-  const drafted = await draftBatch(env, input);
+  const budget: Budget = { startedAt: Date.now(), geminiQuotaSpent: false };
+  const drafted = await draftBatch(env, input, budget);
   let questions = drafted.questions;
-  const verdicts = await verifyBatch(env, input, questions);
+  const verdicts = await verifyBatch(env, input, questions, budget);
   if (verdicts === null) {
     // Checker unreachable on both providers: the draft already came from the
     // best available model; ship it rather than fail the teacher outright.
@@ -383,9 +413,15 @@ async function generate(env: Env, input: GenerateRequest): Promise<{ questions: 
 
   // One regeneration round for the rejected slots, verified again; anything
   // still failing is dropped — fewer honest questions beats a known-bad one.
+  // Regeneration is a luxury: only when the clock clearly allows another
+  // draft+verify round. Otherwise return the verified questions we have.
+  if (remaining(budget) < 25_000) {
+    if (!questions.length) throw new AiError(502, 'invalid_ai_response');
+    return { questions, provider: drafted.provider };
+  }
   try {
-    const retry = await draftBatch(env, { ...input, count: failed.length });
-    const retryVerdicts = await verifyBatch(env, input, retry.questions);
+    const retry = await draftBatch(env, { ...input, count: failed.length }, budget);
+    const retryVerdicts = await verifyBatch(env, input, retry.questions, budget);
     const kept = retryVerdicts === null
       ? []
       : retry.questions.filter((_, i) => retryVerdicts[i]);
