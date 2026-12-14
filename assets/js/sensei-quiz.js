@@ -524,6 +524,9 @@
       if (!session?.access_token) throw new Error('sign_in_required');
       const response = await fetch('/api/sensei-ai', {
         method: 'POST',
+        // Hard client deadline: never leave the teacher staring at a stuck
+        // button (2026-12-15 bug). Server budget is 55s.
+        signal: AbortSignal.timeout(70_000),
         headers: { 'content-type': 'application/json', authorization: 'Bearer ' + session.access_token },
         body: JSON.stringify({
           topic: aiGen.topic, level: aiGen.level, count, type: aiGen.type,
@@ -538,10 +541,26 @@
       return payload.questions;
     }
 
+    function aiBusyTicker() {
+      aiGen.startedAt = Date.now();
+      aiGen.elapsed = 0;
+      clearInterval(aiGen.ticker);
+      aiGen.ticker = setInterval(() => {
+        aiGen.elapsed = Math.floor((Date.now() - aiGen.startedAt) / 1000);
+        render();
+      }, 1000);
+    }
+
+    function aiBusyDone() {
+      clearInterval(aiGen.ticker);
+      aiGen.busy = false;
+    }
+
     async function generateAi() {
       if (aiGen.busy || aiGen.topic.trim().length < 2) return;
       aiGen.busy = true;
       aiGen.error = '';
+      aiBusyTicker();
       render();
       try {
         aiGen.preview = await callAiGen(aiGen.count);
@@ -549,7 +568,7 @@
         aiGen.error = error.message === 'rate_limited' ? 'aiRate'
           : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
       } finally {
-        aiGen.busy = false;
+        aiBusyDone();
         render();
       }
     }
@@ -558,6 +577,7 @@
       if (aiGen.busy) return;
       aiGen.busy = true;
       aiGen.error = '';
+      aiBusyTicker();
       render();
       try {
         const [fresh] = await callAiGen(1);
@@ -566,7 +586,7 @@
         aiGen.error = error.message === 'rate_limited' ? 'aiRate'
           : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
       } finally {
-        aiGen.busy = false;
+        aiBusyDone();
         render();
       }
     }
@@ -617,7 +637,7 @@
           field('aiExplanationLanguage', aiGen.explanationLanguage, set('explanationLanguage'),
             { choices: languageChoices })),
         group('quiz-actions',
-          button(aiGen.busy ? t('aiMaking') : t('aiMake'), generateAi,
+          button(aiGen.busy ? t('aiMaking') + ' (' + number(aiGen.elapsed || 0) + 's)' : t('aiMake'), generateAi,
             { variant: 'primary', disabled: aiGen.busy }),
           button(t('close'), () => { aiGen = null; render(); }, { disabled: aiGen.busy }))
       );
