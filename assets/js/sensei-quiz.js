@@ -565,7 +565,7 @@
       try {
         aiGen.preview = await callAiGen(aiGen.count);
       } catch (error) {
-        aiGen.error = error.message === 'ai_quota_no_groq' ? 'aiQuota' : error.message === 'rate_limited' ? 'aiRate'
+        aiGen.error = (error.message === 'ai_quota_no_groq' || error.message === 'ai_key_rejected' || error.message === 'ai_quota_exceeded') ? 'aiQuota' : error.message === 'rate_limited' ? 'aiRate'
           : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
       } finally {
         aiBusyDone();
@@ -583,7 +583,7 @@
         const [fresh] = await callAiGen(1);
         if (fresh) aiGen.preview[questionIndex] = fresh;
       } catch (error) {
-        aiGen.error = error.message === 'ai_quota_no_groq' ? 'aiQuota' : error.message === 'rate_limited' ? 'aiRate'
+        aiGen.error = (error.message === 'ai_quota_no_groq' || error.message === 'ai_key_rejected' || error.message === 'ai_quota_exceeded') ? 'aiQuota' : error.message === 'rate_limited' ? 'aiRate'
           : error.message === 'sign_in_required' ? 'aiSignIn' : 'aiError';
       } finally {
         aiBusyDone();
