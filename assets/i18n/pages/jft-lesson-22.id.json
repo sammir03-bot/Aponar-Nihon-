@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-lesson-22",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (565 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (404 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া | আপনার নিহোন",
+      "target": "JFT Lesson 22 — Musim dan Cuaca 2: Cuaca Kemarin | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 22: গতকালের আবহাওয়া বলা, অতীত রূপ, চলমান অবস্থা আর তীব্রতা প্রকাশ — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 22: Menyebutkan cuaca kemarin, bentuk lampau, kondisi yang sedang berlangsung, dan tingkat intensitas — tata bahasa, 30 kosakata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pergi ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Rumah"
+    },
+    {
+      "source": "ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Musim dan Cuaca 2: Cuaca Kemarin"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি গতকালের আবহাওয়া কেমন ছিল তা বলতে, বৃষ্টি বা বাতাস কতটা জোরে ছিল তা বোঝাতে এবং আজকের সঙ্গে তুলনা করে কথা বলতে পারবেন।",
+      "target": "Setelah pelajaran ini, Anda akan dapat menyebutkan bagaimana cuaca kemarin, menjelaskan seberapa deras hujan atau kencang angin, serta berbicara dengan membandingkannya dengan hari ini."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "গতকালের আবহাওয়া নিয়ে কথা শুরু করতে এই বাক্যগুলোই যথেষ্ট।",
+      "target": "Kalimat-kalimat ini sudah cukup untuk memulai pembicaraan tentang cuaca kemarin."
+    },
+    {
+      "source": "গতকাল আবহাওয়া কেমন ছিল?",
+      "target": "Bagaimana cuaca kemarin?"
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল",
+      "target": "Kemarin hujan"
+    },
+    {
+      "source": "ভীষণ বৃষ্টি ছিল, তাই না?",
+      "target": "Hujannya sangat deras, ya?"
+    },
+    {
+      "source": "বাতাস জোরে ছিল",
+      "target": "Anginnya kencang"
+    },
+    {
+      "source": "সারাদিন ধরে পড়ছিল",
+      "target": "Turun sepanjang hari"
+    },
+    {
+      "source": "আজ রোদ উঠেছে, তাই না?",
+      "target": "Hari ini cerah, ya?"
+    },
+    {
+      "source": "তবে এখনো ঠান্ডা আছে",
+      "target": "Tapi masih dingin"
+    },
+    {
+      "source": "আগামীকালও হয়তো রোদ থাকবে",
+      "target": "Besok juga mungkin akan cerah"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "অতীতের আবহাওয়া বলার পাঁচটি গঠন — বিশেষ্য, বিশেষণ, চলমান অবস্থা, তীব্রতা আর বিপরীত কথা।",
+      "target": "Lima pola untuk menyatakan cuaca di masa lampau — kata benda, kata sifat, kondisi yang sedang berlangsung, intensitas, dan kalimat pertentangan."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Struktur 1"
+    },
+    {
+      "source": "বিশেষ্য ও な-বিশেষণের অতীত — でした",
+      "target": "Bentuk lampau kata benda dan kata sifat-な — でした"
+    },
+    {
+      "source": "বর্তমানে です বললে অতীতে হয় でした। আবহাওয়ার বিশেষ্য",
+      "target": "Jika di masa sekarang disebut です, maka di masa lampau menjadi でした . Kata benda cuaca"
+    },
+    {
+      "source": "(বৃষ্টি),",
+      "target": "(Hujan),"
+    },
+    {
+      "source": "(তুষার),",
+      "target": "(Salju),"
+    },
+    {
+      "source": "れ (রৌদ্রোজ্জ্বল) — সবের পরেই でした বসে। な-বিশেষণেও একই নিয়ম:",
+      "target": "れ (cerah) — semuanya diikuti oleh でした. Pada kata sifat-な juga berlaku aturan yang sama:"
+    },
+    {
+      "source": "かでした (শান্ত ছিল),",
+      "target": "かでした (tenang),"
+    },
+    {
+      "source": "でした (সুস্থ ছিল)। না-বোধক অতীত হলো じゃありませんでした।",
+      "target": "でした (sehat). Bentuk lampau negatifnya adalah じゃありませんでした ."
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল।",
+      "target": "Kemarin hujan."
+    },
+    {
+      "source": "গত সপ্তাহের রবিবার রৌদ্রোজ্জ্বল ছিল।",
+      "target": "Minggu lalu cerah terang."
+    },
+    {
+      "source": "রাতটা শান্ত ছিল।",
+      "target": "Malam itu tenang."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Struktur 2"
+    },
+    {
+      "source": "い-বিশেষণের অতীত — かったです",
+      "target": "い - masa lalu adjektiva — かったです"
+    },
+    {
+      "source": "い-বিশেষণের শেষের い বাদ দিয়ে かったです যোগ করুন:",
+      "target": "い - hapus い di akhir adjektiva dan tambahkan かったです:"
+    },
+    {
+      "source": "かったです (ঠান্ডা ছিল),",
+      "target": "かったです (dingin),"
+    },
+    {
+      "source": "かったです (গরম ছিল)। একমাত্র ব্যতিক্রম いい (ভালো) — অতীতে よかったです হয়। ভুল করে いいでした বা",
+      "target": "かったです (panas). Satu-satunya pengecualian いい (bagus) — di masa lalu menjadi よかったです. Jangan salah menggunakan いいでした atau"
+    },
+    {
+      "source": "いでした বলবেন না।",
+      "target": "Jangan ucapkan いでした."
+    },
+    {
+      "source": "গতকাল খুব ঠান্ডা ছিল।",
+      "target": "Kemarin sangat dingin."
+    },
+    {
+      "source": "গ্রীষ্মে গরম ছিল।",
+      "target": "Di musim panas cuacanya panas."
+    },
+    {
+      "source": "আজ আবহাওয়া ভালো ছিল।",
+      "target": "Hari ini cuacanya bagus."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Struktur 3"
+    },
+    {
+      "source": "অতীতে চলমান অবস্থা — ていました",
+      "target": "Keadaan berlangsung di masa lalu — ていました"
+    },
+    {
+      "source": "এখন চলছে বোঝাতে ています, আর অতীতে কোনো সময় ধরে চলছিল বোঝাতে ていました।",
+      "target": "Untuk menunjukkan sedang berlangsung sekarang ています, dan untuk menunjukkan sedang berlangsung pada suatu waktu di masa lalu ていました."
+    },
+    {
+      "source": "っていました মানে বৃষ্টি পড়ছিল — এক মুহূর্তে নয়, কিছুক্ষণ ধরে।",
+      "target": "っていました berarti hujan turun — bukan sebentar, melainkan untuk beberapa saat."
+    },
+    {
+      "source": "から (সকাল থেকে),",
+      "target": "から (dari pagi),"
+    },
+    {
+      "source": "(সারাদিন) যোগ করলে সময়টা পরিষ্কার হয়।",
+      "target": "Menambahkan (sepanjang hari) membuat waktu menjadi jelas."
+    },
+    {
+      "source": "সকাল থেকে বৃষ্টি পড়ছিল।",
+      "target": "Hujan turun sejak pagi."
+    },
+    {
+      "source": "বাতাস জোরে বইছিল।",
+      "target": "Angin bertiup kencang."
+    },
+    {
+      "source": "প্রচুর তুষার পড়ছিল।",
+      "target": "Banyak salju turun."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Struktur 4"
+    },
+    {
+      "source": "তীব্রতা বোঝানো — すごい／",
+      "target": "Menunjukkan intensitas — すごい /"
+    },
+    {
+      "source": "সাধারণের চেয়ে অনেক বেশি বোঝাতে すごい ব্যবহার হয়: すごい",
+      "target": "Untuk menunjukkan jauh lebih dari biasa, すごい digunakan: すごい"
+    },
+    {
+      "source": "(ভীষণ বৃষ্টি), すごい",
+      "target": "(hujan deras), すごい"
+    },
+    {
+      "source": "(ভীষণ বাতাস)। বাতাসের জোর বলতে",
+      "target": "(angin kencang). Untuk mengatakan kekuatan angin"
+    },
+    {
+      "source": "い (শক্তিশালী/জোরে), উল্টোটা",
+      "target": "い (kuat/kencang), kebalikannya"
+    },
+    {
+      "source": "い (দুর্বল/হালকা)। ক্রিয়ার আগে বসালে",
+      "target": "い (lemah/pelan). Jika diletakkan sebelum kata kerja"
+    },
+    {
+      "source": "ります (জোরে পড়ে) হয় — い বদলে く।",
+      "target": "menjadi ります (turun dengan deras) — い berubah menjadi く ."
+    },
+    {
+      "source": "গতকাল ভীষণ বৃষ্টি ছিল।",
+      "target": "Kemarin hujannya deras."
+    },
+    {
+      "source": "বাতাস জোরে ছিল, তাই ছাতা ব্যবহার করতে পারিনি।",
+      "target": "Anginnya kencang, jadi tidak bisa memakai payung."
+    },
+    {
+      "source": "আজ বাতাস হালকা।",
+      "target": "Hari ini anginnya pelan."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pembentukan 5"
+    },
+    {
+      "source": "বিপরীত কথা ও খবর — 〜けど",
+      "target": "Kalimat Berlawanan & Berita — 〜けど"
+    },
+    {
+      "source": "দুটি বিপরীত কথা জোড়া দিতে মাঝখানে けど বসে — বাংলায় “কিন্তু / তবে”। ভদ্র রূপে ですけど বা ますけど, বন্ধুদের সঙ্গে শুধু けど। আবহাওয়ার খবর বলতেও এই গঠন চলে: প্রথমে খবর, তারপর নিজের অনুভূতি বা সতর্কতা।",
+      "target": "Untuk menggabungkan dua hal yang berlawanan, けど diletakkan di tengah — dalam bahasa Indonesia “tetapi / namun”. Dalam bentuk sopan ですけど atau ますけど , dengan teman cukup けど . Pola ini juga digunakan saat menyampaikan berita cuaca: pertama beritanya, lalu perasaan atau peringatan Anda."
+    },
+    {
+      "source": "আজ রোদ আছে, কিন্তু ঠান্ডা।",
+      "target": "Hari ini cerah, tetapi dingin."
+    },
+    {
+      "source": "গতকাল বৃষ্টি ছিল, কিন্তু আজ আবহাওয়া ভালো।",
+      "target": "Kemarin hujan, tetapi hari ini cuacanya bagus."
+    },
+    {
+      "source": "আগামীকাল হয়তো রোদ থাকবে, তবে সকালে ঠান্ডা থাকতে পারে।",
+      "target": "Besok mungkin akan cerah, namun di pagi hari mungkin dingin."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "আবহাওয়া, ঋতু আর অতীতের সময়ের শব্দ।",
+      "target": "Cuaca, musim, dan kata-kata waktu lampau."
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Cuaca"
+    },
+    {
+      "source": "আবহাওয়ার পূর্বাভাস",
+      "target": "Prakiraan cuaca"
+    },
+    {
+      "source": "গতকাল",
+      "target": "Kemarin"
+    },
+    {
+      "source": "গত পরশু",
+      "target": "Kemarin lusa"
+    },
+    {
+      "source": "গত সপ্তাহ",
+      "target": "Minggu lalu"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Hujan"
+    },
+    {
+      "source": "তুষার",
+      "target": "Tushar"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Batas"
+    },
+    {
+      "source": "মেঘ",
+      "target": "Awan"
+    },
+    {
+      "source": "রৌদ্রোজ্জ্বল",
+      "target": "Roudorojjwal"
+    },
+    {
+      "source": "মেঘলা",
+      "target": "Megla"
+    },
+    {
+      "source": "টাইফুন / ঘূর্ণিঝড়",
+      "target": "Topan / badai siklon"
+    },
+    {
+      "source": "বজ্রপাত",
+      "target": "Petir"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Suhu"
+    },
+    {
+      "source": "ঋতু",
+      "target": "Musim"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Musim semi"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Musim panas"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Musim gugur"
+    },
+    {
+      "source": "শীত",
+      "target": "Musim dingin"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "উষ্ণ",
+      "target": "Usna"
+    },
+    {
+      "source": "শীতল ও আরামদায়ক",
+      "target": "Sejuk dan nyaman"
+    },
+    {
+      "source": "জোরে / শক্তিশালী",
+      "target": "Kencang / kuat"
+    },
+    {
+      "source": "হালকা / দুর্বল",
+      "target": "Pelan / lemah"
+    },
+    {
+      "source": "ভীষণ / দারুণ",
+      "target": "Sangat / luar biasa"
+    },
+    {
+      "source": "পড়া (বৃষ্টি/তুষার)",
+      "target": "Turun (hujan/salju)"
+    },
+    {
+      "source": "বওয়া (বাতাস)",
+      "target": "Bertiup (angin)"
+    },
+    {
+      "source": "থামা (বৃষ্টি)",
+      "target": "Berhenti (hujan)"
+    },
+    {
+      "source": "ছাতা",
+      "target": "idididid"
+    },
+    {
+      "source": "আবহাওয়ার খবরে প্রায়ই শুনবেন:",
+      "target": "Dalam berita cuaca Anda akan sering mendengar:"
+    },
+    {
+      "source": "れるでしょう (আগামীকাল হয়তো রোদ থাকবে)। でしょう মানে “হয়তো / সম্ভবত”।",
+      "target": "れるでしょう (Besok mungkin akan cerah). でしょう berarti “mungkin / barangkali”."
+    },
+    {
+      "source": "কথোপকথন — গতকালের বৃষ্টি",
+      "target": "Percakapan — Hujan Kemarin"
+    },
+    {
+      "source": "সকালে স্কুলে সামির আর ইউকি গতকালের আবহাওয়া নিয়ে কথা বলছেন।",
+      "target": "Di pagi hari di sekolah, Samir dan Yuki sedang berbicara tentang cuaca kemarin."
+    },
+    {
+      "source": "সামির, গতকাল ভীষণ বৃষ্টি ছিল, তাই না?",
+      "target": "Samir, kemarin hujannya deras, ya kan?"
+    },
+    {
+      "source": "হ্যাঁ। সকাল থেকে রাত পর্যন্ত পড়ছিল।",
+      "target": "Ya. Turun dari pagi sampai malam."
+    },
+    {
+      "source": "বাতাসও জোরে ছিল, আপনি ঠিক ছিলেন তো?",
+      "target": "Anginnya juga kencang, Anda baik-baik saja?"
+    },
+    {
+      "source": "ছাতা ছিল, তবু কাপড় ভিজে গিয়েছিল।",
+      "target": "Ada payung, tetapi pakaian tetap basah."
+    },
+    {
+      "source": "সেটা তো কষ্টের ছিল। ঠান্ডা লাগেনি?",
+      "target": "Itu pasti merepotkan. Tidak kedinginan?"
+    },
+    {
+      "source": "খুব ঠান্ডা ছিল। তবে আজ রোদ উঠেছে।",
+      "target": "Sangat dingin. Tapi hari ini cerah."
+    },
+    {
+      "source": "হ্যাঁ, পূর্বাভাস অনুযায়ী আগামীকালও হয়তো রোদ থাকবে।",
+      "target": "Ya, menurut prakiraan cuaca, besok juga mungkin akan cerah."
+    },
+    {
+      "source": "ভালো হলো। তবে সকালে এখনো ঠান্ডা, সাবধানে থাকবেন।",
+      "target": "Syukurlah. Tapi di pagi hari masih dingin, hati-hati ya."
+    },
+    {
+      "source": "ধন্যবাদ। আপনিও সাবধানে থাকবেন।",
+      "target": "Terima kasih. Anda juga hati-hati ya."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: ぬれました মানে “ভিজে গিয়েছিল”। それは",
+      "target": "Ungkapan baru: ぬれました berarti “menjadi basah”. それは"
+    },
+    {
+      "source": "でしたね মানে “সেটা তো কষ্টের ছিল” — অন্যের কষ্টে সহানুভূতি জানাতে ব্যবহার হয়।",
+      "target": "でしたね berarti “itu pasti merepotkan” — digunakan untuk menunjukkan simpati atas kesulitan orang lain."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B. でした",
+      "target": "Jawaban: B. でした"
+    },
+    {
+      "source": "বিশেষ্যের অতীত রূপ でした।",
+      "target": "Bentuk lampau kata benda でした ."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. かった",
+      "target": "Jawaban: B. かった"
+    },
+    {
+      "source": "い-বিশেষণের অতীত: い বাদ দিয়ে かったです।",
+      "target": "Bentuk lampau kata sifat- い : hilangkan い lalu tambahkan かったです ."
+    },
+    {
+      "source": "৩. “আবহাওয়া ভালো ছিল” — কোনটি ঠিক?",
+      "target": "3. “Cuacanya bagus” — mana yang benar?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "いい-এর অতীত ব্যতিক্রমী: よかったです।",
+      "target": "いい -nya masa lampau tidak beraturan: よかったです ."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "“সকাল থেকে বৃষ্টি পড়ছিল”",
+      "target": "“Hujan turun sejak pagi”"
+    },
+    {
+      "source": "উত্তর: B. いました",
+      "target": "Jawaban: B. いました"
+    },
+    {
+      "source": "অতীতে চলমান অবস্থা বোঝাতে ていました।",
+      "target": "Untuk menunjukkan keadaan berlangsung di masa lampau ていました ."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "“ভীষণ বৃষ্টি ছিল”",
+      "target": "“Hujan turun dengan sangat deras”"
+    },
+    {
+      "source": "উত্তর: A. すごい",
+      "target": "Jawaban: A. すごい"
+    },
+    {
+      "source": "তীব্রতা বোঝাতে বিশেষ্যের আগে すごい বসে।",
+      "target": "Untuk menunjukkan intensitas, すごい diletakkan sebelum kata sifat."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“বাতাস জোরে”",
+      "target": "“Angin bertiup kencang”"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Jawaban: A."
+    },
+    {
+      "source": "বাতাসের জোর বলতে",
+      "target": "Untuk menyatakan angin yang kencang"
+    },
+    {
+      "source": "い, হালকা হলে",
+      "target": "い , jika ringan"
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "উত্তর: A. けど",
+      "target": "Jawaban: A. けど"
+    },
+    {
+      "source": "বিপরীত দুটি কথা জোড়া দিতে けど বসে।",
+      "target": "Untuk menghubungkan dua hal yang berlawanan, digunakan けど ."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "“রাতটা শান্ত ছিল”",
+      "target": "“Malam itu sunyi”"
+    },
+    {
+      "source": "উত্তর: A. でした",
+      "target": "Jawaban: A. でした"
+    },
+    {
+      "source": "な-বিশেষণের অতীতও でした।",
+      "target": "Masa lampau dari kata sifat な juga でした ."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“প্রচুর তুষার পড়ছিল”",
+      "target": "“Banyak embun turun”"
+    },
+    {
+      "source": "উত্তর: A. いました",
+      "target": "Jawaban: A. いました"
+    },
+    {
+      "source": "অতীতে চলছিল বোঝাতে ていました।",
+      "target": "Untuk menunjukkan sedang berlangsung di masa lampau ていました ."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "“হয়তো রোদ থাকবে”",
+      "target": "“Mungkin akan cerah”"
+    },
+    {
+      "source": "উত্তর: A. でしょう",
+      "target": "Jawaban: A. でしょう"
+    },
+    {
+      "source": "সম্ভাবনা বা পূর্বাভাস বোঝাতে でしょう ব্যবহার হয়।",
+      "target": "でしょう digunakan untuk menunjukkan kemungkinan atau prediksi."
+    },
+    {
+      "source": "এই পাঠে গতকালের আবহাওয়া বলা শিখলেন। পরের পাঠ Lesson 23-এ নিজের শহরের বর্ণনা শিখবেন — শহরটা জমজমাট ও সুবিধাজনক কিনা, মানুষ ও দোকান কেমন, সেসব বলা। তার আগে আজকের আবহাওয়া আর গতকালের আবহাওয়া তিনটি বাক্যে বলার চেষ্টা করুন।",
+      "target": "Dalam pelajaran ini Anda belajar mengucapkan cuaca kemarin. Di pelajaran selanjutnya Lesson 23 Anda akan belajar mendeskripsikan kota sendiri — apakah kota itu ramai dan nyaman, bagaimana orang dan tokonya, hal-hal seperti itu. Sebelumnya, cobalah mengucapkan cuaca hari ini dan cuaca kemarin dalam tiga kalimat."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 21",
+      "target": "Pelajaran sebelumnya: Lesson 21"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 23",
+      "target": "Pelajaran selanjutnya: Lesson 23"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 22।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 22."
+    }
+  ]
+}

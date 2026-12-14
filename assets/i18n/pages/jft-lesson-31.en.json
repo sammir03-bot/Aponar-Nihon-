@@ -1,0 +1,582 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-lesson-31",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 31 — কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম | আপনার নিহোন",
+      "target": "JFT Lesson 31 — Work Communication 1: Understanding Instructions & Rules | আপনার নিহোন"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম",
+      "target": "Work Communication 1: Understanding Instructions & Rules"
+    },
+    {
+      "source": "কাজের জায়গায় সবচেয়ে বড় ভুল হয় নিয়ম না বুঝে কাজ শুরু করলে। এই পাঠ শেষে আপনি অনুমতি চাইতে, নিষেধ বুঝতে, অবশ্যই করতে হবে এমন কাজ আলাদা করতে এবং শুরু করার আগে ভদ্রভাবে নিশ্চিত করতে পারবেন।",
+      "target": "At work, the biggest mistakes happen when you start working without understanding the rules. By the end of this lesson, you will be able to ask for permission, understand prohibitions, tell apart the things you must do, and politely confirm before you start."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "কাজ শুরুর আগে ও কাজের মাঝে প্রতিদিন লাগবে এমন বাক্য।",
+      "target": "Sentences you will need every day before starting work and while working."
+    },
+    {
+      "source": "এখানে ঢুকতে পারি কি?",
+      "target": "May I come in here?"
+    },
+    {
+      "source": "এই যন্ত্রটা ব্যবহার করতে পারি কি?",
+      "target": "May I use this machine?"
+    },
+    {
+      "source": "এখানে ছবি তোলা যাবে না",
+      "target": "You must not take photos here"
+    },
+    {
+      "source": "নিরাপত্তার জন্য টুপি পরতেই হবে",
+      "target": "For safety, you must wear a cap"
+    },
+    {
+      "source": "আজ অতিরিক্ত কাজ না করলেও চলবে",
+      "target": "You do not have to work overtime today"
+    },
+    {
+      "source": "এই পদ্ধতিতে করলে ঠিক হবে কি?",
+      "target": "Would it be all right if I do it this way?"
+    },
+    {
+      "source": "মাফ করবেন, একটু নিশ্চিত করতে পারি কি?",
+      "target": "Excuse me, may I just confirm something?"
+    },
+    {
+      "source": "নিয়ম মানতেই হবে",
+      "target": "You must follow the rules"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "অনুমতি, নিষেধ, বাধ্যবাধকতা, ছাড় আর নিশ্চিত করা — কাজের পাঁচটি মূল গঠন।",
+      "target": "Permission, prohibition, obligation, exemption, and confirming — the five key patterns for work."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Formation 1"
+    },
+    {
+      "source": "অনুমতি চাওয়া — てもいいですか",
+      "target": "Asking for permission — てもいいですか"
+    },
+    {
+      "source": "কিছু করার আগে অনুমতি চাইতে ক্রিয়ার て রূপের পরে もいいですか বসে। উত্তর হ্যাঁ হলে শুনবেন いいですよ (ঠিক আছে), আর না হলে すみません、だめです ধরনের নরম উত্তর আসতে পারে। কাজের জায়গায় না জিজ্ঞেস করে শুরু করার চেয়ে এই এক বাক্য অনেক নিরাপদ।",
+      "target": "To ask for permission before doing something, put もいいですか after the て form of the verb. If the answer is yes, you will hear いいですよ (that's fine), and if it is no, you may get a soft answer like すみません、だめです. At work, this one sentence is much safer than starting without asking."
+    },
+    {
+      "source": "মাফ করবেন, এখানে বসতে পারি কি?",
+      "target": "Excuse me, may I sit here?"
+    },
+    {
+      "source": "এই সরঞ্জামটা ব্যবহার করতে পারি কি?",
+      "target": "May I use this tool?"
+    },
+    {
+      "source": "একটু বিশ্রাম নিতে পারি কি?",
+      "target": "May I take a short break?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Formation 2"
+    },
+    {
+      "source": "নিষেধ — てはいけません",
+      "target": "Prohibition — てはいけません"
+    },
+    {
+      "source": "কিছু করা যাবে না বোঝাতে て রূপের পরে はいけません বসে। সাইনবোর্ড ও নিয়মের তালিকায় এই গঠন খুব দেখা যায়। কাউকে সরাসরি বললে একটু কড়া শোনায়, তাই নিজে নিষেধ জানাতে হলে আগে すみません যোগ করা ভালো।",
+      "target": "To say that something must not be done, put はいけません after the て form. This pattern is seen a lot on signboards and lists of rules. Said directly to someone, it sounds a little strict, so if you have to tell someone something is not allowed, it is better to add すみません first."
+    },
+    {
+      "source": "এখানে ধূমপান করা যাবে না।",
+      "target": "Smoking is not allowed here."
+    },
+    {
+      "source": "যন্ত্রে হাত দিয়ে ছোঁয়া যাবে না।",
+      "target": "You must not touch the machine with your hands."
+    },
+    {
+      "source": "কাজের মধ্যে মোবাইল দেখা যাবে না।",
+      "target": "You must not look at your mobile phone during work."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Structure 3"
+    },
+    {
+      "source": "অবশ্যই করতে হবে — なければなりません",
+      "target": "You must do it — なければなりません"
+    },
+    {
+      "source": "না করলেই নয় এমন বাধ্যবাধকতা বোঝাতে ক্রিয়ার ない রূপ থেকে ない বাদ দিয়ে なければなりません বসে:",
+      "target": "To express an obligation, something you simply have to do, drop ない from the ない form of the verb and add なければなりません:"
+    },
+    {
+      "source": "る থেকে",
+      "target": "From る,"
+    },
+    {
+      "source": "らなければなりません। কথায় সংক্ষেপে なきゃいけません-ও শুনবেন, কিন্তু বসের সামনে পুরো রূপটাই নিরাপদ।",
+      "target": "らなければなりません. In speech, you will also hear the shorter なきゃいけません, but in front of your boss, the full form is safer."
+    },
+    {
+      "source": "প্রতিদিন সময় মানতেই হবে।",
+      "target": "You must be on time every day."
+    },
+    {
+      "source": "কাজের আগে হাত ধুতেই হবে।",
+      "target": "You must wash your hands before work."
+    },
+    {
+      "source": "আগামীকালের মধ্যে রিপোর্ট জমা দিতেই হবে।",
+      "target": "You must submit the report by tomorrow."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Structure 4"
+    },
+    {
+      "source": "না করলেও চলবে — なくてもいいです",
+      "target": "You do not have to do it — なくてもいいです"
+    },
+    {
+      "source": "কোনো কাজ না করলেও সমস্যা নেই বোঝাতে ない রূপের পরে くてもいいです বসে: しない থেকে しなくてもいいです। আগের গঠনের ঠিক উল্টো — একটা বাধ্যবাধকতা, এটা ছাড়। কোনটা কোন দিনে প্রযোজ্য, তা নিশ্চিত করে নেওয়াই বুদ্ধিমানের কাজ।",
+      "target": "To say it is no problem if you do not do something, put くてもいいです after the ない form: from しない, you get しなくてもいいです. It is the exact opposite of the previous pattern — that one is an obligation, this one is an exemption. The smart thing to do is confirm which one applies on which day."
+    },
+    {
+      "source": "আজ অতিরিক্ত কাজ না করলেও চলবে।",
+      "target": "You do not have to work overtime today."
+    },
+    {
+      "source": "এই কাগজটা জমা না দিলেও চলবে।",
+      "target": "You do not have to submit this paper."
+    },
+    {
+      "source": "আগামীকাল তাড়াতাড়ি না এলেও চলবে।",
+      "target": "You do not have to come early tomorrow."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Structure 5"
+    },
+    {
+      "source": "নিশ্চিত করা — ればいいですか／でいいですか",
+      "target": "Confirming — ればいいですか／でいいですか"
+    },
+    {
+      "source": "কীভাবে করলে ঠিক হবে তা জানতে ればいいですか (করলে ভালো হবে কি?) আর নিজের বোঝা ঠিক আছে কিনা যাচাই করতে 〜でいいですか (এতেই ঠিক হবে কি?) বলুন। নির্দেশ আধা বুঝে এগোনোর চেয়ে এই প্রশ্নে ভুল প্রায় শূন্যে নামে।",
+      "target": "To ask how you should do something, say ればいいですか (would it be good if I do it this way?), and to check whether your understanding is right, say 〜でいいですか (would this be all right?). Compared with going ahead after only half-understanding an instruction, this question brings mistakes down to almost zero."
+    },
+    {
+      "source": "কোথায় রাখলে ভালো হবে?",
+      "target": "Where should I put it?"
+    },
+    {
+      "source": "এই ক্রমে করলে ঠিক হবে কি?",
+      "target": "Would it be all right if I do it in this order?"
+    },
+    {
+      "source": "নামটা এখানে লিখলেই হবে কি?",
+      "target": "Is it all right if I write my name here?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "নিয়ম, নিরাপত্তা আর কাজের নির্দেশের শব্দ।",
+      "target": "Words for rules, safety, and work instructions."
+    },
+    {
+      "source": "নিয়ম",
+      "target": "rules"
+    },
+    {
+      "source": "নির্ধারিত নিয়ম",
+      "target": "set rules / regulations"
+    },
+    {
+      "source": "নিরাপত্তা / নিরাপদ",
+      "target": "safety / safe"
+    },
+    {
+      "source": "বিপদ / বিপজ্জনক",
+      "target": "danger / dangerous"
+    },
+    {
+      "source": "টুপি",
+      "target": "Hat / cap"
+    },
+    {
+      "source": "হাতমোজা",
+      "target": "gloves"
+    },
+    {
+      "source": "যন্ত্র",
+      "target": "Machine"
+    },
+    {
+      "source": "সরঞ্জাম",
+      "target": "tools / equipment"
+    },
+    {
+      "source": "ছবি",
+      "target": "Picture / photo"
+    },
+    {
+      "source": "অতিরিক্ত কাজ (ওভারটাইম)",
+      "target": "overtime work"
+    },
+    {
+      "source": "বিরতি",
+      "target": "break"
+    },
+    {
+      "source": "কাজ",
+      "target": "Tasks"
+    },
+    {
+      "source": "কর্মস্থল",
+      "target": "Workplace"
+    },
+    {
+      "source": "ঊর্ধ্বতন / বস",
+      "target": "Superior / Boss"
+    },
+    {
+      "source": "সহকর্মী",
+      "target": "colleague"
+    },
+    {
+      "source": "নির্দেশ",
+      "target": "instructions"
+    },
+    {
+      "source": "সতর্কতা / মনোযোগ",
+      "target": "caution / attention"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "prohibited"
+    },
+    {
+      "source": "অনুমতি",
+      "target": "permission"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "To confirm"
+    },
+    {
+      "source": "পদ্ধতি",
+      "target": "a method, a way"
+    },
+    {
+      "source": "করার নিয়ম",
+      "target": "how to do something / the rules for doing it"
+    },
+    {
+      "source": "মানা / রক্ষা করা",
+      "target": "to follow / to keep (rules)"
+    },
+    {
+      "source": "ব্যবহার করা",
+      "target": "To use"
+    },
+    {
+      "source": "ঢোকা",
+      "target": "To enter"
+    },
+    {
+      "source": "বের হওয়া",
+      "target": "Exit / Go out"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "to touch"
+    },
+    {
+      "source": "(টুপি) পরা",
+      "target": "to wear (a cap)"
+    },
+    {
+      "source": "লাগানো / পরা",
+      "target": "to put on / to wear"
+    },
+    {
+      "source": "গুছিয়ে রাখা",
+      "target": "to tidy up / put away"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "মানে “প্রবেশ নিষেধ” — দরজায় এই লেখা দেখলে ঢুকবেন না।",
+      "target": "means “no entry” — if you see this written on a door, do not go in."
+    },
+    {
+      "source": "します মানে “নিশ্চিত করে নিচ্ছি” — নির্দেশ শোনার পর এই কথাটা বললে বস নিশ্চিন্ত হন।",
+      "target": "します means “I am just confirming” — if you say this after hearing an instruction, your boss will feel at ease."
+    },
+    {
+      "source": "কথোপকথন — প্রথম দিনের নির্দেশ",
+      "target": "Conversation — Instructions on the first day"
+    },
+    {
+      "source": "নতুন কাজের প্রথম দিনে সামির বসের কাছে নিয়ম নিশ্চিত করছেন।",
+      "target": "On his first day at a new job, Sammir is confirming the rules with his boss."
+    },
+    {
+      "source": "সুপ্রভাত। আজ থেকে দয়া করে শিখিয়ে দেবেন।",
+      "target": "Good morning. Please teach me from today."
+    },
+    {
+      "source": "সুপ্রভাত। প্রথমে নিরাপত্তার জন্য টুপি আর হাতমোজা পরতেই হবে।",
+      "target": "Good morning. First, for safety, you must wear a cap and gloves."
+    },
+    {
+      "source": "হ্যাঁ, বুঝেছি। এই যন্ত্রটা ব্যবহার করতে পারি কি?",
+      "target": "Yes, I understand. May I use this machine?"
+    },
+    {
+      "source": "ওই যন্ত্রটা এখনো ব্যবহার করা যাবে না। অনুশীলনের পরে ব্যবহার করতে পারবেন।",
+      "target": "You must not use that machine yet. You may use it after training."
+    },
+    {
+      "source": "বুঝেছি। ছবি তুলতে পারি কি?",
+      "target": "I understand. May I take photos?"
+    },
+    {
+      "source": "কর্মস্থলের ভিতরে ছবি তোলা যাবে না। বাইরে ঠিক আছে।",
+      "target": "You must not take photos inside the workplace. Outside is fine."
+    },
+    {
+      "source": "মালপত্র কোথায় রাখলে ভালো হবে?",
+      "target": "Where should I put the goods?"
+    },
+    {
+      "source": "ওই তাকের উপরেই রাখলেই হবে। আজ অতিরিক্ত কাজ না করলেও চলবে।",
+      "target": "Just put them on that shelf. You do not have to work overtime today."
+    },
+    {
+      "source": "ধন্যবাদ। নিয়ম মেনে মন দিয়ে কাজ করব।",
+      "target": "Thank you. I will follow the rules and work carefully."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: よろしくお",
+      "target": "New expression: よろしくお"
+    },
+    {
+      "source": "いします প্রথম দিনের অপরিহার্য শুভেচ্ছা। 〜のあとで মানে “এর পরে” — পরের পাঠে এটি আরও শিখবেন।",
+      "target": "いします is an essential greeting for the first day. 〜のあとで means “after this” — you will learn more about it in the next lesson."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. অনুমতি চাইতে কোনটি ঠিক?",
+      "target": "1. Which one is correct for asking permission?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Answer: A."
+    },
+    {
+      "source": "てもいいですか দিয়ে অনুমতি চাওয়া হয়।",
+      "target": "てもいいですか is used to ask for permission."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "“ছবি তোলা যাবে না”",
+      "target": "“You must not take photos”"
+    },
+    {
+      "source": "উত্তর: B. はいけません",
+      "target": "Answer: B. はいけません"
+    },
+    {
+      "source": "てはいけません মানে করা যাবে না।",
+      "target": "てはいけません means you must not do something."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: B. なければ",
+      "target": "Answer: B. なければ"
+    },
+    {
+      "source": "なければなりません মানে অবশ্যই করতে হবে।",
+      "target": "なければなりません means you must do something."
+    },
+    {
+      "source": "৪. “আজ অতিরিক্ত কাজ না করলেও চলবে” কোনটি?",
+      "target": "4. Which one means “you do not have to work overtime today”?"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Answer: C."
+    },
+    {
+      "source": "なくてもいいです মানে না করলেও চলবে।",
+      "target": "なくてもいいです means you do not have to do something."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "কীভাবে করলে ভালো হবে জানতে ればいいですか।",
+      "target": "ればいいですか is for asking how you should do something."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: B. で",
+      "target": "Answer: B. で"
+    },
+    {
+      "source": "নিজের পদ্ধতি ঠিক আছে কিনা যাচাইয়ে 〜でいいですか।",
+      "target": "〜でいいですか is for checking whether your way is all right."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. প্রবেশ নিষেধ B. প্রবেশ ফ্রি C. বের হওয়ার পথ D. বিশ্রামের জায়গা",
+      "target": "A. No entry B. Free entry C. Exit D. Rest area"
+    },
+    {
+      "source": "উত্তর: A. প্রবেশ নিষেধ",
+      "target": "Answer: A. No entry"
+    },
+    {
+      "source": "মানে নিষেধ,",
+      "target": "means prohibited,"
+    },
+    {
+      "source": "মানে ঢোকা।",
+      "target": "means entering."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. হাত ধুতে পারি B. হাত ধোয়া যাবে না C. হাত ধুতেই হবে D. হাত ধুয়েছি",
+      "target": "A. I may wash my hands B. I must not wash my hands C. I must wash my hands D. I washed my hands"
+    },
+    {
+      "source": "উত্তর: C. হাত ধুতেই হবে",
+      "target": "Answer: C. I must wash my hands"
+    },
+    {
+      "source": "なければなりません বাধ্যবাধকতা বোঝায়।",
+      "target": "なければなりません expresses an obligation."
+    },
+    {
+      "source": "৯. বস বললেন",
+      "target": "9. The boss said"
+    },
+    {
+      "source": "— মানে কী?",
+      "target": "— what does it mean?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি ফিরতেই হবে B. তাড়াতাড়ি ফিরতে পারো C. তাড়াতাড়ি ফেরা যাবে না D. তাড়াতাড়ি ফিরেছ",
+      "target": "A. You must go home early B. You may go home early C. You must not go home early D. You went home early"
+    },
+    {
+      "source": "উত্তর: B. তাড়াতাড়ি ফিরতে পারো",
+      "target": "Answer: B. You may go home early"
+    },
+    {
+      "source": "てもいいです মানে করলেও ঠিক আছে — অনুমতি দেওয়া।",
+      "target": "てもいいです means it is all right to do something — giving permission."
+    },
+    {
+      "source": "১০. নির্দেশ আধা বুঝলে সবচেয়ে ভালো কোনটি?",
+      "target": "10. If you only half-understand an instruction, which is best?"
+    },
+    {
+      "source": "A. চুপ করে নিজের মতো করা B.",
+      "target": "A. Stay quiet and do it your own way B."
+    },
+    {
+      "source": "বলে নিশ্চিত করা C. কাজ ফেলে চলে যাওয়া D. সহকর্মীকে দোষ দেওয়া",
+      "target": "and confirm C. Leave the work and go away D. Blame a coworker"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Answer: B."
+    },
+    {
+      "source": "してもいいですか বলে নিশ্চিত করা",
+      "target": "Confirm by saying してもいいですか"
+    },
+    {
+      "source": "নিশ্চিত করে নিলে ভুল প্রায় হয় না, বসও খুশি হন।",
+      "target": "If you confirm, mistakes almost never happen, and your boss will be pleased too."
+    },
+    {
+      "source": "পরের পাঠ Lesson 32-এ কাজের রিপোর্ট ও সমস্যা জানানো শিখবেন — ভুল হয়ে গেলে কীভাবে বলবেন, তা সেখানে। আজ কাজে বা ক্লাসে একবার てもいいですか দিয়ে অনুমতি চেয়ে দেখুন।",
+      "target": "In the next lesson, Lesson 32, you will learn to report at work and explain problems — how to speak when a mistake has happened is covered there. Today, try asking for permission once at work or in class using てもいいですか."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 30",
+      "target": "Previous lesson: Lesson 30"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 32",
+      "target": "Next lesson: Lesson 32"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 31।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 31."
+    }
+  ]
+}

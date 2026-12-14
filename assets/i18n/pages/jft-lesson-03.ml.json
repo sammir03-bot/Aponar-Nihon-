@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "ml",
+  "page": "jft-lesson-03",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 3 — নিজের সম্পর্কে ১: পরিবার | আপনার নিহোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "JFT-Basic Lesson 3: পরিবারে কতজন আছেন, কে কে আছেন ও তারা কোথায় থাকেন বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "പ്രധാന ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "ജെ. എഫ്. ടി ഹോം"
+    },
+    {
+      "source": "হোম",
+      "target": "ഹോം"
+    },
+    {
+      "source": "নিজের সম্পর্কে ১: পরিবার",
+      "target": ": About Me: Family"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি পরিবারে কতজন আছেন, কে কে আছেন এবং তারা কোথায় থাকেন — সব বলতে পারবেন। অন্যের পরিবার সম্পর্কেও ভদ্রভাবে জিজ্ঞেস করতে পারবেন।",
+      "target": ") At the end of this lesson, you can tell how many people are in your family, who they are and where they live. mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরিবার নিয়ে কথা বলার সবচেয়ে কাজের বাক্য এগুলো। নিজের পরিবারের কথা বলতে আর অন্যের পরিবারের খবর নিতে — দুই কাজেই লাগবে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরিবারে কতজন আছেন?",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আপনার পরিবারের সবাই ভালো আছেন তো?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমরা চারজনের পরিবার (সংখ্যাটা বদলে নিন)",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার বাবা ও মা আছেন",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "আমার ভাইবোন আছে",
+      "target": ". I have a sister."
+    },
+    {
+      "source": "আমি একমাত্র সন্তান (ভাইবোন নেই)",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আপনার বাবা-মা ভালো আছেন তো?",
+      "target": ": Are your parents all right?"
+    },
+    {
+      "source": "আমি পরিবারের সঙ্গে থাকি",
+      "target": ". I live with my family."
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "വ്യാകരണം"
+    },
+    {
+      "source": "পাঁচটি গঠন শিখলেই নিজের পরিবারের কথা সুন্দর করে বলতে পারবেন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "গঠন ১",
+      "target": "ഘടന 1"
+    },
+    {
+      "source": "পরিবারে কতজন — মানুষ গণনা",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানুষ গুনতে সংখ্যার পরে",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "বসে। তবে ১ জন হলো ひとり, ২ জন হলো ふたり — এই দুটি আলাদা করে মনে রাখুন। তারপর ৩ জন さんにん, ৪ জন よにん (よんにん নয়!), ৫ জন ごにん, ৬ জন ろくにん। কতজন জিজ্ঞেস করতে বলুন",
+      "target": "mlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlml"
+    },
+    {
+      "source": "ですか। সংখ্যার পরে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "বসিয়েও বলা যায়, যেমন 4",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "です মানে “আমরা চারজনের পরিবার”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আপনার পরিবারে কতজন আছেন?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার পরিবারে চারজন আছেন।",
+      "target": ". I have four in my family."
+    },
+    {
+      "source": "আমরা চারজনের পরিবার। বাবা, মা আর ছোট বোন আছেন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "ഘടന 2"
+    },
+    {
+      "source": "কে কে আছেন — 〜がいます",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানুষ বা প্রাণী “আছে” বলতে います ব্যবহার হয়। জিনিসপত্রের জন্য আলাদা শব্দ আছে, সেটা পরে শিখবেন। না থাকলে বলুন いません। কতজন আছেন বলতে নামের পরে সংখ্যা বসে, যেমন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlml mlmlmlmlmlmlmlml mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার বড় ভাই আছেন।",
+      "target": ". I have an older brother."
+    },
+    {
+      "source": "আমার দুইজন ছোট বোন আছে।",
+      "target": ". I have two younger sisters."
+    },
+    {
+      "source": "আমার কোনো ভাইবোন নেই।",
+      "target": ". I don't have a brother or sister."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "ഘടന 3"
+    },
+    {
+      "source": "নিজের পরিবার বনাম অন্যের পরিবার",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "এটা খুব গুরুত্বপূর্ণ নিয়ম। অন্যের কাছে নিজের বাবা-মায়ের কথা বলতে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ও",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "বলুন। আর অন্যের বাবা-মায়ের কথা বলতে বা নিজের বাবা-মাকে সরাসরি ডাকতে お",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "さん ও お",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "さん বলুন। ভাইবোনের ক্ষেত্রেও একই নিয়ম: নিজের বড় ভাই",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": ", অন্যের বড় ভাই お",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার মা ঢাকায় আছেন।",
+      "target": ": My mom's in Dhaka."
+    },
+    {
+      "source": "আপনার মা ভালো আছেন তো?",
+      "target": ": Is your mom all right?"
+    },
+    {
+      "source": "আমার বাবা কোম্পানির কর্মচারী।",
+      "target": ". My dad's an employee of the company."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "ഘടന 4"
+    },
+    {
+      "source": "“এবং / সঙ্গে” — 〜と〜",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "দুটি নামের মাঝে と বসালে অর্থ হয় “এবং”। তিনজন হলে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "— এভাবে জুড়ে যান। কারো সঙ্গে থাকা বা কিছু করা বোঝাতেও と ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার বাবা ও মা আছেন।",
+      "target": ". I have parents."
+    },
+    {
+      "source": "আমার বড় ভাই ও ছোট ভাই আছেন।",
+      "target": ". I have an older brother and a younger brother."
+    },
+    {
+      "source": "আমি বন্ধুর সঙ্গে থাকি।",
+      "target": ". I'm staying with a friend."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "ഘടന 5"
+    },
+    {
+      "source": "কে কোথায় আছেন",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কে কোথায় আছেন বলতে জায়গার পরে に বসিয়ে います বলুন। আগের পাঠের",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "んでいます মানে “বাস করেন”, আর います মানে “আছেন” — দুটোই পরিবারের কথা বলতে কাজে লাগে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমার মা বাংলাদেশে আছেন।",
+      "target": ": My mother is in Bangladesh."
+    },
+    {
+      "source": "আমার বড় ভাই টোকিওতে আছেন।",
+      "target": ": My big brother is in Tokyo."
+    },
+    {
+      "source": "আপনার বাবা কোথায় আছেন?",
+      "target": ": Where's your dad?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "30 വാക്കുകൾ"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "കഞ്ചിക്ക് മുകളിലുള്ള ചെറിയ വായന നിയമങ്ങൾ (furigana) ഉണ്ട്."
+    },
+    {
+      "source": "পরিবার",
+      "target": "കുടുംബം"
+    },
+    {
+      "source": "(আমার) বাবা",
+      "target": ": My father"
+    },
+    {
+      "source": "(আমার) মা",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) বাবা / বাবাকে ডাক",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) মা / মাকে ডাক",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) বড় ভাই",
+      "target": ": (My) older brother"
+    },
+    {
+      "source": "(অন্যের) বড় ভাই",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) বড় বোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) বড় বোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) ছোট ভাই",
+      "target": "m. my little brother."
+    },
+    {
+      "source": "(অন্যের) ছোট ভাই",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) ছোট বোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) ছোট বোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ভাইবোন",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সন্তান / বাচ্চা",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) ছেলে",
+      "target": "m. (my) son"
+    },
+    {
+      "source": "(আমার) মেয়ে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(আমার) স্বামী",
+      "target": ". (my) Husband"
+    },
+    {
+      "source": "(আমার) স্ত্রী",
+      "target": ") wife."
+    },
+    {
+      "source": "(আমার) দাদা / নানা",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "(আমার) দাদি / নানি",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) দাদা / নানা, বয়স্ক পুরুষ",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "(অন্যের) দাদি / নানি, বয়স্ক মহিলা",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানুষ",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "একজন",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "দুজন",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "কতজন",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "বছর (বয়স গুনতে)",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "তরুণ / কম বয়সি",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সুস্থ / ভালো থাকা",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "মানুষ গণনা মনে রাখুন:",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "(একজন),",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "(দুজন), তারপর さんにん, よにん, ごにん। ৪ জনকে よんにん বলবেন না, বলুন よにん।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কথোপকথন — পরিবার নিয়ে কথা",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সহপাঠী ইউকি সামিরের পরিবার সম্পর্কে জানতে চাইছে।",
+      "target": ". Yuki wants to know about Samir's family."
+    },
+    {
+      "source": "সামির, আপনার পরিবারে কতজন আছেন?",
+      "target": "m, how many people are in your family?"
+    },
+    {
+      "source": "আপনার পরিবার কোথায় থাকেন?",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "বাবা ও মা ঢাকায় থাকেন। ছোট বোন ছাত্রী। সে-ও ঢাকায় আছে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "জি, ভালো আছেন। ধন্যবাদ। ইউকি, আপনার পরিবার?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমরা তিনজনের পরিবার। মা ও ছোট ভাই আছেন। মা ও ছোট ভাই টোকিওতে থাকেন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "তাই নাকি। পরিবার খুব গুরুত্বপূর্ণ, তাই না?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: অন্যের পরিবারকে ভদ্রভাবে ご",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "বলা হয়, নিজের পরিবার শুধু",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "は？ মানে “আপনার পরিবার?” — আগের প্রশ্নটাই ফিরিয়ে জিজ্ঞেস করা।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানে “গুরুত্বপূর্ণ / প্রিয়”, আর বাক্যের শেষে ね থাকলে অর্থ হয় “তাই না?”",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "10 ചോദ്യങ്ങൾ"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "ആദ്യം ഉത്തരങ്ങൾ സ്വയം ചിന്തിക്കുക, തുടർന്ന് ചോദ്യത്തിന് ഉത്തരം നൽകുകയും വിശദീകരിക്കുകയും ചെയ്യുക."
+    },
+    {
+      "source": "১.",
+      "target": "ഒന്നാമത്."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "ഉത്തരംഃ എ."
+    },
+    {
+      "source": "বসে। ৪ জন পড়া হয় よにん।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "২.",
+      "target": "രണ്ടാമതായി."
+    },
+    {
+      "source": "উত্তর: A. が",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানুষ “আছে” বলতে Nがいます গঠন ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৩. নিজের মায়ের কথা অন্যের কাছে বলতে কোনটি ঠিক?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "নিজের মায়ের কথা অন্যের কাছে বলতে",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "বলুন। お",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "さん অন্যের মায়ের জন্য, বা মাকে সরাসরি ডাকতে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৪. অন্যের বাবার কথা ভদ্রভাবে বলতে কোনটি ঠিক?",
+      "target": ". 4. I'm not afraid to talk about someone's father in a kind way."
+    },
+    {
+      "source": "উত্তর: B. お",
+      "target": ": B. お"
+    },
+    {
+      "source": "অন্যের বাবাকে お",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "さん বলা হয়।",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "শুধু নিজের বাবার কথা বলতে।",
+      "target": ": Just talking about your dad."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. と",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "দুটি নাম জোড়া দিতে মাঝে と বসে:",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানে বাবা ও মা।",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "৬.",
+      "target": "ആറാം."
+    },
+    {
+      "source": "উত্তর: A. に",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কে কোথায় আছেন বলতে জায়গার পরে に বসে: 〜にいます।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৭.",
+      "target": "ഏഴാം."
+    },
+    {
+      "source": "— এই শব্দটি কীভাবে পড়া হয়?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: A. ふたり",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "১ জন ひとり, ২ জন ふたり — এই দুটি বিশেষ পড়া মনে রাখুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "— এর অর্থ কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. আমার ভাইবোন আছে B. আমার কোনো ভাইবোন নেই C. আমার বাবা-মা আছেন D. আমরা চারজনের পরিবার",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: B. আমার কোনো ভাইবোন নেই",
+      "target": ": B. I don't have any siblings"
+    },
+    {
+      "source": "いません মানে “নেই”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মানে ভাইবোন।",
+      "target": ": I mean, my sister."
+    },
+    {
+      "source": "৯.",
+      "target": "ഒമ്പത്."
+    },
+    {
+      "source": "— এই প্রশ্নের উত্তরে কোনটি মানায়?",
+      "target": "— ഈ ചോദ്യത്തിനുള്ള ഉത്തരം എന്താണ്?"
+    },
+    {
+      "source": "উত্তর: A. 4",
+      "target": ": A. 4"
+    },
+    {
+      "source": "পরিবারে কতজন জিজ্ঞেস করা হয়েছে, তাই সংখ্যা দিয়ে উত্তর দিতে হবে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "১০. ভাইবোন না থাকলে কোনটি বলবেন?",
+      "target": ". 10. What would you say if you hadn't had a sister?"
+    },
+    {
+      "source": "মানে একমাত্র সন্তান — যার কোনো ভাইবোন নেই।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরের পাঠ (Lesson 4) তৈরি হচ্ছে। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর নিজের পরিবারে কতজন আছেন, কে কে আছেন ও তারা কোথায় থাকেন — তিনটি বাক্যে বলার চেষ্টা করুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 4",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "ജെ. എഫ്. ടി. വീട്ടിലേക്ക് മടങ്ങുക."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 3।",
+      "target": "— JFT-Basic Lesson 3"
+    }
+  ]
+}

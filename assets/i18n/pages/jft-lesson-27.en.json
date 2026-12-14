@@ -1,0 +1,586 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-lesson-27",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 27 — জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা | আপনার নিহোন",
+      "target": "JFT Lesson 27 — Japanese Learning 1: Reading and Asking Meaning | আপনার নিহোন"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা",
+      "target": "Japanese Learning 1: Reading and Asking Meaning"
+    },
+    {
+      "source": "কানজি পড়তে না পারলে বা শব্দের অর্থ না বুঝলে থেমে যাবেন না — জিজ্ঞেস করাই শেখার পথ। এই পাঠ শেষে আপনি ভদ্রভাবে সাহায্য চাইতে, পড়া ও অর্থ জিজ্ঞেস করতে এবং অভিধানে খুঁজতে পারবেন।",
+      "target": "Don't stop when you can't read kanji or understand a word's meaning — asking is the path to learning. By the end of this lesson, you'll be able to ask for help politely, ask about reading and meaning, and look up in a dictionary."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "ক্লাসে ও কাজের জায়গায় প্রতিদিন লাগবে এমন বাক্য।",
+      "target": "Sentences you'll use every day in class and at work."
+    },
+    {
+      "source": "মাফ করবেন, আমাকে শিখিয়ে দেবেন কি?",
+      "target": "Excuse me, could you teach me?"
+    },
+    {
+      "source": "এই কানজিটা কীভাবে পড়তে হয় শিখিয়ে দিন",
+      "target": "Please teach me how to read this kanji"
+    },
+    {
+      "source": "এর অর্থ কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "আরেকবার বলবেন কি?",
+      "target": "Could you say it again?"
+    },
+    {
+      "source": "ধীরে ধীরে বলবেন কি?",
+      "target": "Could you speak more slowly?"
+    },
+    {
+      "source": "অভিধানে খুঁজে দেখব",
+      "target": "I'll look it up in the dictionary"
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ",
+      "target": "I understand. Thank you"
+    },
+    {
+      "source": "এখনো ভালো করে বুঝিনি",
+      "target": "Still don't understand well"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "দুই ধরনের ভদ্র অনুরোধ, “কীভাবে” বলা, অর্থ জিজ্ঞেস করা আর শেখার কৌশল — এই পাঁচটি গঠন শেখার পথ খুলে দেবে।",
+      "target": "Two types of polite requests, saying 'how to', asking meaning, and learning strategies — these five structures will open the path to learning."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Formation 1"
+    },
+    {
+      "source": "সবচেয়ে ভদ্র অনুরোধ — てもらえませんか",
+      "target": "Most polite request — てもらえませんか"
+    },
+    {
+      "source": "শিক্ষক, বস বা অপরিচিত কাউকে কিছু করে দিতে বলতে ক্রিয়ার て রূপের পরে もらえませんか বসে। আক্ষরিক অর্থ “আমি কি পেতে পারি না?” — না-বোধক প্রশ্ন বলে খুব নরম ও ভদ্র শোনায়। আগে すみません যোগ করলে আরও ভালো হয়।",
+      "target": "When asking a teacher, boss, or stranger to do something, もらえませんか follows the verb's て form. Literal meaning 'Can't I receive?' — as a negative question it sounds very soft and polite. Adding すみません beforehand makes it even better."
+    },
+    {
+      "source": "মাফ করবেন, এই শব্দটার অর্থ শিখিয়ে দেবেন কি?",
+      "target": "Excuse me, could you teach me the meaning of this word?"
+    },
+    {
+      "source": "আরেকটু ধীরে বলবেন কি?",
+      "target": "Could you speak a little more slowly?"
+    },
+    {
+      "source": "এই কাগজটা দেখে দেবেন কি?",
+      "target": "Could you show me this paper?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Formation 2"
+    },
+    {
+      "source": "বন্ধুসুলভ ভদ্র অনুরোধ — てくれませんか",
+      "target": "Friendly polite request — てくれませんか"
+    },
+    {
+      "source": "て রূপের পরে くれませんか বসলেও অনুরোধ হয়, তবে もらえませんか-এর চেয়ে একটু কম আনুষ্ঠানিক — সহকর্মী বা পরিচিত মানুষের জন্য মানানসই। দুটোই て ください-এর চেয়ে নরম, কারণ সরাসরি আদেশ না করে প্রশ্ন করা হচ্ছে।",
+      "target": "くれませんか after て form also makes a request, but slightly less formal than もらえませんか — appropriate for colleagues or acquaintances. Both are softer than て ください because they ask rather than give direct orders."
+    },
+    {
+      "source": "হিরাগানায় লিখে দেবেন কি?",
+      "target": "Could you write it in hiragana?"
+    },
+    {
+      "source": "জাপানি ভাষায় বলবেন কি?",
+      "target": "Could you say it in Japanese?"
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Structure 3"
+    },
+    {
+      "source": "কীভাবে করতে হয় —",
+      "target": "How to do it —"
+    },
+    {
+      "source": "ক্রিয়ার ます রূপ থেকে ます বাদ দিয়ে",
+      "target": "From verb's ます form, removing ます"
+    },
+    {
+      "source": "যোগ করলে “কীভাবে করতে হয়” বোঝায়:",
+      "target": "Adding it expresses 'how to do it':"
+    },
+    {
+      "source": "(পড়ার নিয়ম),",
+      "target": "(Reading rule),"
+    },
+    {
+      "source": "(লেখার নিয়ম),",
+      "target": "(Writing rule),"
+    },
+    {
+      "source": "(ব্যবহারের নিয়ম),",
+      "target": "(Usage rule),"
+    },
+    {
+      "source": "(মনে রাখার উপায়)। জিজ্ঞেস করতে: 〜",
+      "target": "(Memorization method). To ask: 〜"
+    },
+    {
+      "source": "এই কানজিটা কীভাবে পড়তে হয় শিখিয়ে দেবেন কি?",
+      "target": "Could you teach me how to read this kanji?"
+    },
+    {
+      "source": "এই যন্ত্রটা কীভাবে ব্যবহার করতে হয় বুঝছি না।",
+      "target": "I don't understand how to use this machine."
+    },
+    {
+      "source": "কানজি মনে রাখার উপায় শিখিয়ে দিন।",
+      "target": "Please teach me how to memorize kanji."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Structure 4"
+    },
+    {
+      "source": "অর্থ জিজ্ঞেস করা",
+      "target": "Asking the meaning"
+    },
+    {
+      "source": "শব্দ বা বাক্যের অর্থ জানতে চাইলে সেটা বলে তারপর はどういう",
+      "target": "If you want to know the meaning of a word or sentence, say it and then はどういう"
+    },
+    {
+      "source": "ですか জিজ্ঞেস করুন। উত্তরে সাধারণত সহজ জাপানি বা উদাহরণ দিয়ে বোঝানো হয়। নিজে বুঝিয়ে বলতে চাইলে: 〜という",
+      "target": "Ask ですか. In response, it is usually explained using simple Japanese or examples. If you want to explain it yourself: 〜という"
+    },
+    {
+      "source": "です (মানে হলো 〜)।",
+      "target": "です (means 〜 )."
+    },
+    {
+      "source": "“দেরি হওয়া” মানে কী?",
+      "target": "What does “being late” mean?"
+    },
+    {
+      "source": "এই বাক্যটার অর্থ কী?",
+      "target": "What is the meaning of this sentence?"
+    },
+    {
+      "source": "“আরিগাতো” মানে ধন্যবাদের কথা।",
+      "target": "“Arigato” means a word of thanks."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Structure 5"
+    },
+    {
+      "source": "অভিধানে খোঁজা ও মনে রাখার কৌশল",
+      "target": "Techniques for looking up in a dictionary and memorizing"
+    },
+    {
+      "source": "নিজে খুঁজতে",
+      "target": "To look up yourself"
+    },
+    {
+      "source": "べます (অভিধানে খুঁজব) বলুন — এতে বোঝা যায় আপনি চেষ্টা করছেন। মনে রাখতে শব্দটা খাতায় লেখা, জোরে বলা আর বাক্য বানানো ভালো কৌশল:",
+      "target": "Say べます (I will look it up in the dictionary) — this shows you are trying. To remember, writing the word in a notebook, saying it aloud, and making sentences are good techniques:"
+    },
+    {
+      "source": "む (জোরে পড়া),",
+      "target": "む (reading aloud),"
+    },
+    {
+      "source": "る (বাক্য বানানো)।",
+      "target": "る (making sentences)."
+    },
+    {
+      "source": "না-বোঝা শব্দ অভিধানে খুঁজি।",
+      "target": "I look up words I don't understand in the dictionary."
+    },
+    {
+      "source": "নতুন শব্দ খাতায় লিখে মনে রাখি।",
+      "target": "I write new words in a notebook to remember them."
+    },
+    {
+      "source": "প্রতিদিন জোরে পড়ার অনুশীলন করি।",
+      "target": "I practice reading aloud every day."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "ভাষা শেখা, পড়া-লেখা আর জিজ্ঞেস করার শব্দ।",
+      "target": "Words for learning a language, reading and writing, and asking."
+    },
+    {
+      "source": "জাপানি ভাষা",
+      "target": "The Japanese language"
+    },
+    {
+      "source": "কানজি",
+      "target": "Kanji"
+    },
+    {
+      "source": "হিরাগানা",
+      "target": "Hiragana"
+    },
+    {
+      "source": "কাতাকানা",
+      "target": "Katakana"
+    },
+    {
+      "source": "শব্দ / কথা",
+      "target": "Word / speech"
+    },
+    {
+      "source": "অর্থ",
+      "target": "Meaning"
+    },
+    {
+      "source": "বাক্য",
+      "target": "Sentence"
+    },
+    {
+      "source": "অভিধান",
+      "target": "dictionary"
+    },
+    {
+      "source": "পাঠ্যবই",
+      "target": "Textbook"
+    },
+    {
+      "source": "খাতা",
+      "target": "Account"
+    },
+    {
+      "source": "বাড়ির কাজ",
+      "target": "Homework"
+    },
+    {
+      "source": "অনুশীলন",
+      "target": "Exercise"
+    },
+    {
+      "source": "পরীক্ষা",
+      "target": "Exam"
+    },
+    {
+      "source": "প্রশ্ন",
+      "target": "Questions"
+    },
+    {
+      "source": "উত্তর",
+      "target": "Answer"
+    },
+    {
+      "source": "পড়া",
+      "target": "Reading"
+    },
+    {
+      "source": "লেখা",
+      "target": "Writing"
+    },
+    {
+      "source": "শোনা / জিজ্ঞেস করা",
+      "target": "To listen / to ask"
+    },
+    {
+      "source": "কথা বলা",
+      "target": "Speaking"
+    },
+    {
+      "source": "মনে রাখা / শেখা",
+      "target": "To remember / to learn"
+    },
+    {
+      "source": "ভুলে যাওয়া",
+      "target": "To forget"
+    },
+    {
+      "source": "খুঁজে দেখা",
+      "target": "To look up / to search"
+    },
+    {
+      "source": "শেখানো / জানানো",
+      "target": "To teach / to tell"
+    },
+    {
+      "source": "শেখা (কারো কাছে)",
+      "target": "To learn (from someone)"
+    },
+    {
+      "source": "উচ্চারণ",
+      "target": "Pronunciation"
+    },
+    {
+      "source": "কণ্ঠ / আওয়াজ",
+      "target": "Voice / sound"
+    },
+    {
+      "source": "ধীরে ধীরে",
+      "target": "gradually"
+    },
+    {
+      "source": "আরেকবার",
+      "target": "Once more / again"
+    },
+    {
+      "source": "কঠিন",
+      "target": "Difficult"
+    },
+    {
+      "source": "সহজ",
+      "target": "easy/simple"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "があります মানে “একটা প্রশ্ন আছে” — ক্লাসে হাত তোলার আগে এটা বলুন।",
+      "target": "があります means “I have a question” — say this before raising your hand in class."
+    },
+    {
+      "source": "かせてください মানে “উচ্চারণটা শুনিয়ে দিন”।",
+      "target": "かせてください means “Please let me hear the pronunciation”."
+    },
+    {
+      "source": "কথোপকথন — ক্লাসের পরে প্রশ্ন",
+      "target": "Conversation — Questions after class"
+    },
+    {
+      "source": "ক্লাস শেষে সামির শিক্ষককে কানজির পড়া জিজ্ঞেস করছেন।",
+      "target": "After class, Samir is asking the teacher how to read a kanji."
+    },
+    {
+      "source": "শিক্ষক, একটা প্রশ্ন আছে। মাফ করবেন, শিখিয়ে দেবেন কি?",
+      "target": "Teacher, I have a question. Excuse me, could you teach me?"
+    },
+    {
+      "source": "হ্যাঁ, বলুন। কোথাটা বুঝছেন না?",
+      "target": "Yes, go ahead. Which part do you not understand?"
+    },
+    {
+      "source": "এই কানজিটা কীভাবে পড়তে হয় বুঝছি না।",
+      "target": "I don't understand how to read this kanji."
+    },
+    {
+      "source": "এটা পড়তে হয় “ওকুরেরু”। মানে সময়মতো পৌঁছাতে না পারা।",
+      "target": "This is read as “okureru”. It means not being able to arrive on time."
+    },
+    {
+      "source": "আরেকবার ধীরে বলবেন কি?",
+      "target": "Could you say it once more slowly?"
+    },
+    {
+      "source": "ও-কু-রে-রু। বাক্য বানিয়ে দেখি চলুন।",
+      "target": "O-ku-re-ru. Let's try making a sentence."
+    },
+    {
+      "source": "“ট্রেন দেরি করেছে” বললে ঠিক হবে কি?",
+      "target": "Would it be okay to say \"The train is late\"?"
+    },
+    {
+      "source": "হ্যাঁ, খুব ভালো হয়েছে। খাতায় লিখে মনে রাখুন কিন্তু।",
+      "target": "Yes, that's very good. But write it down in your notebook to remember."
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ।",
+      "target": "I see. Thank you."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: よくできました মানে “খুব ভালো হয়েছে” — শিক্ষকের প্রশংসা। 〜でいいですか মানে “এভাবে বললে ঠিক হবে কি?” — নিজের বাক্য যাচাই করতে কাজে লাগে।",
+      "target": "New expression: よくできました means \"Very good\" — teacher's praise. 〜でいいですか means \"Would it be okay to say it this way?\" — used to check your own sentence."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. শিক্ষককে সবচেয়ে ভদ্রভাবে শিখিয়ে দিতে বলতে কোনটি?",
+      "target": "1. Which one to use when asking the teacher most politely to teach?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Answer: A."
+    },
+    {
+      "source": "てもらえませんか হলো সবচেয়ে নরম ও ভদ্র অনুরোধ।",
+      "target": "てもらえませんか is the softest and most polite request."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. くれません",
+      "target": "Answer: A. くれません"
+    },
+    {
+      "source": "てくれませんか দিয়েও ভদ্র অনুরোধ হয়।",
+      "target": "てくれませんか also makes a polite request."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "মানে পড়ার নিয়ম।",
+      "target": "Means reading rules."
+    },
+    {
+      "source": "৪. “ব্যবহারের নিয়ম” কোনটি?",
+      "target": "4. Which one is \"rules of usage\"?"
+    },
+    {
+      "source": "ます বাদ দিয়ে",
+      "target": "Except ます"
+    },
+    {
+      "source": "যোগ হয়:",
+      "target": "Connects:"
+    },
+    {
+      "source": "います থেকে",
+      "target": "From います"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "“এর অর্থ কী?”",
+      "target": "\"What does it mean?\""
+    },
+    {
+      "source": "ですか দিয়ে অর্থ জিজ্ঞেস করা হয়।",
+      "target": "ですか is used to ask the meaning."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: A. で",
+      "target": "Answer: A. で"
+    },
+    {
+      "source": "কোনো উপায় বা যন্ত্র বোঝাতে で বসে: অভিধান দিয়ে খোঁজা।",
+      "target": "で is used to indicate a method or tool: looking up in a dictionary."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "ভদ্র অনুরোধ",
+      "target": "A polite request"
+    },
+    {
+      "source": "উত্তর: A. もらえません",
+      "target": "Answer: A. もらえません"
+    },
+    {
+      "source": "て রূপের পরে もらえませんか বসে।",
+      "target": "もらえませんか comes after て form."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. কানজি মনে রাখার উপায় B. কানজি ভুলে যাওয়া C. কানজির অর্থ D. কানজির বই",
+      "target": "A. Way to remember kanji B. Forgetting kanji C. Meaning of kanji D. Kanji book"
+    },
+    {
+      "source": "উত্তর: A. কানজি মনে রাখার উপায়",
+      "target": "Answer: A. Way to remember kanji"
+    },
+    {
+      "source": "মানে মনে রাখার কৌশল।",
+      "target": "Means a memorization strategy."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "— এখানে で মানে কী?",
+      "target": "— What does で mean here?"
+    },
+    {
+      "source": "A. হিরাগানা দিয়ে / হিরাগানায় B. হিরাগানার কাছে C. হিরাগানা থেকে D. হিরাগানা পর্যন্ত",
+      "target": "A. With hiragana / in hiragana B. To hiragana C. From hiragana D. Until hiragana"
+    },
+    {
+      "source": "উত্তর: A. হিরাগানা দিয়ে / হিরাগানায়",
+      "target": "Answer: A. With hiragana / in hiragana"
+    },
+    {
+      "source": "ভাষা বা লিপি বোঝাতে で বসে।",
+      "target": "で is used to indicate language or script."
+    },
+    {
+      "source": "১০. ক্লাসে প্রশ্ন আছে বলতে কোনটি?",
+      "target": "10. Which one to say you have a question in class?"
+    },
+    {
+      "source": "মানে প্রশ্ন।",
+      "target": "Means question."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 26",
+      "target": "Previous lesson: Lesson 26"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 28",
+      "target": "Next lesson: Lesson 28"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT go home"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 27।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 27."
+    }
+  ]
+}

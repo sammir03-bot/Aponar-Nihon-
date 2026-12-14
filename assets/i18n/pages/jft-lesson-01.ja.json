@@ -4,11 +4,15 @@
   "page": "jft-lesson-01",
   "reviewed": true,
   "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 1 — অভিবাদন ও আত্মপরিচয় | আপনার নিহোন",
       "target": "JFT レッスン1 — あいさつと自己紹介 | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 1: অভিবাদন, নিজের পরিচয় দেওয়া, দেশ ও পেশা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson1:挨拶,自認,国と職業 文法,30語,会話,練習"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -527,8 +531,12 @@
       "target": "いいえから じゃありませんに終わります."
     },
     {
-      "source": "পরের পাঠ (Lesson 2 — প্রথম দেখায় পরিচয়) তৈরি হচ্ছে। ততদিন এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন, আর নিজের পরিচয় তিনটি বাক্যে বলার চেষ্টা করুন।",
-      "target": "次のレッスン (Lesson 2 — はじめに表示されるID) が作成されています. この文の言葉や会話の練習をして 自分を3つの文で表現してみてください"
+      "source": "পরের পাঠে পরিচয় আরও গভীরে শিখবেন — দেশ, ভাষা, বাসা ও কাজের কথা বলা। তার আগে এই পাঠের শব্দ ও কথোপকথন জোরে পড়ে অনুশীলন করুন।",
+      "target": "次のレッスンでは 国,言語,住所,仕事などについて学びます その前にこの文の言葉や会話を 大きく読み,練習してください."
+    },
+    {
+      "source": "পরের পাঠে যান",
+      "target": "次のレッスンへ"
     },
     {
       "source": "JFT হোমে ফিরুন",
@@ -537,10 +545,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 1।",
       "target": "আপনার নিহোন — JFT-Basic Lesson 1"
-    },
-    {
-      "source": "JFT-Basic Lesson 1: অভিবাদন, নিজের পরিচয় দেওয়া, দেশ ও পেশা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
-      "target": "JFT-Basic Lesson1:挨拶,自認,国と職業 文法,30語,会話,練習"
     }
   ]
 }

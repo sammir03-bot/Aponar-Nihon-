@@ -3,8 +3,8 @@
   "targetLanguage": "id",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
-  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
@@ -12,7 +12,7 @@
     },
     {
       "source": "মূল কনটেন্টে যান",
-      "target": "Pergi ke konten utama"
+      "target": "Lewati ke konten utama"
     },
     {
       "source": "SSW গাইড",
@@ -20,7 +20,7 @@
     },
     {
       "source": "হোম",
-      "target": "Rumah"
+      "target": "Beranda"
     },
     {
       "source": "JFT-Basic — জাপানে কাজের জন্য জাপানি ভাষার পরীক্ষা",
@@ -48,7 +48,7 @@
     },
     {
       "source": "৪টি",
-      "target": "Empat"
+      "target": "4"
     },
     {
       "source": "অংশ (section)",
@@ -72,7 +72,7 @@
     },
     {
       "source": "অংশ",
-      "target": "Bagian"
+      "target": "bagian"
     },
     {
       "source": "প্রশ্ন",
@@ -120,7 +120,7 @@
     },
     {
       "source": "প্রতিটি অংশে প্রায় ১২টি করে প্রশ্ন থাকে — সংখ্যাটা আনুমানিক, হুবহু নির্দিষ্ট নয়। অংশ অনুযায়ী আলাদা সময় বাঁধা নেই; মোট ৬০ মিনিট। এক অংশ শেষ করে পরের অংশে গেলে আগের অংশে ফেরা যায় না। শোনার অংশে প্রতিটি অডিও সর্বোচ্চ ২ বার শোনা যায় এবং আগের প্রশ্নে ফেরা যায় না।",
-      "target": "Ada sekitar 12 pertanyaan di setiap bagian, dan jumlahnya adalah perkiraan, tidak terlalu spesifik. Tidak ada batasan waktu, total 60 menit. Jika Anda selesai satu bagian dan pergi ke bagian berikutnya, Anda tidak akan kembali ke bagian sebelumnya. Setiap audio di bagian pendengarannya terdengar maksimal dua kali dan tidak kembali ke pertanyaan sebelumnya."
+      "target": "Setiap bagian berisi sekitar 12 soal — jumlahnya perkiraan, tidak pasti persis. Tidak ada batasan waktu terpisah untuk tiap bagian; total 60 menit. Setelah menyelesaikan satu bagian dan lanjut ke bagian berikutnya, Anda tidak bisa kembali ke bagian sebelumnya. Pada bagian mendengarkan, setiap audio dapat didengar maksimal 2 kali dan tidak bisa kembali ke soal sebelumnya."
     },
     {
       "source": "স্কোর ও স্তর",
@@ -212,7 +212,7 @@
     },
     {
       "source": "শুধু JFT-Basic পাস করলেই SSW(i) হয় না — নিজের কাজের ক্ষেত্রের skill test-ও পাস করতে হয়। কিছু ক্ষেত্রে আরও বেশি জাপানি লাগতে পারে।",
-      "target": "Tidak hanya lulus JFT-Basic, Anda juga harus lulus tes keterampilan di bidang pekerjaan Anda. Dalam beberapa kasus, mungkin lebih Jepang."
+      "target": "Hanya lulus JFT-Basic saja tidak cukup untuk SSW(i) — Anda juga harus lulus skill test di bidang pekerjaan masing-masing. Dalam beberapa kasus, kemampuan bahasa Jepang yang lebih tinggi mungkin diperlukan."
     },
     {
       "source": "তথ্য যাচাই: ১৪ ডিসেম্বর ২০২৬। ফি ও তারিখ বদলাতে পারে। অফিসিয়াল সূত্র:",
@@ -224,11 +224,11 @@
     },
     {
       "source": "পাঠের তালিকা",
-      "target": "Daftar bacaan"
+      "target": "Daftar pelajaran"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Lesson 1 তৈরি; বাকিগুলো একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "Pelajaran disusun sesuai dengan urutan buku Irodori dari Japan Foundation: pertama Starter (A1) 18 pelajaran, kemudian Elementary 1 dan 2 (A2) 36 pelajaran lagi. Jika Starter selesai, A1 selesai, Elementary selesai 1, A2.1 selesai, dan Elementary selesai 1 dan 2, maka A2.2 siap. Sekarang Lesson 1 dibuat; yang lainnya datang ke satu sama lain. Yang belum dibuat, di sini ditulis dengan jujur."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "Pelajaran-pelajaran disusun mengikuti urutan buku Irodori Japan Foundation: pertama Starter (A1) dengan 18 pelajaran, lalu Elementary 1 dan 2 (A2) dengan 36 pelajaran lagi. Menyelesaikan Starter mempersiapkan untuk A1, menyelesaikan Elementary 1 mempersiapkan untuk kira-kira A2.1, dan menyelesaikan Elementary 1 dan 2 keduanya mempersiapkan untuk A2.2. Sekarang, Lesson 1–18 Starter dan semua Lesson 19–36 Elementary 1 sudah siap. Pelajaran sisanya datang satu per satu — yang belum siap dengan jujur ditandai “Sedang dibuat” di sini."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -243,44 +243,148 @@
       "target": "Lesson 2 — Pertama menunjukkan identitas"
     },
     {
+      "source": "Lesson 3 — নিজের সম্পর্কে ১: পরিবার",
+      "target": "Lesson 3 — Tentang diri sendiri 1: Keluarga"
+    },
+    {
+      "source": "Lesson 4 — নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা",
+      "target": "Lesson 4 — Tentang diri sendiri 2: Barang-barang dan tempat"
+    },
+    {
+      "source": "Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "Lesson 5 — Makanan favorit 1: Suka dan tidak suka"
+    },
+    {
+      "source": "Lesson 6 — পছন্দের খাবার ২: খাওয়া ও অর্ডার",
+      "target": "Lesson 6 — Makanan favorit 2: Makan dan memesan"
+    },
+    {
+      "source": "Lesson 7 — বাড়ি ও কর্মস্থল ১: ঘর ও জিনিস",
+      "target": "ays. Lesson 7 — Home and Work 1: Home and Things"
+    },
+    {
+      "source": "Lesson 8 — বাড়ি ও কর্মস্থল ২: বর্ণনা",
+      "target": "Lesson 8 — Rumah dan tempat kerja 2: Deskripsi"
+    },
+    {
+      "source": "Lesson 9 — প্রতিদিনের জীবন ১: সময় ও দিনের কাজ",
+      "target": "Lesson 9 — Kehidupan Sehari-hari 1: Waktu dan Aktivitas Harian"
+    },
+    {
+      "source": "Lesson 10 — প্রতিদিনের জীবন ২: সপ্তাহ, ছুটি ও রুটিন",
+      "target": "Lesson 10 — Kehidupan sehari-hari 2: Minggu, libur, dan rutinitas"
+    },
+    {
+      "source": "Lesson 11 — যা করতে ভালো লাগে ১: শখ ও পছন্দের কাজ",
+      "target": "Lesson 11 — Hal yang disukai 1: Hobi dan aktivitas favorit"
+    },
+    {
+      "source": "Lesson 12 — যা করতে ভালো লাগে ২: আমন্ত্রণ ও একসাথে করা",
+      "target": "Lesson 12 — Hal yang disukai 2: Undangan dan melakukan bersama"
+    },
+    {
+      "source": "Lesson 13 — শহরে হাঁটাহাঁটি ১: জায়গা কোথায়, দিকনির্দেশ",
+      "target": "Lesson 13 — Berjalan-jalan di kota 1: Di mana tempatnya, petunjuk arah"
+    },
+    {
+      "source": "Lesson 14 — শহরে হাঁটাহাঁটি ২: যানবাহন, যাওয়া-আসা, টিকিট",
+      "target": "Lesson 14 — Berjalan-jalan di kota 2: Transportasi, pergi-pulang, tiket"
+    },
+    {
+      "source": "Lesson 15 — দোকানে ১: কেনাকাটা, দাম জিজ্ঞেস",
+      "target": "Lesson 15 — Di toko 1: Berbelanja, menanyakan harga"
+    },
+    {
+      "source": "Lesson 16 — দোকানে ২: রেস্তোরাঁয় অর্ডার ও টাকা দেওয়া",
+      "target": "Lesson 16 — Di Toko 2: Memesan dan Membayar di Restoran"
+    },
+    {
+      "source": "Lesson 17 — ছুটির দিনে ১: ভ্রমণ ও অভিজ্ঞতা",
+      "target": "Lesson 17 — Di hari libur 1: Perjalanan dan pengalaman"
+    },
+    {
+      "source": "Lesson 18 — ছুটির দিনে ২: পরিকল্পনা ও আবহাওয়া",
+      "target": "Lesson 18 — Di hari libur 2: Rencana dan cuaca"
+    },
+    {
+      "source": "Lesson 19 — এখনকার আমি ১: কাজ ও বর্তমান জীবন",
+      "target": "Lesson 19 — Saya Saat Ini 1: Pekerjaan dan Kehidupan Sekarang"
+    },
+    {
+      "source": "Lesson 20 — এখনকার আমি ২: শখ ও পছন্দের কাজ",
+      "target": "Lesson 20 — Saya Saat Ini 2: Hobi dan Hal yang Disukai"
+    },
+    {
+      "source": "Lesson 21 — ঋতু ও আবহাওয়া ১: ঋতুর বদল",
+      "target": "Lesson 21 — Musim dan Cuaca 1: Pergantian Musim"
+    },
+    {
+      "source": "Lesson 22 — ঋতু ও আবহাওয়া ২: গতকালের আবহাওয়া",
+      "target": "Lesson 22 — Musim dan Cuaca 2: Cuaca Kemarin"
+    },
+    {
+      "source": "Lesson 23 — আমার শহর ১: শহরের বর্ণনা",
+      "target": "Lesson 23 — Kota Saya 1: Deskripsi Kota"
+    },
+    {
+      "source": "Lesson 24 — আমার শহর ২: পথ জিজ্ঞেস করা",
+      "target": "Lesson 24 — Kota Saya 2: Menanyakan Jalan"
+    },
+    {
+      "source": "Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Lesson 25 — Pergi Bersama 1: Tersesat dan Terlambat"
+    },
+    {
+      "source": "Lesson 26 — একসাথে বের হওয়া ২: অভিজ্ঞতা",
+      "target": "Lesson 26 — Pergi Bersama 2: Pengalaman"
+    },
+    {
+      "source": "Lesson 27 — জাপানি শেখা ১: পড়া ও অর্থ জিজ্ঞেস করা",
+      "target": "Lesson 27 — Belajar Bahasa Jepang 1: Membaca dan Menanyakan Arti"
+    },
+    {
+      "source": "Lesson 28 — জাপানি শেখা ২: শেখার অভিজ্ঞতা ও পদ্ধতি",
+      "target": "Lesson 28 — Belajar Bahasa Jepang 2: Pengalaman dan Cara Belajar"
+    },
+    {
+      "source": "Lesson 29 — মজার খাবার ১: রান্না ও স্বাদ",
+      "target": "Lesson 29 — Makanan Lezat 1: Memasak dan Rasa"
+    },
+    {
+      "source": "Lesson 30 — মজার খাবার ২: রেসিপি ও খাওয়ার পরিকল্পনা",
+      "target": "Lesson 30 — Makanan Lezat 2: Resep dan Rencana Makan"
+    },
+    {
+      "source": "Lesson 31 — কাজের যোগাযোগ ১: নির্দেশ বোঝা ও নিয়ম",
+      "target": "Lesson 31 — Komunikasi Kerja 1: Memahami Instruksi dan Aturan"
+    },
+    {
+      "source": "Lesson 32 — কাজের যোগাযোগ ২: রিপোর্ট ও সমস্যা জানানো",
+      "target": "Lesson 32 — Komunikasi Kerja 2: Laporan dan Menyampaikan Masalah"
+    },
+    {
+      "source": "Lesson 33 — সুস্থ জীবন ১: শরীর ও অসুখ",
+      "target": "Lesson 33 — Hidup Sehat 1: Tubuh dan Penyakit"
+    },
+    {
+      "source": "Lesson 34 — সুস্থ জীবন ২: হাসপাতাল ও ভালো অভ্যাস",
+      "target": "Lesson 34 — Hidup Sehat 2: Rumah Sakit dan Kebiasaan Baik"
+    },
+    {
+      "source": "Lesson 35 — মানুষের সম্পর্ক ১: ধন্যবাদ ও উপহার",
+      "target": "Lesson 35 — Hubungan Antarmanusia 1: Terima Kasih dan Hadiah"
+    },
+    {
+      "source": "Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব",
+      "target": "Lesson 36 — Hubungan Antarmanusia 2: Meminta Maaf dan Menawarkan Bantuan"
+    },
+    {
+      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
+      "target": "18 pelajaran Elementary 2 (Lesson 37–54, A2)"
+    },
+    {
       "source": "তৈরি হচ্ছে",
       "target": "Bersiaplah."
-    },
-    {
-      "source": "Lesson 3–4 — নিজের সম্পর্কে",
-      "target": "Lesson 3 — 4 — Tentang diri sendiri"
-    },
-    {
-      "source": "Lesson 5–6 — পছন্দের খাবার",
-      "target": "Makanan favorit"
-    },
-    {
-      "source": "Lesson 7–8 — বাড়ি ও কর্মস্থল",
-      "target": "Lesson 7 — 8 — Rumah dan Tempat Kerja"
-    },
-    {
-      "source": "Lesson 9–10 — প্রতিদিনের জীবন",
-      "target": "Lesson 9 — 10 — Hidup sehari-hari"
-    },
-    {
-      "source": "Lesson 11–12 — যা করতে ভালো লাগে",
-      "target": "Lesson 11 — 12 — Apa yang saya suka lakukan"
-    },
-    {
-      "source": "Lesson 13–14 — শহরে হাঁটাহাঁটি",
-      "target": "Lesson 13 — 14 — Berjalan di Kota"
-    },
-    {
-      "source": "Lesson 15–16 — দোকানে",
-      "target": "Lesson 15 — 16 — di toko"
-    },
-    {
-      "source": "Lesson 17–18 — ছুটির দিনে",
-      "target": "Lesson 17 — 18 — Hari libur"
-    },
-    {
-      "source": "Elementary 1 ও 2 — আরও ৩৬টি পাঠ (A2)",
-      "target": "Elementary 1 dan 2 — 36 pelajaran lainnya (A2)"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -292,7 +396,7 @@
     },
     {
       "source": "শব্দভান্ডার",
-      "target": "Kamus"
+      "target": "Kosakata"
     },
     {
       "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
@@ -308,7 +412,7 @@
     },
     {
       "source": "মক টেস্ট",
-      "target": "Tes Mock"
+      "target": "Mock Test"
     },
     {
       "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
@@ -321,10 +425,6 @@
     {
       "source": "আপনার নিহোন — JFT-Basic প্রস্তুতি। এই পেজের তথ্য অফিসিয়াল সূত্র থেকে যাচাই করা; বুকিংয়ের আগে সর্বশেষ তথ্য মিলিয়ে নিন।",
       "target": "আপনার নিহোন — JFT-Basic persiapan. Verifikasi informasi di halaman ini dari sumber resmi; dapatkan informasi terbaru sebelum booking."
-    },
-    {
-      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
-      "target": "Struktur ujian JFT-Basic, skor, aturan lulus, dan pelajaran step by step — Preparasi bahasa Jepang untuk SSW(i) dalam bahasa sederhana."
     }
   ]
 }

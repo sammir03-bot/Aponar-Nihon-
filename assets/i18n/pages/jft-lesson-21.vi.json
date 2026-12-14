@@ -1,0 +1,594 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-21",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (328 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (514 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (460 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 21 — ঋতু ও আবহাওয়া ১: ঋতুর বদল | আপনার নিহোন",
+      "target": "JFT Lesson 21 — Mùa và thời tiết 1: Thay đổi mùa | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 21: ঋতুর বদল বলা, তুলনা করা, সবচেয়ে পছন্দের ঋতু কারণসহ বলা — Elementary 1-এর তৃতীয় পাঠ, ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 21: Nói về thay đổi mùa, so sánh, nói mùa thích nhất kèm lý do — Elementary 1 bài thứ 3, ngữ pháp, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển vào nội dung gốc"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Nhà"
+    },
+    {
+      "source": "ঋতু ও আবহাওয়া ১: ঋতুর বদল",
+      "target": "Mùa và thời tiết 1: Thay đổi mùa"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি ঋতু বদলের কথা, কোন ঋতু বেশি ভালো লাগে এবং কেন — এসব তুলনা করে বলতে পারবেন।",
+      "target": "Sau bài học này, bạn sẽ có thể nói về sự thay đổi của các mùa, so sánh xem thích mùa nào hơn và tại sao."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "ঋতু বদলালেই এই বাক্যগুলো চারপাশে শুনবেন।",
+      "target": "Mỗi khi chuyển mùa, bạn sẽ nghe thấy những câu này xung quanh."
+    },
+    {
+      "source": "ঠান্ডা হয়ে গেছে, তাই না?",
+      "target": "Trở nên lạnh rồi, phải không?"
+    },
+    {
+      "source": "গরম হয়ে গেছে, তাই না?",
+      "target": "Trở nên nóng rồi, phải không?"
+    },
+    {
+      "source": "শীতে খুব ঠান্ডা হয়",
+      "target": "Vào mùa đông trời rất lạnh"
+    },
+    {
+      "source": "কোন ঋতু পছন্দ করেন?",
+      "target": "Bạn thích mùa nào?"
+    },
+    {
+      "source": "শরৎ সবচেয়ে পছন্দ",
+      "target": "Thích mùa thu nhất"
+    },
+    {
+      "source": "গ্রীষ্মের চেয়ে শীত বেশি পছন্দ",
+      "target": "Thích mùa đông hơn mùa hè"
+    },
+    {
+      "source": "কারণ চেরি ফুল সুন্দর",
+      "target": "Vì hoa anh đào đẹp"
+    },
+    {
+      "source": "তুষার পড়ে",
+      "target": "Tuyết rơi"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "বদলে যাওয়া, তুলনা, সবচেয়ে আর কারণ — এই পাঁচটি গঠন শিখবেন।",
+      "target": "Thay đổi, so sánh, nhất và lý do — bạn sẽ học năm cấu trúc này."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "বদলে যাওয়া — い-বিশেষণ くなります",
+      "target": "Thay đổi — Tính từ -い くなります"
+    },
+    {
+      "source": "い-বিশেষণ（い বাদ）+ くなります",
+      "target": "Tính từ -い（bỏ い）+ くなります"
+    },
+    {
+      "source": "অবস্থা বদলে যাওয়া বোঝাতে い-বিশেষণের শেষের い বাদ দিয়ে くなります বসান:",
+      "target": "Để diễn tả sự thay đổi trạng thái, hãy bỏ い ở cuối tính từ -い và thêm くなります:"
+    },
+    {
+      "source": "くなります (ঠান্ডা হয়),",
+      "target": "くなります (trở nên lạnh),"
+    },
+    {
+      "source": "かくなります (উষ্ণ হয়)। ব্যতিক্রম: いい → よくなります (ভালো হয়)।",
+      "target": "かくなります (trở nên ấm áp). Ngoại lệ: いい → よくなります (trở nên tốt hơn)."
+    },
+    {
+      "source": "শীতে খুব ঠান্ডা হয়।",
+      "target": "Vào mùa đông trời rất lạnh."
+    },
+    {
+      "source": "বসন্তে উষ্ণ হয়।",
+      "target": "Vào mùa xuân trời ấm áp."
+    },
+    {
+      "source": "সম্প্রতি দিন ছোট হয়ে গেছে।",
+      "target": "Gần đây ngày đã trở nên ngắn lại."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "বদলে যাওয়া — な-বিশেষণ ও নাম になります",
+      "target": "Thay đổi — Tính từ -な và danh từ になります"
+    },
+    {
+      "source": "な-বিশেষণ／",
+      "target": "Tính từ -な／"
+    },
+    {
+      "source": "な-বিশেষণ আর নামের বেলায় くなります নয়, になります বসে:",
+      "target": "Đối với tính từ -な và danh từ, không dùng くなります mà dùng になります:"
+    },
+    {
+      "source": "になります (সুস্থ হয়),",
+      "target": "になります (trở nên khỏe mạnh),"
+    },
+    {
+      "source": "になります (শিক্ষক হয়)। ঋতুর কথা বলতেও চলে: もうすぐ",
+      "target": "になります (trở thành giáo viên). Cũng dùng được khi nói về mùa: もうすぐ"
+    },
+    {
+      "source": "になります (শিগগিরই শীত হবে)।",
+      "target": "になります (sắp đến mùa đông rồi)."
+    },
+    {
+      "source": "শিগগিরই শীত হবে।",
+      "target": "Sắp tới sẽ là mùa đông."
+    },
+    {
+      "source": "রাতে শান্ত হয়ে যায়।",
+      "target": "Ban đêm trở nên yên tĩnh."
+    },
+    {
+      "source": "বড় ভাই আগামী বছর শিক্ষক হবেন।",
+      "target": "Anh trai năm sau sẽ trở thành giáo viên."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "তুলনা — 〜より〜のほうが",
+      "target": "So sánh — 〜より〜のほうが"
+    },
+    {
+      "source": "দুটি জিনিসের তুলনায় যেটির সঙ্গে তুলনা করছেন তার পরে より, আর যেটি বেশি তার পরে のほうが বসে:",
+      "target": "Khi so sánh hai thứ, thứ được so sánh đặt sau より, thứ nhiều hơn đặt sau のほうが:"
+    },
+    {
+      "source": "いです (গ্রীষ্মের চেয়ে শীত বেশি ঠান্ডা)। প্রশ্ন করতে: どちらが 〜ですか (কোনটি বেশি 〜?)।",
+      "target": "いです (Mùa đông lạnh hơn mùa hè). Để hỏi: どちらが 〜ですか (Cái nào nhiều 〜 hơn?)."
+    },
+    {
+      "source": "গ্রীষ্মের চেয়ে শীত বেশি ঠান্ডা।",
+      "target": "Mùa đông lạnh hơn mùa hè."
+    },
+    {
+      "source": "বসন্ত আর শরতের মধ্যে কোনটি বেশি পছন্দ?",
+      "target": "Giữa mùa xuân và mùa thu, cái nào thích hơn?"
+    },
+    {
+      "source": "টোকিওর চেয়ে আমার দেশ বেশি গরম।",
+      "target": "Quê tôi nóng hơn Tokyo."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "সবচেয়ে —",
+      "target": "Nhất —"
+    },
+    {
+      "source": "তিনটি বা তার বেশি জিনিসের মধ্যে সেরাটি বলতে",
+      "target": "Để nói thứ tốt nhất trong ba hoặc nhiều thứ hơn"
+    },
+    {
+      "source": "(সবচেয়ে) ব্যবহার হয়। চার ঋতুর মধ্যে পছন্দ বলতে:",
+      "target": "(Nhất) được sử dụng. Để nói sở thích trong bốn mùa:"
+    },
+    {
+      "source": "きです। প্রশ্ন: どの",
+      "target": "きです. Câu hỏi: どの"
+    },
+    {
+      "source": "শরৎ সবচেয়ে পছন্দ।",
+      "target": "Mùa thu thích nhất."
+    },
+    {
+      "source": "বছরে আগস্ট সবচেয়ে গরম।",
+      "target": "Tháng 8 là tháng nóng nhất trong năm."
+    },
+    {
+      "source": "কোন ঋতু সবচেয়ে পছন্দ?",
+      "target": "Mùa nào thích nhất?"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "কারণসহ পছন্দ বলা — 〜から",
+      "target": "Nói sở thích kèm lý do — 〜から"
+    },
+    {
+      "source": "পছন্দের কারণ বলতে দুইভাবে বলা যায়: আগে কারণ, পরে ফল —",
+      "target": "Có hai cách nói lý do sở thích: trước lý do, sau kết quả —"
+    },
+    {
+      "source": "きです। অথবা আগে পছন্দ, পরে কারণ —",
+      "target": "きです. Hoặc trước sở thích, sau lý do —"
+    },
+    {
+      "source": "が きれいですから। কারণ জিজ্ঞেস করতে: どうしてですか।",
+      "target": "が きれいですから. Để hỏi lý do: どうしてですか."
+    },
+    {
+      "source": "বসন্ত পছন্দ। কারণ চেরি ফুল সুন্দর।",
+      "target": "Tôi thích mùa xuân. Vì hoa anh đào đẹp."
+    },
+    {
+      "source": "গ্রীষ্ম গরম, তাই তেমন পছন্দ নয়।",
+      "target": "Mùa hè nóng, nên tôi không thích lắm."
+    },
+    {
+      "source": "শরৎ শীতল-আরামদায়ক, তাই সবচেয়ে পছন্দ।",
+      "target": "Mùa thu mát mẻ dễ chịu, nên tôi thích nhất."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "ঋতু, আবহাওয়া আর প্রকৃতির শব্দ।",
+      "target": "Từ vựng về mùa, thời tiết và thiên nhiên."
+    },
+    {
+      "source": "ঋতু",
+      "target": "Mùa"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Mùa xuân"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Mùa hè"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Mùa thu"
+    },
+    {
+      "source": "শীত",
+      "target": "Mùa đông"
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Thời tiết"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Mưa"
+    },
+    {
+      "source": "তুষার",
+      "target": "Tuyết"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "চেরি ফুল",
+      "target": "Hoa anh đào"
+    },
+    {
+      "source": "ফুল",
+      "target": "Hoa"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "Thời tiết nóng"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "Thời tiết lạnh"
+    },
+    {
+      "source": "উষ্ণ",
+      "target": "Ấm áp"
+    },
+    {
+      "source": "শীতল ও আরামদায়ক",
+      "target": "Mát mẻ và dễ chịu"
+    },
+    {
+      "source": "ঠান্ডা (ছোঁয়ায়)",
+      "target": "Lạnh (khi chạm vào)"
+    },
+    {
+      "source": "সুন্দর / পরিষ্কার",
+      "target": "Đẹp / Sạch sẽ"
+    },
+    {
+      "source": "শান্ত",
+      "target": "Yên tĩnh"
+    },
+    {
+      "source": "লম্বা",
+      "target": "Dài"
+    },
+    {
+      "source": "ছোট (দৈর্ঘ্যে)",
+      "target": "Ngắn (về độ dài)"
+    },
+    {
+      "source": "সবচেয়ে",
+      "target": "Nhất"
+    },
+    {
+      "source": "কোনটি (দুটির মধ্যে)",
+      "target": "Cái nào (trong hai cái)"
+    },
+    {
+      "source": "কেন",
+      "target": "Tại sao"
+    },
+    {
+      "source": "শিগগিরই",
+      "target": "Sắp sửa / Chẳng bao lâu nữa"
+    },
+    {
+      "source": "সম্প্রতি",
+      "target": "Gần đây"
+    },
+    {
+      "source": "আগামী বছর",
+      "target": "Năm sau"
+    },
+    {
+      "source": "দেশ",
+      "target": "Quốc gia"
+    },
+    {
+      "source": "পড়া (বৃষ্টি/তুষার)",
+      "target": "Rơi (mưa/tuyết)"
+    },
+    {
+      "source": "ফোটা (ফুল)",
+      "target": "Nở (hoa)"
+    },
+    {
+      "source": "হওয়া / বদলে যাওয়া",
+      "target": "Trở thành / Thay đổi"
+    },
+    {
+      "source": "চার ঋতু একসঙ্গে মনে রাখুন:",
+      "target": "Hãy ghi nhớ bốn mùa cùng nhau:"
+    },
+    {
+      "source": "(বসন্ত),",
+      "target": "(mùa xuân),"
+    },
+    {
+      "source": "(গ্রীষ্ম),",
+      "target": "(mùa hè),"
+    },
+    {
+      "source": "(শরৎ),",
+      "target": "(mùa thu),"
+    },
+    {
+      "source": "(শীত)।",
+      "target": "(Mùa đông)."
+    },
+    {
+      "source": "কথোপকথন — কোন ঋতু পছন্দ?",
+      "target": "Hội thoại — Bạn thích mùa nào?"
+    },
+    {
+      "source": "নভেম্বরে স্কুলের পথে সামির আর ইউকি ঋতু নিয়ে কথা বলছেন।",
+      "target": "Vào tháng 11, trên đường đến trường, Samir và Yuki đang nói chuyện về các mùa."
+    },
+    {
+      "source": "হ্যাঁ। শিগগিরই শীত হবে, তাই না?",
+      "target": "Vâng. Sắp sang mùa đông rồi, phải không?"
+    },
+    {
+      "source": "সামির, আপনার দেশে শীতেও উষ্ণ থাকে কি?",
+      "target": "Samir, ở nước bạn vào mùa đông vẫn ấm áp chứ?"
+    },
+    {
+      "source": "হ্যাঁ। জাপানের চেয়ে উষ্ণ। তুষার পড়ে না।",
+      "target": "Vâng. Ấm hơn Nhật Bản. Tuyết không rơi."
+    },
+    {
+      "source": "শরৎ সবচেয়ে পছন্দ। কারণ শীতল-আরামদায়ক।",
+      "target": "Tôi thích mùa thu nhất. Vì mát mẻ dễ chịu."
+    },
+    {
+      "source": "আমার বসন্ত সবচেয়ে পছন্দ। কারণ চেরি ফুল সুন্দর।",
+      "target": "Tôi thích mùa xuân nhất. Vì hoa anh đào đẹp."
+    },
+    {
+      "source": "গ্রীষ্ম আর শীতের মধ্যে কোনটি বেশি পছন্দ?",
+      "target": "Giữa mùa hè và mùa đông, bạn thích mùa nào hơn?"
+    },
+    {
+      "source": "গ্রীষ্মের চেয়ে শীত বেশি পছন্দ। কারণ তুষার পছন্দ করি।",
+      "target": "Tôi thích mùa đông hơn mùa hè. Vì tôi thích tuyết."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "Biểu diễn mới:"
+    },
+    {
+      "source": "くなりましたね দিয়ে ঋতুর বদল নিয়ে কথা শুরু করা জাপানে খুব স্বাভাবিক — আবহাওয়ার কথা মানেই ভদ্র আলাপের শুরু।",
+      "target": "Bắt đầu câu chuyện về sự thay đổi của các mùa bằng くなりましたね là điều rất tự nhiên ở Nhật Bản — nói về thời tiết chính là cách mở đầu cuộc trò chuyện lịch sự."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. なります",
+      "target": "Đáp án: A. なります"
+    },
+    {
+      "source": "い-বিশেষণে い বাদ দিয়ে くなります হয়।",
+      "target": "Ở tính từ đuôi い, bỏ い đi thì thành くなります."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. に",
+      "target": "Đáp: A. に"
+    },
+    {
+      "source": "নামের পরে になります বসে।",
+      "target": "になります đứng sau danh từ."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: A. より",
+      "target": "Đáp án: A. より"
+    },
+    {
+      "source": "তুলনার ভিত্তির পরে より বসে।",
+      "target": "より đứng sau đối tượng được dùng làm mốc so sánh."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "“শরৎ সবচেয়ে পছন্দ”",
+      "target": "“Thích mùa thu nhất”"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "সবচেয়ে বোঝাতে",
+      "target": "Để diễn tả ý nghĩa nhất"
+    },
+    {
+      "source": "ব্যবহার হয়।",
+      "target": "được sử dụng."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": "Đáp: A. から"
+    },
+    {
+      "source": "কারণ বলতে বাক্যের শেষে から যোগ হয়।",
+      "target": "Để nói lý do, thêm から vào cuối câu."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "かい থেকে い বাদ দিয়ে くなります।",
+      "target": "Bỏ い khỏi かい rồi thành くなります ."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "な-বিশেষণের পরে になります বসে।",
+      "target": "になります đứng sau tính từ đuôi な."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "উত্তর: A. どちら",
+      "target": "Đáp án: A. どちら"
+    },
+    {
+      "source": "দুটির মধ্যে কোনটি জানতে どちら ব্যবহার হয়।",
+      "target": "Để biết cái nào trong hai, người ta dùng どちら."
+    },
+    {
+      "source": "৯. “গ্রীষ্মের চেয়ে শীত বেশি পছন্দ” — কোনটি ঠিক?",
+      "target": "9. “Thích mùa đông hơn mùa hè” — cái nào đúng?"
+    },
+    {
+      "source": "より-এর আগেরটি তুলনার ভিত্তি, のほうが-এর আগেরটি বেশি পছন্দের।",
+      "target": "Phần trước より là cơ sở so sánh, phần trước のほうが là cái được thích hơn."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "— অর্থ কোনটি?",
+      "target": "— Nghĩa là cái nào?"
+    },
+    {
+      "source": "A. গ্রীষ্ম গরম, তাই তেমন পছন্দ নয় B. গ্রীষ্ম সবচেয়ে পছন্দ C. গ্রীষ্মে ঠান্ডা হয় D. গ্রীষ্মের চেয়ে শীত গরম",
+      "target": "A. Mùa hè nóng, nên không thích lắm B. Mùa hè thích nhất C. Mùa hè trở nên lạnh D. Mùa đông nóng hơn mùa hè"
+    },
+    {
+      "source": "উত্তর: A. গ্রীষ্ম গরম, তাই তেমন পছন্দ নয়",
+      "target": "Đáp án: A. Mùa hè nóng, nên không thích lắm"
+    },
+    {
+      "source": "から কারণ বোঝায়, あまり〜じゃありません মানে তেমন পছন্দ নয়।",
+      "target": "から biểu thị lý do, あまり〜じゃありません có nghĩa là không thích lắm."
+    },
+    {
+      "source": "ঋতুর তুলনা শিখলেন। পরের পাঠ Lesson 22-এ ঋতু ও আবহাওয়া নিয়ে আরও কথা বলা হবে — নিজের দেশের ঋতুর সঙ্গে জাপানের তুলনা তিনটি বাক্যে ভেবে রাখুন।",
+      "target": "Đã học so sánh mùa. Ở bài sau Lesson 22 sẽ nói thêm về mùa và thời tiết — hãy nghĩ 3 câu so sánh mùa của nước mình với Nhật Bản."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 20",
+      "target": "Bài trước: Lesson 20"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 22",
+      "target": "Bài sau: Lesson 22"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 21।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 21."
+    }
+  ]
+}

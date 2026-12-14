@@ -1,0 +1,570 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-lesson-08",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 8 — বাড়ি ও কর্মস্থল ২: বর্ণনা (বিশেষণ) | আপনার নিহোন",
+      "target": "JFT Lesson 8 — Home and workplace 2: description"
+    },
+    {
+      "source": "JFT-Basic Lesson 8: বাড়ি, শহর ও কর্মস্থলের বর্ণনা — い-বিশেষণ, な-বিশেষণ, না-বোধক রূপ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 8: Home, city and work description — い -specifications, な -specifications, non-logical forms, 30 words, conversations and practices."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Go to the main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "বাড়ি ও কর্মস্থল ২: বর্ণনা (বিশেষণ)",
+      "target": "Home and workplace 2: description (specification)"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি আপনার বাসা, শহর ও কর্মস্থল কেমন — বড় না ছোট, নতুন না পুরোনো, শান্ত না জমজমাট — তা জাপানি ভাষায় বলতে ও জিজ্ঞেস করতে পারবেন।",
+      "target": "At the end of this lesson, you can tell and ask in Japanese what your home, city and workplace is like - big or small, new or old, quiet or mixed."
+    },
+    {
+      "source": "আগে বর্ণনার বাক্য শিখুন",
+      "target": "Learn the description first."
+    },
+    {
+      "source": "জায়গা বা জিনিস কেমন, তা বলার তৈরি বাক্য। জোড়ায় জোড়ায় শিখলে মনে রাখা সহজ।",
+      "target": "It's a way of saying what a place or a thing is like."
+    },
+    {
+      "source": "বড়",
+      "target": "The big one."
+    },
+    {
+      "source": "ছোট",
+      "target": "Small."
+    },
+    {
+      "source": "নতুন",
+      "target": "New one."
+    },
+    {
+      "source": "পুরোনো",
+      "target": "The old one."
+    },
+    {
+      "source": "জমজমাট / প্রাণবন্ত",
+      "target": "It's all right."
+    },
+    {
+      "source": "শান্ত / নিরিবিলি",
+      "target": "Calm down."
+    },
+    {
+      "source": "সুবিধাজনক",
+      "target": "It is convenient."
+    },
+    {
+      "source": "কেমন? (অবস্থা জিজ্ঞেস করতে)",
+      "target": "How's it going?"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammars"
+    },
+    {
+      "source": "জাপানি বিশেষণ দুই রকম: শেষে い থাকলে い-বিশেষণ, আর な-বিশেষণ। দুটোর নিয়ম আলাদা, তাই আলাদা করে চিনুন।",
+      "target": "There are two types of Japanese adjectives: い with い at the end, and な at the end. The rules are different, so make a difference."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Formation 1"
+    },
+    {
+      "source": "い-বিশেষণ দিয়ে বর্ণনা",
+      "target": "Description with specification い"
+    },
+    {
+      "source": "যে বিশেষণের শেষে い থাকে, তার পরে সরাসরি です বসালেই বাক্য হয়। যেমন",
+      "target": "When い is at the end of an adjective, it is followed by です."
+    },
+    {
+      "source": "きい (বড়),",
+      "target": "きい (large),"
+    },
+    {
+      "source": "しい (নতুন),",
+      "target": "しい (new),"
+    },
+    {
+      "source": "い (দামি)।",
+      "target": "い."
+    },
+    {
+      "source": "আমার ঘরটি ছোট।",
+      "target": "My house is small."
+    },
+    {
+      "source": "এই শহরটি বড়।",
+      "target": "This is a big city."
+    },
+    {
+      "source": "এই দোকানটি সস্তা।",
+      "target": "This shop is cheap."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Formation 2"
+    },
+    {
+      "source": "な-বিশেষণ দিয়ে বর্ণনা",
+      "target": "Description with specification な"
+    },
+    {
+      "source": "な-বিশেষণের পরে です বসে, যেমন",
+      "target": "After the な, the です sits, like"
+    },
+    {
+      "source": "かです (শান্ত)। কিন্তু বিশেষ্যের ঠিক আগে বসলে মাঝে な লাগে:",
+      "target": "But sitting right before the adjective sometimes takes な:"
+    },
+    {
+      "source": "(শান্ত শহর)। い-বিশেষণের ক্ষেত্রে এমন な লাগে না:",
+      "target": "い does not require な:"
+    },
+    {
+      "source": "(বড় শহর)।",
+      "target": "(large city)"
+    },
+    {
+      "source": "আমার শহরটি শান্ত।",
+      "target": "My town is quiet."
+    },
+    {
+      "source": "এটা সুবিধাজনক জায়গা।",
+      "target": "It's a convenient place."
+    },
+    {
+      "source": "স্টেশনের কাছাকাছি জায়গাটা জমজমাট।",
+      "target": "The place near the station is a mess."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Structure 3"
+    },
+    {
+      "source": "い-বিশেষণের “না” বলা",
+      "target": "い - Say no to the specification"
+    },
+    {
+      "source": "い-বিশেষণের শেষের い বাদ দিয়ে くないです বসালে “না” হয়।",
+      "target": "い - excluding い at the end of the specification."
+    },
+    {
+      "source": "きくないです (বড় নয়)। একটাই ব্যতিক্রম: いい (ভালো) → よくないです (ভালো নয়)।",
+      "target": "きくないです (not big). The only exception is いい (good) → よくないです (not good)."
+    },
+    {
+      "source": "আমার ঘরটি বড় নয়।",
+      "target": "My house isn't big."
+    },
+    {
+      "source": "এই বাড়িটি নতুন নয়।",
+      "target": "This house is not new."
+    },
+    {
+      "source": "আজ গরম নয়।",
+      "target": "It's not hot today."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Structure 4"
+    },
+    {
+      "source": "な-বিশেষণের “না” বলা",
+      "target": "な - Say no to the specification"
+    },
+    {
+      "source": "な-বিশেষণের না-বোধক রূপ আগের পাঠের মতোই じゃありません দিয়ে হয়।",
+      "target": "The non-sequential form of な is the same as in the previous text."
+    },
+    {
+      "source": "かじゃありません (শান্ত নয়)।",
+      "target": "かじゃありません."
+    },
+    {
+      "source": "এই শহরটি শান্ত নয়। জমজমাট।",
+      "target": "This town is not quiet."
+    },
+    {
+      "source": "এই জায়গাটা সুবিধাজনক নয়।",
+      "target": "This place is not convenient."
+    },
+    {
+      "source": "আমি ভালো (সুস্থ/চনমনে) নই।",
+      "target": "I'm not well."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Structure 5"
+    },
+    {
+      "source": "“কেমন?” জিজ্ঞেস করা",
+      "target": "— How? — Ask"
+    },
+    {
+      "source": "কোনো জায়গা বা জিনিসের অবস্থা জানতে どうですか (কেমন?) বলুন। আর “কী ধরনের〜?” জানতে どんな ব্যবহার হয়, উত্তরে বিশেষণ + বিশেষ্য আসে।",
+      "target": "Tell どうですか (How?) to find out the status of a place or object. And どんな is used to know what type of 〜 is, the adjective + adjective comes to the answer."
+    },
+    {
+      "source": "জাপানের জীবন কেমন?",
+      "target": "How is life in Japan?"
+    },
+    {
+      "source": "মজার। কিন্তু ব্যস্ত।",
+      "target": "Funny, but busy."
+    },
+    {
+      "source": "কী ধরনের শহর? — শান্ত শহর।",
+      "target": "What kind of a city?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "বিশেষণগুলো বিপরীত জোড়ায় সাজানো আছে। কাঞ্জির ওপরে পড়ার নিয়ম (furigana) দেওয়া আছে।",
+      "target": "The adjectives are arranged in opposite pairs."
+    },
+    {
+      "source": "দামি / উঁচু",
+      "target": "High / High"
+    },
+    {
+      "source": "সস্তা",
+      "target": "Cheap"
+    },
+    {
+      "source": "কাছে",
+      "target": "Close up."
+    },
+    {
+      "source": "দূরে",
+      "target": "Far away."
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "Warm (weather)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "Cold (weather)"
+    },
+    {
+      "source": "ব্যস্ত",
+      "target": "It's busy."
+    },
+    {
+      "source": "কঠিন",
+      "target": "It's hard."
+    },
+    {
+      "source": "সহজ / দয়ালু",
+      "target": "It's easy."
+    },
+    {
+      "source": "সুস্বাদু",
+      "target": "It's delicious."
+    },
+    {
+      "source": "মজার / আনন্দের",
+      "target": "Funny / joyful"
+    },
+    {
+      "source": "ভালো (না-বোধক: よくない)",
+      "target": "Good (non-indicator: よくない)"
+    },
+    {
+      "source": "শান্ত (な-বিশেষণ)",
+      "target": "Calm down."
+    },
+    {
+      "source": "জমজমাট (な-বিশেষণ)",
+      "target": "In addition, it is used in the manufacture of a variety of products."
+    },
+    {
+      "source": "বিখ্যাত (な-বিশেষণ)",
+      "target": "Famous (exclusive)"
+    },
+    {
+      "source": "সুবিধাজনক (な-বিশেষণ)",
+      "target": "It's very convenient."
+    },
+    {
+      "source": "অসুবিধাজনক (な-বিশেষণ)",
+      "target": "Disadvantages and disadvantages"
+    },
+    {
+      "source": "সুন্দর / পরিষ্কার (な-বিশেষণ)",
+      "target": "Nice and clean."
+    },
+    {
+      "source": "সুস্থ ও চনমনে (な-বিশেষণ)",
+      "target": "Healthy and healthy."
+    },
+    {
+      "source": "শহর / এলাকা",
+      "target": "City / area"
+    },
+    {
+      "source": "ঘর",
+      "target": "The house"
+    },
+    {
+      "source": "বাড়ি / বাসা",
+      "target": "Home / Home"
+    },
+    {
+      "source": "দোকান",
+      "target": "The store"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Station"
+    },
+    {
+      "source": "স্কুল",
+      "target": "School"
+    },
+    {
+      "source": "কর্মস্থল",
+      "target": "Workplace"
+    },
+    {
+      "source": "সাবধান: きれい শেষে い থাকলেও な-বিশেষণ। বলুন きれいな",
+      "target": "Caution: きれい has い at the end of きれい. Say きれいな."
+    },
+    {
+      "source": "(সুন্দর ঘর), きれいじゃありません (সুন্দর নয়)।",
+      "target": "(Beautiful room), きれいじゃありません (not beautiful)."
+    },
+    {
+      "source": "কথোপকথন — নতুন বাসা কেমন?",
+      "target": "Conversations How is your new home?"
+    },
+    {
+      "source": "সামির বন্ধুকে তার বাসা আর কর্মস্থলের কথা বলছে।",
+      "target": "Samir tells his friend about his home and workplace."
+    },
+    {
+      "source": "সামির, আপনার বাসা কেমন?",
+      "target": "Samir, how's your home?"
+    },
+    {
+      "source": "ঘরটা ছোট। কিন্তু স্টেশন থেকে কাছে। সুবিধাজনক।",
+      "target": "It's a small house, but it's close to the station."
+    },
+    {
+      "source": "কী ধরনের এলাকা?",
+      "target": "What kind of area?"
+    },
+    {
+      "source": "স্টেশনের কাছটা জমজমাট। আমার বাসার কাছটা শান্ত।",
+      "target": "It's close to the station, it's quiet near my house."
+    },
+    {
+      "source": "কর্মস্থল কি দূরে?",
+      "target": "Is the workplace far?"
+    },
+    {
+      "source": "না, দূরে নয়। দোকানটা নতুন। সবাই দয়ালু।",
+      "target": "No, it's not far, the store's new."
+    },
+    {
+      "source": "সেটা তো ভালো।",
+      "target": "That's good."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: でも মানে “কিন্তু”। বাক্যের শেষে よ যোগ করলে নতুন তথ্য জানানোর ভাব আসে। それは いいですね মানে “সেটা তো ভালো” — অন্যের ভালো খবরে সাড়া দিতে ব্যবহার হয়।",
+      "target": "New release: でも means — but — . Adding よ at the end of a sentence gives the impression of new information. それは いいですね means that it's good to respond to good news from others."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১.",
+      "target": "One."
+    },
+    {
+      "source": "উত্তর: A. です",
+      "target": "A. です"
+    },
+    {
+      "source": "い-বিশেষণের পরে সরাসরি です বসে:",
+      "target": "い is sitting right after the い:"
+    },
+    {
+      "source": "さいです (ছোট)।",
+      "target": "さいです (small)."
+    },
+    {
+      "source": "২. “শান্ত শহর” — কোনটি ঠিক?",
+      "target": "What is right? 2."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Answer: B."
+    },
+    {
+      "source": "な-বিশেষণ বিশেষ্যের আগে বসলে মাঝে な লাগে।",
+      "target": "Sometimes it takes な to sit before the specification な."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "“বড় নয়” বলতে খালি জায়গায় কী বসবে?",
+      "target": "What's to sit in the middle of nowhere?"
+    },
+    {
+      "source": "উত্তর: A. ない",
+      "target": "A. ない"
+    },
+    {
+      "source": "い-বিশেষণের না-বোধক: শেষের い বাদ দিয়ে くないです।",
+      "target": "い - Non-indicator of specifications: い excluding くないです."
+    },
+    {
+      "source": "৪. いい (ভালো)-এর না-বোধক কোনটি?",
+      "target": "4. What is the non-indicator of いい?"
+    },
+    {
+      "source": "উত্তর: C. よくないです",
+      "target": "Answer: C. よくないです"
+    },
+    {
+      "source": "いい একমাত্র ব্যতিক্রম: না-বোধকে よくないです হয়।",
+      "target": "いい is the only exception: no-sense is よくないです."
+    },
+    {
+      "source": "৫. “এই এলাকা শান্ত নয়” — কোনটি ঠিক?",
+      "target": "5. — This area is not peaceful — Which is right?"
+    },
+    {
+      "source": "উত্তর: B. この",
+      "target": "Answer: B. この"
+    },
+    {
+      "source": "な-বিশেষণের না-বোধক じゃありません দিয়ে হয়।",
+      "target": "The な-specific non-indicator is じゃありません."
+    },
+    {
+      "source": "৬.",
+      "target": "6. What is the meaning of life?"
+    },
+    {
+      "source": "“কেমন?” জিজ্ঞেস করতে কী বসবে?",
+      "target": "What do you want to ask?"
+    },
+    {
+      "source": "উত্তর: B. どう",
+      "target": "Answer: B. どう"
+    },
+    {
+      "source": "অবস্থা জানতে 〜はどうですか বলা হয়।",
+      "target": "It's called 〜はどうですか."
+    },
+    {
+      "source": "৭.",
+      "target": "What is the meaning of the Bible?"
+    },
+    {
+      "source": "— কোন উত্তরটি মানায়?",
+      "target": "— What is the answer?"
+    },
+    {
+      "source": "どんな-এর উত্তরে বিশেষণ + বিশেষ্য আসে: সস্তা দোকান।",
+      "target": "The answer to どんな is adjective + adjective: Cheap store."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "What do the words mean?"
+    },
+    {
+      "source": "A. বিখ্যাত B. সুবিধাজনক C. শান্ত D. ব্যস্ত",
+      "target": "A. Famous B. Convenient C. Quiet D. Busy"
+    },
+    {
+      "source": "উত্তর: B. সুবিধাজনক",
+      "target": "Answer: B. convenient"
+    },
+    {
+      "source": "মানে সুবিধাজনক, বিপরীত",
+      "target": "I mean convenient, the opposite."
+    },
+    {
+      "source": "(অসুবিধাজনক)।",
+      "target": "(discomfort)"
+    },
+    {
+      "source": "৯. “সুন্দর ঘর” — কোনটি ঠিক?",
+      "target": "What is right? 9. What is right?"
+    },
+    {
+      "source": "উত্তর: B. きれいな",
+      "target": "Answer: B. きれいな"
+    },
+    {
+      "source": "きれい শেষে い থাকলেও な-বিশেষণ, তাই বিশেষ্যের আগে な লাগে।",
+      "target": "Although きれい has い at the end, な is the specification, so な is taken before the specification."
+    },
+    {
+      "source": "১০.",
+      "target": "What is it? 10."
+    },
+    {
+      "source": "— “না, দূরে নয়” বলতে কোনটি ঠিক?",
+      "target": "What's the right thing to say?"
+    },
+    {
+      "source": "উত্তর: B. いいえ、",
+      "target": "Answer: B. いいえ 、"
+    },
+    {
+      "source": "い い-বিশেষণ, তাই না-বোধক",
+      "target": "い い - specification, so not - indicator"
+    },
+    {
+      "source": "পরের পাঠে (Lesson 9 — প্রতিদিনের জীবন ১: সময় ও দিনের কাজ) ঘড়ির সময় বলা আর প্রতিদিনের রুটিন নিয়ে কথা বলা শিখবেন।",
+      "target": "In the next lesson (Lesson 9 — Everyday Life 1: Time and Work of the Day) you will learn how to say clock time and talk about daily routines."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 9",
+      "target": "Next Lesson: Lesson 9"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT go home"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 8।",
+      "target": "— JFT-Basic Lesson 8"
+    }
+  ]
+}

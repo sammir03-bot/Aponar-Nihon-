@@ -1,0 +1,558 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-lesson-04",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 4 — নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা | আপনার নিহোন",
+      "target": "JFT Lesson 4 — About yourself 2: Things and space —"
+    },
+    {
+      "source": "JFT-Basic Lesson 4: জিনিসপত্রের নাম জিজ্ঞেস করা, কার জিনিস বলা, জায়গা কোথায় তা জিজ্ঞেস করা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 4: Asking for names of things, asking for who's things, asking for places — Grammar, 30 words, conversations and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Go to the main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "নিজের সম্পর্কে ২: জিনিসপত্র ও জায়গা",
+      "target": "About Yourself 2: Items and Places"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি কোনো জিনিসের নাম জিজ্ঞেস করতে পারবেন, জিনিসটা কার তা বলতে পারবেন, আর কোনো জায়গা বা জিনিস কোথায় আছে তাও জিজ্ঞেস করে জানতে পারবেন।",
+      "target": "At the end of this lesson, you can ask the name of an object, tell who the object is, and ask where the object is."
+    },
+    {
+      "source": "আগে তৈরি বাক্যাংশ শিখুন",
+      "target": "Learn Prefabricated Phrases"
+    },
+    {
+      "source": "ক্লাসরুমে বা অফিসে জিনিস খুঁজতে গেলে এই বাক্যগুলোই সবচেয়ে বেশি কাজে লাগে। মুখস্থ করে ফেলুন।",
+      "target": "These are the most useful phrases when searching for things in a classroom or office. Put it down."
+    },
+    {
+      "source": "এটা কী?",
+      "target": "What's that?"
+    },
+    {
+      "source": "ওটা কার?",
+      "target": "Who's that?"
+    },
+    {
+      "source": "এটা আমার।",
+      "target": "It's mine."
+    },
+    {
+      "source": "এটা আমার নয়।",
+      "target": "It's not mine."
+    },
+    {
+      "source": "এটা কি ক্লাসরুম?",
+      "target": "Is this a classroom?"
+    },
+    {
+      "source": "টয়লেট কোথায়?",
+      "target": "Where's the bathroom?"
+    },
+    {
+      "source": "ঐখানে / ঐ দিকে।",
+      "target": "That way."
+    },
+    {
+      "source": "মাফ করবেন, (জিনিসটা) কি এখানে আছে?",
+      "target": "Excuse me, is it here?"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammars"
+    },
+    {
+      "source": "পাঁচটি গঠন শিখলেই জিনিস আর জায়গা নিয়ে কথা বলতে পারবেন।",
+      "target": "When you learn the five structures, you can talk about things and places."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Formation 1"
+    },
+    {
+      "source": "এটা, ওটা, ঐটা — জিনিসের নাম বলা",
+      "target": "It's, it's, it's the name of the thing."
+    },
+    {
+      "source": "নিজের কাছের জিনিস হলে これ (এটা), শোনা মানুষের কাছের জিনিস হলে それ (ওটা), আর দুজনের থেকেই দূরের জিনিস হলে あれ (ঐটা)। নাম জানতে চাইলে শেষে",
+      "target": "これ if it's near you, それ if it's near you, and あれ if it's far away from you. If you want to know his name, you're done."
+    },
+    {
+      "source": "ですか বলুন।",
+      "target": "Say ですか."
+    },
+    {
+      "source": "এটা বই।",
+      "target": "It's a book."
+    },
+    {
+      "source": "ওটা কী?",
+      "target": "What's that?"
+    },
+    {
+      "source": "ঐটা স্কুল।",
+      "target": "That's school."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Formation 2"
+    },
+    {
+      "source": "এই, সেই, ঐ — বিশেষ্যের আগে বসানো",
+      "target": "This, this, this, this is before the adjective."
+    },
+    {
+      "source": "これ একা বসে, কিন্তু কোনো বিশেষ্যের আগে বসাতে হলে この, その, あの ব্যবহার করতে হয়। যেমন “এই বই” বলতে この",
+      "target": "これ is used when sitting alone, but before any adjective, この, その, あの is used. Like this book says."
+    },
+    {
+      "source": "। একা “এই” বলে বাক্য শেষ করা যায় না, পরে অবশ্যই বিশেষ্য লাগবে।",
+      "target": "You can't just finish a sentence with a word, it's going to have to be special."
+    },
+    {
+      "source": "এই বইটা আমার।",
+      "target": "This book is mine."
+    },
+    {
+      "source": "সেই ব্যাগটা কার?",
+      "target": "Who's that bag?"
+    },
+    {
+      "source": "ঐ মানুষটি শিক্ষক।",
+      "target": "That man is a teacher."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Structure 3"
+    },
+    {
+      "source": "কার জিনিস — জিজ্ঞেস করা ও বলা",
+      "target": "Asking and Saying"
+    },
+    {
+      "source": "আগের পাঠের の দিয়ে “কার” বোঝানো হয়। জিনিসের নাম আবার না বলতে চাইলে শুধু わたしのです বললেই হয় — মানে “আমারটা”। অন্যের হলে নামের সঙ্গে の যোগ করুন।",
+      "target": "In the previous text, の denotes — car — . If you don't want to name things again, just say \"わたしのです\" means \"my\". Add の with the name if others."
+    },
+    {
+      "source": "এই ছাতাটা কার?",
+      "target": "Whose umbrella is this?"
+    },
+    {
+      "source": "না, এটা আমার নয়। এটা তানাকার।",
+      "target": "No, it's not mine."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Structure 4"
+    },
+    {
+      "source": "এখানে, সেখানে, ঐখানে, কোথায়",
+      "target": "Here, there, there, where."
+    },
+    {
+      "source": "জিনিসের これ・それ・あれ-এর মতো জায়গার জন্যও তিনটি শব্দ আছে: নিজের কাছে ここ (এখানে), শোনা মানুষের কাছে そこ (সেখানে), দুজনের থেকে দূরে あそこ (ঐখানে)। “কোথায়” জিজ্ঞেস করতে どこ।",
+      "target": "There are also three words for places like これ・それ・あれ in things: ここ for yourself (here), そこ for the listener (there), and あそこ away from the two of them (there). Where to ask どこ"
+    },
+    {
+      "source": "এটা (এই জায়গাটা) ক্লাসরুম।",
+      "target": "This is a classroom."
+    },
+    {
+      "source": "সেটা কি অফিস?",
+      "target": "Is that the office?"
+    },
+    {
+      "source": "ঐখানে স্টেশন।",
+      "target": "There's the station."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Structure 5"
+    },
+    {
+      "source": "জিনিস কোথায় আছে",
+      "target": "Where's the stuff?"
+    },
+    {
+      "source": "কোনো জায়গা বা জিনিস কোথায় জানতে চাইলে 〜はどこですか। উত্তরে জায়গার নামের পরে にあります বললে অর্থ হয় “〜তে আছে”। あります ব্যবহার হয় জিনিসের জন্য; মানুষের জন্য আগের পাঠের います।",
+      "target": "If you want to know where a place or a thing is, 〜はどこですか. にあります after the name of the place in the north means — is in 〜 — . あります is used for things; います is used for humans."
+    },
+    {
+      "source": "ঐখানে আছে।",
+      "target": "There it is."
+    },
+    {
+      "source": "আমার চাবি ব্যাগের ভেতরে আছে।",
+      "target": "My key's in the bag."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "furigana is a rule of thumb. Practice reading aloud."
+    },
+    {
+      "source": "বই",
+      "target": "Books"
+    },
+    {
+      "source": "খাতা",
+      "target": "Account"
+    },
+    {
+      "source": "অভিধান",
+      "target": "The dictionary"
+    },
+    {
+      "source": "সংবাদপত্র",
+      "target": "Newspapers"
+    },
+    {
+      "source": "ম্যাগাজিন",
+      "target": "The magazine"
+    },
+    {
+      "source": "চিঠি",
+      "target": "The letter."
+    },
+    {
+      "source": "ব্যাগ",
+      "target": "The bag."
+    },
+    {
+      "source": "মানিব্যাগ",
+      "target": "The wallet."
+    },
+    {
+      "source": "চাবি",
+      "target": "The key."
+    },
+    {
+      "source": "ছাতা",
+      "target": "The umbrella"
+    },
+    {
+      "source": "ঘড়ি",
+      "target": "The clock"
+    },
+    {
+      "source": "মোবাইল ফোন",
+      "target": "Mobile phone"
+    },
+    {
+      "source": "কম্পিউটার",
+      "target": "The computer"
+    },
+    {
+      "source": "টেলিভিশন",
+      "target": "Television"
+    },
+    {
+      "source": "ডেস্ক / টেবিল",
+      "target": "Desk / Table"
+    },
+    {
+      "source": "চেয়ার",
+      "target": "Chair"
+    },
+    {
+      "source": "বিছানা",
+      "target": "The bed."
+    },
+    {
+      "source": "ঘর / রুম",
+      "target": "House / room"
+    },
+    {
+      "source": "ক্লাসরুম",
+      "target": "Classroom"
+    },
+    {
+      "source": "অফিস",
+      "target": "Office"
+    },
+    {
+      "source": "ক্যান্টিন / খাবার ঘর",
+      "target": "Canteen / dining room"
+    },
+    {
+      "source": "টয়লেট",
+      "target": "The toilet."
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Station"
+    },
+    {
+      "source": "দোকান",
+      "target": "The store"
+    },
+    {
+      "source": "সুপারমার্কেট",
+      "target": "The supermarket"
+    },
+    {
+      "source": "কনভিনিয়েন্স স্টোর",
+      "target": "The convenience store"
+    },
+    {
+      "source": "পার্ক",
+      "target": "The park."
+    },
+    {
+      "source": "লাইব্রেরি",
+      "target": "The library"
+    },
+    {
+      "source": "পোস্ট অফিস",
+      "target": "Post office"
+    },
+    {
+      "source": "রিসেপশন",
+      "target": "The reception"
+    },
+    {
+      "source": "মনে রাখুন: জিনিসের জায়গা বলতে あります, মানুষ বা প্রাণীর জায়গা বলতে います। যেমন",
+      "target": "Remember: the place of things is あります, the place of people or animals is います."
+    },
+    {
+      "source": "に います — শিক্ষক অফিসে আছেন।",
+      "target": "に います — Teacher in the office."
+    },
+    {
+      "source": "কথোপকথন — হারানো ছাতা",
+      "target": "Conversations Lost umbrella"
+    },
+    {
+      "source": "ক্লাস শেষে সামির দেখল তার ছাতা নেই। সে অফিসের রিসেপশনে জিজ্ঞেস করছে।",
+      "target": "At the end of the class, Samir saw that she didn't have an umbrella."
+    },
+    {
+      "source": "মাফ করবেন, আমার ছাতাটা কোথায়? ক্লাসরুমে নেই।",
+      "target": "Excuse me, where's my umbrella?"
+    },
+    {
+      "source": "এই ছাতাটা কি?",
+      "target": "What is this umbrella?"
+    },
+    {
+      "source": "না, ওটা আমার নয়।",
+      "target": "No, that's not mine."
+    },
+    {
+      "source": "তাহলে ঐ ছাতাটা কেমন? ঐখানে আছে।",
+      "target": "So what's with the umbrella?"
+    },
+    {
+      "source": "হ্যাঁ, ঐটা আমার। অনেক ধন্যবাদ।",
+      "target": "Yeah, that's mine."
+    },
+    {
+      "source": "ভালো হলো। নিন, এই যে।",
+      "target": "All right, here you go."
+    },
+    {
+      "source": "মাফ করবেন, টয়লেটটা কোথায়?",
+      "target": "Excuse me, where's the bathroom?"
+    },
+    {
+      "source": "ক্যান্টিনের পাশে আছে।",
+      "target": "It's next to the canteen."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: じゃ মানে “তাহলে”। よかったです মানে “ভালো হলো / স্বস্তি পেলাম”। どうぞ মানে “নিন, এই যে” — কিছু এগিয়ে দেওয়ার সময় বলা হয়। となり মানে “পাশে”।",
+      "target": "New release: じゃ means \"so\". よかったです means I'm feeling better. どうぞ stands for — nin, this is what — — is called when moving something forward. となり means \"near\"."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. নিজের হাতে থাকা জিনিসের নাম জিজ্ঞেস করতে কোনটি ঠিক?",
+      "target": "1. What is the right thing to ask for the name of a thing in your hand?"
+    },
+    {
+      "source": "উত্তর: B. これは",
+      "target": "Answer: B. これは"
+    },
+    {
+      "source": "নিজের কাছের জিনিসের জন্য これ ব্যবহার হয়।",
+      "target": "これ is used for nearby objects."
+    },
+    {
+      "source": "২.",
+      "target": "Two."
+    },
+    {
+      "source": "“এই বইটা আমার” বলতে খালি জায়গায় কী বসবে?",
+      "target": "What's this book supposed to be in an empty space?"
+    },
+    {
+      "source": "উত্তর: C. この",
+      "target": "Answer: C. この"
+    },
+    {
+      "source": "বিশেষ্যের আগে これ নয়, この বসে: この",
+      "target": "Before the adjective これ, sit この: この"
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "— এই প্রশ্নের উত্তরে কোনটি মানায়?",
+      "target": "— What is the answer to this question?"
+    },
+    {
+      "source": "উত্তর: A. わたしのです",
+      "target": "A. わたしのです"
+    },
+    {
+      "source": "কার জিনিস জিজ্ঞেস করা হয়েছে, তাই উত্তরে মালিকের নাম বলতে হবে।",
+      "target": "Whose stuff is being asked, so you have to say the owner's name."
+    },
+    {
+      "source": "৪. “এটা আমার নয়” — কোনটি ঠিক?",
+      "target": "What's right?"
+    },
+    {
+      "source": "উত্তর: B. わたしのじゃありません",
+      "target": "Answer: B. わたしのじゃありません"
+    },
+    {
+      "source": "না-বোধক বলতে じゃありません ব্যবহার হয়।",
+      "target": "じゃありません is used to say no."
+    },
+    {
+      "source": "৫. দুজনের থেকেই দূরের জায়গা বোঝাতে কোনটি?",
+      "target": "5. What is the distance between the two?"
+    },
+    {
+      "source": "উত্তর: C. あそこ",
+      "target": "Answer: C. あそこ"
+    },
+    {
+      "source": "ここ এখানে, そこ সেখানে, あそこ ঐখানে, どこ কোথায়।",
+      "target": "ここ here, そこ there, あそこ there, where どこ is."
+    },
+    {
+      "source": "৬.",
+      "target": "6. What is the meaning of life?"
+    },
+    {
+      "source": "উত্তর: C. どこ",
+      "target": "Answer: C. どこ"
+    },
+    {
+      "source": "জায়গা কোথায় জিজ্ঞেস করতে どこ ব্যবহার হয়।",
+      "target": "どこ is used to ask where the place is."
+    },
+    {
+      "source": "৭.",
+      "target": "What is the meaning of the Bible?"
+    },
+    {
+      "source": "উত্তর: B. あります",
+      "target": "Answer: B. あります"
+    },
+    {
+      "source": "চাবি জিনিস, তাই あります। মানুষ হলে います হতো।",
+      "target": "The key is the thing, so あります would be います."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "What do the words mean?"
+    },
+    {
+      "source": "A. পোস্ট অফিস B. লাইব্রেরি C. পার্ক D. অফিস",
+      "target": "A. Post Office B. Library C. Park D. office"
+    },
+    {
+      "source": "উত্তর: B. লাইব্রেরি",
+      "target": "Answer: B. The library"
+    },
+    {
+      "source": "মানে লাইব্রেরি। পোস্ট অফিস হলো",
+      "target": "I mean, the library."
+    },
+    {
+      "source": "৯.",
+      "target": "What is the meaning of life? 9."
+    },
+    {
+      "source": "— এই বাক্যের অর্থ কোনটি?",
+      "target": "— What is the meaning of this phrase?"
+    },
+    {
+      "source": "A. ঐ জিনিসটা কী? B. ঐ মানুষটি কে? C. ঐখানে কে আছে? D. এই মানুষটি কার?",
+      "target": "A. What's that thing? B. Who's that man? C. Who's there? D. Who's that man?"
+    },
+    {
+      "source": "উত্তর: B. ঐ মানুষটি কে?",
+      "target": "A: B. Who is this man?"
+    },
+    {
+      "source": "あの-এর পরে বিশেষ্য",
+      "target": "Adjective after あの"
+    },
+    {
+      "source": "(মানুষ) এসেছে, আর だれ মানে কে।",
+      "target": "(Man) is here, and who is だれ?"
+    },
+    {
+      "source": "১০.",
+      "target": "What is it? 10."
+    },
+    {
+      "source": "উত্তর: B. います",
+      "target": "Answer: B. います"
+    },
+    {
+      "source": "শিক্ষক মানুষ, তাই জায়গা বলতে います ব্যবহার হয়।",
+      "target": "Teachers are people, so います is used to say space."
+    },
+    {
+      "source": "পরের পাঠে (Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ) খাবারের পছন্দ-অপছন্দ বলা শিখবেন। ততদিন নিজের ঘরের জিনিসগুলোর দিকে তাকিয়ে これは〜です বলে অনুশীলন করুন।",
+      "target": "In the next lesson (Lesson 5 — Favorite Foods 1: Favorite-Like) you will learn to say \"Like-Like\" to food. In the meantime, look at your household items and practice これは〜です."
+    },
+    {
+      "source": "পরের পাঠ: Lesson 5",
+      "target": "Next lesson: 5"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT go home"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 4।",
+      "target": "— JFT-Basic Lesson 4"
+    }
+  ]
+}

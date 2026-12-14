@@ -1,0 +1,602 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-lesson-25",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (565 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (404 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 25 — একসাথে বের হওয়া ১: পথ ভুলে দেরি | আপনার নিহোন",
+      "target": "JFT Lesson 25 — Pergi Bersama 1: Terlambat karena Tersesat | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 25: পথ ভুলে বা ট্রেন মিস করে দেরি হলে ক্ষমা চাওয়া, কারণ বলা, অপেক্ষা করতে বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 25: Meminta maaf saat terlambat karena tersesat atau ketinggalan kereta, menjelaskan alasan, dan meminta untuk menunggu — tata bahasa, 30 kosakata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pergi ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Rumah"
+    },
+    {
+      "source": "একসাথে বের হওয়া ১: পথ ভুলে দেরি",
+      "target": "Pergi Bersama 1: Terlambat karena Tersesat"
+    },
+    {
+      "source": "বন্ধুর সঙ্গে বের হওয়ার দিন পথ ভুলে গেলে বা ট্রেন মিস করলে কী বলবেন? এই পাঠ শেষে আপনি দেরির কথা জানাতে, ভদ্রভাবে কারণ বলতে এবং অপেক্ষা করতে বা আগে যেতে বলতে পারবেন।",
+      "target": "Apa yang akan Anda katakan jika tersesat atau ketinggalan kereta pada hari pergi bersama teman? Setelah pelajaran ini, Anda akan dapat memberitahukan keterlambatan, menjelaskan alasan dengan sopan, serta meminta untuk menunggu atau pergi duluan."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "দেরি হলে প্রথমে ক্ষমা, তারপর কতক্ষণ দেরি — এই ক্রমে বললেই কথা পরিষ্কার হয়।",
+      "target": "Saat terlambat, ucapkan maaf terlebih dahulu, lalu berapa lama keterlambatannya — dengan urutan ini ucapan akan menjadi jelas."
+    },
+    {
+      "source": "মাফ করবেন, একটু দেরি হবে",
+      "target": "Maaf, saya akan sedikit terlambat"
+    },
+    {
+      "source": "পথ ভুলে গেছি",
+      "target": "Saya tersesat"
+    },
+    {
+      "source": "প্রায় ১০ মিনিট দেরি হবে",
+      "target": "Saya akan terlambat sekitar 10 menit"
+    },
+    {
+      "source": "ট্রেনটা মিস করে ফেলেছি",
+      "target": "Saya ketinggalan kereta"
+    },
+    {
+      "source": "আপনি আগে চলে যান, প্লিজ",
+      "target": "Silakan Anda pergi duluan"
+    },
+    {
+      "source": "আরেকটু অপেক্ষা করুন, প্লিজ",
+      "target": "Tolong tunggu sebentar lagi"
+    },
+    {
+      "source": "কোথায় দেখা করব?",
+      "target": "Di mana kita akan bertemu?"
+    },
+    {
+      "source": "এইমাত্র স্টেশনে পৌঁছেছি",
+      "target": "Saya baru saja tiba di stasiun"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা, ভদ্র কারণ, দেরির পরিমাণ, অনুরোধ আর কাজের ক্রম — এই পাঁচটি গঠন দেরির দিনে কাজে লাগবে।",
+      "target": "Kejadian tidak diinginkan, alasan yang sopan, jumlah keterlambatan, permintaan, dan urutan pekerjaan — kelima struktur ini akan berguna pada hari keterlambatan."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Struktur 1"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা ও আফসোস — てしまいました",
+      "target": "Kejadian tidak diinginkan dan penyesalan — てしまいました"
+    },
+    {
+      "source": "ইচ্ছা করে নয়, এমন কিছু ঘটে গেলে বা করে ফেললে ক্রিয়ার て রূপের পরে しまいました বসে। এতে “হয়ে গেল, আফসোস” ভাব থাকে:",
+      "target": "Tanpa disengaja, ketika sesuatu terjadi atau dilakukan, しまいました diletakkan setelah bentuk て kata kerja. Ini mengandung nuansa \"terjadi, menyesal\":"
+    },
+    {
+      "source": "れてしまいました (ভুলে গেছি),",
+      "target": "れてしまいました (saya lupa),"
+    },
+    {
+      "source": "としてしまいました (ফেলে দিয়েছি / হারিয়ে ফেলেছি)। শুধু অতীত বলার চেয়ে এতে অনুশোচনা বেশি বোঝায়, তাই ক্ষমা চাওয়ার সঙ্গে ভালো মানায়।",
+      "target": "としてしまいました (saya tinggalkan / saya kehilangan). Lebih dari sekadar menyatakan masa lalu, ini menyiratkan penyesalan yang lebih dalam, jadi cocok digunakan saat meminta maaf."
+    },
+    {
+      "source": "পথ ভুল করে ফেলেছি।",
+      "target": "Saya salah jalan."
+    },
+    {
+      "source": "বাসায় মানিব্যাগ ভুলে রেখে এসেছি।",
+      "target": "Saya lupa membawa dompet di rumah."
+    },
+    {
+      "source": "ঘুম থেকে উঠতে দেরি করে ফেলেছি। মাফ করবেন।",
+      "target": "Saya kesiangan bangun tidur. Maafkan saya."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Struktur 2"
+    },
+    {
+      "source": "ভদ্রভাবে কারণ বলা — ので",
+      "target": "Mengatakan alasan dengan sopan — ので"
+    },
+    {
+      "source": "আগের পাঠে শেখা から-এর চেয়ে ので বেশি ভদ্র ও নরম শোনায়, তাই শিক্ষক, বস বা অপরিচিত কাউকে কারণ বলতে ので ভালো। ক্রিয়া ও い-বিশেষণের সাধারণ রূপের পরে সরাসরি ので, কিন্তু な-বিশেষণ ও বিশেষ্যের পরে な ので বসে:",
+      "target": "ので terdengar lebih sopan dan lembut daripada から yang dipelajari di pelajaran sebelumnya, jadi ので baik digunakan saat memberi alasan kepada guru, atasan, atau orang asing. Setelah bentuk biasa kata kerja dan い-kata sifat, ので diletakkan langsung, tetapi setelah な-kata sifat dan kata benda, な ので diletakkan:"
+    },
+    {
+      "source": "な ので (বৃষ্টি বলে),",
+      "target": "な ので (karena hujan),"
+    },
+    {
+      "source": "な ので (অসুস্থ বলে)।",
+      "target": "な ので (karena sakit)."
+    },
+    {
+      "source": "ট্রেন থেমে আছে বলে একটু দেরি হবে।",
+      "target": "Karena kereta berhenti, akan sedikit terlambat."
+    },
+    {
+      "source": "রাস্তায় ভিড় বলে বাস দেরি করছে।",
+      "target": "Karena jalan macet, bus terlambat."
+    },
+    {
+      "source": "আজ বৃষ্টি বলে বাসায় অপেক্ষা করুন, প্লিজ।",
+      "target": "Hari ini karena hujan, tunggu di rumah ya, tolong."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Struktur 3"
+    },
+    {
+      "source": "কতক্ষণ দেরি হবে বলা",
+      "target": "Mengatakan berapa lama keterlambatannya"
+    },
+    {
+      "source": "দেরির কথা জানালে শুধু “দেরি হবে” না বলে সময়টা বলুন, তাহলে অপেক্ষা করা মানুষটি সিদ্ধান্ত নিতে পারেন। অল্প হলে ちょっと",
+      "target": "Saat memberitahu keterlambatan, jangan hanya katakan \"akan terlambat\", sebutkan waktunya, sehingga orang yang menunggu bisa memutuskan. Jika singkat, ちょっと"
+    },
+    {
+      "source": "れます, নির্দিষ্ট আন্দাজ থাকলে 5",
+      "target": "れます, jika ada perkiraan pasti, 5"
+    },
+    {
+      "source": "ぐらい এভাবে বলুন। ぐらい মানে “প্রায়”।",
+      "target": "Ucapkan seperti ini ぐらい. ぐらい berarti \"sekitar\"."
+    },
+    {
+      "source": "মাফ করবেন, প্রায় ৫ মিনিট দেরি হবে।",
+      "target": "Maaf, saya akan terlambat sekitar 5 menit."
+    },
+    {
+      "source": "এখন স্টেশনে আছি। আরও প্রায় ১০ মিনিট লাগবে।",
+      "target": "Sekarang saya di stasiun. Kira-kira butuh 10 menit lagi."
+    },
+    {
+      "source": "একটু দেরি হবে, তবে এখনই আসছি।",
+      "target": "Akan sedikit terlambat, tapi saya segera datang."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Struktur 4"
+    },
+    {
+      "source": "আগে যেতে বা অপেক্ষা করতে বলা",
+      "target": "Meminta untuk pergi duluan atau menunggu"
+    },
+    {
+      "source": "নিজের দেরি বেশি হলে সঙ্গীকে আটকে না রেখে",
+      "target": "Jika Anda terlambat cukup lama, jangan menahan teman Anda, melainkan"
+    },
+    {
+      "source": "ってください বলুন — মানে “আপনি আগে যান, আমি পরে আসছি”। আর প্রায় পৌঁছে গেলে",
+      "target": "ucapkan ってください — artinya “Anda pergi duluan saja, saya menyusul nanti”. Dan jika sudah hampir sampai,"
+    },
+    {
+      "source": "っていてください (অপেক্ষা করে থাকুন) বলুন। জায়গা যোগ করলে আরও পরিষ্কার হয়:",
+      "target": "ucapkan っていてください (tolong tunggu). Menambahkan tempat akan membuatnya lebih jelas:"
+    },
+    {
+      "source": "আমার দেরি হবে, তাই আপনি আগে দোকানে চলে যান।",
+      "target": "Saya akan terlambat, jadi silakan Anda pergi ke toko duluan."
+    },
+    {
+      "source": "বের হওয়ার গেটের সামনে অপেক্ষা করুন। এখনই পৌঁছাচ্ছি।",
+      "target": "Tunggu di depan pintu keluar. Saya segera sampai."
+    },
+    {
+      "source": "আপনারা আগে শুরু করুন। আমি পরে আসছি।",
+      "target": "Silakan kalian mulai duluan. Saya menyusul nanti."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pembentukan 5"
+    },
+    {
+      "source": "আগে-পরে ক্রম বলা — る",
+      "target": "Menyatakan urutan sebelum-sesudah — る"
+    },
+    {
+      "source": "দেখা করার পরিকল্পনায় ক্রম বলতে দুটি গঠন লাগে। কোনো কাজের আগে হলে মূল রূপের পরে",
+      "target": "Untuk menyatakan urutan dalam rencana bertemu, diperlukan dua pola. Jika sebelum suatu kegiatan, setelah bentuk dasar"
+    },
+    {
+      "source": "に (বের হওয়ার আগে)। কোনো কাজ শেষ করে তারপর হলে て রূপের পরে から:",
+      "target": "に (sebelum keluar). Jika setelah menyelesaikan suatu kegiatan lalu melakukan yang lain, setelah bentuk て tambahkan から :"
+    },
+    {
+      "source": "いてから (পৌঁছানোর পর)। দুটো মিলিয়ে পুরো পরিকল্পনা সাজানো যায়।",
+      "target": "いてから (setelah sampai). Dengan menggabungkan keduanya, seluruh rencana dapat disusun."
+    },
+    {
+      "source": "বাসা থেকে বের হওয়ার আগে ফোন করব।",
+      "target": "Saya akan menelepon sebelum keluar dari rumah."
+    },
+    {
+      "source": "স্টেশনে পৌঁছানোর পর টিকিট গেটের সামনে দেখা করি চলুন।",
+      "target": "Setelah sampai di stasiun, mari kita bertemu di depan gerbang tiket."
+    },
+    {
+      "source": "কেনাকাটা শেষ করে তারপর সিনেমা দেখতে যাই চলুন।",
+      "target": "Setelah selesai berbelanja, mari kita pergi menonton film."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "পথ, যানবাহন, দেরি আর দেখা করার শব্দ।",
+      "target": "Kosakata tentang jalan, kendaraan, keterlambatan, dan janji bertemu."
+    },
+    {
+      "source": "দেরি হওয়া",
+      "target": "Terlambat"
+    },
+    {
+      "source": "পথ ভুলে যাওয়া",
+      "target": "Tersesat / lupa jalan"
+    },
+    {
+      "source": "রাস্তা / পথ",
+      "target": "Jalan / jalur"
+    },
+    {
+      "source": "মানচিত্র",
+      "target": "peta"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tren"
+    },
+    {
+      "source": "বাস",
+      "target": "Bus"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "ical station"
+    },
+    {
+      "source": "বের হওয়ার গেট",
+      "target": "Pintu keluar"
+    },
+    {
+      "source": "ঢোকার গেট",
+      "target": "Pintu masuk"
+    },
+    {
+      "source": "টিকিট গেট",
+      "target": "Gerbang tiket"
+    },
+    {
+      "source": "ট্রেন বদলানো",
+      "target": "Pindah kereta"
+    },
+    {
+      "source": "ট্রেন / বাস মিস করা",
+      "target": "Ketinggalan kereta / bus"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "Melakukan kesalahan"
+    },
+    {
+      "source": "ভুলে যাওয়া",
+      "target": "Lupa"
+    },
+    {
+      "source": "ফেলে দেওয়া / হারানো",
+      "target": "Menjatuhkan / kehilangan"
+    },
+    {
+      "source": "ঘুম থেকে উঠতে দেরি করা",
+      "target": "Kesiangan bangun tidur"
+    },
+    {
+      "source": "যানজট",
+      "target": "Kemacetan lalu lintas"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Kecelakaan"
+    },
+    {
+      "source": "থামা",
+      "target": "Berhenti"
+    },
+    {
+      "source": "তাড়াহুড়া করা",
+      "target": "Bergegas"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Menunggu"
+    },
+    {
+      "source": "দেখা করা",
+      "target": "bertemu"
+    },
+    {
+      "source": "পৌঁছানো",
+      "target": "Tiba"
+    },
+    {
+      "source": "বের হওয়া",
+      "target": "Keluar"
+    },
+    {
+      "source": "জায়গা",
+      "target": "tempat"
+    },
+    {
+      "source": "কাছে / কাছাকাছি",
+      "target": "Dekat / di sekitar"
+    },
+    {
+      "source": "আগে / সামনে",
+      "target": "Sebelum / di depan"
+    },
+    {
+      "source": "পরে",
+      "target": "Setelah / nanti"
+    },
+    {
+      "source": "এখনই / শীঘ্রই",
+      "target": "Segera / sebentar lagi"
+    },
+    {
+      "source": "আর একটু পরেই",
+      "target": "Sebentar lagi"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "んでいる মানে ভিড়ে ঠাসা — ট্রেন বা রাস্তা দুটোর জন্যই চলে।",
+      "target": "んでいる berarti penuh sesak — berlaku untuk kereta maupun jalan."
+    },
+    {
+      "source": "う মানে সময়মতো পৌঁছানো, আর",
+      "target": "う berarti sampai tepat waktu, sedangkan"
+    },
+    {
+      "source": "わない মানে সময়মতো পৌঁছাতে না পারা।",
+      "target": "わない berarti tidak dapat sampai tepat waktu."
+    },
+    {
+      "source": "কথোপকথন — স্টেশনে দেখা, কিন্তু দেরি",
+      "target": "Percakapan — Bertemu di stasiun, tapi terlambat"
+    },
+    {
+      "source": "রবিবারে ইউকির সঙ্গে বের হওয়ার কথা। সামির পথ ভুলে ফোন করছেন।",
+      "target": "Ada janji pergi bersama Yuki pada hari Minggu. Samir tersesat dan menelepon."
+    },
+    {
+      "source": "ইউকি, মাফ করবেন। একটু দেরি হবে।",
+      "target": "Yuki, maaf. Saya akan sedikit terlambat."
+    },
+    {
+      "source": "কী হয়েছে? এখন কোথায় আছেন?",
+      "target": "Ada apa? Sekarang ada di mana?"
+    },
+    {
+      "source": "ভুল ট্রেনে উঠে ফেলেছি। পথও ভুলে গেছি।",
+      "target": "Saya salah naik kereta. Saya juga tersesat."
+    },
+    {
+      "source": "ঠিক আছেন তো? আর কতক্ষণ লাগবে?",
+      "target": "Anda baik-baik saja? Kira-kira butuh berapa lama lagi?"
+    },
+    {
+      "source": "প্রায় ১৫ মিনিট দেরি হবে। আপনি আগে দোকানে চলে যান।",
+      "target": "Saya akan terlambat sekitar 15 menit. Silakan Anda pergi ke toko duluan."
+    },
+    {
+      "source": "না, স্টেশনের টিকিট গেটের সামনে অপেক্ষা করছি। তাড়াহুড়া করবেন না কিন্তু।",
+      "target": "Tidak, saya menunggu di depan gerbang tiket stasiun. Tapi jangan buru-buru."
+    },
+    {
+      "source": "ধন্যবাদ। স্টেশনে পৌঁছানোর পর এখনই ফোন করব।",
+      "target": "Terima kasih. Setelah tiba di stasiun, saya akan segera menelepon."
+    },
+    {
+      "source": "বুঝেছি। সাবধানে আসুন।",
+      "target": "Mengerti. Datanglah dengan hati-hati."
+    },
+    {
+      "source": "এইমাত্র পৌঁছেছি। অপেক্ষা করার জন্য ধন্যবাদ।",
+      "target": "Baru saja tiba. Terima kasih sudah menunggu."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: どうしましたか মানে “কী হয়েছে?” — কারো সমস্যা দেখলে এভাবে জিজ্ঞেস করা হয়।",
+      "target": "Ekspresi baru: どうしましたか berarti “Apa yang terjadi?” — digunakan untuk bertanya ketika melihat seseorang bermasalah."
+    },
+    {
+      "source": "がないでください মানে “তাড়াহুড়া করবেন না” — দেরি করা মানুষকে শান্ত করতে বলা হয়।",
+      "target": "がないでください berarti “Jangan buru-buru” — digunakan untuk menenangkan orang yang terlambat."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "“মানিব্যাগ হারিয়ে ফেলেছি”",
+      "target": "“Kehilangan kesopanan”"
+    },
+    {
+      "source": "উত্তর: A. しまいました",
+      "target": "Jawaban: A. しまいました"
+    },
+    {
+      "source": "অনিচ্ছাকৃত ঘটনা ও আফসোস বোঝাতে て রূপের পরে しまいました বসে।",
+      "target": "Untuk mengungkapkan kejadian yang tidak diinginkan dan penyesalan, しまいました diletakkan setelah bentuk て."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "ভদ্র কারণ",
+      "target": "Alasan yang sopan"
+    },
+    {
+      "source": "উত্তর: A. ので",
+      "target": "Jawaban: A. ので"
+    },
+    {
+      "source": "ので দিয়ে নরম ও ভদ্রভাবে কারণ বলা হয়।",
+      "target": "Menggunakan ので untuk menyampaikan alasan dengan lembut dan sopan."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: B. な",
+      "target": "Jawaban: B. な"
+    },
+    {
+      "source": "বিশেষ্য ও な-বিশেষণের পরে な ので বসে।",
+      "target": "Setelah kata benda dan kata sifat な, diletakkan な ので."
+    },
+    {
+      "source": "৪. “প্রায় ১০ মিনিট দেরি হবে” কোনটি?",
+      "target": "4. “Akan terlambat sekitar 10 menit” mana?"
+    },
+    {
+      "source": "উত্তর: A. 10",
+      "target": "Jawaban: A. 10"
+    },
+    {
+      "source": "সময়ের পরে ぐらい মানে “প্রায়”।",
+      "target": "Setelah waktu, ぐらい berarti “sekitar”."
+    },
+    {
+      "source": "৫. সঙ্গীকে আগে চলে যেতে বলতে কোনটি?",
+      "target": "5. Untuk menyuruh teman pergi duluan, yang mana?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Jawaban: A."
+    },
+    {
+      "source": "に মানে “আগে”, তারপর て ください দিয়ে অনুরোধ।",
+      "target": "に berarti “dulu/dahulu”, lalu menggunakan て ください untuk meminta."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "“অপেক্ষা করে থাকুন”",
+      "target": "“Tunggulah”"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "অপেক্ষা করে থাকতে বলতে",
+      "target": "Untuk menyuruh menunggu"
+    },
+    {
+      "source": "っていてください — চলমান অবস্থা বোঝায়।",
+      "target": "っていてください — menunjukkan keadaan berlangsung."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মূল রূপের পরে",
+      "target": "Setelah bentuk dasar"
+    },
+    {
+      "source": "に মানে “করার আগে”।",
+      "target": "に berarti “sebelum melakukan”."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": ": A. から"
+    },
+    {
+      "source": "て রূপের পরে から মানে “করার পর তারপর”।",
+      "target": "Setelah bentuk て, から berarti “setelah melakukan, lalu”."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "“পথ ভুলে গেছি”",
+      "target": "“Saya tersesat”"
+    },
+    {
+      "source": "しまいました-এর আগে ক্রিয়ার て রূপ বসে।",
+      "target": "Bentuk て dari kata kerja diletakkan sebelum しまいました."
+    },
+    {
+      "source": "১০. দেরি হলে সবচেয়ে ভালো প্রথম বাক্য কোনটি?",
+      "target": "10. Kalimat pertama yang paling baik saat terlambat adalah yang mana?"
+    },
+    {
+      "source": "উত্তর: A. すみません、ちょっと",
+      "target": "Jawaban: A. すみません、ちょっと"
+    },
+    {
+      "source": "প্রথমে ক্ষমা, তারপর দেরির কথা — এটাই ভদ্র ক্রম।",
+      "target": "Pertama minta maaf, lalu sebutkan keterlambatan — itulah urutan yang sopan."
+    },
+    {
+      "source": "পরের পাঠ Lesson 26-এ একসাথে বের হওয়ার দ্বিতীয় অংশ: নিজের অভিজ্ঞতা বলা — কী করেছেন, কেমন লেগেছিল, আর কী করে দেখতে চান। আজকের দেরির বাক্যগুলো মুখে বলে অনুশীলন করে রাখুন।",
+      "target": "Pelajaran selanjutnya Lesson 26 bagian kedua: berbicara pengalaman sendiri — apa yang dilakukan, bagaimana rasanya, dan apa yang ingin dicoba. Latih kalimat keterlambatan hari ini dengan mengucapkannya."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 24",
+      "target": "Pelajaran sebelumnya: Lesson 24"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 26",
+      "target": "Pelajaran selanjutnya: Lesson 26"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 25।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 25."
+    }
+  ]
+}

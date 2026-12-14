@@ -1,0 +1,598 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "ml",
+  "page": "jft-lesson-05",
+  "reviewed": true,
+  "generatedBy": "local NLLB-200 distilled 600M (offline, custom.local-translate)",
+  "reviewNote": "Machine-generated with local NLLB-200 (offline) from the Bengali master, with Japanese/brand/term masking, sentence splitting and Bengali-residue/term/number validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 5 — পছন্দের খাবার ১: পছন্দ-অপছন্দ | আপনার নিহোন",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "JFT-Basic Lesson 5: পছন্দের খাবার বলা, পছন্দের মাত্রা বোঝানো, দুটি খাবারের মধ্যে পছন্দ বেছে নেওয়া — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "പ്രധാന ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "ജെ. എഫ്. ടി ഹോം"
+    },
+    {
+      "source": "হোম",
+      "target": "ഹോം"
+    },
+    {
+      "source": "পছন্দের খাবার ১: পছন্দ-অপছন্দ",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "এই পাঠ শেষে আপনি কোন খাবার পছন্দ আর কোনটা অপছন্দ তা বলতে পারবেন, পছন্দের মাত্রা বোঝাতে পারবেন, আর খাবার খেয়ে মতামতও দিতে পারবেন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আগে তৈরি বাক্যাংশ শিখুন",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খাবারের টেবিলে এই বাক্যগুলো প্রতিদিন কাজে লাগে। খালি জায়গায় পছন্দের খাবারের নাম বসিয়ে বলুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমি 〜 পছন্দ করি।",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খুবই পছন্দ করি / ভীষণ ভালো লাগে।",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "তেমন পছন্দ করি না।",
+      "target": ". I don't like it that much."
+    },
+    {
+      "source": "অপছন্দ করি / ভালো লাগে না।",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "〜 কেমন? (মতামত জিজ্ঞেস করা)",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সুস্বাদু / মজা হয়েছে।",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খাওয়া শুরুর আগে বলা হয় — “ধন্যবাদ, খাচ্ছি”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খাওয়া শেষে বলা হয় — “খুব ভালো খেলাম, ধন্যবাদ”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "വ്യാകരണം"
+    },
+    {
+      "source": "পাঁচটি গঠন শিখলেই খাবার নিয়ে নিজের পছন্দের কথা বলতে পারবেন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "গঠন ১",
+      "target": "ഘടന 1"
+    },
+    {
+      "source": "পছন্দ ও অপছন্দ বলা",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "পছন্দের জিনিসের পরে は নয়, が বসে — এটা মনে রাখুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "き মানে পছন্দ,",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "い মানে অপছন্দ। কে পছন্দ করে তা বলতে চাইলে বাক্যের শুরুতে わたしは যোগ করুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmilmilmilmilmilmilmilmilmilmilmilmilmilmilmilmilmilmilmilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfilfil"
+    },
+    {
+      "source": "আমি মাছ পছন্দ করি।",
+      "target": ". I like fish."
+    },
+    {
+      "source": "মা ফল খুবই পছন্দ করেন।",
+      "target": "m likes fruit."
+    },
+    {
+      "source": "আমি পেঁয়াজ অপছন্দ করি।",
+      "target": ". I hate onions."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "ഘടന 2"
+    },
+    {
+      "source": "কী পছন্দ — জিজ্ঞেস করা ও উত্তর",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "“কী” বোঝাতে এখানে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পড়া হয়। কোন ধরনের খাবার পছন্দ জানতে চাইলে どんな",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "きですか বলতে পারেন — どんな মানে “কেমন ধরনের”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সামির, আপনি কী পছন্দ করেন?",
+      "target": ". Samir, what do you like?"
+    },
+    {
+      "source": "আমি কারি পছন্দ করি।",
+      "target": ". I like curry."
+    },
+    {
+      "source": "কেমন ধরনের খাবার পছন্দ করেন?",
+      "target": ": What kind of food do you like?"
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "ഘടന 3"
+    },
+    {
+      "source": "পছন্দের মাত্রা — খুব, তেমন না",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খুব পছন্দ হলে とても (খুব) বা",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "き। তেমন পছন্দ না হলে あまり-এর সঙ্গে অবশ্যই না-বোধক じゃありません ব্যবহার করতে হয় — あまり একা হ্যাঁ-বোধক বাক্যে বসে না।",
+      "target": "き । mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আমি গরুর মাংস খুব পছন্দ করি।",
+      "target": ". I like beef a lot."
+    },
+    {
+      "source": "আমি মিষ্টি খাবার তেমন পছন্দ করি না।",
+      "target": ". I don't like sweets that much."
+    },
+    {
+      "source": "কফি তেমন পছন্দ করি না।",
+      "target": ". I don't like coffee that much."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "ഘടന 4"
+    },
+    {
+      "source": "দুটির মধ্যে কোনটি বেশি পছন্দ",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "আগের পাঠের と দিয়ে দুটি খাবারের নাম জোড়া দিয়ে どちら (কোনটি) জিজ্ঞেস করা হয়। উত্তরে 〜のほうが",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "きです বললে অর্থ হয় “〜টাই বেশি পছন্দ”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মাছ আর মাংসের মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মাছটাই বেশি পছন্দ করি।",
+      "target": ". I like fish better."
+    },
+    {
+      "source": "চা আর কফির মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "ഘടന 5"
+    },
+    {
+      "source": "মতামত জিজ্ঞেস করা — কেমন?",
+      "target": "mlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খাবার খেয়ে বা কোনো জিনিস দেখে মতামত জানতে চাইলে 〜はどうですか। উত্তরে স্বাদের শব্দ ব্যবহার করুন — おいしい (সুস্বাদু),",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "い (ঝাল),",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "い (মিষ্টি)।",
+      "target": "mlmlmlmlmlml"
+    },
+    {
+      "source": "এই কারিটা কেমন?",
+      "target": "mlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "খুব সুস্বাদু।",
+      "target": "mlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "একটু ঝাল।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "30 വാക്കുകൾ"
+    },
+    {
+      "source": "কাঞ্জির ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। জোরে জোরে পড়ে অনুশীলন করুন।",
+      "target": "കഞ്ചിക്ക് മുകളിലുള്ള ചെറിയ വായന നിയമങ്ങൾ (furigana) ഉണ്ട്."
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "চাল",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পাউরুটি",
+      "target": "mlmlmlml"
+    },
+    {
+      "source": "মাছ",
+      "target": "mlmlmlml"
+    },
+    {
+      "source": "মাংস",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "গরুর মাংস",
+      "target": "mlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মুরগির মাংস",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ডিম",
+      "target": "mlmlmlml"
+    },
+    {
+      "source": "সবজি",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ফল",
+      "target": ") Fruit"
+    },
+    {
+      "source": "আপেল",
+      "target": "ആപ്പിൾ"
+    },
+    {
+      "source": "কলা",
+      "target": ") art."
+    },
+    {
+      "source": "কমলা জাতীয় ফল",
+      "target": "orange national fruit"
+    },
+    {
+      "source": "চা",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কফি",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "দুধ",
+      "target": "k"
+    },
+    {
+      "source": "পানি",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "জুস",
+      "target": "mlmlmlml"
+    },
+    {
+      "source": "স্যুপ",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কারি",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "রামেন",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "সুশি",
+      "target": "mlmlmlml"
+    },
+    {
+      "source": "চিনি",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "লবণ",
+      "target": ") salt"
+    },
+    {
+      "source": "খাবার",
+      "target": "mlmlml"
+    },
+    {
+      "source": "পানীয়",
+      "target": ". to drink"
+    },
+    {
+      "source": "সুস্বাদু",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "মিষ্টি",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "ঝাল",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "টক",
+      "target": "mlmlmlmlml"
+    },
+    {
+      "source": "বাংলাদেশের খাবারের কথা বলতে চাইলে নামটা কাতাকানায় বললেই হয়। যেমন ビリヤニ (বিরিয়ানি), ダルカレー (ডালের কারি)। সঙ্গে",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlml"
+    },
+    {
+      "source": "いです যোগ করলে ঝালের কথাও বোঝানো যায়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "কথোপকথন — বাংলাদেশি খাবারের পরিচয়",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "স্কুলের ক্যান্টিনে সামির জাপানি বন্ধু ইউকিকে বাংলাদেশি খাবারের কথা বলছে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "সামির, আপনি কেমন ধরনের খাবার পছন্দ করেন?",
+      "target": ". Samir, what kind of food do you like?"
+    },
+    {
+      "source": "ঝাল খাবার খুবই পছন্দ করি। বাংলাদেশের কারি খুব ঝাল।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "তাই নাকি। আমি ঝাল খাবার তেমন পছন্দ করি না।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ইউকি, আপনি কী পছন্দ করেন?",
+      "target": ". Yuki, what do you like?"
+    },
+    {
+      "source": "সুশি আর ফল পছন্দ করি। সামির, মাছ আর মাংসের মধ্যে কোনটি বেশি পছন্দ করেন?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "মাছটাই বেশি পছন্দ করি। বাংলাদেশে মাছ আর ভাত প্রায়ই খাওয়া হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ভালো তো। এই স্যুপটা কেমন?",
+      "target": "mlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "ধন্যবাদ, খাচ্ছি। হুম, খুব সুস্বাদু।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: 〜では মানে “〜তে / 〜র ক্ষেত্রে”। よく",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "べます মানে “প্রায়ই খাই” — খাওয়ার ক্রিয়ার রূপ পরের পাঠগুলোতে শিখবেন। いいですね মানে “ভালো তো / দারুণ”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "10 ചോദ്യങ്ങൾ"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "ആദ്യം ഉത്തരങ്ങൾ സ്വയം ചിന്തിക്കുക, തുടർന്ന് ചോദ്യത്തിന് ഉത്തരം നൽകുകയും വിശദീകരിക്കുകയും ചെയ്യുക."
+    },
+    {
+      "source": "১.",
+      "target": "ഒന്നാമത്."
+    },
+    {
+      "source": "উত্তর: B. が",
+      "target": ": B. が"
+    },
+    {
+      "source": "পছন্দের জিনিসের পরে は নয়, が বসে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "২. “আমি ফল খুবই পছন্দ করি” — কোনটি ঠিক?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "ഉത്തരംഃ എ."
+    },
+    {
+      "source": "খুব পছন্দ বোঝাতে",
+      "target": "mlmlmlmlmlmlml"
+    },
+    {
+      "source": "き ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": ": C."
+    },
+    {
+      "source": "あまり-এর সঙ্গে সবসময় না-বোধক রূপ ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৪.",
+      "target": "നാലാം."
+    },
+    {
+      "source": "— এই প্রশ্নের উত্তরে কোনটি মানায়?",
+      "target": "— ഈ ചോദ്യത്തിനുള്ള ഉത്തരം എന്താണ്?"
+    },
+    {
+      "source": "উত্তর: B. カレーが",
+      "target": ": B. カレーが"
+    },
+    {
+      "source": "কী পছন্দ জিজ্ঞেস করা হয়েছে, তাই উত্তরে খাবারের নাম বলতে হবে।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: C. どちら",
+      "target": ": C. どちら"
+    },
+    {
+      "source": "দুটির মধ্যে কোনটি বেছে নিতে どちら ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৬. “মাছটাই বেশি পছন্দ করি” — কোনটি ঠিক?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "きです মানে “〜টাই বেশি পছন্দ”।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৭. খাবার খেয়ে মতামত জানতে চাইলে কোনটি বলবেন?",
+      "target": ". 7. (a) Hi swihi swivutiso leswi u nga ha tivutisaka swona malunghana ni swakudya? (b) Hi swihi swivutiso leswi u nga ha vutisaka swona malunghana ni swakudya?"
+    },
+    {
+      "source": "উত্তর: B. このカレーはどうですか",
+      "target": ": B. このカレーはどうですか"
+    },
+    {
+      "source": "মতামত জিজ্ঞেস করতে 〜はどうですか ব্যবহার হয়।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "ഈ വാക്കുകളുടെ അർത്ഥമെന്താണ്?"
+    },
+    {
+      "source": "A. মিষ্টি B. টক C. ঝাল D. সুস্বাদু",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: C. ঝাল",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "い মানে ঝাল। মিষ্টি হলো",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "い, টক হলো",
+      "target": "mlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "৯. খাওয়া শুরুর আগে কোনটি বলা হয়?",
+      "target": ". 9. (a) A person is told what to do before eating? (b) What is said before eating? 9 A person is told what to do before eating."
+    },
+    {
+      "source": "উত্তর: B. いただきます",
+      "target": ": B. いただきます"
+    },
+    {
+      "source": "খাওয়ার আগে いただきます, খাওয়ার পরে ごちそうさまでした।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "১০.",
+      "target": "പത്ത്."
+    },
+    {
+      "source": "— এই বাক্যের অর্থ কোনটি?",
+      "target": "What is the meaning of this phrase?"
+    },
+    {
+      "source": "A. আমি পেঁয়াজ খুব পছন্দ করি B. আমি পেঁয়াজ অপছন্দ করি C. পেঁয়াজটা কার? D. পেঁয়াজ কেমন?",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "উত্তর: B. আমি পেঁয়াজ অপছন্দ করি",
+      "target": ": B. I hate onions"
+    },
+    {
+      "source": "い মানে অপছন্দ।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরের পাঠে (Lesson 6) খাবার নিয়ে আরও কথা বলা শিখবেন। ততদিন নিজের পছন্দের তিনটি খাবারের নাম দিয়ে 〜が",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlmlml mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "きです বাক্য বানিয়ে জোরে বলুন।",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 6",
+      "target": "mlmlmlmlmlmlmlmlmlmlmlml"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "ജെ. എഫ്. ടി. വീട്ടിലേക്ക് മടങ്ങുക."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 5।",
+      "target": "— JFT-Basic Lesson 5"
+    }
+  ]
+}

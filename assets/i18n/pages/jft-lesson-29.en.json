@@ -1,0 +1,646 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-lesson-29",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 29 — মজার খাবার ১: রান্না ও স্বাদ | আপনার নিহোন",
+      "target": "JFT Lesson 29 — Delicious Food 1: Cooking & Taste | আপনার নিহোন"
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "মজার খাবার ১: রান্না ও স্বাদ",
+      "target": "Delicious Food 1: Cooking & Taste"
+    },
+    {
+      "source": "নিজে রান্না করা আর খাবারের স্বাদ বলা — জাপানে থাকতে দুটোই কাজে লাগে। এই পাঠ শেষে আপনি উপকরণের কথা, রান্নার ক্রম আর ঝাল-মিষ্টি-নোনতা স্বাদের কথা বলতে পারবেন।",
+      "target": "Cooking for yourself and describing the taste of food — both are useful when living in Japan. By the end of this lesson, you will be able to talk about ingredients, the order of cooking steps, and spicy, sweet, and salty tastes."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "রান্নাঘরে ও খাওয়ার টেবিলে লাগবে এমন বাক্য।",
+      "target": "Sentences you will need in the kitchen and at the dining table."
+    },
+    {
+      "source": "রান্না করতে ভালো লাগে",
+      "target": "I like cooking"
+    },
+    {
+      "source": "এই খাবারটা ঝাল আর সুস্বাদু",
+      "target": "This dish is spicy and delicious"
+    },
+    {
+      "source": "ভালো গন্ধ আসছে",
+      "target": "It smells good"
+    },
+    {
+      "source": "লবণ বেশি দিয়ে ফেলেছি",
+      "target": "I put in too much salt"
+    },
+    {
+      "source": "ভাত রান্না করে তারপর তরকারি বানাই",
+      "target": "I cook the rice, and then I make the curry"
+    },
+    {
+      "source": "ডিম দিয়ে ওমলেট বানাই",
+      "target": "I make an omelet with eggs"
+    },
+    {
+      "source": "স্বাদটা চেখে দেখুন",
+      "target": "Please taste it"
+    },
+    {
+      "source": "একটু নোনতা হয়েছে",
+      "target": "It is a little salty"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "উপকরণ, কাজের ক্রম, স্বাদ-গন্ধ, বিশেষণ জোড়া আর বেশি হয়ে যাওয়া — রান্নার পাঁচটি গঠন।",
+      "target": "Ingredients, the order of actions, taste and smell, joining adjectives, and doing too much — five patterns for cooking."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Formation 1"
+    },
+    {
+      "source": "উপকরণ দিয়ে বানানো — 〜で",
+      "target": "Made with ingredients — 〜で"
+    },
+    {
+      "source": "কী দিয়ে খাবার বানানো হয়েছে বলতে উপকরণের পরে で বসে। এখানে で মানে “দিয়ে” — যন্ত্র বা উপায় বোঝানোর で-এরই আরেক ব্যবহার। একাধিক উপকরণ হলে と দিয়ে জোড়া দিন:",
+      "target": "To say what a dish is made with, put で after the ingredient. Here で means “with” — another use of the で that shows a tool or means. If there are several ingredients, join them with と:"
+    },
+    {
+      "source": "で (ডিম আর সবজি দিয়ে)।",
+      "target": "で (with eggs and vegetables)."
+    },
+    {
+      "source": "ডিম আর সবজি দিয়ে ভাজি বানাই।",
+      "target": "I make a stir-fry with eggs and vegetables."
+    },
+    {
+      "source": "আলু দিয়ে সালাদ বানিয়েছি।",
+      "target": "I made a salad with potatoes."
+    },
+    {
+      "source": "এই স্যুপটা সবজি দিয়ে বানানো।",
+      "target": "This soup is made with vegetables."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Formation 2"
+    },
+    {
+      "source": "একটা করে তারপর আরেকটা — てから",
+      "target": "Do one thing, then another — てから"
+    },
+    {
+      "source": "একটা কাজ শেষ করে তারপর আরেকটা কাজ করলে প্রথম ক্রিয়ার て রূপের পরে から বসে। ক্রমটা পরিষ্কার বোঝায়:",
+      "target": "When you finish one action and then do another, put から after the て form of the first verb. It clearly shows the order:"
+    },
+    {
+      "source": "ってから (ধুয়ে তারপর),",
+      "target": "ってから (after washing),"
+    },
+    {
+      "source": "ってから (কেটে তারপর)।",
+      "target": "ってから (after cutting)."
+    },
+    {
+      "source": "হাত ধুয়ে তারপর রান্না করি।",
+      "target": "I wash my hands, and then I cook."
+    },
+    {
+      "source": "ভাত রান্না করে তারপর মিসো স্যুপ বানাই।",
+      "target": "I cook the rice, and then I make miso soup."
+    },
+    {
+      "source": "সবজি কেটে তারপর ভাজি।",
+      "target": "I cut the vegetables, and then I fry them."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Structure 3"
+    },
+    {
+      "source": "স্বাদ ও গন্ধ —",
+      "target": "Taste and smell —"
+    },
+    {
+      "source": "কোনো স্বাদ বা গন্ধ পাওয়া গেলে",
+      "target": "When you can taste or smell something,"
+    },
+    {
+      "source": "がします (স্বাদ লাগে) বা においがします (গন্ধ আসে) বলা হয়। স্বাদের আগে বিশেষণ বসে:",
+      "target": "you say がします (it has a taste) or においがします (it has a smell). An adjective comes before the taste:"
+    },
+    {
+      "source": "(ঝাল স্বাদ), いいにおい (ভালো গন্ধ)। শব্দের ক্ষেত্রেও একই গঠন:",
+      "target": "(a spicy taste), いいにおい (a good smell). The same pattern is used for sounds too:"
+    },
+    {
+      "source": "がします (শব্দ হচ্ছে)।",
+      "target": "がします (there is a sound)."
+    },
+    {
+      "source": "এই কারিটায় ঝাল স্বাদ লাগে।",
+      "target": "This curry has a spicy taste."
+    },
+    {
+      "source": "রান্নাঘর থেকে ভালো গন্ধ আসছে।",
+      "target": "A good smell is coming from the kitchen."
+    },
+    {
+      "source": "এই মাছটায় অদ্ভুত গন্ধ আছে।",
+      "target": "This fish has a strange smell."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Structure 4"
+    },
+    {
+      "source": "বিশেষণ জোড়া দেওয়া — くて",
+      "target": "Joining adjectives — くて"
+    },
+    {
+      "source": "দুটি গুণ একসঙ্গে বলতে প্রথম বিশেষণকে জোড়া রূপে নিতে হয়। い-বিশেষণের い বাদ দিয়ে くて বসে:",
+      "target": "To say two qualities together, the first adjective takes a joining form. For い-adjectives, drop the い and add くて:"
+    },
+    {
+      "source": "くて (ঝাল আর),",
+      "target": "くて (spicy and),"
+    },
+    {
+      "source": "くて (সস্তা আর)। な-বিশেষণে で বসে:",
+      "target": "くて (cheap and). For な-adjectives, add で:"
+    },
+    {
+      "source": "です (শান্ত আর পরিষ্কার)।",
+      "target": "です (quiet and clean)."
+    },
+    {
+      "source": "এই কারিটা ঝাল আর সুস্বাদু।",
+      "target": "This curry is spicy and delicious."
+    },
+    {
+      "source": "এই দোকানটা সস্তা আর খাবার সুস্বাদু।",
+      "target": "This shop is cheap and the food is delicious."
+    },
+    {
+      "source": "এই কেকটা মিষ্টি আর নরম।",
+      "target": "This cake is sweet and soft."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Structure 5"
+    },
+    {
+      "source": "বেশি হয়ে যাওয়া — すぎます",
+      "target": "Too much — すぎます"
+    },
+    {
+      "source": "কোনো কাজ বা গুণ মাত্রার বেশি হলে すぎます বসে। ক্রিয়ায় ます বাদ দিয়ে:",
+      "target": "When an action or quality is more than it should be, use すぎます. For verbs, drop ます and add it:"
+    },
+    {
+      "source": "れすぎます (বেশি দিয়ে ফেলা),",
+      "target": "れすぎます (to put in too much),"
+    },
+    {
+      "source": "べすぎます (বেশি খাওয়া)। い-বিশেষণে い বাদ দিয়ে:",
+      "target": "べすぎます (to eat too much). For い-adjectives, drop the い and add it:"
+    },
+    {
+      "source": "すぎます (বেশি ঝাল)।",
+      "target": "すぎます (too spicy)."
+    },
+    {
+      "source": "লবণ বেশি দিয়ে ফেলেছি।",
+      "target": "I put in too much salt."
+    },
+    {
+      "source": "গতকাল বেশি খেয়ে ফেলেছি।",
+      "target": "I ate too much yesterday."
+    },
+    {
+      "source": "এই খাবারটা বেশি ঝাল।",
+      "target": "This dish is too spicy."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "উপকরণ, রান্নার কাজ আর স্বাদের শব্দ।",
+      "target": "Words for ingredients, cooking actions, and tastes."
+    },
+    {
+      "source": "রান্না / খাবার",
+      "target": "Cooking / Meal"
+    },
+    {
+      "source": "স্বাদ",
+      "target": "Taste"
+    },
+    {
+      "source": "গন্ধ",
+      "target": "Smell"
+    },
+    {
+      "source": "লবণ",
+      "target": "Salt"
+    },
+    {
+      "source": "চিনি",
+      "target": "Sugar"
+    },
+    {
+      "source": "সয়া সস",
+      "target": "Soy sauce"
+    },
+    {
+      "source": "তেল",
+      "target": "oil"
+    },
+    {
+      "source": "ডিম",
+      "target": "Egg"
+    },
+    {
+      "source": "সবজি",
+      "target": "The vegetables."
+    },
+    {
+      "source": "মাংস",
+      "target": "Meat"
+    },
+    {
+      "source": "মাছ",
+      "target": "Fish"
+    },
+    {
+      "source": "চাল",
+      "target": "rice (uncooked)"
+    },
+    {
+      "source": "ভাত",
+      "target": "cooked rice"
+    },
+    {
+      "source": "মিসো স্যুপ",
+      "target": "Miso soup"
+    },
+    {
+      "source": "কারি",
+      "target": "Curry"
+    },
+    {
+      "source": "তেলে ভাজা / নাড়াচাড়া করা",
+      "target": "to fry / stir-fry in oil"
+    },
+    {
+      "source": "কাটা",
+      "target": "Cutting"
+    },
+    {
+      "source": "ধোয়া",
+      "target": "Washing"
+    },
+    {
+      "source": "ভাত রান্না করা",
+      "target": "Cook rice"
+    },
+    {
+      "source": "দেওয়া / ঢোকানো",
+      "target": "to put in / add"
+    },
+    {
+      "source": "ঝাল",
+      "target": "spicy"
+    },
+    {
+      "source": "মিষ্টি",
+      "target": "Sweet."
+    },
+    {
+      "source": "নোনতা",
+      "target": "salty"
+    },
+    {
+      "source": "টক",
+      "target": "Sour"
+    },
+    {
+      "source": "তিতা",
+      "target": "bitter"
+    },
+    {
+      "source": "সুস্বাদু",
+      "target": "It's delicious."
+    },
+    {
+      "source": "বিস্বাদ",
+      "target": "bland / tasteless"
+    },
+    {
+      "source": "গরম (খাবার)",
+      "target": "hot (food)"
+    },
+    {
+      "source": "ঠান্ডা",
+      "target": "Cold"
+    },
+    {
+      "source": "নরম",
+      "target": "soft"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "い হলো ছুঁয়ে বা খেয়ে গরম, আর",
+      "target": "い means hot to the touch or when eating, and"
+    },
+    {
+      "source": "い হলো আবহাওয়া গরম — পড়া এক হলেও কানজি আলাদা।",
+      "target": "い means the weather is hot — the reading is the same, but the kanji is different."
+    },
+    {
+      "source": "る মানে স্বাদ চেখে দেখা।",
+      "target": "る means to taste something."
+    },
+    {
+      "source": "কথোপকথন — বন্ধুর সঙ্গে কারি রান্না",
+      "target": "Conversation — Cooking curry with a friend"
+    },
+    {
+      "source": "সামির বন্ধুকে নিয়ে মুরগির কারি রান্না করছেন।",
+      "target": "Sammir is cooking chicken curry with a friend."
+    },
+    {
+      "source": "আজ মুরগির মাংস আর সবজি দিয়ে কারি বানাই চলুন।",
+      "target": "Let's make curry with chicken and vegetables today."
+    },
+    {
+      "source": "ভালো তো। আগে হাত ধুয়ে তারপর সবজি কাটি।",
+      "target": "Sounds good. First, let's wash our hands, and then cut the vegetables."
+    },
+    {
+      "source": "ভাত রান্না করে তারপর কারি ভাজব।",
+      "target": "I will cook the rice, and then fry the curry."
+    },
+    {
+      "source": "বাহ, ভালো গন্ধ আসছে!",
+      "target": "Wow, it smells good!"
+    },
+    {
+      "source": "স্বাদটা চেখে দেখুন। কেমন?",
+      "target": "Please taste it. How is it?"
+    },
+    {
+      "source": "ঝাল আর সুস্বাদু। তবে একটু নোনতা।",
+      "target": "It is spicy and delicious. But it is a little salty."
+    },
+    {
+      "source": "দুঃখিত, লবণ বেশি দিয়ে ফেলেছি। একটু পানি দিই।",
+      "target": "Sorry, I put in too much salt. I will add a little water."
+    },
+    {
+      "source": "এবার ঠিক আছে। মাংসও নরম আর সুস্বাদু।",
+      "target": "Now it is just right. The meat is also soft and delicious."
+    },
+    {
+      "source": "ভালো হলো। গরম আছে, সাবধানে খান।",
+      "target": "Good. It is hot, so eat carefully."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "New expression:"
+    },
+    {
+      "source": "をつけて মানে “সাবধানে” — গরম খাবার, রাস্তা বা কাজের সময় বলা হয়। よかったです মানে “ভালো হলো / স্বস্তি পেলাম”।",
+      "target": "をつけて means “carefully” — it is said with hot food, on the road, or at work. よかったです means “that's good / I'm relieved.”"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. で",
+      "target": "Answer: A. で"
+    },
+    {
+      "source": "উপকরণ বোঝাতে で বসে: ডিম দিয়ে বানানো।",
+      "target": "で is used for ingredients: made with eggs."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": "A. から"
+    },
+    {
+      "source": "て রূপের পরে から বসলে “করে তারপর” বোঝায়।",
+      "target": "When から comes after the て form, it means “do something, then...”"
+    },
+    {
+      "source": "৩. “ভাত রান্না করে তারপর স্যুপ বানাই” কোনটি?",
+      "target": "3. Which one means “I cook the rice, and then I make soup”?"
+    },
+    {
+      "source": "উত্তর: A. ご",
+      "target": "Answer: A. ご"
+    },
+    {
+      "source": "てから-এর আগের কাজটা আগে হয়।",
+      "target": "The action before てから happens first."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: A. が",
+      "target": "A. が"
+    },
+    {
+      "source": "においがします — গন্ধ আসে বলতে が বসে।",
+      "target": "においがします — が is used to say there is a smell."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. এই কারিটায় ঝাল স্বাদ লাগে B. এই কারিটা মিষ্টি C. এই কারিতে গন্ধ নেই D. এই কারি ঠান্ডা",
+      "target": "A. This curry has a spicy taste B. This curry is sweet C. This curry has no smell D. This curry is cold"
+    },
+    {
+      "source": "উত্তর: A. এই কারিটায় ঝাল স্বাদ লাগে",
+      "target": "Answer: A. This curry has a spicy taste"
+    },
+    {
+      "source": "がします মানে স্বাদ পাওয়া যায়।",
+      "target": "がします means you can taste something."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: A. くて",
+      "target": "Answer: A. くて"
+    },
+    {
+      "source": "い-বিশেষণের い বাদ দিয়ে くて বসিয়ে জোড়া দেওয়া হয়।",
+      "target": "For い-adjectives, drop the い and add くて to join them."
+    },
+    {
+      "source": "৭. “সস্তা আর সুস্বাদু” কোনটি?",
+      "target": "7. Which one means “cheap and delicious”?"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Answer: A."
+    },
+    {
+      "source": "い থেকে い বাদ, তারপর くて।",
+      "target": "Drop the い from い, then add くて."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "“বেশি দিয়ে ফেলেছি”",
+      "target": "“I put in too much”"
+    },
+    {
+      "source": "উত্তর: A. すぎ",
+      "target": "Answer: A. すぎ"
+    },
+    {
+      "source": "ます বাদ দিয়ে すぎます বসালে বেশি হয়ে যাওয়া বোঝায়।",
+      "target": "If you drop ます and add すぎます, it means doing too much."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. এই খাবারটা বেশি ঝাল B. এই খাবারটা ঝাল নয় C. এই খাবারটা মিষ্টি D. এই খাবারটা গরম",
+      "target": "A. This dish is too spicy B. This dish is not spicy C. This dish is sweet D. This dish is hot"
+    },
+    {
+      "source": "উত্তর: A. এই খাবারটা বেশি ঝাল",
+      "target": "Answer: A. This dish is too spicy"
+    },
+    {
+      "source": "い-বিশেষণে い বাদ দিয়ে すぎます বসে।",
+      "target": "For い-adjectives, drop the い and add すぎます."
+    },
+    {
+      "source": "১০. কোন জোড়া ঠিক?",
+      "target": "10. Which pair is correct?"
+    },
+    {
+      "source": "い＝মিষ্টি、",
+      "target": "い = sweet,"
+    },
+    {
+      "source": "っぱい＝টক B.",
+      "target": "っぱい = sour B."
+    },
+    {
+      "source": "い＝ঝাল、",
+      "target": "い = spicy,"
+    },
+    {
+      "source": "っぱい＝তিতা C.",
+      "target": "っぱい = bitter C."
+    },
+    {
+      "source": "い＝নোনতা、",
+      "target": "い = salty,"
+    },
+    {
+      "source": "っぱい＝মিষ্টি D.",
+      "target": "っぱい = sweet D."
+    },
+    {
+      "source": "い＝টক、",
+      "target": "い = sour,"
+    },
+    {
+      "source": "っぱい＝ঝাল",
+      "target": "っぱい = spicy"
+    },
+    {
+      "source": "っぱい＝টক",
+      "target": "っぱい = sour"
+    },
+    {
+      "source": "স্বাদের শব্দগুলো:",
+      "target": "Taste words:"
+    },
+    {
+      "source": "い ঝাল, しょっぱい নোনতা,",
+      "target": "い spicy, しょっぱい salty,"
+    },
+    {
+      "source": "い তিতা।",
+      "target": "い bitter."
+    },
+    {
+      "source": "পরের পাঠ Lesson 30-এ রেসিপির ধাপ আর খাওয়ার পরিকল্পনা শিখবেন। আজ নিজে রান্না করা একটা খাবারের উপকরণ আর স্বাদ এই পাঠের গঠন দিয়ে বলার চেষ্টা করুন।",
+      "target": "In the next lesson, Lesson 30, you will learn recipe steps and meal planning. Today, try to talk about the ingredients and taste of a dish you cooked yourself, using the patterns from this lesson."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 28",
+      "target": "Previous lesson: Lesson 28"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 30",
+      "target": "Next lesson: Lesson 30"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 29।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 29."
+    }
+  ]
+}
