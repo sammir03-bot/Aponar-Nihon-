@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -99,6 +100,108 @@ def rewrite_production_origin(destination: Path) -> tuple[int, int, int]:
     return changed_files, replacements, html_checks
 
 
+# First-paint guard (2026-12-14): pages used to paint in their static
+# default state (light theme, every Quartet chapter stacked) and only
+# "fix themselves" seconds later, when end-of-body / deferred scripts
+# applied the saved theme and hid the other chapters. On a slow phone
+# the 1.6-1.7MB guide pages took ~10s to settle. This tiny inline
+# script runs at the top of <head>, before first paint: it resolves
+# the saved theme / Quartet chapter from localStorage + hash, stamps
+# them on <html>, and the companion CSS + body script below make the
+# very first paint already match the settled state. It also registers
+# the service worker immediately (previously only on window load, and
+# only from the 15 pages carrying app-shell.js) and reloads once when
+# a new worker takes over a page that an old worker was controlling,
+# so a deploy is picked up on the same visit instead of the next one.
+# The reload is skipped on Sensei/auth routes so a live quiz or a
+# sign-in flow is never interrupted.
+FIRST_PAINT_CSS = (
+    "<style id=\"an-first-paint-css\">"
+    + "".join(
+        f'html[data-an-chapter="{n}"] [data-study-chapter]:not([data-study-chapter="{n}"])'
+        "{display:none!important}"
+        for n in range(8)
+    )
+    + "[data-study-chapter][hidden]{display:none!important}"
+    + "</style>"
+)
+
+# Pages whose own theme script defaults to dark when nothing is saved
+# (n3-grammar/n3-passage: saved || 'dark'). Matome follows the OS.
+DARK_DEFAULT_PAGES = {"n3-grammar.html", "n3-passage.html"}
+OS_THEME_PAGES = {"n3-matome-grammar.html"}
+
+
+def first_paint_head(page_name: str) -> str:
+    if page_name in DARK_DEFAULT_PAGES:
+        default_theme = "'dark'"
+    elif page_name in OS_THEME_PAGES:
+        default_theme = "matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'"
+    else:
+        default_theme = "''"
+    quartet = "quartet-study-guide" in page_name
+    chapter_js = (
+        "var m=/^#guide-([0-7])/.exec(location.hash),"
+        "s=m?m[1]:((localStorage.getItem('quartetStudyLastV1')||"
+        "localStorage.getItem('quartet2StudyLastV1')||'').match(/#guide-([0-7])/)||[])[1];"
+        "d.dataset.anChapter=s||'0';"
+        if quartet
+        else ""
+    )
+    return (
+        '<link rel="preload" as="script" href="/assets/js/i18n.js?v=20261214.1">'
+        '<script id="an-first-paint">(function(){try{'
+        "var d=document.documentElement,"
+        "k=['tryN3Theme','n3MatomeTheme','aponarNihonTheme','n4GrammarTheme'],t='';"
+        "for(var i=0;i<k.length;i++){var v=localStorage.getItem(k[i]);"
+        "if(v==='dark'||v==='light'){t=v;break}}"
+        f"if(!t)t={default_theme};"
+        "if(t){d.dataset.anTheme=t;d.style.colorScheme=t;"
+        "if(t==='dark')d.style.backgroundColor='#0c121b'}"
+        + chapter_js
+        + "if('serviceWorker' in navigator){"
+        "var had=!!navigator.serviceWorker.controller;"
+        "navigator.serviceWorker.register('/sw.js').catch(function(){});"
+        "if(had&&!/^\\/(sensei|auth)/.test(location.pathname)){"
+        "navigator.serviceWorker.addEventListener('controllerchange',function(){"
+        "try{if(sessionStorage.getItem('an-sw-reloaded'))return;"
+        "sessionStorage.setItem('an-sw-reloaded','1')}catch(e){}"
+        "location.reload()})}}"
+        "}catch(e){}})();</script>"
+        + FIRST_PAINT_CSS
+    )
+
+
+FIRST_PAINT_BODY = (
+    '<script id="an-first-paint-body">(function(){try{'
+    "var t=document.documentElement.dataset.anTheme;"
+    "if(t){document.body.dataset.theme=t;"
+    "document.body.classList.toggle('dark',t==='dark')}}catch(e){}})();</script>"
+)
+
+
+def inject_first_paint(html: str, page_name: str) -> str:
+    if 'id="an-first-paint"' in html or "<head" not in html.lower():
+        return html
+    enhanced, count = re.subn(
+        r"(<head\b[^>]*>)",
+        lambda m: m.group(1) + first_paint_head(page_name),
+        html,
+        count=1,
+        flags=re.I,
+    )
+    if not count:
+        return html
+    enhanced = re.sub(
+        r"(<body\b[^>]*>)",
+        lambda m: m.group(1) + FIRST_PAINT_BODY,
+        enhanced,
+        count=1,
+        flags=re.I,
+    )
+    return enhanced
+
+
 def inject_professional_assets(destination: Path) -> tuple[int, int]:
     changed = checked = 0
     for page in sorted(destination.rglob("*.html")):
@@ -106,8 +209,9 @@ def inject_professional_assets(destination: Path) -> tuple[int, int]:
             continue
         html = page.read_text(encoding="utf-8")
         before_hash = visible_text_hash(html)
+        enhanced = inject_first_paint(html, page.name)
         enhanced = inject_assets(
-            html,
+            enhanced,
             (I18N_CSS, HOME_BRAND_CSS, I18N_JS, I18N_UI_JS, I18N_CONTENT_JS, PRO_CSS, PRO_JS, PLATFORM_TS, BOTTOM_NAV_CSS, BOTTOM_NAV_JS),
         )
         enhanced = mark_bottom_navigation(enhanced)
