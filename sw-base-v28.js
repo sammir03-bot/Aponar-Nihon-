@@ -30,9 +30,17 @@
    RUN 53 (2026-11-29): cache names bumped v52 -> v53 — favicon set
    (favicon.ico, favicon-48x48.png, apple-touch-icon.png) + true-size
    manifest icons + WebSite JSON-LD name fix on the home pages, so
-   phones flush the cached home shell and manifest. */
-const STATIC_CACHE = "aponar-nihon-static-v56";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v56";
+   phones flush the cached home shell and manifest.
+   FIRST-PAINT FIX (2026-12-14): cache names bumped v56 -> v57.
+   Versioned JS/CSS (?v=...) is now cache-first with background
+   revalidation instead of a blocking no-cache revalidate on every
+   load — the version in the URL already changes when the file does,
+   so returning phones no longer wait on the network for the 1.18MB
+   i18n.js before first paint. Precache pins updated to the versions
+   the build actually injects (20261214.1); the old 20261121.1 pins
+   never matched a real request and only wasted bandwidth. */
+const STATIC_CACHE = "aponar-nihon-static-v57";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v57";
 
 const STATIC_ASSETS = [
   "/",
@@ -41,12 +49,12 @@ const STATIC_ASSETS = [
   "/logo.png",
   "/assets/css/app-shell.css?v=20260829",
   "/assets/css/tutor-pro.css?v=20260829",
-  "/assets/js/app-shell.js?v=20260831.3",
+  "/assets/js/app-shell.js?v=20261214",
   "/assets/js/tutor-pro.js?v=20260831.2",
-  "/assets/css/i18n.css?v=20261121.1",
+  "/assets/css/i18n.css?v=20261214.1",
   "/assets/css/home-brand.css?v=20260901.2",
-  "/assets/js/i18n.js?v=20261121.1",
-  "/assets/js/i18n-content.js?v=20261121.1",
+  "/assets/js/i18n.js?v=20261214.1",
+  "/assets/js/i18n-content.js?v=20261214.1",
   "/n5.html",
   "/n4.html",
   "/n3.html",
@@ -488,17 +496,26 @@ self.addEventListener('fetch',event=>{
   }
 
   if(isSameOrigin && (url.pathname.endsWith('.css') || url.pathname.endsWith('.js'))){
+    const versioned = url.searchParams.has('v');
     event.respondWith(
-      fetch(request,{cache:'no-cache'}).then(response=>{
-        if(response && response.ok){
-          const copy=response.clone();
-          caches.open(DYNAMIC_CACHE).then(cache=>{
-            cache.put(request,copy);
-            trimCache(DYNAMIC_CACHE,MAX_DYNAMIC_CACHE_ITEMS);
-          });
+      caches.match(request).then(cached=>{
+        const network = fetch(request,{cache: versioned ? 'default' : 'no-cache'}).then(response=>{
+          if(response && response.ok){
+            const copy=response.clone();
+            caches.open(DYNAMIC_CACHE).then(cache=>{
+              cache.put(request,copy);
+              trimCache(DYNAMIC_CACHE,MAX_DYNAMIC_CACHE_ITEMS);
+            });
+          }
+          return response;
+        });
+        if(versioned && cached){
+          // Serve the pinned version immediately; refresh in background.
+          event.waitUntil(network.catch(()=>null));
+          return cached;
         }
-        return response;
-      }).catch(()=>caches.match(request))
+        return network.catch(()=>cached);
+      })
     );
     return;
   }
