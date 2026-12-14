@@ -1430,7 +1430,7 @@ test('AI generation: panel, editable preview, regenerate, add to builder', async
       ? [{ question_text: 'Regenerated question?', options: ['One', 'Two', 'Three', 'Four'],
           correct_index: 2, explanation: 'Fresh explanation' }]
       : Array.from({ length: input.count }, (_, i) => make(i + 1));
-    return route.fulfill({ json: { ok: true, questions } });
+    return route.fulfill({ json: { ok: true, questions, requested: input.count, returned: questions.length } });
   });
   await page.goto('/sensei-hub.html');
   await page.getByRole('button', { name: 'Create quiz' }).click();

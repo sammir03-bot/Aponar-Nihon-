@@ -1,16 +1,28 @@
 // AI quiz generation for Sensei Hub.
 //
 // A signed-in teacher describes what they want (topic/rules, JLPT level,
-// question count/type, languages, difficulty) and the existing server-side
-// AI route (Cloudflare Workers AI, Gemini fallback — same providers as the
-// AI Tutor) drafts structured questions. Output is validated here before it
+// question count/type, languages, difficulty) and a server-side AI drafts
+// structured questions. Output is validated AND verified here before it
 // reaches the browser; the teacher previews/edits in the builder and nothing
 // is saved or published automatically. API keys never leave the worker.
+//
+// Quality chain (benchmarked 2026-12-14 after the owner reported wrong
+// answers): Gemini 3.5 Flash was 5/5 correct with the best Bengali
+// explanations, while the old chain (Workers AI gpt-oss-120b / glm-4.7-flash,
+// Gemini 3.1 Flash-Lite fallback) produced a question with TWO correct
+// options and weak Bengali. Sensei generation therefore uses its own chain,
+// independent of the AI Tutor route:
+//   1. Gemini 3.5 Flash, strict responseSchema JSON.
+//   2. Workers AI @cf/google/gemma-4-26b-a4b-it (overflow fallback).
+// Quota reality: Gemini Flash free tier is only ~20 requests/day, and each
+// generation costs 2 calls (draft + verify, more on regenerate), so the
+// fallback covers overflow once the daily quota is spent. Never ship a
+// question the verify pass rejected.
 
 const SUPABASE = 'https://xgudgxnkolpqfovfmijl.supabase.co';
 const KEY = 'sb_publishable_b9WQvx81-1YVhMFiI7T5XA_KE1mAbhd';
-const PRIMARY_MODEL = '@cf/openai/gpt-oss-120b';
-const SECONDARY_MODEL = '@cf/zai-org/glm-4.7-flash';
+const GEMINI_QUALITY_MODEL = 'gemini-3.5-flash';
+const FALLBACK_MODEL = '@cf/google/gemma-4-26b-a4b-it';
 const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models';
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1', 'custom'] as const;
 // 1 exists only for regenerating a single preview question.
@@ -94,7 +106,13 @@ Write exactly ${input.count} ${input.type === 'true_false' ? 'true/false' : 'mul
 Question and option text language: ${LANGUAGES[input.quizLanguage]} (Japanese learning material itself stays Japanese; add kana readings in parentheses after kanji when the quiz language is not Japanese).
 Explanation language: ${LANGUAGES[input.explanationLanguage]}.
 Each question has exactly ${optionCount} options${input.type === 'true_false' ? ' (the two options are the true/false labels in the quiz language)' : ''}, exactly one correct, plausible wrong options, and a short explanation of why the correct answer is right.
+DISTRACTOR RULE (critical): wrong options must be wrong in FORM or clearly wrong in meaning for this exact sentence. NEVER offer a synonym pattern that also fits the blank — for example 〜てから and 〜たあとで can both be correct in the same sentence, so they must never appear as rival options for one blank; the same applies to any pair of patterns, particles, or words a native speaker could defend. Before finalising each question, test every wrong option in the blank: if it makes a natural, correct sentence, replace it.
+Write every explanation ONLY in ${LANGUAGES[input.explanationLanguage]}, even if the examples below use another language.
 Vary the position of the correct option. Keep content educational and safe for a classroom. Never invent grammar rules or readings; if unsure, choose a simpler certain question.
+
+Gold examples of the required quality (N3 style, Bengali explanations; note the wrong options are wrong in form, never a second correct pattern):
+{"question_text":"宿題（しゅくだい）を（　）から、遊（あそ）びに行（い）きます。","options":["終（お）わって","終（お）わるて","終（お）わったて","終（お）わりて"],"correct_index":0,"explanation":"〜てから মানে 'করে তারপর'। から-এর আগে ক্রিয়ার て-form বসে: 終わる → 終わって। বাকি তিনটি て-form-এর ভুল রূপ, তাই কোনোটাই বসে না।"}
+{"question_text":"映画（えいが）を見（み）た（　）、食事（しょくじ）をしました。","options":["あとで","まえに","ながら","ために"],"correct_index":0,"explanation":"〜たあとで মানে 'করার পরে'। 映画を見たあとで = সিনেমা দেখার পরে খাবার খেলাম। まえに হলে 'আগে' বোঝাত এবং তার আগে অভিধান রূপ লাগে, ながら ও ために-র গঠনও এখানে বসে না।"}
 
 Return valid JSON only, no Markdown, no commentary, exactly this shape:
 {"questions":[{"question_text":"...","options":[${Array.from({ length: optionCount }, () => '"..."').join(',')}],"correct_index":0,"explanation":"..."}]}`;
@@ -159,37 +177,62 @@ function extractText(value: unknown): string | null {
   return null;
 }
 
-async function callWorkersAi(env: Env, input: GenerateRequest, model: string): Promise<string> {
-  const request = {
-    messages: [
-      { role: 'system' as const, content: 'Draft classroom quiz questions. Output strict JSON only.' },
-      { role: 'user' as const, content: instruction(input) }
-    ],
-    max_completion_tokens: 6000,
-    reasoning_effort: 'low' as const,
-    chat_template_kwargs: { enable_thinking: false },
-    temperature: 0.4
-  };
-  const options = { signal: AbortSignal.timeout(75_000) };
-  const output = model === PRIMARY_MODEL
-    ? await env.AI.run(PRIMARY_MODEL, request, options)
-    : await env.AI.run(SECONDARY_MODEL, request, options);
-  const text = extractText(output);
-  if (!text) throw new AiError(502, 'empty_ai_response');
-  return text;
-}
+// Strict schema: Gemini returns exactly this shape, no trailing prose.
+const QUESTIONS_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    questions: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          question_text: { type: 'STRING' },
+          options: { type: 'ARRAY', items: { type: 'STRING' } },
+          correct_index: { type: 'INTEGER' },
+          explanation: { type: 'STRING' }
+        },
+        required: ['question_text', 'options', 'correct_index', 'explanation'],
+        propertyOrdering: ['question_text', 'options', 'correct_index', 'explanation']
+      }
+    }
+  },
+  required: ['questions']
+} as const;
 
-async function callGemini(env: Env, input: GenerateRequest): Promise<string> {
+const VERDICTS_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    verdicts: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          index: { type: 'INTEGER' },
+          ok: { type: 'BOOLEAN' },
+          reason: { type: 'STRING' }
+        },
+        required: ['index', 'ok', 'reason'],
+        propertyOrdering: ['index', 'ok', 'reason']
+      }
+    }
+  },
+  required: ['verdicts']
+} as const;
+
+async function callGemini(env: Env, prompt: string, schema: unknown): Promise<string> {
   if (!env.GEMINI_API_KEY?.trim()) throw new AiError(502, 'ai_unavailable');
-  const configured = env.GEMINI_MODEL?.trim() || 'gemini-3.1-flash-lite';
-  const model = configured === 'gemini-flash-latest' || !/^[A-Za-z0-9._-]+$/.test(configured)
-    ? 'gemini-3.1-flash-lite' : configured;
-  const response = await fetch(`${GEMINI_ENDPOINT}/${encodeURIComponent(model)}:generateContent`, {
+  // Deliberately NOT env.GEMINI_MODEL: that points at the Tutor's cheap
+  // Flash-Lite model, which produced the two-correct-answers bug.
+  const response = await fetch(`${GEMINI_ENDPOINT}/${GEMINI_QUALITY_MODEL}:generateContent`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: instruction(input) }] }],
-      generationConfig: { responseMimeType: 'application/json' }
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        responseSchema: schema,
+        temperature: 0.4
+      }
     }),
     signal: AbortSignal.timeout(60_000)
   });
@@ -202,28 +245,136 @@ async function callGemini(env: Env, input: GenerateRequest): Promise<string> {
   return text;
 }
 
-async function generate(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
-  // One retry across providers also covers a single invalid-JSON answer.
-  const attempts: Array<[string, () => Promise<string>]> = [
-    [PRIMARY_MODEL, () => callWorkersAi(env, input, PRIMARY_MODEL)],
-    [SECONDARY_MODEL, () => callWorkersAi(env, input, SECONDARY_MODEL)],
-    ['gemini', () => callGemini(env, input)]
+async function callFallback(env: Env, prompt: string): Promise<string> {
+  const output = await env.AI.run(FALLBACK_MODEL, {
+    messages: [
+      { role: 'system' as const, content: 'Draft and check classroom quiz questions. Output strict JSON only.' },
+      { role: 'user' as const, content: prompt }
+    ],
+    max_completion_tokens: 6000,
+    temperature: 0.4
+  }, { signal: AbortSignal.timeout(75_000) });
+  const text = extractText(output);
+  if (!text) throw new AiError(502, 'empty_ai_response');
+  return text;
+}
+
+type Provider = { name: string; call: (prompt: string, schema: unknown) => Promise<string> };
+
+function providers(env: Env): Provider[] {
+  return [
+    { name: GEMINI_QUALITY_MODEL, call: (prompt, schema) => callGemini(env, prompt, schema) },
+    { name: FALLBACK_MODEL, call: prompt => callFallback(env, prompt) }
   ];
+}
+
+// Draft one batch: primary first, fallback covers quota/provider failure or
+// a structurally invalid answer.
+async function draftBatch(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
   let lastError: unknown = null;
-  for (const [provider, run] of attempts) {
+  for (const provider of providers(env)) {
     try {
-      const questions = validateQuestions(await run(), input);
-      if (questions) return { questions, provider };
+      const questions = validateQuestions(await provider.call(instruction(input), QUESTIONS_SCHEMA), input);
+      if (questions) return { questions, provider: provider.name };
       lastError = new AiError(502, 'invalid_ai_response');
     } catch (error) {
       lastError = error;
       console.warn(JSON.stringify({
-        event: 'sensei_ai_attempt_failed', provider,
+        event: 'sensei_ai_attempt_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
       }));
     }
   }
   throw lastError instanceof AiError ? lastError : new AiError(502, 'ai_unavailable');
+}
+
+function verifyInstruction(input: GenerateRequest, questions: GeneratedQuestion[]): string {
+  return `You are a strict checker for Japanese-language quiz questions. Judge each question independently and be harsh: a question is ok ONLY if all of these hold:
+1. Exactly ONE option is correct in this exact sentence; no other option makes a natural, correct sentence (watch synonym patterns such as 〜てから vs 〜たあとで both fitting one blank).
+2. correct_index points at that one correct option.
+3. The Japanese is natural and the readings/grammar are right for JLPT ${input.level === 'custom' ? 'the requested level' : input.level}.
+4. The explanation is written in ${LANGUAGES[input.explanationLanguage]} and its reasoning is correct.
+If any point fails, ok=false with a one-line reason.
+
+Questions (JSON):
+${JSON.stringify(questions)}
+
+Return valid JSON only, exactly this shape, one verdict per question in order:
+{"verdicts":[{"index":0,"ok":true,"reason":"..."}]}`;
+}
+
+export function parseVerdicts(raw: string, count: number): boolean[] | null {
+  const trimmed = raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '');
+  const objectText = trimmed.startsWith('{') ? trimmed : trimmed.match(/\{[\s\S]*\}/)?.[0] || '';
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(objectText);
+  } catch {
+    return null;
+  }
+  if (!isRecord(parsed) || !Array.isArray(parsed.verdicts)) return null;
+  if (parsed.verdicts.length !== count) return null;
+  const verdicts = new Array<boolean>(count).fill(false);
+  const seen = new Set<number>();
+  for (const entry of parsed.verdicts) {
+    if (!isRecord(entry) || typeof entry.index !== 'number' || !Number.isInteger(entry.index)
+        || entry.index < 0 || entry.index >= count || seen.has(entry.index)
+        || typeof entry.ok !== 'boolean') return null;
+    seen.add(entry.index);
+    verdicts[entry.index] = entry.ok;
+  }
+  return verdicts;
+}
+
+// Second pass: returns per-question ok flags, or null when no provider could
+// run the check at all (infrastructure failure, not a quality verdict).
+async function verifyBatch(env: Env, input: GenerateRequest, questions: GeneratedQuestion[]): Promise<boolean[] | null> {
+  for (const provider of providers(env)) {
+    try {
+      const verdicts = parseVerdicts(
+        await provider.call(verifyInstruction(input, questions), VERDICTS_SCHEMA), questions.length);
+      if (verdicts) return verdicts;
+    } catch (error) {
+      console.warn(JSON.stringify({
+        event: 'sensei_ai_verify_failed', provider: provider.name,
+        reason: error instanceof AiError ? error.code : 'request_failed'
+      }));
+    }
+  }
+  return null;
+}
+
+async function generate(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
+  const drafted = await draftBatch(env, input);
+  let questions = drafted.questions;
+  const verdicts = await verifyBatch(env, input, questions);
+  if (verdicts === null) {
+    // Checker unreachable on both providers: the draft already came from the
+    // best available model; ship it rather than fail the teacher outright.
+    console.warn(JSON.stringify({ event: 'sensei_ai_unverified', count: questions.length }));
+    return drafted;
+  }
+  const failed = questions.filter((_, i) => !verdicts[i]);
+  if (!failed.length) return drafted;
+  questions = questions.filter((_, i) => verdicts[i]);
+
+  // One regeneration round for the rejected slots, verified again; anything
+  // still failing is dropped — fewer honest questions beats a known-bad one.
+  try {
+    const retry = await draftBatch(env, { ...input, count: failed.length });
+    const retryVerdicts = await verifyBatch(env, input, retry.questions);
+    const kept = retryVerdicts === null
+      ? []
+      : retry.questions.filter((_, i) => retryVerdicts[i]);
+    questions = [...questions, ...kept];
+  } catch (error) {
+    console.warn(JSON.stringify({
+      event: 'sensei_ai_regenerate_failed',
+      reason: error instanceof AiError ? error.code : 'request_failed'
+    }));
+  }
+  if (!questions.length) throw new AiError(502, 'invalid_ai_response');
+  return { questions, provider: drafted.provider };
 }
 
 export async function handleSenseiAi(request: Request, env: Env, origin: string): Promise<Response> {
@@ -269,7 +420,7 @@ export async function handleSenseiAi(request: Request, env: Env, origin: string)
       event: 'sensei_ai_generate_ok', provider, count: questions.length,
       level: input.level, type: input.type, duration_ms: Date.now() - startedAt
     }));
-    return reply({ ok: true, questions });
+    return reply({ ok: true, questions, requested: input.count, returned: questions.length });
   } catch (error) {
     const known = error instanceof AiError ? error : new AiError(500, 'internal_error');
     return reply({ ok: false, error: known.code }, known.status);
