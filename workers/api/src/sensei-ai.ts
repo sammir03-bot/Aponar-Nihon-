@@ -33,6 +33,9 @@ const GROQ_ENDPOINT = 'https://api.groq.com/openai/v1/chat/completions';
 // Groq free-tier tokens-per-minute: >5 questions/call risks a 429.
 const GROQ_MAX_BATCH = 5;
 const FALLBACK_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+// Second Workers AI fallback (the Tutor's secondary model): if Gemma is
+// slow/down, GLM still answers instead of total failure.
+const FALLBACK_MODEL_2 = '@cf/zai-org/glm-4.7-flash';
 // Workers AI fallback also chunks at 5: 10 Bengali questions in one call
 // overran the output cap and truncated the JSON (2026-12-15 owner failure).
 const FALLBACK_MAX_BATCH = 5;
@@ -379,13 +382,19 @@ async function callGroq(env: Env, prompt: string, timeoutMs = 20_000, maxTokens 
   return text;
 }
 
-async function callFallback(env: Env, prompt: string, timeoutMs = 30_000, maxTokens = 3000): Promise<string> {
-  const output = await env.AI.run(FALLBACK_MODEL, {
+async function callFallback(env: Env, prompt: string, timeoutMs = 30_000, maxTokens = 3000, model = FALLBACK_MODEL): Promise<string> {
+  const output = await env.AI.run(model, {
     messages: [
       { role: 'system' as const, content: 'Draft and check classroom quiz questions. Output strict JSON only.' },
       { role: 'user' as const, content: prompt }
     ],
     max_completion_tokens: maxTokens,
+    // Gemma 4 / GLM are reasoning models: without this, thinking eats the
+    // whole token cap and the 25s chunk timeout, returning empty/truncated
+    // JSON (2026-12-15 owner failure, fallback never produced questions).
+    // Same settings the Tutor route already uses successfully.
+    reasoning_effort: 'low' as const,
+    chat_template_kwargs: { enable_thinking: false },
     temperature: 0.4
   }, { signal: AbortSignal.timeout(timeoutMs) });
   const text = extractText(output);
@@ -403,7 +412,7 @@ type Provider = {
 // Per-request clock: the whole generation must answer well inside a minute
 // even when Gemini's ~20/day free quota is spent and every stage falls to
 // the slower Workers AI model (the 2026-12-15 stuck-button bug).
-type Budget = { startedAt: number; geminiQuotaSpent: boolean };
+type Budget = { startedAt: number; geminiQuotaSpent: boolean; attempts: string[] };
 const DEADLINE_MS = 55_000;
 const remaining = (budget: Budget) => DEADLINE_MS - (Date.now() - budget.startedAt);
 
@@ -428,6 +437,12 @@ function providers(env: Env, budget: Budget): Provider[] {
     name: FALLBACK_MODEL,
     maxBatch: FALLBACK_MAX_BATCH,
     call: (prompt, _schema, timeoutMs, maxTokens) => callFallback(env, prompt, timeoutMs, maxTokens)
+  });
+  list.push({
+    name: FALLBACK_MODEL_2,
+    maxBatch: FALLBACK_MAX_BATCH,
+    call: (prompt, _schema, timeoutMs, maxTokens) =>
+      callFallback(env, prompt, timeoutMs, maxTokens, FALLBACK_MODEL_2)
   });
   return list;
 }
@@ -479,6 +494,7 @@ async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Pro
           && error instanceof AiError && error.code === 'ai_quota_exceeded') {
         budget.geminiQuotaSpent = true;
       }
+      budget.attempts.push(`${provider.name}:${error instanceof AiError ? error.code : 'request_failed'}`);
       console.warn(JSON.stringify({
         event: 'sensei_ai_attempt_failed', provider: provider.name,
         reason: error instanceof AiError ? error.code : 'request_failed'
@@ -566,8 +582,13 @@ async function verifyBatch(env: Env, input: GenerateRequest, questions: Generate
   return null;
 }
 
+// Diagnostic for the error response: which providers were tried and why
+// each failed (codes only, never keys), so a failure is never a mystery.
+let lastAttempts: string[] = [];
+
 async function generate(env: Env, input: GenerateRequest): Promise<{ questions: GeneratedQuestion[]; provider: string }> {
-  const budget: Budget = { startedAt: Date.now(), geminiQuotaSpent: false };
+  const budget: Budget = { startedAt: Date.now(), geminiQuotaSpent: false, attempts: [] };
+  lastAttempts = budget.attempts;
   const drafted = await draftBatch(env, input, budget);
   let questions = drafted.questions;
   const verdicts = await verifyBatch(env, input, questions, budget);
@@ -653,6 +674,10 @@ export async function handleSenseiAi(request: Request, env: Env, origin: string)
     return reply({ ok: true, questions, requested: input.count, returned: questions.length });
   } catch (error) {
     const known = error instanceof AiError ? error : new AiError(500, 'internal_error');
-    return reply({ ok: false, error: known.code }, known.status);
+    return reply({
+      ok: false, error: known.code,
+      groq_configured: Boolean((env as Env & { GROQ_API_KEY?: string }).GROQ_API_KEY?.trim()),
+      attempts: lastAttempts
+    }, known.status);
   }
 }

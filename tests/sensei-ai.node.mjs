@@ -275,5 +275,7 @@ test('fallback second chunk failure returns honest partial, not total failure', 
   });
   assert.equal(status, 200);
   assert.equal(payload.requested, 10);
-  assert.equal(payload.returned, 5);
+  // Gemma's second chunk failed; the GLM second fallback may top up to the
+  // full 10 — either way never total failure, at least the partial 5.
+  assert.ok(payload.returned >= 5);
 });
