@@ -3,7 +3,7 @@
   "targetLanguage": "ml",
   "page": "jft-lesson-45",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (344 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1032 strings), NVIDIA NIM z-ai/glm-5.3-flash (4 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (330 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (585 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (390 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -591,12 +591,16 @@
       "target": "മണി വടിക്കുന്നു."
     },
     {
-      "source": "Lesson 46–54 এখনো তৈরি হচ্ছে, তাই সেগুলোর লিংক এখন দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 43–45 পুনরাবৃত্তি করুন, আর প্রতিবেশীকে ঋতুর রীতি নিয়ে একটি প্রশ্ন করার চেষ্টা করুন।",
-      "target": "Lesson 46–54 ഇപ്പോഴും തയാറാകുന്നു, അതിനാൽ അവരുടെ ലിങ്കുകൾ ഇപ്പോൾ നൽകുന്നില്ല. അതിനിടെ JFT ഹോമിലേക്ക് മടങ്ങി Lesson 43–45 പുനരാവർത്തനം ചെയ്യുക, കൂടാതെ അയൽവാസിയെ ഋതുവുമായി ബന്ധപ്പെട്ട ഒരു ചോദ്യം ചോദിക്കാൻ ശ്രമിക്കുക।"
+      "source": "পরের পাঠে ওবোন ও গ্রীষ্মের উৎসবের কথা আসবে। তার আগে প্রতিবেশীকে ঋতুর রীতি নিয়ে একটি প্রশ্ন করার চেষ্টা করুন।",
+      "target": "അടുത്ത പാഠത്തിൽ ഓബോൺ അ‍്യ ഗ്രീഷ്മകാലോത്സവങ്ങളെക്കുറിച്ചുള്ള കാര്യങ്ങൾ വരും. അതിനു മുൻപ് അയൽവാസിയോട് ഋതുവുമായി ബന്ധപ്പെട്ട ആചാരങ്ങളെക്കുറിച്ച് ഒരു ചോദ്യം ചോദിക്കാൻ ശ്രമിക്കുക."
     },
     {
       "source": "আগের পাঠ: Lesson 44",
       "target": "മുൻ പാഠം: Lesson 44"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 46",
+      "target": "അടുത്ത പാഠം: Lesson 46"
     },
     {
       "source": "JFT হোমে ফিরুন",
