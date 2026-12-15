@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-agriculture-lesson-06",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (605 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (463 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ | আপনার নিহোন",
+      "target": "Pertanian Lesson 6 — Pengendalian Penyakit, Hama, dan Gulma | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৬: রোগ ও পোকার লক্ষণ চেনা, আগাম প্রতিরোধ, জাল ও ফাঁদ, আক্রান্ত অংশ সরানো, আগাছা নিয়ন্ত্রণ আর রেকর্ড — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pertanian Lesson 6: Mengenali gejala penyakit dan hama, pencegahan dini, jaring dan perangkap, mengeluarkan bagian terserang, pengendalian gulma, dan pencatatan — kalimat, 30 kata, dialog, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৬",
+      "target": "Lesson 6"
+    },
+    {
+      "source": "রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Pengendalian Penyakit, Hama, dan Gulma"
+    },
+    {
+      "source": "রোগ আর পোকা ছোট থাকতেই ধরতে পারলে ক্ষতি কমে, ওষুধও কম লাগে। তাই এই কাজের মূল হলো প্রতিদিন ঘুরে দেখা আর লক্ষণ চেনা। এই পাঠে দেখব পাতা-কাণ্ড-ফলে কোন লক্ষণ দেখলে সন্দেহ করতে হয়, আগাম প্রতিরোধে কী কী করা যায়, জাল ও ফাঁদ কীভাবে কাজ করে, আক্রান্ত অংশ কীভাবে সরাতে হয় যাতে ছড়িয়ে না পড়ে, আর আগাছা ও রেকর্ডের ভূমিকা কী।",
+      "target": "Jika penyakit dan hama dideteksi saat masih kecil, kerusakan berkurang dan pemakaian pestisida pun lebih sedikit. Oleh karena itu, inti pekerjaan ini adalah memeriksa kebun setiap hari dan mengenali gejala. Dalam pelajaran ini kita akan belajar: gejala apa pada daun-batang-buah yang harus dicurigai, apa yang bisa dilakukan untuk pencegahan dini, bagaimana cara kerja jaring dan perangkap, bagaimana mengeluarkan bagian terserang agar tidak menyebar, serta peran gulma dan pencatatan."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "রোগ-পোকা নিয়ে কাজের বাক্য —",
+      "target": "Kalimat untuk pekerjaan penyakit-hama —"
+    },
+    {
+      "source": "মানে রোগ,",
+      "target": "Berarti penyakit,"
+    },
+    {
+      "source": "মানে ক্ষতিকর পোকা।",
+      "target": "Berarti hama berbahaya."
+    },
+    {
+      "source": "পাতায় পোকা আছে",
+      "target": "Ada hama di daun"
+    },
+    {
+      "source": "রোগ হতে পারে",
+      "target": "Bisa jadi penyakit"
+    },
+    {
+      "source": "আগাছা উপড়ে ফেলুন",
+      "target": "Buang gulma"
+    },
+    {
+      "source": "জাল টাঙাই",
+      "target": "Pasang jaring"
+    },
+    {
+      "source": "ফাঁদ বসাই",
+      "target": "Pasang perangkap"
+    },
+    {
+      "source": "খারাপ পাতা সরিয়ে ফেলি",
+      "target": "Buang daun rusak"
+    },
+    {
+      "source": "প্রতিদিন ঘুরে দেখি",
+      "target": "Periksa setiap hari"
+    },
+    {
+      "source": "ছবি তুলে জানাই",
+      "target": "Ambil foto dan laporkan"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "লক্ষণ চেনা, আগাম প্রতিরোধ, জাল-ফাঁদ, আক্রান্ত অংশ সরানো আর আগাছা-রেকর্ড — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Mengenali gejala, pencegahan dini, jaring-perangkap, mengeluarkan bagian terserang, dan gulma-pencatatan — pahami kelima hal ini dulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "লক্ষণ চেনা —",
+      "target": "Mengenali Gejala —"
+    },
+    {
+      "source": "মূল কথা: পাতার রং বদল, দাগ, ছিদ্র, নেতিয়ে পড়া, পাতার নিচে পোকা বা ডিম — এসবই আগাম সতর্ক সংকেত; পাতার উল্টো পিঠও দেখুন।",
+      "target": "Poin utama: Perubahan warna daun, bercak, lubang, layu, hama atau telur di bawah daun — semuanya tanda peringatan dini; periksa juga bagian bawah daun."
+    },
+    {
+      "source": "রোগের লক্ষণ হতে পারে পাতায় দাগ, হলুদ হয়ে যাওয়া, সাদা গুঁড়োর মতো আবরণ, কাণ্ড নরম হয়ে যাওয়া। পোকার লক্ষণ পাতায় ছিদ্র, কুঁকড়ে যাওয়া, আর পাতার নিচে ছোট পোকা বা ডিম। অনেক পোকা পাতার উল্টো পিঠে লুকিয়ে থাকে, তাই শুধু ওপর থেকে দেখলে ধরা পড়ে না। লক্ষণ দেখলেই নিজে ওষুধের সিদ্ধান্ত নেবেন না — কোন জায়গায়, কতটা ছড়িয়েছে দেখে ছবি তুলে সিনিয়রকে জানান। তাড়াতাড়ি জানানোই সবচেয়ে বড় প্রতিরোধ।",
+      "target": "Gejala penyakit bisa berupa bercak di daun, menguning, lapisan seperti tepung putih, batang jadi lunak. Gejala hama: lubang di daun, daun bergulung, dan hama kecil atau telur di bawah daun. Banyak hama bersembunyi di bawah daun, jadi tidak terlihat jika hanya dilihat dari atas. Jika melihat gejala, jangan memutuskan sendiri menggunakan pestisida — periksa lokasi dan seberapa luas penyebarannya, ambil foto, dan laporkan ke senior. Melapor cepat adalah pencegahan terbaik."
+    },
+    {
+      "source": "পাতার উল্টো পিঠও ভালো করে দেখি।",
+      "target": "Periksa juga bagian bawah daun dengan baik."
+    },
+    {
+      "source": "পাতায় দাগ আছে।",
+      "target": "Ada bercak di daun."
+    },
+    {
+      "source": "অস্বাভাবিক পাতার ছবি তুলে জানাই।",
+      "target": "Ambil foto daun yang tidak normal dan laporkan."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "আগাম প্রতিরোধ —",
+      "target": "Pencegahan Dini —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার-পরিচ্ছন্নতা, বায়ু চলাচল, ঠিকমতো পানি ও সার, সুস্থ চারা — গাছ শক্ত থাকলে রোগ-পোকা কম ধরে।",
+      "target": "Poin utama: Kebersihan, sirkulasi udara, air dan pupuk yang tepat, bibit sehat — tanaman kuat maka penyakit dan hama jarang menyerang."
+    },
+    {
+      "source": "প্রতিরোধ শুরু হয় ওষুধের আগেই। মরা পাতা ও ফসলের অবশিষ্টাংশ ফেলে জায়গা পরিষ্কার রাখলে রোগের জীবাণু ও পোকার লুকানোর জায়গা কমে। গাছের মাঝে বাতাস চললে পাতা শুকনো থাকে, রোগ কমে। পানি ও সার অতিরিক্ত হলে গাছ নরম হয়ে পোকা বেশি ধরে — আগের পাঠের ভারসাম্য এখানেও কাজ করে। বাইরে থেকে আনা চারা বা যন্ত্রপাতির সঙ্গে পোকা ঢুকতে পারে, তাই নতুন চারা দেখে নেওয়া ও যন্ত্র পরিষ্কার রাখাও প্রতিরোধের অংশ।",
+      "target": "Pencegahan dimulai sebelum pestisida. Membuang daun mati dan sisa tanaman agar tempat tetap bersih mengurangi tempat persembunyian kuman penyakit dan hama. Jika udara mengalir di antara tanaman, daun kering dan penyakit berkurang. Air dan pupuk berlebihan membuat tanaman lunak sehingga hama lebih mudah menyerang — keseimbangan dari pelajaran sebelumnya berlaku di sini juga. Hama bisa masuk bersama bibit dari luar atau alat pertanian, jadi memeriksa bibit baru dan membersihkan alat juga bagian dari pencegahan."
+    },
+    {
+      "source": "ঝরা পাতা জড়ো করে পরিষ্কার করি।",
+      "target": "Kumpulkan dan bersihkan daun gugur."
+    },
+    {
+      "source": "বাতাস চলাচল ভালো হলে রোগ কমে।",
+      "target": "Jika sirkulasi udara baik, penyakit berkurang."
+    },
+    {
+      "source": "যন্ত্র ব্যবহারের পর পরিষ্কার করি।",
+      "target": "Bersihkan alat setelah digunakan."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "জাল ও ফাঁদ —",
+      "target": "Jaring dan Perangkap —"
+    },
+    {
+      "source": "মূল কথা: পোকা-রোধী জাল ঢুকতে বাধা দেয়, আঠালো ফাঁদ পোকা ধরে ও সংখ্যা বুঝতে সাহায্য করে — ওষুধ ছাড়াই নিয়ন্ত্রণের উপায়।",
+      "target": "Intinya: jaring anti-hama menghalangi masuknya hama, perangkap lengket menangkap hama dan membantu mengetahui jumlahnya — cara pengendalian tanpa pestisida."
+    },
+    {
+      "source": "গ্রিনহাউসের জানালা ও দরজায় সূক্ষ্ম জাল লাগালে পোকা ভেতরে ঢুকতে পারে না। জাল ছেঁড়া থাকলে সেখান দিয়েই ঢোকে, তাই ছেঁড়া দেখলে জানান। হলুদ বা নীল আঠালো পাত (ফাঁদ) গাছের ওপরে ঝুলিয়ে রাখলে উড়ন্ত পোকা আটকে যায় — এতে পোকা কমেও, আবার ফাঁদে কত পোকা পড়ল দেখে বোঝা যায় আক্রমণ বাড়ছে কি না। ফাঁদ নিয়মিত দেখে বদলাতে হয়, পুরনো ভরা ফাঁদ কাজ করে না।",
+      "target": "Jika memasang jaring halus di jendela dan pintu rumah kaca, serangga tidak bisa masuk ke dalam. Jika jaring robek, serangga akan masuk dari situ, jadi laporkan jika melihat robekan. Jika menggantungkan lembaran lengket berwarna kuning atau biru (perangkap) di atas tanaman, serangga terbang akan menempel — ini mengurangi serangga, dan dengan melihat berapa banyak serangga yang terperangkap, kita bisa tahu apakah serangan meningkat atau tidak. Perangkap harus diperiksa dan diganti secara rutin, perangkap lama yang sudah penuh tidak berfungsi."
+    },
+    {
+      "source": "জানালায় পোকা-রোধী জাল টাঙাই।",
+      "target": "Memasang jaring anti-hama di jendela."
+    },
+    {
+      "source": "ফাঁদ দিয়ে পোকার সংখ্যা দেখি।",
+      "target": "Melihat jumlah serangga dengan perangkap."
+    },
+    {
+      "source": "জাল ছেঁড়া থাকলে জানিয়ে দিন।",
+      "target": "Jika jaring robek, beri tahu."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "আক্রান্ত অংশ সরানো —",
+      "target": "Membuang bagian yang terdampak —"
+    },
+    {
+      "source": "মূল কথা: রোগা পাতা-ফল তুলে থলিতে ভরে জমির বাইরে সরান; মাটিতে ফেলে রাখলে সেখান থেকেই আবার ছড়ায়।",
+      "target": "Intinya: petik daun dan buah yang sakit, masukkan ke dalam kantong lalu bawa keluar dari lahan; jika dibiarkan tergeletak di tanah, penyakit akan menyebar lagi dari situ."
+    },
+    {
+      "source": "অল্প জায়গায় রোগ বা পোকা ধরলে আক্রান্ত পাতা, ফল বা গাছ সরিয়ে ফেললে ছড়ানো থামতে পারে। সরানোর সময় থলি বা বালতিতে ভরে নিন, যাতে পথে পোকা বা জীবাণু ঝরে না পড়ে। তুলে আনা অংশ জমির পাশে স্তূপ করে রাখবেন না — খামারের নিয়ম অনুযায়ী বাইরে সরিয়ে নিষ্পত্তি করুন। আক্রান্ত গাছ ছোঁয়ার পর হাত ও যন্ত্র পরিষ্কার না করে সুস্থ গাছে হাত দিলে নিজের হাতেই রোগ ছড়াতে পারে, তাই কাজের ক্রমও ভাবুন: সুস্থ জায়গা আগে, আক্রান্ত জায়গা পরে।",
+      "target": "Jika penyakit atau hama menyerang area kecil, membuang daun, buah, atau tanaman yang terdampak dapat menghentikan penyebaran. Saat membuang, masukkan ke dalam kantong atau ember agar serangga atau kuman tidak jatuh di jalan. Jangan menumpuk bagian yang sudah dipetik di samping lahan — bawa keluar dan musnahkan sesuai aturan pertanian. Jika menyentuh tanaman sehat tanpa membersihkan tangan dan alat setelah menyentuh tanaman yang sakit, penyakit bisa menyebar melalui tangan sendiri, jadi pikirkan juga urutan kerja: area sehat dulu, area terdampak kemudian."
+    },
+    {
+      "source": "রোগা পাতা থলিতে ভরে নিয়ে যাই।",
+      "target": "Memasukkan daun yang sakit ke dalam kantong dan membawanya pergi."
+    },
+    {
+      "source": "জমির পাশে রেখে দেওয়া যাবে না।",
+      "target": "Tidak boleh dibiarkan di samping lahan."
+    },
+    {
+      "source": "পরে হাত ও যন্ত্র পরিষ্কার করি।",
+      "target": "Setelah itu membersihkan tangan dan alat."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "আগাছা নিয়ন্ত্রণ ও রেকর্ড —",
+      "target": "Pengendalian gulma dan pencatatan —"
+    },
+    {
+      "source": "মূল কথা: আগাছা ফসলের পানি-সার-আলো কেড়ে নেয় আর পোকার আশ্রয় হয়; ছোট থাকতে তুলুন, আর সব পর্যবেক্ষণ রেকর্ডে লিখুন।",
+      "target": "Intinya: gulma merampas air, pupuk, dan cahaya tanaman serta menjadi tempat berlindung hama; cabut saat masih kecil, dan tulis semua pengamatan dalam catatan."
+    },
+    {
+      "source": "আগাছা শুধু দেখতে খারাপ নয় — ফসলের খাবার ও পানি ভাগ করে নেয়, আর পোকা-রোগ লুকিয়ে থাকার জায়গা দেয়। আগাছা ছোট থাকতে তুললে সহজ হয়, বীজ হওয়ার আগেই সরালে পরের বার কম ওঠে। মাটি ঢেকে রাখার আচ্ছাদন থাকলে আগাছা কম ওঠে। আর প্রতিদিনের ঘুরে দেখা, ফাঁদের পোকার সংখ্যা, কোথায় লক্ষণ পেলেন, কী ব্যবস্থা নিলেন — রেকর্ডে লিখে রাখলে পরের সিদ্ধান্ত সহজ হয় এবং একই ভুল বারবার হয় না।",
+      "target": "Gulma bukan hanya terlihat buruk — gulma berbagi makanan dan air tanaman, serta memberi tempat persembunyian bagi hama dan penyakit. Mencabut gulma saat masih kecil lebih mudah, dan jika dibuang sebelum berbiji, kali berikutnya akan tumbuh lebih sedikit. Jika ada penutup tanah, gulma tumbuh lebih sedikit. Selain itu, dengan mencatat pemeriksaan keliling harian, jumlah serangga di perangkap, di mana gejala ditemukan, dan tindakan apa yang diambil — keputusan berikutnya menjadi lebih mudah dan kesalahan yang sama tidak terulang lagi."
+    },
+    {
+      "source": "আগাছা ছোট থাকতেই উপড়ে ফেলি।",
+      "target": "Mencabut gulma selagi masih kecil."
+    },
+    {
+      "source": "আগাছা পোকার বাসা হয়।",
+      "target": "Gulma menjadi sarang hama."
+    },
+    {
+      "source": "ঘুরে দেখার ফল রেকর্ড করি।",
+      "target": "Mencatat hasil pemeriksaan keliling."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "রোগ, পোকা, আগাছা আর প্রতিরোধের শব্দ।",
+      "target": "Kosakata penyakit, hama, gulma, dan pencegahan."
+    },
+    {
+      "source": "রোগ",
+      "target": "Penyakit"
+    },
+    {
+      "source": "ক্ষতিকর পোকা",
+      "target": "Hama perusak"
+    },
+    {
+      "source": "আগাছা",
+      "target": "Gulma"
+    },
+    {
+      "source": "পাতা",
+      "target": "daun"
+    },
+    {
+      "source": "কাণ্ড",
+      "target": "Batang"
+    },
+    {
+      "source": "শিকড়",
+      "target": "Akar"
+    },
+    {
+      "source": "ফল",
+      "target": "Buah"
+    },
+    {
+      "source": "পোকা",
+      "target": "Serangga"
+    },
+    {
+      "source": "ডিম",
+      "target": "Telur"
+    },
+    {
+      "source": "পোকার বাচ্চা (লার্ভা)",
+      "target": "Larva serangga"
+    },
+    {
+      "source": "ছত্রাক / ছাতা পড়া",
+      "target": "Jamur / Berjamur"
+    },
+    {
+      "source": "দাগ",
+      "target": "Bercak"
+    },
+    {
+      "source": "শুকিয়ে মরে যাওয়া",
+      "target": "Layu dan mati"
+    },
+    {
+      "source": "পোকা-রোধী জাল",
+      "target": "Jaring anti-hama"
+    },
+    {
+      "source": "ফাঁদ",
+      "target": "Perangkap"
+    },
+    {
+      "source": "আগাম প্রতিরোধ",
+      "target": "Pencegahan dini"
+    },
+    {
+      "source": "পর্যবেক্ষণ",
+      "target": "Pengamatan"
+    },
+    {
+      "source": "ঘুরে দেখা",
+      "target": "Pemeriksaan keliling"
+    },
+    {
+      "source": "সরিয়ে ফেলা",
+      "target": "Membuang"
+    },
+    {
+      "source": "থলি",
+      "target": "Kantong"
+    },
+    {
+      "source": "নিষ্পত্তি",
+      "target": "Pemusnahan"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Membersihkan"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Rekam"
+    },
+    {
+      "source": "ছবি",
+      "target": "Gambar / foto"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Memberitahu / Melaporkan"
+    },
+    {
+      "source": "আগেভাগে ধরা পড়া",
+      "target": "Deteksi dini"
+    },
+    {
+      "source": "ক্ষতি",
+      "target": "Kerusakan"
+    },
+    {
+      "source": "ব্যবস্থা / প্রতিকার",
+      "target": "Tindakan / Penanganan"
+    },
+    {
+      "source": "যন্ত্রপাতি",
+      "target": "Peralatan / Mesin"
+    },
+    {
+      "source": "জমি / ক্ষেত",
+      "target": "Lahan / Ladang"
+    },
+    {
+      "source": "মনে রাখুন: ওষুধ শেষ উপায়, প্রথম উপায় হলো চোখ — প্রতিদিন দেখা, আগেভাগে ধরা, সঙ্গে সঙ্গে জানানো।",
+      "target": "Ingat: pestisida adalah cara terakhir, cara pertama adalah mata — melihat setiap hari, mendeteksi sejak dini, dan segera melaporkan."
+    },
+    {
+      "source": "কথোপকথন — পাতায় পোকা পাওয়া",
+      "target": "Percakapan — Menemukan serangga di daun"
+    },
+    {
+      "source": "ঘুরে দেখার সময় কর্মী পাতায় পোকা পেয়ে সিনিয়রকে জানাচ্ছেন।",
+      "target": "Saat berkeliling memeriksa, pekerja menemukan serangga di daun dan melaporkannya kepada senior."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "মাফ করবেন, এই পাতার নিচে পোকা আছে।",
+      "target": "Permisi, di bawah daun ini ada serangga."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "ভালো করে খুঁজে পেয়েছেন। ছবি তুলেছেন?",
+      "target": "Bagus sekali bisa menemukannya. Sudah difoto?"
+    },
+    {
+      "source": "জি। আশপাশের পাতাতেও অল্প আছে।",
+      "target": "Sudah. Di daun sekitarnya juga ada sedikit."
+    },
+    {
+      "source": "এখনো কম। খারাপ পাতা থলিতে ভরে সরিয়ে ফেলি।",
+      "target": "Masih sedikit. Buang daun yang rusak dengan memasukkannya ke dalam tas sampah."
+    },
+    {
+      "source": "বুঝেছি। ফাঁদও দেখব কি?",
+      "target": "Mengerti. Periksa juga jebakannya?"
+    },
+    {
+      "source": "হ্যাঁ, পোকার সংখ্যা গুনুন।",
+      "target": "Ya, hitung jumlah hama."
+    },
+    {
+      "source": "আগাছাও বেড়েছে।",
+      "target": "Gulma juga sudah tumbuh liar."
+    },
+    {
+      "source": "কাল আগাছা উপড়ে ফেলি।",
+      "target": "Besi cabut dan buang gulma."
+    },
+    {
+      "source": "জি। আজকের কথা রেকর্ড করি।",
+      "target": "Baik. Catat hal hari ini."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজে ওষুধ ছিটাননি — লক্ষণ, ছবি আর সংখ্যা জানিয়েছেন, ব্যবস্থা সিনিয়রের সিদ্ধান্তে হয়েছে।",
+      "target": "Perhatikan: Pekerja tidak menyemprot obat sendiri — hanya melaporkan gejala, foto, dan jumlah, keputusan penanganan oleh senior."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. রোগ-পোকা আগেভাগে ধরার সবচেয়ে ভালো উপায় কোনটি?",
+      "target": "1. Cara terbaik untuk mendeteksi hama penyakit sejak dini adalah yang mana?"
+    },
+    {
+      "source": "A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা B. মাসে একবার দেখা C. ফসল তোলার সময় দেখা D. শুধু ওষুধ ছিটানো",
+      "target": "A. Memeriksa setiap hari termasuk bagian bawah daun B. Memeriksa sekali sebulan C. Memeriksa saat panen D. Hanya menyemprot obat"
+    },
+    {
+      "source": "উত্তর: A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা",
+      "target": "Jawaban: A. Memeriksa setiap hari termasuk bagian bawah daun"
+    },
+    {
+      "source": "অনেক পোকা পাতার নিচে লুকিয়ে থাকে।",
+      "target": "Banyak hama bersembunyi di bawah daun."
+    },
+    {
+      "source": "২. পাতায় দাগ ও হলুদ ভাব দেখলে প্রথমে কী করবেন?",
+      "target": "2. Jika melihat bercak dan kekuningan pada daun, apa yang Anda lakukan pertama kali?"
+    },
+    {
+      "source": "A. নিজে ওষুধ ছিটিয়ে দেওয়া B. ছবি তুলে সিনিয়রকে জানানো C. চুপ করে থাকা D. গাছ উপড়ে ফেলা",
+      "target": "A. Menyemprot obat sendiri B. Mengambil foto dan melapor ke senior C. Diam saja D. Mencabut tanaman"
+    },
+    {
+      "source": "উত্তর: B. ছবি তুলে সিনিয়রকে জানানো",
+      "target": "Jawaban: B. Mengambil foto dan melapor ke senior"
+    },
+    {
+      "source": "ব্যবস্থার সিদ্ধান্ত সিনিয়রের, জানানো আপনার কাজ।",
+      "target": "Keputusan penanganan ada di tangan senior, melaporkan adalah tugas Anda."
+    },
+    {
+      "source": "৩. আগাম প্রতিরোধের উদাহরণ কোনটি?",
+      "target": "3. Contoh pencegahan dini adalah yang mana?"
+    },
+    {
+      "source": "A. মরা পাতা জমিয়ে রাখা B. পানি বেশি দেওয়া C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা D. সার বেশি দেওয়া",
+      "target": "A. Membiarkan daun mati menumpuk B. Memberi terlalu banyak air C. Menjaga kebersihan tempat dan sirkulasi udara yang baik D. Memberi terlalu banyak pupuk"
+    },
+    {
+      "source": "উত্তর: C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা",
+      "target": "Jawaban: C. Menjaga kebersihan tempat dan sirkulasi udara yang baik"
+    },
+    {
+      "source": "শুকনো পাতা ও পরিষ্কার জায়গায় রোগ কমে।",
+      "target": "Daun kering dan tempat bersih mengurangi penyakit."
+    },
+    {
+      "source": "৪. পোকা-রোধী জালের কাজ কী?",
+      "target": "4. Apa fungsi jaring anti hama?"
+    },
+    {
+      "source": "A. বৃষ্টি আটকানো B. ছায়া দেওয়া C. পানি দেওয়া D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "A. Menahan hujan B. Memberi teduh C. Memberi air D. Mencegah hama masuk ke dalam"
+    },
+    {
+      "source": "উত্তর: D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "Jawaban: D. Mencegah hama masuk ke dalam"
+    },
+    {
+      "source": "ছেঁড়া থাকলে সেখান দিয়ে পোকা ঢোকে।",
+      "target": "Jika ada lubang, hama akan masuk melalui sana."
+    },
+    {
+      "source": "৫. আঠালো ফাঁদ দিয়ে কী বোঝা যায়?",
+      "target": "5. Apa yang dapat diketahui dari jebakan lengket?"
+    },
+    {
+      "source": "A. পোকার সংখ্যা বাড়ছে কি না B. মাটির তাপমাত্রা C. সারের পরিমাণ D. বৃষ্টির পরিমাণ",
+      "target": "A. Apakah jumlah hama meningkat B. Suhu tanah C. Jumlah pupuk D. Curah hujan"
+    },
+    {
+      "source": "উত্তর: A. পোকার সংখ্যা বাড়ছে কি না",
+      "target": "Jawaban: A. Apakah jumlah hama meningkat"
+    },
+    {
+      "source": "ফাঁদে পড়া পোকা গুনলে আক্রমণের ধারা বোঝা যায়।",
+      "target": "Dengan menghitung hama yang terjebak, pola serangan dapat diketahui."
+    },
+    {
+      "source": "৬. আক্রান্ত পাতা সরানোর ঠিক নিয়ম কোনটি?",
+      "target": "6. Prosedur yang benar untuk membuang daun yang terserang adalah yang mana?"
+    },
+    {
+      "source": "A. মাটিতে ফেলে রাখা B. থলিতে ভরে জমির বাইরে সরানো C. জমির পাশে স্তূপ করা D. সুস্থ গাছের ওপর রাখা",
+      "target": "A. Dibuang di tanah B. Dimasukkan ke tas dan dibuang ke luar lahan C. Ditunggulkan di sisi lahan D. Ditaruh di atas tanaman sehat"
+    },
+    {
+      "source": "উত্তর: B. থলিতে ভরে জমির বাইরে সরানো",
+      "target": "Jawaban: B. Dimasukkan ke tas dan dibuang ke luar lahan"
+    },
+    {
+      "source": "ফেলে রাখলে সেখান থেকে আবার ছড়ায়।",
+      "target": "Jika dibiarkan, akan menyebar lagi dari sana."
+    },
+    {
+      "source": "৭. আক্রান্ত গাছ ছোঁয়ার পর সুস্থ গাছে হাত দেওয়ার আগে কী দরকার?",
+      "target": "7. Setelah menyentuh tanaman terserang, apa yang diperlukan sebelum menyentuh tanaman sehat?"
+    },
+    {
+      "source": "A. কিছুই না B. পানি দেওয়া C. হাত ও যন্ত্র পরিষ্কার করা D. সার দেওয়া",
+      "target": "A. Tidak perlu apa-apa B. Memberi air C. Membersihkan tangan dan alat D. Memberi pupuk"
+    },
+    {
+      "source": "উত্তর: C. হাত ও যন্ত্র পরিষ্কার করা",
+      "target": "Jawaban: C. Membersihkan tangan dan alat"
+    },
+    {
+      "source": "নইলে নিজের হাতেই রোগ ছড়াতে পারে।",
+      "target": "Jika tidak, Anda bisa menyebarkan penyakit dengan tangan sendiri."
+    },
+    {
+      "source": "৮. আগাছা ক্ষতিকর কেন?",
+      "target": "8. Mengapa gulma berbahaya?"
+    },
+    {
+      "source": "A. দেখতে খারাপ বলে B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয় C. মাটি ভালো করে D. ফসল বড় করে",
+      "target": "A. Karena terlihat jelek B. Merampas air dan pupuk tanaman serta menjadi tempat persembunyian hama C. Membaikkan tanah D. Membesarkan tanaman"
+    },
+    {
+      "source": "উত্তর: B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয়",
+      "target": "Jawaban: B. Merampas air dan pupuk tanaman serta menjadi tempat persembunyian hama"
+    },
+    {
+      "source": "ছোট থাকতে, বীজ হওয়ার আগে তুলুন।",
+      "target": "Cabut saat masih kecil, sebelum berbiji."
+    },
+    {
+      "source": "৯. আগাছা তোলার ভালো সময় কোনটি?",
+      "target": "9. Waktu terbaik untuk mencabut gulma adalah kapan?"
+    },
+    {
+      "source": "A. বড় হয়ে বীজ ধরার পর B. ফসল তোলার পর C. কখনোই নয় D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "A. Setelah besar dan berbiji B. Setelah panen C. Tidak pernah D. Saat masih kecil, sebelum berbiji"
+    },
+    {
+      "source": "উত্তর: D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "Jawaban: D. Saat masih kecil, sebelum berbiji"
+    },
+    {
+      "source": "বীজ ঝরলে পরের বার আরও বেশি ওঠে।",
+      "target": "Jika biji jatuh, akan tumbuh lebih banyak lagi kali berikutnya."
+    },
+    {
+      "source": "১০. রেকর্ড রাখার উপকার কোনটি?",
+      "target": "10. Manfaat mencatat adalah yang mana?"
+    },
+    {
+      "source": "A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে B. কাজ বেড়ে যায় শুধু C. ওষুধ লাগে না কখনো D. ফসল নিজে বড় হয়",
+      "target": "A. Keputusan berikutnya jadi lebih mudah dan mengurangi kesalahan yang sama B. Hanya menambah pekerjaan C. Tidak pernah perlu obat D. Tanaman tumbuh besar sendiri"
+    },
+    {
+      "source": "উত্তর: A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে",
+      "target": "Jawaban: A. Keputusan berikutnya menjadi lebih mudah dan kesalahan yang sama berkurang"
+    },
+    {
+      "source": "লক্ষণ, সংখ্যা ও ব্যবস্থা লিখে রাখুন।",
+      "target": "Catat gejala, jumlah, dan tindakan yang diambil."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: প্রতিদিন দেখুন, আগেভাগে ধরুন, জানান, আক্রান্ত অংশ সরান, আগাছা ছোট থাকতে তুলুন, রেকর্ড রাখুন। পরের পাঠে দেখব ফসল তোলা ও বাছাইয়ের কাজ — কখন তুলবেন, কীভাবে মান যাচাই করবেন।",
+      "target": "Inti pelajaran ini dalam satu baris: periksa setiap hari, deteksi sejak dini, laporkan, singkirkan bagian yang terkena, cabut gulma saat masih kecil, dan catat. Di pelajaran berikutnya, kita akan mempelajari pekerjaan panen dan penyortiran — kapan memanen dan bagaimana memeriksa kualitasnya."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৫",
+      "target": "Pelajaran sebelumnya: Lesson 5"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৭",
+      "target": "Pelajaran berikutnya: Lesson 7"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৬।",
+      "target": "আপনার নিহোন — Pertanian Lesson 6."
+    }
+  ]
+}

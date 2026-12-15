@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-agriculture-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (824 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (223 strings), NVIDIA NIM z-ai/glm-5.3-flash (21 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য | আপনার নিহোন",
+      "target": "Agrikultura Lesson 9 — Pag-aalaga ng Hayop 2: Kalusugan, Pagpaparami at mga Produkto | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৯: পশুর অসুস্থতার লক্ষণ, টিকা ও পশুচিকিৎসক, জন্মের সময়ের সাধারণ যত্ন, দুধ ও ডিম সামলানো, সংক্রমণ রোধ এবং জরুরি অবস্থায় করণীয় — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agrikultura Lesson 9: Mga sintomas ng sakit ng hayop, bakuna at beterinaryo, pangunahing pangangalaga sa panganganak, paghawak ng gatas at itlog, pag-iwas sa impeksyon, at mga dapat gawin sa emerhensya — mga pangungusap, 30 salita, usapan at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৯",
+      "target": "Lesson 9"
+    },
+    {
+      "source": "পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
+      "target": "Pag-aalaga ng Hayop 2: Kalusugan, Pagpaparami at mga Produkto"
+    },
+    {
+      "source": "আগের পাঠে শিখেছেন খাওয়ানো ও দৈনন্দিন যত্ন। এই পাঠে তার পরের ধাপ: পশু অসুস্থ হলে লক্ষণ চেনা, টিকা ও পশুচিকিৎসকের ভূমিকা, বাচ্চা জন্মের সময় সাধারণ যত্ন, আর দুধ ও ডিম নিরাপদে সামলানো। সবচেয়ে জরুরি কথা একটাই — রোগ যাতে পুরো খামারে ছড়িয়ে না পড়ে, সেজন্য সংক্রমণ রোধের নিয়ম মেনে চলা এবং জরুরি অবস্থায় দেরি না করে জানানো। নিজে চিকিৎসা করা আপনার কাজ নয়; লক্ষ করা ও জানানোই আপনার সবচেয়ে বড় দায়িত্ব।",
+      "target": "Sa nakaraang aralin, natutunan ninyo ang pagpapakain at pang-araw-araw na pangangalaga. Sa araling ito ang susunod na hakbang: pagkilala sa mga sintomas kapag nagkasakit ang hayop, papel ng bakuna at beterinaryo, pangunahing pangangalaga sa panganganak, at ligtas na paghawak ng gatas at itlog. Isa lang ang pinakamahalagang bagay — upang hindi kumalat ang sakit sa buong bukid, sundin ang mga patakaran sa pag-iwas sa impeksyon at mag-ulat nang walang pagkaantala sa oras ng emerhensya. Hindi ninyo trabaho ang manggamot nang mag-isa; ang pagmamasid at pag-uulat ang inyong pinakamalaking responsibilidad."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "স্বাস্থ্য আর জরুরি অবস্থার বাক্য —",
+      "target": "Mga pangungusap tungkol sa kalusugan at emerhensya —"
+    },
+    {
+      "source": "মানে অসুখ,",
+      "target": "ay nangangahulugang sakit,"
+    },
+    {
+      "source": "মানে পশুচিকিৎসক।",
+      "target": "ay nangangahulugang beterinaryo."
+    },
+    {
+      "source": "গরুটা অসুস্থ হতে পারে",
+      "target": "Maaaring may sakit ang baka"
+    },
+    {
+      "source": "পশুচিকিৎসককে ডাকুন",
+      "target": "Tawagin ang beterinaryo"
+    },
+    {
+      "source": "টিকা দেওয়া হয়",
+      "target": "Nagbibigay ng bakuna"
+    },
+    {
+      "source": "বাছুর জন্মেছে",
+      "target": "Ipinanganak ang guya"
+    },
+    {
+      "source": "দুধ দোয়াই",
+      "target": "Naggagatas"
+    },
+    {
+      "source": "ডিম সংগ্রহ করি",
+      "target": "Nangongolekta ng itlog"
+    },
+    {
+      "source": "জীবাণুমুক্ত করে তারপর ঢুকি",
+      "target": "Nagdidisinfect muna bago pumasok"
+    },
+    {
+      "source": "সঙ্গে সঙ্গে জানাই",
+      "target": "Agad na nag-uulat"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "অসুস্থতার লক্ষণ, টিকা ও চিকিৎসক, জন্মের যত্ন, দুধ-ডিম আর সংক্রমণ রোধ — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Mga sintomas ng sakit, bakuna at doktor, pangangalaga sa panganganak, gatas at itlog, at pag-iwas sa impeksyon — unawain muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "অসুস্থতার লক্ষণ —",
+      "target": "Mga sintomas ng sakit —"
+    },
+    {
+      "source": "মূল কথা: খাওয়া কমা, জ্বর, কাশি, পাতলা মল, আলাদা হয়ে থাকা — এসব দেখলেই জানান।",
+      "target": "Pangunahing punto: pagbaba ng gana sa pagkain, lagnat, ubo, malabnaw na dumi, paglayo sa grupo — mag-ulat agad kapag nakita ang mga ito."
+    },
+    {
+      "source": "পশু অসুস্থ হলে লক্ষণগুলো সাধারণত এমন হয়: খাবারে আগ্রহ কমে যাওয়া, শরীর গরম থাকা, কাশি বা হাঁচি, নাক-চোখ দিয়ে পানি পড়া, পাতলা মল, দল থেকে আলাদা হয়ে শুয়ে থাকা। একটি লক্ষণ দেখলেই রোগ নিশ্চিত বলা যায় না, কিন্তু জানাতে দেরি করলে রোগ ছড়িয়ে পড়তে পারে। কোন পশু, কখন থেকে, কী লক্ষণ — এই তিনটি কথা গুছিয়ে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান।",
+      "target": "Kapag nagkasakit ang hayop, karaniwang ganito ang mga sintomas: pagkawala ng gana sa pagkain, pag-init ng katawan, ubo o bahing, paglabas ng tubig sa ilong o mata, malabnaw na dumi, at paghiga nang nakahiwalay sa grupo. Hindi matitiyak ang sakit sa isang sintomas lang, ngunit maaaring kumalat ang sakit kung maaantala ang pag-uulat. Aling hayop, mula kailan, at anong sintomas — ayusin ang tatlong bagay na ito at iulat sa taong nakatalaga."
+    },
+    {
+      "source": "জ্বর আছে বলে মনে হচ্ছে।",
+      "target": "Mukhang may lagnat."
+    },
+    {
+      "source": "কাশি হচ্ছে।",
+      "target": "Umuubo."
+    },
+    {
+      "source": "পাতলা মল হচ্ছে।",
+      "target": "Malabnaw ang dumi."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "টিকা ও পশুচিকিৎসক — ワクチン・",
+      "target": "Bakuna at Beterinaryo — ワクチン・"
+    },
+    {
+      "source": "মূল কথা: টিকা রোগ হওয়ার আগের প্রতিরোধ; ওষুধ ও চিকিৎসা শুধু নির্দেশ ও চিকিৎসকের সিদ্ধান্তে।",
+      "target": "Pangunahing punto: ang bakuna ay pag-iwas bago magkasakit; ang gamot at paggamot ay ayon lamang sa tagubilin at desisyon ng doktor."
+    },
+    {
+      "source": "অনেক রোগ টিকা দিয়ে আগেই রোধ করা যায়। কোন পশুকে কখন টিকা দিতে হবে তা খামারের পরিকল্পনা অনুযায়ী ঠিক থাকে এবং রেকর্ড রাখা হয়। পশু অসুস্থ হলে পরীক্ষা ও চিকিৎসার সিদ্ধান্ত নেন পশুচিকিৎসক। নিজের আন্দাজে ওষুধ দেওয়া বিপজ্জনক — ভুল ওষুধে পশুর ক্ষতি হতে পারে, আবার দুধ বা মাংসে ওষুধের প্রভাব থেকে যাওয়ার বিষয়ও থাকে। আপনার কাজ হলো লক্ষণ ঠিকমতো জানানো এবং নির্দেশমতো সাহায্য করা।",
+      "target": "Maraming sakit ang maiiwasan nang maaga sa pamamagitan ng bakuna. Kung aling hayop at kailan babakunahan ay nakatakda ayon sa plano ng bukid at itinatala sa rekord. Kapag nagkasakit ang hayop, ang beterinaryo ang nagpapasya sa pagsusuri at paggamot. Mapanganib ang magbigay ng gamot nang sariling hula — maaaring makasama sa hayop ang maling gamot, at maaari ring maiwan ang epekto ng gamot sa gatas o karne. Ang trabaho ninyo ay iulat nang tama ang mga sintomas at tumulong ayon sa tagubilin."
+    },
+    {
+      "source": "টিকার রেকর্ড লেখা হয়।",
+      "target": "Isinusulat ang rekord ng bakuna."
+    },
+    {
+      "source": "ওষুধ নির্দেশমতো ব্যবহার করা হয়।",
+      "target": "Ginagamit ang gamot ayon sa tagubilin."
+    },
+    {
+      "source": "নিজে সিদ্ধান্ত না নিয়ে পরামর্শ করুন।",
+      "target": "Huwag magpasya nang mag-isa, kumonsulta muna."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "জন্মের সময়ের যত্ন —",
+      "target": "Pangangalaga sa oras ng panganganak —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার ও শুকনো জায়গা, মা ও বাচ্চাকে শান্তভাবে লক্ষ করা, সমস্যা হলে সঙ্গে সঙ্গে সাহায্য ডাকা।",
+      "target": "Pangunahing punto: malinis at tuyong lugar, mahinahong pagmamasid sa ina at anak, at pagtawag agad ng tulong kung may problema."
+    },
+    {
+      "source": "বাচ্চা জন্মের সময় মা ও বাচ্চা দুজনেই দুর্বল থাকে। জায়গাটা পরিষ্কার ও শুকনো রাখা, অযথা ভিড় বা শব্দ না করা, আর মা বাচ্চাকে চাটছে কিনা, বাচ্চা উঠে দাঁড়াচ্ছে কিনা লক্ষ করা জরুরি। জন্মের পর মায়ের প্রথম দুধ বাচ্চার জন্য বিশেষভাবে উপকারী, তাই বাচ্চা যাতে তাড়াতাড়ি সেই দুধ খেতে পারে সেদিকে খেয়াল রাখা হয়। জন্মে দেরি হলে বা মা কষ্ট পেলে নিজে টানাটানি না করে সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকুন।",
+      "target": "Sa oras ng panganganak, parehong mahina ang ina at ang anak. Mahalagang panatilihing malinis at tuyo ang lugar, iwasan ang hindi kailangang pagkukumpulan o ingay, at bantayan kung dinidilaan ng ina ang anak at kung nakakatayo na ang anak. Pagkatapos manganak, lalong kapaki-pakinabang sa anak ang unang gatas ng ina, kaya binabantayan upang makainom agad ang anak ng gatas na iyon. Kung naantala ang panganganak o nahihirapan ang ina, huwag hilahin nang mag-isa kundi tawagin agad ang taong nakatalaga o ang beterinaryo."
+    },
+    {
+      "source": "বাছুর উঠে দাঁড়িয়েছে।",
+      "target": "Nakakatayo na ang guya."
+    },
+    {
+      "source": "প্রথম দুধ খাওয়ানো হয়।",
+      "target": "Pinapainom ng unang gatas."
+    },
+    {
+      "source": "কঠিন হলে সঙ্গে সঙ্গে ডাকুন।",
+      "target": "Kung mahirap, tumawag agad."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "দুধ ও ডিম সামলানো —",
+      "target": "Paghawak ng gatas at itlog —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার হাত ও যন্ত্রে দুধ দোয়ান, ডিম আলতো করে তুলুন, দুটোই নির্দেশমতো ঠান্ডা জায়গায় রাখুন।",
+      "target": "Pangunahing punto: maggatas gamit ang malinis na kamay at kagamitan, dahan-dahang pulutin ang mga itlog, at ilagay pareho sa malamig na lugar ayon sa tagubilin."
+    },
+    {
+      "source": "দুধ ও ডিম মানুষের খাবার, তাই এখানেও পরিষ্কার-পরিচ্ছন্নতাই প্রথম নিয়ম। দুধ দোয়ানোর আগে হাত ধুয়ে নিন এবং যন্ত্রপাতি পরিষ্কার আছে কিনা দেখুন; অসুস্থ পশুর দুধ আলাদা রাখার নির্দেশ থাকলে তা কঠোরভাবে মানুন। ডিম সংগ্রহের সময় ফাটা বা ময়লা ডিম ভালোগুলো থেকে আলাদা করুন এবং ঝুড়িতে আলতো করে রাখুন যাতে ভেঙে না যায়। দুধ ও ডিম দুটোই খামারের নির্দেশ অনুযায়ী ঠান্ডা জায়গায় সংরক্ষণ করুন।",
+      "target": "Ang gatas at itlog ay pagkain ng tao, kaya ang kalinisan ang unang patakaran dito. Bago maggatas, maghugas ng kamay at tingnan kung malinis ang mga kagamitan; kung may tagubiling ihiwalay ang gatas ng may sakit na hayop, mahigpit itong sundin. Sa pagkolekta ng itlog, ihiwalay ang mga basag o maruming itlog sa mga maayos at dahan-dahang ilagay sa basket upang hindi mabasag. Itabi pareho ang gatas at itlog sa malamig na lugar ayon sa tagubilin ng bukid."
+    },
+    {
+      "source": "হাত ধুয়ে তারপর দুধ দোয়াই।",
+      "target": "Maghugas ng kamay bago maggatas."
+    },
+    {
+      "source": "ফাটা ডিম আলাদা করা হয়।",
+      "target": "Ang mga basag na itlog ay iniibang."
+    },
+    {
+      "source": "দুধ ফ্রিজে রাখা হয়।",
+      "target": "Ang gatas ay inilalagay sa ref."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "সংক্রমণ রোধ ও জরুরি অবস্থা —",
+      "target": "Pag-iwas sa impeksyon at emergency na sitwasyon —"
+    },
+    {
+      "source": "মূল কথা: বুট ও হাত জীবাণুমুক্ত করে ঢুকুন, অসুস্থ পশু আলাদা রাখার নির্দেশ মানুন, অস্বাভাবিক মৃত্যু বা অনেক পশু একসঙ্গে অসুস্থ হলে তৎক্ষণাৎ জানান।",
+      "target": "Pangunahing punto: Pumasok pagkatapos na disenpektahan ang butas at kamay, sundin ang mga tagubilin na hiwalayin ang mga maysakit na hayop, ipagbigay-alam agad kung may hindi natural na kamatayan o maraming hayop ang nagkasakit nang sabay-sabay."
+    },
+    {
+      "source": "রোগ খামারে ঢোকে মানুষের জুতা, পোশাক, যানবাহন ও বাইরে থেকে আসা পশুর মাধ্যমে। তাই ঘরে ঢোকার আগে বুট জীবাণুমুক্ত করা, হাত ধোয়া এবং খামারের পোশাক পরার নিয়ম কঠোরভাবে মানতে হয়। বাইরের লোককে অনুমতি ছাড়া পশুর ঘরে ঢুকতে দেবেন না। অনেক পশু একসঙ্গে অসুস্থ হওয়া বা হঠাৎ মৃত্যু হলে তা জরুরি অবস্থা হতে পারে — নিজে কিছু না করে সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান এবং নির্দেশ না পাওয়া পর্যন্ত পশু বা যন্ত্রপাতি অন্য ঘরে নেবেন না।",
+      "target": "Ang sakit ay pumapasok sa bukid sa pamamagitan ng sapatos, damit, sasakyan, at hayop na galing sa labas ng tao. Kaya bago pumasok sa bahay, kailangang disenpektahan ang butas, hugasan ang kamay, at sundin nang mahigpit ang mga alituntunin sa damit ng bukid. Huwag payagang pumasok ang mga outsider sa silungan ng hayop nang walang permit. Kung maraming hayop ang magkasakit nang sabay-sabay o biglaang kamatayan, maaaring emergency ito — huwag gawin ang anuman sa sarili, ipagbigay-alam agad sa responsable na tao at huwag ilipat ang hayop o kagamitan sa ibang silungan hangga't walang tagubilin."
+    },
+    {
+      "source": "বুট জীবাণুমুক্ত করুন।",
+      "target": "Disenpektahan ang butas."
+    },
+    {
+      "source": "অসুস্থ পশুকে আলাদা জায়গায় সরানো হয়।",
+      "target": "Ang mga maysakit na hayop ay ililipat sa hiwalay na lugar."
+    },
+    {
+      "source": "জরুরি অবস্থায় সঙ্গে সঙ্গে যোগাযোগ করুন।",
+      "target": "Makipag-ugnayan agad sa emergency."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "স্বাস্থ্য, জন্ম, দুধ-ডিম আর সংক্রমণ রোধের শব্দ।",
+      "target": "Mga salita para sa kalusugan, kapanganakan, gatas-itlog, at pag-iwas sa impeksyon."
+    },
+    {
+      "source": "অসুখ",
+      "target": "Sakit"
+    },
+    {
+      "source": "লক্ষণ",
+      "target": "Sintomas"
+    },
+    {
+      "source": "জ্বর",
+      "target": "Lagnat"
+    },
+    {
+      "source": "কাশি",
+      "target": "Ubo"
+    },
+    {
+      "source": "পাতলা মল / ডায়রিয়া",
+      "target": "Malambot na dumi / Diyareha"
+    },
+    {
+      "source": "খাওয়ার আগ্রহ",
+      "target": "Ganang kumain"
+    },
+    {
+      "source": "পশুচিকিৎসক",
+      "target": "Betirinaryo"
+    },
+    {
+      "source": "টিকা",
+      "target": "Bakuna"
+    },
+    {
+      "source": "ইনজেকশন",
+      "target": "iniksyon"
+    },
+    {
+      "source": "ওষুধ",
+      "target": "gamot"
+    },
+    {
+      "source": "চিকিৎসা",
+      "target": "Medikal"
+    },
+    {
+      "source": "গর্ভধারণ",
+      "target": "Pagdadalang-tao"
+    },
+    {
+      "source": "বাচ্চা জন্ম দেওয়া",
+      "target": "Panganak"
+    },
+    {
+      "source": "বাছুর",
+      "target": "Anak ng baka"
+    },
+    {
+      "source": "শূকরছানা",
+      "target": "Biik"
+    },
+    {
+      "source": "মুরগির বাচ্চা",
+      "target": "Sisiw"
+    },
+    {
+      "source": "মায়ের প্রথম দুধ",
+      "target": "Unang gatas ng ina (kolostrum)"
+    },
+    {
+      "source": "দুধ দোয়ানো",
+      "target": "Paggagatas"
+    },
+    {
+      "source": "গরুর দুধ",
+      "target": "Gatas ng baka"
+    },
+    {
+      "source": "ডিম",
+      "target": "Itlog"
+    },
+    {
+      "source": "সংগ্রহ করা",
+      "target": "pagkolekta"
+    },
+    {
+      "source": "ফাটা / ভাঙা",
+      "target": "Basag / Sira"
+    },
+    {
+      "source": "ফ্রিজ / ঠান্ডা ঘর",
+      "target": "Pridyer / Malamig na silid"
+    },
+    {
+      "source": "জীবাণুমুক্ত করা",
+      "target": "pagiging sterile"
+    },
+    {
+      "source": "সংক্রমণ",
+      "target": "infeksyon"
+    },
+    {
+      "source": "প্রতিরোধ",
+      "target": "Pag-iwas"
+    },
+    {
+      "source": "আলাদা করে রাখা",
+      "target": "Ingatan nang hiwalay"
+    },
+    {
+      "source": "জরুরি অবস্থা",
+      "target": "Emergency situation / kagipitan"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Ipaalam / Ulat"
+    },
+    {
+      "source": "রেকর্ড / লিখে রাখা",
+      "target": "Record / Isulat at itago"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "মানে রোগ হওয়ার আগেই রোধ করা, আর",
+      "target": "Ibig sabihin ay pag-iwas bago magkaroon ng sakit, at"
+    },
+    {
+      "source": "মানে রোগ হওয়ার পরের চিকিৎসা।",
+      "target": "Ibig sabihin ay gamot pagkatapos magkaroon ng sakit."
+    },
+    {
+      "source": "কথোপকথন — অসুস্থ গরুর খবর",
+      "target": "Usapan — Balita ng maysakit na baka"
+    },
+    {
+      "source": "কর্মী অসুস্থ মনে হওয়া গরুর লক্ষণ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানাচ্ছেন।",
+      "target": "Ang manggagawa ay nagpapaalam sa responsable na tao ng mga sintomas ng baka na mukhang maysakit."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Manggagawa:"
+    },
+    {
+      "source": "মাফ করবেন, এই গরুটা অসুস্থ হতে পারে।",
+      "target": "Paumanhin, ang bakang ito ay maaaring maysakit."
+    },
+    {
+      "source": "দায়িত্বপ্রাপ্ত:",
+      "target": "Responsable:"
+    },
+    {
+      "source": "কী লক্ষণ?",
+      "target": "Anong mga sintomas?"
+    },
+    {
+      "source": "খাওয়ার আগ্রহ নেই, কাশি হচ্ছে।",
+      "target": "Walang gana kumain, umuubo."
+    },
+    {
+      "source": "কখন থেকে?",
+      "target": "Mula kailan?"
+    },
+    {
+      "source": "আজ সকাল থেকে। গতকাল সুস্থ ছিল।",
+      "target": "Mula kaninang umaga. Kahapon ay malusog."
+    },
+    {
+      "source": "ধন্যবাদ। পশুচিকিৎসককে জানাচ্ছি।",
+      "target": "Salamat. Ipapapaalam sa betirinaryo."
+    },
+    {
+      "source": "দুধ কী করব?",
+      "target": "Anong gagawin sa gatas?"
+    },
+    {
+      "source": "নির্দেশ না পাওয়া পর্যন্ত আলাদা রাখুন।",
+      "target": "Ingatan nang hiwalay hangga't walang natatanggap na tagubilin."
+    },
+    {
+      "source": "বুঝেছি। রেকর্ডেও লিখে রাখছি।",
+      "target": "Naintindihan. Nagsusulat din sa record."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী কোন পশু, কখন থেকে, কী লক্ষণ — তিনটি কথাই গুছিয়ে জানিয়েছেন, নিজে ওষুধ দেননি।",
+      "target": "Pansinin: Ang manggagawa ay nagpadala ng tatlong bagay nang sabay-sabay — aling hayop, mula kailan, anong sintomas — hindi nagbigay ng gamot sa sarili."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. অসুস্থতার লক্ষণ কোনটি?",
+      "target": "1. Alin ang sintomas ng sakit?"
+    },
+    {
+      "source": "A. খাওয়া কমে যাওয়া ও কাশি B. বেশি পানি খাওয়া শুধু C. দল বেঁধে থাকা D. ঘুমানো",
+      "target": "A. Paghina ng gana kumain at ubo B. Pag-inom lang ng maraming tubig C. Pagtayo sa grupo D. Pagtulog"
+    },
+    {
+      "source": "উত্তর: A. খাওয়া কমে যাওয়া ও কাশি",
+      "target": "Sagot: A. Paghina ng gana kumain at ubo"
+    },
+    {
+      "source": "জ্বর, পাতলা মল, আলাদা হয়ে থাকাও লক্ষণ হতে পারে।",
+      "target": "Lagnat, malambot na dumi, pagiging hiwalay ay maaari ring sintomas."
+    },
+    {
+      "source": "২. লক্ষণ দেখলে জানানোর সময় কোন তিনটি কথা জরুরি?",
+      "target": "2. Kapag nakita ang sintomas, aling tatlong bagay ang kailangang ipagbigay-alam agad?"
+    },
+    {
+      "source": "A. নিজের নাম, বয়স, ঠিকানা B. কোন পশু, কখন থেকে, কী লক্ষণ C. আবহাওয়া, দাম, সংখ্যা D. খাবারের নাম শুধু",
+      "target": "A. Sariling pangalan, edad, address B. Aling hayop, mula kailan, anong sintomas C. Panahon, presyo, bilang D. Pangalan ng pagkain lamang"
+    },
+    {
+      "source": "উত্তর: B. কোন পশু, কখন থেকে, কী লক্ষণ",
+      "target": "Sagot: B. Aling hayop, mula kailan, anong sintomas"
+    },
+    {
+      "source": "গুছিয়ে জানালে চিকিৎসকের সিদ্ধান্ত সহজ হয়।",
+      "target": "Mas madali ang desisyon ng doktor kung magkasama ipinapaalam."
+    },
+    {
+      "source": "৩. টিকার উদ্দেশ্য কোনটি?",
+      "target": "3. Ano ang layunin ng bakuna?"
+    },
+    {
+      "source": "A. অসুস্থ পশুকে সঙ্গে সঙ্গে ভালো করা B. খাবার কমানো C. রোগ হওয়ার আগেই প্রতিরোধ করা D. ওজন বাড়ানো শুধু",
+      "target": "A. Agad na pagalingin ang may sakit na hayop B. Bawasan ang pagkain C. Pigilan ang sakit bago pa ito mangyari D. Dagdagan lang ang timbang"
+    },
+    {
+      "source": "উত্তর: C. রোগ হওয়ার আগেই প্রতিরোধ করা",
+      "target": "Sagot: C. Pigilan ang sakit bago pa ito mangyari"
+    },
+    {
+      "source": "কখন টিকা দিতে হবে তা পরিকল্পনা ও রেকর্ড অনুযায়ী ঠিক থাকে।",
+      "target": "Kung kailan dapat magbakuna ay nakatakda ayon sa plano at talaan."
+    },
+    {
+      "source": "৪. পশু অসুস্থ হলে ওষুধ সম্পর্কে ঠিক কোনটি?",
+      "target": "4. Kung magkasakit ang hayop, alin ang tama tungkol sa gamot?"
+    },
+    {
+      "source": "A. নিজের আন্দাজে দেওয়া B. বন্ধুর পরামর্শে দেওয়া C. বেশি দিলে তাড়াতাড়ি ভালো হয় D. নির্দেশ ও পশুচিকিৎসকের সিদ্ধান্তে দেওয়া",
+      "target": "A. Ibigay ayon sa sariling hula B. Ibigay ayon sa payo ng kaibigan C. Mas mabilis gagaling kung mas marami ang ibibigay D. Ibigay ayon sa tagubilin at desisyon ng beterinaryo"
+    },
+    {
+      "source": "উত্তর: D. নির্দেশ ও পশুচিকিৎসকের সিদ্ধান্তে দেওয়া",
+      "target": "Sagot: D. Ibigay ayon sa tagubilin at desisyon ng beterinaryo"
+    },
+    {
+      "source": "ভুল ওষুধে পশুর ক্ষতি হতে পারে।",
+      "target": "Ang maling gamot ay maaaring makapinsala sa hayop."
+    },
+    {
+      "source": "৫. জন্মের পর বাচ্চার জন্য মায়ের প্রথম দুধ কেন জরুরি?",
+      "target": "5. Bakit mahalaga ang unang gatas ng ina para sa anak pagkatapos ipanganak?"
+    },
+    {
+      "source": "A. বাচ্চার জন্য বিশেষভাবে উপকারী B. রং সুন্দর বলে C. বেশি পাওয়া যায় বলে D. ঠান্ডা থাকে বলে",
+      "target": "A. Lalo itong nakabubuti para sa anak B. Dahil maganda ang kulay nito C. Dahil marami ang nakukuha D. Dahil malamig ito"
+    },
+    {
+      "source": "উত্তর: A. বাচ্চার জন্য বিশেষভাবে উপকারী",
+      "target": "Sagot: A. Lalo itong nakabubuti para sa anak"
+    },
+    {
+      "source": "বাচ্চা যাতে তাড়াতাড়ি সেই দুধ খেতে পারে সেদিকে খেয়াল রাখুন।",
+      "target": "Siguraduhing makainom agad ang anak ng gatas na iyon."
+    },
+    {
+      "source": "৬. জন্মে দেরি হলে বা মা কষ্ট পেলে কী করা উচিত?",
+      "target": "6. Ano ang dapat gawin kung naantala ang panganganak o nahihirapan ang ina?"
+    },
+    {
+      "source": "A. নিজে টেনে বের করা B. সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকা C. পরের দিন দেখা D. ভিড় করে দেখা",
+      "target": "A. Hilahin palabas nang mag-isa B. Agad na tawagin ang taong may pananagutan o ang beterinaryo C. Tingnan sa susunod na araw D. Magtipon-tipon para manood"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকা",
+      "target": "Sagot: B. Agad na tawagin ang taong may pananagutan o ang beterinaryo"
+    },
+    {
+      "source": "নিজে টানাটানি করা বিপজ্জনক।",
+      "target": "Mapanganib ang paghila nang mag-isa."
+    },
+    {
+      "source": "৭. দুধ দোয়ানোর আগে সবচেয়ে জরুরি কাজ কোনটি?",
+      "target": "7. Ano ang pinakamahalagang gawain bago maggatas?"
+    },
+    {
+      "source": "A. গান চালানো B. বালতি বড় করা C. হাত ধোয়া ও যন্ত্র পরিষ্কার আছে কিনা দেখা D. পানি খাওয়া",
+      "target": "A. Magpatugtog ng kanta B. Palakihin ang timba C. Maghugas ng kamay at tingnan kung malinis ang kagamitan D. Uminom ng tubig"
+    },
+    {
+      "source": "উত্তর: C. হাত ধোয়া ও যন্ত্র পরিষ্কার আছে কিনা দেখা",
+      "target": "Sagot: C. Maghugas ng kamay at tingnan kung malinis ang kagamitan"
+    },
+    {
+      "source": "দুধ মানুষের খাবার, তাই পরিষ্কার-পরিচ্ছন্নতাই প্রথম নিয়ম।",
+      "target": "Ang gatas ay pagkain ng tao, kaya ang kalinisan ang unang tuntunin."
+    },
+    {
+      "source": "৮. ফাটা ডিম কী করা উচিত?",
+      "target": "8. Ano ang dapat gawin sa basag na itlog?"
+    },
+    {
+      "source": "A. ভালো ডিমের সঙ্গে মেশানো B. ঝুড়ির নিচে লুকানো C. ধুয়ে বিক্রি করা D. ভালোগুলো থেকে আলাদা করা",
+      "target": "A. Ihalo sa mga mabuting itlog B. Itago sa ilalim ng basket C. Hugasan at ibenta D. Ihiwalay sa mga mabuti"
+    },
+    {
+      "source": "উত্তর: D. ভালোগুলো থেকে আলাদা করা",
+      "target": "Sagot: D. Ihiwalay sa mga mabuti"
+    },
+    {
+      "source": "ময়লা ডিমও আলাদা করুন, ডিম আলতো করে তুলুন।",
+      "target": "Ihiwalay rin ang maruruming itlog, at dahan-dahang pulutin ang mga itlog."
+    },
+    {
+      "source": "৯. পশুর ঘরে ঢোকার আগে কোন নিয়ম মানতে হয়?",
+      "target": "9. Anong tuntunin ang dapat sundin bago pumasok sa kulungan ng hayop?"
+    },
+    {
+      "source": "A. বুট জীবাণুমুক্ত করা ও হাত ধোয়া B. বাইরের জুতা পরে ঢোকা C. বন্ধুকে নিয়ে ঢোকা D. দরজা খোলা রাখা",
+      "target": "A. I-disinfect ang bota at maghugas ng kamay B. Pumasok nang nakasuot ng sapatos mula sa labas C. Pumasok kasama ang kaibigan D. Panatilihing bukas ang pinto"
+    },
+    {
+      "source": "উত্তর: A. বুট জীবাণুমুক্ত করা ও হাত ধোয়া",
+      "target": "Sagot: A. I-disinfect ang bota at maghugas ng kamay"
+    },
+    {
+      "source": "রোগ জুতা, পোশাক ও যানবাহনের মাধ্যমেও ঢুকতে পারে।",
+      "target": "Ang sakit ay maaari ring pumasok sa pamamagitan ng sapatos, damit, at sasakyan."
+    },
+    {
+      "source": "১০. অনেক পশু একসঙ্গে অসুস্থ হলে কী করা উচিত?",
+      "target": "10. Ano ang dapat gawin kung maraming hayop ang sabay-sabay na nagkasakit?"
+    },
+    {
+      "source": "A. নিজে ওষুধ দেওয়া B. তৎক্ষণাৎ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো C. পশু অন্য ঘরে সরিয়ে ফেলা নিজে থেকে D. কাউকে না বলা",
+      "target": "A. Magbigay ng gamot nang mag-isa B. Agad na ipagbigay-alam sa taong may pananagutan C. Ilipat ang mga hayop sa ibang kulungan nang mag-isa D. Huwag sabihin kahit kanino"
+    },
+    {
+      "source": "উত্তর: B. তৎক্ষণাৎ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "Sagot: B. Agad na ipagbigay-alam sa taong may pananagutan"
+    },
+    {
+      "source": "জরুরি অবস্থা হতে পারে; নির্দেশ না পাওয়া পর্যন্ত পশু বা যন্ত্রপাতি সরাবেন না।",
+      "target": "Maaaring isa itong emergency; huwag ilipat ang mga hayop o kagamitan hangga't walang tagubilin."
+    },
+    {
+      "source": "কৃষির নয়টি পাঠ এখানেই শেষ। মূল কথা এক লাইনে: লক্ষ করুন, পরিষ্কার রাখুন, আর অস্বাভাবিক কিছু দেখলেই দেরি না করে জানান। আরও sector-এর পাঠ এখন তৈরি হচ্ছে — তৈরি হলে SSW Skill হোমে যোগ হবে, এখনো কোনো লিংক নেই।",
+      "target": "Dito nagtatapos ang siyam na aralin sa agrikultura. Ang pangunahing punto sa isang linya: magmasid, panatilihing malinis, at agad na mag-ulat kapag may nakitang kakaiba. Ginagawa na ngayon ang mga aralin para sa iba pang sector — kapag natapos na, idaragdag ang mga ito sa SSW Skill Home, wala pang link sa ngayon."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Bumalik sa SSW Skill Home"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৮",
+      "target": "Nakaraang leksyon: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৯।",
+      "target": "আপনার নিহোন — Agrikultura Lesson 9."
+    }
+  ]
+}

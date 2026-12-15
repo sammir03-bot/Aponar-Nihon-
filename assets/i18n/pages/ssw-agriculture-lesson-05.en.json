@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-agriculture-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (788 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (235 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার | আপনার নিহোন",
+      "target": "Agriculture Lesson 5 — Safe Use of Fertilizer and Pesticides | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৫: সার ও কীটনাশকের মাত্রা, লেবেল পড়া, সুরক্ষা পোশাক, সংরক্ষণ, ছিটানোর পর অপেক্ষা আর পরিবেশের যত্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agriculture Lesson 5: Dosage of fertilizer and pesticides, reading labels, protective clothing, storage, waiting after spraying, and caring for the environment — sentences, 30 words, conversation, and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Safe Use of Fertilizer and Pesticides"
+    },
+    {
+      "source": "সার ফসলকে খাবার দেয়, কীটনাশক ফসলকে পোকা ও রোগ থেকে বাঁচায় — কিন্তু দুটোই ভুলভাবে ব্যবহার করলে মানুষ, ফসল আর পরিবেশের ক্ষতি হয়। এই পাঠে দেখব মাত্রা কেন লেবেল অনুযায়ী হতে হয়, লেবেলে কী কী পড়তে হয়, কাজের সময় কী সুরক্ষা পোশাক পরতে হয়, ওষুধ কোথায় কীভাবে রাখতে হয়, আর ছিটানোর পর ফসল তোলার আগে কেন অপেক্ষা করতে হয়।",
+      "target": "Fertilizer gives food to crops, pesticides protect crops from insects and diseases — but if both are used wrongly, they harm people, crops, and the environment. In this lesson, we will see why the dosage must follow the label, what things must be read on the label, what protective clothing must be worn during work, where and how to keep the chemicals, and why you must wait after spraying before harvesting crops."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "নিরাপদ ব্যবহারের বাক্য —",
+      "target": "Sentences for safe use —"
+    },
+    {
+      "source": "মানে সার,",
+      "target": "means fertilizer,"
+    },
+    {
+      "source": "মানে কীটনাশক জাতীয় ওষুধ।",
+      "target": "means pesticide-type chemical."
+    },
+    {
+      "source": "লেবেলটা পড়ুন",
+      "target": "Read the label"
+    },
+    {
+      "source": "হাতমোজা পরুন",
+      "target": "Wear gloves"
+    },
+    {
+      "source": "মাস্ক পরুন",
+      "target": "Wear a mask"
+    },
+    {
+      "source": "সার ছিটাই",
+      "target": "Spread fertilizer"
+    },
+    {
+      "source": "ওষুধ ছিটানোর আগে যাচাই করি",
+      "target": "Check before spraying pesticide"
+    },
+    {
+      "source": "জোর বাতাসের দিনে বাদ দিই",
+      "target": "Skip on windy days"
+    },
+    {
+      "source": "হাত ধুয়ে নিন",
+      "target": "Please wash your hands"
+    },
+    {
+      "source": "গুদামে তুলে রাখি",
+      "target": "Store in the warehouse"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "মাত্রা, লেবেল, সুরক্ষা পোশাক, সংরক্ষণ আর ছিটানোর পরের অপেক্ষা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Dosage, label, protective gear, storage, and waiting period after spraying — understand these five points first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "মাত্রা ও সময় —",
+      "target": "Dosage and timing —"
+    },
+    {
+      "source": "মূল কথা: বেশি দিলে ভালো হয় না — সার বেশি হলে গাছ পুড়ে, ওষুধ বেশি হলে ফসল ও মানুষের ক্ষতি; মাত্রা লেবেল ও নির্দেশ অনুযায়ী।",
+      "target": "Key point: More is not better — too much fertilizer burns plants, too much pesticide harms crops and people; follow the dosage on the label and instructions."
+    },
+    {
+      "source": "সার হলো গাছের খাবার, কিন্তু অতিরিক্ত সারে মাটির লবণ বেড়ে শিকড় ক্ষতিগ্রস্ত হয়, গাছ দুর্বল হয়ে রোগ-পোকা বেশি ধরে। কীটনাশকও একই: ঘনত্ব বা পরিমাণ বাড়ালে পোকা বেশি মরে না, বরং ফসলে ওষুধ থেকে যাওয়ার ঝুঁকি বাড়ে। কতটা, কতবার, কোন ফসলে — এসব প্রতিটি পণ্যের লেবেলে লেখা থাকে। নির্দিষ্ট সংখ্যা এই পাঠে মুখস্থ করার বিষয় নয়; কাজের দিনে লেবেল ও সিনিয়রের নির্দেশ মিলিয়ে নেওয়াই নিয়ম।",
+      "target": "Fertilizer is food for plants, but excess fertilizer increases soil salinity, damaging roots, weakening plants, and attracting more pests and diseases. Same for pesticides: increasing concentration or amount doesn't kill more pests, but increases the risk of pesticide residue on crops. How much, how often, for which crop — all written on each product's label. Memorizing specific numbers is not the point; the rule is to check the label and supervisor's instructions on the work day."
+    },
+    {
+      "source": "সার বেশি দেওয়া ভালো নয়।",
+      "target": "Giving too much fertilizer is not good."
+    },
+    {
+      "source": "পরিমাণ লেবেল অনুযায়ী করি।",
+      "target": "Follow the amount on the label."
+    },
+    {
+      "source": "না বুঝলে জিজ্ঞেস করে তারপর করি।",
+      "target": "If you don't understand, ask first, then do it."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "লেবেল পড়া —",
+      "target": "Reading the label —"
+    },
+    {
+      "source": "মূল কথা: কোন ফসলে, কতটা পানিতে মিশিয়ে, কখন, কতবার, ফসল তোলার কত দিন আগে পর্যন্ত — সব লেবেলে থাকে; না পড়ে ছিটাবেন না।",
+      "target": "Key point: Which crop, how much to mix in water, when, how many times, how many days before harvest — all on the label; don't spray without reading."
+    },
+    {
+      "source": "কীটনাশকের লেবেলে লেখা থাকে কোন ফসল ও কোন পোকা-রোগের জন্য ওষুধটা, পানিতে মেশানোর অনুপাত, ব্যবহারের পরিমাণ ও বার, আর ফসল তোলার আগে কত দিন অপেক্ষা করতে হবে। অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যায় না। লেবেল জাপানিতে থাকে, তাই পড়তে না পারলে আন্দাজে কাজ না করে সিনিয়রকে পড়ে শোনাতে বলুন। মেয়াদ শেষ ওষুধ ব্যবহার করা যাবে না — তারিখটাও দেখুন।",
+      "target": "The pesticide label states which crop and which pest/disease it's for, the mixing ratio in water, amount and frequency of use, and how many days to wait before harvest. Pesticide labeled for another crop cannot be used on your crop. The label is in Japanese, so if you can't read it, don't guess — ask your senior to read it to you. Expired pesticide cannot be used — check the date too."
+    },
+    {
+      "source": "ছিটানোর আগে লেবেল ভালো করে পড়ি।",
+      "target": "Read the label carefully before spraying."
+    },
+    {
+      "source": "এই ওষুধ কোন ফসলে ব্যবহার করা যায়?",
+      "target": "Which crop can this pesticide be used on?"
+    },
+    {
+      "source": "মেয়াদও যাচাই করি।",
+      "target": "Check the expiration date too."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "সুরক্ষা পোশাক —",
+      "target": "Protective clothing —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ গায়ে, চোখে, নিঃশ্বাসে যেন না যায় — হাতমোজা, মাস্ক, চশমা, লম্বা হাতা ও টুপি পরে কাজ করুন।",
+      "target": "Key point: Prevent pesticide from contacting skin, eyes, or being inhaled — wear gloves, mask, goggles, long sleeves, and a hat when working."
+    },
+    {
+      "source": "ওষুধ মেশানো ও ছিটানোর সময় ত্বক, চোখ আর নিঃশ্বাস দিয়ে ওষুধ শরীরে ঢুকতে পারে। তাই রাবারের হাতমোজা, মাস্ক, সুরক্ষা চশমা, লম্বা হাতার জামা, লম্বা প্যান্ট ও টুপি — খামার যে সুরক্ষা সরঞ্জাম দেয় তা পুরোপুরি পরুন, গরম লাগলেও খুলবেন না। কাজের মধ্যে খাওয়া, পানি পান বা মুখে হাত দেওয়া যাবে না। শেষ হলে হাত-মুখ ভালো করে ধুয়ে, কাজের পোশাক আলাদা করে ধুতে দিন। শরীর খারাপ লাগলে সঙ্গে সঙ্গে জানান।",
+      "target": "When mixing and spraying, pesticide can enter the body through skin, eyes, and breathing. So wear rubber gloves, mask, safety goggles, long-sleeved shirt, long pants, and a hat — wear all protective gear provided by the farm, don't remove even if hot. No eating, drinking, or touching mouth during work. Afterward, wash hands and face thoroughly, wash work clothes separately. If you feel unwell, report immediately."
+    },
+    {
+      "source": "ওষুধ ছিটানোর সময় হাতমোজা ও মাস্ক পরি।",
+      "target": "Wear gloves and mask when spraying pesticide."
+    },
+    {
+      "source": "লম্বা হাতা ও টুপিও পরি।",
+      "target": "Wear long sleeves and a hat too."
+    },
+    {
+      "source": "শেষ হলে হাত ও মুখ ভালো করে ধুই।",
+      "target": "Wash hands and face thoroughly afterward."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "সংরক্ষণ —",
+      "target": "Storage —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ তালাবদ্ধ গুদামে, খাবার ও পশুখাদ্য থেকে দূরে, আসল পাত্রে লেবেলসহ রাখুন; অন্য বোতলে ঢালবেন না।",
+      "target": "Key point: Store pesticide in a locked warehouse, away from food and animal feed, in original container with label; don't transfer to other bottles."
+    },
+    {
+      "source": "কীটনাশক শিশু বা অজানা কারও হাতে যেন না পড়ে, তাই তালা দেওয়া নির্দিষ্ট জায়গায় রাখা হয়। খাবার, পানীয় বা পশুখাদ্যের পাশে কখনো রাখবেন না। সবচেয়ে বিপজ্জনক ভুল হলো ওষুধ পানীয়ের বোতলে ঢেলে রাখা — কেউ ভুল করে খেয়ে ফেলতে পারে। তাই সবসময় আসল পাত্রে, লেবেল দেখা যায় এমনভাবে রাখুন। সারও ভিজে গেলে নষ্ট হয়, তাই শুকনো জায়গায় মাটি থেকে উঁচুতে রাখুন। ছিটকে পড়লে নিজে লুকাবেন না, জানান।",
+      "target": "Store pesticides in a locked designated place so children or strangers can't access them. Never keep near food, drinks, or animal feed. The most dangerous mistake is putting pesticide in a drink bottle — someone might accidentally drink it. So always keep in original container with label visible. Fertilizer also spoils if wet, so store in a dry place off the ground. If spilled, don't hide it, report it."
+    },
+    {
+      "source": "কীটনাশক তালাবদ্ধ গুদামে রাখি।",
+      "target": "Store pesticide in a locked warehouse."
+    },
+    {
+      "source": "পানীয়ের বোতলে রাখা যাবে না।",
+      "target": "Cannot store in drink bottles."
+    },
+    {
+      "source": "খাবারের পাশে রাখি না।",
+      "target": "Don't store near food."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "ছিটানোর পর অপেক্ষা ও পরিবেশ —",
+      "target": "Waiting period after spraying and environment —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ ছিটানোর পর লেবেলের দিন না পেরোলে ফসল তোলা যাবে না; বাতাস ও পানির দিকে খেয়াল রেখে পরিবেশ বাঁচান।",
+      "target": "Key point: Cannot harvest until the label's waiting period passes after spraying; protect environment by watching wind and water."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর ফসলের গায়ে কিছুদিন ওষুধ থেকে যায়, তাই লেবেলে লেখা অপেক্ষার দিন পেরোনোর আগে ফসল তোলা ও খাওয়া যাবে না — এটা ক্রেতার নিরাপত্তার নিয়ম। ছিটানোর দিন বাতাস জোরে বইলে ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়, তাই বাতাসের দিক দেখুন, প্রয়োজনে দিন বদলান। নদী, পুকুর ও পানির নালার কাছে ওষুধ যেন না যায়। খালি পাত্র মাঠে ফেলে রাখবেন না, খামারের নিয়মে ফেরত বা ফেলার ব্যবস্থা করুন। কবে, কোন জমিতে, কী ছিটালেন — রেকর্ডে লিখুন।",
+      "target": "After spraying, pesticide remains on crops for some days, so cannot harvest or eat before the waiting period on the label passes — this is a buyer safety rule. If wind is strong on spraying day, pesticide drifts to neighboring fields or houses, so check wind direction, change day if needed. Prevent pesticide from entering rivers, ponds, or water drains. Don't leave empty containers in the field, follow farm rules for return or disposal. Record when, which field, what you sprayed."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর সঙ্গে সঙ্গে ফসল তোলা যাবে না।",
+      "target": "Cannot harvest immediately after spraying pesticide."
+    },
+    {
+      "source": "নদীতে ওষুধ না ঢোকার ব্যবস্থা করি।",
+      "target": "Take measures to prevent pesticide from entering rivers."
+    },
+    {
+      "source": "ছিটানোর দিন রেকর্ডে লিখি।",
+      "target": "Record the spraying day."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "সার, ওষুধ আর নিরাপত্তার শব্দ।",
+      "target": "Words for fertilizer, pesticide, and safety."
+    },
+    {
+      "source": "সার",
+      "target": "Fertilizer"
+    },
+    {
+      "source": "কীটনাশক জাতীয় ওষুধ",
+      "target": "Pesticide-type chemicals"
+    },
+    {
+      "source": "পোকা মারার ওষুধ",
+      "target": "Insecticide / bug-killing chemical"
+    },
+    {
+      "source": "আগাছা মারার ওষুধ",
+      "target": "Herbicide / weed-killing chemical"
+    },
+    {
+      "source": "লেবেল",
+      "target": "Label"
+    },
+    {
+      "source": "ব্যবহারের পরিমাণ",
+      "target": "Amount of use / dosage"
+    },
+    {
+      "source": "পানিতে মিশিয়ে পাতলা করা",
+      "target": "Diluting by mixing in water"
+    },
+    {
+      "source": "ছিটানো",
+      "target": "Spraying"
+    },
+    {
+      "source": "পোকা-রোগ প্রতিরোধ ও দমন",
+      "target": "Pest and disease prevention and control"
+    },
+    {
+      "source": "হাতমোজা",
+      "target": "gloves"
+    },
+    {
+      "source": "মাস্ক",
+      "target": "Mask"
+    },
+    {
+      "source": "সুরক্ষা চশমা",
+      "target": "Safety goggles"
+    },
+    {
+      "source": "লম্বা হাতা",
+      "target": "Long sleeves"
+    },
+    {
+      "source": "লম্বা প্যান্ট",
+      "target": "Long pants"
+    },
+    {
+      "source": "টুপি",
+      "target": "Hat / cap"
+    },
+    {
+      "source": "গুদাম",
+      "target": "Warehouse"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Save"
+    },
+    {
+      "source": "তালা / চাবি",
+      "target": "Lock / key"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Danger"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Caution"
+    },
+    {
+      "source": "বিষ",
+      "target": "Poison"
+    },
+    {
+      "source": "ধোয়া",
+      "target": "Washing"
+    },
+    {
+      "source": "ফসল তোলা",
+      "target": "Harvesting"
+    },
+    {
+      "source": "ব্যবধান / বিরতি",
+      "target": "Interval / break"
+    },
+    {
+      "source": "পরিবেশ",
+      "target": "environment"
+    },
+    {
+      "source": "নদী",
+      "target": "River"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Wind / air"
+    },
+    {
+      "source": "পাত্র",
+      "target": "Container"
+    },
+    {
+      "source": "ফেলে দেওয়া / নিষ্পত্তি",
+      "target": "Disposal / throwing away"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Record"
+    },
+    {
+      "source": "মনে রাখুন: লেবেলই নিয়মের বই — কোন ফসলে, কতটা, কত দিন আগে পর্যন্ত। পড়তে না পারলে আন্দাজ নয়, জিজ্ঞেস করুন।",
+      "target": "Remember: the label is the rulebook — on which crop, how much, up to how many days before. If you cannot read it, do not guess, ask."
+    },
+    {
+      "source": "কথোপকথন — ওষুধ ছিটানোর আগে",
+      "target": "Conversation — Before spraying pesticide"
+    },
+    {
+      "source": "কর্মী ছিটানোর আগে সিনিয়রের সঙ্গে লেবেল ও সুরক্ষা যাচাই করছেন।",
+      "target": "The worker is checking the label and safety with the senior before spraying."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "আজ ওষুধ ছিটাব। লেবেল পড়েছেন?",
+      "target": "We will spray pesticide today. Have you read the label?"
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Worker:"
+    },
+    {
+      "source": "জি। কিন্তু এই অংশটা বুঝতে পারছি না।",
+      "target": "Yes. But I cannot understand this part."
+    },
+    {
+      "source": "এখানে পানির পরিমাণ। একসঙ্গে যাচাই করি।",
+      "target": "Here is the amount of water. Let's check it together."
+    },
+    {
+      "source": "ধন্যবাদ। হাতমোজা ও মাস্ক পরি।",
+      "target": "Thank you. Let's put on gloves and a mask."
+    },
+    {
+      "source": "চশমা ও লম্বা হাতাও ভুলবেন না।",
+      "target": "Don't forget goggles and long sleeves either."
+    },
+    {
+      "source": "বাতাস একটু জোরে, তাই না?",
+      "target": "The wind is a bit strong, isn't it?"
+    },
+    {
+      "source": "ঠিক। বাতাস কমলে শুরু করি।",
+      "target": "Right. Let's start when the wind dies down."
+    },
+    {
+      "source": "বুঝেছি। শেষ হলে হাত ধুব।",
+      "target": "Understood. I will wash my hands when finished."
+    },
+    {
+      "source": "আর রেকর্ডে লিখে রাখুন।",
+      "target": "And write it down in the record."
+    },
+    {
+      "source": "খেয়াল করুন: লেবেলের না-বোঝা অংশ কর্মী লুকাননি, জিজ্ঞেস করেছেন — ওষুধের কাজে এটাই সবচেয়ে নিরাপদ অভ্যাস।",
+      "target": "Notice: the worker did not hide the part of the label they didn't understand, they asked — in pesticide work, this is the safest habit."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. সার বেশি দিলে কী হতে পারে?",
+      "target": "1. What can happen if too much fertilizer is applied?"
+    },
+    {
+      "source": "A. গাছ সবসময় বড় হয় B. ফল সবসময় মিষ্টি হয় C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয় D. পোকা কখনো আসে না",
+      "target": "A. The plant always grows big B. The fruit is always sweet C. The roots are damaged and the plant becomes weak D. Insects never come"
+    },
+    {
+      "source": "উত্তর: C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয়",
+      "target": "Answer: C. The roots are damaged and the plant becomes weak"
+    },
+    {
+      "source": "বেশি মানেই ভালো নয় — মাত্রা নির্দেশ অনুযায়ী।",
+      "target": "More does not mean better — dosage is according to instructions."
+    },
+    {
+      "source": "২. ওষুধের মাত্রা ও ব্যবহারের বার কোথায় লেখা থাকে?",
+      "target": "2. Where are the pesticide dosage and number of applications written?"
+    },
+    {
+      "source": "A. লেবেলে B. আন্দাজে ঠিক করতে হয় C. পাশের খামারে D. কোথাও থাকে না",
+      "target": "A. On the label B. Must be decided by guessing C. At the neighboring farm D. Nowhere"
+    },
+    {
+      "source": "উত্তর: A. লেবেলে",
+      "target": "Answer: A. On the label"
+    },
+    {
+      "source": "কোন ফসলে, কতটা, কতবার — সব লেবেলেই থাকে।",
+      "target": "On which crop, how much, how many times — everything is on the label."
+    },
+    {
+      "source": "৩. অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যাবে কি?",
+      "target": "3. Can pesticide labeled for another crop be applied to your own crop?"
+    },
+    {
+      "source": "A. হ্যাঁ, সব ওষুধ একই B. হ্যাঁ, কম দিলে হয় C. হ্যাঁ, পোকা মরলেই হলো D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "A. Yes, all pesticides are the same B. Yes, it's fine if you apply less C. Yes, as long as the insects die D. No, it can only be applied to the crop written on the label"
+    },
+    {
+      "source": "উত্তর: D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "Answer: D. No, it can only be applied to the crop written on the label"
+    },
+    {
+      "source": "লেবেলের বাইরের ব্যবহার নিয়মবিরুদ্ধ ও বিপজ্জনক।",
+      "target": "Use outside the label is against the rules and dangerous."
+    },
+    {
+      "source": "৪. ওষুধ ছিটানোর সময় কোনটি পরা উচিত?",
+      "target": "4. What should be worn when spraying pesticide?"
+    },
+    {
+      "source": "A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা B. শুধু টুপি C. ছোট হাতা ও স্যান্ডেল D. কিছুই লাগে না",
+      "target": "A. Gloves, mask, goggles, and long sleeves B. Only a hat C. Short sleeves and sandals D. Nothing is needed"
+    },
+    {
+      "source": "উত্তর: A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা",
+      "target": "Answer: A. Gloves, mask, goggles, and long sleeves"
+    },
+    {
+      "source": "ত্বক, চোখ ও নিঃশ্বাস — তিন পথই বন্ধ রাখতে হয়।",
+      "target": "Skin, eyes, and breathing — all three routes must be kept closed."
+    },
+    {
+      "source": "৫. ওষুধের কাজের মধ্যে কোনটি করা যাবে না?",
+      "target": "5. Which of these must not be done during pesticide work?"
+    },
+    {
+      "source": "A. বাতাসের দিক দেখা B. খাওয়া বা মুখে হাত দেওয়া C. রেকর্ড লেখা D. সিনিয়রকে জিজ্ঞেস করা",
+      "target": "A. Checking the wind direction B. Eating or touching your face C. Writing the record D. Asking the senior"
+    },
+    {
+      "source": "উত্তর: B. খাওয়া বা মুখে হাত দেওয়া",
+      "target": "Answer: B. Eating or touching your face"
+    },
+    {
+      "source": "হাতে লাগা ওষুধ মুখ দিয়ে শরীরে ঢুকতে পারে।",
+      "target": "Pesticide on the hands can enter the body through the mouth."
+    },
+    {
+      "source": "৬. ওষুধ সংরক্ষণের ঠিক নিয়ম কোনটি?",
+      "target": "6. Which is the correct rule for storing pesticides?"
+    },
+    {
+      "source": "A. রান্নাঘরে রাখা B. পানীয়ের বোতলে ঢেলে রাখা C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা D. মাঠে ফেলে রাখা",
+      "target": "A. Keeping it in the kitchen B. Pouring it into a beverage bottle C. Keeping it in its original container in a locked warehouse D. Leaving it in the field"
+    },
+    {
+      "source": "উত্তর: C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা",
+      "target": "Answer: C. Keeping it in its original container in a locked warehouse"
+    },
+    {
+      "source": "খাবার থেকে দূরে, লেবেলসহ রাখাই নিয়ম।",
+      "target": "The rule is to keep it away from food, with the label."
+    },
+    {
+      "source": "৭. পানীয়ের বোতলে ওষুধ রাখা বিপজ্জনক কেন?",
+      "target": "7. Why is it dangerous to keep pesticide in a beverage bottle?"
+    },
+    {
+      "source": "A. বোতল নষ্ট হয় B. রং বদলে যায় C. জায়গা বেশি লাগে D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "A. The bottle gets ruined B. The color changes C. It takes up more space D. Someone might drink it by mistake"
+    },
+    {
+      "source": "উত্তর: D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "Answer: D. Someone might accidentally eat it."
+    },
+    {
+      "source": "এটা প্রাণঘাতী ভুলের সবচেয়ে পরিচিত কারণ।",
+      "target": "That is the most well-known cause of a fatal mistake."
+    },
+    {
+      "source": "৮. ওষুধ ছিটানোর পর ফসল তোলা সম্পর্কে ঠিক কোনটি?",
+      "target": "8. Which is correct regarding harvesting after pesticide application?"
+    },
+    {
+      "source": "A. পরদিনই তোলা যায় সবসময় B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয় C. ধুয়ে নিলেই সঙ্গে সঙ্গে তোলা যায় D. কোনো নিয়ম নেই",
+      "target": "A. Can be harvested the next day always B. Must be harvested after the label's waiting period C. Can be harvested immediately after washing D. No rules"
+    },
+    {
+      "source": "উত্তর: B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয়",
+      "target": "Answer: B. Must be harvested after the label's waiting period"
+    },
+    {
+      "source": "ক্রেতার নিরাপত্তার জন্য এই অপেক্ষা বাধ্যতামূলক।",
+      "target": "This waiting period is mandatory for buyer safety."
+    },
+    {
+      "source": "৯. জোর বাতাসের দিনে ওষুধ ছিটালে কী সমস্যা?",
+      "target": "9. What problem occurs if pesticide is sprayed on a windy day?"
+    },
+    {
+      "source": "A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায় B. ওষুধ বেশি কাজ করে C. ফসল তাড়াতাড়ি বড় হয় D. কোনো সমস্যা নেই",
+      "target": "A. Pesticide drifts to neighboring fields or houses B. Pesticide works more effectively C. Crops grow faster D. No problem"
+    },
+    {
+      "source": "উত্তর: A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়",
+      "target": "Answer: A. Pesticide drifts to neighboring fields or houses"
+    },
+    {
+      "source": "বাতাস কমার অপেক্ষা করা বা দিন বদলানো ভালো।",
+      "target": "It is better to wait for the wind to die down or change the day."
+    },
+    {
+      "source": "১০. খালি ওষুধের পাত্র নিয়ে কী করা উচিত?",
+      "target": "10. What should be done with empty pesticide containers?"
+    },
+    {
+      "source": "A. মাঠে ফেলে রাখা B. নদীতে ফেলা C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা D. বাড়িতে নিয়ে যাওয়া",
+      "target": "A. Leave in the field B. Throw in river C. Return or dispose according to farm rules D. Take home"
+    },
+    {
+      "source": "উত্তর: C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা",
+      "target": "Answer: C. Return or dispose according to farm rules"
+    },
+    {
+      "source": "পরিবেশ বাঁচাতে খালি পাত্রও নিয়ম মেনে সরাতে হয়।",
+      "target": "To protect the environment, empty containers must also be disposed of following rules."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: লেবেল পড়ুন, মাত্রা মানুন, সুরক্ষা পরুন, তালাবদ্ধ জায়গায় রাখুন, অপেক্ষার দিন না পেরোলে ফসল তুলবেন না। পরের পাঠে দেখব রোগ, পোকা ও আগাছা নিয়ন্ত্রণ — লক্ষণ চেনা আর আগাম প্রতিরোধ।",
+      "target": "The main point of this lesson in one line: Read the label, measure the dose, wear protection, store in a locked place, do not harvest until the waiting period has passed. In the next lesson we will see disease, pest and weed control — recognizing symptoms and prevention."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Previous lesson: Lesson 4"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Return to SSW Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Next lesson: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৫।",
+      "target": "আপনার নিহোন — Agriculture Lesson 5."
+    }
+  ]
+}

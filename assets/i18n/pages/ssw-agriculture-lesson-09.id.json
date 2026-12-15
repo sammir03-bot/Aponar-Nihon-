@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-agriculture-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (605 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (463 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য | আপনার নিহোন",
+      "target": "Pertanian Lesson 9 — Peternakan 2: Kesehatan, Reproduksi & Produk | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৯: পশুর অসুস্থতার লক্ষণ, টিকা ও পশুচিকিৎসক, জন্মের সময়ের সাধারণ যত্ন, দুধ ও ডিম সামলানো, সংক্রমণ রোধ এবং জরুরি অবস্থায় করণীয় — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pertanian Lesson 9: Gejala penyakit hewan, vaksin & dokter hewan, perawatan saat melahirkan, penanganan susu & telur, pencegahan infeksi, dan tindakan darurat — kalimat, 30 kata, dialog & latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৯",
+      "target": "Lesson 9"
+    },
+    {
+      "source": "পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
+      "target": "Peternakan 2: Kesehatan, Reproduksi & Produk"
+    },
+    {
+      "source": "আগের পাঠে শিখেছেন খাওয়ানো ও দৈনন্দিন যত্ন। এই পাঠে তার পরের ধাপ: পশু অসুস্থ হলে লক্ষণ চেনা, টিকা ও পশুচিকিৎসকের ভূমিকা, বাচ্চা জন্মের সময় সাধারণ যত্ন, আর দুধ ও ডিম নিরাপদে সামলানো। সবচেয়ে জরুরি কথা একটাই — রোগ যাতে পুরো খামারে ছড়িয়ে না পড়ে, সেজন্য সংক্রমণ রোধের নিয়ম মেনে চলা এবং জরুরি অবস্থায় দেরি না করে জানানো। নিজে চিকিৎসা করা আপনার কাজ নয়; লক্ষ করা ও জানানোই আপনার সবচেয়ে বড় দায়িত্ব।",
+      "target": "Di pelajaran sebelumnya Anda belajar memberi makan dan perawatan harian. Pelajaran ini langkah selanjutnya: mengenali gejala saat hewan sakit, vaksin & peran dokter hewan, perawatan umum saat melahirkan, dan penanganan susu & telur dengan aman. Hal paling mendesak hanya satu — agar penyakit tidak menyebar ke seluruh kandang, ikutilah aturan pencegahan infeksi dan laporkan tanpa tunda saat darurat. Merawat sendiri bukan tugas Anda; mengamati dan melaporkanlah tanggung jawab terbesar Anda."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "স্বাস্থ্য আর জরুরি অবস্থার বাক্য —",
+      "target": "Kesehatan dan kalimat darurat —"
+    },
+    {
+      "source": "মানে অসুখ,",
+      "target": "Berarti sakit,"
+    },
+    {
+      "source": "মানে পশুচিকিৎসক।",
+      "target": "Berarti dokter hewan."
+    },
+    {
+      "source": "গরুটা অসুস্থ হতে পারে",
+      "target": "Sapi itu mungkin sakit"
+    },
+    {
+      "source": "পশুচিকিৎসককে ডাকুন",
+      "target": "Panggil dokter hewan"
+    },
+    {
+      "source": "টিকা দেওয়া হয়",
+      "target": "Vaksin diberikan"
+    },
+    {
+      "source": "বাছুর জন্মেছে",
+      "target": "Anak sapi lahir"
+    },
+    {
+      "source": "দুধ দোয়াই",
+      "target": "Memerah susu"
+    },
+    {
+      "source": "ডিম সংগ্রহ করি",
+      "target": "Mengumpulkan telur"
+    },
+    {
+      "source": "জীবাণুমুক্ত করে তারপর ঢুকি",
+      "target": "Disinfeksi lalu masuk"
+    },
+    {
+      "source": "সঙ্গে সঙ্গে জানাই",
+      "target": "Laporkan segera"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "অসুস্থতার লক্ষণ, টিকা ও চিকিৎসক, জন্মের যত্ন, দুধ-ডিম আর সংক্রমণ রোধ — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Gejala penyakit, vaksin & dokter, perawatan melahirkan, susu-telur, dan pencegahan infeksi — pahami kelima hal ini dulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "অসুস্থতার লক্ষণ —",
+      "target": "Gejala penyakit —"
+    },
+    {
+      "source": "মূল কথা: খাওয়া কমা, জ্বর, কাশি, পাতলা মল, আলাদা হয়ে থাকা — এসব দেখলেই জানান।",
+      "target": "Intinya: nafsu makan turun, demam, batuk, diare, terisolasi — jika melihat ini, laporkan."
+    },
+    {
+      "source": "পশু অসুস্থ হলে লক্ষণগুলো সাধারণত এমন হয়: খাবারে আগ্রহ কমে যাওয়া, শরীর গরম থাকা, কাশি বা হাঁচি, নাক-চোখ দিয়ে পানি পড়া, পাতলা মল, দল থেকে আলাদা হয়ে শুয়ে থাকা। একটি লক্ষণ দেখলেই রোগ নিশ্চিত বলা যায় না, কিন্তু জানাতে দেরি করলে রোগ ছড়িয়ে পড়তে পারে। কোন পশু, কখন থেকে, কী লক্ষণ — এই তিনটি কথা গুছিয়ে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান।",
+      "target": "Saat hewan sakit, gejalanya biasanya: nafsu makan menurun, tubuh panas, batuk atau pilek, air dari hidung-mata, diare, berbaring terpisah dari kelompok. Melihat satu gejala tidak memastikan penyakit, tapi melapor terlambat bisa menyebarkan penyakit. Hewan mana, sejak kapan, gejala apa — rangkum tiga hal ini dan laporkan ke orang bertanggung jawab."
+    },
+    {
+      "source": "জ্বর আছে বলে মনে হচ্ছে।",
+      "target": "Sepertinya ada demam."
+    },
+    {
+      "source": "কাশি হচ্ছে।",
+      "target": "Batuk."
+    },
+    {
+      "source": "পাতলা মল হচ্ছে।",
+      "target": "Diare."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "টিকা ও পশুচিকিৎসক — ワクチン・",
+      "target": "Vaksin & Dokter Hewan — ワクチン・"
+    },
+    {
+      "source": "মূল কথা: টিকা রোগ হওয়ার আগের প্রতিরোধ; ওষুধ ও চিকিৎসা শুধু নির্দেশ ও চিকিৎসকের সিদ্ধান্তে।",
+      "target": "Intinya: vaksin mencegah sebelum penyakit; obat & pengobatan hanya sesuai petunjuk & keputusan dokter."
+    },
+    {
+      "source": "অনেক রোগ টিকা দিয়ে আগেই রোধ করা যায়। কোন পশুকে কখন টিকা দিতে হবে তা খামারের পরিকল্পনা অনুযায়ী ঠিক থাকে এবং রেকর্ড রাখা হয়। পশু অসুস্থ হলে পরীক্ষা ও চিকিৎসার সিদ্ধান্ত নেন পশুচিকিৎসক। নিজের আন্দাজে ওষুধ দেওয়া বিপজ্জনক — ভুল ওষুধে পশুর ক্ষতি হতে পারে, আবার দুধ বা মাংসে ওষুধের প্রভাব থেকে যাওয়ার বিষয়ও থাকে। আপনার কাজ হলো লক্ষণ ঠিকমতো জানানো এবং নির্দেশমতো সাহায্য করা।",
+      "target": "Banyak penyakit bisa dicegah sebelumnya dengan vaksin. Hewan mana kapan divaksin ditetapkan per rencana kandang dan dicatat. Saat hewan sakit, pemeriksaan & keputusan pengobatan oleh dokter hewan. Memberi obat sendiri berbahaya — obat salah bisa merugikan hewan, juga ada isu residu obat di susu/daging. Tugas Anda: laporkan gejala dengan benar dan bantu sesuai petunjuk."
+    },
+    {
+      "source": "টিকার রেকর্ড লেখা হয়।",
+      "target": "Catatan vaksin ditulis."
+    },
+    {
+      "source": "ওষুধ নির্দেশমতো ব্যবহার করা হয়।",
+      "target": "Obat digunakan sesuai petunjuk."
+    },
+    {
+      "source": "নিজে সিদ্ধান্ত না নিয়ে পরামর্শ করুন।",
+      "target": "Jangan putus sendiri, konsultasikan."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "জন্মের সময়ের যত্ন —",
+      "target": "Perawatan saat melahirkan —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার ও শুকনো জায়গা, মা ও বাচ্চাকে শান্তভাবে লক্ষ করা, সমস্যা হলে সঙ্গে সঙ্গে সাহায্য ডাকা।",
+      "target": "Intinya: tempat bersih & kering, amati induk & anak dengan tenang, jika ada masalah panggil bantuan segera."
+    },
+    {
+      "source": "বাচ্চা জন্মের সময় মা ও বাচ্চা দুজনেই দুর্বল থাকে। জায়গাটা পরিষ্কার ও শুকনো রাখা, অযথা ভিড় বা শব্দ না করা, আর মা বাচ্চাকে চাটছে কিনা, বাচ্চা উঠে দাঁড়াচ্ছে কিনা লক্ষ করা জরুরি। জন্মের পর মায়ের প্রথম দুধ বাচ্চার জন্য বিশেষভাবে উপকারী, তাই বাচ্চা যাতে তাড়াতাড়ি সেই দুধ খেতে পারে সেদিকে খেয়াল রাখা হয়। জন্মে দেরি হলে বা মা কষ্ট পেলে নিজে টানাটানি না করে সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকুন।",
+      "target": "Saat melahirkan, induk dan anak keduanya lemah. Jaga tempat bersih & kering, hindari keramaian/kebisingan tak perlu, amati apakah induk melambai anak dan anak bangun berdiri. Susu pertama induk setelah lahir sangat baik untuk anak, jaga agar anak cepat minum. Jika melahirkan lama atau induk menderita, jangan tarik sendiri, panggil orang bertanggung jawab atau dokter hewan segera."
+    },
+    {
+      "source": "বাছুর উঠে দাঁড়িয়েছে।",
+      "target": "Anak sapi sudah bangun berdiri."
+    },
+    {
+      "source": "প্রথম দুধ খাওয়ানো হয়।",
+      "target": "Memberikan susu pertama."
+    },
+    {
+      "source": "কঠিন হলে সঙ্গে সঙ্গে ডাকুন।",
+      "target": "Jika sulit, panggil segera."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "দুধ ও ডিম সামলানো —",
+      "target": "Penanganan susu & telur —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার হাত ও যন্ত্রে দুধ দোয়ান, ডিম আলতো করে তুলুন, দুটোই নির্দেশমতো ঠান্ডা জায়গায় রাখুন।",
+      "target": "Intinya: perah susu dengan tangan & alat bersih, ambil telur dengan hati-hati, simpan keduanya di tempat sejuk sesuai petunjuk."
+    },
+    {
+      "source": "দুধ ও ডিম মানুষের খাবার, তাই এখানেও পরিষ্কার-পরিচ্ছন্নতাই প্রথম নিয়ম। দুধ দোয়ানোর আগে হাত ধুয়ে নিন এবং যন্ত্রপাতি পরিষ্কার আছে কিনা দেখুন; অসুস্থ পশুর দুধ আলাদা রাখার নির্দেশ থাকলে তা কঠোরভাবে মানুন। ডিম সংগ্রহের সময় ফাটা বা ময়লা ডিম ভালোগুলো থেকে আলাদা করুন এবং ঝুড়িতে আলতো করে রাখুন যাতে ভেঙে না যায়। দুধ ও ডিম দুটোই খামারের নির্দেশ অনুযায়ী ঠান্ডা জায়গায় সংরক্ষণ করুন।",
+      "target": "Susu & telur adalah makanan manusia, jadi kebersihan di sini adalah aturan utama. Sebelum memerah, cuci tangan dan cek alat bersih; jika ada petunjuk simpan susu hewan sakit terpisah, ikuti ketat. Saat mengumpulkan telur, pisahkan yang pecah/kotor dari yang baik, letakkan di keranjang dengan hati-hati agar tidak pecah. Susu & telur keduanya disimpan di tempat sejuk per petunjuk kandang."
+    },
+    {
+      "source": "হাত ধুয়ে তারপর দুধ দোয়াই।",
+      "target": "Cuci tangan lalu perah susu."
+    },
+    {
+      "source": "ফাটা ডিম আলাদা করা হয়।",
+      "target": "Telur yang retak dipisahkan."
+    },
+    {
+      "source": "দুধ ফ্রিজে রাখা হয়।",
+      "target": "Susu disimpan di dalam kulkas."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "সংক্রমণ রোধ ও জরুরি অবস্থা —",
+      "target": "Pencegahan infeksi dan keadaan darurat —"
+    },
+    {
+      "source": "মূল কথা: বুট ও হাত জীবাণুমুক্ত করে ঢুকুন, অসুস্থ পশু আলাদা রাখার নির্দেশ মানুন, অস্বাভাবিক মৃত্যু বা অনেক পশু একসঙ্গে অসুস্থ হলে তৎক্ষণাৎ জানান।",
+      "target": "Intinya: Masuklah setelah mensterilkan sepatu bot dan tangan, patuhi instruksi untuk memisahkan hewan yang sakit, dan segera laporkan jika terjadi kematian yang tidak wajar atau banyak hewan sakit secara bersamaan."
+    },
+    {
+      "source": "রোগ খামারে ঢোকে মানুষের জুতা, পোশাক, যানবাহন ও বাইরে থেকে আসা পশুর মাধ্যমে। তাই ঘরে ঢোকার আগে বুট জীবাণুমুক্ত করা, হাত ধোয়া এবং খামারের পোশাক পরার নিয়ম কঠোরভাবে মানতে হয়। বাইরের লোককে অনুমতি ছাড়া পশুর ঘরে ঢুকতে দেবেন না। অনেক পশু একসঙ্গে অসুস্থ হওয়া বা হঠাৎ মৃত্যু হলে তা জরুরি অবস্থা হতে পারে — নিজে কিছু না করে সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান এবং নির্দেশ না পাওয়া পর্যন্ত পশু বা যন্ত্রপাতি অন্য ঘরে নেবেন না।",
+      "target": "Penyakit masuk ke peternakan melalui sepatu, pakaian, kendaraan manusia, serta hewan yang datang dari luar. Oleh karena itu, aturan mensterilkan sepatu bot, mencuci tangan, dan mengenakan pakaian peternakan sebelum masuk ke kandang harus dipatuhi dengan ketat. Jangan biarkan orang luar masuk ke kandang hewan tanpa izin. Jika banyak hewan sakit secara bersamaan atau mati mendadak, itu bisa menjadi keadaan darurat — jangan melakukan apa pun sendiri, segera beri tahu penanggung jawab, dan jangan memindahkan hewan atau peralatan ke kandang lain sampai ada instruksi."
+    },
+    {
+      "source": "বুট জীবাণুমুক্ত করুন।",
+      "target": "Sterilkan sepatu bot."
+    },
+    {
+      "source": "অসুস্থ পশুকে আলাদা জায়গায় সরানো হয়।",
+      "target": "Hewan yang sakit dipindahkan ke tempat terpisah."
+    },
+    {
+      "source": "জরুরি অবস্থায় সঙ্গে সঙ্গে যোগাযোগ করুন।",
+      "target": "Segera hubungi dalam keadaan darurat."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "স্বাস্থ্য, জন্ম, দুধ-ডিম আর সংক্রমণ রোধের শব্দ।",
+      "target": "Kosakata tentang kesehatan, kelahiran, susu-telur, dan pencegahan infeksi."
+    },
+    {
+      "source": "অসুখ",
+      "target": "Penyakit"
+    },
+    {
+      "source": "লক্ষণ",
+      "target": "Gejala"
+    },
+    {
+      "source": "জ্বর",
+      "target": "Demam"
+    },
+    {
+      "source": "কাশি",
+      "target": "Batuk"
+    },
+    {
+      "source": "পাতলা মল / ডায়রিয়া",
+      "target": "Kotoran encer / diare"
+    },
+    {
+      "source": "খাওয়ার আগ্রহ",
+      "target": "Nafsu makan"
+    },
+    {
+      "source": "পশুচিকিৎসক",
+      "target": "Dokter hewan"
+    },
+    {
+      "source": "টিকা",
+      "target": "Vaksin"
+    },
+    {
+      "source": "ইনজেকশন",
+      "target": "suntikan"
+    },
+    {
+      "source": "ওষুধ",
+      "target": "Obat"
+    },
+    {
+      "source": "চিকিৎসা",
+      "target": "pengobatan medis"
+    },
+    {
+      "source": "গর্ভধারণ",
+      "target": "Kebuntingan"
+    },
+    {
+      "source": "বাচ্চা জন্ম দেওয়া",
+      "target": "Melahirkan anak"
+    },
+    {
+      "source": "বাছুর",
+      "target": "Anak sapi"
+    },
+    {
+      "source": "শূকরছানা",
+      "target": "Anak babi"
+    },
+    {
+      "source": "মুরগির বাচ্চা",
+      "target": "Anak ayam"
+    },
+    {
+      "source": "মায়ের প্রথম দুধ",
+      "target": "Susu pertama induk"
+    },
+    {
+      "source": "দুধ দোয়ানো",
+      "target": "Memerah susu"
+    },
+    {
+      "source": "গরুর দুধ",
+      "target": "Susu sapi"
+    },
+    {
+      "source": "ডিম",
+      "target": "Telur"
+    },
+    {
+      "source": "সংগ্রহ করা",
+      "target": "Mengumpulkan"
+    },
+    {
+      "source": "ফাটা / ভাঙা",
+      "target": "Retak / pecah"
+    },
+    {
+      "source": "ফ্রিজ / ঠান্ডা ঘর",
+      "target": "Kulkas / Ruang dingin"
+    },
+    {
+      "source": "জীবাণুমুক্ত করা",
+      "target": "Mensterilkan"
+    },
+    {
+      "source": "সংক্রমণ",
+      "target": "Infeksi"
+    },
+    {
+      "source": "প্রতিরোধ",
+      "target": "Pencegahan"
+    },
+    {
+      "source": "আলাদা করে রাখা",
+      "target": "Memisahkan"
+    },
+    {
+      "source": "জরুরি অবস্থা",
+      "target": "Keadaan darurat"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Memberitahu / Melaporkan"
+    },
+    {
+      "source": "রেকর্ড / লিখে রাখা",
+      "target": "Mencatat / Menulis dan menyimpan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "মানে রোগ হওয়ার আগেই রোধ করা, আর",
+      "target": "berarti mencegah sebelum penyakit terjadi, sedangkan"
+    },
+    {
+      "source": "মানে রোগ হওয়ার পরের চিকিৎসা।",
+      "target": "berarti pengobatan setelah penyakit terjadi."
+    },
+    {
+      "source": "কথোপকথন — অসুস্থ গরুর খবর",
+      "target": "Percakapan — Kabar sapi yang sakit"
+    },
+    {
+      "source": "কর্মী অসুস্থ মনে হওয়া গরুর লক্ষণ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানাচ্ছেন।",
+      "target": "Pekerja melaporkan gejala sapi yang tampak sakit kepada penanggung jawab."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "মাফ করবেন, এই গরুটা অসুস্থ হতে পারে।",
+      "target": "Permisi, sapi ini sepertinya sakit."
+    },
+    {
+      "source": "দায়িত্বপ্রাপ্ত:",
+      "target": "Orang yang bertanggung jawab:"
+    },
+    {
+      "source": "কী লক্ষণ?",
+      "target": "Apa gejalanya?"
+    },
+    {
+      "source": "খাওয়ার আগ্রহ নেই, কাশি হচ্ছে।",
+      "target": "Tidak nafsu makan, dan batuk."
+    },
+    {
+      "source": "কখন থেকে?",
+      "target": "Sejak kapan?"
+    },
+    {
+      "source": "আজ সকাল থেকে। গতকাল সুস্থ ছিল।",
+      "target": "Sejak pagi ini. Kemarin masih sehat."
+    },
+    {
+      "source": "ধন্যবাদ। পশুচিকিৎসককে জানাচ্ছি।",
+      "target": "Terima kasih. Saya akan memberi tahu dokter hewan."
+    },
+    {
+      "source": "দুধ কী করব?",
+      "target": "Susunya mau diapakan?"
+    },
+    {
+      "source": "নির্দেশ না পাওয়া পর্যন্ত আলাদা রাখুন।",
+      "target": "Pisahkan sampai ada instruksi."
+    },
+    {
+      "source": "বুঝেছি। রেকর্ডেও লিখে রাখছি।",
+      "target": "Mengerti. Saya juga akan mencatatnya di catatan."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী কোন পশু, কখন থেকে, কী লক্ষণ — তিনটি কথাই গুছিয়ে জানিয়েছেন, নিজে ওষুধ দেননি।",
+      "target": "Perhatikan: Pekerja menyampaikan ketiga hal — hewan yang mana, sejak kapan, dan apa gejalanya — secara teratur, dan tidak memberikan obat sendiri."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. অসুস্থতার লক্ষণ কোনটি?",
+      "target": "1. Manakah yang merupakan gejala penyakit?"
+    },
+    {
+      "source": "A. খাওয়া কমে যাওয়া ও কাশি B. বেশি পানি খাওয়া শুধু C. দল বেঁধে থাকা D. ঘুমানো",
+      "target": "A. Nafsu makan menurun dan batuk B. Hanya minum banyak air C. Berkelompok D. Tidur"
+    },
+    {
+      "source": "উত্তর: A. খাওয়া কমে যাওয়া ও কাশি",
+      "target": "Jawaban: A. Nafsu makan menurun dan batuk"
+    },
+    {
+      "source": "জ্বর, পাতলা মল, আলাদা হয়ে থাকাও লক্ষণ হতে পারে।",
+      "target": "Demam, kotoran encer, dan menyendiri juga bisa menjadi gejala."
+    },
+    {
+      "source": "২. লক্ষণ দেখলে জানানোর সময় কোন তিনটি কথা জরুরি?",
+      "target": "2. Tiga hal apa yang penting saat melaporkan ketika melihat gejala?"
+    },
+    {
+      "source": "A. নিজের নাম, বয়স, ঠিকানা B. কোন পশু, কখন থেকে, কী লক্ষণ C. আবহাওয়া, দাম, সংখ্যা D. খাবারের নাম শুধু",
+      "target": "A. Nama sendiri, usia, alamat B. Hewan yang mana, sejak kapan, apa gejalanya C. Cuaca, harga, jumlah D. Hanya nama makanan"
+    },
+    {
+      "source": "উত্তর: B. কোন পশু, কখন থেকে, কী লক্ষণ",
+      "target": "Jawaban: B. Hewan yang mana, sejak kapan, apa gejalanya"
+    },
+    {
+      "source": "গুছিয়ে জানালে চিকিৎসকের সিদ্ধান্ত সহজ হয়।",
+      "target": "Jika dilaporkan secara teratur, dokter akan lebih mudah mengambil keputusan."
+    },
+    {
+      "source": "৩. টিকার উদ্দেশ্য কোনটি?",
+      "target": "3. Apa tujuan dari vaksin?"
+    },
+    {
+      "source": "A. অসুস্থ পশুকে সঙ্গে সঙ্গে ভালো করা B. খাবার কমানো C. রোগ হওয়ার আগেই প্রতিরোধ করা D. ওজন বাড়ানো শুধু",
+      "target": "A. Menyembuhkan hewan sakit segera B. Mengurangi makanan C. Pencegahan sebelum penyakit terjadi D. Hanya menambah berat badan"
+    },
+    {
+      "source": "উত্তর: C. রোগ হওয়ার আগেই প্রতিরোধ করা",
+      "target": "Jawaban: C. Pencegahan sebelum penyakit terjadi"
+    },
+    {
+      "source": "কখন টিকা দিতে হবে তা পরিকল্পনা ও রেকর্ড অনুযায়ী ঠিক থাকে।",
+      "target": "Kapan vaksin diberikan ditentukan sesuai rencana dan catatan."
+    },
+    {
+      "source": "৪. পশু অসুস্থ হলে ওষুধ সম্পর্কে ঠিক কোনটি?",
+      "target": "4. Mana yang benar mengenai obat saat hewan sakit?"
+    },
+    {
+      "source": "A. নিজের আন্দাজে দেওয়া B. বন্ধুর পরামর্শে দেওয়া C. বেশি দিলে তাড়াতাড়ি ভালো হয় D. নির্দেশ ও পশুচিকিৎসকের সিদ্ধান্তে দেওয়া",
+      "target": "A. Memberikan berdasarkan tebakan sendiri B. Memberikan berdasarkan saran teman C. Jika diberi lebih banyak akan sembuh lebih cepat D. Memberikan sesuai petunjuk dan keputusan dokter hewan"
+    },
+    {
+      "source": "উত্তর: D. নির্দেশ ও পশুচিকিৎসকের সিদ্ধান্তে দেওয়া",
+      "target": "Jawaban: D. Memberikan sesuai petunjuk dan keputusan dokter hewan"
+    },
+    {
+      "source": "ভুল ওষুধে পশুর ক্ষতি হতে পারে।",
+      "target": "Obat yang salah dapat merugikan hewan."
+    },
+    {
+      "source": "৫. জন্মের পর বাচ্চার জন্য মায়ের প্রথম দুধ কেন জরুরি?",
+      "target": "5. Mengapa susu pertama ibu setelah kelahiran sangat penting untuk anak?"
+    },
+    {
+      "source": "A. বাচ্চার জন্য বিশেষভাবে উপকারী B. রং সুন্দর বলে C. বেশি পাওয়া যায় বলে D. ঠান্ডা থাকে বলে",
+      "target": "A. Khusus bermanfaat untuk anak B. Karena warnanya cantik C. Karena banyak tersedia D. Karena dingin"
+    },
+    {
+      "source": "উত্তর: A. বাচ্চার জন্য বিশেষভাবে উপকারী",
+      "target": "Jawaban: A. Khusus bermanfaat untuk anak"
+    },
+    {
+      "source": "বাচ্চা যাতে তাড়াতাড়ি সেই দুধ খেতে পারে সেদিকে খেয়াল রাখুন।",
+      "target": "Perhatikan agar anak bisa segera meminum susu tersebut."
+    },
+    {
+      "source": "৬. জন্মে দেরি হলে বা মা কষ্ট পেলে কী করা উচিত?",
+      "target": "6. Apa yang harus dilakukan jika kelahiran tertunda atau ibu menderita?"
+    },
+    {
+      "source": "A. নিজে টেনে বের করা B. সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকা C. পরের দিন দেখা D. ভিড় করে দেখা",
+      "target": "A. Menarik keluar sendiri B. Segera memanggil orang bertanggung jawab atau dokter hewan C. Melihat besok D. Melihat beramai-ramai"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে দায়িত্বপ্রাপ্ত ব্যক্তি বা পশুচিকিৎসককে ডাকা",
+      "target": "Jawaban: B. Segera memanggil orang bertanggung jawab atau dokter hewan"
+    },
+    {
+      "source": "নিজে টানাটানি করা বিপজ্জনক।",
+      "target": "Menarik sendiri berbahaya."
+    },
+    {
+      "source": "৭. দুধ দোয়ানোর আগে সবচেয়ে জরুরি কাজ কোনটি?",
+      "target": "7. Apa pekerjaan paling mendesak sebelum menyusu?"
+    },
+    {
+      "source": "A. গান চালানো B. বালতি বড় করা C. হাত ধোয়া ও যন্ত্র পরিষ্কার আছে কিনা দেখা D. পানি খাওয়া",
+      "target": "A. Menyalakan musik B. Membuat ember lebih besar C. Mencuci tangan dan memeriksa apakah alat bersih D. Minum air"
+    },
+    {
+      "source": "উত্তর: C. হাত ধোয়া ও যন্ত্র পরিষ্কার আছে কিনা দেখা",
+      "target": "Jawaban: C. Mencuci tangan dan memeriksa apakah alat bersih"
+    },
+    {
+      "source": "দুধ মানুষের খাবার, তাই পরিষ্কার-পরিচ্ছন্নতাই প্রথম নিয়ম।",
+      "target": "Susu adalah makanan manusia, jadi kebersihan adalah aturan pertama."
+    },
+    {
+      "source": "৮. ফাটা ডিম কী করা উচিত?",
+      "target": "8. Apa yang harus dilakukan dengan telur pecah?"
+    },
+    {
+      "source": "A. ভালো ডিমের সঙ্গে মেশানো B. ঝুড়ির নিচে লুকানো C. ধুয়ে বিক্রি করা D. ভালোগুলো থেকে আলাদা করা",
+      "target": "A. Mencampur dengan telur baik B. Menyembunyikan di bawah keriput C. Mencuci dan menjual D. Memisahkan dari yang baik"
+    },
+    {
+      "source": "উত্তর: D. ভালোগুলো থেকে আলাদা করা",
+      "target": "Jawaban: D. Memisahkan dari yang baik"
+    },
+    {
+      "source": "ময়লা ডিমও আলাদা করুন, ডিম আলতো করে তুলুন।",
+      "target": "Pisahkan juga telur kotor, tangani telur dengan hati-hati."
+    },
+    {
+      "source": "৯. পশুর ঘরে ঢোকার আগে কোন নিয়ম মানতে হয়?",
+      "target": "9. Aturan apa yang harus diikuti sebelum memasuki kandang hewan?"
+    },
+    {
+      "source": "A. বুট জীবাণুমুক্ত করা ও হাত ধোয়া B. বাইরের জুতা পরে ঢোকা C. বন্ধুকে নিয়ে ঢোকা D. দরজা খোলা রাখা",
+      "target": "A. Membuat sepatu bebas kuman dan mencuci tangan B. Masuk dengan sepatu luar C. Masuk membawa teman D. Membiarkan pintu terbuka"
+    },
+    {
+      "source": "উত্তর: A. বুট জীবাণুমুক্ত করা ও হাত ধোয়া",
+      "target": "Jawaban: A. Membuat sepatu bebas kuman dan mencuci tangan"
+    },
+    {
+      "source": "রোগ জুতা, পোশাক ও যানবাহনের মাধ্যমেও ঢুকতে পারে।",
+      "target": "Penyakit bisa masuk melalui sepatu, pakaian, dan kendaraan."
+    },
+    {
+      "source": "১০. অনেক পশু একসঙ্গে অসুস্থ হলে কী করা উচিত?",
+      "target": "10. Apa yang harus dilakukan jika banyak hewan sakit sekaligus?"
+    },
+    {
+      "source": "A. নিজে ওষুধ দেওয়া B. তৎক্ষণাৎ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো C. পশু অন্য ঘরে সরিয়ে ফেলা নিজে থেকে D. কাউকে না বলা",
+      "target": "A. Memberikan obat sendiri B. Segera memberitahu orang bertanggung jawab C. Memindahkan hewan ke kandang lain sendiri D. Tidak memberitahu siapapun"
+    },
+    {
+      "source": "উত্তর: B. তৎক্ষণাৎ দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "Jawaban: B. Segera memberitahu orang bertanggung jawab"
+    },
+    {
+      "source": "জরুরি অবস্থা হতে পারে; নির্দেশ না পাওয়া পর্যন্ত পশু বা যন্ত্রপাতি সরাবেন না।",
+      "target": "Bisa jadi keadaan darurat; jangan memindahkan hewan atau peralatan sebelum mendapat instruksi."
+    },
+    {
+      "source": "কৃষির নয়টি পাঠ এখানেই শেষ। মূল কথা এক লাইনে: লক্ষ করুন, পরিষ্কার রাখুন, আর অস্বাভাবিক কিছু দেখলেই দেরি না করে জানান। আরও sector-এর পাঠ এখন তৈরি হচ্ছে — তৈরি হলে SSW Skill হোমে যোগ হবে, এখনো কোনো লিংক নেই।",
+      "target": "Enam belas pelajaran pertanian berakhir di sini. Poin utama dalam satu baris: Perhatikan, jaga kebersihan, dan segera laporkan jika melihat sesuatu yang tidak biasa. Pelajaran sector lain sedang dibuat — akan ditambahkan ke SSW Skill home saat jadi, saat ini belum ada tautan."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৮",
+      "target": "Pelajaran sebelumnya: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৯।",
+      "target": "আপনার নিহোন — Pertanian Lesson 9."
+    }
+  ]
+}

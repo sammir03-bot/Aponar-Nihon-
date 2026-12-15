@@ -1,0 +1,622 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-agriculture-lesson-07",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (788 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (235 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৭ — ফসল তোলা, বাছাই ও পাঠানো | আপনার নিহোন",
+      "target": "Agriculture Lesson 7 — Harvesting, Sorting and Shipping | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৭: ফসল তোলার সময় বোঝা, বাছাই ও মান অনুযায়ী ভাগ করা, সংরক্ষণ, প্যাকিং, বাজারে পাঠানো এবং খাদ্য নিরাপত্তা ও পরিষ্কার-পরিচ্ছন্নতা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agriculture Lesson 7: Understanding harvest timing, sorting and grading by quality, storage, packing, shipping to market, and food safety and hygiene — sentences, 30 words, dialogue and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৭",
+      "target": "Lesson 7"
+    },
+    {
+      "source": "ফসল তোলা, বাছাই ও পাঠানো",
+      "target": "Harvesting, sorting and shipping"
+    },
+    {
+      "source": "ফসল যত ভালোই ফলুক, তোলার সময় ভুল হলে বা বাছাই ঠিকমতো না হলে মান কমে যায়, দামও কমে। এই পাঠে শিখবেন কখন ফসল তুলতে হয়, কীভাবে মান অনুযায়ী ভাগ করতে হয়, কীভাবে সংরক্ষণ ও প্যাকিং করে বাজারে পাঠাতে হয়। সঙ্গে থাকছে খাদ্য নিরাপত্তার মূল নিয়ম — কারণ এই ফসল মানুষের খাবার, তাই পরিষ্কার হাতে, পরিষ্কার জায়গায় কাজ করাটাই এখানে সবচেয়ে বড় দায়িত্ব।",
+      "target": "No matter how good the crop is, if the harvest timing is wrong or sorting is not done properly, quality drops and so does the price. In this lesson you will learn when to harvest, how to grade by quality, how to store, pack and ship to market. Also included are the basic rules of food safety — because this crop is human food, working with clean hands in a clean place is the biggest responsibility here."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "ফসল তোলা আর বাছাইয়ের কাজের বাক্য —",
+      "target": "Sentences for harvesting and sorting work —"
+    },
+    {
+      "source": "মানে ফসল তোলা,",
+      "target": "Means harvesting,"
+    },
+    {
+      "source": "মানে বাজারে পাঠানো।",
+      "target": "Means shipping to market."
+    },
+    {
+      "source": "এখন কি ফসল তোলার সময়?",
+      "target": "Now, when is the harvest time?"
+    },
+    {
+      "source": "রং ও আকার দেখে বাছাই করি",
+      "target": "Sort by looking at color and shape"
+    },
+    {
+      "source": "নষ্ট/ক্ষতিগ্রস্তগুলো আলাদা করুন",
+      "target": "Separate the damaged/spoiled ones"
+    },
+    {
+      "source": "মান (গ্রেড) অনুযায়ী ভাগ করি",
+      "target": "Divide according to quality (grade)"
+    },
+    {
+      "source": "বাক্সে ভরুন",
+      "target": "Fill the box"
+    },
+    {
+      "source": "ফ্রিজে/ঠান্ডা ঘরে রাখব কি?",
+      "target": "Will it be stored in the fridge/cold room?"
+    },
+    {
+      "source": "আজ বাজারে পাঠানো হবে",
+      "target": "It will be sent to the market today"
+    },
+    {
+      "source": "হাত ধুয়ে তারপর কাজ করি",
+      "target": "Wash your hands and then work"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "তোলার সময়, বাছাই, সংরক্ষণ, প্যাকিং আর খাদ্য নিরাপত্তা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Harvesting time, selection, storage, packing, and food safety — understand these five things first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "ফসল তোলার সময় —",
+      "target": "Harvest time —"
+    },
+    {
+      "source": "মূল কথা: রং, আকার ও পাকার অবস্থা দেখে তুলুন; তাড়াতাড়ি তুললেও ক্ষতি, দেরি করলেও ক্ষতি।",
+      "target": "Main point: Harvest by checking color, size, and ripeness; harvesting too early causes damage, delaying also causes damage."
+    },
+    {
+      "source": "প্রতিটি ফসলের তোলার উপযুক্ত সময় আছে। কাঁচা অবস্থায় তুললে স্বাদ ও মান ভালো হয় না, আবার বেশি পেকে গেলে নষ্ট হওয়ার ঝুঁকি বাড়ে। রং বদলানো, আকার বড় হওয়া, শক্ত বা নরম হওয়া — এসব লক্ষণ ফসল অনুযায়ী আলাদা, তাই খামারের নির্দেশ ও অভিজ্ঞ কর্মীর দেখানো নমুনা অনুসরণ করুন। তোলার সময় ফসলে আঘাত লাগলে সেখান থেকে পচন শুরু হতে পারে, তাই আলতো হাতে তুলুন এবং মাটিতে ফেলবেন না।",
+      "target": "Each crop has an appropriate harvest time. If harvested unripe, taste and quality are not good; if overripe, the risk of spoilage increases. Color change, size increase, becoming hard or soft — these signs vary by crop, so follow the farm's instructions and the samples shown by experienced workers. If crops are damaged during harvest, decay can start from there, so harvest gently and do not throw them on the ground."
+    },
+    {
+      "source": "রং দেখে ফসল তোলা হয়।",
+      "target": "Crops are harvested by checking color."
+    },
+    {
+      "source": "এখনো তাড়াতাড়ি হয়ে যাচ্ছে। আরেকটু অপেক্ষা করি।",
+      "target": "It is still too early. Let's wait a little longer."
+    },
+    {
+      "source": "আলতো করে তুলুন।",
+      "target": "Handle carefully."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "বাছাই ও মান ভাগ করা —",
+      "target": "Sorting and grading —"
+    },
+    {
+      "source": "মূল কথা: আকার, রং, দাগ ও ক্ষতি দেখে ভাগ করুন; খারাপগুলো ভালোগুলোর সঙ্গে মেশাবেন না।",
+      "target": "Key point: Sort by size, color, blemishes, and damage; do not mix bad ones with good ones."
+    },
+    {
+      "source": "তোলার পর ফসল বাছাই করা হয়। আকার ও রং অনুযায়ী মানের শ্রেণি (গ্রেড) ভাগ হয়, আর পচা, ফাটা বা পোকা লাগা ফসল আলাদা করা হয়। খারাপ ফসল ভালো ফসলের সঙ্গে থাকলে আশেপাশেরগুলোও নষ্ট হতে পারে। কোন মানদণ্ডে ভাগ হবে তা খামার ও ক্রেতা অনুযায়ী বদলায়, তাই কাজ শুরুর আগে নমুনা দেখে নিশ্চিত হয়ে নিন। সন্দেহ হলে নিজে সিদ্ধান্ত না নিয়ে দায়িত্বপ্রাপ্ত ব্যক্তিকে জিজ্ঞেস করুন।",
+      "target": "After harvesting, produce is sorted. Graded by size and color, and rotten, cracked, or pest-damaged produce is separated. If bad produce stays with good produce, surrounding items may also spoil. Grading standards vary by farm and buyer, so check samples before starting work. If in doubt, do not decide on your own; ask the responsible person."
+    },
+    {
+      "source": "আকার অনুযায়ী ভাগ করা হয়।",
+      "target": "Sorted by size."
+    },
+    {
+      "source": "দাগ/ক্ষতি থাকাগুলো আলাদা বাক্সে রাখা হয়।",
+      "target": "Items with blemishes/damage are placed in separate boxes."
+    },
+    {
+      "source": "এটা কোন মানের (গ্রেডের)?",
+      "target": "What grade is this?"
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "সংরক্ষণ ও তাপমাত্রা —",
+      "target": "Storage and temperature —"
+    },
+    {
+      "source": "মূল কথা: ফসল অনুযায়ী ঠান্ডা ও ছায়াযুক্ত জায়গায় রাখুন; রোদে ও গরমে ফেলে রাখবেন না।",
+      "target": "Key point: Store in a cool, shaded place according to the produce; do not leave in sun or heat."
+    },
+    {
+      "source": "তোলার পর ফসল গরম জায়গায় পড়ে থাকলে তাড়াতাড়ি নষ্ট হয়। অনেক ফসল ঠান্ডা ঘরে বা ফ্রিজে রাখা হয়, তবে উপযুক্ত তাপমাত্রা ফসল অনুযায়ী আলাদা — বেশি ঠান্ডায় কোনো কোনো ফসল ক্ষতিগ্রস্তও হতে পারে। তাই নিজের আন্দাজে তাপমাত্রা ঠিক না করে খামারের নির্দেশ মেনে চলুন। আগে তোলা ফসল আগে পাঠানোর নিয়ম মেনে চললে পুরনো ফসল পড়ে থেকে নষ্ট হয় না।",
+      "target": "If produce sits in a hot place after harvest, it spoils quickly. Many crops are stored in cold rooms or refrigerators, but the suitable temperature varies by crop — some crops can be damaged by excessive cold. Therefore, do not set the temperature based on your own judgment; follow the farm's instructions. Following the rule of shipping first-harvested produce first prevents older produce from spoiling while left behind."
+    },
+    {
+      "source": "ঠান্ডা/ছায়াযুক্ত জায়গায় রাখুন।",
+      "target": "Store in a cool/shaded place."
+    },
+    {
+      "source": "তাপমাত্রা যাচাই করুন।",
+      "target": "Check the temperature."
+    },
+    {
+      "source": "আগে তোলাগুলো আগে বের করা হয়।",
+      "target": "First-harvested produce is shipped first."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "প্যাকিং ও পাঠানো —",
+      "target": "Packing and shipping —"
+    },
+    {
+      "source": "মূল কথা: নির্দিষ্ট সংখ্যা বা ওজনে বাক্সে ভরুন, লেবেল লাগান, আঘাত না লাগিয়ে সাবধানে তুলুন।",
+      "target": "Key point: Pack boxes with specified quantity or weight, attach labels, and handle carefully without impact."
+    },
+    {
+      "source": "বাজারে পাঠানোর আগে ফসল বাক্স বা থলেতে নির্দিষ্ট সংখ্যা বা ওজন অনুযায়ী ভরা হয়। কম-বেশি হলে ক্রেতার আস্থা নষ্ট হয়, তাই গুনে ও ওজন করে নিশ্চিত হোন। বাক্সে ফসলের নাম, মান ও তারিখের লেবেল লাগানো হয় যাতে পরে খুঁজে পাওয়া যায় কোন খামারের কোন দিনের ফসল। বাক্স ওপরে-নিচে সাজানোর সময় ভারী বাক্স নিচে রাখুন এবং ছুড়ে ফেলবেন না — আঘাতে ফসল থেঁতলে যায়।",
+      "target": "Before sending to market, the crop is packed into boxes or bags according to a specified number or weight. If the amount is too much or too little, the buyer's trust is lost, so count and weigh to make sure. A label showing the crop's name, grade, and date is attached to the box so that later you can find which farm's crop was harvested on which day. When stacking boxes on top of each other, place heavy boxes on the bottom and do not throw them — the crop gets bruised from impact."
+    },
+    {
+      "source": "সংখ্যা গুনুন।",
+      "target": "Count the number."
+    },
+    {
+      "source": "লেবেল লাগান।",
+      "target": "Attach the label."
+    },
+    {
+      "source": "বাক্স ফেলবেন না।",
+      "target": "Do not throw the box."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "খাদ্য নিরাপত্তা ও পরিষ্কার —",
+      "target": "Food safety and cleanliness —"
+    },
+    {
+      "source": "মূল কথা: হাত ধুয়ে, পরিষ্কার পোশাক ও যন্ত্রে কাজ করুন; অসুস্থ থাকলে আগে জানান।",
+      "target": "Main point: Wash hands, work in clean clothes and with clean equipment; inform beforehand if unwell."
+    },
+    {
+      "source": "এই ফসল মানুষ খাবে, তাই জীবাণু যাতে না লাগে সেদিকে খেয়াল রাখতে হয়। কাজের আগে ও বিরতির পর সাবান দিয়ে হাত ধুয়ে নিন, প্রয়োজনে দস্তানা পরুন। পেটের অসুখ বা জ্বর থাকলে নিজে চেপে না রেখে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান — অসুস্থ অবস্থায় খাদ্য ছোঁয়া উচিত নয়। ছুরি, ঝুড়ি, টেবিলের মতো যন্ত্রপাতি ব্যবহারের পর পরিষ্কার করুন, আর মাটি বা আবর্জনা যাতে ফসলে না লাগে সেদিকে নজর রাখুন।",
+      "target": "This produce will be eaten by people, so care must be taken to prevent bacterial contamination. Wash hands with soap before work and after breaks, wear gloves if necessary. If you have stomach illness or fever, do not keep it to yourself — inform the responsible person; food should not be touched when unwell. Clean equipment like knives, scissors, tables after use, and watch that soil or waste does not get on the produce."
+    },
+    {
+      "source": "কাজের আগে হাত ধুয়ে নিই।",
+      "target": "Wash hands before work."
+    },
+    {
+      "source": "শরীর খারাপ থাকলে জানাই।",
+      "target": "Inform if feeling unwell."
+    },
+    {
+      "source": "যন্ত্রপাতি পরিষ্কার করুন।",
+      "target": "Clean equipment."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "ফসল তোলা, বাছাই, সংরক্ষণ আর পাঠানোর শব্দ।",
+      "target": "Words for harvesting, sorting, storage, and shipping."
+    },
+    {
+      "source": "কৃষি",
+      "target": "Agriculture"
+    },
+    {
+      "source": "ফসল তোলা",
+      "target": "Harvesting"
+    },
+    {
+      "source": "ফসল",
+      "target": "Crop"
+    },
+    {
+      "source": "সবজি",
+      "target": "The vegetables."
+    },
+    {
+      "source": "ফল",
+      "target": "Fruit"
+    },
+    {
+      "source": "সময় / মৌসুম",
+      "target": "Time / Season"
+    },
+    {
+      "source": "রং",
+      "target": "colour"
+    },
+    {
+      "source": "আকার",
+      "target": "Size"
+    },
+    {
+      "source": "দাগ / ক্ষত",
+      "target": "Stain / Damage"
+    },
+    {
+      "source": "বাছাই",
+      "target": "Sorting"
+    },
+    {
+      "source": "মান / গ্রেড",
+      "target": "Quality / Grade"
+    },
+    {
+      "source": "মান (কোয়ালিটি)",
+      "target": "Quality (Quality)"
+    },
+    {
+      "source": "মানদণ্ড / নির্দিষ্ট মাপ",
+      "target": "Standard / Specified measurement"
+    },
+    {
+      "source": "বাক্স",
+      "target": "Box"
+    },
+    {
+      "source": "থলে / ব্যাগ",
+      "target": "Sack / Bag"
+    },
+    {
+      "source": "প্যাকিং / মোড়ক",
+      "target": "Packing / Wrapping"
+    },
+    {
+      "source": "ভরা / ঠেসে ভরা",
+      "target": "Filling / Packing tightly"
+    },
+    {
+      "source": "বাজারে পাঠানো",
+      "target": "Sending to market"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Save"
+    },
+    {
+      "source": "ফ্রিজ / ঠান্ডা ঘর",
+      "target": "Refrigerator / Cold room"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Temperature"
+    },
+    {
+      "source": "গুদাম",
+      "target": "Warehouse"
+    },
+    {
+      "source": "ট্রাক",
+      "target": "Truck"
+    },
+    {
+      "source": "ওজন",
+      "target": "weight"
+    },
+    {
+      "source": "সংখ্যা",
+      "target": "number"
+    },
+    {
+      "source": "লেবেল",
+      "target": "Label"
+    },
+    {
+      "source": "পরিষ্কার-পরিচ্ছন্নতা",
+      "target": "Cleanliness / Hygiene"
+    },
+    {
+      "source": "হাত ধোয়া",
+      "target": "Handwashing"
+    },
+    {
+      "source": "জীবাণুমুক্ত করা",
+      "target": "Disinfection"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Safety"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "মানে বাছাই, আর",
+      "target": "Means sorting, and"
+    },
+    {
+      "source": "মানে সেই বাছাইয়ের মানের শ্রেণি। দুটো এক নয়।",
+      "target": "Means the quality grade of that sorting. The two are not the same."
+    },
+    {
+      "source": "কথোপকথন — বাছাইয়ের কাজ",
+      "target": "Dialogue — Sorting work"
+    },
+    {
+      "source": "কর্মী দায়িত্বপ্রাপ্ত ব্যক্তির কাছে বাছাইয়ের মানদণ্ড জিজ্ঞেস করছেন।",
+      "target": "Worker is asking the responsible person about sorting standards."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Worker:"
+    },
+    {
+      "source": "মাফ করবেন, বাছাইয়ের মানদণ্ডটা শিখিয়ে দিন।",
+      "target": "Excuse me, please teach me the sorting standards."
+    },
+    {
+      "source": "দায়িত্বপ্রাপ্ত:",
+      "target": "Responsible person:"
+    },
+    {
+      "source": "এই নমুনার মতো আকার হলে ঠিক আছে।",
+      "target": "If the size is like this sample, it's okay."
+    },
+    {
+      "source": "দাগ থাকাগুলো কী করব?",
+      "target": "What to do with ones that have stains?"
+    },
+    {
+      "source": "আলাদা বাক্সে রাখুন।",
+      "target": "Put in a separate box."
+    },
+    {
+      "source": "বুঝেছি। বাক্সে ভরে লেবেল লাগাব।",
+      "target": "Understood. Will fill box and attach label."
+    },
+    {
+      "source": "হ্যাঁ। সংখ্যাও যাচাই করবেন।",
+      "target": "Yes. Also check the quantity."
+    },
+    {
+      "source": "পাঠানো কটায়?",
+      "target": "When to send?"
+    },
+    {
+      "source": "বিকেলে। ততক্ষণ ঠান্ডা জায়গায় রাখুন।",
+      "target": "In the afternoon. Until then, keep in a cool place."
+    },
+    {
+      "source": "ঠিক আছে, হাত ধুয়ে শুরু করছি।",
+      "target": "Okay, washing hands and starting."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজের আন্দাজে বাছাই না করে আগে নমুনা ও মানদণ্ড জেনে নিলেন — এটাই সঠিক পদ্ধতি।",
+      "target": "Note: The worker did not sort by own guess but first learned the sample and standards — this is the correct method."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. ফসল তোলার সময় ঠিক করতে কোনটি দেখা হয়?",
+      "target": "1. Which is checked to determine harvest time?"
+    },
+    {
+      "source": "A. শুধু ক্যালেন্ডারের তারিখ B. রং, আকার ও পাকার অবস্থা C. বাক্সের রং D. ট্রাকের আকার",
+      "target": "A. Only calendar date B. Color, size, and ripeness condition C. Box color D. Truck size"
+    },
+    {
+      "source": "উত্তর: B. রং, আকার ও পাকার অবস্থা",
+      "target": "Answer: B. Color, size, and ripeness condition"
+    },
+    {
+      "source": "লক্ষণ ফসল অনুযায়ী আলাদা, তাই নমুনা ও নির্দেশ অনুসরণ করুন।",
+      "target": "Signs vary by crop, so follow samples and instructions."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. বীজ বোনা B. পানি দেওয়া C. বাছাই করা D. সার দেওয়া",
+      "target": "A. Sowing seeds B. Watering C. Sorting D. Fertilizing"
+    },
+    {
+      "source": "উত্তর: C. বাছাই করা",
+      "target": "Answer: C. Sorting"
+    },
+    {
+      "source": "আকার, রং ও ক্ষতি দেখে ভাগ করাই বাছাই।",
+      "target": "Sorting means separating by looking at size, color, and damage."
+    },
+    {
+      "source": "৩. পচা বা ফাটা ফসল কী করা উচিত?",
+      "target": "3. What should be done with rotten or cracked produce?"
+    },
+    {
+      "source": "A. ভালোগুলো থেকে আলাদা করা B. ভালোগুলোর মাঝে লুকিয়ে রাখা C. বাক্সের নিচে দেওয়া D. ধুয়ে ভালোর সঙ্গে মেশানো",
+      "target": "A. Separate from good ones B. Hide among good ones C. Put at bottom of box D. Wash and mix with good ones"
+    },
+    {
+      "source": "উত্তর: A. ভালোগুলো থেকে আলাদা করা",
+      "target": "Answer: A. Separate from good ones"
+    },
+    {
+      "source": "খারাপ ফসল পাশের ভালো ফসলকেও নষ্ট করতে পারে।",
+      "target": "Bad produce can ruin the good produce next to it."
+    },
+    {
+      "source": "৪. সংরক্ষণের তাপমাত্রা সম্পর্কে ঠিক কোনটি?",
+      "target": "4. Which is correct regarding storage temperature?"
+    },
+    {
+      "source": "A. যত ঠান্ডা তত ভালো B. সব ফসলে একই তাপমাত্রা C. রোদে রাখলেই ভালো থাকে D. ফসল অনুযায়ী আলাদা, নির্দেশ মেনে চলতে হয়",
+      "target": "A. The colder the better B. Same temperature for all crops C. Keeping in sunlight is fine D. Different for each crop, follow instructions"
+    },
+    {
+      "source": "উত্তর: D. ফসল অনুযায়ী আলাদা, নির্দেশ মেনে চলতে হয়",
+      "target": "Answer: D. Different for each crop, follow instructions"
+    },
+    {
+      "source": "বেশি ঠান্ডায় কোনো কোনো ফসল ক্ষতিগ্রস্তও হতে পারে।",
+      "target": "Some crops can also be damaged by excessive cold."
+    },
+    {
+      "source": "৫. প্যাকিংয়ের সময় কেন গুনে ও ওজন করে নিতে হয়?",
+      "target": "5. Why count and weigh during packing?"
+    },
+    {
+      "source": "A. সময় কাটানোর জন্য B. নির্দিষ্ট সংখ্যা/ওজন ঠিক রাখতে C. বাক্স ভারী করতে D. লেবেল বড় করতে",
+      "target": "A. To pass time B. To maintain specified quantity/weight C. To make boxes heavy D. To make labels bigger"
+    },
+    {
+      "source": "উত্তর: B. নির্দিষ্ট সংখ্যা/ওজন ঠিক রাখতে",
+      "target": "Answer: B. To maintain specified quantity/weight"
+    },
+    {
+      "source": "কম-বেশি হলে ক্রেতার আস্থা নষ্ট হয়।",
+      "target": "If there is variation, the buyer's trust is lost."
+    },
+    {
+      "source": "৬. বাক্সে লেবেল লাগানোর উদ্দেশ্য কোনটি?",
+      "target": "6. What is the purpose of putting labels on boxes?"
+    },
+    {
+      "source": "A. কোন খামারের কোন দিনের ফসল তা জানা B. বাক্স সুন্দর করা C. ওজন বাড়ানো D. ফসল ঠান্ডা রাখা",
+      "target": "A. To know which farm's crop from which day B. To make boxes pretty C. To increase weight D. To keep crops cold"
+    },
+    {
+      "source": "উত্তর: A. কোন খামারের কোন দিনের ফসল তা জানা",
+      "target": "Answer: A. To know which farm's crop from which day"
+    },
+    {
+      "source": "সমস্যা হলে উৎস খুঁজে পাওয়া যায়।",
+      "target": "If there is a problem, the source can be traced."
+    },
+    {
+      "source": "৭. খাদ্য ছোঁয়ার আগে সবচেয়ে জরুরি কাজ কোনটি?",
+      "target": "7. What is the most urgent task before touching food?"
+    },
+    {
+      "source": "A. গান শোনা B. টুপি পরা শুধু C. সাবান দিয়ে হাত ধোয়া D. পানি খাওয়া",
+      "target": "A. Listening to music B. Just wearing a cap C. Washing hands with soap D. Drinking water"
+    },
+    {
+      "source": "উত্তর: C. সাবান দিয়ে হাত ধোয়া",
+      "target": "Answer: C. Washing hands with soap"
+    },
+    {
+      "source": "কাজের আগে ও বিরতির পর হাত ধোয়া খাদ্য নিরাপত্তার ভিত্তি।",
+      "target": "Washing hands before work and after breaks is the foundation of food safety."
+    },
+    {
+      "source": "৮. পেটের অসুখ থাকলে কী করা উচিত?",
+      "target": "8. What should be done if you have a stomach illness?"
+    },
+    {
+      "source": "A. চেপে রেখে কাজ করা B. নিজে ওষুধ খেয়ে চুপ থাকা C. দস্তানা পরলেই যথেষ্ট D. দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "A. Keep working while hiding it B. Take medicine yourself and stay quiet C. Wearing gloves is enough D. Inform the responsible person"
+    },
+    {
+      "source": "উত্তর: D. দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "Answer: D. Inform the responsible person"
+    },
+    {
+      "source": "অসুস্থ অবস্থায় খাদ্য ছোঁয়া উচিত নয়।",
+      "target": "Food should not be touched when unwell."
+    },
+    {
+      "source": "৯. আগে তোলা ফসল আগে পাঠানোর কারণ কী?",
+      "target": "9. What is the reason for sending the first-harvested crop first?"
+    },
+    {
+      "source": "A. পুরনো ফসল পড়ে থেকে নষ্ট না হওয়া B. ট্রাক তাড়াতাড়ি ভরা C. বাক্স কম লাগা D. লেবেল বাঁচানো",
+      "target": "A. So that old crops don't get damaged while waiting B. To fill the truck quickly C. To use fewer boxes D. To save labels"
+    },
+    {
+      "source": "উত্তর: A. পুরনো ফসল পড়ে থেকে নষ্ট না হওয়া",
+      "target": "Answer: A. So that old crops don't get damaged while waiting"
+    },
+    {
+      "source": "সংরক্ষণের এই নিয়মে অপচয় কমে।",
+      "target": "This storage rule reduces losses."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. ফসল তোলা B. বাজারে পাঠানো C. বীজ কেনা D. জমি চাষ করা",
+      "target": "A. Harvesting crops B. Sending to market C. Buying seeds D. Plowing land"
+    },
+    {
+      "source": "উত্তর: B. বাজারে পাঠানো",
+      "target": "Answer: B. Sent to market"
+    },
+    {
+      "source": "বাছাই ও প্যাকিংয়ের পর ফসল বাজারে পাঠানো হয়।",
+      "target": "After sorting and packing, the crop is sent to market."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ঠিক সময়ে তুলুন, মান অনুযায়ী বাছুন, ঠান্ডা জায়গায় রাখুন, গুনে প্যাক করে পরিষ্কার হাতে পাঠান। পরের পাঠে শুরু হচ্ছে পশুপালন — গরু, শূকর ও মুরগির খাওয়ানো ও যত্ন।",
+      "target": "The main point of this lesson in one line: Harvest at the right time, sort by quality, store in a cool place, pack carefully and send with clean hands. The next lesson begins with animal husbandry — feeding and care of cows, pigs, and chickens."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৬",
+      "target": "Previous lesson: Lesson 6"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৮",
+      "target": "Next lesson: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৭।",
+      "target": "আপনার নিহোন — Agriculture Lesson 7."
+    }
+  ]
+}

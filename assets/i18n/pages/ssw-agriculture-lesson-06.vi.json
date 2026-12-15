@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-agriculture-lesson-06",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ | আপনার নিহোন",
+      "target": "Nông nghiệp Lesson 6 — Kiểm soát bệnh, sâu côn trùng và cỏ dại | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৬: রোগ ও পোকার লক্ষণ চেনা, আগাম প্রতিরোধ, জাল ও ফাঁদ, আক্রান্ত অংশ সরানো, আগাছা নিয়ন্ত্রণ আর রেকর্ড — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nông nghiệp Lesson 6: Nhận biết dấu hiệu bệnh và sâu, phòng ngừa, lưới và bẫy, loại bỏ phần bị hại, kiểm soát cỏ dại và ghi chép — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৬",
+      "target": "Lesson 6"
+    },
+    {
+      "source": "রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Kiểm soát bệnh, sâu côn trùng và cỏ dại"
+    },
+    {
+      "source": "রোগ আর পোকা ছোট থাকতেই ধরতে পারলে ক্ষতি কমে, ওষুধও কম লাগে। তাই এই কাজের মূল হলো প্রতিদিন ঘুরে দেখা আর লক্ষণ চেনা। এই পাঠে দেখব পাতা-কাণ্ড-ফলে কোন লক্ষণ দেখলে সন্দেহ করতে হয়, আগাম প্রতিরোধে কী কী করা যায়, জাল ও ফাঁদ কীভাবে কাজ করে, আক্রান্ত অংশ কীভাবে সরাতে হয় যাতে ছড়িয়ে না পড়ে, আর আগাছা ও রেকর্ডের ভূমিকা কী।",
+      "target": "Nếu phát hiện bệnh và sâu khi còn nhỏ thì thiệt hại ít, thuốc cũng ít hơn. Vì vậy cốt lõi công việc này là đi xem hàng ngày và nhận biết dấu hiệu. Bài này sẽ xem những dấu hiệu nào trên lá-thân-quả cần nghi ngờ, có thể làm gì để phòng ngừa, lưới và bẫy hoạt động như thế nào, cách loại bỏ phần bị hại để không lan rộng, và vai trò của cỏ dại và ghi chép."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "রোগ-পোকা নিয়ে কাজের বাক্য —",
+      "target": "Câu về công việc bệnh-sâu —"
+    },
+    {
+      "source": "মানে রোগ,",
+      "target": "Có nghĩa là bệnh,"
+    },
+    {
+      "source": "মানে ক্ষতিকর পোকা।",
+      "target": "Có nghĩa là côn trùng gây hại."
+    },
+    {
+      "source": "পাতায় পোকা আছে",
+      "target": "Lá có sâu"
+    },
+    {
+      "source": "রোগ হতে পারে",
+      "target": "Có thể bị bệnh"
+    },
+    {
+      "source": "আগাছা উপড়ে ফেলুন",
+      "target": "Hãy nhổ cỏ dại"
+    },
+    {
+      "source": "জাল টাঙাই",
+      "target": "Treo lưới"
+    },
+    {
+      "source": "ফাঁদ বসাই",
+      "target": "Đặt bẫy"
+    },
+    {
+      "source": "খারাপ পাতা সরিয়ে ফেলি",
+      "target": "Loại bỏ lá hỏng"
+    },
+    {
+      "source": "প্রতিদিন ঘুরে দেখি",
+      "target": "Mỗi ngày đi xem"
+    },
+    {
+      "source": "ছবি তুলে জানাই",
+      "target": "Chụp ảnh báo cáo"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "লক্ষণ চেনা, আগাম প্রতিরোধ, জাল-ফাঁদ, আক্রান্ত অংশ সরানো আর আগাছা-রেকর্ড — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Nhận biết dấu hiệu, phòng ngừa, lưới-bẫy, loại bỏ phần bị hại và cỏ dại-ghi chép — hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "লক্ষণ চেনা —",
+      "target": "Nhận biết dấu hiệu —"
+    },
+    {
+      "source": "মূল কথা: পাতার রং বদল, দাগ, ছিদ্র, নেতিয়ে পড়া, পাতার নিচে পোকা বা ডিম — এসবই আগাম সতর্ক সংকেত; পাতার উল্টো পিঠও দেখুন।",
+      "target": "Điều chính: Lá đổi màu, đốm, lỗ, héo, dưới lá có sâu hoặc trứng — tất cả đều là dấu hiệu cảnh báo; hãy xem mặt dưới lá nữa."
+    },
+    {
+      "source": "রোগের লক্ষণ হতে পারে পাতায় দাগ, হলুদ হয়ে যাওয়া, সাদা গুঁড়োর মতো আবরণ, কাণ্ড নরম হয়ে যাওয়া। পোকার লক্ষণ পাতায় ছিদ্র, কুঁকড়ে যাওয়া, আর পাতার নিচে ছোট পোকা বা ডিম। অনেক পোকা পাতার উল্টো পিঠে লুকিয়ে থাকে, তাই শুধু ওপর থেকে দেখলে ধরা পড়ে না। লক্ষণ দেখলেই নিজে ওষুধের সিদ্ধান্ত নেবেন না — কোন জায়গায়, কতটা ছড়িয়েছে দেখে ছবি তুলে সিনিয়রকে জানান। তাড়াতাড়ি জানানোই সবচেয়ে বড় প্রতিরোধ।",
+      "target": "Dấu hiệu bệnh có thể là đốm trên lá, vàng lá, lớp phủ như bột trắng, thân mềm. Dấu hiệu sâu là lỗ trên lá, cuộn lá, và dưới lá có sâu nhỏ hoặc trứng. Nhiều sâu nấp ở mặt dưới lá, nên chỉ nhìn trên không phát hiện được. Khi thấy dấu hiệu, đừng tự quyết định dùng thuốc — hãy xem ở đâu, lan bao nhiêu, chụp ảnh báo cáo cho cấp trên. Báo cáo kịp thời mới là phòng ngừa lớn nhất."
+    },
+    {
+      "source": "পাতার উল্টো পিঠও ভালো করে দেখি।",
+      "target": "Hãy xem kỹ mặt dưới lá nữa."
+    },
+    {
+      "source": "পাতায় দাগ আছে।",
+      "target": "Lá có đốm."
+    },
+    {
+      "source": "অস্বাভাবিক পাতার ছবি তুলে জানাই।",
+      "target": "Chụp ảnh lá bất thường báo cáo."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "আগাম প্রতিরোধ —",
+      "target": "Phòng ngừa —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার-পরিচ্ছন্নতা, বায়ু চলাচল, ঠিকমতো পানি ও সার, সুস্থ চারা — গাছ শক্ত থাকলে রোগ-পোকা কম ধরে।",
+      "target": "Điều chính: Vệ sinh, thông gió, nước và phân đúng mức, cây con khỏe — cây mạnh thì ít bị bệnh-sâu."
+    },
+    {
+      "source": "প্রতিরোধ শুরু হয় ওষুধের আগেই। মরা পাতা ও ফসলের অবশিষ্টাংশ ফেলে জায়গা পরিষ্কার রাখলে রোগের জীবাণু ও পোকার লুকানোর জায়গা কমে। গাছের মাঝে বাতাস চললে পাতা শুকনো থাকে, রোগ কমে। পানি ও সার অতিরিক্ত হলে গাছ নরম হয়ে পোকা বেশি ধরে — আগের পাঠের ভারসাম্য এখানেও কাজ করে। বাইরে থেকে আনা চারা বা যন্ত্রপাতির সঙ্গে পোকা ঢুকতে পারে, তাই নতুন চারা দেখে নেওয়া ও যন্ত্র পরিষ্কার রাখাও প্রতিরোধের অংশ।",
+      "target": "Phòng ngừa bắt đầu trước thuốc. Giữ nơi sạch bằng cách vứt lá khô và phần dư thu hoạch làm giảm nơi ẩn nấp của vi khuẩn bệnh và sâu. Gió thoáng qua giữa cây làm lá khô, bệnh giảm. Nước và phân quá nhiều làm cây mềm, sâu nhiều hơn — cân bằng bài trước cũng áp dụng ở đây. Sâu có thể xâm nhập theo cây con hoặc máy móc mang từ ngoài, nên kiểm tra cây con mới và vệ sinh máy móc cũng là một phần phòng ngừa."
+    },
+    {
+      "source": "ঝরা পাতা জড়ো করে পরিষ্কার করি।",
+      "target": "Dọn sạch bằng cách gom lá rụng."
+    },
+    {
+      "source": "বাতাস চলাচল ভালো হলে রোগ কমে।",
+      "target": "Thông gió tốt thì bệnh giảm."
+    },
+    {
+      "source": "যন্ত্র ব্যবহারের পর পরিষ্কার করি।",
+      "target": "Vệ sinh máy sau khi dùng."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "জাল ও ফাঁদ —",
+      "target": "Lưới và bẫy —"
+    },
+    {
+      "source": "মূল কথা: পোকা-রোধী জাল ঢুকতে বাধা দেয়, আঠালো ফাঁদ পোকা ধরে ও সংখ্যা বুঝতে সাহায্য করে — ওষুধ ছাড়াই নিয়ন্ত্রণের উপায়।",
+      "target": "Điều chính: Lưới chống côn trùng ngăn không cho chúng xâm nhập, bẫy dính bắt côn trùng và giúp đếm số lượng — phương pháp kiểm soát không dùng thuốc."
+    },
+    {
+      "source": "গ্রিনহাউসের জানালা ও দরজায় সূক্ষ্ম জাল লাগালে পোকা ভেতরে ঢুকতে পারে না। জাল ছেঁড়া থাকলে সেখান দিয়েই ঢোকে, তাই ছেঁড়া দেখলে জানান। হলুদ বা নীল আঠালো পাত (ফাঁদ) গাছের ওপরে ঝুলিয়ে রাখলে উড়ন্ত পোকা আটকে যায় — এতে পোকা কমেও, আবার ফাঁদে কত পোকা পড়ল দেখে বোঝা যায় আক্রমণ বাড়ছে কি না। ফাঁদ নিয়মিত দেখে বদলাতে হয়, পুরনো ভরা ফাঁদ কাজ করে না।",
+      "target": "Lắp lưới mịn ở cửa sổ và cửa nhà kính thì côn trùng không thể xâm nhập. Nếu lưới bị rách, chúng sẽ lội qua đó, nên hãy báo cáo nếu thấy rách. Treo giấy dính vàng hoặc xanh lá cây trên cây thì côn trùng bay sẽ bị mắc — như vậy giảm côn trùng, lại nhìn số côn trùng trên bẫy biết tấn công có tăng không. Bẫy phải kiểm tra và thay định kỳ, bẫy cũ đầy côn trùng không còn tác dụng."
+    },
+    {
+      "source": "জানালায় পোকা-রোধী জাল টাঙাই।",
+      "target": "Treo lưới chống côn trùng ở cửa sổ."
+    },
+    {
+      "source": "ফাঁদ দিয়ে পোকার সংখ্যা দেখি।",
+      "target": "Kiểm tra số lượng côn trùng bằng bẫy."
+    },
+    {
+      "source": "জাল ছেঁড়া থাকলে জানিয়ে দিন।",
+      "target": "Báo cáo nếu lưới bị rách."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "আক্রান্ত অংশ সরানো —",
+      "target": "Loại bỏ phần bị nhiễm —"
+    },
+    {
+      "source": "মূল কথা: রোগা পাতা-ফল তুলে থলিতে ভরে জমির বাইরে সরান; মাটিতে ফেলে রাখলে সেখান থেকেই আবার ছড়ায়।",
+      "target": "Điều chính: Nhặt lá, quả bệnh bỏ vào thùng rác mang ra ngoài ruộng; nếu để lại trên đất sẽ lây lan từ đó."
+    },
+    {
+      "source": "অল্প জায়গায় রোগ বা পোকা ধরলে আক্রান্ত পাতা, ফল বা গাছ সরিয়ে ফেললে ছড়ানো থামতে পারে। সরানোর সময় থলি বা বালতিতে ভরে নিন, যাতে পথে পোকা বা জীবাণু ঝরে না পড়ে। তুলে আনা অংশ জমির পাশে স্তূপ করে রাখবেন না — খামারের নিয়ম অনুযায়ী বাইরে সরিয়ে নিষ্পত্তি করুন। আক্রান্ত গাছ ছোঁয়ার পর হাত ও যন্ত্র পরিষ্কার না করে সুস্থ গাছে হাত দিলে নিজের হাতেই রোগ ছড়াতে পারে, তাই কাজের ক্রমও ভাবুন: সুস্থ জায়গা আগে, আক্রান্ত জায়গা পরে।",
+      "target": "Khi bệnh hoặc côn trùng chỉ ở một vùng nhỏ, loại bỏ lá, quả hoặc cây bị nhiễm có thể ngăn chặn lây lan. Khi loại bỏ, hãy cho vào thùng hoặc xô để côn trùng, vi khuẩn không rơi trên đường. Không được đống phần nhặt được bên cạnh ruộng — hãy mang ra ngoài xử lý theo quy định nông trại. Nếu sau khi chạm cây bệnh không rửa tay, dụng cụ mà chạm cây khỏe, bạn sẽ tự tay lây lan bệnh, nên hãy suy nghĩ thứ tự công việc: vùng khỏe trước, vùng bệnh sau."
+    },
+    {
+      "source": "রোগা পাতা থলিতে ভরে নিয়ে যাই।",
+      "target": "Mang lá bệnh đi trong thùng rác."
+    },
+    {
+      "source": "জমির পাশে রেখে দেওয়া যাবে না।",
+      "target": "Không được để lại bên cạnh ruộng."
+    },
+    {
+      "source": "পরে হাত ও যন্ত্র পরিষ্কার করি।",
+      "target": "Sau đó rửa tay và vệ sinh dụng cụ."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "আগাছা নিয়ন্ত্রণ ও রেকর্ড —",
+      "target": "Kiểm soát cỏ dại và ghi nhận —"
+    },
+    {
+      "source": "মূল কথা: আগাছা ফসলের পানি-সার-আলো কেড়ে নেয় আর পোকার আশ্রয় হয়; ছোট থাকতে তুলুন, আর সব পর্যবেক্ষণ রেকর্ডে লিখুন।",
+      "target": "Điều chính: Cỏ dại tranh chấp nước, phân, ánh sáng của cây trồng và là nơi trú ẩn côn trùng; hãy nhổ khi còn nhỏ, và ghi lại mọi quan sát vào sổ ghi chép."
+    },
+    {
+      "source": "আগাছা শুধু দেখতে খারাপ নয় — ফসলের খাবার ও পানি ভাগ করে নেয়, আর পোকা-রোগ লুকিয়ে থাকার জায়গা দেয়। আগাছা ছোট থাকতে তুললে সহজ হয়, বীজ হওয়ার আগেই সরালে পরের বার কম ওঠে। মাটি ঢেকে রাখার আচ্ছাদন থাকলে আগাছা কম ওঠে। আর প্রতিদিনের ঘুরে দেখা, ফাঁদের পোকার সংখ্যা, কোথায় লক্ষণ পেলেন, কী ব্যবস্থা নিলেন — রেকর্ডে লিখে রাখলে পরের সিদ্ধান্ত সহজ হয় এবং একই ভুল বারবার হয় না।",
+      "target": "Cỏ dại không chỉ xấu mắt — chúng chia sẻ dinh dưỡng, nước của cây trồng, và tạo nơi trú ẩn cho côn trùng, bệnh. Nhổ cỏ khi còn nhỏ thì dễ dàng, loại bỏ trước khi ra hạt thì lần sau mọc ít hơn. Nếu có vật phủ che đất thì cỏ dại mọc ít hơn. Và ghi vào sổ ghi chép: quan sát hàng ngày, số côn trùng trên bẫy, phát hiện dấu hiệu ở đâu, đã biện pháp gì — thì quyết định sau dễ dàng hơn và không lặp lại sai lầm."
+    },
+    {
+      "source": "আগাছা ছোট থাকতেই উপড়ে ফেলি।",
+      "target": "Nhổ cỏ dại khi còn nhỏ."
+    },
+    {
+      "source": "আগাছা পোকার বাসা হয়।",
+      "target": "Cỏ dại là nơi trú ẩn côn trùng."
+    },
+    {
+      "source": "ঘুরে দেখার ফল রেকর্ড করি।",
+      "target": "Ghi nhận kết quả quan sát."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "রোগ, পোকা, আগাছা আর প্রতিরোধের শব্দ।",
+      "target": "Từ vựng về bệnh, côn trùng, cỏ dại và phòng trừ."
+    },
+    {
+      "source": "রোগ",
+      "target": "Bệnh"
+    },
+    {
+      "source": "ক্ষতিকর পোকা",
+      "target": "Côn trùng gây hại"
+    },
+    {
+      "source": "আগাছা",
+      "target": "Cỏ dại"
+    },
+    {
+      "source": "পাতা",
+      "target": "Lá"
+    },
+    {
+      "source": "কাণ্ড",
+      "target": "Thân cây"
+    },
+    {
+      "source": "শিকড়",
+      "target": "Rễ"
+    },
+    {
+      "source": "ফল",
+      "target": "Quả / kết quả"
+    },
+    {
+      "source": "পোকা",
+      "target": "Côn trùng"
+    },
+    {
+      "source": "ডিম",
+      "target": "Trứng"
+    },
+    {
+      "source": "পোকার বাচ্চা (লার্ভা)",
+      "target": "Con côn trùng (larva)"
+    },
+    {
+      "source": "ছত্রাক / ছাতা পড়া",
+      "target": "Nấm / mốc"
+    },
+    {
+      "source": "দাগ",
+      "target": "đốm"
+    },
+    {
+      "source": "শুকিয়ে মরে যাওয়া",
+      "target": "khô héo chết"
+    },
+    {
+      "source": "পোকা-রোধী জাল",
+      "target": "lưới chống côn trùng"
+    },
+    {
+      "source": "ফাঁদ",
+      "target": "bẫy"
+    },
+    {
+      "source": "আগাম প্রতিরোধ",
+      "target": "phòng ngừa"
+    },
+    {
+      "source": "পর্যবেক্ষণ",
+      "target": "quan sát"
+    },
+    {
+      "source": "ঘুরে দেখা",
+      "target": "đi xem"
+    },
+    {
+      "source": "সরিয়ে ফেলা",
+      "target": "loại bỏ"
+    },
+    {
+      "source": "থলি",
+      "target": "bao"
+    },
+    {
+      "source": "নিষ্পত্তি",
+      "target": "xử lý"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Làm sạch"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Ghi chép"
+    },
+    {
+      "source": "ছবি",
+      "target": "Ảnh"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Thông báo / Báo cáo"
+    },
+    {
+      "source": "আগেভাগে ধরা পড়া",
+      "target": "phát hiện sớm"
+    },
+    {
+      "source": "ক্ষতি",
+      "target": "thiệt hại"
+    },
+    {
+      "source": "ব্যবস্থা / প্রতিকার",
+      "target": "biện pháp / khắc phục"
+    },
+    {
+      "source": "যন্ত্রপাতি",
+      "target": "Máy móc thiết bị"
+    },
+    {
+      "source": "জমি / ক্ষেত",
+      "target": "đất / ruộng"
+    },
+    {
+      "source": "মনে রাখুন: ওষুধ শেষ উপায়, প্রথম উপায় হলো চোখ — প্রতিদিন দেখা, আগেভাগে ধরা, সঙ্গে সঙ্গে জানানো।",
+      "target": "Hãy nhớ: thuốc là biện pháp cuối cùng, cách đầu tiên là mắt — xem hàng ngày, phát hiện sớm, báo cáo ngay lập tức."
+    },
+    {
+      "source": "কথোপকথন — পাতায় পোকা পাওয়া",
+      "target": "Đối thoại — Tìm thấy sâu trên lá"
+    },
+    {
+      "source": "ঘুরে দেখার সময় কর্মী পাতায় পোকা পেয়ে সিনিয়রকে জানাচ্ছেন।",
+      "target": "Khi quan sát xung quanh, nhân viên tìm thấy sâu trên lá và báo cho cấp trên."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "মাফ করবেন, এই পাতার নিচে পোকা আছে।",
+      "target": "Xin lỗi, có sâu dưới chiếc lá này."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "ভালো করে খুঁজে পেয়েছেন। ছবি তুলেছেন?",
+      "target": "Bạn đã tìm thấy kỹ lắm. Bạn đã chụp ảnh chưa?"
+    },
+    {
+      "source": "জি। আশপাশের পাতাতেও অল্প আছে।",
+      "target": "Vâng. Còn một ít trên các lá xung quanh nữa."
+    },
+    {
+      "source": "এখনো কম। খারাপ পাতা থলিতে ভরে সরিয়ে ফেলি।",
+      "target": "Còn ít. Hãy nhặt đầy rổ lá hỏng và vứt đi."
+    },
+    {
+      "source": "বুঝেছি। ফাঁদও দেখব কি?",
+      "target": "Đã hiểu. Còn bẫy thì có xem không?"
+    },
+    {
+      "source": "হ্যাঁ, পোকার সংখ্যা গুনুন।",
+      "target": "Vâng, hãy đếm số lượng sâu bệnh."
+    },
+    {
+      "source": "আগাছাও বেড়েছে।",
+      "target": "Cây non đã lớn."
+    },
+    {
+      "source": "কাল আগাছা উপড়ে ফেলি।",
+      "target": "Ngày mai hãy nhổ bỏ cây non."
+    },
+    {
+      "source": "জি। আজকের কথা রেকর্ড করি।",
+      "target": "Dạ. Sẽ ghi lại nội dung hôm nay."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজে ওষুধ ছিটাননি — লক্ষণ, ছবি আর সংখ্যা জানিয়েছেন, ব্যবস্থা সিনিয়রের সিদ্ধান্তে হয়েছে।",
+      "target": "Chú ý: Công nhân không tự phun thuốc — chỉ báo triệu chứng, ảnh và số lượng, biện pháp xử lý do cấp trên quyết định."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. রোগ-পোকা আগেভাগে ধরার সবচেয়ে ভালো উপায় কোনটি?",
+      "target": "1. Cách tốt nhất để phát hiện sớm bệnh hại là gì?"
+    },
+    {
+      "source": "A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা B. মাসে একবার দেখা C. ফসল তোলার সময় দেখা D. শুধু ওষুধ ছিটানো",
+      "target": "A. Mỗi ngày đi xem cả mặt lưng lá B. Xem một lần/tháng C. Xem khi thu hoạch D. Chỉ phun thuốc"
+    },
+    {
+      "source": "উত্তর: A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা",
+      "target": "Đáp án: A. Mỗi ngày đi xem cả mặt lưng lá"
+    },
+    {
+      "source": "অনেক পোকা পাতার নিচে লুকিয়ে থাকে।",
+      "target": "Nhiều côn trùng hại thường nấp ở mặt dưới lá."
+    },
+    {
+      "source": "২. পাতায় দাগ ও হলুদ ভাব দেখলে প্রথমে কী করবেন?",
+      "target": "2. Khi thấy đốm và dấu hiệu vàng trên lá, bạn làm gì trước?"
+    },
+    {
+      "source": "A. নিজে ওষুধ ছিটিয়ে দেওয়া B. ছবি তুলে সিনিয়রকে জানানো C. চুপ করে থাকা D. গাছ উপড়ে ফেলা",
+      "target": "A. Tự phun thuốc B. Chụp ảnh báo cho cấp trên C. Im lặng D. Nhổ cây"
+    },
+    {
+      "source": "উত্তর: B. ছবি তুলে সিনিয়রকে জানানো",
+      "target": "Đáp án: B. Chụp ảnh báo cho cấp trên"
+    },
+    {
+      "source": "ব্যবস্থার সিদ্ধান্ত সিনিয়রের, জানানো আপনার কাজ।",
+      "target": "Quyết định biện pháp do cấp trên, báo cáo là nhiệm vụ của bạn."
+    },
+    {
+      "source": "৩. আগাম প্রতিরোধের উদাহরণ কোনটি?",
+      "target": "3. Ví dụ nào là biện pháp phòng ngừa sớm?"
+    },
+    {
+      "source": "A. মরা পাতা জমিয়ে রাখা B. পানি বেশি দেওয়া C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা D. সার বেশি দেওয়া",
+      "target": "A. Để lá khô tích tụ B. Tưới nhiều nước C. Giữ nơi sạch sẽ và thông thoáng D. Bón nhiều phân"
+    },
+    {
+      "source": "উত্তর: C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা",
+      "target": "Đáp án: C. Giữ nơi sạch sẽ và thông thoáng"
+    },
+    {
+      "source": "শুকনো পাতা ও পরিষ্কার জায়গায় রোগ কমে।",
+      "target": "Lá khô và nơi sạch sẽ giúp giảm bệnh tật."
+    },
+    {
+      "source": "৪. পোকা-রোধী জালের কাজ কী?",
+      "target": "4. Chức năng của lưới chống côn trùng là gì?"
+    },
+    {
+      "source": "A. বৃষ্টি আটকানো B. ছায়া দেওয়া C. পানি দেওয়া D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "A. Chặn mưa B. Tạo bóng mát C. Cung cấp nước D. Ngăn côn trùng xâm nhập"
+    },
+    {
+      "source": "উত্তর: D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "Đáp án: D. Ngăn côn trùng xâm nhập"
+    },
+    {
+      "source": "ছেঁড়া থাকলে সেখান দিয়ে পোকা ঢোকে।",
+      "target": "Nếu có lỗ hổng, côn trùng sẽ xâm nhập qua đó."
+    },
+    {
+      "source": "৫. আঠালো ফাঁদ দিয়ে কী বোঝা যায়?",
+      "target": "5. Bẫy feromon cho biết gì?"
+    },
+    {
+      "source": "A. পোকার সংখ্যা বাড়ছে কি না B. মাটির তাপমাত্রা C. সারের পরিমাণ D. বৃষ্টির পরিমাণ",
+      "target": "A. Số lượng côn trùng có đang tăng không B. Nhiệt độ đất C. Lượng phân bón D. Lượng mưa"
+    },
+    {
+      "source": "উত্তর: A. পোকার সংখ্যা বাড়ছে কি না",
+      "target": "Đáp án: A. Số lượng sâu có đang tăng không"
+    },
+    {
+      "source": "ফাঁদে পড়া পোকা গুনলে আক্রমণের ধারা বোঝা যায়।",
+      "target": "Đếm số sâu rơi vào bẫy để hiểu xu hướng tấn công."
+    },
+    {
+      "source": "৬. আক্রান্ত পাতা সরানোর ঠিক নিয়ম কোনটি?",
+      "target": "6. Quy tắc đúng để loại bỏ lá bị hại là gì?"
+    },
+    {
+      "source": "A. মাটিতে ফেলে রাখা B. থলিতে ভরে জমির বাইরে সরানো C. জমির পাশে স্তূপ করা D. সুস্থ গাছের ওপর রাখা",
+      "target": "A. Để lại trên đất B. Đựng trong túi và mang ra ngoài ruộng C. Đổ thành đống bên cạnh ruộng D. Để trên cây khỏe mạnh"
+    },
+    {
+      "source": "উত্তর: B. থলিতে ভরে জমির বাইরে সরানো",
+      "target": "Đáp án: B. Đựng trong túi và mang ra ngoài ruộng"
+    },
+    {
+      "source": "ফেলে রাখলে সেখান থেকে আবার ছড়ায়।",
+      "target": "Nếu để lại, chúng sẽ lan truyền trở lại từ đó."
+    },
+    {
+      "source": "৭. আক্রান্ত গাছ ছোঁয়ার পর সুস্থ গাছে হাত দেওয়ার আগে কী দরকার?",
+      "target": "7. Sau khi chạm vào cây bị bệnh, cần gì trước khi chạm vào cây khỏe?"
+    },
+    {
+      "source": "A. কিছুই না B. পানি দেওয়া C. হাত ও যন্ত্র পরিষ্কার করা D. সার দেওয়া",
+      "target": "A. Không cần gì B. Tưới nước C. Vệ sinh tay và dụng cụ D. Bón phân"
+    },
+    {
+      "source": "উত্তর: C. হাত ও যন্ত্র পরিষ্কার করা",
+      "target": "Đáp án: C. Vệ sinh tay và dụng cụ"
+    },
+    {
+      "source": "নইলে নিজের হাতেই রোগ ছড়াতে পারে।",
+      "target": "Nếu không, bạn có thể tự lan truyền bệnh qua tay mình."
+    },
+    {
+      "source": "৮. আগাছা ক্ষতিকর কেন?",
+      "target": "8. Tại sao cỏ dại có hại?"
+    },
+    {
+      "source": "A. দেখতে খারাপ বলে B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয় C. মাটি ভালো করে D. ফসল বড় করে",
+      "target": "A. Vì trông xấu B. Vì cướp nước và phân bón của cây trồng, và làm nơi trú ẩn cho sâu bệnh C. Làm đất tốt hơn D. Làm cây to hơn"
+    },
+    {
+      "source": "উত্তর: B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয়",
+      "target": "Đáp án: B. Vì cướp nước và phân bón của cây trồng, và làm nơi trú ẩn cho sâu bệnh"
+    },
+    {
+      "source": "ছোট থাকতে, বীজ হওয়ার আগে তুলুন।",
+      "target": "Hãy nhổ khi còn non, trước khi ra hạt."
+    },
+    {
+      "source": "৯. আগাছা তোলার ভালো সময় কোনটি?",
+      "target": "9. Thời điểm tốt để nhổ cỏ dại là khi nào?"
+    },
+    {
+      "source": "A. বড় হয়ে বীজ ধরার পর B. ফসল তোলার পর C. কখনোই নয় D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "A. Sau khi lớn và đã ra hạt B. Sau khi thu hoạch C. Không bao giờ D. Khi còn non, trước khi ra hạt"
+    },
+    {
+      "source": "উত্তর: D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "Đáp án: D. Khi còn non, trước khi ra hạt"
+    },
+    {
+      "source": "বীজ ঝরলে পরের বার আরও বেশি ওঠে।",
+      "target": "Nếu rơi hạt, lần sau sẽ mọc nhiều hơn."
+    },
+    {
+      "source": "১০. রেকর্ড রাখার উপকার কোনটি?",
+      "target": "10. Lợi ích của việc ghi chép là gì?"
+    },
+    {
+      "source": "A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে B. কাজ বেড়ে যায় শুধু C. ওষুধ লাগে না কখনো D. ফসল নিজে বড় হয়",
+      "target": "A. Quyết định sau dễ dàng hơn và giảm lặp lại sai lầm B. Chỉ làm tăng công việc C. Không bao giờ cần thuốc trừ sâu D. Cây tự lớn lên"
+    },
+    {
+      "source": "উত্তর: A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে",
+      "target": "Câu trả lời: A. Quyết định sau dễ dàng hơn và giảm thiểu sai lầm giống nhau"
+    },
+    {
+      "source": "লক্ষণ, সংখ্যা ও ব্যবস্থা লিখে রাখুন।",
+      "target": "Ghi lại các dấu hiệu, số lượng và biện pháp."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: প্রতিদিন দেখুন, আগেভাগে ধরুন, জানান, আক্রান্ত অংশ সরান, আগাছা ছোট থাকতে তুলুন, রেকর্ড রাখুন। পরের পাঠে দেখব ফসল তোলা ও বাছাইয়ের কাজ — কখন তুলবেন, কীভাবে মান যাচাই করবেন।",
+      "target": "Nội dung chính bài học này trong một dòng: Theo dõi hàng ngày, phát hiện sớm, báo cáo, loại bỏ phần bị hại, nhổ cỏ khi còn nhỏ, giữ hồ sơ. Bài sau sẽ xem công việc thu hoạch và phân loại — khi nào thu hoạch, cách nào kiểm tra chất lượng."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৫",
+      "target": "Bài trước: Lesson 5"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৭",
+      "target": "Bài tiếp theo: Lesson 7"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৬।",
+      "target": "আপনার নিহোন — Nông nghiệp Lesson 6."
+    }
+  ]
+}

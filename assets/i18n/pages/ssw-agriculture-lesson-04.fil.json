@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-agriculture-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (824 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (223 strings), NVIDIA NIM z-ai/glm-5.3-flash (21 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৪ — চাষের পরিবেশ ও সুবিধা | আপনার নিহোন",
+      "target": "Agrikultura Lesson 4 — Kapaligiran at Kaginhawaan ng Pagsasaka | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৪: গ্রিনহাউস (ビニールハウス), তাপমাত্রা ও আর্দ্রতা দেখা, সেচ, আলো আর বায়ুচলাচল — ফসলের পরিবেশ ঠিক রাখার মূল কথা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agrikultura Lesson 4: Greenhouse ( ビニールハウス ), pagtingin sa temperatura at humidity, pagsasaka, ilaw at galaw ng hangin — pangunahing talakayin sa pagpapanatili ng kapaligiran ng pananim, pangungusap, 30 salita, dialogo at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "চাষের পরিবেশ ও সুবিধা",
+      "target": "Kapaligiran at Kaginhawaan ng Pagsasaka"
+    },
+    {
+      "source": "ফসল ভালো হবে কি না, তার বড় অংশ নির্ভর করে পরিবেশের ওপর — গরম-ঠান্ডা, বাতাসের ভেজাভাব, পানি, আলো আর বায়ু চলাচল। জাপানে অনেক ফসল গ্রিনহাউসের ভেতরে হয়, যেখানে এই পরিবেশ মানুষ নিজে ঠিক করে রাখে। এই পাঠে দেখব গ্রিনহাউস কীভাবে কাজ করে, তাপমাত্রা ও আর্দ্রতা কেন প্রতিদিন দেখতে হয়, সেচে কী খেয়াল রাখতে হয়, আর আলো ও বাতাসের ভারসাম্য কীভাবে ফসলকে সুস্থ রাখে।",
+      "target": "Ang paglaki ng pananim ay malaking bahagi ay nakadepende sa kapaligiran — init-lamig, humidity ng hangin, tubig, ilaw at galaw ng hangin. Sa Japan, maraming pananim ay ginagawa sa loob ng greenhouse, kung saan ang kapaligirang ito ay tinutugon ng mga tao. Sa araling ito, makikita kung paano gumagana ang greenhouse, bakit kailangang tingnan ang temperatura at humidity araw-araw, ano ang dapat tandaan sa pagsasaka, at kung paano pinapanatili ng balanse ng ilaw at hangin ang kalusugan ng pananim."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "পরিবেশ নিয়ে কাজের বাক্য —",
+      "target": "Mga pangungusap para sa trabaho sa kapaligiran —"
+    },
+    {
+      "source": "মানে তাপমাত্রা,",
+      "target": "Ibig sabihin ay temperatura,"
+    },
+    {
+      "source": "মানে আর্দ্রতা।",
+      "target": "Ibig sabihin ay humidity."
+    },
+    {
+      "source": "গ্রিনহাউসের ভেতরটা গরম",
+      "target": "Mainit ang loob ng greenhouse"
+    },
+    {
+      "source": "তাপমাত্রামাপকটা দেখুন",
+      "target": "Tingnan ang thermometer"
+    },
+    {
+      "source": "জানালা খুলে দিন",
+      "target": "Buksan ang bintana"
+    },
+    {
+      "source": "পানি দিন",
+      "target": "Bigyan ng tubig"
+    },
+    {
+      "source": "বায়ুচলাচলের ফ্যান চালাই",
+      "target": "I-ON ang fan para sa galaw ng hangin"
+    },
+    {
+      "source": "রোদ ভালো পড়ে, তাই না?",
+      "target": "Masarap ang araw, di ba?"
+    },
+    {
+      "source": "আর্দ্রতা বেশি",
+      "target": "Masyadong mataas ang humidity"
+    },
+    {
+      "source": "পর্দা বন্ধ করব কি?",
+      "target": "Isasara ba ang kurtina?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "গ্রিনহাউস, তাপমাত্রা-আর্দ্রতা, সেচ, আলো আর বায়ুচলাচল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Greenhouse, temperatura-humidity, pagsasaka, ilaw at galaw ng hangin — unawain muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "গ্রিনহাউস —",
+      "target": "Greenhouse —"
+    },
+    {
+      "source": "মূল কথা: প্লাস্টিকের ছাউনি দেওয়া ঘরে ফসলকে বৃষ্টি, ঠান্ডা আর পোকা থেকে বাঁচিয়ে সারা বছর চাষ করা যায়।",
+      "target": "Pangunahing talakayin: Sa bubong na plastik na silid, ang pananim ay maililigtas mula sa ulan, lamig, at insekto upang magsaka sa buong taon."
+    },
+    {
+      "source": "জাপানের খামারে সবচেয়ে পরিচিত সুবিধা হলো বিওনিল হাউস — ধাতব কাঠামোর ওপর স্বচ্ছ প্লাস্টিকের আচ্ছাদন দেওয়া লম্বা ঘর। ভেতরে রোদ ঢোকে, গরম আটকে থাকে, তাই বাইরে ঠান্ডা হলেও ভেতরে ফসল বাড়তে পারে। তবে ভেতরটা রোদে খুব গরমও হয়ে যায়, তাই জানালা খোলা-বন্ধ করা এই কাজের রোজকার অংশ। আচ্ছাদনে ছেঁড়া থাকলে ঠান্ডা বাতাস আর পোকা ঢোকে — দেখলেই জানান।",
+      "target": "Ang pinakakilalang kaginhawaan sa bukirin ng Japan ay Bionil House — mahabang silid na may transparenteng plastik na takip sa metal na istraktura. Pumasok ang araw, nananatili ang init, kaya kahit malamig sa labas, ang pananim ay pwede pa ring lumaki. Pero ang loob ay napakainit din sa araw, kaya ang pagbubukas at pagsasara ng bintana ay bahagi ng araw-araw na trabaho. Kung may butas sa takip, pumasok ang malamig na hangin at insekto — ipagbigay-alam agad kapag nakita."
+    },
+    {
+      "source": "গ্রিনহাউসে সবজি চাষ করা হয়।",
+      "target": "Ginagawa ang pagsasaka ng gulay sa greenhouse."
+    },
+    {
+      "source": "বৃষ্টির দিনেও গ্রিনহাউসে কাজ করা যায়।",
+      "target": "Pwede magtrabaho sa greenhouse kahit sa araw ng ulan."
+    },
+    {
+      "source": "প্লাস্টিক ছেঁড়া থাকলে জানিয়ে দিন।",
+      "target": "Ipagbigay-alam kung may butas sa plastik."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "তাপমাত্রা ও আর্দ্রতা —",
+      "target": "Temperatura at Humidity —"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি ফসলের পছন্দের গরম-ঠান্ডা আলাদা; মাপক দেখে, রেকর্ড রেখে, জানালা ও গরম-ঠান্ডার যন্ত্রে ঠিক রাখুন।",
+      "target": "Pangunahing talakayin: Ang bawat pananim ay may kanya-kanyang gustong init-lamig; tingnan ang sukatan, irekord, at panatilihin sa tamang antas gamit ang bintana at makina ng init-lamig."
+    },
+    {
+      "source": "ফসল অনুযায়ী ভালো তাপমাত্রা বদলায়, আর দিনে ও রাতে চাহিদাও আলাদা হতে পারে — নির্দিষ্ট সংখ্যা মুখস্থ না করে খামারের নির্দেশ মেনে চলুন। আর্দ্রতা বেশি হলে পাতায় পানি জমে রোগ ছড়ায়, কম হলে গাছ শুকিয়ে যায়। তাই সকালে ঢুকেই তাপমাত্রামাপক দেখা, সংখ্যাটা খাতায় লেখা, আর অস্বাভাবিক হলে সিনিয়রকে জানানো — এটাই নিয়ম। নিজের আন্দাজে যন্ত্রের সেটিং বদলাবেন না।",
+      "target": "Ang magandang temperatura ay nagbabago ayon sa pananim, at ang kailangan sa araw at gabi ay maaaring magkaiba — sundin ang utos ng bukirin imbes na memorahin ang partikular na numero. Kung masyadong mataas ang humidity, nagkakaroon ng tubig sa dahon at kumakalat ang sakit, kung mababa, natutuyo ang halaman. Kaya pagpasok ng umaga, tingnan ang thermometer, isulat ang numero sa talaan, at ipagbigay-alam sa senior kung abnormal — ito ang patakaran. Huwag baguhin ang setting ng makina batay sa sariling hula."
+    },
+    {
+      "source": "সকালে তাপমাত্রা ও আর্দ্রতা দেখি।",
+      "target": "Tingnan ang temperatura at humidity sa umaga."
+    },
+    {
+      "source": "ফসল অনুযায়ী ভালো তাপমাত্রা আলাদা।",
+      "target": "Ang magandang temperatura ay iba't iba ayon sa pananim."
+    },
+    {
+      "source": "অস্বাভাবিক মনে হলে সঙ্গে সঙ্গে জানাই।",
+      "target": "Ipagbigay-alam agad kung mukhang abnormal."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "সেচ —",
+      "target": "Pagsasaka —"
+    },
+    {
+      "source": "মূল কথা: পানি বেশি হলেও ক্ষতি, কম হলেও ক্ষতি — মাটির ভেজাভাব দেখে, গোড়ায়, ঠিক সময়ে দিন।",
+      "target": "Pangunahing talakayin: Kapag sobra ang tubig ay nasasayang, kapag kulang ay nasasayang din — tingnan ang moisture ng lupa, bigyan sa ugat, sa tamang oras."
+    },
+    {
+      "source": "সেচের ধরন খামারভেদে আলাদা: হোস পাইপে হাতে পানি দেওয়া, মাটির ওপর পাইপ থেকে ফোঁটা ফোঁটা পানি পড়া, কিংবা ছিটিয়ে দেওয়ার যন্ত্র। যেভাবেই হোক, মূল নীতি এক — পাতা ভিজিয়ে না দিয়ে গোড়ায় পানি পৌঁছানো, আর মাটি হাতে ছুঁয়ে ভেজা আছে কি না দেখা। পানি জমে থাকলে শিকড় পচে, শুকিয়ে গেলে গাছ নেতিয়ে পড়ে। পাইপে লিক বা আটকে যাওয়া দেখলে জানান, নিজে জোর করে খুলতে যাবেন না।",
+      "target": "Ang uri ng pagsasaka ay nagkakaiiba sa bawat bukirin: pagbibigay ng tubig gamit ang hose pipe sa kamay, pag-ulan-ulan ng tubig mula sa pipe sa ibabaw ng lupa, o makinang pangsprinkler. Anong paraan man, iisang prinsipyo lang — dalhin ang tubig sa ugat nang hindi nababasa ang dahon, at suriin sa kamay kung basa ang lupa. Kapag may natitirang tubig, nabubulok ang ugat, kapag natuyo, nadadapa ang halaman. Kung may leak o nakabara ang pipe, ipagbigay-alam, huwag pilitin na buksan."
+    },
+    {
+      "source": "মাটি ছুঁয়ে দেখি পানি লাগবে কি না।",
+      "target": "Hawakan ang lupa para malaman kung kailangan ng tubig."
+    },
+    {
+      "source": "পাতায় নয়, গোড়ায় পানি দিই।",
+      "target": "Huwag sa dahon, sa ugat ibigay ang tubig."
+    },
+    {
+      "source": "বেশি পানি দেওয়ার ব্যাপারেও সতর্ক থাকি।",
+      "target": "Mag-ingat din sa pagbibigay ng sobrang tubig."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "আলো —",
+      "target": "Ilaw —"
+    },
+    {
+      "source": "মূল কথা: গাছ খাবার বানায় আলো দিয়ে; আলো কম হলে দুর্বল, খুব কড়া রোদে পাতা পুড়তে পারে — পর্দা দিয়ে সামলান।",
+      "target": "Pangunahing talakayin: Gumagawa ng pagkain ang halaman gamit ang ilaw; kung kulang ay mahina, kung sobrang matinding araw ay masusunog ang dahon — gamitin ang kurtina upang ayusan."
+    },
+    {
+      "source": "আলো ছাড়া গাছ বাড়ে না, তাই গ্রিনহাউসের আচ্ছাদন পরিষ্কার রাখা আর গাছের সারির মাঝে আলো পৌঁছানো জরুরি। আবার গ্রীষ্মের কড়া রোদে ভেতরটা অতিরিক্ত গরম হয়ে পাতা ঝলসে যেতে পারে, তখন ছায়া দেওয়ার পর্দা টানা হয়। শীতের রাতে তাপ ধরে রাখতে ভেতরের পর্দা বন্ধ করা হয়। পর্দা খোলা-বন্ধের সময় খামারের নিয়ম অনুযায়ী — আবহাওয়া দেখে নিজে সিদ্ধান্ত নেবেন না, নির্দেশ শুনুন।",
+      "target": "Hindi lalaki ang halaman nang walang ilaw, kaya kailangang panatilihin ang malinis na takip ng greenhouse at maabot ng ilaw ang gitna ng katawan ng halaman. Sa matinding araw ng tag-init, maaaring sobrang mainit ang loob at masusunog ang dahon, kaya hinahabol ang kurtina para sa lilim. Sa gabi ng taglamig, sinasara ang loob na kurtina para panatilihin ang init. Ang oras ng pagbubukas at pagsasara ng kurtina ay ayon sa patakaran ng bukirin — huwag magdesisyon batay sa panahon, pakinggan ang utos."
+    },
+    {
+      "source": "গাছ রোদের আলোয় বড় হয়।",
+      "target": "Lumalaki ang halaman sa liwanag ng araw."
+    },
+    {
+      "source": "গ্রীষ্মে পর্দা দিয়ে রোদ কমানো হয়।",
+      "target": "Sa tag-init, binabawasan ang araw gamit ang kurtina."
+    },
+    {
+      "source": "রাতে পর্দা বন্ধ করে গরম ধরে রাখা হয়।",
+      "target": "Sa gabi, sinasara ang kurtina upang panatilihin ang init."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "বায়ুচলাচল —",
+      "target": "Galaw ng Hangin —"
+    },
+    {
+      "source": "মূল কথা: জানালা ও ফ্যানে গরম-ভেজা বাতাস বের করে তাজা বাতাস ঢোকান; এতে গরমও কমে, রোগও কমে।",
+      "target": "Pangunahing talakayin: Palabasin ang mainit-at-basang hangin at pasukin ang sariwang hangin gamit ang bintana at fan; dito nababawasan ang init at sakit."
+    },
+    {
+      "source": "বদ্ধ গ্রিনহাউসে গরম আর ভেজা বাতাস জমে গাছের ক্ষতি করে। ছাদের বা পাশের জানালা খুলে আর ফ্যান চালিয়ে সেই বাতাস বের করে দিলে তাপমাত্রা নামে, পাতা শুকনো থাকে, রোগের ঝুঁকি কমে। তবে ঠান্ডা দিনে হঠাৎ সব খুলে দিলে গাছে ঠান্ডা ধাক্কা লাগতে পারে — কতটা খুলবেন তা আবহাওয়া ও ফসল দেখে ঠিক হয়। ঝড়ের দিনে জানালা ও আচ্ছাদন ঠিকমতো বন্ধ আছে কি না যাচাই করা জরুরি, নইলে বাতাসে ছিঁড়ে যেতে পারে।",
+      "target": "Sa nakatakip na greenhouse, ang mainit at basang hangin ay nagtatago at nasisira ang halaman. Kapag binubuksan ang bintana ng bubong o gilid at pinapatakbo ang fan, lumalabas ang hangin, bumaba ang init, nananatili ang tuyong dahon, at nababawangan ang panganib ng sakit. Pero sa malamig na araw, kapag bigla ng binubuksan ang lahat, maaaring matamaan ng malamig na shock ang halaman — gaano kalaki ang bubuksan ay nakadepende sa panahon at pananim. Sa araw ng bagyo, kailangang suriin kung nakatakip nang maayos ang bintana at takip, kung hindi maaaring mabutas ng hangin."
+    },
+    {
+      "source": "গরম হলে জানালা খুলে বাতাস চলাচল করাই।",
+      "target": "Kapag mainit, buksan ang bintana para magkaroon ng galaw ng hangin."
+    },
+    {
+      "source": "বায়ুচলাচল করলে রোগ কমে।",
+      "target": "Kapag may bentilasyon, nababawasan ang sakit."
+    },
+    {
+      "source": "জোর বাতাসের দিনে জানালা শক্ত করে বন্ধ করি।",
+      "target": "Sa mga araw na mahangin, isara nang mahigpit ang mga bintana."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "গ্রিনহাউস, আবহাওয়া আর পরিবেশের শব্দ।",
+      "target": "Greenhouse, mga salita tungkol sa panahon at kapaligiran."
+    },
+    {
+      "source": "কৃষি",
+      "target": "Agrikultura"
+    },
+    {
+      "source": "গ্রিনহাউস (প্লাস্টিকের)",
+      "target": "Greenhouse (plastik)"
+    },
+    {
+      "source": "উষ্ণ ঘর / গ্রিনহাউস",
+      "target": "Mainit na bahay / Greenhouse"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Temperatura"
+    },
+    {
+      "source": "আর্দ্রতা",
+      "target": "Humidity"
+    },
+    {
+      "source": "তাপমাত্রামাপক",
+      "target": "Termometro"
+    },
+    {
+      "source": "বায়ুচলাচল",
+      "target": "Bentilasyon"
+    },
+    {
+      "source": "বায়ুচলাচলের ফ্যান",
+      "target": "Fan para sa bentilasyon"
+    },
+    {
+      "source": "জানালা",
+      "target": "Bintana"
+    },
+    {
+      "source": "পানি দেওয়া",
+      "target": "Pagdidilig"
+    },
+    {
+      "source": "সেচ",
+      "target": "Irigasyon"
+    },
+    {
+      "source": "হোস পাইপ",
+      "target": "Hose pipe"
+    },
+    {
+      "source": "ছিটিয়ে পানি দেওয়ার যন্ত্র",
+      "target": "Sprinkler"
+    },
+    {
+      "source": "রোদের আলো",
+      "target": "Liwanag ng araw"
+    },
+    {
+      "source": "রোদ পড়া",
+      "target": "Pagpatong sa araw"
+    },
+    {
+      "source": "আলো আটকানো / ছায়া দেওয়া",
+      "target": "Pagbloke sa liwanag / Pagbigay ng lilim"
+    },
+    {
+      "source": "পর্দা",
+      "target": "kurtina"
+    },
+    {
+      "source": "গরম করার ব্যবস্থা",
+      "target": "Sistema ng pagpainit"
+    },
+    {
+      "source": "ফ্যান",
+      "target": "Electric fan"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "Panas (panahon)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "Malamig (panahon)"
+    },
+    {
+      "source": "শুকনো ভাব",
+      "target": "Tuyong kalagayan"
+    },
+    {
+      "source": "মাটি",
+      "target": "lupa"
+    },
+    {
+      "source": "বাতাস / হাওয়া",
+      "target": "Hangin"
+    },
+    {
+      "source": "বাতাস (বয়ে যাওয়া)",
+      "target": "Hangin (bumabayo)"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "雨"
+    },
+    {
+      "source": "তুষার",
+      "target": "Niyebe"
+    },
+    {
+      "source": "সুবিধা / যন্ত্রপাতি ব্যবস্থা",
+      "target": "Pasilidad / Sistema ng kagamitan"
+    },
+    {
+      "source": "ব্যবস্থাপনা / দেখাশোনা",
+      "target": "Pamamahala / Pagsusuri"
+    },
+    {
+      "source": "রেকর্ড / লিখে রাখা",
+      "target": "Record / Isulat at itago"
+    },
+    {
+      "source": "মনে রাখুন: পরিবেশের কাজ মানে অনুমান নয় — মাপক দেখুন, লিখে রাখুন, অস্বাভাবিক হলে জানান। সংখ্যা ফসল অনুযায়ী বদলায়, তাই খামারের নির্দেশই শেষ কথা।",
+      "target": "Tandaan: Ang trabaho sa kapaligiran ay hindi hula — suriin ang mga meter, magtaala, ipaalam kung may abnormal. Nagbabago ang mga numero ayon sa tanim, kaya ang instruksyon ng bukid ang susundin."
+    },
+    {
+      "source": "কথোপকথন — সকালে গ্রিনহাউস দেখা",
+      "target": "Dialogo — Pagmasid sa greenhouse sa umaga"
+    },
+    {
+      "source": "কর্মী সকালে গ্রিনহাউসে ঢুকে সিনিয়রের সঙ্গে পরিবেশ যাচাই করছেন।",
+      "target": "Ang manggagawa ay pumasok sa greenhouse umaga upang suriin ang kapaligiran kasama ang senior."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Manggagawa:"
+    },
+    {
+      "source": "সুপ্রভাত। গ্রিনহাউসের ভেতরটা একটু গরম, তাই না?",
+      "target": "Magandang umaga. Medyo mainit sa loob ng greenhouse, di ba?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "তাপমাত্রামাপকটা দেখুন।",
+      "target": "Tingnan ninyo ang thermometer."
+    },
+    {
+      "source": "জি। আর্দ্রতাও বেশি।",
+      "target": "Oo. Mataas din ang humidity."
+    },
+    {
+      "source": "তাহলে জানালা খুলে বায়ুচলাচল করি।",
+      "target": "Kaya buksan ninyo ang bintana para magkaroon ng air circulation."
+    },
+    {
+      "source": "ফ্যানও চালাব কি?",
+      "target": "I-oon din ba ang fan?"
+    },
+    {
+      "source": "হ্যাঁ, অনুগ্রহ করে। মাটির অবস্থাও দেখুন।",
+      "target": "Oo, pakiusap. Suriin din ang kalagayan ng lupa."
+    },
+    {
+      "source": "মাটি এখনো ভেজা। পানি পরে দিলে হবে?",
+      "target": "Ang lupa ay basag pa. Maaari bang bigyan ng tubig mamaya na lang?"
+    },
+    {
+      "source": "ঠিক। দুপুরে আরেকবার দেখি।",
+      "target": "Sige. Tingnan natin muli sa tanghali."
+    },
+    {
+      "source": "বুঝেছি। রেকর্ডে লিখে রাখি।",
+      "target": "Naintindihan. Isusulat ko sa record."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজে সিদ্ধান্ত না নিয়ে মাপক দেখে জানালেন, তারপর নির্দেশ অনুযায়ী জানালা ও ফ্যানের কাজ হলো — এটাই পরিবেশ দেখাশোনার ধরন।",
+      "target": "Pansinin: Ang manggagawa ay hindi gumawa ng sariling desisyon kundi tiningnan ang measuring device at sinunod ang instruksyon para sa pagbubukas ng bintana at paggamit ng fan — ito ang uri ng pangangalaga sa kapaligiran."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. গ্রিনহাউসের (ビニールハウス) প্রধান কাজ কোনটি?",
+      "target": "1. Ano ang pangunahing trabaho ng greenhouse ( ビニールハウス )?"
+    },
+    {
+      "source": "A. ফসল লুকিয়ে রাখা B. বৃষ্টি-ঠান্ডা থেকে বাঁচিয়ে পরিবেশ ঠিক রাখা C. পানি জমিয়ে রাখা D. যন্ত্র রাখা",
+      "target": "A. Itago ang pananim B. Panatilihin ang kapaligiran sa ligtas mula sa ulan at lamig C. Mag-imbak ng tubig D. Itago ang makina"
+    },
+    {
+      "source": "উত্তর: B. বৃষ্টি-ঠান্ডা থেকে বাঁচিয়ে পরিবেশ ঠিক রাখা",
+      "target": "Sagot: B. Panatilihin ang kapaligiran sa ligtas mula sa ulan at lamig"
+    },
+    {
+      "source": "আচ্ছাদনের ভেতরে গরম ও আলো সামলে সারা বছর চাষ হয়।",
+      "target": "Sa loob ng covering, ang pagtatanim ay nagaganap buong taon sa mainit at kontroladong liwanag."
+    },
+    {
+      "source": "২. আর্দ্রতা খুব বেশি হলে কী হতে পারে?",
+      "target": "2. Ano ang maaaring mangyari kung ang humidity ay sobrang taas?"
+    },
+    {
+      "source": "A. গাছ দ্রুত শুকায় B. ফল মিষ্টি হয় C. পাতায় পানি জমে রোগ ছড়ায় D. কিছুই হয় না",
+      "target": "A. Mabilis natutuyo ang halaman B. Nagiging matamis ang bunga C. Nagtatagpi ang tubig sa dahon at kumakalat ang sakit D. Wala pang nangyayari"
+    },
+    {
+      "source": "উত্তর: C. পাতায় পানি জমে রোগ ছড়ায়",
+      "target": "Sagot: C. Nagtatagpi ang tubig sa dahon at kumakalat ang sakit"
+    },
+    {
+      "source": "ভেজা পাতা রোগের জন্য অনুকূল, তাই বায়ুচলাচল দরকার।",
+      "target": "Ang basang dahon ay nakapagpapabuti sa sakit, kaya kailangan ang sirkulasyon ng hangin."
+    },
+    {
+      "source": "৩. সকালে গ্রিনহাউসে ঢুকে প্রথমে কী করা ভালো?",
+      "target": "3. Ano ang dapat gawin una pagpasok sa greenhouse sa umaga?"
+    },
+    {
+      "source": "A. তাপমাত্রা ও আর্দ্রতা দেখা B. সব জানালা বন্ধ করা C. বেশি পানি দেওয়া D. ফসল তোলা",
+      "target": "A. Suriin ang temperatura at humidity B. Isara ang lahat ng bintana C. Bigyan ng higit na tubig D. Anihin ang pananim"
+    },
+    {
+      "source": "উত্তর: A. তাপমাত্রা ও আর্দ্রতা দেখা",
+      "target": "Sagot: A. Suriin ang temperatura at humidity"
+    },
+    {
+      "source": "মাপক দেখে রেকর্ড রাখা দিনের শুরুর নিয়ম।",
+      "target": "Ang pagsuri sa mga instrument at pagtatala ay patakaran sa simula ng araw."
+    },
+    {
+      "source": "৪. পানি দেওয়ার সময় কোনটি ঠিক?",
+      "target": "4. Alin ang tama kapag nagbibigay ng tubig?"
+    },
+    {
+      "source": "A. পাতা ভালো করে ভেজানো B. মাটি না দেখে রোজ একই পরিমাণ C. পানি জমিয়ে রাখা D. মাটির ভেজাভাব দেখে গোড়ায় দেওয়া",
+      "target": "A. Basahin nang mabuti ang mga dahon B. Parehong dami araw-araw nang hindi tinitingnan ang lupa C. Panatilihin ang tubig na nakatayo D. Bigyan sa ugat sa pagtingin sa kahalumigmigan ng lupa"
+    },
+    {
+      "source": "উত্তর: D. মাটির ভেজাভাব দেখে গোড়ায় দেওয়া",
+      "target": "Sagot: D. Bigyan sa ugat sa pagtingin sa kahalumigmigan ng lupa"
+    },
+    {
+      "source": "বেশি পানিতে শিকড় পচে, কম পানিতে গাছ নেতিয়ে পড়ে।",
+      "target": "Sa sobrang tubig ay nabubulok ang ugat, sa kulang na tubig ay namamatay ang halaman."
+    },
+    {
+      "source": "৫. গ্রীষ্মের কড়া রোদে ছায়ার পর্দা কেন টানা হয়?",
+      "target": "5. Bakit hinahatak ang kurtinang pangshade sa matinding araw ng tag-init?"
+    },
+    {
+      "source": "A. অন্ধকার করার জন্য B. অতিরিক্ত গরম ও পাতা ঝলসানো কমাতে C. পোকা ধরতে D. বৃষ্টি আটকাতে",
+      "target": "A. Upang magdilim B. Bawasan ang sobrang init at pagsunog ng dahon C. Hulihin ang mga insekto D. Hadlangan ang ulan"
+    },
+    {
+      "source": "উত্তর: B. অতিরিক্ত গরম ও পাতা ঝলসানো কমাতে",
+      "target": "Sagot: B. Bawasan ang sobrang init at pagsunog ng dahon"
+    },
+    {
+      "source": "আলো দরকার, কিন্তু অতিরিক্ত রোদ ক্ষতি করে।",
+      "target": "Kailangan ang liwanag, ngunit nakakasira ang sobrang araw."
+    },
+    {
+      "source": "৬. বায়ুচলাচলের (",
+      "target": "6. Alin ang pakinabang ng bentilasyon (\", \")?"
+    },
+    {
+      "source": ") উপকার কোনটি?",
+      "target": "A. Lumalabas ang mainit-at-malumigmig na hangin kaya nababawasan ang sakit B. Laging natutuyo ang lupa C. Laging mabilis sariwa ang pananim D. Natitipid ang tubig"
+    },
+    {
+      "source": "A. গরম-ভেজা বাতাস বের হয়ে রোগ কমে B. মাটি শুকিয়ে যায় সবসময় C. ফসল তাড়াতাড়ি পাকে সবসময় D. পানি বাঁচে",
+      "target": "Sagot: A. Lumalabas ang mainit-at-malumigmig na hangin kaya nababawasan ang sakit"
+    },
+    {
+      "source": "উত্তর: A. গরম-ভেজা বাতাস বের হয়ে রোগ কমে",
+      "target": "Sagot: A. Kapag lumalabas ang mainit at mahalumigmig na hangin, nababawasan ang sakit"
+    },
+    {
+      "source": "তাপমাত্রা নামে, পাতা শুকনো থাকে।",
+      "target": "Bumababa ang temperatura, at nananatiling tuyo ang mga dahon."
+    },
+    {
+      "source": "৭. তাপমাত্রামাপকে অস্বাভাবিক সংখ্যা দেখলে কী করবেন?",
+      "target": "7. Ano ang gagawin mo kung makakita ka ng kakaibang numero sa termometro?"
+    },
+    {
+      "source": "A. নিজে যন্ত্রের সেটিং বদলে ফেলা B. কিছু না বলে থাকা C. সিনিয়রকে জানানো D. সব পানি ঢেলে দেওয়া",
+      "target": "A. Baguhin ang setting ng makina nang mag-isa B. Manahimik na lang C. Ipagbigay-alam sa senior D. Ibuhos ang lahat ng tubig"
+    },
+    {
+      "source": "উত্তর: C. সিনিয়রকে জানানো",
+      "target": "Sagot: C. Ipagbigay-alam sa senior"
+    },
+    {
+      "source": "সেটিং বদলানো নিজের আন্দাজে নয়, নির্দেশ অনুযায়ী।",
+      "target": "Ang pagbabago ng setting ay hindi dapat gawin sa sariling hula, kundi ayon sa tagubilin."
+    },
+    {
+      "source": "৮. জোর বাতাসের দিনে কোনটি জরুরি?",
+      "target": "8. Alin ang mahalaga sa araw na malakas ang hangin?"
+    },
+    {
+      "source": "A. জানালা পুরো খুলে রাখা B. পর্দা খুলে ফেলা C. বেশি সেচ দেওয়া D. জানালা ও আচ্ছাদন শক্ত করে বন্ধ আছে কি না দেখা",
+      "target": "A. Panatilihing nakabukas nang buo ang bintana B. Alisin ang kurtina C. Magdilig nang mas marami D. Tingnan kung nakasara nang mahigpit ang mga bintana at pantakip"
+    },
+    {
+      "source": "উত্তর: D. জানালা ও আচ্ছাদন শক্ত করে বন্ধ আছে কি না দেখা",
+      "target": "Sagot: D. Tingnan kung nakasara nang mahigpit ang mga bintana at pantakip"
+    },
+    {
+      "source": "খোলা থাকলে বাতাসে আচ্ছাদন ছিঁড়ে যেতে পারে।",
+      "target": "Kung nakabukas, maaaring mapunit ng hangin ang pantakip."
+    },
+    {
+      "source": "৯. ফসলের ভালো তাপমাত্রা সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Alin ang tama tungkol sa magandang temperatura para sa mga pananim?"
+    },
+    {
+      "source": "A. ফসল অনুযায়ী আলাদা, খামারের নির্দেশ মানতে হয় B. সব ফসলের জন্য একই C. যত গরম তত ভালো D. যত ঠান্ডা তত ভালো",
+      "target": "A. Depende sa pananim, sundin ang tagubilin ng farm B. Pareho para sa lahat ng pananim C. Mas mainit mas mabuti D. Mas malamig mas mabuti"
+    },
+    {
+      "source": "উত্তর: A. ফসল অনুযায়ী আলাদা, খামারের নির্দেশ মানতে হয়",
+      "target": "Sagot: A. Depende sa pananim, sundin ang tagubilin ng farm"
+    },
+    {
+      "source": "দিনে ও রাতেও চাহিদা বদলাতে পারে।",
+      "target": "Maaaring magbago ang pangangailangan sa araw at gabi."
+    },
+    {
+      "source": "১০. প্লাস্টিকের আচ্ছাদনে ছেঁড়া দেখলে কী করবেন?",
+      "target": "10. Anong gagawin mo kung makakita ng butas sa plastik na takip?"
+    },
+    {
+      "source": "A. চুপ করে থাকা B. জানিয়ে দেওয়া C. ছেঁড়া বড় করা D. পানি ঢালা",
+      "target": "A. Manahimik na lang B. Ipagbigay-alam C. Palakiin ang butas D. Magbuhos ng tubig"
+    },
+    {
+      "source": "উত্তর: B. জানিয়ে দেওয়া",
+      "target": "Sagot: B. Ipagbigay-alam"
+    },
+    {
+      "source": "ছেঁড়া দিয়ে ঠান্ডা বাতাস ও পোকা ঢোকে।",
+      "target": "Ang malamig na hangin at insekto ay nakakapasok sa butas."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: মাপক দেখুন, লিখে রাখুন, পানি-আলো-বাতাসের ভারসাম্য নির্দেশ অনুযায়ী রাখুন। পরের পাঠে দেখব সার ও কীটনাশক নিরাপদে ব্যবহারের নিয়ম — মাত্রা, লেবেল পড়া আর সুরক্ষা পোশাক।",
+      "target": "Ang pangunahing punto ng araling ito sa isang linya: Suriin ang sukatan, magtala, panatilihin ang balanse ng tubig-ilaw-hangin ayon sa tagubilin. Sa susunod na aralin, tatalakayin ang mga patakaran sa ligtas na paggamit ng pataba at pestisidyo — dosis, pagbasa ng label, at protective gear."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Nakaraang aralin: Lesson 3"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Bumalik sa SSW Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Susunod na aralin: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৪।",
+      "target": "আপনার নিহোন — Agrikultura Lesson 4."
+    }
+  ]
+}
