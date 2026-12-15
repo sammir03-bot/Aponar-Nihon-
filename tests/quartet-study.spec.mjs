@@ -2,27 +2,46 @@ import { expect, test } from '@playwright/test';
 
 test('QUARTET study guide opens from N3 with translated practice texts and mobile navigation', async ({ page }) => {
   await page.goto('/n3.html');
-  await page.locator('[data-track="quartet-study"]').click();
+  await page.locator('#grid article .course').nth(6).click();
+  await expect(page.locator('#inside a.primary')).toHaveAttribute('href', '/n3-quartet-study-guide.html');
+  await page.goto('/n3-quartet-study-guide.html');
   await expect(page.locator('#study-chapter-select option')).toHaveCount(8);
   await expect(page.locator('.sentence-note')).toHaveCount(304);
   await expect(page.locator('.sentence')).toHaveCount(347);
   await expect(page.locator('.dialogue-meaning')).toHaveCount(27);
   await expect(page.locator('#aponarLanguageButton')).toBeVisible();
-  for (let chapter = 0; chapter < 8; chapter++) {
-    await page.getByLabel('অধ্যায় বেছে নিন').selectOption(String(chapter));
-    await expect(page.locator('.study-chapter:visible')).toHaveCount(1);
-    await expect(page.locator('#guide-' + chapter)).toBeVisible();
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
-  }
   await page.getByLabel('অধ্যায় বেছে নিন').selectOption('3');
   await page.locator('#guide-3').getByRole('link', { name: /^Reading Lab/ }).click();
   await expect(page).toHaveURL(/#guide-3-part-6$/);
   await expect(page.locator('#guide-3 .sentence-note')).toHaveCount(57);
   expect(await page.locator('#guide-3 .sentence .jp ruby rt').count()).toBeGreaterThan(0);
+});
+
+test('QUARTET shows only the requested chapter without horizontal overflow', async ({ page }) => {
+  await page.goto('/n3-quartet-study-guide.html');
+  const select = page.locator('#study-chapter-select');
+  await expect(select).toHaveAccessibleName('অধ্যায় বেছে নিন');
+  const visible = page.locator('.study-chapter:visible');
+  for (let chapter = 0; chapter < 8; chapter++) {
+    await select.selectOption(String(chapter));
+    // Check the full set of visible chapters and the phone layout in one pass.
+    await expect.poll(() => visible.evaluateAll(nodes => ({
+      ids: nodes.map(node => node.id),
+      fits: document.documentElement.scrollWidth <= window.innerWidth
+    }))).toEqual({ ids: ['guide-' + chapter], fits: true });
+  }
+});
+
+test('QUARTET deep links survive reload and restore the chapter on return', async ({ page }) => {
+  await page.goto('/n3-quartet-study-guide.html#guide-3-part-6');
+  await expect(page.locator('#guide-3-part-6')).toBeVisible();
   await page.reload();
   await expect(page.locator('#guide-3')).toBeVisible();
   await page.goto('/n3-quartet-study-guide.html');
   await expect(page.getByLabel('অধ্যায় বেছে নিন')).toHaveValue('3');
+});
+
+test('QUARTET chapter selection follows the browser history', async ({ page }) => {
   await page.goto('/n3-quartet-study-guide.html#guide-2');
   await expect(page.getByLabel('অধ্যায় বেছে নিন')).toHaveValue('2');
   await page.getByLabel('অধ্যায় বেছে নিন').selectOption('4');

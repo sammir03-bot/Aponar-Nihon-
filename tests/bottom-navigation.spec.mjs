@@ -4,7 +4,6 @@ const pages = [
   ['/', '/'],
   ['/n5.html', null],
   ['/n4.html', null],
-  ['/n3.html', null],
   ['/quiz.html', null],
   ['/mock-test.html', '/mock-test.html'],
   ['/n5-mock-tests.html', null],
@@ -33,7 +32,7 @@ for (const [path, activeHref] of pages) {
       expect(item.height).toBeGreaterThanOrEqual(44);
     }
     // Learning hubs must not inherit Home's active state or light dock.
-    if (path === '/n3.html' || path === '/quiz.html') {
+    if (path === '/quiz.html') {
       await expect(nav.locator('[aria-current]')).toHaveCount(0);
       await expect(page.locator('body')).not.toHaveAttribute('data-page', 'home');
     }
@@ -66,7 +65,7 @@ test('eight legacy shortcuts remain reachable on a 320px phone', async ({ page }
   expect(link.x + link.width).toBeLessThanOrEqual(box.x + box.width);
 });
 
-for (const level of ['n5', 'n4', 'n3']) {
+for (const level of ['n5', 'n4']) {
   test(`${level} reading is clear of the dock and scrolling up restores shortcuts`, async ({ page, isMobile }) => {
     test.skip(!isMobile, 'Phone reading behavior');
     await page.goto('/' + level + '.html');
@@ -105,7 +104,7 @@ test('keyboard focus can recover the dock after it slides away', async ({ page }
 
 test('a phone keyboard hides navigation and closing it restores navigation with focus retained', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 780 });
-  await page.goto('/n3.html#course');
+  await page.goto('/n4.html#course');
   const search = page.getByRole('searchbox', { name: 'রিসোর্স খুঁজুন', exact: true });
   await search.fill('QUARTET');
   // Simulate the visual viewport reduction made by a phone's keyboard.
@@ -123,7 +122,7 @@ test('a phone keyboard hides navigation and closing it restores navigation with 
 test('dark compact navigation is present before scripts run', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 360, height: 720 } });
   const page = await context.newPage();
-  for (const path of ['/n3.html', '/shop-food-phrases.html']) {
+  for (const path of ['/n4.html', '/shop-food-phrases.html']) {
     await page.goto('http://127.0.0.1:4173' + path);
     const nav = page.locator('[data-an-bottom-nav]');
     await expect(nav).toHaveCSS('background-color', 'rgb(11, 23, 43)');

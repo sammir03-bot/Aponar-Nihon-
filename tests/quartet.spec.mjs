@@ -41,7 +41,8 @@ test('QUARTET learning progress and quiz attempts survive reload and reach the h
   await page.getByRole('button', { name: 'এই অধ্যায় আবার চেষ্টা করুন', exact: true }).click();
   await expect(page.locator('.feedback')).toHaveCount(0);
   await page.goto('/n3.html');
-  await expect(page.locator('[data-track="quartet-grammar"] [data-card-status]')).toContainText('1/55');
+  await page.locator('#grid article .course').nth(5).click();
+  await expect(page.locator('#inside a.primary')).toHaveAttribute('href', '/n3-quartet-grammar.html');
 });
 
 test('QUARTET reports missing data and retries without a blank page', async ({ page }) => {

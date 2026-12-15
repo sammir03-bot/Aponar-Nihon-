@@ -1,29 +1,23 @@
 import { expect, test } from '@playwright/test';
 
-test('library filters and search expose QUARTET on the appropriate level hubs without losing other courses', async ({ page }) => {
-  await page.goto('/n3.html#course');
-  const cards = page.locator('[data-library-grid] .lh-resource-card:visible');
-  const inventory = ['vocabulary', 'kanji', 'grammar', 'passage', 'matome', 'quartet-grammar', 'quartet-study', 'reading', 'mock'];
-  const titles = ['N3 Vocabulary System （語ご彙い）', 'N3 Kanji Lab', '১১৩টি Deep Grammar', 'Try n3 Passage', 'N3 Grammar Matome', 'QUARTET I বাংলা গ্রামার', 'QUARTET I বাংলা স্টাডি সহায়িকা', 'N3 Reading Practice', 'N3 Full Mock Center'];
+test('Kyoto x Tokyo N3 hub filters and search expose QUARTET without losing other courses', async ({ page }) => {
+  // N3 hub replaced by the user-approved Kyoto x Tokyo demo (2026-12-15):
+  // 9 course cards, category filters, demo search, popup detail links.
+  await page.goto('/n3.html');
+  const cards = page.locator('#grid article:not([hidden])');
   await expect(cards).toHaveCount(9);
-  expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
-  await expect(cards.locator('h3')).toHaveText(titles);
-  await page.locator('[data-library-filter="quartet"]').click();
+  await page.locator('[data-cat="quartet"]').click();
   await expect(cards).toHaveCount(2);
-  await expect(cards.locator('h3')).toHaveText(titles.slice(5, 7));
-  const search = page.getByRole('searchbox', { name: 'রিসোর্স খুঁজুন' });
-  await search.fill('গ্রামার');
-  await expect(cards).toHaveCount(2);
-  await expect(cards.locator('h3')).toHaveText(titles.slice(5, 7));
-  await search.fill('QUARTET I বাংলা গ্রামার');
+  await page.locator('[data-cat="all"]').click();
+  await expect(cards).toHaveCount(9);
+  if (!(await page.locator('#q').isVisible())) await page.locator('#searchBtn').click();
+  await page.locator('#q').fill('kanji');
   await expect(cards).toHaveCount(1);
-  await expect(cards.locator('h3')).toHaveText([titles[5]]);
-  await search.fill('অজানারিসোর্স');
-  await expect(page.locator('[data-library-empty]')).toBeVisible();
-  await search.fill('');
-  await page.locator('[data-library-filter="all"]').click();
+  await page.locator('#q').fill('অজানারিসোর্স');
+  await expect(cards).toHaveCount(0);
+  await expect(page.locator('#empty')).toBeVisible();
+  await page.locator('#q').fill('');
   await expect(cards).toHaveCount(9);
-  expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/n2.html#course');
   await expect(page.locator('[data-track="quartet-ii"]')).toBeVisible();
@@ -85,49 +79,26 @@ test('QUARTET II companion restores its own chapter and contains readable origin
   await expect(page.getByLabel('অধ্যায় বেছে নিন')).toHaveValue('0');
 });
 
-test('N3 landscape cards preserve bookmarks, study progress and day mode', async ({ page }) => {
+test('N3 keeps the selected theme, bookmarked study guide and weekly plan after reload', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 760 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/n3.html');
-  await page.evaluate(() => {
-    localStorage.setItem('quartetN3DoneV1', JSON.stringify(['quartet1-ch1-01']));
-    localStorage.setItem('aponarNihonHub:n3:v1', JSON.stringify({
-      checks: ['vocab'], lastHref: '/n3-quartet-grammar.html', opened: ['quartet-grammar']
-    }));
-  });
-  await page.reload();
-  const card = page.locator('[data-scene="quartet-grammar"]');
-  await expect(page.locator('#grid .artwork')).toHaveCount(9);
-  await expect(page.locator('#replay')).toBeHidden();
-  await expect(page.locator('[data-plan-check="vocab"]')).toBeChecked();
-  await expect(page.locator('[data-continue]')).toHaveAttribute('href', '/n3-quartet-grammar.html');
-  await page.getByRole('button', { name: 'দিন', exact: true }).click();
-  await card.locator('.pin').click();
+  await expect(page.locator('#grid article')).toHaveCount(9);
+  await page.locator('.switch button').first().click();
+  await page.locator('#grid .pin').nth(6).click();
+  await page.locator('#planner .tasks label').first().click();
   await page.reload();
   await expect(page.locator('body')).toHaveAttribute('data-tone', 'day');
+  await expect(page.locator('#planner input').first()).toBeChecked();
   await page.locator('#saved').click();
-  await expect(page.locator('[data-scene]:visible')).toHaveCount(1);
-  await card.locator('.peek').click();
-  await expect(page.locator('#pop [data-card-status]')).toContainText('1/55');
+  const visible = page.locator('#grid article:visible');
+  await expect(visible).toHaveCount(1);
+  await expect(visible.locator('.pin')).toHaveAttribute('aria-pressed', 'true');
+  await visible.locator('.course').click();
+  await expect(page.locator('#inside a.primary')).toHaveAttribute('href', '/n3-quartet-study-guide.html');
   await page.keyboard.press('Escape');
-  await expect(page.locator('#pop')).not.toBeVisible();
+  await expect(page.locator('#pop')).toBeHidden();
   await page.locator('#saved').click();
-  await expect(page.locator('#exam')).toHaveClass(/wide/);
+  await expect(visible).toHaveCount(9);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-});
-
-test('localized N3 hubs show translated card captions, search and flashcards at phone width', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 760 });
-  for (const [locale, caption, word] of [['en', 'Four skills', 'spring'], ['ar', 'أربع مهارات', 'الربيع']]) {
-    await page.goto('/' + locale + '/n3/');
-    await expect(page.locator('html')).toHaveAttribute('lang', locale);
-    await expect(page.locator('#layout > #course [data-scene]')).toHaveCount(9);
-    await page.locator('#searchBtn').click();
-    await page.locator('#library-search').fill(caption);
-    await expect(page.locator('[data-scene]:visible')).toHaveCount(1);
-    await expect(page.locator('[data-scene="quartet-study"]')).toBeVisible();
-    await page.locator('#flash .textbtn').click();
-    await expect(page.locator('#example p')).toContainText(word);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-  }
 });
