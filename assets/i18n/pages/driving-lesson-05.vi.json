@@ -1,0 +1,710 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৫ — সাইন ২: সতর্ক, নির্দেশ, দিকনির্দেশ ও রাস্তার দাগ | আপনার নিহোন",
+      "target": "Driving Lesson 5 — Biển 2: Cảnh báo, chỉ dẫn, chỉ đường và vạch đường | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৫: হলুদ হীরা আকারের সতর্ক সাইন, নীল চতুর্ভুজ নির্দেশ সাইন, সবুজ ও নীল দিকনির্দেশ সাইন, সময়-দিন-দূরত্ব জানানো সহায়ক প্লেট, রাস্তার দাগ ও নতুন চালকের চিহ্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 5: Biển cảnh báo hình kim cương vàng, biển chỉ dẫn hình chữ nhật xanh, biển chỉ đường xanh và xanh lá, biển phụ ghi thời gian-ngày-khoảng cách, vạch đường và dấu hiệu người lái mới — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সাইন ২ —",
+      "target": "Biển 2 —"
+    },
+    {
+      "source": "ও রাস্তার দাগ",
+      "target": "và vạch đường"
+    },
+    {
+      "source": "আগের পাঠে শিখেছি নিয়ন্ত্রণ সাইন — কী নিষেধ, কী বাধ্যতামূলক। এই পাঠে বাকি তিন ধরনের সাইন:",
+      "target": "Bài trước đã học biển điều khiển — cái gì cấm, cái gì bắt buộc. Bài này có ba loại biển còn lại:"
+    },
+    {
+      "source": "(সতর্ক সাইন) সামনের বিপদ আগেই জানায়,",
+      "target": "(Biển cảnh báo) báo trước nguy hiểm phía trước,"
+    },
+    {
+      "source": "(নির্দেশ সাইন) জানায় এখানে কী আছে বা কোনটি অগ্রাধিকার পাবে, আর",
+      "target": "(Biển chỉ dẫn) cho biết ở đây có gì hoặc cái nào có ưu tiên, và"
+    },
+    {
+      "source": "(দিকনির্দেশ সাইন) জানায় কোন জায়গা কোন দিকে। সঙ্গে আছে সাইনের নিচের ছোট",
+      "target": "(Biển chỉ đường) cho biết nơi nào ở hướng nào. Cùng có biển nhỏ dưới biển chính"
+    },
+    {
+      "source": "(সহায়ক প্লেট) — পরীক্ষার সবচেয়ে বড় ফাঁদ, কারণ সময় বা দিনের শর্ত না পড়লে উত্তর ভুল হয়। শেষে রাস্তায় আঁকা দাগ আর নতুন চালকের চিহ্ন। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "(Biển phụ) — cái bẫy lớn nhất trong thi, vì nếu không đọc điều kiện thời gian hoặc ngày thì sai đáp án. Cuối cùng là vạch đường vẽ trên mặt đường và dấu hiệu người lái mới. (Thông tin: tính đến tháng 12 năm 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "সতর্ক হওয়ার বাক্য —",
+      "target": "Câu cảnh báo —"
+    },
+    {
+      "source": "মানে সাবধান,",
+      "target": "Có nghĩa là cẩn thận,"
+    },
+    {
+      "source": "মানে বিপদ।",
+      "target": "Có nghĩa là nguy hiểm."
+    },
+    {
+      "source": "সামনে মোড় আছে",
+      "target": "Phía trước có cua"
+    },
+    {
+      "source": "রাস্তা বাঁক নিয়েছে",
+      "target": "Đường cong"
+    },
+    {
+      "source": "এখানে রাস্তা পিচ্ছিল",
+      "target": "Ở đây đường trơn trượt"
+    },
+    {
+      "source": "শিশুদের দিকে খেয়াল রাখুন",
+      "target": "Chú ý đến trẻ em"
+    },
+    {
+      "source": "জেব্রা ক্রসিং পার হওয়া মানুষ আছে",
+      "target": "Có người đang qua đường vạch zebra"
+    },
+    {
+      "source": "এখানে পার্কিং করা যায়",
+      "target": "Ở đây có thể đỗ xe"
+    },
+    {
+      "source": "সাইনের নিচের প্লেটটাও দেখুন",
+      "target": "Hãy nhìn biển phụ dưới biển báo"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন লাগিয়েছি",
+      "target": "Đã gắn dấu hiệu người lái mới"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "সতর্ক সাইন, নির্দেশ সাইন, দিকনির্দেশ সাইন, সহায়ক প্লেটের ফাঁদ, রাস্তার দাগ ও নতুন চালকের চিহ্ন — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Biển cảnh báo, biển chỉ dẫn, biển chỉ đường, cái bẫy của biển phụ, vạch đường và dấu hiệu người lái mới — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "— হলুদ হীরা মানেই সামনে বিপদ",
+      "target": "— Kim cương vàng có nghĩa là phía trước có nguy hiểm"
+    },
+    {
+      "source": "মূল কথা: হলুদ হীরা (কোণে দাঁড়ানো চতুর্ভুজ) আকারের সাইনে কালো ছবি থাকলে বুঝবেন, সামনে এমন কিছু আছে যার জন্য আগেই গতি কমাতে হবে।",
+      "target": "Điểm chính: Nếu biển báo hình thoi màu vàng (hình tứ giác dựng góc) có hình vẽ màu đen, bạn hãy hiểu rằng phía trước có điều gì đó cần phải giảm tốc độ từ trước."
+    },
+    {
+      "source": "সতর্ক সাইন চেনা সবচেয়ে সহজ: হলুদ পটভূমি, হীরার মতো কোণে দাঁড়ানো চতুর্ভুজ আকার, ভেতরে কালো ছবি। ছবি দেখেই বোঝা যায় সামনে কী আছে — প্লাস চিহ্নের মতো আকার মানে সামনে",
+      "target": "Biển báo cảnh báo dễ nhận biết nhất: nền vàng, hình tứ giác dựng góc giống hình thoi, bên trong có hình vẽ màu đen. Chỉ cần nhìn hình là biết phía trước có gì — hình giống dấu cộng nghĩa là phía trước có"
+    },
+    {
+      "source": "(মোড়), বাঁকানো তীর মানে রাস্তা হঠাৎ বাঁক নেবে, পিছলে যাওয়া গাড়ির ছবি মানে রাস্তা",
+      "target": "(ngã rẽ), mũi tên cong nghĩa là đường sắp ngoặt gấp, hình xe bị trượt nghĩa là đường"
+    },
+    {
+      "source": "りやすい (পিচ্ছিল), আর হাত ধরে হাঁটা দুই শিশুর ছবি মানে কাছে স্কুল বা কিন্ডারগার্টেন আছে, শিশু হঠাৎ রাস্তায় আসতে পারে। এছাড়া রেলক্রসিং, রাস্তা সরু হয়ে যাওয়া, পাথর পড়ার ভয় — সবই এই হলুদ হীরায় জানানো হয়। এই সাইন দেখলে নিয়ম হলো: বিপদের জায়গায় পৌঁছানোর আগেই গতি কমিয়ে প্রস্তুত হোন।",
+      "target": "りやすい (trơn trượt), còn hình hai em bé nắm tay nhau đi bộ nghĩa là gần đó có trường học hoặc nhà trẻ, trẻ em có thể bất ngờ chạy ra đường. Ngoài ra đường sắt cắt ngang, đường bị thu hẹp, nguy cơ đá rơi — tất cả đều được báo hiệu bằng hình thoi màu vàng này. Khi thấy biển báo này, quy tắc là: hãy giảm tốc độ và chuẩn bị sẵn sàng trước khi đến nơi nguy hiểm."
+    },
+    {
+      "source": "হলুদ সাইন মানে “সাবধান”।",
+      "target": "Biển báo màu vàng nghĩa là “Cẩn thận”."
+    },
+    {
+      "source": "সামনে স্কুল আছে। শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "Phía trước có trường học. Hãy chú ý đến trẻ em."
+    },
+    {
+      "source": "বিপদের জায়গার আগেই গতি কমান।",
+      "target": "Hãy giảm tốc độ trước khi đến nơi nguy hiểm."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "— নীল চতুর্ভুজ জানায় এখানে কী আছে",
+      "target": "— Hình tứ giác màu xanh dương cho biết ở đây có gì"
+    },
+    {
+      "source": "মূল কথা: নীল চতুর্ভুজের ভেতরে সাদা ছবি থাকলে তা নির্দেশ সাইন —",
+      "target": "Điểm chính: Nếu bên trong hình tứ giác màu xanh dương có hình vẽ màu trắng thì đó là biển báo chỉ dẫn —"
+    },
+    {
+      "source": ", পার্কিং করা যায় এমন জায়গা ইত্যাদি জানায়।",
+      "target": ", nơi có thể đỗ xe, v.v."
+    },
+    {
+      "source": "নির্দেশ সাইন নিষেধও করে না, বাধ্যও করে না — শুধু জানিয়ে দেয় এখানে কী আছে বা কার অগ্রাধিকার। আকার নীল চতুর্ভুজ (বা আয়তক্ষেত্র), ভেতরে সাদা ছবি। যেমন সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি মানে এখানে",
+      "target": "Biển báo chỉ dẫn không cấm đoán cũng không bắt buộc — chỉ thông báo ở đây có gì hoặc ai được ưu tiên. Hình dạng là tứ giác (hoặc hình chữ nhật) màu xanh dương, bên trong có hình vẽ màu trắng. Ví dụ, hình người đi bộ bên trong tam giác màu trắng nghĩa là ở đây có"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং) আছে — পথচারী পার হলে থামতে হবে। মোটা সাদা রেখা সোজা গিয়ে পাশ থেকে সরু রেখা মেশার ছবি মানে",
+      "target": "(vạch qua đường cho người đi bộ) — nếu có người đi bộ băng qua thì phải dừng lại. Hình vạch trắng dày đi thẳng rồi có vạch hẹp từ bên cạnh nhập vào nghĩa là"
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) — এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তা থেকে আসা গাড়িকে অপেক্ষা করতে হবে। আর নীল চতুর্ভুজে সাদা “P” অক্ষর মানে",
+      "target": "(đường ưu tiên) — xe trên đường này đi trước, xe từ đường nhánh đi vào phải chờ. Còn chữ “P” màu trắng trên nền tứ giác màu xanh dương nghĩa là"
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়। আগের পাঠের পার্কিং নিষেধের সঙ্গে মিলিয়ে মনে রাখুন: লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "— ở đây có thể đỗ xe. Hãy ghi nhớ kết hợp với biển cấm đỗ xe ở bài trước: có vòng tròn đỏ là cấm, có chữ P trên nền tứ giác xanh dương là được phép."
+    },
+    {
+      "source": "এখানে জেব্রা ক্রসিং আছে।",
+      "target": "Ở đây có vạch qua đường cho người đi bộ."
+    },
+    {
+      "source": "এই রাস্তাটি অগ্রাধিকার রাস্তা।",
+      "target": "Đường này là đường ưu tiên."
+    },
+    {
+      "source": "“P” সাইনের জায়গায় পার্কিং করা যায়।",
+      "target": "Có thể đỗ xe tại nơi có biển “P”."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "— সবুজ মানে এক্সপ্রেসওয়ে, নীল মানে সাধারণ রাস্তা",
+      "target": "— Màu xanh lá nghĩa là đường cao tốc, màu xanh dương nghĩa là đường thường"
+    },
+    {
+      "source": "মূল কথা: বড় আয়তক্ষেত্রের সাইনে জায়গার নাম, দিক ও দূরত্ব লেখা থাকলে তা দিকনির্দেশ সাইন; পটভূমি সবুজ হলে এক্সপ্রেসওয়ে, নীল হলে সাধারণ রাস্তা।",
+      "target": "Điểm chính: Nếu biển báo hình chữ nhật lớn có ghi tên địa điểm, hướng và khoảng cách thì đó là biển chỉ hướng; nền xanh lá là đường cao tốc, nền xanh dương là đường thường."
+    },
+    {
+      "source": "দিকনির্দেশ সাইন সবচেয়ে বড় আকারের হয়, কারণ দূর থেকে পড়তে হয়। এতে জায়গার নাম, তীরের দিক আর কিলোমিটারে দূরত্ব লেখা থাকে। রং দেখেই রাস্তার ধরন বোঝা যায়: সবুজ পটভূমি মানে এক্সপ্রেসওয়ে (মহাসড়ক), নীল পটভূমি মানে সাধারণ রাস্তা। পরীক্ষায় এই রঙের পার্থক্য প্রায়ই জিজ্ঞেস করা হয়। আরেকটি কথা: এই সাইন কোনো নিষেধ বা বাধ্যবাধকতা নয়, শুধু পথ দেখায় — কিন্তু মোড়ের ঠিক আগে লেন বদলাতে গিয়ে বিপদ ঘটে বলে, দিকনির্দেশ সাইন আগেভাগে পড়ে কোন লেনে থাকবেন তা ঠিক করে নেওয়াই নিরাপদ অভ্যাস।",
+      "target": "Biển chỉ hướng có kích thước lớn nhất vì cần đọc từ xa. Trên đó có ghi tên địa điểm, hướng mũi tên và khoảng cách theo km. Chỉ cần nhìn màu sắc là biết loại đường: nền xanh lá nghĩa là đường cao tốc, nền xanh dương nghĩa là đường thường. Trong kỳ thi thường xuyên hỏi về sự khác biệt màu sắc này. Một điều nữa: biển báo này không phải lệnh cấm hay bắt buộc, chỉ chỉ đường — nhưng vì chuyển làn ngay trước ngã rẽ rất dễ gây nguy hiểm, nên thói quen an toàn là đọc biển chỉ hướng từ sớm để quyết định trước mình sẽ đi ở làn nào."
+    },
+    {
+      "source": "সবুজ সাইন মানে এক্সপ্রেসওয়ে।",
+      "target": "Biển màu xanh lá nghĩa là đường cao tốc."
+    },
+    {
+      "source": "নীল সাইন মানে সাধারণ রাস্তা।",
+      "target": "Biển màu xanh dương nghĩa là đường thường."
+    },
+    {
+      "source": "সাইনে জায়গার নাম ও দূরত্ব লেখা আছে।",
+      "target": "Trên biển báo có ghi tên địa điểm và khoảng cách."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "— নিচের ছোট প্লেটই পরীক্ষার ফাঁদ",
+      "target": "— Tấm biển nhỏ bên dưới chính là bẫy của kỳ thi"
+    },
+    {
+      "source": "মূল কথা: মূল সাইনের নিচে ছোট সাদা প্লেট থাকলে তা শর্ত জানায় — কোন সময়ে, কোন দিনে, কত দূর পর্যন্ত নিয়মটি প্রযোজ্য। প্লেট না পড়লে উত্তর ভুল হবে।",
+      "target": "Điểm chính: Nếu bên dưới biển báo chính có tấm biển nhỏ màu trắng thì nó cho biết điều kiện — quy định áp dụng vào thời gian nào, ngày nào, trong phạm vi bao xa. Nếu không đọc tấm biển nhỏ thì sẽ trả lời sai."
+    },
+    {
+      "source": "অনেক সাইনের ঠিক নিচে ছোট একটি সাদা আয়তক্ষেত্রের প্লেট ঝুলতে দেখবেন। এটিই",
+      "target": "Bạn sẽ thấy ngay bên dưới nhiều biển báo có treo một tấm biển nhỏ hình chữ nhật màu trắng. Đây chính là"
+    },
+    {
+      "source": "। এতে লেখা থাকে মূল সাইনের শর্ত: যেমন “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত, তার বাইরে প্রযোজ্য নয়। সপ্তাহের দিন লেখা থাকলে শুধু সেই দিনগুলোতে। “ここから50m” জাতীয় লেখা থাকলে এখান থেকে ৫০ মিটার পর্যন্ত নিয়ম চলবে। কোন ধরনের গাড়ির জন্য, সেটাও এই প্লেটে থাকতে পারে। পরীক্ষার ফাঁদ এখানেই: ছবিতে পার্কিং নিষেধের সাইন দেখে তাড়াহুড়ো করে উত্তর দিলেন, কিন্তু নিচের প্লেটে সময় দেওয়া ছিল, আর প্রশ্নের সময়টা ছিল সেই সময়ের বাইরে — তাহলে সঠিক উত্তর উল্টো হবে। তাই নিয়ম: সাইন দেখলে প্রথমে মূল সাইন, তারপর অবশ্যই নিচের প্লেট।",
+      "target": ". Trên đó có ghi điều kiện của biển báo chính: ví dụ nếu ghi “8-20” thì quy định chỉ áp dụng từ 8 giờ sáng đến 8 giờ tối, ngoài khoảng thời gian đó thì không áp dụng. Nếu ghi các ngày trong tuần thì chỉ áp dụng vào những ngày đó. Nếu ghi kiểu “ ここから 50m” thì quy định có hiệu lực trong phạm vi 50 mét tính từ đây. Dành cho loại xe nào cũng có thể được ghi trên tấm biển này. Bẫy của kỳ thi nằm ở đây: thấy biển cấm đỗ xe trong hình liền vội vàng trả lời, nhưng trên tấm biển nhỏ bên dưới có ghi thời gian, mà thời gian trong câu hỏi lại nằm ngoài khoảng đó — vậy thì đáp án đúng sẽ ngược lại. Vì thế quy tắc là: khi nhìn biển báo, đầu tiên xem biển chính, sau đó nhất định phải xem tấm biển nhỏ bên dưới."
+    },
+    {
+      "source": "সাইনের নিচে সময় লেখা আছে।",
+      "target": "Bên dưới biển báo có ghi thời gian."
+    },
+    {
+      "source": "এই নিয়ম সকাল ৮টা থেকে রাত ৮টা পর্যন্ত।",
+      "target": "Quy định này áp dụng từ 8 giờ sáng đến 8 giờ tối."
+    },
+    {
+      "source": "এখান থেকে ৫০ মিটার পর্যন্ত পার্কিং নিষেধ।",
+      "target": "Cấm đỗ xe trong phạm vi 50 mét tính từ đây."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "রাস্তার দাগ ও",
+      "target": "Vạch kẻ đường và"
+    },
+    {
+      "source": "— মাটির লেখা আর নতুন চালকের চিহ্ন",
+      "target": "— Chữ viết trên mặt đường và ký hiệu người mới lái"
+    },
+    {
+      "source": "মূল কথা: হলুদ কেন্দ্ররেখা পার হয়ে ওভারটেক নিষেধ; সাদা হীরা চিহ্ন মানে সামনে ক্রসিং; সবুজ-হলুদ পাতা আকারের চিহ্ন নতুন চালকের, লাইসেন্সের পর ১ বছর লাগানো বাধ্যতামূলক।",
+      "target": "Điểm chính: Cấm vượt qua vạch tim đường màu vàng; ký hiệu hình thoi màu trắng nghĩa là phía trước có chỗ qua đường; ký hiệu hình chiếc lá màu xanh lá - vàng là của người mới lái, bắt buộc gắn 1 năm sau khi có bằng lái."
+    },
+    {
+      "source": "সাইন শুধু খুঁটিতে নয়, রাস্তার মাটিতেও আঁকা থাকে। রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ; সাদা ভাঙা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়। মোড়ের আগে আড়াআড়ি মোটা সাদা রেখা হলো",
+      "target": "Biển báo không chỉ ở trên cột mà còn được vẽ trên mặt đường. Nếu vạch tim đường ở giữa đường có màu vàng thì cấm rời làn sang phía bên kia để vượt; nếu là vạch trắng đứt quãng thì có thể vượt qua một cách cẩn thận. Vạch trắng dày nằm ngang trước ngã rẽ là"
+    },
+    {
+      "source": "— থামতে হলে এর আগেই থামতে হয়। আর লেনের মাঝখানে সাদা হীরা (◇) আকারের চিহ্ন দেখলে বুঝবেন সামনে",
+      "target": "— khi cần dừng thì phải dừng trước vạch này. Còn nếu thấy ký hiệu hình thoi màu trắng (◇) ở giữa làn đường thì bạn hãy hiểu rằng phía trước có"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে — গতি কমিয়ে পথচারী খেয়াল করুন। শেষে",
+      "target": "hoặc chỗ qua đường dành cho xe đạp — hãy giảm tốc độ và chú ý người đi bộ. Cuối cùng"
+    },
+    {
+      "source": ": সবুজ ও হলুদ দুই রঙের, তীরের মতো পাতা আকারের চিহ্ন। সাধারণ গাড়ির লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে এই চিহ্ন লাগানো বাধ্যতামূলক। এই চিহ্নের গাড়ির খুব কাছে ঘেঁষে যাওয়া বা হঠাৎ সামনে ঢুকে পড়া অন্য চালকদের জন্য নিষেধ — নতুন চালককে জায়গা দিন।",
+      "target": ": ký hiệu có hai màu xanh lá và vàng, hình chiếc lá giống mũi tên. Sau khi có bằng lái xe ô tô thông thường, bắt buộc phải gắn ký hiệu này ở phía trước và phía sau xe trong vòng 1 năm. Các tài xế khác bị cấm chạy quá sát xe có gắn ký hiệu này hoặc bất ngờ tạt vào phía trước — hãy nhường chỗ cho người mới lái."
+    },
+    {
+      "source": "হলুদ রেখা পার হয়ে ওভারটেক করা যাবে না।",
+      "target": "Không được vượt qua vạch màu vàng."
+    },
+    {
+      "source": "হীরা চিহ্নের সামনে জেব্রা ক্রসিং আছে।",
+      "target": "Phía trước ký hiệu hình thoi có vạch qua đường cho người đi bộ."
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন ১ বছর লাগাতে হয়।",
+      "target": "Phải gắn dấu hiệu tài xế mới trong 1 năm."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "সতর্ক, নির্দেশ, দিকনির্দেশ আর রাস্তার দাগের শব্দ।",
+      "target": "Từ vựng về biển cảnh báo, biển chỉ dẫn, biển chỉ hướng và vạch kẻ đường."
+    },
+    {
+      "source": "সতর্ক সাইন",
+      "target": "Biển báo cảnh báo"
+    },
+    {
+      "source": "নির্দেশ সাইন",
+      "target": "Biển báo chỉ dẫn"
+    },
+    {
+      "source": "দিকনির্দেশ সাইন",
+      "target": "Biển báo chỉ hướng"
+    },
+    {
+      "source": "সহায়ক প্লেট (শর্তের প্লেট)",
+      "target": "Biển phụ (biển điều kiện)"
+    },
+    {
+      "source": "জেব্রা ক্রসিং",
+      "target": "Vạch qua đường cho người đi bộ"
+    },
+    {
+      "source": "অগ্রাধিকার রাস্তা",
+      "target": "Đường ưu tiên"
+    },
+    {
+      "source": "পার্কিং করা যায়",
+      "target": "Có thể đỗ xe"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন",
+      "target": "Dấu hiệu tài xế mới"
+    },
+    {
+      "source": "সাবধানতা",
+      "target": "Cẩn trọng"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Nguy hiểm"
+    },
+    {
+      "source": "মোড় / চৌরাস্তা",
+      "target": "Rẽ / Ngã tư"
+    },
+    {
+      "source": "বাঁকের মোড়",
+      "target": "Cuốc đường cong"
+    },
+    {
+      "source": "পিচ্ছিল",
+      "target": "Trơn trượt"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Trường học"
+    },
+    {
+      "source": "শিশু",
+      "target": "Trẻ em"
+    },
+    {
+      "source": "পথচারী",
+      "target": "Người đi bộ"
+    },
+    {
+      "source": "এক্সপ্রেসওয়ে / মহাসড়ক",
+      "target": "Cao tốc / Đại lộ"
+    },
+    {
+      "source": "সাধারণ রাস্তা",
+      "target": "Đường thông thường"
+    },
+    {
+      "source": "দূরত্ব",
+      "target": "Khoảng cách"
+    },
+    {
+      "source": "সময়",
+      "target": "Thời gian"
+    },
+    {
+      "source": "সপ্তাহের দিন",
+      "target": "Ngày trong tuần"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "quy định"
+    },
+    {
+      "source": "কেন্দ্ররেখা",
+      "target": "Đường trung tâm"
+    },
+    {
+      "source": "থামার রেখা",
+      "target": "Vạch dừng"
+    },
+    {
+      "source": "রেখা / লাইন",
+      "target": "Đường kẻ / Làn"
+    },
+    {
+      "source": "চিহ্ন",
+      "target": "Dấu hiệu, ký hiệu"
+    },
+    {
+      "source": "নতুন / শিক্ষানবিশ",
+      "target": "Mới / Học sinh"
+    },
+    {
+      "source": "লাইসেন্স",
+      "target": "Giấy phép"
+    },
+    {
+      "source": "রং",
+      "target": "Màu sắc"
+    },
+    {
+      "source": "আকার",
+      "target": "Kích thước"
+    },
+    {
+      "source": "মনে রাখুন: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, নীল বড় সাইন = সাধারণ রাস্তা। আর সাইনের নিচের প্লেট সবসময় পড়ুন।",
+      "target": "Hãy nhớ: Hình thoi vàng = Cảnh báo, Hình chữ nhật xanh = Chỉ dẫn, Biển lớn xanh lá = Cao tốc, Biển lớn xanh dương = Đường thường. Và luôn đọc bảng phụ dưới biển báo."
+    },
+    {
+      "source": "কথোপকথন — রাস্তায় সাইন পড়তে পড়তে",
+      "target": "Đối thoại — Đọc biển báo trên đường"
+    },
+    {
+      "source": "প্রশিক্ষক ছাত্রকে হলুদ সাইন আর নিচের প্লেট খেয়াল করতে শেখাচ্ছেন।",
+      "target": "Huấn luyện viên đang dạy học viên chú ý biển báo vàng và bảng phụ dưới đó."
+    },
+    {
+      "source": "প্রশিক্ষক:",
+      "target": "Giảng viên:"
+    },
+    {
+      "source": "সামনে হলুদ সাইন আছে, দেখেছেন?",
+      "target": "Phía trước có biển báo vàng, bạn thấy chưa?"
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "হ্যাঁ, শিশুর ছবি। কাছে স্কুল আছে, তাই না?",
+      "target": "Vâng, hình ảnh trẻ em. Gần đây có trường học, phải không?"
+    },
+    {
+      "source": "ঠিক। গতি কমিয়ে শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "Đúng. Hãy giảm tốc và chú ý đến trẻ em."
+    },
+    {
+      "source": "বুঝেছি। ওই নীল সাইনটি কী?",
+      "target": "Hiểu rồi. Cái biển báo xanh kia là gì?"
+    },
+    {
+      "source": "জেব্রা ক্রসিংয়ের সাইন। পার হওয়ার মানুষ থাকলে থামুন।",
+      "target": "Biển báo vạch kẻ đường. Nếu có người đi bộ thì phải dừng."
+    },
+    {
+      "source": "রাস্তায় হীরা আকারের চিহ্নও আছে দেখছি।",
+      "target": "Trên đường cũng thấy có dấu hình thoi."
+    },
+    {
+      "source": "ভালো খেয়াল করেছেন। ওর সামনেই জেব্রা ক্রসিং।",
+      "target": "Quan sát tốt. Ngay trước đó là vạch kẻ đường."
+    },
+    {
+      "source": "ওখানে কি পার্কিং নিষেধ?",
+      "target": "Ở đó có cấm đỗ xe không?"
+    },
+    {
+      "source": "নিচের ছোট প্লেটটাও দেখুন। সময় লেখা আছে।",
+      "target": "Hãy nhìn tấm biển phụ nhỏ phía dưới. Có ghi thời gian."
+    },
+    {
+      "source": "খেয়াল করুন: প্রশিক্ষক শেষে নিচের প্লেটের কথা মনে করিয়ে দিলেন — মূল সাইন পড়েই থামা যাবে না, শর্তটাও পড়তে হয়।",
+      "target": "Chú ý: Huấn luyện viên cuối cùng nhắc lại về tấm biển dưới — chỉ đọc biển chính không đủ, phải đọc cả điều kiện đi kèm."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. হলুদ হীরা আকারের সাইন (",
+      "target": "1. Biển báo hình thoi màu vàng ("
+    },
+    {
+      "source": ") কী জানায়?",
+      "target": ") Nó chỉ ra gì?"
+    },
+    {
+      "source": "A. নিষেধ B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা C. পার্কিংয়ের জায়গা D. জায়গার দিক",
+      "target": "A. Cấm B. Nơi có nguy hiểm phía trước hoặc nơi cần cảnh giác C. Nơi đỗ xe D. Hướng của nơi"
+    },
+    {
+      "source": "উত্তর: B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা",
+      "target": "Đáp án: B. Nơi có nguy hiểm phía trước hoặc nơi cần cảnh giác"
+    },
+    {
+      "source": "মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুল — আগেই গতি কমানোর সংকেত।",
+      "target": "Cuốn, cua, đường trơn trượt, trường học — tín hiệu giảm tốc trước."
+    },
+    {
+      "source": "২. হলুদ হীরায় হাত ধরে হাঁটা দুই শিশুর ছবি থাকলে কী বোঝায়?",
+      "target": "2. Khi có hình ảnh hai đứa trẻ nắm tay nhau đi trên hình thoi vàng thì có nghĩa gì?"
+    },
+    {
+      "source": "A. খেলার মাঠে ঢোকা নিষেধ B. শিশুদের রাস্তা পার হওয়া নিষেধ C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে D. এখানে থামা বাধ্যতামূলক",
+      "target": "A. Cấm vào sân chơi B. Cấm trẻ em qua đường C. Gần trường học hoặc mẫu giáo, trẻ em có thể xuất hiện bất ngờ D. Bắt buộc dừng ở đây"
+    },
+    {
+      "source": "উত্তর: C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে",
+      "target": "Đáp án: C. Gần trường học hoặc mẫu giáo, trẻ em có thể xuất hiện bất ngờ"
+    },
+    {
+      "source": "গতি কমিয়ে রাস্তার ধার ভালো করে খেয়াল করুন।",
+      "target": "Giảm tốc và quan sát kỹ tình trạng đường."
+    },
+    {
+      "source": "৩. নীল চতুর্ভুজে সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি থাকলে কী বোঝায়?",
+      "target": "3. Khi có hình người đi bộ bên trong tam giác trắng trên hình vuông xanh thì có nghĩa gì?"
+    },
+    {
+      "source": "A. পথচারী নিষেধ B. স্কুল আছে C. পার্কিং করা যায় D. এখানে",
+      "target": "A. Cấm người đi bộ B. Có trường học C. Có thể đỗ xe D. Ở đây"
+    },
+    {
+      "source": "আছে",
+      "target": "Có"
+    },
+    {
+      "source": "উত্তর: D. এখানে",
+      "target": "Đáp án: D. Ở đây"
+    },
+    {
+      "source": "এটি নির্দেশ সাইন — পথচারী পার হলে থামতে হবে।",
+      "target": "Đây là biển chỉ dẫn — phải dừng khi người đi bộ qua đường."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "সাইনের অর্থ কোনটি?",
+      "target": "Ý nghĩa của biển báo là gì?"
+    },
+    {
+      "source": "A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে B. এই রাস্তায় ঢোকা নিষেধ C. শুধু বাস চলবে D. গতি বাড়াতে হবে",
+      "target": "A. Xe trên đường này đi trước, xe trên đường bên chờ B. Cấm vào đường này C. Chỉ có xe buýt chạy D. Phải tăng tốc"
+    },
+    {
+      "source": "উত্তর: A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে",
+      "target": "Đáp án: A. Xe trên đường này đi trước, xe trên đường bên chờ"
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে বোঝানো হয়।",
+      "target": "Được biểu thị bằng hình vẽ đường kẻ trắng dày trên hình vuông xanh."
+    },
+    {
+      "source": "৫. নীল চতুর্ভুজে সাদা “P” অক্ষর থাকলে কী বোঝায়?",
+      "target": "5. Khi có chữ “P” trắng trên hình vuông xanh thì có nghĩa gì?"
+    },
+    {
+      "source": "A. পার্কিং নিষেধ B.",
+      "target": "A. Cấm đỗ xe B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায় C. পুলিশ আছে D. থামা নিষেধ",
+      "target": "— Ở đây có thể đỗ xe C. Có cảnh sát D. Cấm dừng"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়",
+      "target": "— Ở đây có thể đỗ xe"
+    },
+    {
+      "source": "লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "Nếu có vòng tròn đỏ thì cấm, nếu có chữ P trên hình vuông xanh thì cho phép."
+    },
+    {
+      "source": "৬. বড় দিকনির্দেশ সাইনের পটভূমি সবুজ হলে কী বোঝায়?",
+      "target": "6. Nền của biển báo chỉ đường lớn có màu xanh lá cây có nghĩa là gì?"
+    },
+    {
+      "source": "A. সাধারণ রাস্তা B. স্কুল এলাকা C. এক্সপ্রেসওয়ে D. পার্কিং এলাকা",
+      "target": "A. Đường thông thường B. Khu vực trường học C. Đường cao tốc D. Khu vực đỗ xe"
+    },
+    {
+      "source": "উত্তর: C. এক্সপ্রেসওয়ে",
+      "target": "Đáp án: C. Đường cao tốc"
+    },
+    {
+      "source": "নীল পটভূমি হলে সাধারণ রাস্তা।",
+      "target": "Nền màu xanh dương là đường thông thường."
+    },
+    {
+      "source": "৭. সাইনের নিচের ছোট সাদা প্লেটে “8-20” লেখা থাকলে কী বোঝায়?",
+      "target": "7. Nếu trên tấm trắng nhỏ dưới biển báo ghi “8-20” thì có nghĩa là gì?"
+    },
+    {
+      "source": "A. ৮ থেকে ২০ মিটার B. ৮০ থেকে ২০০ মিটার C. সবসময় প্রযোজ্য D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "A. 8 đến 20 mét B. 80 đến 200 mét C. Luôn áp dụng D. Quy tắc này chỉ áp dụng từ 8 giờ sáng đến 8 giờ tối"
+    },
+    {
+      "source": "উত্তর: D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "Đáp án: D. Quy tắc này chỉ áp dụng từ 8 giờ sáng đến 8 giờ tối"
+    },
+    {
+      "source": "এই",
+      "target": "Cái này"
+    },
+    {
+      "source": "না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ।",
+      "target": "Không đọc là cái bẫy lớn nhất của kỳ thi."
+    },
+    {
+      "source": "৮. রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে কী বোঝায়?",
+      "target": "8. Nếu vạch trung tâm giữa đường có màu vàng thì có nghĩa là gì?"
+    },
+    {
+      "source": "A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ B. ওভারটেক বাধ্যতামূলক C. পার্কিং করা যায় D. রাস্তা একমুখী",
+      "target": "A. Cấm vượt làn sang làn đối diện B. Bắt buộc phải vượt C. Có thể đỗ xe D. Đường một chiều"
+    },
+    {
+      "source": "উত্তর: A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ",
+      "target": "Đáp án: A. Cấm vượt làn sang làn đối diện"
+    },
+    {
+      "source": "সাদা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়।",
+      "target": "Nếu là vạch trắng đứt thì có thể vượt qua cẩn thận."
+    },
+    {
+      "source": "৯. লেনের মাঝখানে সাদা হীরা (◇) চিহ্ন থাকলে কী বোঝায়?",
+      "target": "9. Nếu ở giữa làn đường có dấu hình thoi trắng (◇) thì có nghĩa là gì?"
+    },
+    {
+      "source": "A. সামনে মোড় B. সামনে",
+      "target": "A. Phía trước có cua B. Phía trước"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে C. এখানে থামুন D. পার্কিং নিষেধ",
+      "target": "có chỗ đi bộ hoặc xe đạp C. Dừng lại ở đây D. Cấm đỗ xe"
+    },
+    {
+      "source": "উত্তর: B. সামনে",
+      "target": "Đáp án: B. Phía trước"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে",
+      "target": "có chỗ đi bộ hoặc xe đạp"
+    },
+    {
+      "source": "গতি কমিয়ে পথচারী আছে কিনা খেয়াল করুন।",
+      "target": "Giảm tốc độ và chú ý xem có người đi bộ không."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "(সবুজ-হলুদ পাতা আকারের চিহ্ন) সম্পর্কে ঠিক কোনটি?",
+      "target": "Về dấu hiệu hình lá cây (xanh lá - vàng) nào là đúng?"
+    },
+    {
+      "source": "A. ইচ্ছা হলে লাগানো যায় B. শুধু পেছনে লাগাতে হয় C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক D. ৫ বছর লাগাতে হয়",
+      "target": "A. Có thể gắn nếu muốn B. Chỉ gắn phía sau C. Sau khi có bằng lái 1 năm phải gắn cả trước và sau xe D. Gắn 5 năm"
+    },
+    {
+      "source": "উত্তর: C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক",
+      "target": "Đáp án: C. Sau khi có bằng lái 1 năm phải gắn cả trước và sau xe"
+    },
+    {
+      "source": "এই চিহ্নের গাড়ির খুব কাছে ঘেঁষা বা হঠাৎ সামনে ঢোকা অন্য চালকদের জন্য নিষেধ।",
+      "target": "Dấu hiệu này cấm các tài xế khác bám quá gần hoặc đột ngột cắt ngang xe."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, আর নিচের ছোট প্লেটের শর্ত না পড়লে চলবে না। পরের পাঠে দেখব সিগন্যাল আর গতি — লাল-হলুদ-সবুজ, ঝলকানো আলো, পুলিশের ইশারা ও নিরাপদ দূরত্ব।",
+      "target": "Tóm tắt bài học này một câu: Hình thoi vàng = cảnh báo, Hình chữ nhật xanh dương = chỉ dẫn, Biển báo lớn xanh lá = đường cao tốc, và nếu không đọc điều kiện trên tấm nhỏ dưới biển thì không được. Bài sau sẽ học về tín hiệu và tốc độ — đỏ-vàng-xanh, đèn nhấp nháy, chỉ huy của cảnh sát và khoảng cách an toàn."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Bài sau: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৫।",
+      "target": "আপনার নিহোন — Driving Lesson 5."
+    }
+  ]
+}

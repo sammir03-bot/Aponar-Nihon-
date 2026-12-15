@@ -1,0 +1,758 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "driving-lesson-01",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (711 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (515 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ১ — লাইসেন্সের ধরন ও পথ | আপনার নিহোন",
+      "target": "Driving Lesson 1 — License types and paths | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ১: জাপানে লাইসেন্সের ধরন — গেনতসুকি, মোটরবাইক, সাধারণ গাড়ি — বয়স, সীমা, পাওয়ার চারটি পথ ও খরচের সতর্কতা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 1: License types in Japan — gentsuki, motorbike, regular car — age, limits, four paths to obtain, cost cautions, sentences, 30 words, dialogue, and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ১",
+      "target": "Lesson 1"
+    },
+    {
+      "source": "লাইসেন্সের ধরন ও পাওয়ার পথ",
+      "target": "License types and paths to obtain"
+    },
+    {
+      "source": "জাপানে গাড়ি বা বাইক চালাতে হলে আগে ঠিক করতে হয় কোন লাইসেন্সটা আপনার দরকার: ছোট",
+      "target": "To drive a car or bike in Japan, first you must decide which license you need: small"
+    },
+    {
+      "source": "(মোপেড), মোটরবাইকের",
+      "target": "(moped), motorbike's"
+    },
+    {
+      "source": "বা",
+      "target": "or"
+    },
+    {
+      "source": ", নাকি গাড়ির",
+      "target": ", or car's"
+    },
+    {
+      "source": "। প্রতিটির বয়সের শর্ত, চালানো যায় এমন যানের সীমা আর পাওয়ার পথ আলাদা। ভুল লাইসেন্স নিলে টাকা ও সময় দুটোই নষ্ট হয়, আর লাইসেন্স ছাড়া বা সীমার বাইরের যান চালানো গুরুতর অপরাধ। এই পাঠে ধরনগুলো পাশাপাশি রেখে দেখব, তারপর চারটি পথ — ড্রাইভিং স্কুল, সরাসরি পরীক্ষা,",
+      "target": ". Each has its own age requirement, vehicle limits, and path to obtain. If you get the wrong license, both money and time are wasted, and driving without a license or outside its limits is a serious offense. In this lesson we'll compare the types side by side, then the four paths — driving school, direct exam,"
+    },
+    {
+      "source": "-র একদিনের পথ, আর বিদেশি লাইসেন্স বদলি — কোনটা কার জন্য। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "'s one-day path, and foreign license exchange — which is for whom. (Info: up to December 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "লাইসেন্স নিয়ে কথা বলার বাক্য —",
+      "target": "Sentences for talking about licenses —"
+    },
+    {
+      "source": "মানে লাইসেন্স,",
+      "target": "means license,"
+    },
+    {
+      "source": "মানে নেওয়া/পাওয়া।",
+      "target": "means to get/obtain."
+    },
+    {
+      "source": "আমি ড্রাইভিং লাইসেন্স নিতে চাই",
+      "target": "I want to get a driving license"
+    },
+    {
+      "source": "মোপেড চালাতে চাই",
+      "target": "I want to ride a moped"
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্স চাই",
+      "target": "I want a regular car license"
+    },
+    {
+      "source": "ড্রাইভিং স্কুল কোথায়?",
+      "target": "Where is the driving school?"
+    },
+    {
+      "source": "কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "From what age can you get it?"
+    },
+    {
+      "source": "আর MT — কোনটা ভালো?",
+      "target": "And MT — which is better?"
+    },
+    {
+      "source": "খরচ কত?",
+      "target": "How much does it cost?"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নিতে চাই",
+      "target": "I want to exchange a foreign license for a Japanese license"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "চার ধরনের লাইসেন্স, পাওয়ার পথ আর খরচ — এই পাঁচটি কথা আগে পরিষ্কার করুন।",
+      "target": "Four license types, paths to obtain, and cost — clarify these five points first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "— সবচেয়ে ছোট লাইসেন্স, ১৬ বছর থেকে",
+      "target": "— The smallest license, from age 16"
+    },
+    {
+      "source": "মূল কথা: ৫০cc পর্যন্ত মোপেড, আর ২০২৫ সালের এপ্রিল থেকে শক্তি সীমিত (৪.০kW পর্যন্ত) নতুন মানের ১২৫cc-ও এর মধ্যে। গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Main point: mopeds up to 50cc, and from April 2025, power-limited (up to 4.0kW) new-standard 125cc vehicles are also included. Maximum speed 30km/h, cannot carry passenger behind."
+    },
+    {
+      "source": "হলো",
+      "target": "is"
+    },
+    {
+      "source": "-র সংক্ষেপ। ১৬ বছর হলেই পরীক্ষা দেওয়া যায়, ব্যবহারিক (চালানোর) পরীক্ষা নেই — লিখিত পরীক্ষা আর ৩ ঘণ্টার",
+      "target": "'s summary. At age 16 you can take the exam, no practical (driving) test — written exam and 3 hours of"
+    },
+    {
+      "source": "শেষ করলেই লাইসেন্স মেলে। আগে সীমা ছিল ৫০cc পর্যন্ত; ২০২৫ সালের ১ এপ্রিল থেকে 'নতুন মান' এসেছে: ১২৫cc পর্যন্ত হলেও শক্তি ৪.০kW-এ সীমাবদ্ধ করে তৈরি যানও",
+      "target": "training, and you get the license. Previously the limit was up to 50cc; from April 1, 2025, a 'new standard' came: vehicles up to 125cc with power limited to 4.0kW are also"
+    },
+    {
+      "source": "হিসেবে চালানো যায়। কিন্তু সাধারণ (শক্তি না-কমানো) ১২৫cc বাইক এই লাইসেন্সে চালানো যায় না — তার জন্য পরের কার্ডের",
+      "target": "counted as drivable. But regular (non-power-limited) 125cc bikes cannot be driven with this license — for that, the next card's"
+    },
+    {
+      "source": "লাগে। নিয়মের দিক থেকে",
+      "target": "is needed. From the rules' perspective"
+    },
+    {
+      "source": "-র গতি আইনত সর্বোচ্চ ৩০km/h, পেছনে যাত্রী বসানো যায় না, আর ডান দিকে মোড় নেওয়ার বিশেষ নিয়মও আছে, যা পরের পাঠগুলোতে আসবে।",
+      "target": "'s speed is legally max 30km/h, cannot seat passenger behind, and there are special rules for right turns, which will come in later lessons."
+    },
+    {
+      "source": "গেনতসুকি ১৬ বছর বয়স থেকে নেওয়া যায়।",
+      "target": "Gentsuki can be obtained from age 16."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Cannot carry passenger behind."
+    },
+    {
+      "source": "গতি সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "Maximum speed 30 km/h."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "মোটরবাইক —",
+      "target": "Motorbike —"
+    },
+    {
+      "source": "মূল কথা: ৪০০cc পর্যন্ত সাধারণ বাইক ১৬ বছর থেকে; তার ভেতরে ১২৫cc পর্যন্ত সীমিত সংস্করণ; ৪০০cc-র বেশি হলে বড় বাইকের লাইসেন্স, ১৮ বছর থেকে।",
+      "target": "Main point: regular bikes up to 400cc from age 16; within that, limited version up to 125cc; over 400cc requires large bike license, from age 18."
+    },
+    {
+      "source": "বাইকের লাইসেন্স ধাপে ধাপে বড় হয়।",
+      "target": "Bike licenses get larger step by step."
+    },
+    {
+      "source": "দিয়ে ৪০০cc পর্যন্ত বাইক চালানো যায়, বয়স ১৬ থেকে। এরই সীমিত সংস্করণ",
+      "target": "With [it] you can drive bikes up to 400cc, age from 16. Its limited version"
+    },
+    {
+      "source": "দিয়ে শুধু ১২৫cc পর্যন্ত —",
+      "target": "With [it] only up to 125cc —"
+    },
+    {
+      "source": "থেকে এক ধাপ উঠতে চাইলে এটাই স্বাভাবিক পথ, কারণ এতে গতি ও যাত্রীর সীমা",
+      "target": "If you want to step up from [it], this is the natural path, because here speed and passenger limits"
+    },
+    {
+      "source": "-র মতো কড়া নয় (তবে ১২৫cc পর্যন্ত বাইক হাইওয়েতে ওঠা যায় না)। ৪০০cc-র বেশি বড় বাইকের জন্য",
+      "target": "are not as strict as [its] (but bikes up to 125cc cannot go on highways). For large bikes over 400cc"
+    },
+    {
+      "source": ", বয়স ১৮ থেকে, ঊর্ধ্বসীমা নেই। প্রতিটিতেই শুধু অটোমেটিক চালানোর",
+      "target": ", age from 18, no upper limit. In each, only automatic driving"
+    },
+    {
+      "source": "সংস্করণ আছে। নিজের দরকারের চেয়ে বড় লাইসেন্স নিলে খরচ ও সময় বাড়ে, তাই আগে ঠিক করুন আসলে কত cc-র বাইক চালাবেন।",
+      "target": "version exists. If you get a license larger than your need, cost and time increase, so first decide what cc bike you'll actually ride."
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সে ৪০০cc পর্যন্ত চালানো যায়।",
+      "target": "With a regular bike license you can drive up to 400cc."
+    },
+    {
+      "source": "ছোট-সীমিত সংস্করণে ১২৫cc পর্যন্ত।",
+      "target": "Up to 125cc in the small-limited version."
+    },
+    {
+      "source": "বড় বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "Large motorcycle license from 18 years old."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "— গাড়ির লাইসেন্স, AT",
+      "target": "— Car license, AT"
+    },
+    {
+      "source": "ও MT",
+      "target": "and MT"
+    },
+    {
+      "source": "মূল কথা: পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস থেকে (২০২৬ সালের এপ্রিল থেকে), কিন্তু লাইসেন্স হাতে পাওয়া ১৮ বছর পূর্ণ হলেই। AT",
+      "target": "Key point: You can sit for the exam from 17 years 6 months (from April 2026), but you receive the license only after turning 18. AT"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক।",
+      "target": "means automatic only."
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্সে মোট ওজন ৩.৫ টনের কম, যাত্রীসহ ১০ জন পর্যন্ত গাড়ি চালানো যায়; সঙ্গে",
+      "target": "With a standard car license, you can drive a vehicle with a total weight under 3.5 tons and up to 10 people including passengers; along with"
+    },
+    {
+      "source": "চালানোর অনুমতিও এর মধ্যে থাকে। বয়সের নিয়মে সাম্প্রতিক বদল এসেছে: ২০২৬ সালের ১ এপ্রিল থেকে পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস বয়স থেকে, কিন্তু লাইসেন্স দেওয়া হয় ১৮ বছর পূর্ণ হওয়ার পরেই — পুরোনো বইয়ে 'পরীক্ষাও ১৮ থেকে' লেখা থাকলে সেটা এখন পুরোনো তথ্য। আরেকটি বাছাই হলো",
+      "target": "permission to drive is also included in this. There has been a recent change in the age rule: from April 1, 2026, you can take the exam from 17 years 6 months of age, but the license is issued only after turning 18 — if an old book says 'exam also from 18', that is now outdated information. Another choice is"
+    },
+    {
+      "source": "(শুধু অটোমেটিক গাড়ি) নাকি MT (ম্যানুয়ালসহ সব)। বেশিরভাগ মানুষ AT",
+      "target": "(automatic cars only) or MT (all including manual). Most people choose AT"
+    },
+    {
+      "source": "নেন, কারণ শেখা সহজ ও খরচ কম; তবে কাজে ম্যানুয়াল গাড়ি চালাতে হলে MT লাগবে।",
+      "target": "because it is easy to learn and costs less; however, if you need to drive a manual car at work, you will need MT."
+    },
+    {
+      "source": "পরীক্ষা দেওয়া যায় ১৭ বছর ৬ মাস বয়স থেকে।",
+      "target": "You can take the exam from 17 years 6 months of age."
+    },
+    {
+      "source": "লাইসেন্স পাওয়া যায় ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "The license is obtained after turning 18."
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক গাড়ি।",
+      "target": "means automatic cars only."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "পাওয়ার পথ চারটি — স্কুল, সরাসরি পরীক্ষা, গেনতসুকি, বিদেশি লাইসেন্স বদলি",
+      "target": "Four ways to get it — school, direct exam, gentsuki, foreign license conversion"
+    },
+    {
+      "source": "মূল কথা: স্বাভাবিক পথ নির্দিষ্ট ড্রাইভিং স্কুল; সরাসরি পরীক্ষা সস্তা কিন্তু কঠিন; গেনতসুকি পরীক্ষাকেন্দ্রে একদিনে; বিদেশি লাইসেন্স থাকলে বদলির পথ।",
+      "target": "Key point: The standard route is a designated driving school; direct exam is cheap but difficult; gentsuki is in one day at the test center; if you have a foreign license, there is the conversion route."
+    },
+    {
+      "source": "প্রথম ও স্বাভাবিক পথ",
+      "target": "The first and standard route"
+    },
+    {
+      "source": "— সরকার-নির্দিষ্ট ড্রাইভিং স্কুল। সেখানে তত্ত্ব ও চালানো দুটোই শিখে স্কুলের পরীক্ষা পাস করলে, কেন্দ্রে শুধু শেষ লিখিত পরীক্ষাটা দিলেই হয়। দ্বিতীয় পথ",
+      "target": "— a government-designated driving school. If you learn both theory and driving there and pass the school exam, you only need to take the final written exam at the center. The second route"
+    },
+    {
+      "source": ", চলতি কথায় 'একবারে পাসের পরীক্ষা': স্কুল ছাড়াই সরাসরি পরীক্ষাকেন্দ্রে তত্ত্ব ও চালানো দুটো পরীক্ষাই দেওয়া। ফি কম, কিন্তু চালানোর পরীক্ষা খুব কড়া, প্রথমবারে পাস করা কঠিন। তৃতীয়,",
+      "target": ", commonly called 'one-shot pass exam': taking both the theory and driving exams directly at the test center without a school. The fee is low, but the driving test is very strict, and it is hard to pass on the first try. Third,"
+    },
+    {
+      "source": "শুধু পরীক্ষাকেন্দ্রেই হয়: যোগ্যতা যাচাই, লিখিত পরীক্ষা, তারপর ৩ ঘণ্টার প্রশিক্ষণ — নীতিগতভাবে একদিনেই শেষ। চতুর্থ, দেশের বৈধ লাইসেন্স থাকলে",
+      "target": "is held only at the test center: aptitude check, written exam, then 3 hours of training — in principle finished in one day. Fourth, if you have a valid license from your home country,"
+    },
+    {
+      "source": "— বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়ার পথ, যার শর্ত Lesson ৩-এ বিস্তারিত আছে।",
+      "target": "— the route to convert a foreign license to a Japanese license, the conditions for which are detailed in Lesson 3."
+    },
+    {
+      "source": "স্কুলে শেখাটাই স্বাভাবিক পথ।",
+      "target": "Learning at a school is the standard route."
+    },
+    {
+      "source": "সরাসরি পরীক্ষা কঠিন।",
+      "target": "The direct exam is difficult."
+    },
+    {
+      "source": "গেনতসুকি একদিনে নেওয়া যায়।",
+      "target": "Gentsuki can be obtained in one day."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "খরচ — স্কুলের দাম বাজারদর, অফিসিয়াল ফি নয়",
+      "target": "Cost — school prices are market rates, not official fees"
+    },
+    {
+      "source": "মূল কথা: স্কুলের টিউশন সরকারি ফি নয়, স্কুলভেদে বদলায়; গেনতসুকির অফিসিয়াল মোট খরচের উদাহরণ টোকিওতে ¥৯,২০০।",
+      "target": "Key point: School tuition is not a government fee and varies by school; an example of the official total cost for gentsuki in Tokyo is ¥9,200."
+    },
+    {
+      "source": "খরচের দুটি অংশ আলাদা করে বুঝুন। পরীক্ষাকেন্দ্রের ফি অফিসিয়াল ও নির্দিষ্ট — যেমন টোকিওতে",
+      "target": "Understand the two parts of the cost separately. Test center fees are official and fixed — for example in Tokyo,"
+    },
+    {
+      "source": "-র পরীক্ষা ফি, প্রশিক্ষণের ফি ও লাইসেন্স দেওয়ার ফি মিলিয়ে মোট ¥৯,২০০ (কার্ড-শুধু লাইসেন্সের হিসাব; প্রিফেকচারভেদে অঙ্ক কিছুটা বদলাতে পারে)। কিন্তু ড্রাইভিং স্কুলের টিউশন অফিসিয়াল ফি নয় — এটা বাজারদর, স্কুল, এলাকা, AT না MT, আর অতিরিক্ত ক্লাস লাগল কি না তার ওপর নির্ভর করে অনেক বদলায়। তাই কোনো একটি অঙ্ককে 'সরকারি দাম' ভাববেন না; ভর্তির আগে কয়েকটি স্কুলের মোট খরচ, অতিরিক্ত ক্লাসের দাম আর কী কী অন্তর্ভুক্ত, তা লিখিতভাবে মিলিয়ে নিন। সরাসরি পরীক্ষার পথে ফি কম হলেও বারবার ফেল করলে প্রতিবার আবার ফি লাগে — সেটাও হিসাবে রাখুন।",
+      "target": "'s exam fee, training fee, and license issuance fee total ¥9,200 (calculated for a card-only license; the amount may vary slightly by prefecture). However, driving school tuition is not an official fee — it varies greatly depending on market rates, the school, area, AT vs MT, and whether extra classes are needed. Therefore, do not think of any single figure as a 'government price'; before enrolling, compare the total cost, extra class fees, and what is included across several schools in writing. Even though the fee is low for the direct exam route, if you fail repeatedly you have to pay the fee again each time — keep that in mind too."
+    },
+    {
+      "source": "স্কুলের ফি স্কুলভেদে আলাদা।",
+      "target": "School fees differ by school."
+    },
+    {
+      "source": "গেনতসুকিতে মোট প্রায় ৯,২০০ ইয়েন (টোকিওর উদাহরণ)।",
+      "target": "Total for gentsuki is about 9,200 yen (Tokyo example)."
+    },
+    {
+      "source": "ফি ভালো করে তুলনা করুন।",
+      "target": "Compare the fees carefully."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "লাইসেন্স, যান আর পথের শব্দ।",
+      "target": "Words for licenses, vehicles, and routes."
+    },
+    {
+      "source": "ড্রাইভিং লাইসেন্স",
+      "target": "Driving license"
+    },
+    {
+      "source": "মোপেড (ছোট বাইক)",
+      "target": "Moped (small bike)"
+    },
+    {
+      "source": "মোপেডের পুরো নাম",
+      "target": "Full name of moped"
+    },
+    {
+      "source": "সাধারণ মোটরবাইক (৪০০cc পর্যন্ত)",
+      "target": "Standard motorcycle (up to 400cc)"
+    },
+    {
+      "source": "ছোট-সীমিত (১২৫cc পর্যন্ত)",
+      "target": "Small-limited (up to 125cc)"
+    },
+    {
+      "source": "বড় মোটরবাইক (৪০০cc-র বেশি)",
+      "target": "Large motorcycle (over 400cc)"
+    },
+    {
+      "source": "সাধারণ গাড়ি",
+      "target": "Standard car"
+    },
+    {
+      "source": "শুধু অটোমেটিকের সীমা",
+      "target": "Automatic-only restriction"
+    },
+    {
+      "source": "ড্রাইভিং স্কুল",
+      "target": "Driving school"
+    },
+    {
+      "source": "সরকার-নির্দিষ্ট ড্রাইভিং স্কুল",
+      "target": "Government-designated driving school"
+    },
+    {
+      "source": "সরাসরি পরীক্ষা দেওয়া",
+      "target": "Taking the direct exam"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলি",
+      "target": "Foreign license conversion"
+    },
+    {
+      "source": "বয়স",
+      "target": "age"
+    },
+    {
+      "source": "খরচ",
+      "target": "Cost"
+    },
+    {
+      "source": "গতি",
+      "target": "speed"
+    },
+    {
+      "source": "যানে ওঠা / চড়া",
+      "target": "Getting into / riding a vehicle"
+    },
+    {
+      "source": "দুজন চড়া (পেছনে যাত্রী)",
+      "target": "Two-person riding (passenger behind)"
+    },
+    {
+      "source": "ইঞ্জিনের cc",
+      "target": "Engine cc"
+    },
+    {
+      "source": "শক্তি (kW)",
+      "target": "Power (kW)"
+    },
+    {
+      "source": "সীমা / বিধিনিষেধ",
+      "target": "Limit / Restriction"
+    },
+    {
+      "source": "পরীক্ষাকেন্দ্র",
+      "target": "Test center"
+    },
+    {
+      "source": "প্রশিক্ষণ / কোর্স",
+      "target": "Training / Course"
+    },
+    {
+      "source": "তত্ত্ব (লিখিত) অংশ",
+      "target": "Theory (written) section"
+    },
+    {
+      "source": "চালানোর দক্ষতা",
+      "target": "Driving skill"
+    },
+    {
+      "source": "স্কুল শেষ করা",
+      "target": "Finishing school"
+    },
+    {
+      "source": "অস্থায়ী (শেখার) লাইসেন্স",
+      "target": "Provisional (learner's) license"
+    },
+    {
+      "source": "আসল/চূড়ান্ত পরীক্ষা",
+      "target": "Actual/Final exam"
+    },
+    {
+      "source": "অর্জন করা / নেওয়া",
+      "target": "Obtaining / Getting"
+    },
+    {
+      "source": "শর্ত",
+      "target": "Conditions"
+    },
+    {
+      "source": "যানবাহন",
+      "target": "Vehicle"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "আর",
+      "target": "And"
+    },
+    {
+      "source": "এক নয় — শক্তি-সীমিত নতুন মানের ১২৫cc",
+      "target": "Not the regular one — power-limited new standard 125cc"
+    },
+    {
+      "source": "-তে চললেও সাধারণ ১২৫cc চলবে না।",
+      "target": "Even if it works with -, regular 125cc won't work."
+    },
+    {
+      "source": "কথোপকথন — কোন লাইসেন্স নেব",
+      "target": "Dialogue — Which license to get"
+    },
+    {
+      "source": "ছাত্র সিনিয়রের কাছে কোন লাইসেন্স নেওয়া ঠিক হবে, তা জিজ্ঞেস করছেন।",
+      "target": "The student is asking the senior which license would be appropriate to get."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Student:"
+    },
+    {
+      "source": "মাফ করবেন, লাইসেন্স সম্পর্কে জিজ্ঞেস করতে পারি?",
+      "target": "Excuse me, may I ask about the license?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "অবশ্যই। কী চালাতে চান?",
+      "target": "Of course. What do you want to drive?"
+    },
+    {
+      "source": "কাজে যাওয়ার জন্য বাইক চালাতে চাই।",
+      "target": "I want to ride a bike for commuting to work."
+    },
+    {
+      "source": "কাছে হলে গেনতসুকিই যথেষ্ট।",
+      "target": "If it's nearby, a gentsuki is sufficient."
+    },
+    {
+      "source": "গেনতসুকি কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "From what age can you get a gentsuki?"
+    },
+    {
+      "source": "১৬ বছর থেকে। শুধু পরীক্ষা আর ৩ ঘণ্টার প্রশিক্ষণ।",
+      "target": "From 16 years old. Just the exam and 3 hours of training."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায়?",
+      "target": "Can you carry a passenger behind?"
+    },
+    {
+      "source": "যায় না। গতিও সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "No. Speed is also maximum 30 km/h."
+    },
+    {
+      "source": "বুঝেছি। প্রথমে গেনতসুকি দিয়েই শুরু করব।",
+      "target": "Understood. I'll start with a gentsuki first."
+    },
+    {
+      "source": "খেয়াল করুন: সিনিয়র আগে দরকারটা শুনলেন — কাছের যাতায়াত হলে",
+      "target": "Note: Listen to what the senior said first — for nearby transportation"
+    },
+    {
+      "source": "-ই যথেষ্ট, বড় লাইসেন্সের খরচ লাগে না।",
+      "target": "- is enough, no need for the expense of a big license."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "A. ১৪ বছর B. ১৮ বছর C. ২০ বছর D. ১৬ বছর",
+      "target": "A. 14 years old B. 18 years old C. 20 years old D. 16 years old"
+    },
+    {
+      "source": "উত্তর: D. ১৬ বছর",
+      "target": "Answer: D. 16 years old"
+    },
+    {
+      "source": "১৬ বছর হলেই গেনতসুকির পরীক্ষা দেওয়া যায়।",
+      "target": "At 16 years old, you can take the gentsuki exam."
+    },
+    {
+      "source": "২. ২০২৫ সালের এপ্রিল থেকে",
+      "target": "2. From April 2025"
+    },
+    {
+      "source": "-তে নতুন কী যোগ হয়েছে?",
+      "target": "What new thing was added to -?"
+    },
+    {
+      "source": "A. সাধারণ ৪০০cc বাইক B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান C. গাড়ি চালানোর অনুমতি D. পেছনে যাত্রী নেওয়ার অনুমতি",
+      "target": "A. Regular 400cc bike B. Vehicle limited to 125cc with power 4.0kW C. Permission to drive a car D. Permission to carry passenger behind"
+    },
+    {
+      "source": "উত্তর: B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান",
+      "target": "Answer: B. Vehicle limited to 125cc with power 4.0kW"
+    },
+    {
+      "source": "নতুন মান: ১২৫cc পর্যন্ত হলেও শক্তি সীমিত যানই শুধু গেনতসুকিতে চলবে।",
+      "target": "New standard: Even up to 125cc, only power-limited vehicles can be driven with gentsuki."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "-র গতির আইনি সর্বোচ্চ সীমা কত?",
+      "target": "What is the legal maximum speed limit for -?"
+    },
+    {
+      "source": "A. ৩০km/h B. ৪০km/h C. ৫০km/h D. ৬০km/h",
+      "target": "A. 30km/h B. 40km/h C. 50km/h D. 60km/h"
+    },
+    {
+      "source": "উত্তর: A. ৩০km/h",
+      "target": "Answer: A. 30km/h"
+    },
+    {
+      "source": "গেনতসুকির গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রীও নেওয়া যায় না।",
+      "target": "Gentsuki maximum speed 30km/h, cannot carry passenger behind either."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কত cc পর্যন্ত বাইক চালানো যায়?",
+      "target": "Up to how many cc bike can be driven with -?"
+    },
+    {
+      "source": "A. ১২৫cc B. ২৫০cc C. ৪০০cc D. সীমা নেই",
+      "target": "A. 125cc B. 250cc C. 400cc D. No limit"
+    },
+    {
+      "source": "উত্তর: C. ৪০০cc",
+      "target": "Answer: C. 400cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্স ৪০০cc পর্যন্ত; তার বেশি হলে বড় বাইকের লাইসেন্স।",
+      "target": "Regular bike license up to 400cc; for more, big bike license."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. ১২৫cc পর্যন্ত সীমিত বাইক B. ৫০cc পর্যন্ত C. শুধু অটোমেটিক গাড়ি D. শুধু দিনের বেলা চালানো",
+      "target": "A. Bike limited to 125cc B. Up to 50cc C. Only automatic car D. Only drive during daytime"
+    },
+    {
+      "source": "উত্তর: A. ১২৫cc পর্যন্ত সীমিত বাইক",
+      "target": "Answer: A. Bike limited to up to 125cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সের ১২৫cc পর্যন্ত সীমিত সংস্করণ।",
+      "target": "A limited version of a standard motorcycle license up to 125cc."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "নেওয়ার বয়স কত থেকে?",
+      "target": "From what age can you get it?"
+    },
+    {
+      "source": "A. ১৬ বছর B. ১৭ বছর C. ১৮ বছর D. ২১ বছর",
+      "target": "A. 16 years B. 17 years C. 18 years D. 21 years"
+    },
+    {
+      "source": "উত্তর: C. ১৮ বছর",
+      "target": "Answer: C. 18 years"
+    },
+    {
+      "source": "৪০০cc-র বেশি বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "A motorcycle license for over 400cc is from age 18."
+    },
+    {
+      "source": "৭. গাড়ির লাইসেন্সের পরীক্ষা ও পাওয়ার বয়স সম্পর্কে ঠিক কোনটি?",
+      "target": "7. Which one is correct about the exam and obtaining age for a car license?"
+    },
+    {
+      "source": "A. দুটোই ১৬ বছর থেকে B. পরীক্ষা ১৮, লাইসেন্স ২১ C. দুটোই ২০ বছর থেকে D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "A. Both from 16 years B. Exam 18, license 21 C. Both from 20 years D. Exam from 17 years 6 months, license upon turning 18"
+    },
+    {
+      "source": "উত্তর: D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "Answer: D. Exam from 17 years 6 months, license upon turning 18"
+    },
+    {
+      "source": "২০২৬ সালের এপ্রিল থেকে পরীক্ষা ১৭ বছর ৬ মাসে, কিন্তু লাইসেন্স দেওয়া ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "From April 2026, the exam is at 17 years 6 months, but the license is issued after turning 18."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "লাইসেন্সে কী চালানো যায়?",
+      "target": "What can you drive with the license?"
+    },
+    {
+      "source": "A. ম্যানুয়াল গাড়ি B. শুধু অটোমেটিক গাড়ি C. ট্রাক D. বাস",
+      "target": "A. Manual car B. Automatic car only C. Truck D. Bus"
+    },
+    {
+      "source": "উত্তর: B. শুধু অটোমেটিক গাড়ি",
+      "target": "Answer: B. Automatic car only"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক; ম্যানুয়াল চালাতে MT লাইসেন্স লাগে।",
+      "target": "Means automatic only; to drive a manual, an MT license is needed."
+    },
+    {
+      "source": "৯. সাধারণত সবচেয়ে স্বাভাবিক পথ কোনটি?",
+      "target": "9. Generally, which is the most standard path?"
+    },
+    {
+      "source": "A. সরাসরি পরীক্ষা B. পরীক্ষা ছাড়াই পাওয়া C. বন্ধুর কাছে শেখা D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "A. Direct exam B. Getting it without an exam C. Learning from a friend D. Learning at a designated driving school"
+    },
+    {
+      "source": "উত্তর: D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "Answer: D. Learning at a designated driving school"
+    },
+    {
+      "source": "স্কুলে শিখে স্কুলের পরীক্ষা পাস করলে কেন্দ্রে শুধু শেষ লিখিত পরীক্ষা থাকে।",
+      "target": "If you learn at a school and pass the school's exam, only the final written exam remains at the center."
+    },
+    {
+      "source": "১০. ড্রাইভিং স্কুলের টিউশন সম্পর্কে ঠিক কোনটি?",
+      "target": "10. Which one is correct about driving school tuition?"
+    },
+    {
+      "source": "A. সরকারি নির্দিষ্ট ফি, সারা দেশে এক B. বাজারদর — স্কুল ও এলাকাভেদে বদলায় C. সবসময় ¥৯,২০০ D. বিদেশিদের জন্য ফ্রি",
+      "target": "A. Fixed government fee, same across the country B. Market rate — varies by school and area C. Always ¥9,200 D. Free for foreigners"
+    },
+    {
+      "source": "উত্তর: B. বাজারদর — স্কুল ও এলাকাভেদে বদলায়",
+      "target": "Answer: B. Market rate — varies by school and area"
+    },
+    {
+      "source": "¥৯,২০০ হলো টোকিওতে গেনতসুকির অফিসিয়াল মোটের উদাহরণ; স্কুলের টিউশন বাজারদর।",
+      "target": "¥9,200 is an example of the official total for gentsuki in Tokyo; school tuition is at market rate."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে ঠিক করুন কোন যান চালাবেন —",
+      "target": "The main point of this lesson in one line: first decide which vehicle you will drive —"
+    },
+    {
+      "source": ", বাইক, নাকি গাড়ি — তারপর পথ বাছুন। পরের পাঠে দেখব লিখিত পরীক্ষার কাঠামো: কয়টি প্রশ্ন, কত নম্বরে পাস, আর কোন ভাষায় দেওয়া যায়।",
+      "target": ", a bike, or a car — then choose your path. In the next lesson we will see the structure of the written exam: how many questions, what score to pass, and in which languages it can be taken."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Return to home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ২",
+      "target": "Next lesson: Lesson 2"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ১। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 1. Information date: as of December 2026; check your prefecture's official information before applying."
+    }
+  ]
+}

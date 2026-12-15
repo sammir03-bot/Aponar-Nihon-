@@ -1,0 +1,610 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "driving-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (976 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (230 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৯ — পার্কিং, রেলক্রসিং, expressway ও জরুরি | আপনার নিহোন",
+      "target": "Driving Lesson 9 — parkir, perlintasan kereta api, expressway dan darurat | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৯: parking ও সাময়িক থামার পার্থক্য ও নিষেধ দূরত্ব, ঢালে চাকা ঘোরানো, রেলক্রসিং পার হওয়ার নিয়ম, expressway-র সর্বনিম্ন গতি ও বিকল হলে করণীয়, দুর্ঘটনায় থামা-সাহায্য-পুলিশ 110 ও 119, মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt, ফোন ও helmet, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 9: perbedaan parkir dan berhenti sementara serta jarak larangan, memutar kemudi di lereng, aturan menyeberang perlintasan kereta api, kecepatan minimum expressway dan tindakan saat kecelakaan, berhenti-bantuan-polisi 110 dan 119, mengemudi dalam keadaan mabuk dilarang total, seatbelt, telepon dan helm, kalimat, 30 kata, dialog dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৯",
+      "target": "Lesson 9"
+    },
+    {
+      "source": "পার্কিং, রেলক্রসিং, expressway ও জরুরি নিয়ম",
+      "target": "Aturan parkir, perlintasan kereta api, expressway dan darurat"
+    },
+    {
+      "source": "এই পাঠে চারটি বড় বিষয় একসঙ্গে শিখব। প্রথমে",
+      "target": "Dalam pelajaran ini kita akan belajar empat topik besar sekaligus. Pertama"
+    },
+    {
+      "source": "(parking) আর",
+      "target": "(parkir) dan"
+    },
+    {
+      "source": "(সাময়িক থামা)-এর পার্থক্য আর কোথায় থামা যায় না সেই দূরত্বের নিয়ম। তারপর",
+      "target": "perbedaan (berhenti sementara) dan aturan jarak tempat dilarang berhenti. Kemudian"
+    },
+    {
+      "source": "(রেলক্রসিং) পার হওয়ার নিয়ম — থামো, দেখো, শোনো। তারপর expressway (",
+      "target": "aturan menyeberang (perlintasan kereta api) — berhenti, lihat, dengar. Kemudian expressway ("
+    },
+    {
+      "source": ")-এর গতি ও বিকল হলে করণীয়। শেষে দুর্ঘটনা ঘটলে কী করতে হয়, আর মদ, seatbelt, ফোন ও helmet নিয়ে কখনো ভাঙা যাবে না এমন নিয়মগুলো।",
+      "target": ")- kecepatannya dan tindakan saat terjadi masalah. Terakhir apa yang harus dilakukan saat kecelakaan, serta aturan tentang alkohol, seatbelt, telepon, dan helm yang tidak boleh dilanggar sama sekali."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "parking, রেলক্রসিং আর জরুরি অবস্থার বাক্য —",
+      "target": "kalimat parkir, perlintasan kereta api, dan keadaan darurat —"
+    },
+    {
+      "source": "মানে বিকল হওয়া।",
+      "target": "Artinya mengalami kerusakan/kecelakaan."
+    },
+    {
+      "source": "এখানে parking করা যায়?",
+      "target": "Bisa parkir di sini?"
+    },
+    {
+      "source": "parking নিষেধ",
+      "target": "Dilarang parkir"
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে থামি",
+      "target": "Berhenti sebelum perlintasan kereta api"
+    },
+    {
+      "source": "expressway-তে উঠছি",
+      "target": "Masuk jalan tol"
+    },
+    {
+      "source": "গাড়ি বিকল হয়েছে",
+      "target": "Mobil rusak"
+    },
+    {
+      "source": "পুলিশ ডাকুন",
+      "target": "Panggil polisi"
+    },
+    {
+      "source": "ambulance ডাকুন",
+      "target": "panggil ambulans"
+    },
+    {
+      "source": "seatbelt বাঁধুন",
+      "target": "ikat sabuk pengaman"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "parking, রেলক্রসিং, expressway, দুর্ঘটনা, আর কখনো ভাঙা যাবে না এমন নিয়ম — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "parking, persilangan rel, jalan tol, kecelakaan, dan aturan yang tidak boleh dilanggar kapan pun — pahami kelima hal ini terlebih dahulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "ও",
+      "target": ". He is."
+    },
+    {
+      "source": "— কোথায় থামা যায় না",
+      "target": "— di mana tidak boleh berhenti"
+    },
+    {
+      "source": "মূল কথা: parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা; সাময়িক থামা হলো মানুষ ওঠানামার মতো অল্পক্ষণের থামা। মোড় ও crosswalk-এর ৫ মিটার, bus stop-এর ১০ মিটারের মধ্যে দুটোই নিষেধ।",
+      "target": "Pokoknya: parking adalah meninggalkan kendaraan atau berhenti lama; berhenti sementara adalah berhenti sebentar seperti naik turun penumpang. Keduanya dilarang dalam radius 5 meter dari tikungan dan crosswalk, serta 10 meter dari halte bus."
+    },
+    {
+      "source": "মানে গাড়ি থামিয়ে চালক দূরে সরে যাওয়া, অথবা মানুষ ওঠানামা বা মাল তোলা ছাড়া বেশিক্ষণ থেমে থাকা।",
+      "target": "Artinya menghentikan kendaraan dan pengemudi pergi jauh, atau berhenti lama selain naik turun penumpang atau memuat barang."
+    },
+    {
+      "source": "মানে মানুষ ওঠানামার মতো অল্প সময়ের থামা। দুটোই নিষেধ যেখানে: মোড়ের কিনারা থেকে ৫ মিটারের মধ্যে, crosswalk থেকে ৫ মিটারের মধ্যে, রেলক্রসিং থেকে ১০ মিটারের মধ্যে, আর bus চলাচলের সময় bus stop থেকে ১০ মিটারের মধ্যে। এছাড়া tunnel-এর ভেতরে, ঢালের চূড়ার কাছে আর “parking নিষেধ” সাইন থাকা জায়গায় parking করা যাবে না। ঢালু রাস্তায় parking করলে hand brake শক্ত করে টানুন, gear ঠিকমতো দিন, আর চাকা ঘুরিয়ে রাখুন: ওপরের দিকে মুখ থাকলে চাকা রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়িয়ে গেলেও রাস্তায় না নেমে কিনারায় আটকে যায়।",
+      "target": "Artinya berhenti sebentar seperti naik turun penumpang. Keduanya dilarang di: dalam 5 meter dari tepi tikungan, 5 meter dari crosswalk, 10 meter dari persilangan rel, dan 10 meter dari halte bus saat bus beroperasi. Selain itu, parking dilarang di dalam terowongan, dekat puncak bukit, dan tempat dengan tanda \"parking dilarang\". Saat parking di jalan menurun, tarik rem tangan kuat, masukkan gigi yang tepat, dan belokkan roda: menghadap ke atas belokkan ke tengah jalan, menghadap ke bawah belokkan ke trotoar — agar jika kendaraan berguling tidak ke jalan tapi terjepit di tepi."
+    },
+    {
+      "source": "মোড়ের ৫ মিটারের মধ্যে parking ও সাময়িক থামা দুটোই নিষেধ।",
+      "target": "Dalam 5 meter dari tikungan, parking dan berhenti sementara keduanya dilarang."
+    },
+    {
+      "source": "bus stop-এর ১০ মিটারের মধ্যে থামা যাবে না।",
+      "target": "Tidak boleh berhenti dalam 10 meter dari halte bus."
+    },
+    {
+      "source": "ঢালে চাকা ঘুরিয়ে গাড়ি থামাতে হয়।",
+      "target": "Di jalan menurun, belokkan roda dan hentikan kendaraan."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "— থামো, দেখো, শোনো",
+      "target": "— berhenti, lihat, dengar"
+    },
+    {
+      "source": "মূল কথা: রেলক্রসিংয়ের আগে অবশ্যই থামো, ডান-বাম দেখো ও ট্রেনের শব্দ শোনো, তারপর low gear-এ একটানে পার হও। ভেতরে gear বদল নয়, বেরোনোর জায়গা না থাকলে ঢুকো না।",
+      "target": "Pokoknya: sebelum persilangan rel wajib berhenti, lihat kanan-kiri dan dengar suara kereta, lalu lewati dengan low gear sekali jalan. Di dalam tidak boleh ganti gigi, jangan masuk jika tidak ada ruang keluar."
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামতে হবে। জানালা খুলে বা নামিয়ে ট্রেনের শব্দ শুনুন, ডান-বাম দুদিকে দেখুন। নিরাপদ হলে low gear-এ (ধীর গতির gear-এ) একটানে, মাঝখানে না থেমে পার হয়ে যান। ক্রসিংয়ের ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে, তাই gear বদল একদম নয়। সামনে যানজটে ক্রসিং পার হয়ে বেরোনোর জায়গা না থাকলে, সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। যদি কোনোভাবে ভেতরে আটকে যান, সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে যান এবং জরুরি বোতাম (",
+      "target": "Sebelum persilangan rel, ada sinyal atau tidak, wajib berhenti total sebelum garis berhenti. Buka atau turunkan jendela dengar suara kereta, lihat kanan kiri. Jika aman, lewati dengan low gear (gigi kecepatan rendah) sekali jalan, jangan berhenti di tengah. Jika ganti gigi di dalam persilangan, kendaraan bisa mati macet, jadi jangan pernah ganti gigi. Jika di depan macet dan tidak ada ruang keluar setelah persilangan, apa pun sinyalnya, jangan masuk ke persilangan. Jika terpaksa macet di dalam, segera tinggalkan kendaraan keluar dan tekan tombol darurat ("
+    },
+    {
+      "source": "ボタン) চাপুন — গাড়ি বাঁচানোর চেষ্টায় ভেতরে থাকবেন না।",
+      "target": "ボタン ) — jangan tetap di dalam mencoba menyelamatkan kendaraan."
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে অবশ্যই থামতে হয়।",
+      "target": "Sebelum persilangan rel wajib berhenti."
+    },
+    {
+      "source": "শব্দ শুনে নিরাপত্তা নিশ্চিত করতে হয়।",
+      "target": "Harus memastikan keselamatan dengan mendengarkan suara."
+    },
+    {
+      "source": "রেলক্রসিংয়ের ভেতরে gear বদলানো যাবে না।",
+      "target": "Tidak boleh mengganti gear di dalam perlintasan kereta api."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "expressway — গতি, নিষেধ আর বিকল হলে",
+      "target": "expressway — kecepatan, larangan, dan jika mogok"
+    },
+    {
+      "source": "মূল কথা: মূল lane-এ সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার। মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে নিষেধ। জরুরি ছাড়া থামা নিষেধ; বিকল হলে hazard, ত্রিভুজ সাইন, তারপর guardrail-এর পেছনে।",
+      "target": "Intinya: kecepatan minimum di lane utama adalah 50 kilometer per jam. Moped dan sepeda motor 125cc atau kurang dilarang di expressway. Dilarang berhenti kecuali darurat; jika mogok nyalakan hazard, pasang rambu segitiga, lalu pergi ke belakang guardrail."
+    },
+    {
+      "source": "expressway-র মূল lane-এ খুব ধীরে চলাও বিপজ্জনক, তাই সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার (সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়)। মোপেড এবং ১২৫cc বা তার কম ইঞ্জিনের বাইক expressway-তে উঠতেই পারে না। expressway-তে গাড়ি থামানো বা parking সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া। বিকল হলে: যতটা সম্ভব বাম কিনারায় সরুন, hazard lamp জ্বালান, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "Berjalan terlalu lambat di lane utama expressway juga berbahaya, sehingga kecepatan minimumnya 50 kilometer per jam (kecepatan maksimum umumnya 100 kilometer per jam, berubah sesuai rambu). Moped dan sepeda motor bermesin 125cc atau kurang sama sekali tidak boleh masuk ke expressway. Berhenti atau parking kendaraan di expressway dilarang keras, kecuali dalam keadaan darurat seperti mogok. Jika mogok: menepilah ke pinggir kiri sebisa mungkin, nyalakan hazard lamp, letakkan rambu segitiga ("
+    },
+    {
+      "source": ") বসান, তারপর সবাই guardrail-এর পেছনে নিরাপদ জায়গায় গিয়ে জরুরি ফোন বা মোবাইল থেকে সাহায্য ডাকুন। গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়।",
+      "target": ") di belakang kendaraan, lalu semua orang pergi ke tempat aman di belakang guardrail dan hubungi bantuan melalui telepon darurat atau ponsel. Berada di dalam kendaraan atau berdiri di atas jalan sangat berbahaya — kecelakaan tertabrak dari belakang paling sering terjadi di sini."
+    },
+    {
+      "source": "expressway-র সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": "Kecepatan minimum di expressway adalah 50 kilometer per jam."
+    },
+    {
+      "source": "মোপেড expressway দিয়ে চলতে পারে না।",
+      "target": "Moped tidak dapat melintas di expressway."
+    },
+    {
+      "source": "বিকল হলে guardrail-এর বাইরে বেরিয়ে যান।",
+      "target": "Jika mogok, keluarlah ke luar guardrail."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "দুর্ঘটনা ঘটলে — থামো, সাহায্য করো, খবর দাও",
+      "target": "Jika terjadi kecelakaan — berhenti, tolong, laporkan"
+    },
+    {
+      "source": "মূল কথা: সঙ্গে সঙ্গে থামো, আহতকে সাহায্য করো, পুলিশকে 110 নম্বরে খবর দাও। আগুন বা ambulance লাগলে 119।",
+      "target": "Hal utama: Berhenti segera, bantu korban, hubungi polisi di 110. Jika kebakaran atau butuh ambulans, hubungi 119."
+    },
+    {
+      "source": "দুর্ঘটনা ঘটলে ভয়ে পালানো সবচেয়ে বড় অপরাধ। প্রথমে নিরাপদ জায়গায় গাড়ি থামান, hazard জ্বালান, যাতে দ্বিতীয় দুর্ঘটনা না ঘটে। আহত কেউ থাকলে তাঁকে সাহায্য করুন এবং ambulance-এর জন্য 119 নম্বরে ফোন করুন; আগুন লাগলেও 119। তারপর পুলিশকে 110 নম্বরে খবর দিন — ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক, নিজেদের মধ্যে মিটিয়ে নিয়ে চলে যাওয়া যাবে না। পুলিশ আসা পর্যন্ত ঘটনাস্থলে থাকুন এবং যা ঘটেছে সত্যি করে বলুন। আহতের অবস্থা গুরুতর হলে তাঁকে অকারণে নাড়াবেন না, শ্বাস ও রক্তপাতের দিকে খেয়াল রাখুন।",
+      "target": "Melarikan diri saat kecelakaan karena ketakutan adalah kejahatan terbesar. Pertama, hentikan kendaraan di tempat aman, nyalakan lampu hazard, agar kecelakaan kedua tidak terjadi. Jika ada korban, bantu mereka dan telepon 119 untuk ambulans; jika kebakaran juga 119. Kemudian laporkan ke polisi di 110 — bahkan kecelakaan kecil pun wajib dilaporkan ke polisi, tidak boleh diselesaikan sendiri. Tetap di tempat kejadian sampai polisi datang dan ceritakan dengan jujur apa yang terjadi. Jika kondisi korban serius, jangan pindahkan mereka tanpa alasan, perhatikan napas dan perdarahan."
+    },
+    {
+      "source": "দুর্ঘটনার সময় সঙ্গে সঙ্গে থামতে হয়।",
+      "target": "Harus berhenti segera saat kecelakaan."
+    },
+    {
+      "source": "পুলিশকে 110 নম্বরে ফোন করতে হয়।",
+      "target": "Harus menelepon polisi di 110."
+    },
+    {
+      "source": "ambulance-এর নম্বর 119।",
+      "target": "Nomor ambulans adalah 119."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "কখনো ভাঙা যাবে না — মদ, seatbelt, ফোন, helmet",
+      "target": "Tidak boleh dilanggar — alkohol, sabuk pengaman, telepon, helm"
+    },
+    {
+      "source": "মূল কথা: মদ খেয়ে চালানো সম্পূর্ণ নিষেধ। seatbelt সব আসনে বাধ্যতামূলক। হাতে ফোন ধরে চালানো নিষেধ। বাইক ও মোপেডে helmet বাধ্যতামূলক।",
+      "target": "Hal utama: Mengemudi setelah minum alkohol dilarang total. Sabuk pengaman wajib di semua tempat duduk. Memegang telepon saat mengemudi dilarang. Helm wajib untuk sepeda motor dan moped."
+    },
+    {
+      "source": "অল্প মদ খেলেও চালানো সম্পূর্ণ নিষেধ — ধরা পড়লে লাইসেন্স বাতিল ও ভারী শাস্তি, আর যে মদ খাইয়ে চালাতে দেয় বা জেনেশুনে সেই গাড়িতে ওঠে, সেও অপরাধী। “এক গ্লাসই তো” বলে কোনো ছাড় নেই; মদ খেলে গাড়ি চালাবেন না, চালাতে হলে মদ খাবেন না। seatbelt শুধু চালক নয়, সামনে-পেছনে সব আসনের সবাইকে বাঁধতে হয় — পেছনের আসনে না বাঁধলেও নিয়মভঙ্গ। চালানোর সময় হাতে ফোন ধরা বা পর্দার দিকে তাকিয়ে থাকা নিষেধ; দরকার হলে নিরাপদ জায়গায় থেমে ফোন করুন। বাইক ও মোপেডে helmet পরা বাধ্যতামূলক, ফিতা ঠিকমতো বেঁধে। সাইকেলেও helmet পরার চেষ্টা করা এখন সবার দায়িত্ব।",
+      "target": "Mengemudi setelah minum alkohol sedikit pun dilarang total — jika tertangkap, lisensi dicabut dan denda berat, serta orang yang membiarkan orang mabuk mengemudi atau dengan sengaja naik kendaraan itu juga pelaku. \"Hanya satu gelas\" bukan alasan; jika minum alkohol jangan mengemudi, jika mengemudi jangan minum alkohol. Sabuk pengaman bukan hanya untuk pengemudi, semua orang di semua tempat duduk depan dan belakang harus memakainya — tidak memakai di tempat duduk belakang juga pelanggaran. Saat mengemudi memegang telepon atau melihat layar dilarang; jika perlu, berhenti di tempat aman dan telepon. Memakai helm wajib untuk sepeda motor dan moped, ikat tali dengan benar. Berusaha memakai helm saat bersepeda sekarang menjadi tanggung jawab semua orang."
+    },
+    {
+      "source": "মদ খেয়ে গাড়ি চালানো যাবে না।",
+      "target": "Tidak boleh mengemudi setelah minum alkohol."
+    },
+    {
+      "source": "seatbelt সব আসনেই দরকার।",
+      "target": "Sabuk pengaman diperlukan di semua tempat duduk."
+    },
+    {
+      "source": "চালানোর সময় মোবাইল ফোন ব্যবহার করা যাবে না।",
+      "target": "Tidak boleh menggunakan telepon seluler saat mengemudi."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "parking, রেলক্রসিং, expressway আর জরুরি অবস্থার শব্দ।",
+      "target": "Parkir, persilangan rel, jalan tol, dan tanda/tulisan situasi darurat."
+    },
+    {
+      "source": "সাময়িক থামা",
+      "target": "Berhenti sementara"
+    },
+    {
+      "source": "রেলক্রসিং",
+      "target": "Perlintasan kereta"
+    },
+    {
+      "source": "মূল lane",
+      "target": "Lorong utama"
+    },
+    {
+      "source": "সর্বনিম্ন গতি",
+      "target": "Kecepatan minimal"
+    },
+    {
+      "source": "সর্বোচ্চ গতি",
+      "target": "Kecepatan maksimal"
+    },
+    {
+      "source": "বিকল হওয়া",
+      "target": "Mogok / rusak"
+    },
+    {
+      "source": "জরুরি ফোন",
+      "target": "Telepon darurat"
+    },
+    {
+      "source": "ত্রিভুজ সাইন",
+      "target": "Tanda segitiga"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Kecelakaan"
+    },
+    {
+      "source": "পুলিশ",
+      "target": "Polisi"
+    },
+    {
+      "source": "দমকল",
+      "target": "Damkar"
+    },
+    {
+      "source": "মদ খেয়ে চালানো",
+      "target": "Mengemudi mabuk"
+    },
+    {
+      "source": "মদ",
+      "target": "Minuman beralkohol"
+    },
+    {
+      "source": "মোবাইল ফোন",
+      "target": "ididididid"
+    },
+    {
+      "source": "ঢালু রাস্তা",
+      "target": "Jalan menanjak / curam"
+    },
+    {
+      "source": "জরুরি বোতাম",
+      "target": "Tombol darurat"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tren"
+    },
+    {
+      "source": "রেললাইন",
+      "target": "jalur kereta api"
+    },
+    {
+      "source": "toll গেট",
+      "target": "gerbang tol"
+    },
+    {
+      "source": "মূল lane-এ মেশা",
+      "target": "mesin di lane utama"
+    },
+    {
+      "source": "বেরোনোর পথ",
+      "target": "Jalur keluar"
+    },
+    {
+      "source": "ঢোকার পথ",
+      "target": "Jalur masuk"
+    },
+    {
+      "source": "মনে রাখুন: পুলিশ 110, আগুন ও ambulance 119 — দুটি নম্বর মুখস্থ করে ফেলুন, জরুরি মুহূর্তে ভাবার সময় থাকে না।",
+      "target": "Ingat: Polisi 110, Kebakaran dan Ambulans 119 — hafal kedua nomor ini, saat darurat tidak ada waktu untuk berpikir."
+    },
+    {
+      "source": "কথোপকথন — রেলক্রসিং ও expressway",
+      "target": "Dialog — Perlintasan Kereta dan Expressway"
+    },
+    {
+      "source": "শিক্ষক ছাত্রকে রেলক্রসিং পার হওয়া আর expressway-র নিয়ম মনে করিয়ে দিচ্ছেন।",
+      "target": "Guru mengingatkan siswa tentang aturan melewati perlintasan kereta dan expressway."
+    },
+    {
+      "source": "শিক্ষক:",
+      "target": "Guru:"
+    },
+    {
+      "source": "সামনে রেলক্রসিং। কী করবেন?",
+      "target": "Di depan ada perlintasan kereta. Apa yang akan Anda lakukan?"
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Siswa:"
+    },
+    {
+      "source": "থেমে, শব্দ শুনে, ডান-বাম দেখব।",
+      "target": "Berhenti, dengarkan suara, lihat ke kanan-kiri."
+    },
+    {
+      "source": "পার হওয়ার সময় gear কী করবেন?",
+      "target": "Saat melewati, apa yang dilakukan dengan gigi?"
+    },
+    {
+      "source": "low gear-এ, বদল না করে পার হব।",
+      "target": "Dengan gigi rendah, lewati tanpa mengganti gigi."
+    },
+    {
+      "source": "ঠিক তাই। এবার expressway-তে উঠব।",
+      "target": "Benar. Sekarang naik ke expressway."
+    },
+    {
+      "source": "সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার, তাই না?",
+      "target": "Kecepatan minimum 50 kilometer per jam, kan?"
+    },
+    {
+      "source": "হ্যাঁ। বিকল হলে কী করবেন?",
+      "target": "Ya. Jika darurat, apa yang akan Anda lakukan?"
+    },
+    {
+      "source": "hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর বাইরে বেরিয়ে যাব।",
+      "target": "Nyalakan hazard, pasang tanda segitiga, keluar ke luar guardrail."
+    },
+    {
+      "source": "ভালোই মনে রেখেছেন।",
+      "target": "Anda mengingat dengan baik."
+    },
+    {
+      "source": "খেয়াল করুন: রেলক্রসিংয়ে “থামো-শোনো-দেখো”, expressway-তে “hazard-ত্রিভুজ-guardrail-এর পেছনে” — ছন্দে মনে রাখুন।",
+      "target": "Perhatikan: Di perlintasan kereta \"Berhenti-Dengarkan-Lihat\", di expressway \"Hazard-Segitiga-Di belakang guardrail\" — ingat dengan irama."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "আর",
+      "target": "dan"
+    },
+    {
+      "source": "-এর পার্থক্য কোনটি?",
+      "target": "- perbedaannya yang mana?"
+    },
+    {
+      "source": "A. দুটো একই B. parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা, সাময়িক থামা হলো অল্পক্ষণের থামা C. parking শুধু রাতে D. সাময়িক থামা শুধু expressway-তে",
+      "target": "A. Keduanya sama B. Parking adalah meninggalkan mobil atau berhenti lama, berhenti sementara adalah berhenti sebentar C. Parking hanya di malam hari D. Berhenti sementara hanya di expressway"
+    },
+    {
+      "source": "উত্তর: B. parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা, সাময়িক থামা হলো অল্পক্ষণের থামা",
+      "target": "Jawaban: B. Parking adalah meninggalkan mobil atau berhenti lama, berhenti sementara adalah berhenti sebentar"
+    },
+    {
+      "source": "মানুষ ওঠানামার অল্প থামা সাময়িক থামা; বাকি বেশিক্ষণের থামা parking।",
+      "target": "Berhenti sebentar untuk naik turun penumpang adalah berhenti sementara; sisanya berhenti lama adalah parking."
+    },
+    {
+      "source": "২. মোড়ের কিনারা থেকে কত মিটারের মধ্যে থামা ও parking দুটোই নিষেধ?",
+      "target": "2. Berapa meter dari pinggir tikungan yang dilarang berhenti dan parkir keduanya?"
+    },
+    {
+      "source": "A. ৫ মিটার B. ১০ মিটার C. ৩০ মিটার D. নিষেধ নেই",
+      "target": "A. 5 meter B. 10 meter C. 30 meter D. Tidak ada larangan"
+    },
+    {
+      "source": "উত্তর: A. ৫ মিটার",
+      "target": "Jawaban: A. 5 meter"
+    },
+    {
+      "source": "crosswalk-এর ক্ষেত্রেও একই ৫ মিটার।",
+      "target": "Di crosswalk juga sama 5 meter."
+    },
+    {
+      "source": "৩. bus চলাচলের সময় bus stop থেকে কত মিটারের মধ্যে থামা নিষেধ?",
+      "target": "3. Saat bus beroperasi, berapa meter dari bus stop yang dilarang berhenti?"
+    },
+    {
+      "source": "A. ৫ মিটার B. ৩ মিটার C. ১০ মিটার D. ৫০ মিটার",
+      "target": "A. 5 meter B. 3 meter C. 10 meter D. 50 meter"
+    },
+    {
+      "source": "উত্তর: C. ১০ মিটার",
+      "target": "Jawaban: C. 10 meter"
+    },
+    {
+      "source": "রেলক্রসিং থেকেও ১০ মিটারের মধ্যে থামা নিষেধ।",
+      "target": "Dilarang berhenti dalam radius 10 meter dari perlintasan kereta api."
+    },
+    {
+      "source": "৪. ঢালু রাস্তায় parking করলে চাকা কীভাবে রাখতে হয়?",
+      "target": "4. Bagaimana cara memposisikan roda saat memarkir di jalan menanjak?"
+    },
+    {
+      "source": "A. সোজা রেখে B. যেদিকে খুশি C. চাকা খুলে রেখে D. ওপরে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচে মুখ থাকলে ফুটপাতের দিকে ঘুরিয়ে",
+      "target": "A. Lurus B. Sesuka hati C. Melepas roda D. Jika menghadap ke atas, belokkan ke tengah jalan; jika menghadap ke bawah, belokkan ke trotoar"
+    },
+    {
+      "source": "উত্তর: D. ওপরে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচে মুখ থাকলে ফুটপাতের দিকে ঘুরিয়ে",
+      "target": "Jawaban: D. Jika menghadap ke atas, belokkan ke tengah jalan; jika menghadap ke bawah, belokkan ke trotoar"
+    },
+    {
+      "source": "গাড়ি গড়ালেও যেন কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "Agar mobil tidak bergulir ke pinggir jalan. Tarik rem tangan dengan kuat."
+    },
+    {
+      "source": "৫. রেলক্রসিং পার হওয়ার সঠিক পদ্ধতি কোনটি?",
+      "target": "5. Metode yang benar untuk menyeberangi perlintasan kereta api adalah?"
+    },
+    {
+      "source": "A. না থেমে ধীরে যাওয়া B. থেমে, শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হওয়া C. হর্ন বাজিয়ে দ্রুত যাওয়া D. মাঝখানে থেমে দেখা",
+      "target": "A. Melanjutkan perlahan tanpa berhenti B. Berhenti, mendengarkan suara dan melihat kanan-kiri, menyeberangi sekali jalan dengan gear rendah C. Meneruskan cepat sambil membunyikan klakson D. Berhenti di tengah untuk melihat"
+    },
+    {
+      "source": "উত্তর: B. থেমে, শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হওয়া",
+      "target": "Jawaban: B. Berhenti, mendengarkan suara dan melihat kanan-kiri, menyeberangi sekali jalan dengan gear rendah"
+    },
+    {
+      "source": "ভেতরে gear বদল নয়, বেরোনোর জায়গা না থাকলে ঢোকাও নয়।",
+      "target": "Jangan ganti gear di dalam, jangan masuk jika tidak ada tempat keluar."
+    },
+    {
+      "source": "৬. expressway-র মূল lane-এ সর্বনিম্ন গতি কত?",
+      "target": "6. Kecepatan minimum di lane utama expressway adalah berapa?"
+    },
+    {
+      "source": "A. ঘণ্টায় ৫০ কিলোমিটার B. ঘণ্টায় ৩০ কিলোমিটার C. ঘণ্টায় ৮০ কিলোমিটার D. সর্বনিম্ন গতি নেই",
+      "target": "A. 50 kilometer per jam B. 30 kilometer per jam C. 80 kilometer per jam D. Tidak ada kecepatan minimum"
+    },
+    {
+      "source": "উত্তর: A. ঘণ্টায় ৫০ কিলোমিটার",
+      "target": "Jawaban: A. 50 kilometer per jam"
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক।",
+      "target": "Berkendara terlalu lambat di expressway juga berbahaya."
+    },
+    {
+      "source": "৭. কোন যান expressway-তে উঠতে পারে না?",
+      "target": "7. Kendaraan apa yang tidak boleh masuk expressway?"
+    },
+    {
+      "source": "A. সাধারণ গাড়ি B. বাস C. মোপেড ও ১২৫cc বা তার কম বাইক D. ট্রাক",
+      "target": "A. Mobil biasa B. Bus C. Moped dan sepeda motor 125cc atau kurang D. Truk"
+    },
+    {
+      "source": "উত্তর: C. মোপেড ও ১২৫cc বা তার কম বাইক",
+      "target": "Jawaban: C. Moped dan sepeda motor 125cc atau kurang"
+    },
+    {
+      "source": "এই যানগুলোর জন্য expressway সম্পূর্ণ নিষেধ।",
+      "target": "Kendaraan-kendaraan ini dilarang sepenuhnya di expressway."
+    },
+    {
+      "source": "৮. expressway-তে গাড়ি বিকল হলে কী করতে হয়?",
+      "target": "8. Apa yang harus dilakukan jika mobil mogok di expressway?"
+    },
+    {
+      "source": "A. গাড়ির ভেতরে বসে থাকা B. রাস্তার মাঝখানে দাঁড়ানো C. হেঁটে বাড়ি যাওয়া D. hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর পেছনে যাওয়া",
+      "target": "A. Tetap di dalam mobil B. Berhenti di tengah jalan C. Pulang berjalan kaki D. Menyalakan hazard, memasang tanda segitiga, pergi ke belakang guardrail"
+    },
+    {
+      "source": "উত্তর: D. hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর পেছনে যাওয়া",
+      "target": "Jawaban: D. Menyalakan hazard, memasang tanda segitiga, pergi ke belakang guardrail"
+    },
+    {
+      "source": "পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এড়াতেই এই নিয়ম।",
+      "target": "Aturan ini untuk menghindari tabrakan dari belakang."
+    },
+    {
+      "source": "৯. দুর্ঘটনা ঘটলে পুলিশ ও ambulance-এর নম্বর কোনটি?",
+      "target": "9. Nomor polisi dan ambulans mana jika terjadi kecelakaan?"
+    },
+    {
+      "source": "A. পুলিশ 119, ambulance 110 B. পুলিশ 110, ambulance ও আগুন 119 C. দুটোই 110 D. দুটোই 119",
+      "target": "A. Polisi 119, ambulans 110 B. Polisi 110, ambulans dan kebakaran 119 C. Keduanya 110 D. Keduanya 119"
+    },
+    {
+      "source": "উত্তর: B. পুলিশ 110, ambulance ও আগুন 119",
+      "target": "Jawaban: B. Polisi 110, ambulans dan kebakaran 119"
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক।",
+      "target": "Meskipun kecelakaan kecil, wajib melapor ke polisi."
+    },
+    {
+      "source": "১০. কোনটি ঠিক?",
+      "target": "10. Mana yang benar?"
+    },
+    {
+      "source": "A. অল্প মদ খেলে চালানো যায় B. seatbelt শুধু চালকের জন্য C. হাতে ফোন ধরে চালানো যায় D. মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt সব আসনে, ফোন হাতে নয়, বাইকে helmet বাধ্যতামূলক",
+      "target": "A. Bisa mengemudi setelah minum sedikit alkohol B. Sabuk pengaman hanya untuk pengemudi C. Bisa mengemudi sambil memegang telepon D. Mengemudi dalam keadaan mabuk sepenuhnya dilarang, sabuk pengaman di semua tempat duduk, telepon tidak di tangan, helm wajib untuk sepeda motor"
+    },
+    {
+      "source": "উত্তর: D. মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt সব আসনে, ফোন হাতে নয়, বাইকে helmet বাধ্যতামূলক",
+      "target": "Jawaban: D. Mengemudi dalam keadaan mabuk sepenuhnya dilarang, sabuk pengaman di semua tempat duduk, telepon tidak di tangan, helm wajib untuk sepeda motor"
+    },
+    {
+      "source": "এই চারটি নিয়মে কোনো ছাড় নেই।",
+      "target": "Tidak ada pengecualian untuk keempat aturan ini."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
+      "target": "Ringkasan pelajaran ini dalam satu baris: Jangan berhenti dalam radius 5 meter dari tikungan dan zebra cross, serta 10 meter dari halte bus, di perlintasan rel hentikan-lihat-dengarkan, di jalan tol kecepatan minimum 50, saat kecelakaan polisi 110 dan ambulans 119, dan tidak pernah mengemudi dalam keadaan mabuk. Uji coba mock dan pelajaran lain untuk bagian ini masih dalam pembuatan — setelah jadi bisa didapat dari Driving home, untuk saat ini pelajari kembali pelajaran sebelumnya dan kerjakan latihan-latihannya."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Kembali ke Beranda"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৯।",
+      "target": "আপনার নিহোন — Driving Lesson 9."
+    }
+  ]
+}

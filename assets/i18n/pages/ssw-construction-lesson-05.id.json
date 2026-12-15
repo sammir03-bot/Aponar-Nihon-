@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-construction-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (755 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (320 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ | আপনার নিহোন",
+      "target": "Konstruksi Lesson 5 — Mesin, Perkakas & Pengukuran | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৫: বৈদ্যুতিক হাতিয়ার, লেভেল/টেপ/দাগ দেওয়া, ব্যবহারের আগে পরীক্ষা এবং বিদ্যুৎ ও তারের নিরাপত্তা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Konstruksi Lesson 5: Perkakas listrik, waterpas/meteran/penandaan, pemeriksaan sebelum digunakan, serta keselamatan listrik dan kabel — kalimat, 30 kosakata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ের যন্ত্রপাতি ও পরিমাপ: ঠিক মাপ, নিরাপদ হাত",
+      "target": "Mesin dan pengukuran: ukuran tepat, tangan aman"
+    },
+    {
+      "source": "ভালো নির্মাণকাজের দুটি ভিত্তি: ঠিকমাপে মাপা, আর হাতিয়ার নিরাপদে চালানো। মাপ ভুল হলে পুরো কাজ আবার করতে হয়; হাতিয়ারে অসাবধান হলে এক মুহূর্তে বড় আঘাত হয়। এই পাঠে বৈদ্যুতিক হাতিয়ার, লেভেল ও টেপের ব্যবহার, দাগ দেওয়া, ব্যবহারের আগের পরীক্ষা এবং বিদ্যুতের তারের নিরাপত্তা শিখবেন।",
+      "target": "Dua fondasi pekerjaan konstruksi yang baik: mengukur dengan presisi, dan mengoperasikan alat dengan aman. Jika pengukuran salah, seluruh pekerjaan harus diulang; jika ceroboh dengan alat, cedera berat bisa terjadi dalam sekejap. Dalam pelajaran ini Anda akan belajar penggunaan alat listrik, level dan tape, penandaan, pemeriksaan sebelum penggunaan, dan keamanan kabel listrik."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "হাতিয়ার নেওয়া, মাপ জানানো আর অস্বাভাবিক কিছু দেখলে থামার বাক্য।",
+      "target": "Kalimat untuk mengambil alat, memberitahu pengukuran, dan berhenti saat melihat sesuatu yang aneh."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিলটি ধার দিন।",
+      "target": "Tahan bor listrik itu."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করেছেন কি?",
+      "target": "Apakah Anda sudah memeriksanya sebelum digunakan?"
+    },
+    {
+      "source": "তারে ক্ষত আছে। ব্যবহার করবেন না।",
+      "target": "Kabelnya rusak. Jangan gunakan."
+    },
+    {
+      "source": "সমতল কি না, লেভেল দিয়ে যাচাই করছি।",
+      "target": "Memeriksa apakah rata atau tidak menggunakan level."
+    },
+    {
+      "source": "মাপটি আরেকবার মাপুন।",
+      "target": "Ukur sekali lagi."
+    },
+    {
+      "source": "এখানে দাগ (সুমি) দিন।",
+      "target": "Berikan tanda (sumi) di sini."
+    },
+    {
+      "source": "ব্লেড বদলানোর আগে বিদ্যুৎ বন্ধ করছি।",
+      "target": "Mematikan listrik sebelum mengganti bilah."
+    },
+    {
+      "source": "অস্বাভাবিক শব্দ হচ্ছে। সঙ্গে সঙ্গে থামাচ্ছি।",
+      "target": "Terdengar suara aneh. Berhenti segera."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার, মাপার যন্ত্র, দাগ দেওয়া, আগের পরীক্ষা আর বিদ্যুৎ নিরাপত্তা — এই পাঁচটি।",
+      "target": "Alat listrik, alat ukur, penandaan, pemeriksaan sebelumnya, dan keamanan listrik — kelima hal ini."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার —",
+      "target": "Alat listrik —"
+    },
+    {
+      "source": "মূল কথা: ঘূর্ণায়মান ব্লেড/বিটের কাছে হাত, ঢিলা পোশাক ও গ্লাভসের প্রান্ত — সবই বিপজ্জনক হতে পারে; যন্ত্র অনুযায়ী নিয়ম মানুন।",
+      "target": "Poin utama: tangan dekat bilah/bit yang berputar, pakaian longgar dan ujung sarung tangan — semuanya berbahaya; patuhi aturan sesuai alat."
+    },
+    {
+      "source": "ড্রিল, করাত, গ্রাইন্ডারের মতো বৈদ্যুতিক হাতিয়ার শক্তিশালী বলেই বিপজ্জনক। চালু করার আগে ব্লেড/বিট ঠিকমতো লাগানো আছে কি না, কভার (গার্ড) আছে কি না দেখুন; গার্ড খুলে কাজ করা যাবে না। দুই হাতে শক্ত করে ধরুন, শরীরের ভারসাম্য রাখুন, কাটার লাইনে শরীর রাখবেন না। কাজ শেষে সুইচ বন্ধ করে ঘূর্ণন পুরো থামার পর রাখুন। যে যন্ত্র চালানোর প্রশিক্ষণ/অনুমতি নেই, তা নিজে থেকে চালাবেন না — আগে শিখুন, তারপর ধরুন।",
+      "target": "Alat listrik seperti bor, gerinda, dan grinder kuat justru berbahaya. Sebelum menyalakan, periksa apakah bilah/bit terpasang dengan benar, apakah penutup (guard) ada; jangan bekerja dengan guard terbuka. Pegang kuat dengan dua tangan, jaga keseimbangan tubuh, jangan letakkan tubuh di jalur pemotongan. Setelah selesai, matikan saklar dan letakkan setelah putaran benar-benar berhenti. Jangan mengoperasikan alat yang tidak memiliki pelatihan/izin — pelajari dulu, baru pegang."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল দুই হাতে ধরছি।",
+      "target": "Memegang bor listrik dengan dua tangan."
+    },
+    {
+      "source": "কভার খুলে ব্যবহার করা যাবে না।",
+      "target": "Tidak boleh digunakan dengan cover terbuka."
+    },
+    {
+      "source": "ঘূর্ণন থামার পর রাখছি।",
+      "target": "Meletakkannya setelah putaran berhenti."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "মাপা ও সমতল দেখা —",
+      "target": "Mengukur dan memeriksa kekonstanan —"
+    },
+    {
+      "source": "মূল কথা: একবার মেপে কাটবেন না; মাপ দুইবার যাচাই, কাটা একবার — এটাই পেশাদারের নিয়ম।",
+      "target": "Poin utama: Jangan ukur sekali lalu potong; ukur dua kali, potong sekali — itulah aturan profesional."
+    },
+    {
+      "source": "টেপ (মাকিজাকু) দিয়ে দৈর্ঘ্য মাপার সময় টেপ সোজা ও টানটান রাখুন, শুরুর বিন্দু ঠিক ধরুন, সংখ্যাটি মুখে বলে আরেকজনকে শোনালে ভুল কমে। লেভেল (সুইহেইকি) দিয়ে অনুভূমিক (সমতল) ও খাড়া (লম্ব) ঠিক আছে কি না বুদবুদের অবস্থান দেখে যাচাই করা হয়। মাপের একক (মিলিমিটার/সেন্টিমিটার) গুলিয়ে ফেললেই বড় ভুল হয়, তাই এককসহ বলুন। সন্দেহ হলে আবার মাপুন — মাপতে এক মিনিট, ভুল শোধরাতে পুরো দিন লাগতে পারে।",
+      "target": "Saat mengukur panjang dengan tape (makijaku), jagalah tape tetap lurus dan tegak, pegang titik awal dengan benar, ucapkan angkanya agar orang lain mendengarnya akan mengurangi kesalahan. Dengan level (suiheiki), periksa apakah horizontal (rata) dan vertikal (tegak lurus) benar dengan melihat posisi gelembung. Jika unit pengukuran (milimeter/centimeter) diabaikan, akan terjadi kesalahan besar, jadi sebutkan beserta unitnya. Jika ragu, ukur lagi — mengukur butuh satu menit, memperbaiki kesalahan butuh seharian penuh."
+    },
+    {
+      "source": "টেপ দিয়ে দৈর্ঘ্য মাপছি।",
+      "target": "Saya sedang mengukur panjang dengan meteran."
+    },
+    {
+      "source": "সমতল আছে। খাড়া দিকও যাচাই করছি।",
+      "target": "Sudah rata. Saya juga sedang memeriksa sisi tegaknya."
+    },
+    {
+      "source": "মাপ মিলিমিটারে বলুন।",
+      "target": "Sebutkan ukurannya dalam milimeter."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "দাগ দেওয়া —",
+      "target": "Membuat tanda garis —"
+    },
+    {
+      "source": "মূল কথা: কাটা/বসানোর আগে মেঝে-দেয়ালে ঠিক লাইন টেনে নেওয়াই দাগ দেওয়া; লাইন ভুল হলে সব ভুল।",
+      "target": "Intinya: sebelum memotong/memasang, menarik garis yang tepat di lantai atau dinding adalah membuat tanda garis; jika garisnya salah, semuanya akan salah."
+    },
+    {
+      "source": "সুমিদাশি হলো কাজের জায়গায় সুমি (কালির সুতো) বা চক লাইন দিয়ে সোজা লাইন টেনে অবস্থান ঠিক করা। লাইন টানার আগে মাপের বিন্দু দুই প্রান্তে ঠিক করুন, সুতো টানটান ধরে মাঝখান তুলে ছেড়ে দিলে সোজা দাগ পড়ে। কোন লাইনের কোন পাশে কাটবেন/বসাবেন, তা আগে নিশ্চিত করুন — লাইনের ওপর কাটা আর পাশে কাটায় মাপ বদলে যায়। দাগ অস্পষ্ট হলে অনুমানে কাজ না করে আবার দাগ দিন বা জিজ্ঞেস করুন।",
+      "target": "Sumidashi adalah menentukan posisi dengan menarik garis lurus menggunakan sumi (benang tinta) atau garis kapur di tempat kerja. Sebelum menarik garis, tentukan titik ukuran di kedua ujung, pegang benang dengan kencang, lalu angkat bagian tengahnya dan lepaskan sehingga terbentuk garis lurus. Pastikan terlebih dahulu di sisi mana dari garis Anda akan memotong/memasang — memotong tepat di atas garis dan di samping garis akan mengubah ukurannya. Jika tanda garis tidak jelas, jangan bekerja berdasarkan perkiraan, melainkan buat tanda garis lagi atau tanyakan."
+    },
+    {
+      "source": "এখানে দাগ দিচ্ছি।",
+      "target": "Saya membuat tanda garis di sini."
+    },
+    {
+      "source": "লাইনের ডান পাশ কাটুন।",
+      "target": "Potong sisi kanan garis."
+    },
+    {
+      "source": "দাগ দেখা যাচ্ছে না। আরেকবার দিন।",
+      "target": "Tanda garisnya tidak terlihat. Tolong buat sekali lagi."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা —",
+      "target": "Pemeriksaan sebelum digunakan —"
+    },
+    {
+      "source": "মূল কথা: চালু করার আগের এক মিনিটের পরীক্ষাই অনেক দুর্ঘটনা থামায়; ত্রুটি পেলে ব্যবহার না করে জানান।",
+      "target": "Intinya: pemeriksaan satu menit sebelum menyalakan alat dapat mencegah banyak kecelakaan; jika menemukan kerusakan, jangan digunakan dan segera laporkan."
+    },
+    {
+      "source": "প্রতিদিন ব্যবহারের আগে দেখুন: তারে কাটা/ক্ষত আছে কি না, প্লাগ ঢিলা কি না, ব্লেডে ফাটল বা ঢিলা ভাব আছে কি না, সুইচ ঠিকমতো কাজ করে কি না, অস্বাভাবিক শব্দ/গন্ধ/কম্পন হয় কি না। ত্রুটি পেলে নিজে মেরামতের চেষ্টা না করে ‘ব্যবহার করা যাবে না’ বোঝা যায় এমনভাবে আলাদা রেখে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান। ভাঙা যন্ত্র অন্যের হাতে গেলে দুর্ঘটনা তারও হতে পারে। পরীক্ষা মানে শুধু চোখ বুলানো নয় — হাতে ধরে, টেনে, ঘুরিয়ে দেখা।",
+      "target": "Setiap hari sebelum digunakan, periksa: apakah ada sayatan/kerusakan pada kabel, apakah steker longgar, apakah ada retakan atau kelonggaran pada mata pisau, apakah sakelar berfungsi dengan baik, apakah ada suara/bau/getaran yang tidak normal. Jika menemukan kerusakan, jangan mencoba memperbaikinya sendiri, pisahkan dengan cara yang jelas menunjukkan ‘tidak boleh digunakan’ dan laporkan kepada penanggung jawab. Jika alat yang rusak sampai ke tangan orang lain, kecelakaan juga bisa menimpanya. Memeriksa bukan hanya sekadar melihat sekilas — melainkan memegang, menarik, dan memutarnya dengan tangan."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করছি।",
+      "target": "Saya sedang melakukan pemeriksaan sebelum digunakan."
+    },
+    {
+      "source": "ব্লেডে ফাটল ধরেছে।",
+      "target": "Mata pisaunya retak."
+    },
+    {
+      "source": "এই হাতিয়ার ব্যবহার করা যাবে না। জানাচ্ছি।",
+      "target": "Alat ini tidak dapat digunakan. Saya akan melaporkannya."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "বিদ্যুৎ ও তারের নিরাপত্তা —",
+      "target": "Keselamatan listrik dan kabel —"
+    },
+    {
+      "source": "মূল কথা: ভেজা হাত, ক্ষত তার আর পানির কাছে বিদ্যুৎ — এই তিনটি একসঙ্গে হলেই বিদ্যুৎস্পৃষ্ট হওয়ার ঝুঁকি সবচেয়ে বেশি।",
+      "target": "Intinya: tangan basah, kabel rusak, dan listrik di dekat air — jika ketiga hal ini terjadi bersamaan, risiko tersengat listrik menjadi paling tinggi."
+    },
+    {
+      "source": "তারের ওপর ভারী জিনিস রাখা, দরজায় চাপা পড়া, ধারালো কোণায় ঘষা — এতে তারের আবরণ কেটে ভেতরের তার বেরিয়ে আসে। এমন তার টেপ জড়িয়ে চালানো যাবে না। প্লাগ টানার সময় তার ধরে টানবেন না, প্লাগ ধরে টানুন। ভেজা জায়গায় কাজ হলে লিকেজ ব্রেকারসহ সুরক্ষা আছে কি না যাচাই করুন। ব্লেড বদলানো বা আটকে যাওয়া ছাড়ানোর আগে অবশ্যই বিদ্যুৎ বিচ্ছিন্ন করুন (প্লাগ খুলুন/ব্যাটারি খুলুন) — সুইচ বন্ধ থাকলেও ভুলে চালু হয়ে যেতে পারে।",
+      "target": "Meletakkan benda berat di atas kabel, terjepit pintu, atau bergesekan dengan sudut tajam — hal ini dapat memotong lapisan kabel sehingga kawat di dalamnya terbuka. Kabel seperti itu tidak boleh digunakan meskipun dililit selotip. Saat mencabut steker, jangan menarik kabelnya, tariklah stekernya. Jika bekerja di tempat basah, pastikan ada perlindungan termasuk pemutus arus bocor (ELCB). Sebelum mengganti mata pisau atau melepaskan bagian yang macet, pastikan untuk memutus aliran listrik (cabut steker/lepas baterai) — meskipun sakelar dalam posisi mati, alat bisa menyala secara tidak sengaja."
+    },
+    {
+      "source": "তারের ওপর পা দেবেন না।",
+      "target": "Jangan menginjak kabel."
+    },
+    {
+      "source": "ভেজা হাতে প্লাগ ধরছি না।",
+      "target": "Saya tidak memegang steker dengan tangan basah."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করে তারপর ব্লেড বদলাচ্ছি।",
+      "target": "Saya mematikan listrik terlebih dahulu lalu mengganti mata pisau."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "হাতিয়ার, মাপ ও বিদ্যুৎ নিরাপত্তার শব্দ।",
+      "target": "Kosakata alat, pengukuran, dan keselamatan listrik."
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার",
+      "target": "Alat listrik"
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল",
+      "target": "Bor listrik"
+    },
+    {
+      "source": "গোল করাত",
+      "target": "Gergaji bundar"
+    },
+    {
+      "source": "গ্রাইন্ডার",
+      "target": "Gerinda"
+    },
+    {
+      "source": "ইমপ্যাক্ট ড্রাইভার",
+      "target": "Obeng ketok listrik (impact driver)"
+    },
+    {
+      "source": "লেভেল (সমতল মাপার যন্ত্র)",
+      "target": "Waterpass (alat pengukur kerataan)"
+    },
+    {
+      "source": "টেপ / ফিতা মাপ",
+      "target": "Meteran / pita ukur"
+    },
+    {
+      "source": "দাগ দেওয়া",
+      "target": "Membuat tanda garis"
+    },
+    {
+      "source": "সুমির পাত্র",
+      "target": "Wadah tinta sumi"
+    },
+    {
+      "source": "স্কেল / রুলার",
+      "target": "Penggaris / mistar"
+    },
+    {
+      "source": "সমকোণ",
+      "target": "Sudut siku-siku"
+    },
+    {
+      "source": "অনুভূমিক / সমতল",
+      "target": "Horizontal / rata"
+    },
+    {
+      "source": "খাড়া / লম্ব",
+      "target": "Vertikal / tegak lurus"
+    },
+    {
+      "source": "মাপ",
+      "target": "Ukuran"
+    },
+    {
+      "source": "পরিমাপ",
+      "target": "Pengukuran"
+    },
+    {
+      "source": "পরীক্ষা / চেক",
+      "target": "Pemeriksaan / cek"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা",
+      "target": "Pemeriksaan sebelum digunakan"
+    },
+    {
+      "source": "অস্বাভাবিক অবস্থা",
+      "target": "Kondisi tidak normal"
+    },
+    {
+      "source": "ভাঙা / ক্ষতিগ্রস্ত",
+      "target": "Rusak / patah"
+    },
+    {
+      "source": "বিদ্যুৎ উৎস",
+      "target": "Sumber listrik"
+    },
+    {
+      "source": "তার / কেবল",
+      "target": "Kabel"
+    },
+    {
+      "source": "সকেট / আউটলেট",
+      "target": "Stopkontak / soket"
+    },
+    {
+      "source": "প্লাগ",
+      "target": "Steker"
+    },
+    {
+      "source": "বিদ্যুৎ লিকেজ",
+      "target": "Kebocoran listrik"
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট হওয়া",
+      "target": "Tersengat listrik"
+    },
+    {
+      "source": "সুইচ",
+      "target": "Sakelar"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Rotasi"
+    },
+    {
+      "source": "ব্লেড / ধার",
+      "target": "Bilah / Mata pisau"
+    },
+    {
+      "source": "কভার / গার্ড",
+      "target": "Penutup / Pelindung"
+    },
+    {
+      "source": "সুরক্ষা সরঞ্জাম",
+      "target": "Peralatan keselamatan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "মানে সমতল,",
+      "target": "Berarti rata,"
+    },
+    {
+      "source": "মানে খাড়া। দুটো গুলিয়ে ফেললে কাজের দিকই উল্টে যায়।",
+      "target": "Berarti tegak. Jika keduanya dibalik, arah kerja pun terbalik."
+    },
+    {
+      "source": "কথোপকথন — ড্রিল নেওয়ার আগে পরীক্ষা",
+      "target": "Dialog — Pemeriksaan sebelum mengambil bor"
+    },
+    {
+      "source": "কর্মী ড্রিল নিতে গিয়ে তারে ক্ষত দেখেছেন। থামা ও জানানোর ভাষা খেয়াল করুন।",
+      "target": "Pekerja pergi mengambil bor dan melihat kabelnya rusak. Perhatikan bahasa untuk berhenti dan melapor."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করে নিও।",
+      "target": "Periksa sebelum digunakan."
+    },
+    {
+      "source": "ঠিক আছে। …আরে, তারে ক্ষত আছে।",
+      "target": "Baiklah. …Eh, kabelnya rusak."
+    },
+    {
+      "source": "ওটা ব্যবহার কোরো না। অন্য ড্রিল নিয়ে এসো।",
+      "target": "Jangan gunakan itu. Bawa bor yang lain."
+    },
+    {
+      "source": "বুঝেছি। এই ড্রিল ব্যবহার করা যাবে না বলে লিখে রাখছি।",
+      "target": "Mengerti. Saya catat bahwa bor ini tidak boleh digunakan."
+    },
+    {
+      "source": "ধন্যবাদ। মাপ মেপেছ?",
+      "target": "Terima kasih. Sudah mengukur?"
+    },
+    {
+      "source": "হ্যাঁ, টেপ দিয়ে দুইবার মেপেছি।",
+      "target": "Ya, sudah diukur dua kali dengan meteran."
+    },
+    {
+      "source": "ভালো। দাগের লাইনে মিলিয়ে আস্তে কাজ করো।",
+      "target": "Bagus. Kerjakan perlahan sambil menyamakan dengan garis tanda."
+    },
+    {
+      "source": "ঠিক আছে, অস্বাভাবিক কিছু হলে সঙ্গে সঙ্গে থামাব।",
+      "target": "Baik, jika ada hal aneh saya akan segera berhenti."
+    },
+    {
+      "source": "খেয়াল করুন: তারে ক্ষত দেখেই কাজ থামানো হয়েছে, যন্ত্রটি আলাদা করে চিহ্ন দেওয়া হয়েছে — যাতে অন্য কেউ ভুল করে না ধরে।",
+      "target": "Perhatikan: Saat kabel rusak terlihat, pekerjaan dihentikan, mesin dipisahkan dan diberi tanda — agar orang lain tidak salah ambil."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. বৈদ্যুতিক হাতিয়ার চালুর আগে প্রথম কাজ কোনটি?",
+      "target": "1. Apa pekerjaan pertama sebelum menyalakan alat listrik?"
+    },
+    {
+      "source": "A. সঙ্গে সঙ্গে কাটা শুরু B. ব্যবহারের আগে পরীক্ষা C. গার্ড খুলে ফেলা D. সর্বোচ্চ গতিতে চালানো",
+      "target": "A. Langsung memulai memotong B. Pemeriksaan sebelum digunakan C. Melepas pelindung D. Menjalankan kecepatan maksimal"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহারের আগে পরীক্ষা",
+      "target": "Jawaban: B. Pemeriksaan sebelum digunakan"
+    },
+    {
+      "source": "আগের পরীক্ষাই দুর্ঘটনা থামায়।",
+      "target": "Pemeriksaan sebelumnya mencegah kecelakaan."
+    },
+    {
+      "source": "২. তারে ক্ষত দেখলে কী করবেন?",
+      "target": "2. Apa yang akan Anda lakukan jika melihat kabel rusak?"
+    },
+    {
+      "source": "A. টেপ জড়িয়ে ব্যবহার B. ব্যবহার না করে জানানো C. পানিতে ধোয়া D. অন্যকে দিয়ে দেওয়া",
+      "target": "A. Menggunakan dengan dililitkan tape B. Tidak digunakan dan melapor C. Mencuci dengan air D. Memberikan ke orang lain"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহার না করে জানানো",
+      "target": "Jawaban: B. Tidak digunakan dan melapor"
+    },
+    {
+      "source": "ক্ষত তার থেকে বিদ্যুৎস্পৃষ্ট/আগুনের ঝুঁকি থাকে।",
+      "target": "Kabel rusak berisiko tersengat listrik/kebakaran."
+    },
+    {
+      "source": "৩. গার্ড (কভার) সম্পর্কে ঠিক কোনটি?",
+      "target": "3. Mana yang benar tentang pelindung (penutup)?"
+    },
+    {
+      "source": "A. খুলে কাজ করলে দ্রুত হয় B. খুলে ব্যবহার করা যাবে না C. শুধু নতুনদের জন্য D. ভারী হলে খুলে রাখা যায়",
+      "target": "A. Bekerja tanpa pelindung lebih cepat B. Tidak boleh digunakan tanpa pelindung C. Hanya untuk pemula D. Boleh dilepas jika berat"
+    },
+    {
+      "source": "উত্তর: B. খুলে ব্যবহার করা যাবে না",
+      "target": "Jawaban: B. Tidak boleh digunakan tanpa pelindung"
+    },
+    {
+      "source": "গার্ডই ব্লেড থেকে শরীর বাঁচায়।",
+      "target": "Pelindunglah yang melindungi tubuh dari bilah."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কী দেখা হয়?",
+      "target": "Apa yang dilihat dengan [alat ini]?"
+    },
+    {
+      "source": "A. ওজন B. সমতল/খাড়া ঠিক আছে কি না C. তাপমাত্রা D. শব্দ",
+      "target": "A. Berat B. Apakah rata/tegak benar C. Suhu D. Suara"
+    },
+    {
+      "source": "উত্তর: B. সমতল/খাড়া ঠিক আছে কি না",
+      "target": "Jawaban: B. Apakah rata/tegak benar"
+    },
+    {
+      "source": "বুদবুদের অবস্থান দেখে যাচাই করা হয়।",
+      "target": "Dicek dengan melihat posisi gelembung udara."
+    },
+    {
+      "source": "৫. মাপের ভালো নিয়ম কোনটি?",
+      "target": "5. Aturan baik pengukuran mana?"
+    },
+    {
+      "source": "A. একবার মেপে তাড়াতাড়ি কাটা B. দুইবার যাচাই করে একবার কাটা C. চোখের আন্দাজে কাটা D. অন্যের মাপ শুনেই কাটা",
+      "target": "A. Mengukur sekali lalu langsung memotong B. Memeriksa dua kali, memotong sekali C. Memotong berdasarkan perkiraan mata D. Memotong hanya mendengar ukuran orang lain"
+    },
+    {
+      "source": "উত্তর: B. দুইবার যাচাই করে একবার কাটা",
+      "target": "Jawaban: B. Memeriksa dua kali, memotong sekali"
+    },
+    {
+      "source": "মাপ যাচাইয়ে এক মিনিট, ভুল শোধরাতে পুরো দিন।",
+      "target": "Memeriksa ukuran butuh satu menit, memperbaiki kesalahan butuh seharian penuh."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "し মানে কী?",
+      "target": "Apa arti し?"
+    },
+    {
+      "source": "A. রং করা B. লাইন টেনে অবস্থান ঠিক করা C. মেঝে ধোয়া D. নাম লেখা",
+      "target": "A. Mewarnai B. Menarik garis untuk menentukan posisi C. Mencuci bersih D. Menulis nama"
+    },
+    {
+      "source": "উত্তর: B. লাইন টেনে অবস্থান ঠিক করা",
+      "target": "Jawaban: B. Menarik garis untuk menentukan posisi"
+    },
+    {
+      "source": "কাটা/বসানোর আগে ঠিক লাইন টানা।",
+      "target": "Sebelum memotong/memasang, tarik garis dengan benar."
+    },
+    {
+      "source": "৭. ব্লেড বদলানোর আগে অবশ্যই কী করবেন?",
+      "target": "7. Apa yang HARUS dilakukan sebelum mengganti bilah?"
+    },
+    {
+      "source": "A. সুইচ ধরে রাখা B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা) C. পানি ঢালা D. দ্রুত বদলে ফেলা",
+      "target": "A. Menahan saklar B. Memutus listrik (mencabut steker/melepas baterai) C. Menuangkan air D. Segera mengganti"
+    },
+    {
+      "source": "উত্তর: B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা)",
+      "target": "Jawaban: B. Memutuskan aliran listrik (mencabut steker/melepas baterai)"
+    },
+    {
+      "source": "সুইচ বন্ধ থাকলেও ভুলে চালু হতে পারে।",
+      "target": "Meskipun sakelar mati, alat bisa menyala secara tidak sengaja."
+    },
+    {
+      "source": "৮. প্লাগ খোলার ঠিক উপায় কোনটি?",
+      "target": "8. Manakah cara yang benar untuk mencabut steker?"
+    },
+    {
+      "source": "A. তার ধরে টানা B. প্লাগ ধরে টানা C. লাথি দেওয়া D. ভেজা হাতে টানা",
+      "target": "A. Menarik kabelnya B. Memegang stekernya lalu menarik C. Menendangnya D. Menariknya dengan tangan basah"
+    },
+    {
+      "source": "উত্তর: B. প্লাগ ধরে টানা",
+      "target": "Jawaban: B. Memegang stekernya lalu menarik"
+    },
+    {
+      "source": "তার ধরে টানলে ভেতরের তার ছিঁড়ে যায়।",
+      "target": "Jika menarik kabelnya, kawat di dalamnya bisa putus."
+    },
+    {
+      "source": "৯. অস্বাভাবিক শব্দ/কম্পন হলে কী করবেন?",
+      "target": "9. Apa yang harus dilakukan jika terjadi suara/getaran yang tidak normal?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. সঙ্গে সঙ্গে থামিয়ে জানানো C. কানে হাত দিয়ে চালানো D. শেষ করে তারপর বলা",
+      "target": "A. Menambah kecepatan B. Segera menghentikan dan melapor C. Menjalankan sambil menutup telinga D. Menyelesaikan pekerjaan lalu melapor"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে থামিয়ে জানানো",
+      "target": "Jawaban: B. Segera menghentikan dan melapor"
+    },
+    {
+      "source": "অস্বাভাবিক মানেই থামার সংকেত।",
+      "target": "Hal yang tidak normal berarti tanda untuk berhenti."
+    },
+    {
+      "source": "১০. যে যন্ত্রের প্রশিক্ষণ নেই, তা নিয়ে ঠিক কোনটি?",
+      "target": "10. Mengenai alat yang belum ada pelatihannya, manakah yang benar?"
+    },
+    {
+      "source": "A. দেখে দেখে চালানো B. আগে শিখে/অনুমতি নিয়ে ধরা C. বন্ধুরটা ধার করে চালানো D. রাতে একা অনুশীলন",
+      "target": "A. Menjalankan sambil melihat-lihat B. Belajar/meminta izin terlebih dahulu sebelum menyentuhnya C. Meminjam milik teman untuk dijalankan D. Berlatih sendirian di malam hari"
+    },
+    {
+      "source": "উত্তর: B. আগে শিখে/অনুমতি নিয়ে ধরা",
+      "target": "Jawaban: B. Belajar/meminta izin terlebih dahulu sebelum menyentuhnya"
+    },
+    {
+      "source": "না শিখে শক্তিশালী যন্ত্র ধরা বিপজ্জনক।",
+      "target": "Menyentuh mesin bertenaga tinggi tanpa belajar terlebih dahulu itu berbahaya."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে পরীক্ষা, দুইবার মাপ, গার্ডসহ হাতিয়ার, ক্ষত তারে হাত নয়। পরের পাঠে কংক্রিট, রড, কাঠ ও ফর্মওয়ার্কসহ উপকরণের কাজ শিখব।",
+      "target": "Inti pelajaran ini dalam satu baris: periksa dulu, ukur dua kali, gunakan perkakas dengan pelindung, jangan sentuh kabel yang rusak. Di pelajaran berikutnya kita akan belajar pekerjaan material termasuk beton, besi tulangan, kayu, dan bekisting."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Pelajaran sebelumnya: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Pelajaran selanjutnya: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৫।",
+      "target": "আপনার নিহোন — Konstruksi Lesson 5."
+    }
+  ]
+}

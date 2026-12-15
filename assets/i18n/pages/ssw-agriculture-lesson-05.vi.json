@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-agriculture-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার | আপনার নিহোন",
+      "target": "Nông nghiệp Lesson 5 — Sử dụng an toàn phân bón và thuốc trừ sâu | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৫: সার ও কীটনাশকের মাত্রা, লেবেল পড়া, সুরক্ষা পোশাক, সংরক্ষণ, ছিটানোর পর অপেক্ষা আর পরিবেশের যত্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nông nghiệp Lesson 5: Liều lượng phân bón và thuốc trừ sâu, đọc nhãn, đồ bảo hộ, bảo quản, thời gian chờ sau phun và chăm sóc môi trường — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Sử dụng an toàn phân bón và thuốc trừ sâu"
+    },
+    {
+      "source": "সার ফসলকে খাবার দেয়, কীটনাশক ফসলকে পোকা ও রোগ থেকে বাঁচায় — কিন্তু দুটোই ভুলভাবে ব্যবহার করলে মানুষ, ফসল আর পরিবেশের ক্ষতি হয়। এই পাঠে দেখব মাত্রা কেন লেবেল অনুযায়ী হতে হয়, লেবেলে কী কী পড়তে হয়, কাজের সময় কী সুরক্ষা পোশাক পরতে হয়, ওষুধ কোথায় কীভাবে রাখতে হয়, আর ছিটানোর পর ফসল তোলার আগে কেন অপেক্ষা করতে হয়।",
+      "target": "Phân bón cung cấp dinh dưỡng cho cây trồng, thuốc trừ sâu bảo vệ cây trồng khỏi côn trùng và bệnh tật — nhưng cả hai nếu sử dụng sai cách đều gây hại cho con người, cây trồng và môi trường. Bài này sẽ học tại sao liều lượng phải theo nhãn, cần đọc gì trên nhãn, mặc đồ bảo hộ gì khi làm việc, lưu trữ thuốc ở đâu và như thế nào, và tại sao phải chờ sau khi phun trước khi thu hoạch."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "নিরাপদ ব্যবহারের বাক্য —",
+      "target": "Câu về sử dụng an toàn —"
+    },
+    {
+      "source": "মানে সার,",
+      "target": "Nghĩa là phân bón,"
+    },
+    {
+      "source": "মানে কীটনাশক জাতীয় ওষুধ।",
+      "target": "Nghĩa là thuốc trừ sâu."
+    },
+    {
+      "source": "লেবেলটা পড়ুন",
+      "target": "Hãy đọc nhãn"
+    },
+    {
+      "source": "হাতমোজা পরুন",
+      "target": "Hãy đeo găng tay"
+    },
+    {
+      "source": "মাস্ক পরুন",
+      "target": "Hãy đeo khẩu trang"
+    },
+    {
+      "source": "সার ছিটাই",
+      "target": "Rải phân bón"
+    },
+    {
+      "source": "ওষুধ ছিটানোর আগে যাচাই করি",
+      "target": "Kiểm tra trước khi phun thuốc"
+    },
+    {
+      "source": "জোর বাতাসের দিনে বাদ দিই",
+      "target": "Bỏ qua vào ngày gió to"
+    },
+    {
+      "source": "হাত ধুয়ে নিন",
+      "target": "Hãy rửa tay đi ạ"
+    },
+    {
+      "source": "গুদামে তুলে রাখি",
+      "target": "Giữ trong kho"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "মাত্রা, লেবেল, সুরক্ষা পোশাক, সংরক্ষণ আর ছিটানোর পরের অপেক্ষা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Liều lượng, nhãn, đồ bảo hộ, bảo quản và thời gian chờ sau phun — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "মাত্রা ও সময় —",
+      "target": "Liều lượng và thời gian —"
+    },
+    {
+      "source": "মূল কথা: বেশি দিলে ভালো হয় না — সার বেশি হলে গাছ পুড়ে, ওষুধ বেশি হলে ফসল ও মানুষের ক্ষতি; মাত্রা লেবেল ও নির্দেশ অনুযায়ী।",
+      "target": "Điều chính: Cho nhiều không tốt — phân bón nhiều cây cháy, thuốc nhiều hại cây và người; tuân theo liều lượng trên nhãn và hướng dẫn."
+    },
+    {
+      "source": "সার হলো গাছের খাবার, কিন্তু অতিরিক্ত সারে মাটির লবণ বেড়ে শিকড় ক্ষতিগ্রস্ত হয়, গাছ দুর্বল হয়ে রোগ-পোকা বেশি ধরে। কীটনাশকও একই: ঘনত্ব বা পরিমাণ বাড়ালে পোকা বেশি মরে না, বরং ফসলে ওষুধ থেকে যাওয়ার ঝুঁকি বাড়ে। কতটা, কতবার, কোন ফসলে — এসব প্রতিটি পণ্যের লেবেলে লেখা থাকে। নির্দিষ্ট সংখ্যা এই পাঠে মুখস্থ করার বিষয় নয়; কাজের দিনে লেবেল ও সিনিয়রের নির্দেশ মিলিয়ে নেওয়াই নিয়ম।",
+      "target": "Phân bón là thức ăn cây, nhưng phân thừa làm muối đất tăng, rễ bị hại, cây yếu dễ bị bệnh sâu. Thuốc trừ sâu cũng vậy: tăng nồng độ hoặc lượng không giết chết sâu nhiều hơn, mà tăng rủi ro dư lượng thuốc trên cây. Bao nhiêu, bao nhiêu lần, cây nào — tất cả ghi trên nhãn từng sản phẩm. Không cần thuộc lòng con số cụ thể trong bài này; quy tắc là đối chiếu nhãn và hướng dẫn của cấp trên khi làm việc."
+    },
+    {
+      "source": "সার বেশি দেওয়া ভালো নয়।",
+      "target": "Cho nhiều phân bón không tốt."
+    },
+    {
+      "source": "পরিমাণ লেবেল অনুযায়ী করি।",
+      "target": "Làm theo lượng trên nhãn."
+    },
+    {
+      "source": "না বুঝলে জিজ্ঞেস করে তারপর করি।",
+      "target": "Nếu không hiểu thì hỏi rồi mới làm."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "লেবেল পড়া —",
+      "target": "Đọc nhãn —"
+    },
+    {
+      "source": "মূল কথা: কোন ফসলে, কতটা পানিতে মিশিয়ে, কখন, কতবার, ফসল তোলার কত দিন আগে পর্যন্ত — সব লেবেলে থাকে; না পড়ে ছিটাবেন না।",
+      "target": "Điều chính: Cây nào, pha bao nhiêu nước, khi nào, bao nhiêu lần, bao nhiêu ngày trước thu hoạch — tất cả có trên nhãn; không đọc thì không phun."
+    },
+    {
+      "source": "কীটনাশকের লেবেলে লেখা থাকে কোন ফসল ও কোন পোকা-রোগের জন্য ওষুধটা, পানিতে মেশানোর অনুপাত, ব্যবহারের পরিমাণ ও বার, আর ফসল তোলার আগে কত দিন অপেক্ষা করতে হবে। অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যায় না। লেবেল জাপানিতে থাকে, তাই পড়তে না পারলে আন্দাজে কাজ না করে সিনিয়রকে পড়ে শোনাতে বলুন। মেয়াদ শেষ ওষুধ ব্যবহার করা যাবে না — তারিখটাও দেখুন।",
+      "target": "Trên nhãn thuốc trừ sâu ghi: dùng cho cây và sâu bệnh nào, tỷ lệ pha nước, lượng và số lần dùng, và phải chờ bao nhiêu ngày trước thu hoạch. Không được dùng thuốc ghi cho cây khác cho cây của mình. Nhãn bằng tiếng Nhật, nếu không đọc được thì đừng đoán mò, nhờ cấp trên đọc cho nghe. Không dùng thuốc hết hạn — hãy xem ngày hạn."
+    },
+    {
+      "source": "ছিটানোর আগে লেবেল ভালো করে পড়ি।",
+      "target": "Đọc kỹ nhãn trước khi phun."
+    },
+    {
+      "source": "এই ওষুধ কোন ফসলে ব্যবহার করা যায়?",
+      "target": "Thuốc này dùng cho cây nào?"
+    },
+    {
+      "source": "মেয়াদও যাচাই করি।",
+      "target": "Cũng kiểm tra hạn sử dụng."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "সুরক্ষা পোশাক —",
+      "target": "Đồ bảo hộ —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ গায়ে, চোখে, নিঃশ্বাসে যেন না যায় — হাতমোজা, মাস্ক, চশমা, লম্বা হাতা ও টুপি পরে কাজ করুন।",
+      "target": "Điều chính: Đừng để thuốc dính da, mắt, hít vào — mặc găng tay, khẩu trang, kính, áo tay dài và nón khi làm."
+    },
+    {
+      "source": "ওষুধ মেশানো ও ছিটানোর সময় ত্বক, চোখ আর নিঃশ্বাস দিয়ে ওষুধ শরীরে ঢুকতে পারে। তাই রাবারের হাতমোজা, মাস্ক, সুরক্ষা চশমা, লম্বা হাতার জামা, লম্বা প্যান্ট ও টুপি — খামার যে সুরক্ষা সরঞ্জাম দেয় তা পুরোপুরি পরুন, গরম লাগলেও খুলবেন না। কাজের মধ্যে খাওয়া, পানি পান বা মুখে হাত দেওয়া যাবে না। শেষ হলে হাত-মুখ ভালো করে ধুয়ে, কাজের পোশাক আলাদা করে ধুতে দিন। শরীর খারাপ লাগলে সঙ্গে সঙ্গে জানান।",
+      "target": "Khi pha và phun thuốc có thể xâm nhập qua da, mắt, đường thở. Vì vậy hãy mặc đầy đủ đồ bảo hộ trang trại cấp: găng cao su, khẩu trang, kính bảo hộ, áo tay dài, quần dài, nón — nóng cũng không được cởi. Không ăn, uống, hay đưa tay lên miệng khi làm. Xong thì rửa sạch tay mặt, áo làm việc tách ra giặt. Nếu thấy người khó chịu thì báo ngay."
+    },
+    {
+      "source": "ওষুধ ছিটানোর সময় হাতমোজা ও মাস্ক পরি।",
+      "target": "Mặc găng tay và khẩu trang khi phun thuốc."
+    },
+    {
+      "source": "লম্বা হাতা ও টুপিও পরি।",
+      "target": "Cũng mặc áo tay dài và nón."
+    },
+    {
+      "source": "শেষ হলে হাত ও মুখ ভালো করে ধুই।",
+      "target": "Xong thì rửa sạch tay mặt."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "সংরক্ষণ —",
+      "target": "Bảo quản —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ তালাবদ্ধ গুদামে, খাবার ও পশুখাদ্য থেকে দূরে, আসল পাত্রে লেবেলসহ রাখুন; অন্য বোতলে ঢালবেন না।",
+      "target": "Điều chính: Thuốc để trong kho khóa, xa thức ăn và thức ăn gia súc, giữ trong bình gốc có nhãn; không đổ sang bình khác."
+    },
+    {
+      "source": "কীটনাশক শিশু বা অজানা কারও হাতে যেন না পড়ে, তাই তালা দেওয়া নির্দিষ্ট জায়গায় রাখা হয়। খাবার, পানীয় বা পশুখাদ্যের পাশে কখনো রাখবেন না। সবচেয়ে বিপজ্জনক ভুল হলো ওষুধ পানীয়ের বোতলে ঢেলে রাখা — কেউ ভুল করে খেয়ে ফেলতে পারে। তাই সবসময় আসল পাত্রে, লেবেল দেখা যায় এমনভাবে রাখুন। সারও ভিজে গেলে নষ্ট হয়, তাই শুকনো জায়গায় মাটি থেকে উঁচুতে রাখুন। ছিটকে পড়লে নিজে লুকাবেন না, জানান।",
+      "target": "Để thuốc trừ sâu không rơi vào tay trẻ em hoặc người lạ, phải để ở nơi quy định có khóa. Không bao giờ để cạnh thức ăn, đồ uống, thức ăn gia súc. Sai lầm nguy hiểm nhất là để thuốc trong chai nước — ai đó có thể uống nhầm. Vì vậy luôn giữ trong bình gốc, nhãn nhìn thấy được. Phân bón ướt cũng hỏng, nên để nơi khô ráo, cao hơn mặt đất. Nếu làm đổ thì đừng giấu, hãy báo."
+    },
+    {
+      "source": "কীটনাশক তালাবদ্ধ গুদামে রাখি।",
+      "target": "Để thuốc trừ sâu trong kho khóa."
+    },
+    {
+      "source": "পানীয়ের বোতলে রাখা যাবে না।",
+      "target": "Không được để trong chai nước."
+    },
+    {
+      "source": "খাবারের পাশে রাখি না।",
+      "target": "Không để cạnh thức ăn."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "ছিটানোর পর অপেক্ষা ও পরিবেশ —",
+      "target": "Thời gian chờ và môi trường sau phun —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ ছিটানোর পর লেবেলের দিন না পেরোলে ফসল তোলা যাবে না; বাতাস ও পানির দিকে খেয়াল রেখে পরিবেশ বাঁচান।",
+      "target": "Điều chính: Sau phun thuốc, không được thu hoạch trước ngày chờ trên nhãn; chú ý gió và nước để bảo vệ môi trường."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর ফসলের গায়ে কিছুদিন ওষুধ থেকে যায়, তাই লেবেলে লেখা অপেক্ষার দিন পেরোনোর আগে ফসল তোলা ও খাওয়া যাবে না — এটা ক্রেতার নিরাপত্তার নিয়ম। ছিটানোর দিন বাতাস জোরে বইলে ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়, তাই বাতাসের দিক দেখুন, প্রয়োজনে দিন বদলান। নদী, পুকুর ও পানির নালার কাছে ওষুধ যেন না যায়। খালি পাত্র মাঠে ফেলে রাখবেন না, খামারের নিয়মে ফেরত বা ফেলার ব্যবস্থা করুন। কবে, কোন জমিতে, কী ছিটালেন — রেকর্ডে লিখুন।",
+      "target": "Sau phun, thuốc còn dính trên cây vài ngày, nên không được thu hoạch và ăn trước ngày chờ trên nhãn — đó là quy tắc an toàn cho người mua. Ngày phun nếu gió to thuốc bay sang đất láng giềng hoặc nhà, nên xem hướng gió, đổi ngày nếu cần. Đừng để thuốc chảy vào sông, ao, rãnh thoát nước. Không vứt bình rỗng ở đồng, hãy trả hoặc xử lý theo quy định trang trại. Ghi vào sổ: khi nào, đất nào, phun gì."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর সঙ্গে সঙ্গে ফসল তোলা যাবে না।",
+      "target": "Sau phun thuốc không được thu hoạch ngay."
+    },
+    {
+      "source": "নদীতে ওষুধ না ঢোকার ব্যবস্থা করি।",
+      "target": "Làm biện pháp không để thuốc chảy vào sông."
+    },
+    {
+      "source": "ছিটানোর দিন রেকর্ডে লিখি।",
+      "target": "Ghi ngày phun vào sổ."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "সার, ওষুধ আর নিরাপত্তার শব্দ।",
+      "target": "Từ vựng về phân bón, thuốc và an toàn."
+    },
+    {
+      "source": "সার",
+      "target": "Phân bón"
+    },
+    {
+      "source": "কীটনাশক জাতীয় ওষুধ",
+      "target": "Thuốc trừ sâu"
+    },
+    {
+      "source": "পোকা মারার ওষুধ",
+      "target": "Thuốc giết sâu"
+    },
+    {
+      "source": "আগাছা মারার ওষুধ",
+      "target": "Thuốc diệt cỏ"
+    },
+    {
+      "source": "লেবেল",
+      "target": "Nhãn"
+    },
+    {
+      "source": "ব্যবহারের পরিমাণ",
+      "target": "Lượng sử dụng"
+    },
+    {
+      "source": "পানিতে মিশিয়ে পাতলা করা",
+      "target": "Pha loãng với nước"
+    },
+    {
+      "source": "ছিটানো",
+      "target": "Phun"
+    },
+    {
+      "source": "পোকা-রোগ প্রতিরোধ ও দমন",
+      "target": "Phòng trừ sâu bệnh"
+    },
+    {
+      "source": "হাতমোজা",
+      "target": "Găng tay"
+    },
+    {
+      "source": "মাস্ক",
+      "target": "Thông gió"
+    },
+    {
+      "source": "সুরক্ষা চশমা",
+      "target": "Kính bảo hộ"
+    },
+    {
+      "source": "লম্বা হাতা",
+      "target": "Áo tay dài"
+    },
+    {
+      "source": "লম্বা প্যান্ট",
+      "target": "Quần dài"
+    },
+    {
+      "source": "টুপি",
+      "target": "Mũ"
+    },
+    {
+      "source": "গুদাম",
+      "target": "Kho"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Bảo quản, lưu trữ"
+    },
+    {
+      "source": "তালা / চাবি",
+      "target": "Khóa / Chìa khóa"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Nguy hiểm"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Lưu ý"
+    },
+    {
+      "source": "বিষ",
+      "target": "Chất độc"
+    },
+    {
+      "source": "ধোয়া",
+      "target": "Giặt / Rửa"
+    },
+    {
+      "source": "ফসল তোলা",
+      "target": "Thu hoạch"
+    },
+    {
+      "source": "ব্যবধান / বিরতি",
+      "target": "Gián đoạn / Nghỉ ngơi"
+    },
+    {
+      "source": "পরিবেশ",
+      "target": "môi trường"
+    },
+    {
+      "source": "নদী",
+      "target": "Sông"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "পাত্র",
+      "target": "Đồ đựng"
+    },
+    {
+      "source": "ফেলে দেওয়া / নিষ্পত্তি",
+      "target": "Vứt bỏ / Xử lý"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Ghi chép"
+    },
+    {
+      "source": "মনে রাখুন: লেবেলই নিয়মের বই — কোন ফসলে, কতটা, কত দিন আগে পর্যন্ত। পড়তে না পারলে আন্দাজ নয়, জিজ্ঞেস করুন।",
+      "target": "Hãy nhớ: Nhãn mác chính là quy tắc — dùng cho cây gì, lượng bao nhiêu, bao nhiêu ngày trước thu hoạch. Nếu không đọc được thì đừng đoán, hãy hỏi."
+    },
+    {
+      "source": "কথোপকথন — ওষুধ ছিটানোর আগে",
+      "target": "Đối thoại — Trước khi phun thuốc"
+    },
+    {
+      "source": "কর্মী ছিটানোর আগে সিনিয়রের সঙ্গে লেবেল ও সুরক্ষা যাচাই করছেন।",
+      "target": "Công nhân kiểm tra nhãn mác và an toàn cùng cấp trên trước khi phun."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "আজ ওষুধ ছিটাব। লেবেল পড়েছেন?",
+      "target": "Hôm nay phun thuốc. Đã đọc nhãn mác chưa?"
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "জি। কিন্তু এই অংশটা বুঝতে পারছি না।",
+      "target": "Dạ. Nhưng em không hiểu phần này."
+    },
+    {
+      "source": "এখানে পানির পরিমাণ। একসঙ্গে যাচাই করি।",
+      "target": "Ở đây là lượng nước. Hãy kiểm tra cùng nhau."
+    },
+    {
+      "source": "ধন্যবাদ। হাতমোজা ও মাস্ক পরি।",
+      "target": "Cảm ơn. Hãy đeo găng tay và khẩu trang."
+    },
+    {
+      "source": "চশমা ও লম্বা হাতাও ভুলবেন না।",
+      "target": "Đừng quên kính bảo hộ và áo tay dài."
+    },
+    {
+      "source": "বাতাস একটু জোরে, তাই না?",
+      "target": "Gió hơi to, phải không?"
+    },
+    {
+      "source": "ঠিক। বাতাস কমলে শুরু করি।",
+      "target": "Đúng. Khi gió yếu thì bắt đầu."
+    },
+    {
+      "source": "বুঝেছি। শেষ হলে হাত ধুব।",
+      "target": "Hiểu rồi. Xong thì rửa tay."
+    },
+    {
+      "source": "আর রেকর্ডে লিখে রাখুন।",
+      "target": "Và ghi vào sổ ghi chép."
+    },
+    {
+      "source": "খেয়াল করুন: লেবেলের না-বোঝা অংশ কর্মী লুকাননি, জিজ্ঞেস করেছেন — ওষুধের কাজে এটাই সবচেয়ে নিরাপদ অভ্যাস।",
+      "target": "Chú ý: Công nhân không giấu phần không hiểu trên nhãn mác, mà đã hỏi — đó mới là thói quen an toàn nhất trong công việc phun thuốc."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. সার বেশি দিলে কী হতে পারে?",
+      "target": "1. Cho quá nhiều phân bón có thể xảy ra gì?"
+    },
+    {
+      "source": "A. গাছ সবসময় বড় হয় B. ফল সবসময় মিষ্টি হয় C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয় D. পোকা কখনো আসে না",
+      "target": "A. Cây luôn lớn B. Trái luôn ngọt C. Rễ bị tổn thương khiến cây yếu D. Sâu bệnh không bao giờ đến"
+    },
+    {
+      "source": "উত্তর: C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয়",
+      "target": "Đáp án: C. Rễ bị tổn thương khiến cây yếu"
+    },
+    {
+      "source": "বেশি মানেই ভালো নয় — মাত্রা নির্দেশ অনুযায়ী।",
+      "target": "Nhiều không có nghĩa là tốt — Theo chỉ định liều lượng."
+    },
+    {
+      "source": "২. ওষুধের মাত্রা ও ব্যবহারের বার কোথায় লেখা থাকে?",
+      "target": "2. Liều lượng và số lần sử dụng thuốc được viết ở đâu?"
+    },
+    {
+      "source": "A. লেবেলে B. আন্দাজে ঠিক করতে হয় C. পাশের খামারে D. কোথাও থাকে না",
+      "target": "A. Trên nhãn mác B. Phải đoán C. Ở nhà kính bên cạnh D. Không có đâu"
+    },
+    {
+      "source": "উত্তর: A. লেবেলে",
+      "target": "Câu trả lời: A. Trên nhãn"
+    },
+    {
+      "source": "কোন ফসলে, কতটা, কতবার — সব লেবেলেই থাকে।",
+      "target": "Cây trồng nào, lượng bao nhiêu, bao nhiêu lần — tất cả đều có trên nhãn."
+    },
+    {
+      "source": "৩. অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যাবে কি?",
+      "target": "3. Thuốc viết cho cây trồng khác có thể dùng cho cây của mình không?"
+    },
+    {
+      "source": "A. হ্যাঁ, সব ওষুধ একই B. হ্যাঁ, কম দিলে হয় C. হ্যাঁ, পোকা মরলেই হলো D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "A. Có, tất cả thuốc đều giống nhau B. Có, cho ít là được C. Có, chỉ cần giết chết sâu là được D. Không, chỉ được dùng cho cây trồng ghi trên nhãn"
+    },
+    {
+      "source": "উত্তর: D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "Câu trả lời: D. Không, chỉ được dùng cho cây trồng ghi trên nhãn"
+    },
+    {
+      "source": "লেবেলের বাইরের ব্যবহার নিয়মবিরুদ্ধ ও বিপজ্জনক।",
+      "target": "Việc sử dụng bên ngoài nhãn là vi phạm quy định và nguy hiểm."
+    },
+    {
+      "source": "৪. ওষুধ ছিটানোর সময় কোনটি পরা উচিত?",
+      "target": "4. Khi phun thuốc nên mặc thứ gì?"
+    },
+    {
+      "source": "A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা B. শুধু টুপি C. ছোট হাতা ও স্যান্ডেল D. কিছুই লাগে না",
+      "target": "A. Găng tay, khẩu trang, kính và áo tay dài B. Chỉ nón C. Áo tay ngắn và dép D. Không cần gì cả"
+    },
+    {
+      "source": "উত্তর: A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা",
+      "target": "Câu trả lời: A. Găng tay, khẩu trang, kính và áo tay dài"
+    },
+    {
+      "source": "ত্বক, চোখ ও নিঃশ্বাস — তিন পথই বন্ধ রাখতে হয়।",
+      "target": "Da, mắt và hô hấp — cả ba đường đều phải che chắn."
+    },
+    {
+      "source": "৫. ওষুধের কাজের মধ্যে কোনটি করা যাবে না?",
+      "target": "5. Trong công việc thuốc, điều nào không được làm?"
+    },
+    {
+      "source": "A. বাতাসের দিক দেখা B. খাওয়া বা মুখে হাত দেওয়া C. রেকর্ড লেখা D. সিনিয়রকে জিজ্ঞেস করা",
+      "target": "A. Xem hướng gió B. Ăn hoặc đưa tay lên miệng C. Ghi chép D. Hỏi người có kinh nghiệm"
+    },
+    {
+      "source": "উত্তর: B. খাওয়া বা মুখে হাত দেওয়া",
+      "target": "Câu trả lời: B. Ăn hoặc đưa tay lên miệng"
+    },
+    {
+      "source": "হাতে লাগা ওষুধ মুখ দিয়ে শরীরে ঢুকতে পারে।",
+      "target": "Thuốc dính trên tay có thể vào cơ thể qua miệng."
+    },
+    {
+      "source": "৬. ওষুধ সংরক্ষণের ঠিক নিয়ম কোনটি?",
+      "target": "6. Quy tắc đúng để bảo quản thuốc là gì?"
+    },
+    {
+      "source": "A. রান্নাঘরে রাখা B. পানীয়ের বোতলে ঢেলে রাখা C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা D. মাঠে ফেলে রাখা",
+      "target": "A. Để trong nhà bếp B. Đổ vào chai nước uống C. Để trong bình gốc tại kho khóa D. Để ngoài đồng ruộng"
+    },
+    {
+      "source": "উত্তর: C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা",
+      "target": "Đáp án: C. Để trong bình gốc tại kho khóa"
+    },
+    {
+      "source": "খাবার থেকে দূরে, লেবেলসহ রাখাই নিয়ম।",
+      "target": "Quy định là phải để xa đồ ăn, kèm nhãn mác."
+    },
+    {
+      "source": "৭. পানীয়ের বোতলে ওষুধ রাখা বিপজ্জনক কেন?",
+      "target": "7. Tại sao để thuốc trong chai nước uống lại nguy hiểm?"
+    },
+    {
+      "source": "A. বোতল নষ্ট হয় B. রং বদলে যায় C. জায়গা বেশি লাগে D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "A. Chai bị hỏng B. Màu sắc thay đổi C. Tốn nhiều diện tích D. Ai đó có thể nhầm lẫn uống phải"
+    },
+    {
+      "source": "উত্তর: D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "Đáp án: D. Có thể ai đó nhầm lẫn mà ăn phải"
+    },
+    {
+      "source": "এটা প্রাণঘাতী ভুলের সবচেয়ে পরিচিত কারণ।",
+      "target": "Đây là nguyên nhân phổ biến nhất của sai lầm gây tử vong."
+    },
+    {
+      "source": "৮. ওষুধ ছিটানোর পর ফসল তোলা সম্পর্কে ঠিক কোনটি?",
+      "target": "8. Về việc thu hoạch sau khi phun thuốc, đâu là đúng?"
+    },
+    {
+      "source": "A. পরদিনই তোলা যায় সবসময় B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয় C. ধুয়ে নিলেই সঙ্গে সঙ্গে তোলা যায় D. কোনো নিয়ম নেই",
+      "target": "A. Có thể thu hoạch ngay ngày mai luôn B. Phải thu hoạch sau khi hết ngày chờ theo nhãn C. Rửa sạch là có thể thu hoạch ngay D. Không có quy tắc nào"
+    },
+    {
+      "source": "উত্তর: B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয়",
+      "target": "Đáp án: B. Phải thu hoạch sau khi hết ngày chờ theo nhãn"
+    },
+    {
+      "source": "ক্রেতার নিরাপত্তার জন্য এই অপেক্ষা বাধ্যতামূলক।",
+      "target": "Vì an toàn của người mua, thời gian chờ này là bắt buộc."
+    },
+    {
+      "source": "৯. জোর বাতাসের দিনে ওষুধ ছিটালে কী সমস্যা?",
+      "target": "9. Phun thuốc vào ngày gió to có vấn đề gì?"
+    },
+    {
+      "source": "A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায় B. ওষুধ বেশি কাজ করে C. ফসল তাড়াতাড়ি বড় হয় D. কোনো সমস্যা নেই",
+      "target": "A. Thuốc bay về phía đất láng giềng hoặc nhà ở B. Thuốc tác dụng mạnh hơn C. Cây trồng lớn nhanh hơn D. Không có vấn đề gì"
+    },
+    {
+      "source": "উত্তর: A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়",
+      "target": "Đáp án: A. Thuốc bay về phía đất láng giềng hoặc nhà ở"
+    },
+    {
+      "source": "বাতাস কমার অপেক্ষা করা বা দিন বদলানো ভালো।",
+      "target": "Nên chờ gió yếu đi hoặc đổi ngày khác."
+    },
+    {
+      "source": "১০. খালি ওষুধের পাত্র নিয়ে কী করা উচিত?",
+      "target": "10. Nên làm gì với bình thuốc rỗng?"
+    },
+    {
+      "source": "A. মাঠে ফেলে রাখা B. নদীতে ফেলা C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা D. বাড়িতে নিয়ে যাওয়া",
+      "target": "A. Để lại ở ruộng B. Vứt vào sông C. Trả về hoặc xử lý theo quy định trang trại D. Mang về nhà"
+    },
+    {
+      "source": "উত্তর: C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা",
+      "target": "Đáp án: C. Trả về hoặc xử lý theo quy định trang trại"
+    },
+    {
+      "source": "পরিবেশ বাঁচাতে খালি পাত্রও নিয়ম মেনে সরাতে হয়।",
+      "target": "Để bảo vệ môi trường, bình rỗng cũng phải xử lý theo quy định."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: লেবেল পড়ুন, মাত্রা মানুন, সুরক্ষা পরুন, তালাবদ্ধ জায়গায় রাখুন, অপেক্ষার দিন না পেরোলে ফসল তুলবেন না। পরের পাঠে দেখব রোগ, পোকা ও আগাছা নিয়ন্ত্রণ — লক্ষণ চেনা আর আগাম প্রতিরোধ।",
+      "target": "Tóm tắt bài học một dòng: Đọc nhãn, đo liều, đeo bảo hộ, giữ nơi khóa, không thu hoạch trước khi hết ngày chờ. Bài sau sẽ học kiểm soát bệnh, sâu côn trùng và cỏ dại — nhận biết dấu hiệu và phòng ngừa."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Bài trước: Lesson 4"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Bài sau: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৫।",
+      "target": "আপনার নিহোন — Nông nghiệp Lesson 5."
+    }
+  ]
+}

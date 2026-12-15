@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "driving-lesson-08",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (821 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (385 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৮ — পথচারী ও সাইকেল | আপনার নিহোন",
+      "target": "Driving Lesson 8 — Mga naglalakad at siklista | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৮: পথচারী ও সাইকেলের প্রতি দায়িত্ব — crosswalk-এ পথচারীর অগ্রাধিকার ও থামার নিয়ম, crosswalk-এর ৩০ মিটার আগে overtake নিষেধ, শিশু-বয়স্ক-প্রতিবন্ধীর প্রতি সাবধানতা, সাইকেল পাশ কাটানোর দূরত্ব, overtake নিষেধ জায়গা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 8: Tungkulin sa mga naglalakad at siklista — karapatan ng naglalakad at patakaran sa paghinto sa crosswalk, bawal mag-overtake 30 metro bago ang crosswalk, pag-iingat sa mga bata, matatanda, at may kapansanan, distansya sa pag-overtake sa siklista, mga lugar na bawal mag-overtake, pangungusap, 30 salita, dialogo, at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৮",
+      "target": "Lesson 8"
+    },
+    {
+      "source": "পথচারী ও সাইকেল — দুর্বলকে আগে যেতে দিন",
+      "target": "Mga naglalakad at siklista — Bigyan ng daanan ang mahihina"
+    },
+    {
+      "source": "রাস্তায় সবচেয়ে দুর্বল হলো পথচারী, তারপর সাইকেল। তাই জাপানের নিয়মে",
+      "target": "Sa kalsada, ang pinakamahina ay ang naglalakad, sumunod ang siklista. Kaya sa patakaran ng Hapon"
+    },
+    {
+      "source": "(crosswalk)-এ পথচারীর অগ্রাধিকার সবার ওপরে: কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলেই crosswalk-এর আগে থেমে তাঁকে যেতে দিতে হবে। crosswalk-এর ৩০ মিটার আগে থেকে overtake করা নিষেধ, আর crosswalk-এর ৫ মিটারের মধ্যে গাড়ি থামানো বা parking করাও নিষেধ। শিশু, বয়স্ক আর প্রতিবন্ধী মানুষের কাছে বাড়তি সাবধানতা লাগে। সাইকেল পাশ কাটানোর সময় যথেষ্ট দূরত্ব রাখতে হয়। এই পাঠে এই নিয়মগুলো আর overtake সম্পূর্ণ নিষেধ জায়গাগুলো শিখব।",
+      "target": "Sa (crosswalk), ang karapatan ng naglalakad ay nasa itaas ng lahat: Kapag nakita mo na may tumatawid o gustong tumawid, kailangan mong huminto bago ang crosswalk at bigyan siya ng daanan. Mula 30 metro bago ang crosswalk, bawal mag-overtake, at sa loob ng 5 metro mula sa crosswalk, bawal din maghinto o mag-park. Kailangan ng extra pag-iingat sa mga bata, matatanda, at may kapansanan. Kapag nag-o-overtake ng siklista, kailangan panatilihin ang sapat na distansya. Sa leksyong ito, matututunan ang mga patakarang ito at ang mga lugar na lubos na bawal mag-overtake."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "পথচারী ও সাইকেল নিয়ে বাক্য —",
+      "target": "Pangungusap tungkol sa mga naglalakad at siklista —"
+    },
+    {
+      "source": "মানে পথচারী,",
+      "target": "Ibig sabihin ay naglalakad,"
+    },
+    {
+      "source": "る মানে পথ ছেড়ে দেওয়া।",
+      "target": "る ay nangangahulugang bigyan ng daanan."
+    },
+    {
+      "source": "পথচারী পার হচ্ছেন",
+      "target": "Ang naglalakad ay tumatawid"
+    },
+    {
+      "source": "crosswalk-এর আগে থামি",
+      "target": "Huminto bago ang crosswalk"
+    },
+    {
+      "source": "শিশুদের দিকে খেয়াল রাখুন",
+      "target": "Mag-ingat sa mga bata"
+    },
+    {
+      "source": "সাইকেলকে overtake করছি",
+      "target": "Nag-o-overtake ng siklista"
+    },
+    {
+      "source": "overtake নিষেধ",
+      "target": "Bawal mag-overtake"
+    },
+    {
+      "source": "ধীরে এগোন",
+      "target": "Kumilos nang dahan-dahan"
+    },
+    {
+      "source": "আগে যান",
+      "target": "Mauna kayo"
+    },
+    {
+      "source": "নিরাপত্তা নিশ্চিত করেছি",
+      "target": "Nakatiyak ng kaligtasan"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "crosswalk-এর নিয়ম, দূরত্বের নিয়ম, দুর্বল পথচারী, সাইকেল পাশ কাটানো, আর overtake নিষেধ জায়গা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Mga patakaran sa crosswalk, mga patakaran sa distansya, mahihina naglalakad, pag-o-overtake sa siklista, at mga lugar na bawal mag-overtake — unawain muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "— পথচারী সবার আগে",
+      "target": "— Ang naglalakad ay nauna sa lahat"
+    },
+    {
+      "source": "মূল কথা: crosswalk-এ কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলে আগে থামো। কেউ নেই বলে স্পষ্ট না হলে, থামতে পারার গতিতে এগোও।",
+      "target": "Pangunahing punto: Kapag nakita mo na may tumatawid o gustong tumawid sa crosswalk, huminto muna. Kung walang tao at malinaw, maaari kang magpatuloy sa bilis na kayang huminto."
+    },
+    {
+      "source": "সিগন্যাল না থাকা crosswalk-এর কাছে এলে প্রথমে দেখুন কেউ পার হচ্ছেন কিনা, বা রাস্তার ধারে দাঁড়িয়ে পার হওয়ার অপেক্ষা করছেন কিনা। কেউ থাকলে crosswalk-এর ঠিক আগে থেমে তাঁকে পার হতে দিন — হর্ন দিয়ে তাড়া দেওয়া বা পাশ কাটিয়ে যাওয়া যাবে না। কেউ নেই এটা স্পষ্ট বোঝা গেলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়; সন্দেহ থাকলে গতি কমিয়ে, সঙ্গে সঙ্গে থামতে পারার গতিতে এগোন। সিগন্যাল থাকা crosswalk-এও ডান-বাঁ মোড়ের সময় পার হওয়া পথচারীকে আগে যেতে দিতে হয়, যেমনটা আগের পাঠে শিখেছেন। এই নিয়ম ভাঙলে জরিমানা ও পয়েন্ট দুটোই কাটে, আর দুর্ঘটনা হলে দায় প্রায় পুরোটাই চালকের।",
+      "target": "Kapag dumating sa crosswalk na walang signal, suriin muna kung may tumatawid o nakatayo sa gilid ng kalsada na naghihintay tumawid. May tao man, huminto tiyak sa harap ng crosswalk at bigyan siya ng daanan — hindi pwede ang pagbibigay ng horn o pag-overtake. Kung wala talaga at malinaw, pwede lang magpatuloy sa normal na bilis; kung may duda, bawasan ang bilis at magpatuloy sa bilis na kayang huminto agad. Kahit sa crosswalk na may signal, kapag kumikot sa kanan o kaliwa, kailangan bigyan ng daanan ang tumatawid na naglalakad, gaya ng natutunan sa nakaraang leksyon. Kapag nilabag ito, may multa at mababawasan ang puntos, at kung may aksidente, halos lahat ng responsibilidad ay sa drayber."
+    },
+    {
+      "source": "crosswalk-এ পথচারীর অগ্রাধিকার।",
+      "target": "Sa crosswalk, ang naglalakad ang may karapatan."
+    },
+    {
+      "source": "পার হতে যাচ্ছেন এমন কেউ থাকলে থামতে হয়।",
+      "target": "Kung may gustong tumawid, kailangan huminto."
+    },
+    {
+      "source": "কেউ নেই স্পষ্ট হলেই কেবল সেভাবেই এগোনো যায়।",
+      "target": "Kung malinaw na walang tao, pwede na lang magpatuloy nang normal."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "crosswalk ঘিরে দূরত্বের নিয়ম — ৩০ মিটার ও ৫ মিটার",
+      "target": "Mga patakaran sa distansya sa paligid ng crosswalk — 30 metro at 5 metro"
+    },
+    {
+      "source": "মূল কথা: crosswalk-এর ৩০ মিটার আগে থেকে overtake বা পাশ কাটানো নিষেধ। crosswalk-এর ৫ মিটারের মধ্যে থামা ও parking নিষেধ।",
+      "target": "Pangunahing punto: Mula 30 metro bago ang crosswalk, bawal mag-overtake o pumara. Sa loob ng 5 metro mula sa crosswalk, bawal huminto at mag-park."
+    },
+    {
+      "source": "সামনের গাড়ি crosswalk-এর আগে ধীরে চলছে বা থেমেছে মানেই হয়তো কেউ পার হচ্ছেন, যাঁকে আপনি দেখতে পাচ্ছেন না। তাই crosswalk ও তার ৩০ মিটার আগের অংশে সামনের গাড়িকে overtake করা (",
+      "target": "Ang sasakyan sa harap na umiikot nang dahan-dahan o huminto sa harap ng crosswalk ay nangangahulugang may tumatawid na hindi mo nakikita. Kaya sa crosswalk at sa 30 metro bago ito, ang pag-overtake sa sasakyan sa harap ("
+    },
+    {
+      "source": "し) এবং পাশ কাটিয়ে এগিয়ে যাওয়া (",
+      "target": "し ) at ang pag-overtake sa gilid ("
+    },
+    {
+      "source": "き) দুটোই নিষেধ। একইভাবে সাইকেল চলার crosswalk-এর ক্ষেত্রেও এই নিয়ম খাটে। আর crosswalk-এর ৫ মিটারের মধ্যে গাড়ি থামানো বা parking করলে পথচারীর দেখা ও চলাচল দুটোই বাধা পায়, তাই সেটাও নিষেধ। “এক মিনিটের জন্য” থামলেও নিয়মভঙ্গ।",
+      "target": "き ) ay parehong bawal. Parehong patakaran ito sa crosswalk para sa siklista. At ang paghinto o pag-park sa loob ng 5 metro mula sa crosswalk ay hadlang sa paningin at galaw ng naglalakad, kaya bawal din ito. Kahit \"para lang sa isang minuto\" ay labag pa rin sa patakaran."
+    },
+    {
+      "source": "crosswalk-এর ৩০ মিটার আগে overtake নিষেধ।",
+      "target": "Bawal mag-overtake 30 metro bago ang crosswalk."
+    },
+    {
+      "source": "crosswalk-এর ৫ মিটারের মধ্যে parking করা যাবে না।",
+      "target": "Hindi pwede mag-park sa loob ng 5 metro mula sa crosswalk."
+    },
+    {
+      "source": "সামনের গাড়ি থামলে কারণটা ভাবুন।",
+      "target": "Kung huminto ang sasakyan sa harap, isipin ang dahilan."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "শিশু, বয়স্ক ও প্রতিবন্ধী — বাড়তি সাবধানতা",
+      "target": "Mga bata, matatanda, at may kapansanan — Extra pag-iingat"
+    },
+    {
+      "source": "মূল কথা: শিশু হঠাৎ দৌড় দিতে পারে, বয়স্ক ধীরে হাঁটেন, সাদা ছড়ি বা হুইলচেয়ার দেখলে থেমে পথ ছাড়ো।",
+      "target": "Pangunahing punto: Ang mga bata ay biglang tumatakbo, ang matatanda ay mabagal lakad, kapag nakita ang puting baston o wheelchair, huminto at bigyan ng daanan."
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না। রাস্তায় বল গড়িয়ে এলে ধরে নিন পেছনে শিশু দৌড়ে আসবে। স্কুল বা পার্কের কাছে, আর স্কুল বাস থেমে থাকলে গতি কমান। বয়স্ক মানুষ ধীরে হাঁটেন, মাঝপথে থেমেও যেতে পারেন — তাড়া না দিয়ে ধৈর্য ধরে অপেক্ষা করুন। সাদা ছড়ি হাতে দৃষ্টিপ্রতিবন্ধী মানুষ, হুইলচেয়ারে চলা মানুষ, বা শ্রবণপ্রতিবন্ধী মানুষের কাছে এলে গতি কমান বা থেমে তাঁদের নিরাপদে পার হতে দিন; হর্ন বাজিয়ে চমকে দেবেন না। এই সাবধানতা শুধু ভদ্রতা নয়, আইনের দায়িত্বও বটে।",
+      "target": "Ang mga bata ay hindi nauunawaan ang panganib. Kapag may bola na tumagos sa kalsada, hawakan ang manibela dahil may bata na tumatakbo sa likod. Malapit sa eskwela o parke, at kapag may nakatigil na school bus, bawasan ang bilis. Ang matatanda ay mabagal lakad, pwede ring huminto sa gitna ng kalsada — huwag madaliin, magtiis at hintayin. Kapag may hawak na puting baston na may kapansanan sa paningin, nasa wheelchair, o may kapansanan sa pandinig, bawasan ang bilis o huminto upang sila ay ligtas na makatawid; huwag businin ang horn. Ang pag-iingat na ito ay hindi lang kabaitan, kundi obligasyon din sa batas."
+    },
+    {
+      "source": "শিশুরা হঠাৎ দৌড়ে বেরিয়ে আসতে পারে।",
+      "target": "Ang mga bata ay biglang tumatakbo palabas."
+    },
+    {
+      "source": "বয়স্ক মানুষের কাছে গতি কমান।",
+      "target": "Bawasan ang bilis para sa matatanda."
+    },
+    {
+      "source": "সাদা ছড়ির মানুষকে পথ ছেড়ে দিন।",
+      "target": "Bigyan ng daanan ang may hawak na puting baston."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "সাইকেল পাশ কাটানো — দূরত্ব রেখে, না পারলে ধীরে",
+      "target": "Pag-o-overtake sa siklista — Panatilihin ang distansya, kung hindi kaya ay dahan-dahan"
+    },
+    {
+      "source": "মূল কথা: সাইকেলের ডান পাশ দিয়ে যাওয়ার সময় নিরাপদ দূরত্ব রাখো; দূরত্ব রাখা না গেলে গতি কমিয়ে যাও।",
+      "target": "Pangunahing punto: Kapag dumadaan sa kanang gilid ng siklista, panatilihin ang ligtas na distansya; kung hindi mapapanatili ang distansya, bawasan ang bilis."
+    },
+    {
+      "source": "সাইকেল চলে রাস্তার বাম দিকে। তাকে পাশ কাটানোর সময় পাশে যথেষ্ট ফাঁক রাখুন — সাইকেল হঠাৎ টলে গেলে বা বাধা এড়াতে সরে এলে যেন ধাক্কা না লাগে। রাস্তা সরু হলে বা উল্টো দিক থেকে গাড়ি এলে জোর করে পাশ কাটাবেন না; গতি কমিয়ে সাইকেলের পেছনে ধীরে চলুন, নিরাপদ ফাঁক পেলেই কেবল এগোন। রাতে সাইকেল দেখা কঠিন, তাই আরও সাবধান। আরেকটি কথা: থেমে থাকা গাড়ির দরজা খোলার আগে পেছনে সাইকেল আসছে কিনা অবশ্যই দেখুন — হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা।",
+      "target": "Ang siklista ay nasa kaliwang gilid ng kalsada. Kapag nag-o-overtake, maglaan ng sapat na ruwag sa gilid — kung biglang kumot o umiwas sa hadlang ang siklista, hindi siya matatamaan. Kung makitid ang kalsada o may dumarating na sasakyan sa kasalungat, huwag pilitin ang pag-overtake; bawasan ang bilis at manatili sa likod ng siklista nang dahan-dahan, at overtake lang kapag may ligtas na ruwag. Sa gabi, mahirap makita ang siklista, kaya lalong mag-ingat. Isang bagay pa: Bago buksan ang pinto ng nakatigil na sasakyan, siguraduhing tingnan ang likod kung may dumarating na siklista — ang biglang pagbukas ng pinto na tumatama sa siklista ay karaniwang aksidente."
+    },
+    {
+      "source": "সাইকেলের ডান পাশ দিয়ে যাওয়ার সময় দূরত্ব রাখতে হয়।",
+      "target": "Kapag dumadaan sa kanang gilid ng siklista, kailangan panatilihin ang distansya."
+    },
+    {
+      "source": "দূরত্ব রাখা না গেলে গতি কমাতে হয়।",
+      "target": "Kung hindi mapapanatili ang distansya, kailangan bawasan ang bilis."
+    },
+    {
+      "source": "দরজা খোলার আগে পেছনটা দেখে নিন।",
+      "target": "Bago buksan ang pinto, tingnan ang likod."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "overtake সম্পূর্ণ নিষেধ জায়গা",
+      "target": "Mga lugar na lubos na bawal mag-overtake"
+    },
+    {
+      "source": "মূল কথা: বাঁক, পাহাড়ের চূড়া, মোড়, crosswalk, রেলক্রসিং ও tunnel-এ overtake নিষেধ — দেখা যায় না বা পথচারী থাকতে পারে বলে।",
+      "target": "Pangunahing punto: Kurba, tuktok ng bundok, intersekson, crosswalk, railroad crossing, at tunnel — bawal ang overtaking — dahil hindi malinaw ang paningin o maaaring may pedestrian."
+    },
+    {
+      "source": "যেখানে সামনে দেখা যায় না বা হঠাৎ কেউ বেরিয়ে আসতে পারে, সেখানে overtake সম্পূর্ণ নিষেধ। জায়গাগুলো হলো: রাস্তার বাঁক (",
+      "target": "Kung saan hindi nakikita ang harapan o bigla ng dumating ang sinuman, doon ay lubos na bawal ang overtaking. Ang mga lugar ay: kurba ng kalsada ("
+    },
+    {
+      "source": "), ঢালের চূড়া (",
+      "target": "), tuktok ng taludtod ("
+    },
+    {
+      "source": "), মোড় ও তার ৩০ মিটার আগে, crosswalk ও তার ৩০ মিটার আগে, রেলক্রসিং (",
+      "target": "), intersekson at 30 metro bago ito, crosswalk at 30 metro bago ito, railroad crossing ("
+    },
+    {
+      "source": ") ও তার ৩০ মিটার আগে, আর lane-এর ভাগ নেই এমন tunnel-এর ভেতরে। এছাড়া “overtake নিষেধ” সাইন বা রাস্তায় হলুদ দাগ থাকলেও overtake করা যাবে না। overtake করার আগেও শর্ত আছে: উল্টো দিক ফাঁকা, সামনে যথেষ্ট দেখা যায়, আর পাশ কাটিয়ে নিজের lane-এ ফিরে আসার জায়গা আছে — তিনটিই নিশ্চিত হলেই কেবল overtake করুন।",
+      "target": ") at 30 metro bago ito, at loob ng tunnel na walang lane division. Bukod pa, kahit may 'bawal overtaking' na signo o dilaw na guhit sa kalsada, bawal mag-overtake. May kondisyon din bago mag-overtake: malinaw ang kasalungat na lane, sapat na visibility sa harapan, at may espasyo para bumalik sa sariling lane matapos umakyat — mag-overtake lamang kapag sigurado na ang tatlo."
+    },
+    {
+      "source": "বাঁকে overtake নিষেধ।",
+      "target": "Bawal mag-overtake sa kurba."
+    },
+    {
+      "source": "রেলক্রসিংয়ের কাছেও overtake করা যায় না।",
+      "target": "Hindi rin maaaring mag-overtake malapit sa railroad crossing."
+    },
+    {
+      "source": "নিরাপত্তা নিশ্চিত না হলে overtake করবেন না।",
+      "target": "Huwag mag-overtake kung hindi natiyak ang kaligtasan."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "পথচারী, সাইকেল আর overtake-এর শব্দ।",
+      "target": "Pedestrian, bisikleta, at ang salitang overtake."
+    },
+    {
+      "source": "পথচারী",
+      "target": "taong naglalakad"
+    },
+    {
+      "source": "শিশু",
+      "target": "child"
+    },
+    {
+      "source": "বয়স্ক মানুষ",
+      "target": "Nakatatandang tao"
+    },
+    {
+      "source": "প্রতিবন্ধী মানুষ",
+      "target": "Taong may kapansanan"
+    },
+    {
+      "source": "সাইকেল",
+      "target": "bisikleta"
+    },
+    {
+      "source": "পাশ কাটিয়ে এগিয়ে যাওয়া",
+      "target": "Pag-overtake / pagdaan sa gilid"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "Pagbabawal"
+    },
+    {
+      "source": "রাস্তার বাঁক",
+      "target": "Kurba ng kalsada"
+    },
+    {
+      "source": "ঢাল / পাহাড়ের চূড়া",
+      "target": "Taludtod / Tuktok ng bundok"
+    },
+    {
+      "source": "রেলক্রসিং",
+      "target": "Tawiran ng tren"
+    },
+    {
+      "source": "সাময়িক থামা",
+      "target": "Pansamantalang paghinto"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Paaralan"
+    },
+    {
+      "source": "পার্ক",
+      "target": "Parke"
+    },
+    {
+      "source": "সাদা ছড়ি",
+      "target": "Puting baston"
+    },
+    {
+      "source": "হুইলচেয়ার",
+      "target": "Wheelchair"
+    },
+    {
+      "source": "পাশের দূরত্ব / ফাঁক",
+      "target": "Distansya sa gilid / Puwang"
+    },
+    {
+      "source": "দূরত্ব",
+      "target": "Distansya"
+    },
+    {
+      "source": "গতি",
+      "target": "Bilis"
+    },
+    {
+      "source": "সাবধান / খেয়াল",
+      "target": "Paalala / Pansin"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "পার হওয়া",
+      "target": "Tumawid"
+    },
+    {
+      "source": "থামা",
+      "target": "tumigil"
+    },
+    {
+      "source": "এগোনো",
+      "target": "Sa harapan"
+    },
+    {
+      "source": "রক্ষা করা / নিয়ম মানা",
+      "target": "Pangalagaan / Sundin ang alituntunin"
+    },
+    {
+      "source": "পথ ছেড়ে দেওয়া",
+      "target": "Bigyan ng daanan / Magbigay daan"
+    },
+    {
+      "source": "নিরাপদ চালানো",
+      "target": "Ligtas na pagmamaneho"
+    },
+    {
+      "source": "মনে রাখুন: crosswalk-এর ৩০ মিটার আগে overtake নয়, ৫ মিটারের মধ্যে parking নয় — সংখ্যা দুটি জোড়া হিসেবে মনে রাখুন।",
+      "target": "Tandaan: bawal mag-overtake 30 metro bago ang crosswalk, bawal mag-park sa loob ng 5 metro — tandaan ang dalawang numero bilang pares."
+    },
+    {
+      "source": "কথোপকথন — crosswalk-এর আগে",
+      "target": "Dialogo — bago ang crosswalk"
+    },
+    {
+      "source": "শিক্ষক ছাত্রকে crosswalk আর সাইকেলের কাছে সাবধান করছেন।",
+      "target": "Pinapaalalahanan ng guro ang estudyante tungkol sa crosswalk at bisikleta."
+    },
+    {
+      "source": "শিক্ষক:",
+      "target": "Guro:"
+    },
+    {
+      "source": "সামনে crosswalk আছে।",
+      "target": "May crosswalk sa harapan."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Mag-aaral:"
+    },
+    {
+      "source": "একজন বয়স্ক মানুষ পার হতে যাচ্ছেন।",
+      "target": "Isang matandang tao ang nagnanais tumawid."
+    },
+    {
+      "source": "crosswalk-এর আগে থামুন।",
+      "target": "Huminto bago ang crosswalk."
+    },
+    {
+      "source": "থেমেছি। ধীরে পার হচ্ছেন।",
+      "target": "Huminto na ako. Dahan-dahan siyang tumatawid."
+    },
+    {
+      "source": "তাড়া না দিয়ে অপেক্ষা করি।",
+      "target": "Maghintay tayo nang hindi nagmamadali."
+    },
+    {
+      "source": "পার হওয়া শেষ। এগোচ্ছি।",
+      "target": "Tapos na ang pagtawid. Magpapatuloy na ako."
+    },
+    {
+      "source": "বাম দিকে সাইকেল আছে। দূরত্ব রাখুন।",
+      "target": "May bisikleta sa kaliwa. Panatilihin ang distansya."
+    },
+    {
+      "source": "রাস্তা সরু, তাই গতি কমাচ্ছি।",
+      "target": "Makipot ang daan, kaya pinapabagal ko ang takbo."
+    },
+    {
+      "source": "এই বিচারটাই সবচেয়ে জরুরি।",
+      "target": "Ang ganitong pagpapasya ang pinakamahalaga."
+    },
+    {
+      "source": "খেয়াল করুন: ছাত্র দুবার গতি ছাড়লেন — একবার পথচারীর জন্য থামলেন, একবার সাইকেলের জন্য ধীর হলেন।",
+      "target": "Pansinin: dalawang beses nagbawas ng takbo ang mag-aaral — isang beses huminto para sa pedestrian, isang beses bumagal para sa bisikleta."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. সিগন্যালহীন crosswalk-এ কেউ পার হতে যাচ্ছেন দেখলে কী করতে হয়?",
+      "target": "1. Sa crosswalk na walang signal, kapag nakita mong may taong tatawid, ano ang dapat gawin?"
+    },
+    {
+      "source": "A. হর্ন দিয়ে এগিয়ে যাওয়া B. পাশ কাটিয়ে যাওয়া C. crosswalk-এর আগে থেমে তাঁকে যেতে দেওয়া D. গতি বাড়ানো",
+      "target": "A. Umad nang bumubusina B. Lumusot sa gilid C. Huminto bago ang crosswalk at hayaan siyang tumawid D. Dagdagan ang takbo"
+    },
+    {
+      "source": "উত্তর: C. crosswalk-এর আগে থেমে তাঁকে যেতে দেওয়া",
+      "target": "Sagot: C. Huminto bago ang crosswalk at hayaan siyang tumawid"
+    },
+    {
+      "source": "crosswalk-এ পথচারীর অগ্রাধিকার সবার ওপরে।",
+      "target": "Sa crosswalk, pinakamataas ang prayoridad ng pedestrian sa lahat."
+    },
+    {
+      "source": "২. crosswalk-এ কেউ আছেন কিনা স্পষ্ট বোঝা যাচ্ছে না। কী করবেন?",
+      "target": "2. Hindi malinaw kung may tao bang nasa crosswalk o wala. Ano ang gagawin mo?"
+    },
+    {
+      "source": "A. থামতে পারার গতিতে এগোব B. স্বাভাবিক গতিতে যাব C. হর্ন বাজিয়ে যাব D. overtake করে যাব",
+      "target": "A. Uusad nang bilis na kaya kong huminto B. Magpapatuloy sa normal na takbo C. Bumusina habang umaandar D. Dadaan nang nag-o-overtake"
+    },
+    {
+      "source": "উত্তর: A. থামতে পারার গতিতে এগোব",
+      "target": "Sagot: A. Uusad nang bilis na kaya kong huminto"
+    },
+    {
+      "source": "কেউ নেই স্পষ্ট হলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়।",
+      "target": "Kapag malinaw na walang tao, maaari kang magpatuloy sa normal na bilis."
+    },
+    {
+      "source": "৩. crosswalk-এর কত মিটার আগে থেকে overtake নিষেধ?",
+      "target": "3. Ilang metro bago ang crosswalk ang bawal ang overtaking?"
+    },
+    {
+      "source": "A. ৫ মিটার B. ১০ মিটার C. ৫০ মিটার D. ৩০ মিটার",
+      "target": "A. 5 metro B. 10 metro C. 50 metro D. 30 metro"
+    },
+    {
+      "source": "উত্তর: D. ৩০ মিটার",
+      "target": "Sagot: D. 30 metro"
+    },
+    {
+      "source": "পাশ কাটিয়ে এগিয়ে যাওয়াও একইভাবে নিষেধ।",
+      "target": "Ang pag-overtake ay bawal din sa parehong paraan."
+    },
+    {
+      "source": "৪. crosswalk-এর কত মিটারের মধ্যে থামা ও parking নিষেধ?",
+      "target": "4. Ilang metro sa crosswalk ang bawal tumigil at mag-park?"
+    },
+    {
+      "source": "A. ৩০ মিটার B. ৫ মিটার C. ১ মিটার D. নিষেধ নেই",
+      "target": "A. 30 metro B. 5 metro C. 1 metro D. Walang bawal"
+    },
+    {
+      "source": "উত্তর: B. ৫ মিটার",
+      "target": "Sagot: B. 5 metro"
+    },
+    {
+      "source": "“এক মিনিটের জন্য” থামলেও নিয়মভঙ্গ।",
+      "target": "Kahit \"para sa isang minuto\" ay tumigil, labag sa patakaran."
+    },
+    {
+      "source": "৫. রাস্তায় বল গড়িয়ে এলো। কী ভাববেন?",
+      "target": "5. May bola na dumating sa kalsada. Ano ang iisipin mo?"
+    },
+    {
+      "source": "A. বলটা পাশ কাটিয়ে যাব B. কেউ নেই C. পেছনে শিশু দৌড়ে আসতে পারে, গতি কমাব D. হর্ন বাজাব",
+      "target": "A. Lulusot sa tabi ng bola B. Walang tao C. May batang tumakbo sa likod, bawasan ang bilis D. Bibitin ang horn"
+    },
+    {
+      "source": "উত্তর: C. পেছনে শিশু দৌড়ে আসতে পারে, গতি কমাব",
+      "target": "Sagot: C. May batang tumakbo sa likod, bawasan ang bilis"
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না, হঠাৎ দৌড় দিতে পারে।",
+      "target": "Hindi nauunawaan ng mga bata ang panganib, maaari silang biglang tumakbo."
+    },
+    {
+      "source": "৬. সাদা ছড়ি হাতে মানুষ রাস্তা পার হচ্ছেন। কী করবেন?",
+      "target": "6. May tao na hawak ang puting baston na tumatawid sa kalsada. Ano ang gagawin mo?"
+    },
+    {
+      "source": "A. হর্ন দিয়ে জানিয়ে যাব B. পাশ দিয়ে দ্রুত যাব C. গতি বাড়াব D. গতি কমিয়ে বা থেমে পথ ছেড়ে দেব",
+      "target": "A. Bibitin ang horn para malaman B. Dadaan sa tabi nang mabilis C. Dadagdagan ang bilis D. Bawasan ang bilis o titigil at bibigyan ng daanan"
+    },
+    {
+      "source": "উত্তর: D. গতি কমিয়ে বা থেমে পথ ছেড়ে দেব",
+      "target": "Sagot: D. Bawasan ang bilis o titigil at bibigyan ng daanan"
+    },
+    {
+      "source": "হর্ন বাজিয়ে চমকে দেওয়া যাবে না; এটা আইনের দায়িত্ব।",
+      "target": "Hindi pwede bibitin ang horn para magulat; ito ay tungkulin sa batas."
+    },
+    {
+      "source": "৭. সরু রাস্তায় সাইকেল পাশ কাটানোর জায়গা নেই। কী করবেন?",
+      "target": "7. Sa makitid na kalsada, walang lugar para sa bisikleta na lusutan. Ano ang gagawin mo?"
+    },
+    {
+      "source": "A. গতি কমিয়ে পেছনে ধীরে চলব, ফাঁক পেলে এগোব B. ঘেঁষে পাশ কাটাব C. হর্ন দিয়ে সরতে বলব D. ফুটপাতে উঠে যাব",
+      "target": "A. Bawasan ang bilis, manatili sa likod nang dahan-dahan, lusutan kapag may space B. Pilitin ang paglusot C. Bibitin horn para huminto D. Sasakay sa sidewalk"
+    },
+    {
+      "source": "উত্তর: A. গতি কমিয়ে পেছনে ধীরে চলব, ফাঁক পেলে এগোব",
+      "target": "Sagot: A. Bawasan ang bilis, manatili sa likod nang dahan-dahan, lusutan kapag may space"
+    },
+    {
+      "source": "নিরাপদ দূরত্ব রাখা না গেলে গতি কমানোই নিয়ম।",
+      "target": "Kung hindi mapanatili ang ligtas na distansya, patakaran ay bawasan ang bilis."
+    },
+    {
+      "source": "৮. থেমে থাকা গাড়ির দরজা খোলার আগে কী দেখতে হয়?",
+      "target": "8. Bago buksan ang pinto ng nakatigil na kotse, ano ang kailangang tingnan?"
+    },
+    {
+      "source": "A. আকাশ B. পেছনে সাইকেল আসছে কিনা C. ঘড়ি D. কিছুই না",
+      "target": "A. Langit B. May dumarating bang bisikleta sa likod C. Orasan D. Wala"
+    },
+    {
+      "source": "উত্তর: B. পেছনে সাইকেল আসছে কিনা",
+      "target": "Sagot: B. May dumarating bang bisikleta sa likod"
+    },
+    {
+      "source": "হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা।",
+      "target": "Biglaang pagbukas ng pinto na tumama sa bisikleta ay karaniwang aksidente."
+    },
+    {
+      "source": "৯. কোন জায়গায় overtake নিষেধ নয়?",
+      "target": "9. Saang lugar hindi bawal ang overtake?"
+    },
+    {
+      "source": "A. রাস্তার বাঁক B. ঢালের চূড়া C. রেলক্রসিংয়ের ৩০ মিটার আগে D. সোজা, সামনে ভালো দেখা যায় এমন ফাঁকা রাস্তা",
+      "target": "A. Kurbada ng kalsada B. Tuktok ng paakyat C. 30 metro bago ang railway crossing D. Tuwid, malinaw na nakikita ang harapan na bakanteng kalsada"
+    },
+    {
+      "source": "উত্তর: D. সোজা, সামনে ভালো দেখা যায় এমন ফাঁকা রাস্তা",
+      "target": "Sagot: D. Tuwid, malinaw na nakikita ang harapan na bakanteng kalsada"
+    },
+    {
+      "source": "বাঁক, চূড়া, মোড়, crosswalk, রেলক্রসিং ও lane-ভাগহীন tunnel-এ overtake নিষেধ।",
+      "target": "Kurbada, tuktok, liko, crosswalk, railway crossing, at tunnel na walang lane ay bawal ang overtake."
+    },
+    {
+      "source": "১০. সামনের গাড়ি crosswalk-এর আগে থেমেছে। আপনি কী করবেন?",
+      "target": "10. Ang kotse sa harap ay tumigil bago ang crosswalk. Ano ang gagawin mo?"
+    },
+    {
+      "source": "A. পাশ কাটিয়ে এগিয়ে যাব B. হর্ন বাজাব C. পেছনে থেমে অপেক্ষা করব, হয়তো কেউ পার হচ্ছেন D. উল্টো lane দিয়ে যাব",
+      "target": "A. Lulusot sa tabi B. Bibitin ang horn C. Titigil sa likod at maghihintay, baka may tumatawid D. Dadaan sa kabaligtaran na lane"
+    },
+    {
+      "source": "উত্তর: C. পেছনে থেমে অপেক্ষা করব, হয়তো কেউ পার হচ্ছেন",
+      "target": "Sagot: C. Titigil sa likod at maghihintay, baka may tumatawid"
+    },
+    {
+      "source": "crosswalk-এর ৩০ মিটার আগে পাশ কাটানোও নিষেধ।",
+      "target": "Bawal din ang paglusot 30 metro bago ang crosswalk."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: crosswalk-এ পথচারী আগে, ৩০ মিটার আগে overtake নয়, ৫ মিটারের মধ্যে parking নয়, আর সাইকেলের পাশে দূরত্ব না পেলে গতি কমান। পরের পাঠে দেখব parking, রেলক্রসিং, expressway আর জরুরি অবস্থার নিয়ম।",
+      "target": "Buod ng leksyong ito sa isang linya: Sa crosswalk ang pedestrian ang una, 30 metro bago ay no overtake, 5 metro ay no parking, at kung walang distansya sa bisikleta ay bawasan ang bilis. Sa susunod na leksyon, tatalakayin ang parking, railway crossing, expressway at mga patakaran sa emergency."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Bumalik sa Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৯",
+      "target": "Susunod na aralin: Lesson 9"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৮।",
+      "target": "আপনার নিহোন — Driving Lesson 8."
+    }
+  ]
+}

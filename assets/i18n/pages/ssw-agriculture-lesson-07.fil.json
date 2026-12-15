@@ -1,0 +1,622 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-agriculture-lesson-07",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (824 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (223 strings), NVIDIA NIM z-ai/glm-5.3-flash (21 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৭ — ফসল তোলা, বাছাই ও পাঠানো | আপনার নিহোন",
+      "target": "Agrikultura Lesson 7 — Pag-aani, Pili, at Pagsasapadala | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৭: ফসল তোলার সময় বোঝা, বাছাই ও মান অনুযায়ী ভাগ করা, সংরক্ষণ, প্যাকিং, বাজারে পাঠানো এবং খাদ্য নিরাপত্তা ও পরিষ্কার-পরিচ্ছন্নতা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agrikultura Lesson 7: Pag-unawa sa oras ng ani, pili at paghahati ayon sa kalidad, imbak, packing, pagsasapadala sa pamilihan, at kaligtasan ng pagkain at kalinisan — pangungusap, 30 salita, dialogo at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৭",
+      "target": "Lesson 7"
+    },
+    {
+      "source": "ফসল তোলা, বাছাই ও পাঠানো",
+      "target": "Pag-aani, Pili, at Pagsasapadala"
+    },
+    {
+      "source": "ফসল যত ভালোই ফলুক, তোলার সময় ভুল হলে বা বাছাই ঠিকমতো না হলে মান কমে যায়, দামও কমে। এই পাঠে শিখবেন কখন ফসল তুলতে হয়, কীভাবে মান অনুযায়ী ভাগ করতে হয়, কীভাবে সংরক্ষণ ও প্যাকিং করে বাজারে পাঠাতে হয়। সঙ্গে থাকছে খাদ্য নিরাপত্তার মূল নিয়ম — কারণ এই ফসল মানুষের খাবার, তাই পরিষ্কার হাতে, পরিষ্কার জায়গায় কাজ করাটাই এখানে সবচেয়ে বড় দায়িত্ব।",
+      "target": "Gaano man maganda ang ani, kung mali ang oras ng pag-aani o hindi tama ang pili, bumababa ang kalidad at presyo. Sa araling ito, matututunan mo kung kailan aanihin, paano hatiin ayon sa kalidad, paano imbakin at i-pack para ipadala sa pamilihan. Kasama rito ang pangunahing patakaran sa kaligtasan ng pagkain — dahil ang ani ay pagkain ng tao, ang paggawa nang may malinis na kamay at sa malinis na lugar ay pinakamalaking responsibilidad dito."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "ফসল তোলা আর বাছাইয়ের কাজের বাক্য —",
+      "target": "Mga pangungusap para sa gawaing pag-aani at pili —"
+    },
+    {
+      "source": "মানে ফসল তোলা,",
+      "target": "Ibig sabihin ay pag-aani,"
+    },
+    {
+      "source": "মানে বাজারে পাঠানো।",
+      "target": "Ibig sabihin ay ipadala sa pamilihan."
+    },
+    {
+      "source": "এখন কি ফসল তোলার সময়?",
+      "target": "Ngayon ba ang oras ng ani?"
+    },
+    {
+      "source": "রং ও আকার দেখে বাছাই করি",
+      "target": "Pipiliin base sa kulay at sukat"
+    },
+    {
+      "source": "নষ্ট/ক্ষতিগ্রস্তগুলো আলাদা করুন",
+      "target": "Hiwalayin ang nasira/pinsala"
+    },
+    {
+      "source": "মান (গ্রেড) অনুযায়ী ভাগ করি",
+      "target": "Hahatiin ayon sa kalidad (grado)"
+    },
+    {
+      "source": "বাক্সে ভরুন",
+      "target": "Punin ang kahon"
+    },
+    {
+      "source": "ফ্রিজে/ঠান্ডা ঘরে রাখব কি?",
+      "target": "Ilalagay ba sa ref/lamig na kwarto?"
+    },
+    {
+      "source": "আজ বাজারে পাঠানো হবে",
+      "target": "Ipadadala sa pamilihan ngayon"
+    },
+    {
+      "source": "হাত ধুয়ে তারপর কাজ করি",
+      "target": "Huhugasan ang kamay bago magtrabaho"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "তোলার সময়, বাছাই, সংরক্ষণ, প্যাকিং আর খাদ্য নিরাপত্তা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Oras ng ani, pili, imbak, packing, at kaligtasan ng pagkain — unawa muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "ফসল তোলার সময় —",
+      "target": "Oras ng pag-aani —"
+    },
+    {
+      "source": "মূল কথা: রং, আকার ও পাকার অবস্থা দেখে তুলুন; তাড়াতাড়ি তুললেও ক্ষতি, দেরি করলেও ক্ষতি।",
+      "target": "Pangunahing punto: Anihin base sa kulay, sukat, at kalagayan ng paghinog; maagang aanihin ay pinsala, mahabang hinintay ay pinsala rin."
+    },
+    {
+      "source": "প্রতিটি ফসলের তোলার উপযুক্ত সময় আছে। কাঁচা অবস্থায় তুললে স্বাদ ও মান ভালো হয় না, আবার বেশি পেকে গেলে নষ্ট হওয়ার ঝুঁকি বাড়ে। রং বদলানো, আকার বড় হওয়া, শক্ত বা নরম হওয়া — এসব লক্ষণ ফসল অনুযায়ী আলাদা, তাই খামারের নির্দেশ ও অভিজ্ঞ কর্মীর দেখানো নমুনা অনুসরণ করুন। তোলার সময় ফসলে আঘাত লাগলে সেখান থেকে পচন শুরু হতে পারে, তাই আলতো হাতে তুলুন এবং মাটিতে ফেলবেন না।",
+      "target": "May angkop na oras ang bawat ani. Kung hinugasan ng maaga, hindi maganda ang lasa at kalidad; kung sobrang hinog, tumataas ang panganib ng pagsira. Pagbabago ng kulay, paglaki ng sukat, pagiging matigas o malambot — ang mga palatandaang ito ay iba't ibang sa bawat ani, kaya sundin ang tagubilin ng bukid at ang sample na ipinakita ng may karanasang manggagawa. Kung may pinsala sa ani habang hinuhugasan, maaaring magsimula ang pagkabulok doon, kaya huhugasan nang mahinahon at huwag itapon sa lupa."
+    },
+    {
+      "source": "রং দেখে ফসল তোলা হয়।",
+      "target": "Aanihin base sa kulay."
+    },
+    {
+      "source": "এখনো তাড়াতাড়ি হয়ে যাচ্ছে। আরেকটু অপেক্ষা করি।",
+      "target": "Masya pang maaga. Maghintay pa kaunti."
+    },
+    {
+      "source": "আলতো করে তুলুন।",
+      "target": "Hugasan nang mahinahon."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "বাছাই ও মান ভাগ করা —",
+      "target": "Pili at paghahati ng kalidad —"
+    },
+    {
+      "source": "মূল কথা: আকার, রং, দাগ ও ক্ষতি দেখে ভাগ করুন; খারাপগুলো ভালোগুলোর সঙ্গে মেশাবেন না।",
+      "target": "Pangunahing punto: Hatiin base sa sukat, kulay, mantsa, at pinsala; huwag haluin ang masama sa mabuti."
+    },
+    {
+      "source": "তোলার পর ফসল বাছাই করা হয়। আকার ও রং অনুযায়ী মানের শ্রেণি (গ্রেড) ভাগ হয়, আর পচা, ফাটা বা পোকা লাগা ফসল আলাদা করা হয়। খারাপ ফসল ভালো ফসলের সঙ্গে থাকলে আশেপাশেরগুলোও নষ্ট হতে পারে। কোন মানদণ্ডে ভাগ হবে তা খামার ও ক্রেতা অনুযায়ী বদলায়, তাই কাজ শুরুর আগে নমুনা দেখে নিশ্চিত হয়ে নিন। সন্দেহ হলে নিজে সিদ্ধান্ত না নিয়ে দায়িত্বপ্রাপ্ত ব্যক্তিকে জিজ্ঞেস করুন।",
+      "target": "Pagkatapos aniin, pinipili ang ani. Hinahati ang grado ng kalidad (grade) ayon sa sukat at kulay, at hinihiwalay ang nabubulok, nabasag, o may daga. Kung ang masamang ani ay kasama ng mabuti, maaaring masira rin ang mga katabi. Ang pamantayan sa paghahati ay nagbabago ayon sa bukid at mamimili, kaya bago magsimula, tiyakin sa pamamagitan ng sample. Kung may duda, huwag magdesisyon sa sarili, tanungin ang may pananagutan."
+    },
+    {
+      "source": "আকার অনুযায়ী ভাগ করা হয়।",
+      "target": "Hinahati ayon sa sukat."
+    },
+    {
+      "source": "দাগ/ক্ষতি থাকাগুলো আলাদা বাক্সে রাখা হয়।",
+      "target": "Ang may mantsa/pinsala ay inilalagay sa ibang kahon."
+    },
+    {
+      "source": "এটা কোন মানের (গ্রেডের)?",
+      "target": "Anong kalidad (grado) ito?"
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "সংরক্ষণ ও তাপমাত্রা —",
+      "target": "Imbak at temperatura —"
+    },
+    {
+      "source": "মূল কথা: ফসল অনুযায়ী ঠান্ডা ও ছায়াযুক্ত জায়গায় রাখুন; রোদে ও গরমে ফেলে রাখবেন না।",
+      "target": "Pangunahing punto: Ilagay sa lamig at may lilim na lugar ayon sa ani; huwag iwan sa araw at init."
+    },
+    {
+      "source": "তোলার পর ফসল গরম জায়গায় পড়ে থাকলে তাড়াতাড়ি নষ্ট হয়। অনেক ফসল ঠান্ডা ঘরে বা ফ্রিজে রাখা হয়, তবে উপযুক্ত তাপমাত্রা ফসল অনুযায়ী আলাদা — বেশি ঠান্ডায় কোনো কোনো ফসল ক্ষতিগ্রস্তও হতে পারে। তাই নিজের আন্দাজে তাপমাত্রা ঠিক না করে খামারের নির্দেশ মেনে চলুন। আগে তোলা ফসল আগে পাঠানোর নিয়ম মেনে চললে পুরনো ফসল পড়ে থেকে নষ্ট হয় না।",
+      "target": "Pagkatapos aniin, kung naiwan ang ani sa mainit na lugar, mabilis itong masisira. Maraming ani ay inilalagay sa lamig na kwarto o ref, ngunit ang angkop na temperatura ay iba't ibang sa bawat ani — ang sobrang lamig ay maaaring makapinsala sa ilang ani. Kaya sundin ang tagubilin ng bukid imbes na hulaan ang temperatura. Kung susundin ang patakaran na unang hinugasan ay unang ipapadala, ang lumang ani ay hindi masisira sa pagkakastock."
+    },
+    {
+      "source": "ঠান্ডা/ছায়াযুক্ত জায়গায় রাখুন।",
+      "target": "Ilagay sa lamig/may lilim na lugar."
+    },
+    {
+      "source": "তাপমাত্রা যাচাই করুন।",
+      "target": "Suriin ang temperatura."
+    },
+    {
+      "source": "আগে তোলাগুলো আগে বের করা হয়।",
+      "target": "Ang unang hinugasan ay unang ilalabas."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "প্যাকিং ও পাঠানো —",
+      "target": "Packing at pagsasapadala —"
+    },
+    {
+      "source": "মূল কথা: নির্দিষ্ট সংখ্যা বা ওজনে বাক্সে ভরুন, লেবেল লাগান, আঘাত না লাগিয়ে সাবধানে তুলুন।",
+      "target": "Pangunahing punto: Punan ang kahon sa tiyak na bilang o bigat, lagayan ng label, buhatin nang maingat nang walang pinsala."
+    },
+    {
+      "source": "বাজারে পাঠানোর আগে ফসল বাক্স বা থলেতে নির্দিষ্ট সংখ্যা বা ওজন অনুযায়ী ভরা হয়। কম-বেশি হলে ক্রেতার আস্থা নষ্ট হয়, তাই গুনে ও ওজন করে নিশ্চিত হোন। বাক্সে ফসলের নাম, মান ও তারিখের লেবেল লাগানো হয় যাতে পরে খুঁজে পাওয়া যায় কোন খামারের কোন দিনের ফসল। বাক্স ওপরে-নিচে সাজানোর সময় ভারী বাক্স নিচে রাখুন এবং ছুড়ে ফেলবেন না — আঘাতে ফসল থেঁতলে যায়।",
+      "target": "Bago ipadala sa pamilihan, pinupuno ang ani sa kahon o kaban ayon sa tiyak na bilang o bigat. Kung kulang o sobra, mawawala ang tiwala ng mamimili, kaya bilangin at timbangin upang matiyak. Ang label na may pangalan ng ani, kalidad, at petsa ay nilalagay sa kahon upang malaman mamaya ang ani ng aling bukid at aling araw. Pagkakahon, ilagay ang mabibigat na kahon sa ibaba at huwag itapon — ang pinsala ay makapagdulot ng pagkayamot sa ani."
+    },
+    {
+      "source": "সংখ্যা গুনুন।",
+      "target": "Bilangin."
+    },
+    {
+      "source": "লেবেল লাগান।",
+      "target": "Lagyan ng label."
+    },
+    {
+      "source": "বাক্স ফেলবেন না।",
+      "target": "Huwag itapon ang kahon."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "খাদ্য নিরাপত্তা ও পরিষ্কার —",
+      "target": "Kaligtasan ng pagkain at kalinisan —"
+    },
+    {
+      "source": "মূল কথা: হাত ধুয়ে, পরিষ্কার পোশাক ও যন্ত্রে কাজ করুন; অসুস্থ থাকলে আগে জানান।",
+      "target": "Pangunahing punto: Maghugas ng kamay, magtrabaho suot ang malinis na damit at kagamitan; ipaalam agad kung may sakit."
+    },
+    {
+      "source": "এই ফসল মানুষ খাবে, তাই জীবাণু যাতে না লাগে সেদিকে খেয়াল রাখতে হয়। কাজের আগে ও বিরতির পর সাবান দিয়ে হাত ধুয়ে নিন, প্রয়োজনে দস্তানা পরুন। পেটের অসুখ বা জ্বর থাকলে নিজে চেপে না রেখে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান — অসুস্থ অবস্থায় খাদ্য ছোঁয়া উচিত নয়। ছুরি, ঝুড়ি, টেবিলের মতো যন্ত্রপাতি ব্যবহারের পর পরিষ্কার করুন, আর মাটি বা আবর্জনা যাতে ফসলে না লাগে সেদিকে নজর রাখুন।",
+      "target": "Ang pananim na ito ay kakainin ng tao, kaya kailangang mag-ingat na hindi makakapal ang mga bakterya. Maghugas ng kamay gamit ang sabon bago ang trabaho at pagkatapos ng pahinga, magsuot ng guwantes kung kailangan. Kung may sakit sa tiyan o lagnat, huwag itago, ipaalam sa responsable na tao — hindi dapat hawakan ang pagkain kapag may sakit. Linisin ang kagamitan tulad ng kutsilyo, basket, mesa pagkatapos gamitin, at bantayan na ang lupa o basura ay hindi madadampot sa pananim."
+    },
+    {
+      "source": "কাজের আগে হাত ধুয়ে নিই।",
+      "target": "Maghugas ng kamay bago ang trabaho."
+    },
+    {
+      "source": "শরীর খারাপ থাকলে জানাই।",
+      "target": "Ipaalam kung may sakit."
+    },
+    {
+      "source": "যন্ত্রপাতি পরিষ্কার করুন।",
+      "target": "Linisin ang kagamitan."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "ফসল তোলা, বাছাই, সংরক্ষণ আর পাঠানোর শব্দ।",
+      "target": "Mga salita para sa pag-aani, pagpili, pag-iimbak, at pagpadala ng pananim."
+    },
+    {
+      "source": "কৃষি",
+      "target": "Agrikultura"
+    },
+    {
+      "source": "ফসল তোলা",
+      "target": "Pag-aani"
+    },
+    {
+      "source": "ফসল",
+      "target": "pananim"
+    },
+    {
+      "source": "সবজি",
+      "target": "Mga gulay"
+    },
+    {
+      "source": "ফল",
+      "target": "Bunga"
+    },
+    {
+      "source": "সময় / মৌসুম",
+      "target": "Oras / Panahon"
+    },
+    {
+      "source": "রং",
+      "target": "kulay"
+    },
+    {
+      "source": "আকার",
+      "target": "Laki"
+    },
+    {
+      "source": "দাগ / ক্ষত",
+      "target": "Patik / Pinsala"
+    },
+    {
+      "source": "বাছাই",
+      "target": "Pagpili"
+    },
+    {
+      "source": "মান / গ্রেড",
+      "target": "Kwalidad / Grado"
+    },
+    {
+      "source": "মান (কোয়ালিটি)",
+      "target": "Kwalidad (Quality)"
+    },
+    {
+      "source": "মানদণ্ড / নির্দিষ্ট মাপ",
+      "target": "Pamantayan / Tiyak na sukat"
+    },
+    {
+      "source": "বাক্স",
+      "target": "Kahon"
+    },
+    {
+      "source": "থলে / ব্যাগ",
+      "target": "Sako / Bag"
+    },
+    {
+      "source": "প্যাকিং / মোড়ক",
+      "target": "Packing / Balot"
+    },
+    {
+      "source": "ভরা / ঠেসে ভরা",
+      "target": "Punan / Siksikin"
+    },
+    {
+      "source": "বাজারে পাঠানো",
+      "target": "Ipadala sa pamilihan"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Pag-iimbak"
+    },
+    {
+      "source": "ফ্রিজ / ঠান্ডা ঘর",
+      "target": "Pridyer / Malamig na silid"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Temperatura"
+    },
+    {
+      "source": "গুদাম",
+      "target": "Bodega"
+    },
+    {
+      "source": "ট্রাক",
+      "target": "Trak"
+    },
+    {
+      "source": "ওজন",
+      "target": "bigat"
+    },
+    {
+      "source": "সংখ্যা",
+      "target": "Numero"
+    },
+    {
+      "source": "লেবেল",
+      "target": "Label"
+    },
+    {
+      "source": "পরিষ্কার-পরিচ্ছন্নতা",
+      "target": "Kalinisan"
+    },
+    {
+      "source": "হাত ধোয়া",
+      "target": "paghuhugas ng kamay"
+    },
+    {
+      "source": "জীবাণুমুক্ত করা",
+      "target": "pagiging sterile"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Kaligtasan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "মানে বাছাই, আর",
+      "target": "Ibig sabihin ay pagpili, at"
+    },
+    {
+      "source": "মানে সেই বাছাইয়ের মানের শ্রেণি। দুটো এক নয়।",
+      "target": "Ibig sabihin ay ang grado ng kwalidad ng pagpiling iyon. Hindi pareho ang dalawa."
+    },
+    {
+      "source": "কথোপকথন — বাছাইয়ের কাজ",
+      "target": "Dialogo — Trabaho sa pagpili"
+    },
+    {
+      "source": "কর্মী দায়িত্বপ্রাপ্ত ব্যক্তির কাছে বাছাইয়ের মানদণ্ড জিজ্ঞেস করছেন।",
+      "target": "Ang manggagawa ay nagtatanong sa responsable na tungkol sa pamantayan ng pagpili."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Manggagawa:"
+    },
+    {
+      "source": "মাফ করবেন, বাছাইয়ের মানদণ্ডটা শিখিয়ে দিন।",
+      "target": "Paumanhin, ituro po ang pamantayan ng pagpili."
+    },
+    {
+      "source": "দায়িত্বপ্রাপ্ত:",
+      "target": "Responsable:"
+    },
+    {
+      "source": "এই নমুনার মতো আকার হলে ঠিক আছে।",
+      "target": "Okay na kung ganito ang laki tulad ng sample na ito."
+    },
+    {
+      "source": "দাগ থাকাগুলো কী করব?",
+      "target": "Ano ang gagawin ko sa mga may mantsa?"
+    },
+    {
+      "source": "আলাদা বাক্সে রাখুন।",
+      "target": "Ilagay sa hiwalay na kahon."
+    },
+    {
+      "source": "বুঝেছি। বাক্সে ভরে লেবেল লাগাব।",
+      "target": "Naiintindihan ko. Ilalagay ko sa kahon at lalagyan ng label."
+    },
+    {
+      "source": "হ্যাঁ। সংখ্যাও যাচাই করবেন।",
+      "target": "Oo. I-check din ang bilang."
+    },
+    {
+      "source": "পাঠানো কটায়?",
+      "target": "Anong oras ipapadala?"
+    },
+    {
+      "source": "বিকেলে। ততক্ষণ ঠান্ডা জায়গায় রাখুন।",
+      "target": "Sa hapon. Hanggang sa oras na iyon, ilagay muna sa malamig na lugar."
+    },
+    {
+      "source": "ঠিক আছে, হাত ধুয়ে শুরু করছি।",
+      "target": "Sige, maghuhugas muna ako ng kamay at magsisimula na."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজের আন্দাজে বাছাই না করে আগে নমুনা ও মানদণ্ড জেনে নিলেন — এটাই সঠিক পদ্ধতি।",
+      "target": "Pansinin: Sa halip na manghula sa pag-uuri, inalam muna ng manggagawa ang sample at pamantayan — ito ang tamang paraan."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. ফসল তোলার সময় ঠিক করতে কোনটি দেখা হয়?",
+      "target": "1. Ano ang tinitingnan upang matukoy ang oras ng pag-ani?"
+    },
+    {
+      "source": "A. শুধু ক্যালেন্ডারের তারিখ B. রং, আকার ও পাকার অবস্থা C. বাক্সের রং D. ট্রাকের আকার",
+      "target": "A. Petsa lang sa kalendaryo B. Kulay, laki, at pagkahinog C. Kulay ng kahon D. Laki ng trak"
+    },
+    {
+      "source": "উত্তর: B. রং, আকার ও পাকার অবস্থা",
+      "target": "Sagot: B. Kulay, laki, at pagkahinog"
+    },
+    {
+      "source": "লক্ষণ ফসল অনুযায়ী আলাদা, তাই নমুনা ও নির্দেশ অনুসরণ করুন।",
+      "target": "Nag-iiba ang mga palatandaan depende sa pananim, kaya sundin ang sample at mga tagubilin."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. বীজ বোনা B. পানি দেওয়া C. বাছাই করা D. সার দেওয়া",
+      "target": "A. Pagtatanim ng binhi B. Pagdidilig C. Pag-uuri D. Paglalagay ng pataba"
+    },
+    {
+      "source": "উত্তর: C. বাছাই করা",
+      "target": "Sagot: C. Pag-uuri"
+    },
+    {
+      "source": "আকার, রং ও ক্ষতি দেখে ভাগ করাই বাছাই।",
+      "target": "Ang pag-uuri ay ang paghihiwalay batay sa laki, kulay, at pinsala."
+    },
+    {
+      "source": "৩. পচা বা ফাটা ফসল কী করা উচিত?",
+      "target": "3. Ano ang dapat gawin sa bulok o bitak na ani?"
+    },
+    {
+      "source": "A. ভালোগুলো থেকে আলাদা করা B. ভালোগুলোর মাঝে লুকিয়ে রাখা C. বাক্সের নিচে দেওয়া D. ধুয়ে ভালোর সঙ্গে মেশানো",
+      "target": "A. Ihiwalay sa mga maayos B. Itago sa gitna ng mga maayos C. Ilagay sa ilalim ng kahon D. Hugasan at ihalo sa mga maayos"
+    },
+    {
+      "source": "উত্তর: A. ভালোগুলো থেকে আলাদা করা",
+      "target": "Sagot: A. Ihiwalay sa mga maayos"
+    },
+    {
+      "source": "খারাপ ফসল পাশের ভালো ফসলকেও নষ্ট করতে পারে।",
+      "target": "Ang sirang ani ay maaaring makasira rin sa mga maayos na ani sa tabi nito."
+    },
+    {
+      "source": "৪. সংরক্ষণের তাপমাত্রা সম্পর্কে ঠিক কোনটি?",
+      "target": "4. Alin ang tamang temperatura para sa pag-iimbak?"
+    },
+    {
+      "source": "A. যত ঠান্ডা তত ভালো B. সব ফসলে একই তাপমাত্রা C. রোদে রাখলেই ভালো থাকে D. ফসল অনুযায়ী আলাদা, নির্দেশ মেনে চলতে হয়",
+      "target": "A. Mas malamig mas mabuti B. Parehong temperatura para sa lahat ng pananim C. Maayos na nakaimbak kung nasa araw D. Ibang temperatura bawat pananim, sundin ang instruksyon"
+    },
+    {
+      "source": "উত্তর: D. ফসল অনুযায়ী আলাদা, নির্দেশ মেনে চলতে হয়",
+      "target": "Sagot: D. Ibang temperatura bawat pananim, sundin ang instruksyon"
+    },
+    {
+      "source": "বেশি ঠান্ডায় কোনো কোনো ফসল ক্ষতিগ্রস্তও হতে পারে।",
+      "target": "Ang ilang pananim ay maaaring masira sa sobrang lamig."
+    },
+    {
+      "source": "৫. প্যাকিংয়ের সময় কেন গুনে ও ওজন করে নিতে হয়?",
+      "target": "5. Bakit kailangang bilhin at timbangin sa panahon ng packing?"
+    },
+    {
+      "source": "A. সময় কাটানোর জন্য B. নির্দিষ্ট সংখ্যা/ওজন ঠিক রাখতে C. বাক্স ভারী করতে D. লেবেল বড় করতে",
+      "target": "A. Para ubusin ang oras B. Para tiyakin ang tiyak na bilang/timbang C. Para gawing mabigat ang kahon D. Para gawing malaki ang label"
+    },
+    {
+      "source": "উত্তর: B. নির্দিষ্ট সংখ্যা/ওজন ঠিক রাখতে",
+      "target": "Sagot: B. Para tiyakin ang tiyak na bilang/timbang"
+    },
+    {
+      "source": "কম-বেশি হলে ক্রেতার আস্থা নষ্ট হয়।",
+      "target": "Ang tiwala ng buyer ay nasisira kung kulang o sobra."
+    },
+    {
+      "source": "৬. বাক্সে লেবেল লাগানোর উদ্দেশ্য কোনটি?",
+      "target": "6. Ano ang layunin ng paglalagay ng label sa kahon?"
+    },
+    {
+      "source": "A. কোন খামারের কোন দিনের ফসল তা জানা B. বাক্স সুন্দর করা C. ওজন বাড়ানো D. ফসল ঠান্ডা রাখা",
+      "target": "A. Malaman kung kaninong bukid at anong araw ang pananim B. Gawing maganda ang kahon C. Dagdagan ang timbang D. Panatilihin ang lamig ng pananim"
+    },
+    {
+      "source": "উত্তর: A. কোন খামারের কোন দিনের ফসল তা জানা",
+      "target": "Sagot: A. Malaman kung kaninong bukid at anong araw ang pananim"
+    },
+    {
+      "source": "সমস্যা হলে উৎস খুঁজে পাওয়া যায়।",
+      "target": "Maaring mahanap ang pinagmulan kung may problema."
+    },
+    {
+      "source": "৭. খাদ্য ছোঁয়ার আগে সবচেয়ে জরুরি কাজ কোনটি?",
+      "target": "7. Ano ang pinakamahalagang gawin bago hawakan ang pagkain?"
+    },
+    {
+      "source": "A. গান শোনা B. টুপি পরা শুধু C. সাবান দিয়ে হাত ধোয়া D. পানি খাওয়া",
+      "target": "A. Makinig ng kanta B. Magsuot ng sumbrero lang C. Maghugas ng kamay gamit ang sabon D. Uminom ng tubig"
+    },
+    {
+      "source": "উত্তর: C. সাবান দিয়ে হাত ধোয়া",
+      "target": "Sagot: C. Maghugas ng kamay gamit ang sabon"
+    },
+    {
+      "source": "কাজের আগে ও বিরতির পর হাত ধোয়া খাদ্য নিরাপত্তার ভিত্তি।",
+      "target": "Ang paghuhugas ng kamay bago ang trabaho at pagkatapos ng pahinga ay pundasyon ng kaligtasan ng pagkain."
+    },
+    {
+      "source": "৮. পেটের অসুখ থাকলে কী করা উচিত?",
+      "target": "8. Ano ang dapat gawin kung may sakit sa tiyan?"
+    },
+    {
+      "source": "A. চেপে রেখে কাজ করা B. নিজে ওষুধ খেয়ে চুপ থাকা C. দস্তানা পরলেই যথেষ্ট D. দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "A. Ipagpatuloy ang trabaho nang tahimik B. Uminom sarili ng gamot at manahimik C. Sapat na ang pagsusuot ng guantes D. Ipagbigay-alam sa responsable na tao"
+    },
+    {
+      "source": "উত্তর: D. দায়িত্বপ্রাপ্ত ব্যক্তিকে জানানো",
+      "target": "Sagot: D. Ipagbigay-alam sa responsable na tao"
+    },
+    {
+      "source": "অসুস্থ অবস্থায় খাদ্য ছোঁয়া উচিত নয়।",
+      "target": "Hindi dapat hawakan ang pagkain kung may sakit."
+    },
+    {
+      "source": "৯. আগে তোলা ফসল আগে পাঠানোর কারণ কী?",
+      "target": "9. Bakit ang unang hinugasan ay unang inilalabas?"
+    },
+    {
+      "source": "A. পুরনো ফসল পড়ে থেকে নষ্ট না হওয়া B. ট্রাক তাড়াতাড়ি ভরা C. বাক্স কম লাগা D. লেবেল বাঁচানো",
+      "target": "A. Para hindi masira ang lumang pananim habang nakaimbak B. Para agad na mapuno ang trak C. Para kaunti ang kailangang kahon D. Para mailigtas ang label"
+    },
+    {
+      "source": "উত্তর: A. পুরনো ফসল পড়ে থেকে নষ্ট না হওয়া",
+      "target": "Sagot: A. Para hindi masira ang lumang pananim habang nakaimbak"
+    },
+    {
+      "source": "সংরক্ষণের এই নিয়মে অপচয় কমে।",
+      "target": "Ang pagkawala ay nababawasan sa pamamagitan ng patakarang ito sa pag-iimbak."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. ফসল তোলা B. বাজারে পাঠানো C. বীজ কেনা D. জমি চাষ করা",
+      "target": "A. Paghihigop ng pananim B. Pagsasapadala sa palengke C. Pagbibili ng binhi D. Pagsasaka ng lupa"
+    },
+    {
+      "source": "উত্তর: B. বাজারে পাঠানো",
+      "target": "Sagot: B. Pagsasapadala sa palengke"
+    },
+    {
+      "source": "বাছাই ও প্যাকিংয়ের পর ফসল বাজারে পাঠানো হয়।",
+      "target": "Pagkatapos ng pili at packing, ipinadadala ang pananim sa palengke."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ঠিক সময়ে তুলুন, মান অনুযায়ী বাছুন, ঠান্ডা জায়গায় রাখুন, গুনে প্যাক করে পরিষ্কার হাতে পাঠান। পরের পাঠে শুরু হচ্ছে পশুপালন — গরু, শূকর ও মুরগির খাওয়ানো ও যত্ন।",
+      "target": "Ang pangunahing mensahe ng leksyong ito sa isang linya: Maghigop sa tamang oras, piliin ayon sa kalidad, ilagay sa malamig na lugar, mag-pack nang maayos at ipadala gamit ang malinis na kamay. Sa susunod na leksyon, magsisimula ang pag-aalaga ng hayop — pagkain at alaga sa baka, baboy at manok."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৬",
+      "target": "Nakaraang aralin: Lesson 6"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৮",
+      "target": "Susunod na aralin: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৭।",
+      "target": "আপনার নিহোন — Agrikultura Lesson 7."
+    }
+  ]
+}

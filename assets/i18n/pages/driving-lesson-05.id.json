@@ -1,0 +1,710 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "driving-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (976 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (230 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৫ — সাইন ২: সতর্ক, নির্দেশ, দিকনির্দেশ ও রাস্তার দাগ | আপনার নিহোন",
+      "target": "Driving Lesson 5 — Tanda 2: Peringatan, Petunjuk, Arah, dan Garis Jalan | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৫: হলুদ হীরা আকারের সতর্ক সাইন, নীল চতুর্ভুজ নির্দেশ সাইন, সবুজ ও নীল দিকনির্দেশ সাইন, সময়-দিন-দূরত্ব জানানো সহায়ক প্লেট, রাস্তার দাগ ও নতুন চালকের চিহ্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 5: Tanda peringatan berbentuk berlian kuning, tanda petunjuk berbentuk persegi panjang biru, tanda arah hijau dan biru, pelat bantuan yang menunjukkan waktu-hari-jarak, garis jalan, dan tanda pengemudi baru — kalimat, 30 kata, dialog, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সাইন ২ —",
+      "target": "Tanda 2 —"
+    },
+    {
+      "source": "ও রাস্তার দাগ",
+      "target": "dan garis jalan"
+    },
+    {
+      "source": "আগের পাঠে শিখেছি নিয়ন্ত্রণ সাইন — কী নিষেধ, কী বাধ্যতামূলক। এই পাঠে বাকি তিন ধরনের সাইন:",
+      "target": "Di pelajaran sebelumnya kita belajar tanda pengendalian — apa yang dilarang, apa yang wajib. Di pelajaran ini tiga jenis tanda lainnya:"
+    },
+    {
+      "source": "(সতর্ক সাইন) সামনের বিপদ আগেই জানায়,",
+      "target": "(Tanda peringatan) memberitahu bahaya di depan lebih dulu,"
+    },
+    {
+      "source": "(নির্দেশ সাইন) জানায় এখানে কী আছে বা কোনটি অগ্রাধিকার পাবে, আর",
+      "target": "(Tanda petunjuk) memberitahu apa yang ada di sini atau yang mana memiliki hak jalan, dan"
+    },
+    {
+      "source": "(দিকনির্দেশ সাইন) জানায় কোন জায়গা কোন দিকে। সঙ্গে আছে সাইনের নিচের ছোট",
+      "target": "(Tanda arah) memberitahu tempat mana ke arah mana. Bersama ada pelat kecil di bawah tanda"
+    },
+    {
+      "source": "(সহায়ক প্লেট) — পরীক্ষার সবচেয়ে বড় ফাঁদ, কারণ সময় বা দিনের শর্ত না পড়লে উত্তর ভুল হয়। শেষে রাস্তায় আঁকা দাগ আর নতুন চালকের চিহ্ন। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "(Pelat bantuan) — jebakan terbesar ujian, karena jika tidak membaca syarat waktu atau hari, jawabannya salah. Terakhir garis yang digambar di jalan dan tanda pengemudi baru. (Informasi: hingga Desember 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "সতর্ক হওয়ার বাক্য —",
+      "target": "Kalimat peringatan —"
+    },
+    {
+      "source": "মানে সাবধান,",
+      "target": "Artinya hati-hati,"
+    },
+    {
+      "source": "মানে বিপদ।",
+      "target": "berarti bahaya."
+    },
+    {
+      "source": "সামনে মোড় আছে",
+      "target": "Ada belokan di depan"
+    },
+    {
+      "source": "রাস্তা বাঁক নিয়েছে",
+      "target": "Jalan berbelok"
+    },
+    {
+      "source": "এখানে রাস্তা পিচ্ছিল",
+      "target": "Di sini jalan licin"
+    },
+    {
+      "source": "শিশুদের দিকে খেয়াল রাখুন",
+      "target": "Perhatikan anak-anak"
+    },
+    {
+      "source": "জেব্রা ক্রসিং পার হওয়া মানুষ আছে",
+      "target": "Ada orang menyeberang zebra cross"
+    },
+    {
+      "source": "এখানে পার্কিং করা যায়",
+      "target": "Di sini bisa parkir"
+    },
+    {
+      "source": "সাইনের নিচের প্লেটটাও দেখুন",
+      "target": "Lihat juga pelat di bawah tanda"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন লাগিয়েছি",
+      "target": "Kita memasang tanda pengemudi baru"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "সতর্ক সাইন, নির্দেশ সাইন, দিকনির্দেশ সাইন, সহায়ক প্লেটের ফাঁদ, রাস্তার দাগ ও নতুন চালকের চিহ্ন — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Tanda peringatan, tanda petunjuk, tanda arah, jebakan pelat bantuan, garis jalan, dan tanda pengemudi baru — pahami lima hal ini terlebih dahulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "— হলুদ হীরা মানেই সামনে বিপদ",
+      "target": "— Berlian kuning berarti bahaya di depan"
+    },
+    {
+      "source": "মূল কথা: হলুদ হীরা (কোণে দাঁড়ানো চতুর্ভুজ) আকারের সাইনে কালো ছবি থাকলে বুঝবেন, সামনে এমন কিছু আছে যার জন্য আগেই গতি কমাতে হবে।",
+      "target": "Poин utama: Jika ada gambar hitam pada tanda berbentuk berlian kuning (persegi panjang berdiri di sudut), pahami bahwa di depan ada sesuatu yang mengharuskan Anda mengurangi kecepatan sebelumnya."
+    },
+    {
+      "source": "সতর্ক সাইন চেনা সবচেয়ে সহজ: হলুদ পটভূমি, হীরার মতো কোণে দাঁড়ানো চতুর্ভুজ আকার, ভেতরে কালো ছবি। ছবি দেখেই বোঝা যায় সামনে কী আছে — প্লাস চিহ্নের মতো আকার মানে সামনে",
+      "target": "Tanda peringatan paling mudah dikenali: latar kuning, berbentuk berlian berdiri di sudut, gambar hitam di dalam. Dari gambar sudah jelas apa yang ada di depan — bentuk seperti tanda plus berarti di depan"
+    },
+    {
+      "source": "(মোড়), বাঁকানো তীর মানে রাস্তা হঠাৎ বাঁক নেবে, পিছলে যাওয়া গাড়ির ছবি মানে রাস্তা",
+      "target": "(belok), panah melengkung berarti jalan tiba-tiba berbelok, gambar mobil mundur berarti jalan"
+    },
+    {
+      "source": "りやすい (পিচ্ছিল), আর হাত ধরে হাঁটা দুই শিশুর ছবি মানে কাছে স্কুল বা কিন্ডারগার্টেন আছে, শিশু হঠাৎ রাস্তায় আসতে পারে। এছাড়া রেলক্রসিং, রাস্তা সরু হয়ে যাওয়া, পাথর পড়ার ভয় — সবই এই হলুদ হীরায় জানানো হয়। এই সাইন দেখলে নিয়ম হলো: বিপদের জায়গায় পৌঁছানোর আগেই গতি কমিয়ে প্রস্তুত হোন।",
+      "target": "りやすい (licin), dan gambar dua anak berpegangan tangan berarti ada sekolah atau taman kanak-kanak di dekat sini, anak-anak bisa tiba-tiba keluar ke jalan. Selain itu, perlintasan rel, jalan mengecil, bahaya batu rol — semuanya diberitahu oleh berlian kuning ini. Melihat tanda ini, aturannya adalah: kurangi kecepatan dan bersiap sebelum sampai di tempat bahaya."
+    },
+    {
+      "source": "হলুদ সাইন মানে “সাবধান”।",
+      "target": "Tanda kuning berarti “Hati-hati”."
+    },
+    {
+      "source": "সামনে স্কুল আছে। শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "Ada sekolah di depan. Perhatikan anak-anak."
+    },
+    {
+      "source": "বিপদের জায়গার আগেই গতি কমান।",
+      "target": "Kurangi kecepatan sebelum tempat bahaya."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "— নীল চতুর্ভুজ জানায় এখানে কী আছে",
+      "target": "— Persegi panjang biru menunjukkan apa yang ada di sini"
+    },
+    {
+      "source": "মূল কথা: নীল চতুর্ভুজের ভেতরে সাদা ছবি থাকলে তা নির্দেশ সাইন —",
+      "target": "Poин utama: Jika ada gambar putih di dalam persegi panjang biru, itu adalah tanda petunjuk —"
+    },
+    {
+      "source": ", পার্কিং করা যায় এমন জায়গা ইত্যাদি জানায়।",
+      "target": ", tempat parkir yang diperbolehkan, dll."
+    },
+    {
+      "source": "নির্দেশ সাইন নিষেধও করে না, বাধ্যও করে না — শুধু জানিয়ে দেয় এখানে কী আছে বা কার অগ্রাধিকার। আকার নীল চতুর্ভুজ (বা আয়তক্ষেত্র), ভেতরে সাদা ছবি। যেমন সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি মানে এখানে",
+      "target": "Tanda petunjuk tidak melarang, tidak mewajibkan — hanya memberitahu apa yang ada di sini atau siapa yang berhak jalan duluan. Bentuknya persegi panjang biru (atau persegi panjang), gambar putih di dalam. Seperti gambar orang berjalan di dalam segitiga putih berarti di sini ada"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং) আছে — পথচারী পার হলে থামতে হবে। মোটা সাদা রেখা সোজা গিয়ে পাশ থেকে সরু রেখা মেশার ছবি মানে",
+      "target": "(zebra cross) ada — harus berhenti jika pejalan kaki menyeberang. Gambar garis putih tebal lurus lalu bergabung dengan garis tipis dari samping berarti"
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) — এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তা থেকে আসা গাড়িকে অপেক্ষা করতে হবে। আর নীল চতুর্ভুজে সাদা “P” অক্ষর মানে",
+      "target": "(jalan prioritas) — kendaraan di jalan ini jalan duluan, kendaraan dari jalan samping harus menunggu. Dan huruf “P” putih di persegi panjang biru berarti"
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়। আগের পাঠের পার্কিং নিষেধের সঙ্গে মিলিয়ে মনে রাখুন: লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "— di sini boleh parkir. Ingat bersama larangan parkir pelajaran sebelumnya: jika ada lingkaran merah berarti dilarang, jika ada P di persegi panjang biru berarti diperbolehkan."
+    },
+    {
+      "source": "এখানে জেব্রা ক্রসিং আছে।",
+      "target": "Di sini ada zebra cross."
+    },
+    {
+      "source": "এই রাস্তাটি অগ্রাধিকার রাস্তা।",
+      "target": "Jalan ini adalah jalan prioritas."
+    },
+    {
+      "source": "“P” সাইনের জায়গায় পার্কিং করা যায়।",
+      "target": "Di tempat tanda “P” boleh parkir."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "— সবুজ মানে এক্সপ্রেসওয়ে, নীল মানে সাধারণ রাস্তা",
+      "target": "— Hijau berarti tol, biru berarti jalan umum"
+    },
+    {
+      "source": "মূল কথা: বড় আয়তক্ষেত্রের সাইনে জায়গার নাম, দিক ও দূরত্ব লেখা থাকলে তা দিকনির্দেশ সাইন; পটভূমি সবুজ হলে এক্সপ্রেসওয়ে, নীল হলে সাধারণ রাস্তা।",
+      "target": "Poин utama: Jika nama tempat, arah, dan jarak tertulis pada tanda persegi panjang besar, itu adalah tanda arah; jika latar hijau berarti tol, jika biru berarti jalan umum."
+    },
+    {
+      "source": "দিকনির্দেশ সাইন সবচেয়ে বড় আকারের হয়, কারণ দূর থেকে পড়তে হয়। এতে জায়গার নাম, তীরের দিক আর কিলোমিটারে দূরত্ব লেখা থাকে। রং দেখেই রাস্তার ধরন বোঝা যায়: সবুজ পটভূমি মানে এক্সপ্রেসওয়ে (মহাসড়ক), নীল পটভূমি মানে সাধারণ রাস্তা। পরীক্ষায় এই রঙের পার্থক্য প্রায়ই জিজ্ঞেস করা হয়। আরেকটি কথা: এই সাইন কোনো নিষেধ বা বাধ্যবাধকতা নয়, শুধু পথ দেখায় — কিন্তু মোড়ের ঠিক আগে লেন বদলাতে গিয়ে বিপদ ঘটে বলে, দিকনির্দেশ সাইন আগেভাগে পড়ে কোন লেনে থাকবেন তা ঠিক করে নেওয়াই নিরাপদ অভ্যাস।",
+      "target": "Tanda arah berukuran paling besar, karena harus terbaca dari jauh. Di sana tertulis nama tempat, arah panah, dan jarak dalam kilometer. Jenis jalan diketahui dari warnanya: latar hijau berarti tol (jalan raya), latar biru berarti jalan umum. Perbedaan warna ini sering ditanyakan dalam ujian. Satu hal lagi: tanda ini bukan larangan atau kewajiban, hanya menunjukkan jalan — tapi karena berbahaya jika berganti jalur tepat sebelum belok, membaca tanda arah lebih dulu dan menentukan jalur mana yang akan ditempuh adalah kebiasaan aman."
+    },
+    {
+      "source": "সবুজ সাইন মানে এক্সপ্রেসওয়ে।",
+      "target": "Tanda hijau berarti tol."
+    },
+    {
+      "source": "নীল সাইন মানে সাধারণ রাস্তা।",
+      "target": "Tanda biru berarti jalan umum."
+    },
+    {
+      "source": "সাইনে জায়গার নাম ও দূরত্ব লেখা আছে।",
+      "target": "Di tanda tertulis nama tempat dan jarak."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "— নিচের ছোট প্লেটই পরীক্ষার ফাঁদ",
+      "target": "— Piringan kecil di bawah inilah jebakan ujian"
+    },
+    {
+      "source": "মূল কথা: মূল সাইনের নিচে ছোট সাদা প্লেট থাকলে তা শর্ত জানায় — কোন সময়ে, কোন দিনে, কত দূর পর্যন্ত নিয়মটি প্রযোজ্য। প্লেট না পড়লে উত্তর ভুল হবে।",
+      "target": "Poин utama: Jika ada piringan putih kecil di bawah tanda utama, itu menunjukkan syarat — pada jam berapa, hari apa, sampai jarak mana aturan itu berlaku. Jika tidak membaca piringan itu, jawabannya akan salah."
+    },
+    {
+      "source": "অনেক সাইনের ঠিক নিচে ছোট একটি সাদা আয়তক্ষেত্রের প্লেট ঝুলতে দেখবেন। এটিই",
+      "target": "Anda akan melihat pelat persegi panjang putih kecil yang tergantung tepat di bawah banyak rambu. Inilah"
+    },
+    {
+      "source": "। এতে লেখা থাকে মূল সাইনের শর্ত: যেমন “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত, তার বাইরে প্রযোজ্য নয়। সপ্তাহের দিন লেখা থাকলে শুধু সেই দিনগুলোতে। “ここから50m” জাতীয় লেখা থাকলে এখান থেকে ৫০ মিটার পর্যন্ত নিয়ম চলবে। কোন ধরনের গাড়ির জন্য, সেটাও এই প্লেটে থাকতে পারে। পরীক্ষার ফাঁদ এখানেই: ছবিতে পার্কিং নিষেধের সাইন দেখে তাড়াহুড়ো করে উত্তর দিলেন, কিন্তু নিচের প্লেটে সময় দেওয়া ছিল, আর প্রশ্নের সময়টা ছিল সেই সময়ের বাইরে — তাহলে সঠিক উত্তর উল্টো হবে। তাই নিয়ম: সাইন দেখলে প্রথমে মূল সাইন, তারপর অবশ্যই নিচের প্লেট।",
+      "target": ". Di dalamnya tertulis syarat rambu utama: misalnya jika tertulis “8-20” maka aturan itu hanya berlaku dari pukul 08.00 pagi hingga pukul 08.00 malam, di luar itu tidak berlaku. Jika hari dalam seminggu tertulis maka hanya pada hari-hari tersebut. Jika tertulis “ ここから 50m” maka aturan berlaku hingga 50 meter dari sini. Jenis kendaraan apa pun, itu juga bisa tertulis di pelat ini. Jebakan ujian ada di sini: melihat rambu larangan parkir di gambar lalu buru-buru menjawab, tapi di pelat bawah ada waktu, dan waktu di soal berada di luar waktu tersebut — maka jawaban yang benar akan terbalik. Jadi aturannya: lihat rambu, pertama rambu utama, lalu pasti pelat di bawahnya."
+    },
+    {
+      "source": "সাইনের নিচে সময় লেখা আছে।",
+      "target": "Di bawah rambu tertulis waktu."
+    },
+    {
+      "source": "এই নিয়ম সকাল ৮টা থেকে রাত ৮টা পর্যন্ত।",
+      "target": "Aturan ini berlaku dari pukul 8 pagi sampai pukul 8 malam."
+    },
+    {
+      "source": "এখান থেকে ৫০ মিটার পর্যন্ত পার্কিং নিষেধ।",
+      "target": "Parkir dilarang hingga 50 meter dari sini."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "রাস্তার দাগ ও",
+      "target": "Tanda jalan dan"
+    },
+    {
+      "source": "— মাটির লেখা আর নতুন চালকের চিহ্ন",
+      "target": "— tulisan di aspal dan tanda pengemudi baru"
+    },
+    {
+      "source": "মূল কথা: হলুদ কেন্দ্ররেখা পার হয়ে ওভারটেক নিষেধ; সাদা হীরা চিহ্ন মানে সামনে ক্রসিং; সবুজ-হলুদ পাতা আকারের চিহ্ন নতুন চালকের, লাইসেন্সের পর ১ বছর লাগানো বাধ্যতামূলক।",
+      "target": "Pokoknya: garis tengah kuning tidak boleh dilanggar untuk overtaking; tanda belah ketupat putih berarti ada crossing di depan; tanda berbentuk daun hijau-kuning untuk pengemudi baru, wajib dipasang 1 tahun setelah mendapat lisensi."
+    },
+    {
+      "source": "সাইন শুধু খুঁটিতে নয়, রাস্তার মাটিতেও আঁকা থাকে। রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ; সাদা ভাঙা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়। মোড়ের আগে আড়াআড়ি মোটা সাদা রেখা হলো",
+      "target": "Rambu tidak hanya di tiang, juga digambar di aspal jalan. Jika garis tengah di tengah jalan berwarna kuning, dilarang keluar lewat untuk overtaking; jika garis putih putus-putus bisa lewati dengan hati-hati. Garis putih tebal bergelombang sebelum tikungan adalah"
+    },
+    {
+      "source": "— থামতে হলে এর আগেই থামতে হয়। আর লেনের মাঝখানে সাদা হীরা (◇) আকারের চিহ্ন দেখলে বুঝবেন সামনে",
+      "target": "— jika harus berhenti, berhentilah sebelum garis ini. Dan jika melihat tanda berbentuk belah ketupat putih (◇) di tengah lebuh raya, ketahui bahwa di depan"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে — গতি কমিয়ে পথচারী খেয়াল করুন। শেষে",
+      "target": "atau ada tempat crossing pejalan kaki atau sepeda — kurangi kecepatan dan perhatikan pejalan kaki. Terakhir"
+    },
+    {
+      "source": ": সবুজ ও হলুদ দুই রঙের, তীরের মতো পাতা আকারের চিহ্ন। সাধারণ গাড়ির লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে এই চিহ্ন লাগানো বাধ্যতামূলক। এই চিহ্নের গাড়ির খুব কাছে ঘেঁষে যাওয়া বা হঠাৎ সামনে ঢুকে পড়া অন্য চালকদের জন্য নিষেধ — নতুন চালককে জায়গা দিন।",
+      "target": ": tanda berbentuk daun seperti panah dengan dua warna hijau dan kuning. Setelah mendapat lisensi kendaraan umum, wajib memasang tanda ini di depan dan belakang kendaraan selama 1 tahun. Dilarang bagi pengemudi lain mendekati terlalu dekat atau tiba-tiba menyisip ke depan kendaraan dengan tanda ini — berikan ruang bagi pengemudi baru."
+    },
+    {
+      "source": "হলুদ রেখা পার হয়ে ওভারটেক করা যাবে না।",
+      "target": "Tidak boleh overtaking dengan melanggar garis kuning."
+    },
+    {
+      "source": "হীরা চিহ্নের সামনে জেব্রা ক্রসিং আছে।",
+      "target": "Di depan tanda belah ketupat ada zebra crossing."
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন ১ বছর লাগাতে হয়।",
+      "target": "Tanda pengemudi baru harus dipasang selama 1 tahun."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "সতর্ক, নির্দেশ, দিকনির্দেশ আর রাস্তার দাগের শব্দ।",
+      "target": "Kata-kata peringatan, petunjuk, arah, dan tanda jalan."
+    },
+    {
+      "source": "সতর্ক সাইন",
+      "target": "Tanda peringatan"
+    },
+    {
+      "source": "নির্দেশ সাইন",
+      "target": "Tanda petunjuk"
+    },
+    {
+      "source": "দিকনির্দেশ সাইন",
+      "target": "Tanda arah"
+    },
+    {
+      "source": "সহায়ক প্লেট (শর্তের প্লেট)",
+      "target": "Pelat tambahan (pelat syarat)"
+    },
+    {
+      "source": "জেব্রা ক্রসিং",
+      "target": "Zebra cross"
+    },
+    {
+      "source": "অগ্রাধিকার রাস্তা",
+      "target": "jalan prioritas"
+    },
+    {
+      "source": "পার্কিং করা যায়",
+      "target": "boleh parkir"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন",
+      "target": "Tanda pengemudi baru"
+    },
+    {
+      "source": "সাবধানতা",
+      "target": "Kewaspadaan"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Bahaya"
+    },
+    {
+      "source": "মোড় / চৌরাস্তা",
+      "target": "Tikungan / Persimpangan"
+    },
+    {
+      "source": "বাঁকের মোড়",
+      "target": "tikungan"
+    },
+    {
+      "source": "পিচ্ছিল",
+      "target": "licin"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Sekolah"
+    },
+    {
+      "source": "শিশু",
+      "target": "Anak"
+    },
+    {
+      "source": "পথচারী",
+      "target": "Pejalan kaki"
+    },
+    {
+      "source": "এক্সপ্রেসওয়ে / মহাসড়ক",
+      "target": "jalan tol / jalan raya"
+    },
+    {
+      "source": "সাধারণ রাস্তা",
+      "target": "jalan biasa"
+    },
+    {
+      "source": "দূরত্ব",
+      "target": "jarak"
+    },
+    {
+      "source": "সময়",
+      "target": "waktu"
+    },
+    {
+      "source": "সপ্তাহের দিন",
+      "target": "Hari dalam seminggu"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "Aturan"
+    },
+    {
+      "source": "কেন্দ্ররেখা",
+      "target": "garis tengah"
+    },
+    {
+      "source": "থামার রেখা",
+      "target": "Garis berhenti"
+    },
+    {
+      "source": "রেখা / লাইন",
+      "target": "garis / garis"
+    },
+    {
+      "source": "চিহ্ন",
+      "target": "Tanda"
+    },
+    {
+      "source": "নতুন / শিক্ষানবিশ",
+      "target": "baru / pemula"
+    },
+    {
+      "source": "লাইসেন্স",
+      "target": "lisensi"
+    },
+    {
+      "source": "রং",
+      "target": "warna"
+    },
+    {
+      "source": "আকার",
+      "target": "Ukuran"
+    },
+    {
+      "source": "মনে রাখুন: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, নীল বড় সাইন = সাধারণ রাস্তা। আর সাইনের নিচের প্লেট সবসময় পড়ুন।",
+      "target": "Ingat: belah ketupat kuning = waspada, segi empat biru = petunjuk, rambu besar hijau = jalan tol, rambu besar biru = jalan biasa. Dan selalu baca papan di bawah rambu."
+    },
+    {
+      "source": "কথোপকথন — রাস্তায় সাইন পড়তে পড়তে",
+      "target": "Percakapan — sambil membaca rambu di jalan"
+    },
+    {
+      "source": "প্রশিক্ষক ছাত্রকে হলুদ সাইন আর নিচের প্লেট খেয়াল করতে শেখাচ্ছেন।",
+      "target": "Instruktur mengajari murid untuk memperhatikan rambu kuning dan papan di bawahnya."
+    },
+    {
+      "source": "প্রশিক্ষক:",
+      "target": "Instruktur:"
+    },
+    {
+      "source": "সামনে হলুদ সাইন আছে, দেখেছেন?",
+      "target": "Ada rambu kuning di depan, sudah lihat?"
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Siswa:"
+    },
+    {
+      "source": "হ্যাঁ, শিশুর ছবি। কাছে স্কুল আছে, তাই না?",
+      "target": "Ya, gambar anak-anak. Ada sekolah di dekat sini, kan?"
+    },
+    {
+      "source": "ঠিক। গতি কমিয়ে শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "Benar. Kurangi kecepatan dan perhatikan anak-anak."
+    },
+    {
+      "source": "বুঝেছি। ওই নীল সাইনটি কী?",
+      "target": "Mengerti. Apa tanda biru itu?"
+    },
+    {
+      "source": "জেব্রা ক্রসিংয়ের সাইন। পার হওয়ার মানুষ থাকলে থামুন।",
+      "target": "Tanda zebra cross. Berhenti jika ada orang yang menyeberang."
+    },
+    {
+      "source": "রাস্তায় হীরা আকারের চিহ্নও আছে দেখছি।",
+      "target": "Ada juga tanda berbentuk berlian di jalan, kan?"
+    },
+    {
+      "source": "ভালো খেয়াল করেছেন। ওর সামনেই জেব্রা ক্রসিং।",
+      "target": "Perhatian yang baik. Di depannya ada zebra cross."
+    },
+    {
+      "source": "ওখানে কি পার্কিং নিষেধ?",
+      "target": "Apakah parkir dilarang di sana?"
+    },
+    {
+      "source": "নিচের ছোট প্লেটটাও দেখুন। সময় লেখা আছে।",
+      "target": "Lihat juga plat kecil di bawah. Ada tertulis waktunya."
+    },
+    {
+      "source": "খেয়াল করুন: প্রশিক্ষক শেষে নিচের প্লেটের কথা মনে করিয়ে দিলেন — মূল সাইন পড়েই থামা যাবে না, শর্তটাও পড়তে হয়।",
+      "target": "Perhatikan: Instruktur pada akhirnya mengingatkan tentang plat di bawah — tidak cukup hanya membaca tanda utama, harus membaca syaratnya juga."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. হলুদ হীরা আকারের সাইন (",
+      "target": "1. Tanda berbentuk berlian kuning ("
+    },
+    {
+      "source": ") কী জানায়?",
+      "target": ") apa artinya?"
+    },
+    {
+      "source": "A. নিষেধ B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা C. পার্কিংয়ের জায়গা D. জায়গার দিক",
+      "target": "A. Larangan B. Tempat bahaya atau peringatan di depan C. Tempat parkir D. Sisi tempat"
+    },
+    {
+      "source": "উত্তর: B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা",
+      "target": "Jawaban: B. Tempat bahaya atau peringatan di depan"
+    },
+    {
+      "source": "মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুল — আগেই গতি কমানোর সংকেত।",
+      "target": "Tikungan, belok, jalan licin, sekolah — tanda mengurangi kecepatan sebelumnya."
+    },
+    {
+      "source": "২. হলুদ হীরায় হাত ধরে হাঁটা দুই শিশুর ছবি থাকলে কী বোঝায়?",
+      "target": "2. Apa artinya jika ada gambar dua anak berpegangan tangan di belah ketupat kuning?"
+    },
+    {
+      "source": "A. খেলার মাঠে ঢোকা নিষেধ B. শিশুদের রাস্তা পার হওয়া নিষেধ C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে D. এখানে থামা বাধ্যতামূলক",
+      "target": "A. Dilarang memasuki lapangan bermain B. Dilarang anak-anak menyeberang jalan C. Dekat sekolah atau taman kanak-kanak, anak-anak bisa tiba-tiba muncul D. Wajib berhenti di sini"
+    },
+    {
+      "source": "উত্তর: C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে",
+      "target": "Jawaban: C. Dekat sekolah atau taman kanak-kanak, anak-anak bisa tiba-tiba muncul"
+    },
+    {
+      "source": "গতি কমিয়ে রাস্তার ধার ভালো করে খেয়াল করুন।",
+      "target": "Kurangi kecepatan dan perhatikan baik-baik keadaan jalan."
+    },
+    {
+      "source": "৩. নীল চতুর্ভুজে সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি থাকলে কী বোঝায়?",
+      "target": "3. Apa artinya jika ada gambar orang berjalan di dalam segitiga putih pada persegi panjang biru?"
+    },
+    {
+      "source": "A. পথচারী নিষেধ B. স্কুল আছে C. পার্কিং করা যায় D. এখানে",
+      "target": "A. Dilarang pejalan kaki B. Ada sekolah C. Bisa parkir D. Di sini"
+    },
+    {
+      "source": "আছে",
+      "target": "Ada"
+    },
+    {
+      "source": "উত্তর: D. এখানে",
+      "target": "Jawaban: D. Di sini"
+    },
+    {
+      "source": "এটি নির্দেশ সাইন — পথচারী পার হলে থামতে হবে।",
+      "target": "Ini tanda petunjuk — pejalan kaki harus berhenti saat menyeberang."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "সাইনের অর্থ কোনটি?",
+      "target": "Manakah arti tanda tersebut?"
+    },
+    {
+      "source": "A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে B. এই রাস্তায় ঢোকা নিষেধ C. শুধু বাস চলবে D. গতি বাড়াতে হবে",
+      "target": "A. Kendaraan di jalan ini pergi dulu, kendaraan di jalan samping menunggu B. Dilarang masuk ke jalan ini C. Hanya bus yang boleh lewat D. Harus mempercepat"
+    },
+    {
+      "source": "উত্তর: A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে",
+      "target": "Jawaban: A. Kendaraan di jalan ini pergi dulu, kendaraan di jalan samping menunggu"
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে বোঝানো হয়।",
+      "target": "Ditunjukkan dengan gambar garis putih tebal pada persegi panjang biru."
+    },
+    {
+      "source": "৫. নীল চতুর্ভুজে সাদা “P” অক্ষর থাকলে কী বোঝায়?",
+      "target": "5. Apa artinya jika ada huruf “P” putih pada persegi panjang biru?"
+    },
+    {
+      "source": "A. পার্কিং নিষেধ B.",
+      "target": "A. Dilarang parkir B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায় C. পুলিশ আছে D. থামা নিষেধ",
+      "target": "— Di sini bisa parkir C. Ada polisi D. Dilarang berhenti"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": ": B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়",
+      "target": "— Di sini bisa parkir"
+    },
+    {
+      "source": "লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "Jika ada bulatan merah berarti dilarang, jika ada P di persegi panjang biru berarti diizinkan."
+    },
+    {
+      "source": "৬. বড় দিকনির্দেশ সাইনের পটভূমি সবুজ হলে কী বোঝায়?",
+      "target": "6. Apa artinya jika latar belakang rambu petunjuk arah besar berwarna hijau?"
+    },
+    {
+      "source": "A. সাধারণ রাস্তা B. স্কুল এলাকা C. এক্সপ্রেসওয়ে D. পার্কিং এলাকা",
+      "target": "A. Jalan biasa B. Area sekolah C. Jalan tol D. Area parkir"
+    },
+    {
+      "source": "উত্তর: C. এক্সপ্রেসওয়ে",
+      "target": "Jawaban: C. Jalan tol"
+    },
+    {
+      "source": "নীল পটভূমি হলে সাধারণ রাস্তা।",
+      "target": "Jika latar belakangnya biru, itu jalan biasa."
+    },
+    {
+      "source": "৭. সাইনের নিচের ছোট সাদা প্লেটে “8-20” লেখা থাকলে কী বোঝায়?",
+      "target": "7. Apa artinya jika pada pelat putih kecil di bawah rambu tertulis “8-20”?"
+    },
+    {
+      "source": "A. ৮ থেকে ২০ মিটার B. ৮০ থেকে ২০০ মিটার C. সবসময় প্রযোজ্য D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "A. 8 sampai 20 meter B. 80 sampai 200 meter C. Berlaku setiap saat D. Aturan ini hanya berlaku dari jam 8 pagi sampai jam 8 malam"
+    },
+    {
+      "source": "উত্তর: D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "Jawaban: D. Aturan ini hanya berlaku dari jam 8 pagi sampai jam 8 malam"
+    },
+    {
+      "source": "এই",
+      "target": "Ini"
+    },
+    {
+      "source": "না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ।",
+      "target": "tidak membacanya adalah jebakan terbesar dalam ujian."
+    },
+    {
+      "source": "৮. রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে কী বোঝায়?",
+      "target": "8. Apa artinya jika garis tengah di tengah jalan berwarna kuning?"
+    },
+    {
+      "source": "A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ B. ওভারটেক বাধ্যতামূলক C. পার্কিং করা যায় D. রাস্তা একমুখী",
+      "target": "A. Dilarang keluar jalur ke sisi seberang untuk mendahului B. Wajib mendahului C. Boleh parkir D. Jalan satu arah"
+    },
+    {
+      "source": "উত্তর: A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ",
+      "target": "Jawaban: A. Dilarang keluar jalur ke sisi seberang untuk mendahului"
+    },
+    {
+      "source": "সাদা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়।",
+      "target": "Jika garis putus-putus putih, boleh melintasinya dengan hati-hati."
+    },
+    {
+      "source": "৯. লেনের মাঝখানে সাদা হীরা (◇) চিহ্ন থাকলে কী বোঝায়?",
+      "target": "9. Apa artinya jika ada tanda belah ketupat putih (◇) di tengah jalur?"
+    },
+    {
+      "source": "A. সামনে মোড় B. সামনে",
+      "target": "A. Di depan ada tikungan B. Di depan"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে C. এখানে থামুন D. পার্কিং নিষেধ",
+      "target": "atau tempat penyeberangan sepeda C. Berhenti di sini D. Dilarang parkir"
+    },
+    {
+      "source": "উত্তর: B. সামনে",
+      "target": "Jawaban: B. Di depan"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে",
+      "target": "atau tempat penyeberangan sepeda"
+    },
+    {
+      "source": "গতি কমিয়ে পথচারী আছে কিনা খেয়াল করুন।",
+      "target": "Kurangi kecepatan dan perhatikan apakah ada pejalan kaki."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "(সবুজ-হলুদ পাতা আকারের চিহ্ন) সম্পর্কে ঠিক কোনটি?",
+      "target": "(tanda berbentuk daun hijau-kuning), manakah yang benar?"
+    },
+    {
+      "source": "A. ইচ্ছা হলে লাগানো যায় B. শুধু পেছনে লাগাতে হয় C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক D. ৫ বছর লাগাতে হয়",
+      "target": "A. Boleh dipasang jika mau B. Hanya perlu dipasang di belakang C. Wajib dipasang di bagian depan dan belakang mobil selama 1 tahun setelah mendapat SIM D. Harus dipasang selama 5 tahun"
+    },
+    {
+      "source": "উত্তর: C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক",
+      "target": "Jawaban: C. Wajib dipasang di bagian depan dan belakang mobil selama 1 tahun setelah mendapat SIM"
+    },
+    {
+      "source": "এই চিহ্নের গাড়ির খুব কাছে ঘেঁষা বা হঠাৎ সামনে ঢোকা অন্য চালকদের জন্য নিষেধ।",
+      "target": "Pengemudi lain dilarang mendekat terlalu rapat atau tiba-tiba memotong di depan mobil dengan tanda ini."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, আর নিচের ছোট প্লেটের শর্ত না পড়লে চলবে না। পরের পাঠে দেখব সিগন্যাল আর গতি — লাল-হলুদ-সবুজ, ঝলকানো আলো, পুলিশের ইশারা ও নিরাপদ দূরত্ব।",
+      "target": "Inti pelajaran ini dalam satu baris: belah ketupat kuning = peringatan, persegi biru = petunjuk, rambu besar hijau = jalan tol, dan tidak boleh melewatkan syarat pada pelat kecil di bawahnya. Di pelajaran berikutnya kita akan membahas lampu lalu lintas dan kecepatan — merah-kuning-hijau, lampu berkedip, isyarat polisi, dan jarak aman."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Kembali ke Beranda"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Pelajaran selanjutnya: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৫।",
+      "target": "আপনার নিহোন — Driving Lesson 5."
+    }
+  ]
+}

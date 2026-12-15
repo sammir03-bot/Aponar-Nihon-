@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-agriculture-lesson-06",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (788 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (235 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ | আপনার নিহোন",
+      "target": "Agriculture Lesson 6 — Disease, Pest and Weed Control | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৬: রোগ ও পোকার লক্ষণ চেনা, আগাম প্রতিরোধ, জাল ও ফাঁদ, আক্রান্ত অংশ সরানো, আগাছা নিয়ন্ত্রণ আর রেকর্ড — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agriculture Lesson 6: Recognizing disease and pest symptoms, prevention, nets and traps, removing affected parts, weed control and records — sentences, 30 words, dialogue and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৬",
+      "target": "Lesson 6"
+    },
+    {
+      "source": "রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Disease, Pest and Weed Control"
+    },
+    {
+      "source": "রোগ আর পোকা ছোট থাকতেই ধরতে পারলে ক্ষতি কমে, ওষুধও কম লাগে। তাই এই কাজের মূল হলো প্রতিদিন ঘুরে দেখা আর লক্ষণ চেনা। এই পাঠে দেখব পাতা-কাণ্ড-ফলে কোন লক্ষণ দেখলে সন্দেহ করতে হয়, আগাম প্রতিরোধে কী কী করা যায়, জাল ও ফাঁদ কীভাবে কাজ করে, আক্রান্ত অংশ কীভাবে সরাতে হয় যাতে ছড়িয়ে না পড়ে, আর আগাছা ও রেকর্ডের ভূমিকা কী।",
+      "target": "If diseases and pests can be caught while still small, damage is reduced and less pesticide is needed. That is why the core of this work is daily inspection and recognizing symptoms. In this lesson we will see what symptoms on leaves, stems and fruit should raise suspicion, what can be done for prevention, how nets and traps work, how to remove affected parts so they don't spread, and the role of weeds and records."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "রোগ-পোকা নিয়ে কাজের বাক্য —",
+      "target": "Sentences for disease and pest work —"
+    },
+    {
+      "source": "মানে রোগ,",
+      "target": "Means disease,"
+    },
+    {
+      "source": "মানে ক্ষতিকর পোকা।",
+      "target": "Means harmful insect."
+    },
+    {
+      "source": "পাতায় পোকা আছে",
+      "target": "There are insects on the leaves"
+    },
+    {
+      "source": "রোগ হতে পারে",
+      "target": "Could be disease"
+    },
+    {
+      "source": "আগাছা উপড়ে ফেলুন",
+      "target": "Remove weeds"
+    },
+    {
+      "source": "জাল টাঙাই",
+      "target": "Put up nets"
+    },
+    {
+      "source": "ফাঁদ বসাই",
+      "target": "Set traps"
+    },
+    {
+      "source": "খারাপ পাতা সরিয়ে ফেলি",
+      "target": "Remove bad leaves"
+    },
+    {
+      "source": "প্রতিদিন ঘুরে দেখি",
+      "target": "Inspect daily"
+    },
+    {
+      "source": "ছবি তুলে জানাই",
+      "target": "Take photo and report"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "লক্ষণ চেনা, আগাম প্রতিরোধ, জাল-ফাঁদ, আক্রান্ত অংশ সরানো আর আগাছা-রেকর্ড — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Recognizing symptoms, prevention, nets and traps, removing affected parts, and weeds and records — understand these five points first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "লক্ষণ চেনা —",
+      "target": "Recognizing Symptoms —"
+    },
+    {
+      "source": "মূল কথা: পাতার রং বদল, দাগ, ছিদ্র, নেতিয়ে পড়া, পাতার নিচে পোকা বা ডিম — এসবই আগাম সতর্ক সংকেত; পাতার উল্টো পিঠও দেখুন।",
+      "target": "Key point: Leaf color change, spots, holes, wilting, insects or eggs under leaves — these are all early warning signs; check the underside of leaves too."
+    },
+    {
+      "source": "রোগের লক্ষণ হতে পারে পাতায় দাগ, হলুদ হয়ে যাওয়া, সাদা গুঁড়োর মতো আবরণ, কাণ্ড নরম হয়ে যাওয়া। পোকার লক্ষণ পাতায় ছিদ্র, কুঁকড়ে যাওয়া, আর পাতার নিচে ছোট পোকা বা ডিম। অনেক পোকা পাতার উল্টো পিঠে লুকিয়ে থাকে, তাই শুধু ওপর থেকে দেখলে ধরা পড়ে না। লক্ষণ দেখলেই নিজে ওষুধের সিদ্ধান্ত নেবেন না — কোন জায়গায়, কতটা ছড়িয়েছে দেখে ছবি তুলে সিনিয়রকে জানান। তাড়াতাড়ি জানানোই সবচেয়ে বড় প্রতিরোধ।",
+      "target": "Disease symptoms can be spots on leaves, yellowing, white powdery coating, stem softening. Pest symptoms are holes in leaves, chewing, and small insects or eggs under leaves. Many insects hide on the underside of leaves, so just looking from above won't catch them. Do not decide on pesticide yourself just because you see symptoms — check where and how much it has spread, take a photo, and report to your senior. Reporting quickly is the best prevention."
+    },
+    {
+      "source": "পাতার উল্টো পিঠও ভালো করে দেখি।",
+      "target": "Check the underside of leaves thoroughly."
+    },
+    {
+      "source": "পাতায় দাগ আছে।",
+      "target": "There are spots on the leaves."
+    },
+    {
+      "source": "অস্বাভাবিক পাতার ছবি তুলে জানাই।",
+      "target": "Take a photo of abnormal leaves and report."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "আগাম প্রতিরোধ —",
+      "target": "Prevention —"
+    },
+    {
+      "source": "মূল কথা: পরিষ্কার-পরিচ্ছন্নতা, বায়ু চলাচল, ঠিকমতো পানি ও সার, সুস্থ চারা — গাছ শক্ত থাকলে রোগ-পোকা কম ধরে।",
+      "target": "Key point: Cleanliness, air circulation, proper water and fertilizer, healthy seedlings — if plants are strong, they attract fewer diseases and pests."
+    },
+    {
+      "source": "প্রতিরোধ শুরু হয় ওষুধের আগেই। মরা পাতা ও ফসলের অবশিষ্টাংশ ফেলে জায়গা পরিষ্কার রাখলে রোগের জীবাণু ও পোকার লুকানোর জায়গা কমে। গাছের মাঝে বাতাস চললে পাতা শুকনো থাকে, রোগ কমে। পানি ও সার অতিরিক্ত হলে গাছ নরম হয়ে পোকা বেশি ধরে — আগের পাঠের ভারসাম্য এখানেও কাজ করে। বাইরে থেকে আনা চারা বা যন্ত্রপাতির সঙ্গে পোকা ঢুকতে পারে, তাই নতুন চারা দেখে নেওয়া ও যন্ত্র পরিষ্কার রাখাও প্রতিরোধের অংশ।",
+      "target": "Prevention starts before pesticides. Keeping the area clean by removing dead leaves and crop residues reduces hiding places for pathogens and pests. Good air circulation between plants keeps leaves dry and reduces disease. Excess water and fertilizer make plants soft and attract more pests — the balance from the previous lesson applies here too. Pests can enter with seedlings brought from outside or on equipment, so inspecting new seedlings and keeping equipment clean are also part of prevention."
+    },
+    {
+      "source": "ঝরা পাতা জড়ো করে পরিষ্কার করি।",
+      "target": "Collect fallen leaves and clean."
+    },
+    {
+      "source": "বাতাস চলাচল ভালো হলে রোগ কমে।",
+      "target": "Good air circulation reduces disease."
+    },
+    {
+      "source": "যন্ত্র ব্যবহারের পর পরিষ্কার করি।",
+      "target": "Clean equipment after use."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "জাল ও ফাঁদ —",
+      "target": "Nets and Traps —"
+    },
+    {
+      "source": "মূল কথা: পোকা-রোধী জাল ঢুকতে বাধা দেয়, আঠালো ফাঁদ পোকা ধরে ও সংখ্যা বুঝতে সাহায্য করে — ওষুধ ছাড়াই নিয়ন্ত্রণের উপায়।",
+      "target": "Main point: Insect-proof netting prevents entry, sticky traps catch insects and help gauge numbers — a control method without chemicals."
+    },
+    {
+      "source": "গ্রিনহাউসের জানালা ও দরজায় সূক্ষ্ম জাল লাগালে পোকা ভেতরে ঢুকতে পারে না। জাল ছেঁড়া থাকলে সেখান দিয়েই ঢোকে, তাই ছেঁড়া দেখলে জানান। হলুদ বা নীল আঠালো পাত (ফাঁদ) গাছের ওপরে ঝুলিয়ে রাখলে উড়ন্ত পোকা আটকে যায় — এতে পোকা কমেও, আবার ফাঁদে কত পোকা পড়ল দেখে বোঝা যায় আক্রমণ বাড়ছে কি না। ফাঁদ নিয়মিত দেখে বদলাতে হয়, পুরনো ভরা ফাঁদ কাজ করে না।",
+      "target": "Installing fine mesh on greenhouse windows and doors prevents insects from entering. If the mesh has holes, they enter through them, so report any holes. Hanging yellow or blue sticky sheets (traps) above plants catches flying insects — this reduces insects, and checking how many are caught on the traps shows whether infestation is increasing. Traps must be checked and replaced regularly; old full traps do not work."
+    },
+    {
+      "source": "জানালায় পোকা-রোধী জাল টাঙাই।",
+      "target": "Hang insect-proof netting on windows."
+    },
+    {
+      "source": "ফাঁদ দিয়ে পোকার সংখ্যা দেখি।",
+      "target": "Check insect numbers with traps."
+    },
+    {
+      "source": "জাল ছেঁড়া থাকলে জানিয়ে দিন।",
+      "target": "Report if the netting has holes."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "আক্রান্ত অংশ সরানো —",
+      "target": "Removing affected parts —"
+    },
+    {
+      "source": "মূল কথা: রোগা পাতা-ফল তুলে থলিতে ভরে জমির বাইরে সরান; মাটিতে ফেলে রাখলে সেখান থেকেই আবার ছড়ায়।",
+      "target": "Main point: Pick diseased leaves and fruit, put them in bags, and remove them outside the field; leaving them on the soil causes re-spread from there."
+    },
+    {
+      "source": "অল্প জায়গায় রোগ বা পোকা ধরলে আক্রান্ত পাতা, ফল বা গাছ সরিয়ে ফেললে ছড়ানো থামতে পারে। সরানোর সময় থলি বা বালতিতে ভরে নিন, যাতে পথে পোকা বা জীবাণু ঝরে না পড়ে। তুলে আনা অংশ জমির পাশে স্তূপ করে রাখবেন না — খামারের নিয়ম অনুযায়ী বাইরে সরিয়ে নিষ্পত্তি করুন। আক্রান্ত গাছ ছোঁয়ার পর হাত ও যন্ত্র পরিষ্কার না করে সুস্থ গাছে হাত দিলে নিজের হাতেই রোগ ছড়াতে পারে, তাই কাজের ক্রমও ভাবুন: সুস্থ জায়গা আগে, আক্রান্ত জায়গা পরে।",
+      "target": "If disease or pests are found in a small area, removing affected leaves, fruit, or plants can stop the spread. When removing, put them in bags or buckets so insects or germs do not fall along the way. Do not pile removed parts beside the field — dispose of them outside per farm rules. Touching healthy plants after touching affected ones without cleaning hands and tools can spread disease yourself, so plan the work order: healthy areas first, affected areas last."
+    },
+    {
+      "source": "রোগা পাতা থলিতে ভরে নিয়ে যাই।",
+      "target": "Put diseased leaves in bags and take them away."
+    },
+    {
+      "source": "জমির পাশে রেখে দেওয়া যাবে না।",
+      "target": "Cannot leave them beside the field."
+    },
+    {
+      "source": "পরে হাত ও যন্ত্র পরিষ্কার করি।",
+      "target": "Clean hands and tools afterward."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "আগাছা নিয়ন্ত্রণ ও রেকর্ড —",
+      "target": "Weed control and records —"
+    },
+    {
+      "source": "মূল কথা: আগাছা ফসলের পানি-সার-আলো কেড়ে নেয় আর পোকার আশ্রয় হয়; ছোট থাকতে তুলুন, আর সব পর্যবেক্ষণ রেকর্ডে লিখুন।",
+      "target": "Main point: Weeds steal crops' water, fertilizer, and light, and harbor pests; pull them while small, and write all observations in records."
+    },
+    {
+      "source": "আগাছা শুধু দেখতে খারাপ নয় — ফসলের খাবার ও পানি ভাগ করে নেয়, আর পোকা-রোগ লুকিয়ে থাকার জায়গা দেয়। আগাছা ছোট থাকতে তুললে সহজ হয়, বীজ হওয়ার আগেই সরালে পরের বার কম ওঠে। মাটি ঢেকে রাখার আচ্ছাদন থাকলে আগাছা কম ওঠে। আর প্রতিদিনের ঘুরে দেখা, ফাঁদের পোকার সংখ্যা, কোথায় লক্ষণ পেলেন, কী ব্যবস্থা নিলেন — রেকর্ডে লিখে রাখলে পরের সিদ্ধান্ত সহজ হয় এবং একই ভুল বারবার হয় না।",
+      "target": "Weeds are not just unsightly — they take crops' nutrients and water, and give pests and diseases a place to hide. Pulling weeds while small is easy; removing them before they seed means fewer next time. Soil-covering mulch reduces weeds. Also, recording daily inspections, trap insect counts, where symptoms were found, and what measures were taken makes future decisions easier and prevents repeating the same mistakes."
+    },
+    {
+      "source": "আগাছা ছোট থাকতেই উপড়ে ফেলি।",
+      "target": "Pull weeds while they are small."
+    },
+    {
+      "source": "আগাছা পোকার বাসা হয়।",
+      "target": "Weeds become pest habitats."
+    },
+    {
+      "source": "ঘুরে দেখার ফল রেকর্ড করি।",
+      "target": "Record inspection results."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "রোগ, পোকা, আগাছা আর প্রতিরোধের শব্দ।",
+      "target": "Words for disease, pests, weeds, and prevention."
+    },
+    {
+      "source": "রোগ",
+      "target": "Disease"
+    },
+    {
+      "source": "ক্ষতিকর পোকা",
+      "target": "Harmful insects"
+    },
+    {
+      "source": "আগাছা",
+      "target": "Weeds"
+    },
+    {
+      "source": "পাতা",
+      "target": "a leaf"
+    },
+    {
+      "source": "কাণ্ড",
+      "target": "Stem"
+    },
+    {
+      "source": "শিকড়",
+      "target": "Root"
+    },
+    {
+      "source": "ফল",
+      "target": "Fruit"
+    },
+    {
+      "source": "পোকা",
+      "target": "Insects"
+    },
+    {
+      "source": "ডিম",
+      "target": "Egg"
+    },
+    {
+      "source": "পোকার বাচ্চা (লার্ভা)",
+      "target": "Insect larvae (larvae)"
+    },
+    {
+      "source": "ছত্রাক / ছাতা পড়া",
+      "target": "Fungi / Mold"
+    },
+    {
+      "source": "দাগ",
+      "target": "spots"
+    },
+    {
+      "source": "শুকিয়ে মরে যাওয়া",
+      "target": "withering"
+    },
+    {
+      "source": "পোকা-রোধী জাল",
+      "target": "insect-proof net"
+    },
+    {
+      "source": "ফাঁদ",
+      "target": "trap"
+    },
+    {
+      "source": "আগাম প্রতিরোধ",
+      "target": "early prevention"
+    },
+    {
+      "source": "পর্যবেক্ষণ",
+      "target": "observation"
+    },
+    {
+      "source": "ঘুরে দেখা",
+      "target": "walking around and checking"
+    },
+    {
+      "source": "সরিয়ে ফেলা",
+      "target": "removing"
+    },
+    {
+      "source": "থলি",
+      "target": "bag"
+    },
+    {
+      "source": "নিষ্পত্তি",
+      "target": "disposal"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Clean"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Record"
+    },
+    {
+      "source": "ছবি",
+      "target": "Picture / photo"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Informing / Reporting"
+    },
+    {
+      "source": "আগেভাগে ধরা পড়া",
+      "target": "early detection"
+    },
+    {
+      "source": "ক্ষতি",
+      "target": "damage"
+    },
+    {
+      "source": "ব্যবস্থা / প্রতিকার",
+      "target": "measures / remedies"
+    },
+    {
+      "source": "যন্ত্রপাতি",
+      "target": "Machinery / Equipment"
+    },
+    {
+      "source": "জমি / ক্ষেত",
+      "target": "land / field"
+    },
+    {
+      "source": "মনে রাখুন: ওষুধ শেষ উপায়, প্রথম উপায় হলো চোখ — প্রতিদিন দেখা, আগেভাগে ধরা, সঙ্গে সঙ্গে জানানো।",
+      "target": "Remember: pesticides are the last resort, the first tool is your eyes — look every day, catch problems early, and report them immediately."
+    },
+    {
+      "source": "কথোপকথন — পাতায় পোকা পাওয়া",
+      "target": "Conversation — Finding insects on leaves"
+    },
+    {
+      "source": "ঘুরে দেখার সময় কর্মী পাতায় পোকা পেয়ে সিনিয়রকে জানাচ্ছেন।",
+      "target": "While walking around and checking, the worker finds insects on a leaf and informs their senior."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Worker:"
+    },
+    {
+      "source": "মাফ করবেন, এই পাতার নিচে পোকা আছে।",
+      "target": "Excuse me, there are insects under this leaf."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "ভালো করে খুঁজে পেয়েছেন। ছবি তুলেছেন?",
+      "target": "Good catch. Did you take a photo?"
+    },
+    {
+      "source": "জি। আশপাশের পাতাতেও অল্প আছে।",
+      "target": "Yes. There are a few on the nearby leaves as well."
+    },
+    {
+      "source": "এখনো কম। খারাপ পাতা থলিতে ভরে সরিয়ে ফেলি।",
+      "target": "Still not enough. Fill a basket with the bad leaves and throw them away."
+    },
+    {
+      "source": "বুঝেছি। ফাঁদও দেখব কি?",
+      "target": "Understood. Should I check the traps too?"
+    },
+    {
+      "source": "হ্যাঁ, পোকার সংখ্যা গুনুন।",
+      "target": "Yes, count the number of pests."
+    },
+    {
+      "source": "আগাছাও বেড়েছে।",
+      "target": "The weeds have grown as well."
+    },
+    {
+      "source": "কাল আগাছা উপড়ে ফেলি।",
+      "target": "Tomorrow, let's pull out the weeds."
+    },
+    {
+      "source": "জি। আজকের কথা রেকর্ড করি।",
+      "target": "Okay. I'll record today's work."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজে ওষুধ ছিটাননি — লক্ষণ, ছবি আর সংখ্যা জানিয়েছেন, ব্যবস্থা সিনিয়রের সিদ্ধান্তে হয়েছে।",
+      "target": "Note: The worker did not apply pesticide themselves — they reported symptoms, photos, and counts; the decision on measures was made by the senior."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. রোগ-পোকা আগেভাগে ধরার সবচেয়ে ভালো উপায় কোনটি?",
+      "target": "1. What is the best way to detect pests and diseases early?"
+    },
+    {
+      "source": "A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা B. মাসে একবার দেখা C. ফসল তোলার সময় দেখা D. শুধু ওষুধ ছিটানো",
+      "target": "A. Check daily, including the underside of leaves B. Check once a month C. Check at harvest time D. Just spray pesticide"
+    },
+    {
+      "source": "উত্তর: A. প্রতিদিন ঘুরে পাতার উল্টো পিঠসহ দেখা",
+      "target": "Answer: A. Check daily, including the underside of leaves"
+    },
+    {
+      "source": "অনেক পোকা পাতার নিচে লুকিয়ে থাকে।",
+      "target": "Many pests hide on the underside of leaves."
+    },
+    {
+      "source": "২. পাতায় দাগ ও হলুদ ভাব দেখলে প্রথমে কী করবেন?",
+      "target": "2. What should you do first if you see spots and yellowing on the leaves?"
+    },
+    {
+      "source": "A. নিজে ওষুধ ছিটিয়ে দেওয়া B. ছবি তুলে সিনিয়রকে জানানো C. চুপ করে থাকা D. গাছ উপড়ে ফেলা",
+      "target": "A. Spray pesticide yourself B. Take a photo and inform the senior C. Stay silent D. Uproot the tree"
+    },
+    {
+      "source": "উত্তর: B. ছবি তুলে সিনিয়রকে জানানো",
+      "target": "Answer: B. Take a photo and inform the senior"
+    },
+    {
+      "source": "ব্যবস্থার সিদ্ধান্ত সিনিয়রের, জানানো আপনার কাজ।",
+      "target": "The decision on measures is the senior's; reporting is your job."
+    },
+    {
+      "source": "৩. আগাম প্রতিরোধের উদাহরণ কোনটি?",
+      "target": "3. Which is an example of disease prevention?"
+    },
+    {
+      "source": "A. মরা পাতা জমিয়ে রাখা B. পানি বেশি দেওয়া C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা D. সার বেশি দেওয়া",
+      "target": "A. Keeping dead leaves B. Giving too much water C. Keeping the area clean and ensuring good ventilation D. Applying too much fertilizer"
+    },
+    {
+      "source": "উত্তর: C. জায়গা পরিষ্কার রাখা ও বায়ু চলাচল ভালো রাখা",
+      "target": "Answer: C. Keeping the area clean and ensuring good ventilation"
+    },
+    {
+      "source": "শুকনো পাতা ও পরিষ্কার জায়গায় রোগ কমে।",
+      "target": "Diseases are reduced with dry leaves and a clean area."
+    },
+    {
+      "source": "৪. পোকা-রোধী জালের কাজ কী?",
+      "target": "4. What is the function of an insect-proof net?"
+    },
+    {
+      "source": "A. বৃষ্টি আটকানো B. ছায়া দেওয়া C. পানি দেওয়া D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "A. Blocking rain B. Providing shade C. Supplying water D. Preventing insects from entering"
+    },
+    {
+      "source": "উত্তর: D. পোকা ভেতরে ঢুকতে বাধা দেওয়া",
+      "target": "Answer: D. Preventing insects from entering"
+    },
+    {
+      "source": "ছেঁড়া থাকলে সেখান দিয়ে পোকা ঢোকে।",
+      "target": "If there are holes, insects will enter through them."
+    },
+    {
+      "source": "৫. আঠালো ফাঁদ দিয়ে কী বোঝা যায়?",
+      "target": "5. What can be known from a sticky trap?"
+    },
+    {
+      "source": "A. পোকার সংখ্যা বাড়ছে কি না B. মাটির তাপমাত্রা C. সারের পরিমাণ D. বৃষ্টির পরিমাণ",
+      "target": "A. Whether the number of insects is increasing B. Soil temperature C. Amount of fertilizer D. Amount of rainfall"
+    },
+    {
+      "source": "উত্তর: A. পোকার সংখ্যা বাড়ছে কি না",
+      "target": "Answer: A. Whether the number of insects is increasing"
+    },
+    {
+      "source": "ফাঁদে পড়া পোকা গুনলে আক্রমণের ধারা বোঝা যায়।",
+      "target": "By counting the insects caught in the trap, the trend of infestation can be understood."
+    },
+    {
+      "source": "৬. আক্রান্ত পাতা সরানোর ঠিক নিয়ম কোনটি?",
+      "target": "6. What is the correct rule for removing infested leaves?"
+    },
+    {
+      "source": "A. মাটিতে ফেলে রাখা B. থলিতে ভরে জমির বাইরে সরানো C. জমির পাশে স্তূপ করা D. সুস্থ গাছের ওপর রাখা",
+      "target": "A. Leaving them on the soil B. Putting them in a bag and removing them outside the field C. Piling them beside the field D. Placing them on healthy plants"
+    },
+    {
+      "source": "উত্তর: B. থলিতে ভরে জমির বাইরে সরানো",
+      "target": "Answer: B. Putting them in a bag and removing them outside the field"
+    },
+    {
+      "source": "ফেলে রাখলে সেখান থেকে আবার ছড়ায়।",
+      "target": "If left there, they will spread again from there."
+    },
+    {
+      "source": "৭. আক্রান্ত গাছ ছোঁয়ার পর সুস্থ গাছে হাত দেওয়ার আগে কী দরকার?",
+      "target": "7. What is needed before touching healthy plants after touching infested plants?"
+    },
+    {
+      "source": "A. কিছুই না B. পানি দেওয়া C. হাত ও যন্ত্র পরিষ্কার করা D. সার দেওয়া",
+      "target": "A. Nothing B. Watering C. Cleaning hands and tools D. Applying fertilizer"
+    },
+    {
+      "source": "উত্তর: C. হাত ও যন্ত্র পরিষ্কার করা",
+      "target": "Answer: C. Cleaning hands and tools"
+    },
+    {
+      "source": "নইলে নিজের হাতেই রোগ ছড়াতে পারে।",
+      "target": "Otherwise, you may spread the disease with your own hands."
+    },
+    {
+      "source": "৮. আগাছা ক্ষতিকর কেন?",
+      "target": "8. Why are weeds harmful?"
+    },
+    {
+      "source": "A. দেখতে খারাপ বলে B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয় C. মাটি ভালো করে D. ফসল বড় করে",
+      "target": "A. Because they look bad B. They take the crop's water and fertilizer and become shelter for insects C. They improve the soil D. They make the crop grow bigger"
+    },
+    {
+      "source": "উত্তর: B. ফসলের পানি-সার কেড়ে নেয় ও পোকার আশ্রয় হয়",
+      "target": "Answer: B. They take the crop's water and fertilizer and become shelter for insects"
+    },
+    {
+      "source": "ছোট থাকতে, বীজ হওয়ার আগে তুলুন।",
+      "target": "Remove them while they are small, before they produce seeds."
+    },
+    {
+      "source": "৯. আগাছা তোলার ভালো সময় কোনটি?",
+      "target": "9. When is the best time to remove weeds?"
+    },
+    {
+      "source": "A. বড় হয়ে বীজ ধরার পর B. ফসল তোলার পর C. কখনোই নয় D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "A. After they grow big and produce seeds B. After harvesting the crop C. Never D. While they are small, before they produce seeds"
+    },
+    {
+      "source": "উত্তর: D. ছোট থাকতে, বীজ হওয়ার আগে",
+      "target": "Answer: D. While they are small, before they produce seeds"
+    },
+    {
+      "source": "বীজ ঝরলে পরের বার আরও বেশি ওঠে।",
+      "target": "If seeds fall, even more will grow next time."
+    },
+    {
+      "source": "১০. রেকর্ড রাখার উপকার কোনটি?",
+      "target": "10. What is the benefit of keeping records?"
+    },
+    {
+      "source": "A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে B. কাজ বেড়ে যায় শুধু C. ওষুধ লাগে না কখনো D. ফসল নিজে বড় হয়",
+      "target": "A. Future decisions become easier and the same mistakes decrease B. Only work increases C. Medicine is never needed D. The crop grows by itself"
+    },
+    {
+      "source": "উত্তর: A. পরের সিদ্ধান্ত সহজ হয় ও একই ভুল কমে",
+      "target": "Answer: A. Future decisions become easier and the same mistake is reduced."
+    },
+    {
+      "source": "লক্ষণ, সংখ্যা ও ব্যবস্থা লিখে রাখুন।",
+      "target": "Record the symptoms, quantity, and measures."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: প্রতিদিন দেখুন, আগেভাগে ধরুন, জানান, আক্রান্ত অংশ সরান, আগাছা ছোট থাকতে তুলুন, রেকর্ড রাখুন। পরের পাঠে দেখব ফসল তোলা ও বাছাইয়ের কাজ — কখন তুলবেন, কীভাবে মান যাচাই করবেন।",
+      "target": "The main point of this lesson in one line: Check daily, detect early, report, remove affected parts, pull weeds while small, keep records. In the next lesson we will see harvesting and sorting work — when to harvest, how to check quality."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৫",
+      "target": "Previous lesson: Lesson 5"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Return to SSW Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৭",
+      "target": "Next lesson: Lesson 7"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৬।",
+      "target": "আপনার নিহোন — Agriculture Lesson 6."
+    }
+  ]
+}

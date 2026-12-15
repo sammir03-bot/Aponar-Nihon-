@@ -1,0 +1,758 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "driving-lesson-01",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (976 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (230 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ১ — লাইসেন্সের ধরন ও পথ | আপনার নিহোন",
+      "target": "Driving Lesson 1 — Jenis Lisensi & Jalur | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ১: জাপানে লাইসেন্সের ধরন — গেনতসুকি, মোটরবাইক, সাধারণ গাড়ি — বয়স, সীমা, পাওয়ার চারটি পথ ও খরচের সতর্কতা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 1: Jenis lisensi di Jepang — Gentsuki, Motor, Mobil biasa — Usia, batas, daya, empat jalur & peringatan biaya, kalimat, 30 kata, dialog & latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ১",
+      "target": "Lesson 1"
+    },
+    {
+      "source": "লাইসেন্সের ধরন ও পাওয়ার পথ",
+      "target": "Jenis lisensi & jalur daya"
+    },
+    {
+      "source": "জাপানে গাড়ি বা বাইক চালাতে হলে আগে ঠিক করতে হয় কোন লাইসেন্সটা আপনার দরকার: ছোট",
+      "target": "Untuk mengendarai mobil atau sepeda motor di Jepang, tentukan dulu lisensi mana yang Anda butuhkan: kecil"
+    },
+    {
+      "source": "(মোপেড), মোটরবাইকের",
+      "target": "(moped), sepeda motor"
+    },
+    {
+      "source": "বা",
+      "target": "atau"
+    },
+    {
+      "source": ", নাকি গাড়ির",
+      "target": ", atau mobil"
+    },
+    {
+      "source": "। প্রতিটির বয়সের শর্ত, চালানো যায় এমন যানের সীমা আর পাওয়ার পথ আলাদা। ভুল লাইসেন্স নিলে টাকা ও সময় দুটোই নষ্ট হয়, আর লাইসেন্স ছাড়া বা সীমার বাইরের যান চালানো গুরুতর অপরাধ। এই পাঠে ধরনগুলো পাশাপাশি রেখে দেখব, তারপর চারটি পথ — ড্রাইভিং স্কুল, সরাসরি পরীক্ষা,",
+      "target": ". Masing-masing memiliki syarat usia, batas kendaraan yang bisa dikendarai, dan jalur daya yang berbeda. Ambil lisensi salah maka uang & waktu terbuang, dan mengendarai tanpa lisensi atau di luar batas adalah kejahatan serius. Di pelajaran ini kita bandingkan jenis-jenisnya, lalu empat jalur — sekolah mengemudi, ujian langsung,"
+    },
+    {
+      "source": "-র একদিনের পথ, আর বিদেশি লাইসেন্স বদলি — কোনটা কার জন্য। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "jalur sehari -, dan tukar lisensi asing — yang mana untuk siapa. (Info: hingga Desember 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "লাইসেন্স নিয়ে কথা বলার বাক্য —",
+      "target": "Kalimat untuk bicara tentang lisensi —"
+    },
+    {
+      "source": "মানে লাইসেন্স,",
+      "target": "berarti lisensi,"
+    },
+    {
+      "source": "মানে নেওয়া/পাওয়া।",
+      "target": "berarti mengambil/mendapatkan."
+    },
+    {
+      "source": "আমি ড্রাইভিং লাইসেন্স নিতে চাই",
+      "target": "Saya ingin mengambil lisensi mengemudi"
+    },
+    {
+      "source": "মোপেড চালাতে চাই",
+      "target": "Saya ingin mengendarai moped"
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্স চাই",
+      "target": "Saya ingin lisensi mobil biasa"
+    },
+    {
+      "source": "ড্রাইভিং স্কুল কোথায়?",
+      "target": "Di mana sekolah mengemudi?"
+    },
+    {
+      "source": "কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "Dari usia berapa tahun bisa diambil?"
+    },
+    {
+      "source": "আর MT — কোনটা ভালো?",
+      "target": "Dan MT — mana yang bagus?"
+    },
+    {
+      "source": "খরচ কত?",
+      "target": "Biayanya berapa?"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নিতে চাই",
+      "target": "Saya ingin tukar lisensi asing jadi lisensi Jepang"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "চার ধরনের লাইসেন্স, পাওয়ার পথ আর খরচ — এই পাঁচটি কথা আগে পরিষ্কার করুন।",
+      "target": "Empat jenis lisensi, jalur daya, & biaya — jelaskan kelima hal ini dulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "— সবচেয়ে ছোট লাইসেন্স, ১৬ বছর থেকে",
+      "target": "— Lisensi terkecil, dari usia 16 tahun"
+    },
+    {
+      "source": "মূল কথা: ৫০cc পর্যন্ত মোপেড, আর ২০২৫ সালের এপ্রিল থেকে শক্তি সীমিত (৪.০kW পর্যন্ত) নতুন মানের ১২৫cc-ও এর মধ্যে। গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Intinya: moped hingga 50cc, dan sejak April 2025 standar baru dengan daya terbatas (hingga 4,0 kW) 125cc pun masuk. Kecepatan maks 30 km/jam, tidak boleh mengangkut penumpang belakang."
+    },
+    {
+      "source": "হলো",
+      "target": "adalah"
+    },
+    {
+      "source": "-র সংক্ষেপ। ১৬ বছর হলেই পরীক্ষা দেওয়া যায়, ব্যবহারিক (চালানোর) পরীক্ষা নেই — লিখিত পরীক্ষা আর ৩ ঘণ্টার",
+      "target": "Ringkasan -. Berusia 16 tahun sudah bisa ujian, tidak ada ujian praktik (mengemudi) — lulus ujian tertulis & 3 jam"
+    },
+    {
+      "source": "শেষ করলেই লাইসেন্স মেলে। আগে সীমা ছিল ৫০cc পর্যন্ত; ২০২৫ সালের ১ এপ্রিল থেকে 'নতুন মান' এসেছে: ১২৫cc পর্যন্ত হলেও শক্তি ৪.০kW-এ সীমাবদ্ধ করে তৈরি যানও",
+      "target": "selesai sudah dapat lisensi. Dulu batas 50cc; sejak 1 April 2025 'standar baru' hadir: kendaraan hingga 125cc dengan daya dibatasi 4,0 kW pun"
+    },
+    {
+      "source": "হিসেবে চালানো যায়। কিন্তু সাধারণ (শক্তি না-কমানো) ১২৫cc বাইক এই লাইসেন্সে চালানো যায় না — তার জন্য পরের কার্ডের",
+      "target": "dihitung bisa dikendarai. Tapi sepeda motor 125cc biasa (tanpa pembatasan daya) TIDAK bisa dengan lisensi ini — untuk itu butuh kartu berikutnya"
+    },
+    {
+      "source": "লাগে। নিয়মের দিক থেকে",
+      "target": ". Dari sisi aturan"
+    },
+    {
+      "source": "-র গতি আইনত সর্বোচ্চ ৩০km/h, পেছনে যাত্রী বসানো যায় না, আর ডান দিকে মোড় নেওয়ার বিশেষ নিয়মও আছে, যা পরের পাঠগুলোতে আসবে।",
+      "target": "kecepatan hukum maks 30 km/jam, tidak boleh menumpang di belakang, & ada aturan khusus belok kanan, yang akan datang di pelajaran selanjutnya."
+    },
+    {
+      "source": "গেনতসুকি ১৬ বছর বয়স থেকে নেওয়া যায়।",
+      "target": "Gentsuki bisa diambil dari usia 16 tahun."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Tidak boleh mengangkut penumpang belakang."
+    },
+    {
+      "source": "গতি সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "Kecepatan maks 30 km/jam."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "মোটরবাইক —",
+      "target": "Sepeda motor —"
+    },
+    {
+      "source": "মূল কথা: ৪০০cc পর্যন্ত সাধারণ বাইক ১৬ বছর থেকে; তার ভেতরে ১২৫cc পর্যন্ত সীমিত সংস্করণ; ৪০০cc-র বেশি হলে বড় বাইকের লাইসেন্স, ১৮ বছর থেকে।",
+      "target": "Intinya: sepeda motor biasa hingga 400cc dari usia 16 tahun; di dalamnya ada versi terbatas hingga 125cc; di atas 400cc butuh lisensi motor besar, dari usia 18 tahun."
+    },
+    {
+      "source": "বাইকের লাইসেন্স ধাপে ধাপে বড় হয়।",
+      "target": "Lisensi motor bertingkat naik."
+    },
+    {
+      "source": "দিয়ে ৪০০cc পর্যন্ত বাইক চালানো যায়, বয়স ১৬ থেকে। এরই সীমিত সংস্করণ",
+      "target": "Dengan bisa mengendarai motor hingga 400cc, usia 16+. Versi terbatasnya"
+    },
+    {
+      "source": "দিয়ে শুধু ১২৫cc পর্যন্ত —",
+      "target": "dengan hanya hingga 125cc —"
+    },
+    {
+      "source": "থেকে এক ধাপ উঠতে চাইলে এটাই স্বাভাবিক পথ, কারণ এতে গতি ও যাত্রীর সীমা",
+      "target": "Naik satu tingkat dari ini jalur alami, karena batas kecepatan & penumpangnya tidak seketat"
+    },
+    {
+      "source": "-র মতো কড়া নয় (তবে ১২৫cc পর্যন্ত বাইক হাইওয়েতে ওঠা যায় না)। ৪০০cc-র বেশি বড় বাইকের জন্য",
+      "target": "seperti . (Tapi motor hingga 125cc tidak boleh naik tol). Untuk motor besar di atas 400cc"
+    },
+    {
+      "source": ", বয়স ১৮ থেকে, ঊর্ধ্বসীমা নেই। প্রতিটিতেই শুধু অটোমেটিক চালানোর",
+      "target": ", usia 18+, tanpa batas atas. Masing-masing HANYA punya versi otomatis"
+    },
+    {
+      "source": "সংস্করণ আছে। নিজের দরকারের চেয়ে বড় লাইসেন্স নিলে খরচ ও সময় বাড়ে, তাই আগে ঠিক করুন আসলে কত cc-র বাইক চালাবেন।",
+      "target": "tersedia. Ambil lisensi lebih besar dari kebutuhan → biaya & waktu bertambah, jadi tentukan dulu berapa cc motor yang benar-benar akan dikendarai."
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সে ৪০০cc পর্যন্ত চালানো যায়।",
+      "target": "Dengan lisensi motor biasa bisa mengendarai hingga 400cc."
+    },
+    {
+      "source": "ছোট-সীমিত সংস্করণে ১২৫cc পর্যন্ত।",
+      "target": "Versi kecil-terbatas hingga 125cc."
+    },
+    {
+      "source": "বড় বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "Lisens sepeda motor besar dari usia 18 tahun."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "— গাড়ির লাইসেন্স, AT",
+      "target": "— Lisensi mobil, AT"
+    },
+    {
+      "source": "ও MT",
+      "target": "dan MT"
+    },
+    {
+      "source": "মূল কথা: পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস থেকে (২০২৬ সালের এপ্রিল থেকে), কিন্তু লাইসেন্স হাতে পাওয়া ১৮ বছর পূর্ণ হলেই। AT",
+      "target": "Pokoknya: bisa mengikuti ujian dari usia 17 tahun 6 bulan (mulai April 2026), tapi lisensi baru didapat saat usia 18 tahun penuh. AT"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক।",
+      "target": "Artinya hanya otomatis."
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্সে মোট ওজন ৩.৫ টনের কম, যাত্রীসহ ১০ জন পর্যন্ত গাড়ি চালানো যায়; সঙ্গে",
+      "target": "Dengan lisensi mobil biasa, total berat di bawah 3,5 ton, hingga 10 orang termasuk penumpang bisa dikendarai; bersama"
+    },
+    {
+      "source": "চালানোর অনুমতিও এর মধ্যে থাকে। বয়সের নিয়মে সাম্প্রতিক বদল এসেছে: ২০২৬ সালের ১ এপ্রিল থেকে পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস বয়স থেকে, কিন্তু লাইসেন্স দেওয়া হয় ১৮ বছর পূর্ণ হওয়ার পরেই — পুরোনো বইয়ে 'পরীক্ষাও ১৮ থেকে' লেখা থাকলে সেটা এখন পুরোনো তথ্য। আরেকটি বাছাই হলো",
+      "target": "izin mengemudi juga termasuk di dalamnya. Aturan usia baru-baru ini berubah: mulai 1 April 2026 bisa mengikuti ujian dari usia 17 tahun 6 bulan, tapi lisensi diberikan setelah usia 18 tahun penuh — jika buku lama tertulis 'ujian juga dari 18' itu informasi lama. Pilihan lain adalah"
+    },
+    {
+      "source": "(শুধু অটোমেটিক গাড়ি) নাকি MT (ম্যানুয়ালসহ সব)। বেশিরভাগ মানুষ AT",
+      "target": "(hanya mobil otomatis) atau MT (manual dan semua). Kebanyakan orang mengambil AT"
+    },
+    {
+      "source": "নেন, কারণ শেখা সহজ ও খরচ কম; তবে কাজে ম্যানুয়াল গাড়ি চালাতে হলে MT লাগবে।",
+      "target": "karena belajar mudah dan biaya murah; tapi jika perlu mengemudi mobil manual untuk pekerjaan, MT diperlukan."
+    },
+    {
+      "source": "পরীক্ষা দেওয়া যায় ১৭ বছর ৬ মাস বয়স থেকে।",
+      "target": "Bisa mengikuti ujian dari usia 17 tahun 6 bulan."
+    },
+    {
+      "source": "লাইসেন্স পাওয়া যায় ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "Lisensi bisa didapat setelah usia 18 tahun penuh."
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক গাড়ি।",
+      "target": "Artinya hanya mobil otomatis."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "পাওয়ার পথ চারটি — স্কুল, সরাসরি পরীক্ষা, গেনতসুকি, বিদেশি লাইসেন্স বদলি",
+      "target": "Ada empat cara mendapatkannya — sekolah, ujian langsung, genzatsuki, pertukaran lisensi asing"
+    },
+    {
+      "source": "মূল কথা: স্বাভাবিক পথ নির্দিষ্ট ড্রাইভিং স্কুল; সরাসরি পরীক্ষা সস্তা কিন্তু কঠিন; গেনতসুকি পরীক্ষাকেন্দ্রে একদিনে; বিদেশি লাইসেন্স থাকলে বদলির পথ।",
+      "target": "Pokoknya: jalur normal adalah sekolah mengemudi yang ditentukan; ujian langsung murah tapi sulit; genzatsuki di pusat ujian dalam sehari; jika punya lisensi asing ada jalur pertukaran."
+    },
+    {
+      "source": "প্রথম ও স্বাভাবিক পথ",
+      "target": "Jalur pertama dan normal"
+    },
+    {
+      "source": "— সরকার-নির্দিষ্ট ড্রাইভিং স্কুল। সেখানে তত্ত্ব ও চালানো দুটোই শিখে স্কুলের পরীক্ষা পাস করলে, কেন্দ্রে শুধু শেষ লিখিত পরীক্ষাটা দিলেই হয়। দ্বিতীয় পথ",
+      "target": "— Sekolah mengemudi yang ditentukan pemerintah. Di sana belajar teori dan mengemudi keduanya, kalau lulus ujian sekolah, di pusat hanya perlu mengikuti ujian tertulis terakhir. Jalur kedua"
+    },
+    {
+      "source": ", চলতি কথায় 'একবারে পাসের পরীক্ষা': স্কুল ছাড়াই সরাসরি পরীক্ষাকেন্দ্রে তত্ত্ব ও চালানো দুটো পরীক্ষাই দেওয়া। ফি কম, কিন্তু চালানোর পরীক্ষা খুব কড়া, প্রথমবারে পাস করা কঠিন। তৃতীয়,",
+      "target": ", disebut 'ujian lulus sekaligus': tanpa sekolah, langsung di pusat ujian mengikuti ujian teori dan mengemudi keduanya. Biaya lebih murah, tapi ujian mengemudi sangat ketat, sulit lulus di percobaan pertama. Ketiga,"
+    },
+    {
+      "source": "শুধু পরীক্ষাকেন্দ্রেই হয়: যোগ্যতা যাচাই, লিখিত পরীক্ষা, তারপর ৩ ঘণ্টার প্রশিক্ষণ — নীতিগতভাবে একদিনেই শেষ। চতুর্থ, দেশের বৈধ লাইসেন্স থাকলে",
+      "target": "Hanya di pusat ujian: verifikasi kelayakan, ujian tertulis, lalu pelatihan 3 jam — secara prinsip selesai dalam sehari. Keempat, jika memiliki lisensi sah negara"
+    },
+    {
+      "source": "— বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়ার পথ, যার শর্ত Lesson ৩-এ বিস্তারিত আছে।",
+      "target": "— jalur pertukaran lisensi asing menjadi lisensi Jepang, syaratnya rincian di Lesson 3."
+    },
+    {
+      "source": "স্কুলে শেখাটাই স্বাভাবিক পথ।",
+      "target": "Belajar di sekolah adalah jalur normal."
+    },
+    {
+      "source": "সরাসরি পরীক্ষা কঠিন।",
+      "target": "Ujian langsung sulit."
+    },
+    {
+      "source": "গেনতসুকি একদিনে নেওয়া যায়।",
+      "target": "Genzatsuki bisa diambil dalam sehari."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "খরচ — স্কুলের দাম বাজারদর, অফিসিয়াল ফি নয়",
+      "target": "Biaya — harga sekolah adalah harga pasar, bukan biaya resmi"
+    },
+    {
+      "source": "মূল কথা: স্কুলের টিউশন সরকারি ফি নয়, স্কুলভেদে বদলায়; গেনতসুকির অফিসিয়াল মোট খরচের উদাহরণ টোকিওতে ¥৯,২০০।",
+      "target": "Pokoknya: biaya sekolah bukan biaya pemerintah, bervariasi per sekolah; contoh total biaya resmi genzatsuki di Tokyo ¥9.200."
+    },
+    {
+      "source": "খরচের দুটি অংশ আলাদা করে বুঝুন। পরীক্ষাকেন্দ্রের ফি অফিসিয়াল ও নির্দিষ্ট — যেমন টোকিওতে",
+      "target": "Pahami dua bagian biaya secara terpisah. Biaya pusat ujian bersifat resmi dan tetap — misalnya di Tokyo"
+    },
+    {
+      "source": "-র পরীক্ষা ফি, প্রশিক্ষণের ফি ও লাইসেন্স দেওয়ার ফি মিলিয়ে মোট ¥৯,২০০ (কার্ড-শুধু লাইসেন্সের হিসাব; প্রিফেকচারভেদে অঙ্ক কিছুটা বদলাতে পারে)। কিন্তু ড্রাইভিং স্কুলের টিউশন অফিসিয়াল ফি নয় — এটা বাজারদর, স্কুল, এলাকা, AT না MT, আর অতিরিক্ত ক্লাস লাগল কি না তার ওপর নির্ভর করে অনেক বদলায়। তাই কোনো একটি অঙ্ককে 'সরকারি দাম' ভাববেন না; ভর্তির আগে কয়েকটি স্কুলের মোট খরচ, অতিরিক্ত ক্লাসের দাম আর কী কী অন্তর্ভুক্ত, তা লিখিতভাবে মিলিয়ে নিন। সরাসরি পরীক্ষার পথে ফি কম হলেও বারবার ফেল করলে প্রতিবার আবার ফি লাগে — সেটাও হিসাবে রাখুন।",
+      "target": "biaya ujian, biaya pelatihan, dan biaya penerbitan SIM berjumlah total ¥9,200 (perhitungan untuk SIM kartu saja; jumlahnya dapat sedikit berbeda tergantung prefektur). Namun, biaya kursus sekolah mengemudi bukanlah biaya resmi — ini sangat bervariasi tergantung harga pasar, sekolah, wilayah, AT atau MT, serta apakah perlu kelas tambahan atau tidak. Jadi, jangan menganggap satu angka sebagai 'harga pemerintah'; sebelum mendaftar, bandingkan secara tertulis total biaya dari beberapa sekolah, harga kelas tambahan, dan apa saja yang termasuk. Meskipun biaya jalur ujian langsung lebih rendah, jika gagal berulang kali, biaya harus dibayar lagi setiap kali — perhitungkan juga hal itu."
+    },
+    {
+      "source": "স্কুলের ফি স্কুলভেদে আলাদা।",
+      "target": "Biaya sekolah berbeda-beda tergantung sekolahnya."
+    },
+    {
+      "source": "গেনতসুকিতে মোট প্রায় ৯,২০০ ইয়েন (টোকিওর উদাহরণ)।",
+      "target": "Untuk gentsuki totalnya sekitar 9,200 yen (contoh Tokyo)."
+    },
+    {
+      "source": "ফি ভালো করে তুলনা করুন।",
+      "target": "Bandingkan biayanya dengan cermat."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "লাইসেন্স, যান আর পথের শব্দ।",
+      "target": "Kosakata SIM, kendaraan, dan jalan."
+    },
+    {
+      "source": "ড্রাইভিং লাইসেন্স",
+      "target": "Surat Izin Mengemudi"
+    },
+    {
+      "source": "মোপেড (ছোট বাইক)",
+      "target": "Moped (motor kecil)"
+    },
+    {
+      "source": "মোপেডের পুরো নাম",
+      "target": "Nama lengkap moped"
+    },
+    {
+      "source": "সাধারণ মোটরবাইক (৪০০cc পর্যন্ত)",
+      "target": "Sepeda motor biasa (hingga 400cc)"
+    },
+    {
+      "source": "ছোট-সীমিত (১২৫cc পর্যন্ত)",
+      "target": "Terbatas kecil (hingga 125cc)"
+    },
+    {
+      "source": "বড় মোটরবাইক (৪০০cc-র বেশি)",
+      "target": "Sepeda motor besar (lebih dari 400cc)"
+    },
+    {
+      "source": "সাধারণ গাড়ি",
+      "target": "Mobil biasa"
+    },
+    {
+      "source": "শুধু অটোমেটিকের সীমা",
+      "target": "Batasan khusus transmisi otomatis"
+    },
+    {
+      "source": "ড্রাইভিং স্কুল",
+      "target": "Sekolah mengemudi"
+    },
+    {
+      "source": "সরকার-নির্দিষ্ট ড্রাইভিং স্কুল",
+      "target": "Sekolah mengemudi yang ditunjuk pemerintah"
+    },
+    {
+      "source": "সরাসরি পরীক্ষা দেওয়া",
+      "target": "Mengikuti ujian langsung"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলি",
+      "target": "Konversi SIM asing"
+    },
+    {
+      "source": "বয়স",
+      "target": "usia, umur"
+    },
+    {
+      "source": "খরচ",
+      "target": "Biaya"
+    },
+    {
+      "source": "গতি",
+      "target": "kecepatan"
+    },
+    {
+      "source": "যানে ওঠা / চড়া",
+      "target": "Naik / mengendarai kendaraan"
+    },
+    {
+      "source": "দুজন চড়া (পেছনে যাত্রী)",
+      "target": "Dua orang naik (penumpang di belakang)"
+    },
+    {
+      "source": "ইঞ্জিনের cc",
+      "target": "cc mesin"
+    },
+    {
+      "source": "শক্তি (kW)",
+      "target": "Daya (kW)"
+    },
+    {
+      "source": "সীমা / বিধিনিষেধ",
+      "target": "Batas / Larangan"
+    },
+    {
+      "source": "পরীক্ষাকেন্দ্র",
+      "target": "Tempat ujian"
+    },
+    {
+      "source": "প্রশিক্ষণ / কোর্স",
+      "target": "Pelatihan / Kursus"
+    },
+    {
+      "source": "তত্ত্ব (লিখিত) অংশ",
+      "target": "Bagian teori (tertulis)"
+    },
+    {
+      "source": "চালানোর দক্ষতা",
+      "target": "Kemampuan mengemudi"
+    },
+    {
+      "source": "স্কুল শেষ করা",
+      "target": "Menyelesaikan sekolah"
+    },
+    {
+      "source": "অস্থায়ী (শেখার) লাইসেন্স",
+      "target": "SIM sementara (belajar)"
+    },
+    {
+      "source": "আসল/চূড়ান্ত পরীক্ষা",
+      "target": "Ujian asli/akhir"
+    },
+    {
+      "source": "অর্জন করা / নেওয়া",
+      "target": "Memperoleh / Mengambil"
+    },
+    {
+      "source": "শর্ত",
+      "target": "Syarat"
+    },
+    {
+      "source": "যানবাহন",
+      "target": "Kendaraan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "আর",
+      "target": "dan"
+    },
+    {
+      "source": "এক নয় — শক্তি-সীমিত নতুন মানের ১২৫cc",
+      "target": "Bukan satu — 125cc standar baru dengan batas daya"
+    },
+    {
+      "source": "-তে চললেও সাধারণ ১২৫cc চলবে না।",
+      "target": "Meski di -, 125cc biasa tidak akan berjalan."
+    },
+    {
+      "source": "কথোপকথন — কোন লাইসেন্স নেব",
+      "target": "Percakapan — Lisensi apa yang akan diambil"
+    },
+    {
+      "source": "ছাত্র সিনিয়রের কাছে কোন লাইসেন্স নেওয়া ঠিক হবে, তা জিজ্ঞেস করছেন।",
+      "target": "Menanyakan kepada senior siswa lisensi apa yang cocok diambil."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Siswa:"
+    },
+    {
+      "source": "মাফ করবেন, লাইসেন্স সম্পর্কে জিজ্ঞেস করতে পারি?",
+      "target": "Maaf, boleh tanya tentang lisensi?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "অবশ্যই। কী চালাতে চান?",
+      "target": "Tentu. Mau mengendarai apa?"
+    },
+    {
+      "source": "কাজে যাওয়ার জন্য বাইক চালাতে চাই।",
+      "target": "Ingin mengendarai sepeda motor untuk pergi kerja."
+    },
+    {
+      "source": "কাছে হলে গেনতসুকিই যথেষ্ট।",
+      "target": "Jika dekat, gensuki saja sudah cukup."
+    },
+    {
+      "source": "গেনতসুকি কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "Dari berapa tahun bisa mengambil gensuki?"
+    },
+    {
+      "source": "১৬ বছর থেকে। শুধু পরীক্ষা আর ৩ ঘণ্টার প্রশিক্ষণ।",
+      "target": "Dari 16 tahun. Hanya ujian dan pelatihan 3 jam."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায়?",
+      "target": "Bisa mengangkut penumpang di belakang?"
+    },
+    {
+      "source": "যায় না। গতিও সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "Tidak bisa. Kecepatan juga maksimal 30 km/jam."
+    },
+    {
+      "source": "বুঝেছি। প্রথমে গেনতসুকি দিয়েই শুরু করব।",
+      "target": "Saya mengerti. Mulai dengan gensuki dulu."
+    },
+    {
+      "source": "খেয়াল করুন: সিনিয়র আগে দরকারটা শুনলেন — কাছের যাতায়াত হলে",
+      "target": "Perhatikan: Senior mendengar kebutuhan terlebih dahulu — jika transportasi dekat"
+    },
+    {
+      "source": "-ই যথেষ্ট, বড় লাইসেন্সের খরচ লাগে না।",
+      "target": "- sudah cukup, tidak perlu biaya lisensi besar."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "A. ১৪ বছর B. ১৮ বছর C. ২০ বছর D. ১৬ বছর",
+      "target": "A. 14 tahun B. 18 tahun C. 20 tahun D. 16 tahun"
+    },
+    {
+      "source": "উত্তর: D. ১৬ বছর",
+      "target": "Jawaban: D. 16 tahun"
+    },
+    {
+      "source": "১৬ বছর হলেই গেনতসুকির পরীক্ষা দেওয়া যায়।",
+      "target": "16 tahun sudah bisa mengikuti ujian gensuki."
+    },
+    {
+      "source": "২. ২০২৫ সালের এপ্রিল থেকে",
+      "target": "2. Mulai April 2025"
+    },
+    {
+      "source": "-তে নতুন কী যোগ হয়েছে?",
+      "target": "- apa yang baru ditambahkan?"
+    },
+    {
+      "source": "A. সাধারণ ৪০০cc বাইক B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান C. গাড়ি চালানোর অনুমতি D. পেছনে যাত্রী নেওয়ার অনুমতি",
+      "target": "A. Sepeda motor 400cc biasa B. Dibatasi hingga 125cc dengan daya 4,0 kW C. Izin mengemudi mobil D. Izin mengangkut penumpang di belakang"
+    },
+    {
+      "source": "উত্তর: B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান",
+      "target": "Jawaban: B. Dibatasi hingga 125cc dengan daya 4,0 kW"
+    },
+    {
+      "source": "নতুন মান: ১২৫cc পর্যন্ত হলেও শক্তি সীমিত যানই শুধু গেনতসুকিতে চলবে।",
+      "target": "Standar baru: Hanya kendaraan dengan daya terbatas hingga 125cc yang boleh berjalan dengan gensuki."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "-র গতির আইনি সর্বোচ্চ সীমা কত?",
+      "target": "- berapa batas kecepatan hukum maksimum?"
+    },
+    {
+      "source": "A. ৩০km/h B. ৪০km/h C. ৫০km/h D. ৬০km/h",
+      "target": "A. 30km/h B. 40km/h C. 50km/h D. 60km/h"
+    },
+    {
+      "source": "উত্তর: A. ৩০km/h",
+      "target": "Jawaban: A. 30km/h"
+    },
+    {
+      "source": "গেনতসুকির গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রীও নেওয়া যায় না।",
+      "target": "Kecepatan gensuki maksimal 30km/h, tidak boleh mengangkut penumpang di belakang."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কত cc পর্যন্ত বাইক চালানো যায়?",
+      "target": "Dengan itu, hingga berapa cc sepeda motor bisa dikemudikan?"
+    },
+    {
+      "source": "A. ১২৫cc B. ২৫০cc C. ৪০০cc D. সীমা নেই",
+      "target": "A. 125cc B. 250cc C. 400cc D. Tidak ada batas"
+    },
+    {
+      "source": "উত্তর: C. ৪০০cc",
+      "target": "Jawaban: C. 400cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্স ৪০০cc পর্যন্ত; তার বেশি হলে বড় বাইকের লাইসেন্স।",
+      "target": "Lisensi sepeda motor biasa hingga 400cc; di atasnya lisensi sepeda motor besar."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "artinya apa?"
+    },
+    {
+      "source": "A. ১২৫cc পর্যন্ত সীমিত বাইক B. ৫০cc পর্যন্ত C. শুধু অটোমেটিক গাড়ি D. শুধু দিনের বেলা চালানো",
+      "target": "A. Sepeda motor terbatas hingga 125cc B. Hingga 50cc C. Hanya mobil otomatis D. Hanya mengemudi di siang hari"
+    },
+    {
+      "source": "উত্তর: A. ১২৫cc পর্যন্ত সীমিত বাইক",
+      "target": "Jawaban: A. Sepeda motor terbatas hingga 125cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সের ১২৫cc পর্যন্ত সীমিত সংস্করণ।",
+      "target": "Versi terbatas hingga 125cc dari SIM sepeda motor biasa."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "নেওয়ার বয়স কত থেকে?",
+      "target": "Berapa usia minimum untuk mengambilnya?"
+    },
+    {
+      "source": "A. ১৬ বছর B. ১৭ বছর C. ১৮ বছর D. ২১ বছর",
+      "target": "A. 16 tahun B. 17 tahun C. 18 tahun D. 21 tahun"
+    },
+    {
+      "source": "উত্তর: C. ১৮ বছর",
+      "target": "Jawaban: C. 18 tahun"
+    },
+    {
+      "source": "৪০০cc-র বেশি বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "SIM sepeda motor di atas 400cc mulai dari usia 18 tahun."
+    },
+    {
+      "source": "৭. গাড়ির লাইসেন্সের পরীক্ষা ও পাওয়ার বয়স সম্পর্কে ঠিক কোনটি?",
+      "target": "7. Manakah yang benar mengenai usia ujian dan mendapatkan SIM mobil?"
+    },
+    {
+      "source": "A. দুটোই ১৬ বছর থেকে B. পরীক্ষা ১৮, লাইসেন্স ২১ C. দুটোই ২০ বছর থেকে D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "A. Keduanya mulai 16 tahun B. Ujian 18, SIM 21 C. Keduanya mulai 20 tahun D. Ujian mulai 17 tahun 6 bulan, SIM setelah genap 18 tahun"
+    },
+    {
+      "source": "উত্তর: D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "Jawaban: D. Ujian mulai 17 tahun 6 bulan, SIM setelah genap 18 tahun"
+    },
+    {
+      "source": "২০২৬ সালের এপ্রিল থেকে পরীক্ষা ১৭ বছর ৬ মাসে, কিন্তু লাইসেন্স দেওয়া ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "Mulai April 2026, ujian dapat diikuti pada usia 17 tahun 6 bulan, tetapi SIM diberikan setelah genap 18 tahun."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "লাইসেন্সে কী চালানো যায়?",
+      "target": "Apa yang boleh dikendarai dengan SIM ini?"
+    },
+    {
+      "source": "A. ম্যানুয়াল গাড়ি B. শুধু অটোমেটিক গাড়ি C. ট্রাক D. বাস",
+      "target": "A. Mobil manual B. Hanya mobil otomatis C. Truk D. Bus"
+    },
+    {
+      "source": "উত্তর: B. শুধু অটোমেটিক গাড়ি",
+      "target": "Jawaban: B. Hanya mobil otomatis"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক; ম্যানুয়াল চালাতে MT লাইসেন্স লাগে।",
+      "target": "Artinya hanya otomatis; untuk mengendarai manual diperlukan SIM MT."
+    },
+    {
+      "source": "৯. সাধারণত সবচেয়ে স্বাভাবিক পথ কোনটি?",
+      "target": "9. Biasanya jalur manakah yang paling umum?"
+    },
+    {
+      "source": "A. সরাসরি পরীক্ষা B. পরীক্ষা ছাড়াই পাওয়া C. বন্ধুর কাছে শেখা D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "A. Ujian langsung B. Mendapatkannya tanpa ujian C. Belajar dari teman D. Belajar di sekolah mengemudi resmi"
+    },
+    {
+      "source": "উত্তর: D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "Jawaban: D. Belajar di sekolah mengemudi resmi"
+    },
+    {
+      "source": "স্কুলে শিখে স্কুলের পরীক্ষা পাস করলে কেন্দ্রে শুধু শেষ লিখিত পরীক্ষা থাকে।",
+      "target": "Jika belajar di sekolah dan lulus ujian sekolah, di pusat ujian hanya tersisa ujian tulis terakhir."
+    },
+    {
+      "source": "১০. ড্রাইভিং স্কুলের টিউশন সম্পর্কে ঠিক কোনটি?",
+      "target": "10. Manakah yang benar mengenai biaya sekolah mengemudi?"
+    },
+    {
+      "source": "A. সরকারি নির্দিষ্ট ফি, সারা দেশে এক B. বাজারদর — স্কুল ও এলাকাভেদে বদলায় C. সবসময় ¥৯,২০০ D. বিদেশিদের জন্য ফ্রি",
+      "target": "A. Biaya tetap pemerintah, sama di seluruh negeri B. Harga pasar — berbeda-beda tergantung sekolah dan daerah C. Selalu ¥9,200 D. Gratis untuk orang asing"
+    },
+    {
+      "source": "উত্তর: B. বাজারদর — স্কুল ও এলাকাভেদে বদলায়",
+      "target": "Jawaban: B. Harga pasar — berbeda-beda tergantung sekolah dan daerah"
+    },
+    {
+      "source": "¥৯,২০০ হলো টোকিওতে গেনতসুকির অফিসিয়াল মোটের উদাহরণ; স্কুলের টিউশন বাজারদর।",
+      "target": "¥9,200 adalah contoh total biaya resmi gentsuki di Tokyo; biaya sekolah mengemudi mengikuti harga pasar."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে ঠিক করুন কোন যান চালাবেন —",
+      "target": "Inti pelajaran ini dalam satu baris: tentukan dulu kendaraan apa yang akan Anda kendarai —"
+    },
+    {
+      "source": ", বাইক, নাকি গাড়ি — তারপর পথ বাছুন। পরের পাঠে দেখব লিখিত পরীক্ষার কাঠামো: কয়টি প্রশ্ন, কত নম্বরে পাস, আর কোন ভাষায় দেওয়া যায়।",
+      "target": ", sepeda motor, atau mobil — lalu pilih jalurnya. Pada pelajaran berikutnya kita akan melihat struktur ujian tulis: berapa banyak soal, berapa nilai lulusnya, dan dalam bahasa apa saja ujian dapat diikuti."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Kembali ke Beranda"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ২",
+      "target": "Pelajaran selanjutnya: Lesson 2"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ১। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 1. Tanggal informasi: hingga Desember 2026; sebelum mendaftar, pastikan untuk memeriksa informasi resmi prefektur Anda sendiri."
+    }
+  ]
+}

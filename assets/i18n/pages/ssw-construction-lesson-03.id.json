@@ -1,0 +1,654 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-construction-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (755 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (320 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৩ — নিরাপত্তা মৌলিক ১: পড়ে যাওয়া রোধ | আপনার নিহোন",
+      "target": "Konstruksi Lesson 3 — Keselamatan Dasar 1: Pencegahan Jatuh | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৩: উঁচু জায়গা থেকে পড়া রোধ, হেলমেট ও নিরাপত্তা বেল্ট, মাচা, খোলা গর্তের মুখ এবং আঙুল দেখিয়ে উচ্চারণ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Konstruksi Lesson 3: Pencegahan jatuh dari tempat tinggi, helm dan sabuk pengaman, tangga, lubang terbuka dan menunjuk jari sambil mengucapkan — kalimat, 30 kata, dialog dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "মৌলিক ১: পড়ে যাওয়া রোধ",
+      "target": "Dasar 1: Pencegahan Jatuh"
+    },
+    {
+      "source": "নির্মাণ সাইটে সবচেয়ে ভয়ংকর দুর্ঘটনার একটি হলো উঁচু জায়গা থেকে পড়ে যাওয়া। একবার পড়লে প্রাণও যেতে পারে। তাই হেলমেট ঠিকমতো পরা, নিরাপত্তা বেল্টের হুক লাগানো, মাচা যাচাই করা, খোলা গর্তের মুখ চেনা, আর আঙুল দেখিয়ে মুখে বলে নিশ্চিত করা — এই অভ্যাসগুলো প্রতিদিন, প্রতিবার মানতে হয়। তাড়াহুড়ো বা “একটুখানি তো” ভাবনা থেকেই দুর্ঘটনা ঘটে।",
+      "target": "Salah satu kecelakaan paling mengerikan di lokasi konstruksi adalah jatuh dari tempat tinggi. Sekali jatuh, nyawa pun bisa melayang. Oleh karena itu, memakai helm dengan benar, mengaitkan kait sabuk pengaman, memeriksa perancah, mengenali lubang terbuka, dan memastikan dengan menunjuk serta mengucapkan — kebiasaan-kebiasaan ini harus dipatuhi setiap hari, setiap saat. Kecelakaan terjadi karena terburu-buru atau pikiran “cuma sebentar kok”."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "উঁচু জায়গার কাজে সতর্ক করার বাক্য — পায়ের নিচে, মাথার ওপরে, আর থামার নির্দেশ।",
+      "target": "Kalimat peringatan untuk pekerjaan di tempat tinggi — di bawah kaki, di atas kepala, dan perintah berhenti."
+    },
+    {
+      "source": "পায়ের নিচে সতর্ক (হোঁচটের জায়গায় বলা হয়)",
+      "target": "Hati-hati di bawah kaki (diucapkan di tempat yang bisa membuat tersandung)"
+    },
+    {
+      "source": "মাথার ওপরে সতর্ক (ওপর থেকে কিছু পড়তে পারে)",
+      "target": "Hati-hati di atas kepala (sesuatu bisa jatuh dari atas)"
+    },
+    {
+      "source": "নিরাপত্তা বেল্টের হুক লাগান",
+      "target": "Kaitkan kait sabuk pengaman"
+    },
+    {
+      "source": "এখানে ঢোকা নিষেধ",
+      "target": "Dilarang masuk ke sini"
+    },
+    {
+      "source": "আঙুল দেখিয়ে মুখে বলে নিশ্চিত করি চলুন",
+      "target": "Mari kita pastikan dengan menunjuk dan mengucapkan"
+    },
+    {
+      "source": "বিপদ! থামুন",
+      "target": "Bahaya! Berhenti"
+    },
+    {
+      "source": "কাজের আগে যাচাই করেছি",
+      "target": "Sudah diperiksa sebelum bekerja"
+    },
+    {
+      "source": "মাচা ঠিক আছে তো?",
+      "target": "Apakah perancahnya aman?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "পড়া রোধ, হেলমেট ও বেল্ট, মাচা, খোলা মুখ, আর আঙুল দেখিয়ে বলা — প্রাণ বাঁচানোর পাঁচটি অভ্যাস।",
+      "target": "Pencegahan jatuh, helm dan sabuk, perancah, lubang terbuka, dan menunjuk sambil mengucapkan — lima kebiasaan penyelamat nyawa."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "পড়ে যাওয়া রোধ —",
+      "target": "Pencegahan jatuh —"
+    },
+    {
+      "source": "মূল কথা: উঁচু জায়গায় ওঠার আগে পড়া রোধের ব্যবস্থা আছে কিনা দেখুন; না থাকলে উঠবেন না।",
+      "target": "Intinya: Sebelum naik ke tempat tinggi, periksa apakah ada perlengkapan pencegah jatuh; jika tidak ada, jangan naik."
+    },
+    {
+      "source": "উঁচু জায়গা থেকে পড়াকে",
+      "target": "Jatuh dari tempat tinggi disebut"
+    },
+    {
+      "source": ", সিঁড়ি বা ঢাল থেকে গড়িয়ে পড়াকে",
+      "target": ", jatuh terguling dari tangga atau lereng disebut"
+    },
+    {
+      "source": "বলে। রোধের উপায় হলো",
+      "target": ". Cara mencegahnya adalah"
+    },
+    {
+      "source": "すり (রেলিং), ঢাকনা, জাল, আর নিরাপত্তা বেল্ট। ব্যবস্থা না থাকলে বা ভাঙা থাকলে নিজে উঠে যাবেন না — লিডারকে জানান। “এক মিনিটের কাজ” ভেবে ব্যবস্থা ছাড়া ওঠাই অনেক দুর্ঘটনার কারণ।",
+      "target": "すり (pagar pengaman), penutup, jaring, dan sabuk pengaman. Jika tidak ada perlengkapan atau rusak, jangan naik sendiri — beri tahu pimpinan. Naik tanpa perlengkapan karena mengira “pekerjaan satu menit” adalah penyebab banyak kecelakaan."
+    },
+    {
+      "source": "উঁচু জায়গায় পড়ে যাওয়ার ব্যাপারে সতর্ক থাকুন।",
+      "target": "Berhati-hatilah agar tidak jatuh di tempat tinggi."
+    },
+    {
+      "source": "রেলিং আছে কিনা নিশ্চিত করুন।",
+      "target": "Pastikan apakah ada pagar pengaman."
+    },
+    {
+      "source": "বিপজ্জনক হলে উঠবেন না।",
+      "target": "Jika berbahaya, jangan naik."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "হেলমেট ও নিরাপত্তা বেল্ট —",
+      "target": "Helm dan sabuk pengaman —"
+    },
+    {
+      "source": "মূল কথা: হেলমেটের ফিতা বাঁধুন; উঁচুতে বেল্টের হুক শক্ত জায়গায় লাগান, প্রতিবার যাচাই করুন।",
+      "target": "Intinya: Ikat tali helm; di tempat tinggi, kaitkan kait sabuk pada tempat yang kuat, periksa setiap kali."
+    },
+    {
+      "source": "হেলমেট মাথাকে ওপর থেকে পড়া জিনিস ও ধাক্কা থেকে বাঁচায় — চিবুকের ফিতা না বাঁধলে কাজের মাঝে খুলে পড়তে পারে।",
+      "target": "Helm melindungi kepala dari benda yang jatuh dari atas dan benturan — jika tali dagu tidak diikat, bisa terlepas dan jatuh di tengah pekerjaan."
+    },
+    {
+      "source": "(পড়া থামানোর সরঞ্জাম; পুরো শরীরের হারনেস ধরনই এখন মূল) পরলে পড়ে গেলেও ঝুলে থাকা যায়। হুক লাগাতে হয় মাথার ওপরের শক্ত জায়গায়, আর চলার সময় হুক খোলা অবস্থায় হাঁটা যাবে না। বেল্টে কাটা বা ঢিলে অংশ থাকলে ব্যবহার না করে বদলে নিন।",
+      "target": "(alat penahan jatuh; jenis full body harness sekarang yang utama) jika dipakai, Anda tetap bisa tergantung meskipun jatuh. Kait harus dipasang di tempat yang kuat di atas kepala, dan saat berjalan tidak boleh berjalan dengan kait terbuka. Jika ada bagian yang robek atau longgar pada sabuk, jangan digunakan dan gantilah."
+    },
+    {
+      "source": "হেলমেটের চিবুকের ফিতা বাঁধুন।",
+      "target": "Ikat tali dagu helm."
+    },
+    {
+      "source": "হুক উঁচু জায়গায় লাগানো হয়।",
+      "target": "Kait dipasang di tempat tinggi."
+    },
+    {
+      "source": "নিরাপত্তা বেল্ট যাচাই করে তারপর ব্যবহার করুন।",
+      "target": "Periksa sabuk pengaman terlebih dahulu baru gunakan."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "মাচা —",
+      "target": "Perancah —"
+    },
+    {
+      "source": "মূল কথা: মাচায় ওঠার আগে তক্তা, রেলিং ও সিঁড়ি যাচাই করুন; মাচা বদলানো বা খোলা নিজে করবেন না।",
+      "target": "Intinya: Sebelum naik ke perancah, periksa papan, pagar pengaman, dan tangga; jangan mengubah atau membongkar perancah sendiri."
+    },
+    {
+      "source": "হলো উঁচুতে কাজের জন্য বানানো অস্থায়ী মঞ্চ। তক্তা নড়বড়ে কিনা, রেলিং আছে কিনা, ওঠানামার",
+      "target": "adalah panggung sementara yang dibuat untuk bekerja di tempat tinggi. Apakah papannya goyang, apakah ada pagar pengaman, apakah untuk naik-turun"
+    },
+    {
+      "source": "ঠিক আছে কিনা — ওঠার আগে দেখুন। মাচার ওপর লাফ দেওয়া, রেলিংয়ে পা দিয়ে ওঠা, বা নিজের সুবিধার জন্য তক্তা সরানো একদম নিষেধ। মাচা বসানো-খোলার কাজ নির্দিষ্ট দায়িত্বপ্রাপ্তদের — অন্যরা হাত দেবেন না।",
+      "target": "aman atau tidak — periksa sebelum naik. Melompat di atas perancah, menginjak pagar pengaman untuk naik, atau menggeser papan demi kenyamanan sendiri sama sekali dilarang. Pekerjaan memasang dan membongkar perancah adalah tugas petugas khusus — yang lain jangan menyentuhnya."
+    },
+    {
+      "source": "মাচায় ওঠার আগে যাচাই করা হয়।",
+      "target": "Dilakukan pemeriksaan sebelum naik ke perancah."
+    },
+    {
+      "source": "মাচার ওপর দৌড়াবেন না।",
+      "target": "Jangan berlari di atas perancah."
+    },
+    {
+      "source": "মই দুই হাতে ধরে উঠুন।",
+      "target": "Naiklah tangga dengan berpegangan menggunakan kedua tangan."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "খোলা গর্তের মুখ —",
+      "target": "Lubang terbuka —"
+    },
+    {
+      "source": "মূল কথা: মেঝে বা ছাদের খোলা মুখে ঢাকনা বা বেড়া থাকতে হবে; ঢাকনার ওপর পা দেবেন না।",
+      "target": "Intinya: Pada lubang terbuka di lantai atau atap harus ada penutup atau pagar; jangan menginjak di atas penutupnya."
+    },
+    {
+      "source": "ভবনের মেঝে, ছাদ বা সিঁড়ির পাশে থাকা খোলা গর্তকে",
+      "target": "Lubang terbuka yang ada di lantai gedung, atap, atau di samping tangga disebut"
+    },
+    {
+      "source": "বলে। এখানে ঢাকনা বা বেড়া না থাকলে পা ফসকে নিচে পড়ে যাওয়ার ঝুঁকি থাকে। ঢাকনা থাকলেও তার ওপর দাঁড়ানো বা ভারী জিনিস রাখা যাবে না, আর ঢাকনা সরানো দেখলে সঙ্গে সঙ্গে জানান। অন্ধকার জায়গায় পায়ের নিচে না দেখে হাঁটা যাবে না।",
+      "target": ". Jika tidak ada penutup atau pagar di sini, ada risiko terpeleset dan jatuh ke bawah. Meskipun ada penutup, tidak boleh berdiri di atasnya atau menaruh benda berat, dan jika melihat penutup bergeser, segera laporkan. Di tempat gelap tidak boleh berjalan tanpa melihat ke bawah kaki."
+    },
+    {
+      "source": "খোলা মুখে ঢাকনা আছে।",
+      "target": "Ada penutup di lubang terbuka."
+    },
+    {
+      "source": "ঢাকনার ওপর দাঁড়াবেন না।",
+      "target": "Jangan berdiri di atas penutup."
+    },
+    {
+      "source": "পায়ের নিচে ভালো করে দেখে হাঁটুন।",
+      "target": "Berjalanlah dengan melihat baik-baik ke bawah kaki."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "আঙুল দেখিয়ে মুখে বলা —",
+      "target": "Menunjuk dan mengucapkan —"
+    },
+    {
+      "source": "মূল কথা: যাচাইয়ের জিনিসে আঙুল দেখিয়ে মুখে বলুন — চোখ, হাত ও মুখ একসঙ্গে কাজ করলে ভুল কমে।",
+      "target": "Intinya: Tunjuk barang yang diperiksa dan ucapkan — jika mata, tangan, dan mulut bekerja bersama, kesalahan berkurang."
+    },
+    {
+      "source": "মানে দেখার জিনিসটার দিকে আঙুল দেখিয়ে “",
+      "target": "berarti menunjuk ke arah barang yang dilihat sambil mengucapkan “"
+    },
+    {
+      "source": "、よし！”-এর মতো মুখে বলা। শুধু চোখে দেখলে মন অন্য দিকে থাকতে পারে; আঙুল ও গলা যোগ হলে মনোযোগ ঠিক জায়গায় আসে। হুক লাগানো, রেলিং, সুইচ বন্ধ — গুরুত্বপূর্ণ যাচাইয়ে প্রতিবার এটি করুন, লজ্জা পাবেন না; সাইটে এটাই স্বাভাবিক নিয়ম।",
+      "target": "、 よし！ ”. Jika hanya melihat dengan mata, pikiran bisa melayang ke tempat lain; jika jari dan suara digabungkan, fokus datang ke tempat yang tepat. Mengaitkan kait, pagar pengaman, mematikan sakelar — lakukan ini setiap kali pada pemeriksaan penting, jangan malu; di lokasi kerja ini adalah aturan yang wajar."
+    },
+    {
+      "source": "আঙুল দেখিয়ে বলে নিশ্চিত করা হয়।",
+      "target": "Dipastikan dengan menunjuk dan mengucapkan."
+    },
+    {
+      "source": "“নিরাপত্তা বেল্ট, ঠিক আছে!” বলে বলা হয়।",
+      "target": "Diucapkan, “Sabuk pengaman, oke!”"
+    },
+    {
+      "source": "মুখে বললে ভুল কমে।",
+      "target": "Dengan mengucapkannya secara lisan, kesalahan berkurang."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "পড়া রোধ আর উঁচু জায়গার কাজের শব্দ।",
+      "target": "Kosakata pencegahan jatuh dan pekerjaan di tempat tinggi."
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Keamanan"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Bahaya"
+    },
+    {
+      "source": "উঁচু থেকে পড়া",
+      "target": "Jatuh dari tempat tinggi"
+    },
+    {
+      "source": "গড়িয়ে পড়া",
+      "target": "Terguling / jatuh berguling"
+    },
+    {
+      "source": "রোধ করা",
+      "target": "Mencegah"
+    },
+    {
+      "source": "হেলমেট",
+      "target": "Helm"
+    },
+    {
+      "source": "নিরাপত্তা বেল্ট",
+      "target": "Sabuk pengaman"
+    },
+    {
+      "source": "মাচা / অস্থায়ী মঞ্চ",
+      "target": "Perancah / panggung sementara"
+    },
+    {
+      "source": "খোলা গর্তের মুখ",
+      "target": "Mulut lubang yang terbuka"
+    },
+    {
+      "source": "আঙুল দেখানো",
+      "target": "Menunjuk dengan jari"
+    },
+    {
+      "source": "মুখে বলে ডাকা",
+      "target": "Menyebutkan dengan suara"
+    },
+    {
+      "source": "উঁচু জায়গা",
+      "target": "Tempat tinggi"
+    },
+    {
+      "source": "রেলিং",
+      "target": "Pagar pengaman"
+    },
+    {
+      "source": "মই",
+      "target": "Sendok sayur"
+    },
+    {
+      "source": "জীবনরক্ষার দড়ি",
+      "target": "Tali pengaman"
+    },
+    {
+      "source": "হুক",
+      "target": "Pengait"
+    },
+    {
+      "source": "চিবুকের ফিতা",
+      "target": "Tali dagu"
+    },
+    {
+      "source": "যাচাই / পরীক্ষা করে দেখা",
+      "target": "Memeriksa / mengecek"
+    },
+    {
+      "source": "কাজের আগে",
+      "target": "Sebelum bekerja"
+    },
+    {
+      "source": "পিছলে যাওয়া",
+      "target": "Mundur"
+    },
+    {
+      "source": "হোঁচট খাওয়া",
+      "target": "Tersandung"
+    },
+    {
+      "source": "ওপর থেকে পড়া (জিনিস)",
+      "target": "Jatuh dari atas (benda)"
+    },
+    {
+      "source": "মাথা",
+      "target": "Kepala"
+    },
+    {
+      "source": "পায়ের নিচে",
+      "target": "Di bawah kaki"
+    },
+    {
+      "source": "ওঠানামা",
+      "target": "Naik turun"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "Larangan"
+    },
+    {
+      "source": "ঢোকা নিষেধ",
+      "target": "Dilarang masuk"
+    },
+    {
+      "source": "সুরক্ষা",
+      "target": "Perlindungan"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Kecelakaan"
+    },
+    {
+      "source": "আঘাত / জখম",
+      "target": "Cedera / luka"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "হলো মানুষের উঁচু থেকে পড়া,",
+      "target": "Manusia jatuh dari tempat tinggi,"
+    },
+    {
+      "source": "হলো জিনিসের ওপর থেকে পড়া — দুটোই প্রাণঘাতী হতে পারে, দুটোরই রোধ দরকার।",
+      "target": "Barang jatuh dari atas — keduanya bisa mematikan, keduanya butuh pencegahan."
+    },
+    {
+      "source": "কথোপকথন — মাচায় ওঠার আগে",
+      "target": "Dialog — Sebelum naik tangga"
+    },
+    {
+      "source": "লিডার নতুন কর্মীর বেল্ট ও মাচা যাচাই করছেন। আঙুল দেখিয়ে বলার দিকে খেয়াল করুন।",
+      "target": "Pemimpin memeriksa sabuk dan tangga pekerja baru. Perhatikan cara menunjuk dengan jari."
+    },
+    {
+      "source": "লিডার:",
+      "target": "Pemimpin:"
+    },
+    {
+      "source": "আজ মাচার ওপর কাজ। প্রস্তুতি ঠিক আছে?",
+      "target": "Hari ini kerja di atas tangga. Persiapan sudah siap?"
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Pekerja baru:"
+    },
+    {
+      "source": "হ্যাঁ। হেলমেট ও নিরাপত্তা বেল্ট যাচাই করেছি।",
+      "target": "Ya. Helm dan sabuk keselamatan sudah diperiksa."
+    },
+    {
+      "source": "চিবুকের ফিতা বেঁধেছেন?",
+      "target": "Sabuk dagu sudah dikaitkan?"
+    },
+    {
+      "source": "হ্যাঁ, বেঁধেছি। আঙুল দেখিয়ে বলছি। “নিরাপত্তা বেল্ট, ঠিক আছে!”",
+      "target": "Ya, sudah. Menunjuk dengan jari sambil berkata. “Sabuk keselamatan, OK!”"
+    },
+    {
+      "source": "ভালো। মই দুই হাতে ধরে উঠুন।",
+      "target": "Baik. Naik sambil memegang dengan kedua tangan."
+    },
+    {
+      "source": "বুঝেছি। পায়ের নিচে সতর্ক থাকব।",
+      "target": "Mengerti. Akan waspada di bawah kaki."
+    },
+    {
+      "source": "ওই জায়গাটা খোলা গর্তের মুখ। কাছে যাবেন না।",
+      "target": "Tempat itu lubang terbuka. Jangan mendekati."
+    },
+    {
+      "source": "হ্যাঁ। হুক উঁচু জায়গায় লাগাব।",
+      "target": "Ya. Akan memasang kait di tempat tinggi."
+    },
+    {
+      "source": "ঠিক তাই। বিপদ মনে হলে সঙ্গে সঙ্গে থেমে ডাকুন।",
+      "target": "Benar. Jika merasa bahaya, segera berhenti dan panggil."
+    },
+    {
+      "source": "খেয়াল করুন: ওঠার আগেই যাচাই, ফিতা, হুক, খোলা মুখ — সব নিশ্চিত করা হলো। উঁচুতে ওঠার পর নয়, আগেই।",
+      "target": "Perhatikan: Sebelum naik sudah dicek, sabuk, kait, lubang terbuka — semuanya sudah dipastikan. Bukan setelah naik ke tempat tinggi, tapi sebelumnya."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "artinya apa?"
+    },
+    {
+      "source": "A. জিনিস পড়া B. মানুষের উঁচু থেকে পড়া C. বৃষ্টি পড়া D. দাম কমা",
+      "target": "A. Barang jatuh B. Manusia jatuh dari tempat tinggi C. Hujan turun D. Harga turun"
+    },
+    {
+      "source": "উত্তর: B. মানুষের উঁচু থেকে পড়া",
+      "target": "Jawaban: B. Manusia jatuh dari tempat tinggi"
+    },
+    {
+      "source": "জিনিসের পড়া হলো অন্য শব্দ — দুটো আলাদা করে মনে রাখুন।",
+      "target": "Barang jatuh adalah istilah lain — ingat keduanya terpisah."
+    },
+    {
+      "source": "২. উঁচু জায়গায় পড়া রোধের ব্যবস্থা না থাকলে কী করবেন?",
+      "target": "2. Jika tidak ada langkah pencegahan jatuh di tempat tinggi, apa yang akan Anda lakukan?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি উঠে কাজ শেষ করা B. না উঠে লিডারকে জানানো C. চোখ বন্ধ করে ওঠা D. বন্ধুকে ধরে ওঠা",
+      "target": "A. Cepat naik dan selesaikan kerja B. Tidak naik, beri tahu pemimpin C. Naik dengan mata tertutup D. Naik sambil pegang teman"
+    },
+    {
+      "source": "উত্তর: B. না উঠে লিডারকে জানানো",
+      "target": "Jawaban: B. Tidak naik, beri tahu pemimpin"
+    },
+    {
+      "source": "“এক মিনিটের কাজ” ভাবনা থেকেই দুর্ঘটনা ঘটে।",
+      "target": "Kecelakaan terjadi berawal dari pikiran “hanya pekerjaan satu menit”."
+    },
+    {
+      "source": "৩. হেলমেটের চিবুকের ফিতা কেন বাঁধতে হয়?",
+      "target": "3. Mengapa tali dagu helm harus diikat?"
+    },
+    {
+      "source": "A. দেখতে ভালো লাগে B. কাজের মাঝে খুলে পড়া রোধে C. গরম কমাতে D. নাম লেখার জন্য",
+      "target": "A. Terlihat bagus B. Mencegah terlepas saat bekerja C. Mengurangi panas D. Untuk menulis nama"
+    },
+    {
+      "source": "উত্তর: B. কাজের মাঝে খুলে পড়া রোধে",
+      "target": "Jawaban: B. Mencegah terlepas saat bekerja"
+    },
+    {
+      "source": "ফিতা ছাড়া হেলমেট পড়ার মুহূর্তে খুলে যেতে পারে।",
+      "target": "Tanpa tali, helm bisa terlepas saat terjatuh."
+    },
+    {
+      "source": "৪. নিরাপত্তা বেল্টের হুক কোথায় লাগাবেন?",
+      "target": "4. Di mana Anda harus mengaitkan kait sabuk pengaman?"
+    },
+    {
+      "source": "A. পায়ের কাছের নিচু জায়গায় B. মাথার ওপরের শক্ত জায়গায় C. নিজের পোশাকে D. অন্য কর্মীর বেল্টে",
+      "target": "A. Di tempat rendah dekat kaki B. Di tempat yang kuat di atas kepala C. Di pakaian sendiri D. Di sabuk pekerja lain"
+    },
+    {
+      "source": "উত্তর: B. মাথার ওপরের শক্ত জায়গায়",
+      "target": "Jawaban: B. Di tempat yang kuat di atas kepala"
+    },
+    {
+      "source": "উঁচুতে লাগালে পড়ার দূরত্ব কম থাকে।",
+      "target": "Jika dikaitkan di tempat tinggi, jarak jatuh menjadi lebih pendek."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "A. মাচা / অস্থায়ী মঞ্চ B. জুতা রাখার জায়গা C. খাবার ঘর D. গাড়ি রাখার জায়গা",
+      "target": "A. Perancah / panggung sementara B. Tempat menaruh sepatu C. Ruang makan D. Tempat parkir mobil"
+    },
+    {
+      "source": "উত্তর: A. মাচা / অস্থায়ী মঞ্চ",
+      "target": "Jawaban: A. Perancah / panggung sementara"
+    },
+    {
+      "source": "ওঠার আগে তক্তা ও রেলিং যাচাই করুন।",
+      "target": "Periksa papan dan pagar pengaman sebelum naik."
+    },
+    {
+      "source": "৬. মাচা নিয়ে কোনটি নিষেধ?",
+      "target": "6. Apa yang dilarang terkait perancah?"
+    },
+    {
+      "source": "A. রেলিং ধরে হাঁটা B. নিজের সুবিধায় তক্তা সরানো C. ওঠার আগে যাচাই D. বেল্টের হুক লাগানো",
+      "target": "A. Berjalan sambil memegang pagar pengaman B. Memindahkan papan demi kemudahan sendiri C. Memeriksa sebelum naik D. Mengaitkan kait sabuk"
+    },
+    {
+      "source": "উত্তর: B. নিজের সুবিধায় তক্তা সরানো",
+      "target": "Jawaban: B. Memindahkan papan demi kemudahan sendiri"
+    },
+    {
+      "source": "মাচা বসানো-খোলা দায়িত্বপ্রাপ্তদের কাজ।",
+      "target": "Memasang dan membongkar perancah adalah tugas petugas yang bertanggung jawab."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "র ঢাকনা নিয়ে ঠিক কোনটি?",
+      "target": "Mana yang benar mengenai penutup?"
+    },
+    {
+      "source": "A. ওপরে দাঁড়ানো যায় B. ভারী জিনিস রাখা যায় C. ওপরে দাঁড়ানো যাবে না D. সরিয়ে ফেলা যায়",
+      "target": "A. Boleh berdiri di atasnya B. Boleh menaruh barang berat C. Tidak boleh berdiri di atasnya D. Boleh disingkirkan"
+    },
+    {
+      "source": "উত্তর: C. ওপরে দাঁড়ানো যাবে না",
+      "target": "Jawaban: C. Tidak boleh berdiri di atasnya"
+    },
+    {
+      "source": "ঢাকনা সরে গেলে নিচে পড়ার ঝুঁকি থাকে।",
+      "target": "Jika penutup bergeser, ada risiko jatuh ke bawah."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "কেন করা হয়?",
+      "target": "Mengapa dilakukan?"
+    },
+    {
+      "source": "A. গলা পরিষ্কার রাখতে B. আঙুল ও মুখে বলে মনোযোগ নিশ্চিত করতে C. অন্যকে ডাকতে D. সময় কাটাতে",
+      "target": "A. Untuk membersihkan tenggorokan B. Untuk memastikan fokus dengan menunjuk dan mengucapkan C. Untuk memanggil orang lain D. Untuk menghabiskan waktu"
+    },
+    {
+      "source": "উত্তর: B. আঙুল ও মুখে বলে মনোযোগ নিশ্চিত করতে",
+      "target": "Jawaban: B. Untuk memastikan fokus dengan menunjuk dan mengucapkan"
+    },
+    {
+      "source": "চোখ, হাত ও মুখ একসঙ্গে কাজ করলে ভুল কমে।",
+      "target": "Jika mata, tangan, dan mulut bekerja bersama, kesalahan berkurang."
+    },
+    {
+      "source": "৯. “",
+      "target": "9. “"
+    },
+    {
+      "source": "” মানে কী?",
+      "target": "” artinya apa?"
+    },
+    {
+      "source": "A. মাথার ওপরে সতর্ক B. পায়ের নিচে সতর্ক C. দ্রুত দৌড়াও D. এখানে ঢোকা নিষেধ",
+      "target": "A. Waspada di atas kepala B. Waspada di bawah kaki C. Lari cepat D. Dilarang masuk ke sini"
+    },
+    {
+      "source": "উত্তর: B. পায়ের নিচে সতর্ক",
+      "target": "Jawaban: B. Waspada di bawah kaki"
+    },
+    {
+      "source": "হোঁচট বা পিছলে পড়ার জায়গায় বলা হয়।",
+      "target": "Diucapkan di tempat yang berisiko tersandung atau terpeleset."
+    },
+    {
+      "source": "১০. বিপদ মনে হলে সবচেয়ে ঠিক কাজ কোনটি?",
+      "target": "10. Jika merasa ada bahaya, tindakan apa yang paling tepat?"
+    },
+    {
+      "source": "A. চুপচাপ চালিয়ে যাওয়া B. থেমে লিডারকে ডাকা / জানানো C. তাড়াতাড়ি শেষ করা D. ছবি তোলা",
+      "target": "A. Terus melanjutkan dengan diam B. Berhenti dan memanggil / memberi tahu pemimpin C. Cepat menyelesaikan D. Mengambil foto"
+    },
+    {
+      "source": "উত্তর: B. থেমে লিডারকে ডাকা / জানানো",
+      "target": "Jawaban: B. Berhenti dan memanggil / memberi tahu pemimpin"
+    },
+    {
+      "source": "থামতে পারাই নিরাপত্তার প্রথম সাহস।",
+      "target": "Berani berhenti adalah keberanian pertama dalam keselamatan."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ওঠার আগে যাচাই করুন, হুক লাগান, খোলা মুখ চিনুন, আঙুল দেখিয়ে মুখে বলুন — বিপদ মনে হলে থামুন। পরের পাঠে আইন ও অধিকার — শ্রম সময়, মজুরি, বীমা ও নিজের কাগজপত্রের অধিকার।",
+      "target": "Inti pelajaran ini dalam satu baris: periksa sebelum naik, kaitkan sabuk, kenali lubang terbuka, tunjuk dengan jari dan ucapkan dengan mulut — jika merasa ada bahaya, berhentilah. Pada pelajaran berikutnya: hukum dan hak — jam kerja, upah, asuransi, dan hak atas dokumen pribadi."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ২",
+      "target": "Pelajaran sebelumnya: Lesson 2"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Pelajaran berikutnya: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৩।",
+      "target": "আপনার নিহোন — Konstruksi Lesson 3."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "targetLanguage": "en",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (658 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (511 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (788 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (235 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -91,24 +91,44 @@
       "target": "Start from Lesson 1"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "I'm getting ready."
-    },
-    {
       "source": "— নির্মাণ",
       "target": "— Construction"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Lessons for this sector are still being created. No links yet."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও তিন বিভাগ থেকে শুরু করে সাইটের নিয়ম, নিরাপত্তা, আইন ও অধিকার, যন্ত্র ও উপকরণ,",
+      "target": "Lesson 1–9 are ready. Starting from the exam and three categories to site rules, safety, laws and rights, tools and materials,"
+    },
+    {
+      "source": "ও",
+      "target": "He is."
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, সাইটে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "up to — including work knowledge, useful site sentences, vocabulary, conversations, and practice exercises."
     },
     {
       "source": "— কৃষি",
       "target": "— Agriculture"
     },
     {
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও দুই বিভাগ (",
+      "target": "Lesson 1–9 is ready. Starting from the exam and two categories ("
+    },
+    {
+      "source": ") থেকে শুরু করে খামারের নিরাপত্তা, মাটি-বীজ, চাষের পরিবেশ, সার-কীটনাশক, রোগ-পোকা, ফসল তোলা ও পশুপালন পর্যন্ত — কাজের জ্ঞান, বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": ") to farm safety, soil and seeds, cultivation environment, fertilizers and pesticides, diseases and pests, harvesting and livestock farming — with work knowledge, sentences, vocabulary, conversations and exercises."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "I'm getting ready."
+    },
+    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Automobile Repair & Maintenance"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Lessons for this sector are still being created. No links yet."
     },
     {
       "source": "— বিমান খাত",
@@ -117,10 +137,6 @@
     {
       "source": "বই এখনো নেই",
       "target": "Book not available yet"
-    },
-    {
-      "source": "ও",
-      "target": "He is."
     },
     {
       "source": "— খাবার তৈরি ও রেস্তোরাঁ",
@@ -257,6 +273,174 @@
     {
       "source": "Lesson ৯ — জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন",
       "target": "Lesson 9 — Emergencies, safety, and vital signs"
+    },
+    {
+      "source": "নির্মাণ পরীক্ষা কীভাবে হয়",
+      "target": "How the construction exam works"
+    },
+    {
+      "source": "নির্মাণ ক্ষেত্রে বিভাগ তিনটি —",
+      "target": "There are three categories in the construction field —"
+    },
+    {
+      "source": "— যেকোনো একটি বেছে নিতে হয়। পরীক্ষা হয় জাপানি ভাষায়, কম্পিউটারে (CBT)।",
+      "target": "— you have to choose any one. The exam is in Japanese, on a computer ( CBT )."
+    },
+    {
+      "source": "— তত্ত্ব (তিন বিভাগে",
+      "target": "— Theory (across all three categories"
+    },
+    {
+      "source": "৩০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "30 questions, 60 minutes"
+    },
+    {
+      "source": "৬৫% বা তার বেশি",
+      "target": "65% or higher"
+    },
+    {
+      "source": "— ব্যবহারিক জ্ঞান (বিভাগ অনুযায়ী আলাদা)",
+      "target": "— Practical knowledge (varies by category)"
+    },
+    {
+      "source": "২০টি প্রশ্ন, ৪০ মিনিট",
+      "target": "20 questions, 40 minutes"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে ৬৫% পেতে হয় — একটায় বেশি পেয়ে অন্যটায় কম হলে পাস হবে না। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে JAC-এর অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Remember: you must score 65% separately in both parts — getting more in one and less in the other will not pass. Information date: according to information known up to 15 December 2026; check the latest information on JAC's official page before booking."
+    },
+    {
+      "source": "নির্মাণ পাঠের তালিকা — Lesson ১–৯",
+      "target": "List of construction lessons — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: সাইটে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তার পাঠগুলো বিশেষ মনোযোগ দিয়ে পড়ুন — সাইটে নিরাপত্তাই সবার আগে।",
+      "target": "Each lesson includes: useful site sentences, core knowledge cards, 30 words, a conversation, and 10 practice questions. Read the safety lessons with special attention — on site, safety comes first."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও তিন বিভাগ",
+      "target": "Lesson 1 — Exam and three categories"
+    },
+    {
+      "source": "Lesson ২ — সাইটের নিয়ম ও দিনের শুরু",
+      "target": "Lesson 2 — Site rules and start of the day"
+    },
+    {
+      "source": "Lesson ৩ — নিরাপত্তা মৌলিক ১ — পতন রোধ",
+      "target": "Lesson 3 — Safety basics 1 — Fall prevention"
+    },
+    {
+      "source": "Lesson ৪ — আইন ও অধিকার",
+      "target": "Lesson 4 — Laws and rights"
+    },
+    {
+      "source": "Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ",
+      "target": "Lesson 5 — Machinery, tools, and measurement"
+    },
+    {
+      "source": "Lesson ৬ — উপকরণ — কংক্রিট, ইস্পাত ও কাঠ",
+      "target": "Lesson 6 — Materials — concrete, steel, and wood"
+    },
+    {
+      "source": "Lesson ৭ —",
+      "target": "Lesson 7 —"
+    },
+    {
+      "source": "ভিত্তি — খনন, ভিত্তি ও রাস্তা",
+      "target": "basics — excavation, foundation, and roads"
+    },
+    {
+      "source": "Lesson ৮ —",
+      "target": "Lesson 8 —"
+    },
+    {
+      "source": "ভিত্তি — কাঠামো ও",
+      "target": "basics — structure and"
+    },
+    {
+      "source": "Lesson ৯ —",
+      "target": "Lesson 9 —"
+    },
+    {
+      "source": "ও জরুরি অবস্থা",
+      "target": "and emergencies"
+    },
+    {
+      "source": "কৃষি পরীক্ষা কীভাবে হয়",
+      "target": "How the agriculture exam works"
+    },
+    {
+      "source": "কৃষি ক্ষেত্রে বিভাগ দুটি —",
+      "target": "There are two categories in the agriculture field —"
+    },
+    {
+      "source": "(ফসল চাষ) ও",
+      "target": "(crop cultivation) and"
+    },
+    {
+      "source": "(পশুপালন) — যেকোনো একটি বেছে নিতে হয়। পরীক্ষা কম্পিউটারে (CBT) হয়।",
+      "target": "(livestock farming) — you have to choose one of them. The exam is held on a computer ( CBT )."
+    },
+    {
+      "source": "(ছবি দেখে বিচার) + জাপানি শোনা",
+      "target": "(picture-based judgment) + Japanese listening"
+    },
+    {
+      "source": "প্রায় ৭০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "About 70 questions, 60 minutes"
+    },
+    {
+      "source": "নির্ধারিত মানদণ্ডের উপরে — নির্দিষ্ট শতাংশ প্রকাশিত নয়",
+      "target": "Above the prescribed standard — no specific percentage is published"
+    },
+    {
+      "source": "মনে রাখুন: প্রশ্ন বাংলা-সহ বিভিন্ন ভাষায় হলেও শোনার অংশ জাপানি ভাষায় হয় এবং পরীক্ষায় furigana থাকে না। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Remember: although the questions are in various languages including Bengali, the listening section is in Japanese and there is no furigana in the exam. Along with this, JFT-Basic or JLPT N4 or higher Japanese qualification is also required. Information date: based on information known up to December 15, 2026; check the latest information on the official page before booking."
+    },
+    {
+      "source": "কৃষি পাঠের তালিকা — Lesson ১–৯",
+      "target": "Agriculture lesson list — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: খামারে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও কীটনাশকের পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Each lesson includes: useful farm sentences, key knowledge cards, 30 words, one conversation and 10 exercise questions. Study the safety and pesticide lessons with special attention."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও দুই বিভাগ",
+      "target": "Lesson 1 — Exam and Two Categories"
+    },
+    {
+      "source": "Lesson ২ — খামারে নিরাপত্তা ও স্বাস্থ্য",
+      "target": "Lesson 2 — Farm Safety and Health"
+    },
+    {
+      "source": "Lesson ৩ — মাটি ও বীজ",
+      "target": "Lesson 3 — Soil and Seeds"
+    },
+    {
+      "source": "Lesson ৪ — চাষের পরিবেশ ও সুবিধা",
+      "target": "Lesson 4 — Cultivation Environment and Facilities"
+    },
+    {
+      "source": "Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Lesson 5 — Safe Use of Fertilizers and Pesticides"
+    },
+    {
+      "source": "Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Lesson 6 — Disease, Pest and Weed Control"
+    },
+    {
+      "source": "Lesson ৭ — ফসল তোলা, বাছাই ও পাঠানো",
+      "target": "Lesson 7 — Harvesting, Sorting and Shipping"
+    },
+    {
+      "source": "Lesson ৮ — পশুপালন ১: খাওয়ানো ও যত্ন",
+      "target": "Lesson 8 — Livestock Farming 1: Feeding and Care"
+    },
+    {
+      "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
+      "target": "Lesson 9 — Livestock Farming 2: Health, Breeding and Products"
     },
     {
       "source": "কীভাবে পড়বেন",

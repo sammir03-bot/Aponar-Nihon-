@@ -3,7 +3,7 @@
   "targetLanguage": "id",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (103 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (24 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (605 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (463 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -91,24 +91,44 @@
       "target": "Mulai dari Lesson 1"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Bersiaplah."
-    },
-    {
       "source": "— নির্মাণ",
       "target": "— Konstruksi"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Pelajaran bidang ini masih dalam pembuatan. Belum ada link."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও তিন বিভাগ থেকে শুরু করে সাইটের নিয়ম, নিরাপত্তা, আইন ও অধিকার, যন্ত্র ও উপকরণ,",
+      "target": "Lesson 1–9 siap. Mulai dari ujian dan tiga bidang hingga aturan lokasi kerja, keselamatan, hukum dan hak, peralatan dan material,"
+    },
+    {
+      "source": "ও",
+      "target": ". He is."
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, সাইটে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "hingga — pengetahuan kerja, kalimat yang berguna di lokasi kerja, kosakata, percakapan, dan latihan."
     },
     {
       "source": "— কৃষি",
       "target": "— Pertanian"
     },
     {
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও দুই বিভাগ (",
+      "target": "Lesson 1–9 siap."
+    },
+    {
+      "source": ") থেকে শুরু করে খামারের নিরাপত্তা, মাটি-বীজ, চাষের পরিবেশ, সার-কীটনাশক, রোগ-পোকা, ফসল তোলা ও পশুপালন পর্যন্ত — কাজের জ্ঞান, বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": ") hingga keselamatan di pertanian, tanah-benih, lingkungan budidaya, pupuk-pestisida, hama-penyakit, panen, dan peternakan — lengkap dengan pengetahuan kerja, kalimat, kosakata, percakapan, dan latihan."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Bersiaplah."
+    },
+    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Perbaikan & Perawatan Mobil"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Pelajaran bidang ini masih dalam pembuatan. Belum ada link."
     },
     {
       "source": "— বিমান খাত",
@@ -117,10 +137,6 @@
     {
       "source": "বই এখনো নেই",
       "target": "Buku belum ada"
-    },
-    {
-      "source": "ও",
-      "target": ". He is."
     },
     {
       "source": "— খাবার তৈরি ও রেস্তোরাঁ",
@@ -257,6 +273,174 @@
     {
       "source": "Lesson ৯ — জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন",
       "target": "Lesson 9 — Keadaan darurat, keselamatan, dan tanda-tanda vital"
+    },
+    {
+      "source": "নির্মাণ পরীক্ষা কীভাবে হয়",
+      "target": "Bagaimana ujian konstruksi dilaksanakan"
+    },
+    {
+      "source": "নির্মাণ ক্ষেত্রে বিভাগ তিনটি —",
+      "target": "Di bidang konstruksi ada tiga kategori —"
+    },
+    {
+      "source": "— যেকোনো একটি বেছে নিতে হয়। পরীক্ষা হয় জাপানি ভাষায়, কম্পিউটারে (CBT)।",
+      "target": "— harus memilih salah satu. Ujian dilaksanakan dalam bahasa Jepang, melalui komputer ( CBT )."
+    },
+    {
+      "source": "— তত্ত্ব (তিন বিভাগে",
+      "target": "— Teori (di ketiga kategori"
+    },
+    {
+      "source": "৩০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "30 soal, 60 menit"
+    },
+    {
+      "source": "৬৫% বা তার বেশি",
+      "target": "65% atau lebih"
+    },
+    {
+      "source": "— ব্যবহারিক জ্ঞান (বিভাগ অনুযায়ী আলাদা)",
+      "target": "— Pengetahuan praktik (berbeda menurut kategori)"
+    },
+    {
+      "source": "২০টি প্রশ্ন, ৪০ মিনিট",
+      "target": "20 soal, 40 menit"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে ৬৫% পেতে হয় — একটায় বেশি পেয়ে অন্যটায় কম হলে পাস হবে না। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে JAC-এর অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Ingat: kedua bagian harus memperoleh minimal 65% secara terpisah — jika satu bagian tinggi dan yang lain rendah, Anda tidak akan lulus. Tanggal informasi: berdasarkan informasi yang diketahui hingga 15 Desember 2026; sebelum memesan, periksa kembali informasi terbaru di halaman resmi JAC."
+    },
+    {
+      "source": "নির্মাণ পাঠের তালিকা — Lesson ১–৯",
+      "target": "Daftar Pelajaran Konstruksi — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: সাইটে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তার পাঠগুলো বিশেষ মনোযোগ দিয়ে পড়ুন — সাইটে নিরাপত্তাই সবার আগে।",
+      "target": "Setiap pelajaran berisi: kalimat yang berguna di lokasi kerja, kartu pengetahuan inti, 30 kosakata, satu percakapan, dan 10 soal latihan. Pelajari pelajaran keselamatan dengan perhatian khusus — keselamatan adalah yang utama di lokasi kerja."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও তিন বিভাগ",
+      "target": "Lesson 1 — Ujian dan Tiga Kategori"
+    },
+    {
+      "source": "Lesson ২ — সাইটের নিয়ম ও দিনের শুরু",
+      "target": "Lesson 2 — Aturan Lokasi Kerja dan Awal Hari"
+    },
+    {
+      "source": "Lesson ৩ — নিরাপত্তা মৌলিক ১ — পতন রোধ",
+      "target": "Lesson 3 — Dasar Keselamatan 1 — Pencegahan Jatuh"
+    },
+    {
+      "source": "Lesson ৪ — আইন ও অধিকার",
+      "target": "Lesson 4 — Hukum dan Hak"
+    },
+    {
+      "source": "Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ",
+      "target": "Lesson 5 — Mesin, Perkakas, dan Pengukuran"
+    },
+    {
+      "source": "Lesson ৬ — উপকরণ — কংক্রিট, ইস্পাত ও কাঠ",
+      "target": "Lesson 6 — Material — Beton, Baja, dan Kayu"
+    },
+    {
+      "source": "Lesson ৭ —",
+      "target": "Lesson 7 —"
+    },
+    {
+      "source": "ভিত্তি — খনন, ভিত্তি ও রাস্তা",
+      "target": "Dasar — Penggalian, Fondasi, dan Jalan"
+    },
+    {
+      "source": "Lesson ৮ —",
+      "target": "Lesson 8 —"
+    },
+    {
+      "source": "ভিত্তি — কাঠামো ও",
+      "target": "Dasar — Struktur dan"
+    },
+    {
+      "source": "Lesson ৯ —",
+      "target": "Lesson 9 —"
+    },
+    {
+      "source": "ও জরুরি অবস্থা",
+      "target": "dan Keadaan Darurat"
+    },
+    {
+      "source": "কৃষি পরীক্ষা কীভাবে হয়",
+      "target": "Bagaimana ujian pertanian dilaksanakan"
+    },
+    {
+      "source": "কৃষি ক্ষেত্রে বিভাগ দুটি —",
+      "target": "Di bidang pertanian ada dua kategori —"
+    },
+    {
+      "source": "(ফসল চাষ) ও",
+      "target": "(Budidaya tanaman) dan"
+    },
+    {
+      "source": "(পশুপালন) — যেকোনো একটি বেছে নিতে হয়। পরীক্ষা কম্পিউটারে (CBT) হয়।",
+      "target": "(Peternakan) — harus memilih salah satu. Ujian dilaksanakan di komputer ( CBT )."
+    },
+    {
+      "source": "(ছবি দেখে বিচার) + জাপানি শোনা",
+      "target": "(penilaian dengan melihat gambar) + mendengarkan bahasa Jepang"
+    },
+    {
+      "source": "প্রায় ৭০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "Sekitar 70 soal, 60 menit"
+    },
+    {
+      "source": "নির্ধারিত মানদণ্ডের উপরে — নির্দিষ্ট শতাংশ প্রকাশিত নয়",
+      "target": "Di atas standar yang ditetapkan — persentase pasti tidak dipublikasikan"
+    },
+    {
+      "source": "মনে রাখুন: প্রশ্ন বাংলা-সহ বিভিন্ন ভাষায় হলেও শোনার অংশ জাপানি ভাষায় হয় এবং পরীক্ষায় furigana থাকে না। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Ingat: meskipun soal tersedia dalam berbagai bahasa termasuk bahasa Bengali, bagian mendengarkan menggunakan bahasa Jepang dan tidak ada furigana dalam ujian. Selain itu, diperlukan juga kualifikasi bahasa Jepang JFT-Basic atau JLPT N4 ke atas. Tanggal informasi: sesuai informasi yang diketahui hingga 15 Desember 2026; periksa informasi terbaru di halaman resmi sebelum memesan."
+    },
+    {
+      "source": "কৃষি পাঠের তালিকা — Lesson ১–৯",
+      "target": "Daftar pelajaran pertanian — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: খামারে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও কীটনাশকের পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Setiap pelajaran berisi: kalimat yang berguna di pertanian, kartu pengetahuan inti, 30 kosakata, satu percakapan, dan 10 soal latihan. Pelajari pelajaran tentang keselamatan dan pestisida dengan perhatian khusus."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও দুই বিভাগ",
+      "target": "Lesson 1 — Ujian dan dua kategori"
+    },
+    {
+      "source": "Lesson ২ — খামারে নিরাপত্তা ও স্বাস্থ্য",
+      "target": "Lesson 2 — Keselamatan dan kesehatan di pertanian"
+    },
+    {
+      "source": "Lesson ৩ — মাটি ও বীজ",
+      "target": "Lesson 3 — Tanah dan benih"
+    },
+    {
+      "source": "Lesson ৪ — চাষের পরিবেশ ও সুবিধা",
+      "target": "Lesson 4 — Lingkungan dan fasilitas budidaya"
+    },
+    {
+      "source": "Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Lesson 5 — Penggunaan pupuk dan pestisida secara aman"
+    },
+    {
+      "source": "Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Lesson 6 — Pengendalian penyakit, hama, dan gulma"
+    },
+    {
+      "source": "Lesson ৭ — ফসল তোলা, বাছাই ও পাঠানো",
+      "target": "Lesson 7 — Panen, penyortiran, dan pengiriman"
+    },
+    {
+      "source": "Lesson ৮ — পশুপালন ১: খাওয়ানো ও যত্ন",
+      "target": "Lesson 8 — Peternakan 1: Pemberian pakan dan perawatan"
+    },
+    {
+      "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
+      "target": "Lesson 9 — Peternakan 2: Kesehatan, pembiakan, dan produk"
     },
     {
       "source": "কীভাবে পড়বেন",

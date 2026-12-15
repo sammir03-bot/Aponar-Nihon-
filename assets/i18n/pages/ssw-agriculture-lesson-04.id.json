@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-agriculture-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (605 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (463 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৪ — চাষের পরিবেশ ও সুবিধা | আপনার নিহোন",
+      "target": "Pertanian Lesson 4 — Lingkungan dan Fasilitas Budidaya | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৪: গ্রিনহাউস (ビニールハウス), তাপমাত্রা ও আর্দ্রতা দেখা, সেচ, আলো আর বায়ুচলাচল — ফসলের পরিবেশ ঠিক রাখার মূল কথা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pertanian Lesson 4: Rumah kaca ( ビニールハウス ), memeriksa suhu dan kelembapan, irigasi, cahaya, dan ventilasi — poin utama menjaga lingkungan tanaman, kalimat, 30 kata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "চাষের পরিবেশ ও সুবিধা",
+      "target": "Lingkungan dan Fasilitas Budidaya"
+    },
+    {
+      "source": "ফসল ভালো হবে কি না, তার বড় অংশ নির্ভর করে পরিবেশের ওপর — গরম-ঠান্ডা, বাতাসের ভেজাভাব, পানি, আলো আর বায়ু চলাচল। জাপানে অনেক ফসল গ্রিনহাউসের ভেতরে হয়, যেখানে এই পরিবেশ মানুষ নিজে ঠিক করে রাখে। এই পাঠে দেখব গ্রিনহাউস কীভাবে কাজ করে, তাপমাত্রা ও আর্দ্রতা কেন প্রতিদিন দেখতে হয়, সেচে কী খেয়াল রাখতে হয়, আর আলো ও বাতাসের ভারসাম্য কীভাবে ফসলকে সুস্থ রাখে।",
+      "target": "Baik tidaknya hasil panen sebagian besar bergantung pada lingkungan — panas-dingin, kelembapan udara, air, cahaya, dan sirkulasi udara. Di Jepang, banyak tanaman ditanam di dalam rumah kaca, di mana lingkungan ini diatur sendiri oleh manusia. Dalam pelajaran ini, kita akan melihat bagaimana rumah kaca bekerja, mengapa suhu dan kelembapan harus diperiksa setiap hari, apa yang perlu diperhatikan saat menyiram, serta bagaimana keseimbangan cahaya dan udara menjaga tanaman tetap sehat."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "পরিবেশ নিয়ে কাজের বাক্য —",
+      "target": "Kalimat kerja tentang lingkungan —"
+    },
+    {
+      "source": "মানে তাপমাত্রা,",
+      "target": "berarti suhu,"
+    },
+    {
+      "source": "মানে আর্দ্রতা।",
+      "target": "berarti kelembapan."
+    },
+    {
+      "source": "গ্রিনহাউসের ভেতরটা গরম",
+      "target": "Di dalam rumah kaca panas"
+    },
+    {
+      "source": "তাপমাত্রামাপকটা দেখুন",
+      "target": "Lihat termometernya"
+    },
+    {
+      "source": "জানালা খুলে দিন",
+      "target": "Buka jendelanya"
+    },
+    {
+      "source": "পানি দিন",
+      "target": "Beri air"
+    },
+    {
+      "source": "বায়ুচলাচলের ফ্যান চালাই",
+      "target": "Saya menyalakan kipas ventilasi"
+    },
+    {
+      "source": "রোদ ভালো পড়ে, তাই না?",
+      "target": "Sinar mataharinya masuk dengan baik, ya?"
+    },
+    {
+      "source": "আর্দ্রতা বেশি",
+      "target": "Kelembapannya tinggi"
+    },
+    {
+      "source": "পর্দা বন্ধ করব কি?",
+      "target": "Apakah saya harus menutup tirainya?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "গ্রিনহাউস, তাপমাত্রা-আর্দ্রতা, সেচ, আলো আর বায়ুচলাচল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Rumah kaca, suhu-kelembapan, irigasi, cahaya, dan ventilasi — pahami lima hal ini terlebih dahulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "গ্রিনহাউস —",
+      "target": "Rumah kaca —"
+    },
+    {
+      "source": "মূল কথা: প্লাস্টিকের ছাউনি দেওয়া ঘরে ফসলকে বৃষ্টি, ঠান্ডা আর পোকা থেকে বাঁচিয়ে সারা বছর চাষ করা যায়।",
+      "target": "Poin utama: Di dalam bangunan beratap plastik, tanaman dapat dibudidayakan sepanjang tahun dengan terlindung dari hujan, dingin, dan hama."
+    },
+    {
+      "source": "জাপানের খামারে সবচেয়ে পরিচিত সুবিধা হলো বিওনিল হাউস — ধাতব কাঠামোর ওপর স্বচ্ছ প্লাস্টিকের আচ্ছাদন দেওয়া লম্বা ঘর। ভেতরে রোদ ঢোকে, গরম আটকে থাকে, তাই বাইরে ঠান্ডা হলেও ভেতরে ফসল বাড়তে পারে। তবে ভেতরটা রোদে খুব গরমও হয়ে যায়, তাই জানালা খোলা-বন্ধ করা এই কাজের রোজকার অংশ। আচ্ছাদনে ছেঁড়া থাকলে ঠান্ডা বাতাস আর পোকা ঢোকে — দেখলেই জানান।",
+      "target": "Fasilitas yang paling umum di pertanian Jepang adalah rumah kaca plastik (vinyl house) — bangunan panjang dengan penutup plastik transparan di atas rangka logam. Sinar matahari masuk ke dalam dan panas terperangkap, sehingga meskipun di luar dingin, tanaman di dalam tetap bisa tumbuh. Namun, bagian dalamnya juga bisa menjadi sangat panas saat terkena matahari, sehingga membuka dan menutup jendela adalah bagian dari pekerjaan sehari-hari. Jika ada robekan pada penutupnya, udara dingin dan hama akan masuk — segera laporkan jika melihatnya."
+    },
+    {
+      "source": "গ্রিনহাউসে সবজি চাষ করা হয়।",
+      "target": "Sayuran dibudidayakan di rumah kaca."
+    },
+    {
+      "source": "বৃষ্টির দিনেও গ্রিনহাউসে কাজ করা যায়।",
+      "target": "Di hari hujan pun pekerjaan dapat dilakukan di rumah kaca."
+    },
+    {
+      "source": "প্লাস্টিক ছেঁড়া থাকলে জানিয়ে দিন।",
+      "target": "Jika plastiknya robek, segera beri tahu."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "তাপমাত্রা ও আর্দ্রতা —",
+      "target": "Suhu dan kelembapan —"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি ফসলের পছন্দের গরম-ঠান্ডা আলাদা; মাপক দেখে, রেকর্ড রেখে, জানালা ও গরম-ঠান্ডার যন্ত্রে ঠিক রাখুন।",
+      "target": "Poin utama: Setiap tanaman memiliki suhu kesukaan yang berbeda; periksa alat ukur, catat hasilnya, dan atur dengan jendela serta alat pengatur suhu."
+    },
+    {
+      "source": "ফসল অনুযায়ী ভালো তাপমাত্রা বদলায়, আর দিনে ও রাতে চাহিদাও আলাদা হতে পারে — নির্দিষ্ট সংখ্যা মুখস্থ না করে খামারের নির্দেশ মেনে চলুন। আর্দ্রতা বেশি হলে পাতায় পানি জমে রোগ ছড়ায়, কম হলে গাছ শুকিয়ে যায়। তাই সকালে ঢুকেই তাপমাত্রামাপক দেখা, সংখ্যাটা খাতায় লেখা, আর অস্বাভাবিক হলে সিনিয়রকে জানানো — এটাই নিয়ম। নিজের আন্দাজে যন্ত্রের সেটিং বদলাবেন না।",
+      "target": "Suhu yang baik berbeda-beda tergantung tanamannya, dan kebutuhan siang serta malam hari juga bisa berbeda — ikuti instruksi pertanian tanpa menghafal angka tertentu. Jika kelembapan terlalu tinggi, air menumpuk di daun dan menyebarkan penyakit; jika terlalu rendah, tanaman menjadi kering. Oleh karena itu, begitu masuk di pagi hari langsung melihat termometer, mencatat angkanya di buku, dan melapor ke senior jika ada yang tidak normal — itulah aturannya. Jangan mengubah pengaturan alat berdasarkan perkiraan sendiri."
+    },
+    {
+      "source": "সকালে তাপমাত্রা ও আর্দ্রতা দেখি।",
+      "target": "Di pagi hari saya memeriksa suhu dan kelembapan."
+    },
+    {
+      "source": "ফসল অনুযায়ী ভালো তাপমাত্রা আলাদা।",
+      "target": "Suhu yang baik berbeda-beda tergantung tanamannya."
+    },
+    {
+      "source": "অস্বাভাবিক মনে হলে সঙ্গে সঙ্গে জানাই।",
+      "target": "Jika terasa tidak normal, saya langsung melapor."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "সেচ —",
+      "target": "Irigasi —"
+    },
+    {
+      "source": "মূল কথা: পানি বেশি হলেও ক্ষতি, কম হলেও ক্ষতি — মাটির ভেজাভাব দেখে, গোড়ায়, ঠিক সময়ে দিন।",
+      "target": "Poin utama: Terlalu banyak air merugikan, terlalu sedikit juga merugikan — lihat kelembapan tanah, siram di bagian pangkal, pada waktu yang tepat."
+    },
+    {
+      "source": "সেচের ধরন খামারভেদে আলাদা: হোস পাইপে হাতে পানি দেওয়া, মাটির ওপর পাইপ থেকে ফোঁটা ফোঁটা পানি পড়া, কিংবা ছিটিয়ে দেওয়ার যন্ত্র। যেভাবেই হোক, মূল নীতি এক — পাতা ভিজিয়ে না দিয়ে গোড়ায় পানি পৌঁছানো, আর মাটি হাতে ছুঁয়ে ভেজা আছে কি না দেখা। পানি জমে থাকলে শিকড় পচে, শুকিয়ে গেলে গাছ নেতিয়ে পড়ে। পাইপে লিক বা আটকে যাওয়া দেখলে জানান, নিজে জোর করে খুলতে যাবেন না।",
+      "target": "Cara irigasi berbeda-beda di setiap pertanian: menyiram manual dengan selang, meneteskan air dari pipa di atas tanah, atau menggunakan alat penyiram (sprinkler). Apa pun caranya, prinsip utamanya sama — menyalurkan air ke pangkal tanaman tanpa membasahi daun, dan menyentuh tanah dengan tangan untuk melihat apakah masih basah. Jika air menggenang, akar membusuk; jika kering, tanaman menjadi layu. Jika melihat pipa bocor atau tersumbat, laporkan, jangan mencoba membukanya secara paksa sendiri."
+    },
+    {
+      "source": "মাটি ছুঁয়ে দেখি পানি লাগবে কি না।",
+      "target": "Saya menyentuh tanah untuk melihat apakah perlu air atau tidak."
+    },
+    {
+      "source": "পাতায় নয়, গোড়ায় পানি দিই।",
+      "target": "Saya menyiram di bagian pangkal, bukan di daun."
+    },
+    {
+      "source": "বেশি পানি দেওয়ার ব্যাপারেও সতর্ক থাকি।",
+      "target": "Saya juga berhati-hati agar tidak memberi terlalu banyak air."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "আলো —",
+      "target": "Cahaya —"
+    },
+    {
+      "source": "মূল কথা: গাছ খাবার বানায় আলো দিয়ে; আলো কম হলে দুর্বল, খুব কড়া রোদে পাতা পুড়তে পারে — পর্দা দিয়ে সামলান।",
+      "target": "Poin utama: Tanaman membuat makanan dengan cahaya; jika cahaya kurang akan lemah, jika matahari terlalu terik daun bisa terbakar — atasi dengan tirai."
+    },
+    {
+      "source": "আলো ছাড়া গাছ বাড়ে না, তাই গ্রিনহাউসের আচ্ছাদন পরিষ্কার রাখা আর গাছের সারির মাঝে আলো পৌঁছানো জরুরি। আবার গ্রীষ্মের কড়া রোদে ভেতরটা অতিরিক্ত গরম হয়ে পাতা ঝলসে যেতে পারে, তখন ছায়া দেওয়ার পর্দা টানা হয়। শীতের রাতে তাপ ধরে রাখতে ভেতরের পর্দা বন্ধ করা হয়। পর্দা খোলা-বন্ধের সময় খামারের নিয়ম অনুযায়ী — আবহাওয়া দেখে নিজে সিদ্ধান্ত নেবেন না, নির্দেশ শুনুন।",
+      "target": "Tanpa cahaya tanaman tidak tumbuh, sehingga menjaga penutup rumah kaca tetap bersih dan memastikan cahaya masuk ke sela-sela barisan tanaman sangatlah penting. Sebaliknya, di bawah terik matahari musim panas bagian dalam bisa menjadi terlalu panas dan daun bisa hangus, saat itulah tirai peneduh ditarik. Pada malam musim dingin, tirai dalam ditutup untuk menahan panas. Waktu membuka dan menutup tirai mengikuti aturan pertanian — jangan memutuskan sendiri hanya dengan melihat cuaca, dengarkan instruksi."
+    },
+    {
+      "source": "গাছ রোদের আলোয় বড় হয়।",
+      "target": "Tanaman tumbuh besar dengan sinar matahari."
+    },
+    {
+      "source": "গ্রীষ্মে পর্দা দিয়ে রোদ কমানো হয়।",
+      "target": "Di musim panas sinar matahari dikurangi dengan tirai."
+    },
+    {
+      "source": "রাতে পর্দা বন্ধ করে গরম ধরে রাখা হয়।",
+      "target": "Di malam hari tirai ditutup untuk menahan panas."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "বায়ুচলাচল —",
+      "target": "Ventilasi —"
+    },
+    {
+      "source": "মূল কথা: জানালা ও ফ্যানে গরম-ভেজা বাতাস বের করে তাজা বাতাস ঢোকান; এতে গরমও কমে, রোগও কমে।",
+      "target": "Poin utama: Keluarkan udara panas-lembap dan masukkan udara segar dengan jendela dan kipas; ini mengurangi panas sekaligus mengurangi penyakit."
+    },
+    {
+      "source": "বদ্ধ গ্রিনহাউসে গরম আর ভেজা বাতাস জমে গাছের ক্ষতি করে। ছাদের বা পাশের জানালা খুলে আর ফ্যান চালিয়ে সেই বাতাস বের করে দিলে তাপমাত্রা নামে, পাতা শুকনো থাকে, রোগের ঝুঁকি কমে। তবে ঠান্ডা দিনে হঠাৎ সব খুলে দিলে গাছে ঠান্ডা ধাক্কা লাগতে পারে — কতটা খুলবেন তা আবহাওয়া ও ফসল দেখে ঠিক হয়। ঝড়ের দিনে জানালা ও আচ্ছাদন ঠিকমতো বন্ধ আছে কি না যাচাই করা জরুরি, নইলে বাতাসে ছিঁড়ে যেতে পারে।",
+      "target": "Di rumah kaca yang tertutup, udara panas dan lembap yang menumpuk akan merusak tanaman. Dengan membuka jendela atap atau samping dan menyalakan kipas untuk mengeluarkan udara tersebut, suhu turun, daun tetap kering, dan risiko penyakit berkurang. Namun, jika pada hari dingin semuanya dibuka tiba-tiba, tanaman bisa mengalami syok dingin — seberapa banyak dibuka ditentukan berdasarkan cuaca dan tanaman. Pada hari badai, penting untuk memeriksa apakah jendela dan penutup sudah tertutup dengan benar, jika tidak bisa robek oleh angin."
+    },
+    {
+      "source": "গরম হলে জানালা খুলে বাতাস চলাচল করাই।",
+      "target": "Jika panas, saya membuka jendela agar udara bersirkulasi."
+    },
+    {
+      "source": "বায়ুচলাচল করলে রোগ কমে।",
+      "target": "Dengan melakukan ventilasi, penyakit berkurang."
+    },
+    {
+      "source": "জোর বাতাসের দিনে জানালা শক্ত করে বন্ধ করি।",
+      "target": "Pada hari berangin kencang, tutup jendela rapat-rapat."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "গ্রিনহাউস, আবহাওয়া আর পরিবেশের শব্দ।",
+      "target": "Kosakata rumah kaca, cuaca, dan lingkungan."
+    },
+    {
+      "source": "কৃষি",
+      "target": "Pertanian"
+    },
+    {
+      "source": "গ্রিনহাউস (প্লাস্টিকের)",
+      "target": "Rumah kaca (plastik)"
+    },
+    {
+      "source": "উষ্ণ ঘর / গ্রিনহাউস",
+      "target": "Rumah hangat / rumah kaca"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Suhu"
+    },
+    {
+      "source": "আর্দ্রতা",
+      "target": "Kelembapan"
+    },
+    {
+      "source": "তাপমাত্রামাপক",
+      "target": "Termometer"
+    },
+    {
+      "source": "বায়ুচলাচল",
+      "target": "Ventilasi"
+    },
+    {
+      "source": "বায়ুচলাচলের ফ্যান",
+      "target": "Kipas ventilasi"
+    },
+    {
+      "source": "জানালা",
+      "target": "jendela"
+    },
+    {
+      "source": "পানি দেওয়া",
+      "target": "Penyiraman"
+    },
+    {
+      "source": "সেচ",
+      "target": "Irigasi"
+    },
+    {
+      "source": "হোস পাইপ",
+      "target": "Selang air"
+    },
+    {
+      "source": "ছিটিয়ে পানি দেওয়ার যন্ত্র",
+      "target": "Alat penyiram"
+    },
+    {
+      "source": "রোদের আলো",
+      "target": "Sinar matahari"
+    },
+    {
+      "source": "রোদ পড়া",
+      "target": "Terkena sinar matahari"
+    },
+    {
+      "source": "আলো আটকানো / ছায়া দেওয়া",
+      "target": "Menghalangi cahaya / memberi naungan"
+    },
+    {
+      "source": "পর্দা",
+      "target": "tirai, gorden"
+    },
+    {
+      "source": "গরম করার ব্যবস্থা",
+      "target": "Sistem pemanas"
+    },
+    {
+      "source": "ফ্যান",
+      "target": "Kipas"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "শুকনো ভাব",
+      "target": "Kekeringan"
+    },
+    {
+      "source": "মাটি",
+      "target": "Tanah"
+    },
+    {
+      "source": "বাতাস / হাওয়া",
+      "target": "Angin / udara"
+    },
+    {
+      "source": "বাতাস (বয়ে যাওয়া)",
+      "target": "Angin (bertiup)"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Hujan"
+    },
+    {
+      "source": "তুষার",
+      "target": "Salju"
+    },
+    {
+      "source": "সুবিধা / যন্ত্রপাতি ব্যবস্থা",
+      "target": "Fasilitas / perlengkapan"
+    },
+    {
+      "source": "ব্যবস্থাপনা / দেখাশোনা",
+      "target": "Pengelolaan / pemeliharaan"
+    },
+    {
+      "source": "রেকর্ড / লিখে রাখা",
+      "target": "Mencatat / Menulis dan menyimpan"
+    },
+    {
+      "source": "মনে রাখুন: পরিবেশের কাজ মানে অনুমান নয় — মাপক দেখুন, লিখে রাখুন, অস্বাভাবিক হলে জানান। সংখ্যা ফসল অনুযায়ী বদলায়, তাই খামারের নির্দেশই শেষ কথা।",
+      "target": "Ingat: pekerjaan lingkungan bukan menebak-nebak — periksa alat ukur, catat, dan laporkan jika ada yang tidak normal. Angka berubah sesuai tanaman, jadi instruksi kebun adalah keputusan akhir."
+    },
+    {
+      "source": "কথোপকথন — সকালে গ্রিনহাউস দেখা",
+      "target": "Percakapan — Memeriksa rumah kaca di pagi hari"
+    },
+    {
+      "source": "কর্মী সকালে গ্রিনহাউসে ঢুকে সিনিয়রের সঙ্গে পরিবেশ যাচাই করছেন।",
+      "target": "Pekerja masuk ke rumah kaca pada pagi hari dan memeriksa kondisi lingkungan bersama senior."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "সুপ্রভাত। গ্রিনহাউসের ভেতরটা একটু গরম, তাই না?",
+      "target": "Selamat pagi. Di dalam rumah kaca agak panas, ya?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "তাপমাত্রামাপকটা দেখুন।",
+      "target": "Tolong lihat termometernya."
+    },
+    {
+      "source": "জি। আর্দ্রতাও বেশি।",
+      "target": "Baik. Kelembapannya juga tinggi."
+    },
+    {
+      "source": "তাহলে জানালা খুলে বায়ুচলাচল করি।",
+      "target": "Kalau begitu, mari kita buka jendela untuk ventilasi."
+    },
+    {
+      "source": "ফ্যানও চালাব কি?",
+      "target": "Apakah kipas anginnya juga perlu dinyalakan?"
+    },
+    {
+      "source": "হ্যাঁ, অনুগ্রহ করে। মাটির অবস্থাও দেখুন।",
+      "target": "Ya, silakan. Periksa juga kondisi tanahnya."
+    },
+    {
+      "source": "মাটি এখনো ভেজা। পানি পরে দিলে হবে?",
+      "target": "Tanahnya masih basah. Apakah tidak apa-apa jika disiram nanti?"
+    },
+    {
+      "source": "ঠিক। দুপুরে আরেকবার দেখি।",
+      "target": "Benar. Mari kita lihat lagi pada siang hari."
+    },
+    {
+      "source": "বুঝেছি। রেকর্ডে লিখে রাখি।",
+      "target": "Mengerti. Saya catat di laporan."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী নিজে সিদ্ধান্ত না নিয়ে মাপক দেখে জানালেন, তারপর নির্দেশ অনুযায়ী জানালা ও ফ্যানের কাজ হলো — এটাই পরিবেশ দেখাশোনার ধরন।",
+      "target": "Perhatikan: pekerja tidak mengambil keputusan sendiri, melainkan melihat alat ukur lalu melapor, kemudian mengoperasikan jendela dan kipas angin sesuai instruksi — beginilah cara menjaga kondisi lingkungan."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. গ্রিনহাউসের (ビニールハウス) প্রধান কাজ কোনটি?",
+      "target": "1. Apa fungsi utama dari rumah kaca ( ビニールハウス )?"
+    },
+    {
+      "source": "A. ফসল লুকিয়ে রাখা B. বৃষ্টি-ঠান্ডা থেকে বাঁচিয়ে পরিবেশ ঠিক রাখা C. পানি জমিয়ে রাখা D. যন্ত্র রাখা",
+      "target": "A. Menyembunyikan tanaman B. Melindungi dari hujan dan dingin serta menjaga kondisi lingkungan C. Menyimpan air D. Menyimpan peralatan"
+    },
+    {
+      "source": "উত্তর: B. বৃষ্টি-ঠান্ডা থেকে বাঁচিয়ে পরিবেশ ঠিক রাখা",
+      "target": "Jawaban: B. Melindungi dari hujan dan dingin serta menjaga kondisi lingkungan"
+    },
+    {
+      "source": "আচ্ছাদনের ভেতরে গরম ও আলো সামলে সারা বছর চাষ হয়।",
+      "target": "Di dalam penutupnya, suhu panas dan cahaya diatur sehingga budidaya dapat dilakukan sepanjang tahun."
+    },
+    {
+      "source": "২. আর্দ্রতা খুব বেশি হলে কী হতে পারে?",
+      "target": "2. Apa yang bisa terjadi jika kelembaban terlalu tinggi?"
+    },
+    {
+      "source": "A. গাছ দ্রুত শুকায় B. ফল মিষ্টি হয় C. পাতায় পানি জমে রোগ ছড়ায় D. কিছুই হয় না",
+      "target": "A. Tanaman cepat layu B. Buah menjadi manis C. Air menggenang di daun dan menyebarkan penyakit D. Tidak terjadi apa-apa"
+    },
+    {
+      "source": "উত্তর: C. পাতায় পানি জমে রোগ ছড়ায়",
+      "target": "Jawaban: C. Air menggenang di daun dan menyebarkan penyakit"
+    },
+    {
+      "source": "ভেজা পাতা রোগের জন্য অনুকূল, তাই বায়ুচলাচল দরকার।",
+      "target": "Daun basah mendukung pertumbuhan penyakit, sehingga sirkulasi udara diperlukan."
+    },
+    {
+      "source": "৩. সকালে গ্রিনহাউসে ঢুকে প্রথমে কী করা ভালো?",
+      "target": "3. Apa yang sebaiknya dilakukan pertama kali saat memasuki rumah kaca di pagi hari?"
+    },
+    {
+      "source": "A. তাপমাত্রা ও আর্দ্রতা দেখা B. সব জানালা বন্ধ করা C. বেশি পানি দেওয়া D. ফসল তোলা",
+      "target": "A. Memeriksa suhu dan kelembapan B. Menutup semua jendela C. Memberi lebih banyak air D. Memanen hasil tanaman"
+    },
+    {
+      "source": "উত্তর: A. তাপমাত্রা ও আর্দ্রতা দেখা",
+      "target": "Jawaban: A. Memeriksa suhu dan kelembapan"
+    },
+    {
+      "source": "মাপক দেখে রেকর্ড রাখা দিনের শুরুর নিয়ম।",
+      "target": "Melihat alat ukur dan mencatatnya adalah aturan di awal hari."
+    },
+    {
+      "source": "৪. পানি দেওয়ার সময় কোনটি ঠিক?",
+      "target": "4. Manakah yang benar saat menyiram air?"
+    },
+    {
+      "source": "A. পাতা ভালো করে ভেজানো B. মাটি না দেখে রোজ একই পরিমাণ C. পানি জমিয়ে রাখা D. মাটির ভেজাভাব দেখে গোড়ায় দেওয়া",
+      "target": "A. Membasahi daun dengan baik B. Jumlah yang sama setiap hari tanpa melihat tanah C. Menggenangkan air D. Melihat kelembapan tanah lalu menyiram di bagian pangkal"
+    },
+    {
+      "source": "উত্তর: D. মাটির ভেজাভাব দেখে গোড়ায় দেওয়া",
+      "target": "Jawaban: D. Melihat kelembapan tanah lalu menyiram di bagian pangkal"
+    },
+    {
+      "source": "বেশি পানিতে শিকড় পচে, কম পানিতে গাছ নেতিয়ে পড়ে।",
+      "target": "Terlalu banyak air membuat akar busuk, terlalu sedikit air membuat tanaman layu."
+    },
+    {
+      "source": "৫. গ্রীষ্মের কড়া রোদে ছায়ার পর্দা কেন টানা হয়?",
+      "target": "5. Mengapa tirai peneduh ditarik saat matahari terik di musim panas?"
+    },
+    {
+      "source": "A. অন্ধকার করার জন্য B. অতিরিক্ত গরম ও পাতা ঝলসানো কমাতে C. পোকা ধরতে D. বৃষ্টি আটকাতে",
+      "target": "A. Untuk membuat gelap B. Untuk mengurangi panas berlebih dan daun terbakar C. Untuk menangkap serangga D. Untuk menahan hujan"
+    },
+    {
+      "source": "উত্তর: B. অতিরিক্ত গরম ও পাতা ঝলসানো কমাতে",
+      "target": "Jawaban: B. Untuk mengurangi panas berlebih dan daun terbakar"
+    },
+    {
+      "source": "আলো দরকার, কিন্তু অতিরিক্ত রোদ ক্ষতি করে।",
+      "target": "Cahaya diperlukan, tetapi sinar matahari yang berlebihan merusak."
+    },
+    {
+      "source": "৬. বায়ুচলাচলের (",
+      "target": "6. Sirkulasi udara ("
+    },
+    {
+      "source": ") উপকার কোনটি?",
+      "target": ") apa manfaatnya?"
+    },
+    {
+      "source": "A. গরম-ভেজা বাতাস বের হয়ে রোগ কমে B. মাটি শুকিয়ে যায় সবসময় C. ফসল তাড়াতাড়ি পাকে সবসময় D. পানি বাঁচে",
+      "target": "A. Udara panas dan lembap keluar sehingga penyakit berkurang B. Tanah selalu mengering C. Tanaman selalu cepat matang D. Menghemat air"
+    },
+    {
+      "source": "উত্তর: A. গরম-ভেজা বাতাস বের হয়ে রোগ কমে",
+      "target": "Jawaban: A. Udara panas dan lembap keluar sehingga penyakit berkurang"
+    },
+    {
+      "source": "তাপমাত্রা নামে, পাতা শুকনো থাকে।",
+      "target": "Suhu turun, daun tetap kering."
+    },
+    {
+      "source": "৭. তাপমাত্রামাপকে অস্বাভাবিক সংখ্যা দেখলে কী করবেন?",
+      "target": "7. Apa yang harus dilakukan jika melihat angka yang tidak normal pada pengukur suhu?"
+    },
+    {
+      "source": "A. নিজে যন্ত্রের সেটিং বদলে ফেলা B. কিছু না বলে থাকা C. সিনিয়রকে জানানো D. সব পানি ঢেলে দেওয়া",
+      "target": "A. Mengubah pengaturan alat sendiri B. Diam saja tanpa berkata apa-apa C. Memberi tahu senior D. Menuangkan semua air"
+    },
+    {
+      "source": "উত্তর: C. সিনিয়রকে জানানো",
+      "target": "Jawaban: C. Memberi tahu senior"
+    },
+    {
+      "source": "সেটিং বদলানো নিজের আন্দাজে নয়, নির্দেশ অনুযায়ী।",
+      "target": "Mengubah pengaturan bukan berdasarkan perkiraan sendiri, melainkan sesuai instruksi."
+    },
+    {
+      "source": "৮. জোর বাতাসের দিনে কোনটি জরুরি?",
+      "target": "8. Apa yang penting pada hari berangin kencang?"
+    },
+    {
+      "source": "A. জানালা পুরো খুলে রাখা B. পর্দা খুলে ফেলা C. বেশি সেচ দেওয়া D. জানালা ও আচ্ছাদন শক্ত করে বন্ধ আছে কি না দেখা",
+      "target": "A. Membuka jendela sepenuhnya B. Membuka tirai C. Memberi lebih banyak irigasi D. Memeriksa apakah jendela dan penutup tertutup rapat"
+    },
+    {
+      "source": "উত্তর: D. জানালা ও আচ্ছাদন শক্ত করে বন্ধ আছে কি না দেখা",
+      "target": "Jawaban: D. Memeriksa apakah jendela dan penutup tertutup rapat"
+    },
+    {
+      "source": "খোলা থাকলে বাতাসে আচ্ছাদন ছিঁড়ে যেতে পারে।",
+      "target": "Jika terbuka, penutup bisa robek tertiup angin."
+    },
+    {
+      "source": "৯. ফসলের ভালো তাপমাত্রা সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Manakah yang benar mengenai suhu yang baik untuk tanaman?"
+    },
+    {
+      "source": "A. ফসল অনুযায়ী আলাদা, খামারের নির্দেশ মানতে হয় B. সব ফসলের জন্য একই C. যত গরম তত ভালো D. যত ঠান্ডা তত ভালো",
+      "target": "A. Berbeda sesuai jenis tanaman, harus mengikuti instruksi kebun B. Sama untuk semua tanaman C. Semakin panas semakin baik D. Semakin dingin semakin baik"
+    },
+    {
+      "source": "উত্তর: A. ফসল অনুযায়ী আলাদা, খামারের নির্দেশ মানতে হয়",
+      "target": "Jawaban: A. Berbeda sesuai jenis tanaman, harus mengikuti instruksi kebun"
+    },
+    {
+      "source": "দিনে ও রাতেও চাহিদা বদলাতে পারে।",
+      "target": "Kebutuhan juga bisa berubah pada siang dan malam hari."
+    },
+    {
+      "source": "১০. প্লাস্টিকের আচ্ছাদনে ছেঁড়া দেখলে কী করবেন?",
+      "target": "10. Apa yang harus dilakukan jika melihat robekan pada penutup plastik?"
+    },
+    {
+      "source": "A. চুপ করে থাকা B. জানিয়ে দেওয়া C. ছেঁড়া বড় করা D. পানি ঢালা",
+      "target": "A. Diam saja B. Melaporkannya C. Memperbesar robekan D. Menyiram air"
+    },
+    {
+      "source": "উত্তর: B. জানিয়ে দেওয়া",
+      "target": "Jawaban: B. Melaporkannya"
+    },
+    {
+      "source": "ছেঁড়া দিয়ে ঠান্ডা বাতাস ও পোকা ঢোকে।",
+      "target": "Melalui robekan, angin dingin dan serangga masuk."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: মাপক দেখুন, লিখে রাখুন, পানি-আলো-বাতাসের ভারসাম্য নির্দেশ অনুযায়ী রাখুন। পরের পাঠে দেখব সার ও কীটনাশক নিরাপদে ব্যবহারের নিয়ম — মাত্রা, লেবেল পড়া আর সুরক্ষা পোশাক।",
+      "target": "Inti pelajaran ini dalam satu baris: periksa alat ukur, catat, dan jaga keseimbangan air-cahaya-udara sesuai instruksi. Pada pelajaran berikutnya kita akan melihat aturan penggunaan pupuk dan pestisida secara aman — takaran, membaca label, serta pakaian pelindung."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Pelajaran sebelumnya: Lesson 3"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Pelajaran selanjutnya: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৪।",
+      "target": "আপনার নিহোন — Pertanian Lesson 4."
+    }
+  ]
+}

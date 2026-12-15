@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (797 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (372 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -91,24 +91,44 @@
       "target": "Bắt đầu từ Lesson 1"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Được rồi."
-    },
-    {
       "source": "— নির্মাণ",
       "target": "— Xây dựng"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Bài học của ngành này vẫn đang được xây dựng. Hiện chưa có liên kết."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও তিন বিভাগ থেকে শুরু করে সাইটের নিয়ম, নিরাপত্তা, আইন ও অধিকার, যন্ত্র ও উপকরণ,",
+      "target": "Lesson 1–9 đã sẵn sàng. Từ kỳ thi và ba phân ngành đến quy định công trường, an toàn, pháp luật và quyền lợi, máy móc và vật liệu,"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, সাইটে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "cho đến — bao gồm kiến thức công việc, các câu dùng tại công trường, từ vựng, hội thoại và bài tập."
     },
     {
       "source": "— কৃষি",
       "target": "— Nông nghiệp"
     },
     {
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও দুই বিভাগ (",
+      "target": "Lesson 1–9 tạo thành. Kỳ thi và hai bộ phận ("
+    },
+    {
+      "source": ") থেকে শুরু করে খামারের নিরাপত্তা, মাটি-বীজ, চাষের পরিবেশ, সার-কীটনাশক, রোগ-পোকা, ফসল তোলা ও পশুপালন পর্যন্ত — কাজের জ্ঞান, বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": ") đến an toàn trang trại, đất-giống, môi trường canh tác, phân-thuốc trừ sâu, bệnh-sâu, thu hoạch và chăn nuôi — kèm kiến thức công việc, câu, từ, hội thoại và bài tập."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Được rồi."
+    },
+    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Sửa chữa và bảo dưỡng ô tô"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Bài học của ngành này vẫn đang được xây dựng. Hiện chưa có liên kết."
     },
     {
       "source": "— বিমান খাত",
@@ -117,10 +137,6 @@
     {
       "source": "বই এখনো নেই",
       "target": "Chưa có sách"
-    },
-    {
-      "source": "ও",
-      "target": "Cô ấy."
     },
     {
       "source": "— খাবার তৈরি ও রেস্তোরাঁ",
@@ -257,6 +273,174 @@
     {
       "source": "Lesson ৯ — জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন",
       "target": "Lesson 9 — Tình huống khẩn cấp, an toàn và dấu hiệu sinh tồn"
+    },
+    {
+      "source": "নির্মাণ পরীক্ষা কীভাবে হয়",
+      "target": "Kỳ thi xây dựng diễn ra như thế nào"
+    },
+    {
+      "source": "নির্মাণ ক্ষেত্রে বিভাগ তিনটি —",
+      "target": "Trong ngành xây dựng có ba phân ngành —"
+    },
+    {
+      "source": "— যেকোনো একটি বেছে নিতে হয়। পরীক্ষা হয় জাপানি ভাষায়, কম্পিউটারে (CBT)।",
+      "target": "— phải chọn một trong số đó. Kỳ thi được tổ chức bằng tiếng Nhật, trên máy tính ( CBT )."
+    },
+    {
+      "source": "— তত্ত্ব (তিন বিভাগে",
+      "target": "— Lý thuyết (ở ba phân ngành"
+    },
+    {
+      "source": "৩০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "30 câu hỏi, 60 phút"
+    },
+    {
+      "source": "৬৫% বা তার বেশি",
+      "target": "65% trở lên"
+    },
+    {
+      "source": "— ব্যবহারিক জ্ঞান (বিভাগ অনুযায়ী আলাদা)",
+      "target": "— Kiến thức thực hành (khác nhau tùy theo phân ngành)"
+    },
+    {
+      "source": "২০টি প্রশ্ন, ৪০ মিনিট",
+      "target": "20 câu hỏi, 40 phút"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে ৬৫% পেতে হয় — একটায় বেশি পেয়ে অন্যটায় কম হলে পাস হবে না। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে JAC-এর অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Lưu ý: Phải đạt 65% riêng ở cả hai phần — nếu một phần cao hơn và phần kia thấp hơn thì sẽ không đỗ. Ngày cập nhật thông tin: theo thông tin được biết đến ngày 15 tháng 12 năm 2026; hãy đối chiếu thông tin mới nhất trên trang chính thức của JAC trước khi đặt lịch."
+    },
+    {
+      "source": "নির্মাণ পাঠের তালিকা — Lesson ১–৯",
+      "target": "Danh sách bài học xây dựng — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: সাইটে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তার পাঠগুলো বিশেষ মনোযোগ দিয়ে পড়ুন — সাইটে নিরাপত্তাই সবার আগে।",
+      "target": "Mỗi bài học gồm có: các câu dùng tại công trường, thẻ kiến thức trọng tâm, 30 từ vựng, một đoạn hội thoại và 10 câu hỏi bài tập. Hãy đọc kỹ các bài học về an toàn — tại công trường, an toàn là trên hết."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও তিন বিভাগ",
+      "target": "Lesson 1 — Kỳ thi và ba phân ngành"
+    },
+    {
+      "source": "Lesson ২ — সাইটের নিয়ম ও দিনের শুরু",
+      "target": "Lesson 2 — Quy định công trường và bắt đầu ngày làm việc"
+    },
+    {
+      "source": "Lesson ৩ — নিরাপত্তা মৌলিক ১ — পতন রোধ",
+      "target": "Lesson 3 — Cơ bản về an toàn 1 — Phòng chống rơi ngã"
+    },
+    {
+      "source": "Lesson ৪ — আইন ও অধিকার",
+      "target": "Lesson 4 — Pháp luật và quyền lợi"
+    },
+    {
+      "source": "Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ",
+      "target": "Lesson 5 — Máy móc, dụng cụ và đo lường"
+    },
+    {
+      "source": "Lesson ৬ — উপকরণ — কংক্রিট, ইস্পাত ও কাঠ",
+      "target": "Lesson 6 — Vật liệu — Bê tông, thép và gỗ"
+    },
+    {
+      "source": "Lesson ৭ —",
+      "target": "Lesson 7 —"
+    },
+    {
+      "source": "ভিত্তি — খনন, ভিত্তি ও রাস্তা",
+      "target": "nền tảng — đào đất, móng và đường sá"
+    },
+    {
+      "source": "Lesson ৮ —",
+      "target": "Lesson 8 —"
+    },
+    {
+      "source": "ভিত্তি — কাঠামো ও",
+      "target": "nền tảng — kết cấu và"
+    },
+    {
+      "source": "Lesson ৯ —",
+      "target": "Lesson 9 —"
+    },
+    {
+      "source": "ও জরুরি অবস্থা",
+      "target": "và tình huống khẩn cấp"
+    },
+    {
+      "source": "কৃষি পরীক্ষা কীভাবে হয়",
+      "target": "Kỳ thi nông nghiệp diễn ra như thế nào"
+    },
+    {
+      "source": "কৃষি ক্ষেত্রে বিভাগ দুটি —",
+      "target": "Lĩnh vực nông nghiệp có hai bộ phận —"
+    },
+    {
+      "source": "(ফসল চাষ) ও",
+      "target": "(Canh tác vụ mùa) và"
+    },
+    {
+      "source": "(পশুপালন) — যেকোনো একটি বেছে নিতে হয়। পরীক্ষা কম্পিউটারে (CBT) হয়।",
+      "target": "(Chăn nuôi) — phải chọn một trong hai. Kỳ thi trên máy tính ( CBT )."
+    },
+    {
+      "source": "(ছবি দেখে বিচার) + জাপানি শোনা",
+      "target": "(Nhìn hình phán đoán) + Nghe tiếng Nhật"
+    },
+    {
+      "source": "প্রায় ৭০টি প্রশ্ন, ৬০ মিনিট",
+      "target": "Khoảng 70 câu hỏi, 60 phút"
+    },
+    {
+      "source": "নির্ধারিত মানদণ্ডের উপরে — নির্দিষ্ট শতাংশ প্রকাশিত নয়",
+      "target": "Trên tiêu chuẩn quy định — tỷ lệ phần trăm cụ thể không được công bố"
+    },
+    {
+      "source": "মনে রাখুন: প্রশ্ন বাংলা-সহ বিভিন্ন ভাষায় হলেও শোনার অংশ জাপানি ভাষায় হয় এবং পরীক্ষায় furigana থাকে না। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। তথ্যের তারিখ: ১৫ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী; বুকিংয়ের আগে অফিসিয়াল পেজে সর্বশেষ তথ্য মিলিয়ে নিন।",
+      "target": "Hãy nhớ: Dù câu hỏi có nhiều ngôn ngữ kể cả tiếng Bengal, phần nghe là tiếng Nhật và kỳ thi không có furigana. Cần thêm JFT-Basic hoặc trình độ tiếng Nhật JLPT N4 trở lên. Thông tin ngày: theo dữ liệu biết đến 15 tháng 12 năm 2026; trước khi đặt lịch hãy đối chiếu thông tin mới nhất trên trang chính thức."
+    },
+    {
+      "source": "কৃষি পাঠের তালিকা — Lesson ১–৯",
+      "target": "Danh sách bài học nông nghiệp — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: খামারে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও কীটনাশকের পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Mỗi bài có: câu dùng ở trang trại, thẻ kiến thức chính, 30 từ vựng, một hội thoại và 10 câu hỏi bài tập. Hãy đọc kỹ bài an toàn và thuốc trừ sâu."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও দুই বিভাগ",
+      "target": "Lesson 1 — Kỳ thi và hai bộ phận"
+    },
+    {
+      "source": "Lesson ২ — খামারে নিরাপত্তা ও স্বাস্থ্য",
+      "target": "Lesson 2 — An toàn và sức khỏe tại trang trại"
+    },
+    {
+      "source": "Lesson ৩ — মাটি ও বীজ",
+      "target": "Lesson 3 — Đất và giống"
+    },
+    {
+      "source": "Lesson ৪ — চাষের পরিবেশ ও সুবিধা",
+      "target": "Lesson 4 — Môi trường và tiện ích canh tác"
+    },
+    {
+      "source": "Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Lesson 5 — Sử dụng an toàn phân bón và thuốc trừ sâu"
+    },
+    {
+      "source": "Lesson ৬ — রোগ, পোকা ও আগাছা নিয়ন্ত্রণ",
+      "target": "Lesson 6 — Kiểm soát bệnh, sâu và cỏ dại"
+    },
+    {
+      "source": "Lesson ৭ — ফসল তোলা, বাছাই ও পাঠানো",
+      "target": "Lesson 7 — Thu hoạch, phân loại và vận chuyển"
+    },
+    {
+      "source": "Lesson ৮ — পশুপালন ১: খাওয়ানো ও যত্ন",
+      "target": "Lesson 8 — Chăn nuôi 1: Cho ăn và chăm sóc"
+    },
+    {
+      "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
+      "target": "Lesson 9 — Chăn nuôi 2: Sức khỏe, sinh sản và sản phẩm"
     },
     {
       "source": "কীভাবে পড়বেন",

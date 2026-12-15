@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-agriculture-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (824 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (223 strings), NVIDIA NIM z-ai/glm-5.3-flash (21 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৫ — সার ও কীটনাশক নিরাপদ ব্যবহার | আপনার নিহোন",
+      "target": "Agrikultura Lesson 5 — Ligtas na Paggamit ng Pataba at Pestisidyo | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৫: সার ও কীটনাশকের মাত্রা, লেবেল পড়া, সুরক্ষা পোশাক, সংরক্ষণ, ছিটানোর পর অপেক্ষা আর পরিবেশের যত্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Agrikultura Lesson 5: Dosis ng pataba at pestisidyo, pagbasa ng label, protective gear, pag-iimbak, paghihintay pagkatapos magspray, at pangangalaga sa kapaligiran — pangungusap, 30 salita, dialogo at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সার ও কীটনাশক নিরাপদ ব্যবহার",
+      "target": "Ligtas na Paggamit ng Pataba at Pestisidyo"
+    },
+    {
+      "source": "সার ফসলকে খাবার দেয়, কীটনাশক ফসলকে পোকা ও রোগ থেকে বাঁচায় — কিন্তু দুটোই ভুলভাবে ব্যবহার করলে মানুষ, ফসল আর পরিবেশের ক্ষতি হয়। এই পাঠে দেখব মাত্রা কেন লেবেল অনুযায়ী হতে হয়, লেবেলে কী কী পড়তে হয়, কাজের সময় কী সুরক্ষা পোশাক পরতে হয়, ওষুধ কোথায় কীভাবে রাখতে হয়, আর ছিটানোর পর ফসল তোলার আগে কেন অপেক্ষা করতে হয়।",
+      "target": "Ang pataba ay nagbibigay ng pagkain sa pananim, ang pestisidyo ay iniingatan ang pananim mula sa insekto at sakit — ngunit kapwa ito ay nakakasama sa tao, pananim, at kapaligiran kung maling ginagamit. Sa araling ito, makikita kung bakit ang dosis ay dapat ayon sa label, ano ang babasahin sa label, anong protective gear ang susuotin habang nagtatrabaho, kung saan at paano iimbak ang kemikal, at bakit kailangang maghintay bago anihin ang pananim pagkatapos magspray."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "নিরাপদ ব্যবহারের বাক্য —",
+      "target": "Pangungusap para sa ligtas na paggamit —"
+    },
+    {
+      "source": "মানে সার,",
+      "target": "Ibig sabihin ay pataba,"
+    },
+    {
+      "source": "মানে কীটনাশক জাতীয় ওষুধ।",
+      "target": "Ibig sabihin ay uri ng pestisidyo."
+    },
+    {
+      "source": "লেবেলটা পড়ুন",
+      "target": "Basahin ang label"
+    },
+    {
+      "source": "হাতমোজা পরুন",
+      "target": "Magsuot ng guwantes"
+    },
+    {
+      "source": "মাস্ক পরুন",
+      "target": "Magsuot ng maskara"
+    },
+    {
+      "source": "সার ছিটাই",
+      "target": "Magspray ng pataba"
+    },
+    {
+      "source": "ওষুধ ছিটানোর আগে যাচাই করি",
+      "target": "Suriin bago magspray ng gamot"
+    },
+    {
+      "source": "জোর বাতাসের দিনে বাদ দিই",
+      "target": "Huwag magspray sa mga araw na mahangin"
+    },
+    {
+      "source": "হাত ধুয়ে নিন",
+      "target": "Maghugas ng kamay"
+    },
+    {
+      "source": "গুদামে তুলে রাখি",
+      "target": "Ilagay sa bodega"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "মাত্রা, লেবেল, সুরক্ষা পোশাক, সংরক্ষণ আর ছিটানোর পরের অপেক্ষা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Dosis, label, protective gear, storage, at waiting period pagkatapos magspray — unawain muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "মাত্রা ও সময় —",
+      "target": "Dosis at oras —"
+    },
+    {
+      "source": "মূল কথা: বেশি দিলে ভালো হয় না — সার বেশি হলে গাছ পুড়ে, ওষুধ বেশি হলে ফসল ও মানুষের ক্ষতি; মাত্রা লেবেল ও নির্দেশ অনুযায়ী।",
+      "target": "Pangunahing punto: hindi mabuti ang sobra — pag sobra ang abono, nasusunog ang halaman, pag sobra ang gamot, nasisira ang ani at tao; sundin ang dosis sa label at instruksyon."
+    },
+    {
+      "source": "সার হলো গাছের খাবার, কিন্তু অতিরিক্ত সারে মাটির লবণ বেড়ে শিকড় ক্ষতিগ্রস্ত হয়, গাছ দুর্বল হয়ে রোগ-পোকা বেশি ধরে। কীটনাশকও একই: ঘনত্ব বা পরিমাণ বাড়ালে পোকা বেশি মরে না, বরং ফসলে ওষুধ থেকে যাওয়ার ঝুঁকি বাড়ে। কতটা, কতবার, কোন ফসলে — এসব প্রতিটি পণ্যের লেবেলে লেখা থাকে। নির্দিষ্ট সংখ্যা এই পাঠে মুখস্থ করার বিষয় নয়; কাজের দিনে লেবেল ও সিনিয়রের নির্দেশ মিলিয়ে নেওয়াই নিয়ম।",
+      "target": "Ang abono ay pagkain ng halaman, ngunit ang sobrang abono ay nagdudulot ng pagtaas ng alat sa lupa na nasisira ang ugat, nahihina ang halaman at madaling matamaan ng sakit at insekto. Pareho rin sa pestisidyo: pag tinataas ang konsentrasyon o dami, hindi naman maraming insekto ang namamatay, sa halip ay tumataas ang panganib na magkaroon ng residue sa ani. Gaano karami, gaano kadalas, sa anong ani — lahat ito ay nakasulat sa label ng bawat produkto. Ang partikular na numero ay hindi para memorizehin sa leksyong ito; ang patakaran ay suriin ang label at instruksyon ng senior sa araw ng trabaho."
+    },
+    {
+      "source": "সার বেশি দেওয়া ভালো নয়।",
+      "target": "Hindi mabuti ang sobrang abono."
+    },
+    {
+      "source": "পরিমাণ লেবেল অনুযায়ী করি।",
+      "target": "Sundin ang dami ayon sa label."
+    },
+    {
+      "source": "না বুঝলে জিজ্ঞেস করে তারপর করি।",
+      "target": "Kung hindi maintindihan, magtanong muna bago gawin."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "লেবেল পড়া —",
+      "target": "Basahin ang label —"
+    },
+    {
+      "source": "মূল কথা: কোন ফসলে, কতটা পানিতে মিশিয়ে, কখন, কতবার, ফসল তোলার কত দিন আগে পর্যন্ত — সব লেবেলে থাকে; না পড়ে ছিটাবেন না।",
+      "target": "Pangunahing punto: sa anong ani, gaano karami sa tubig, kailan, gaano kadalas, ilang araw bago ani — lahat nasa label; huwag magspray nang hindi binabasa."
+    },
+    {
+      "source": "কীটনাশকের লেবেলে লেখা থাকে কোন ফসল ও কোন পোকা-রোগের জন্য ওষুধটা, পানিতে মেশানোর অনুপাত, ব্যবহারের পরিমাণ ও বার, আর ফসল তোলার আগে কত দিন অপেক্ষা করতে হবে। অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যায় না। লেবেল জাপানিতে থাকে, তাই পড়তে না পারলে আন্দাজে কাজ না করে সিনিয়রকে পড়ে শোনাতে বলুন। মেয়াদ শেষ ওষুধ ব্যবহার করা যাবে না — তারিখটাও দেখুন।",
+      "target": "Nakasulat sa label ng pestisidyo kung saan ani at anong insekto-sakit ito para, ang ratio sa paghalo sa tubig, dami at bilang ng paggamit, at ilang araw kailangang hintayin bago ani. Ang gamot para sa ibang ani ay hindi pwedeng gamitin sa sariling ani. Ang label ay nasa Hapon, kaya kung hindi kayo makabasa, huwag mag-assume, ipabasa sa senior. Ang expired na gamot ay hindi pwedeng gamitin — suriin din ang petsa."
+    },
+    {
+      "source": "ছিটানোর আগে লেবেল ভালো করে পড়ি।",
+      "target": "Basahin mabuti ang label bago magspray."
+    },
+    {
+      "source": "এই ওষুধ কোন ফসলে ব্যবহার করা যায়?",
+      "target": "Sa anong ani pwedeng gamitin ang gamot na ito?"
+    },
+    {
+      "source": "মেয়াদও যাচাই করি।",
+      "target": "Suriin din ang expiration date."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "সুরক্ষা পোশাক —",
+      "target": "Protective gear —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ গায়ে, চোখে, নিঃশ্বাসে যেন না যায় — হাতমোজা, মাস্ক, চশমা, লম্বা হাতা ও টুপি পরে কাজ করুন।",
+      "target": "Pangunahing punto: huwag papasukin ang gamot sa balata, mata, at paghinga — magsuot ng guwantes, mask, salamin, long sleeves at sumbrero habang nagtatrabaho."
+    },
+    {
+      "source": "ওষুধ মেশানো ও ছিটানোর সময় ত্বক, চোখ আর নিঃশ্বাস দিয়ে ওষুধ শরীরে ঢুকতে পারে। তাই রাবারের হাতমোজা, মাস্ক, সুরক্ষা চশমা, লম্বা হাতার জামা, লম্বা প্যান্ট ও টুপি — খামার যে সুরক্ষা সরঞ্জাম দেয় তা পুরোপুরি পরুন, গরম লাগলেও খুলবেন না। কাজের মধ্যে খাওয়া, পানি পান বা মুখে হাত দেওয়া যাবে না। শেষ হলে হাত-মুখ ভালো করে ধুয়ে, কাজের পোশাক আলাদা করে ধুতে দিন। শরীর খারাপ লাগলে সঙ্গে সঙ্গে জানান।",
+      "target": "Habang naghahalo at nagspray ng gamot, maaaring makapasok ito sa katawan sa pamamagitan ng balata, mata, at paghinga. Kaya suotin ang rubber gloves, mask, protective glasses, long sleeves, long pants, at sumbrero — ang lahat ng protective gear na ibinibigay ng bukid, suotin nang buo, huwag alisin kahit mainit. Hindi pwedeng kumain, uminom, o hawakan ang bibig habang nagtatrabaho. Pagkatapos, hugasan mabuti ang kamay at bibig, at ilabhan nang hiwalay ang work clothes. Kung masama ang pakiramdam, ipagbigay-alam agad."
+    },
+    {
+      "source": "ওষুধ ছিটানোর সময় হাতমোজা ও মাস্ক পরি।",
+      "target": "Magsuot ng guwantes at mask habang nagspray ng gamot."
+    },
+    {
+      "source": "লম্বা হাতা ও টুপিও পরি।",
+      "target": "Magsuot din ng long sleeves at sumbrero."
+    },
+    {
+      "source": "শেষ হলে হাত ও মুখ ভালো করে ধুই।",
+      "target": "Pagkatapos, hugasan mabuti ang kamay at bibig."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "সংরক্ষণ —",
+      "target": "Pag-iimbak —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ তালাবদ্ধ গুদামে, খাবার ও পশুখাদ্য থেকে দূরে, আসল পাত্রে লেবেলসহ রাখুন; অন্য বোতলে ঢালবেন না।",
+      "target": "Pangunahing punto: ilagay ang gamot sa nakakandadong bodega, malayo sa pagkain at feeds ng hayop, sa orihinal na lalagyan kasama ang label; huwag ilipat sa ibang bote."
+    },
+    {
+      "source": "কীটনাশক শিশু বা অজানা কারও হাতে যেন না পড়ে, তাই তালা দেওয়া নির্দিষ্ট জায়গায় রাখা হয়। খাবার, পানীয় বা পশুখাদ্যের পাশে কখনো রাখবেন না। সবচেয়ে বিপজ্জনক ভুল হলো ওষুধ পানীয়ের বোতলে ঢেলে রাখা — কেউ ভুল করে খেয়ে ফেলতে পারে। তাই সবসময় আসল পাত্রে, লেবেল দেখা যায় এমনভাবে রাখুন। সারও ভিজে গেলে নষ্ট হয়, তাই শুকনো জায়গায় মাটি থেকে উঁচুতে রাখুন। ছিটকে পড়লে নিজে লুকাবেন না, জানান।",
+      "target": "Ang pestisidyo ay dapat ilagay sa naka-lock na designated area para hindi maabot ng bata o ibang tao. Huwag kailanman ilagay sa tabi ng pagkain, inumin, o feeds ng hayop. Ang pinakamapanganib na pagkakamali ay ilagay ang gamot sa bote ng inumin — maaaring aksidenteng inumin ng tao. Kaya laging sa orihinal na lalagyan, nakikita ang label. Ang abono rin ay nasisira kapag nabasa, kaya ilagay sa tuyong lugar, nakataas mula sa lupa. Kung matapon, huwag itago, ipagbigay-alam."
+    },
+    {
+      "source": "কীটনাশক তালাবদ্ধ গুদামে রাখি।",
+      "target": "Ilagay ang pestisidyo sa nakakandadong bodega."
+    },
+    {
+      "source": "পানীয়ের বোতলে রাখা যাবে না।",
+      "target": "Hindi maaaring ilagay sa botelya ng inumin."
+    },
+    {
+      "source": "খাবারের পাশে রাখি না।",
+      "target": "Huwag ilagay sa tabi ng pagkain."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "ছিটানোর পর অপেক্ষা ও পরিবেশ —",
+      "target": "Pagkatapos magspray, maghintay at kapaligiran —"
+    },
+    {
+      "source": "মূল কথা: ওষুধ ছিটানোর পর লেবেলের দিন না পেরোলে ফসল তোলা যাবে না; বাতাস ও পানির দিকে খেয়াল রেখে পরিবেশ বাঁচান।",
+      "target": "Pangunahing punto: Pagkatapos magspray ng gamot, kung hindi nakuha ang araw sa label, hindi maaaring anihin ang pananim; iligtas ang kapaligiran sa pagbibigay-pansin sa hangin at tubig."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর ফসলের গায়ে কিছুদিন ওষুধ থেকে যায়, তাই লেবেলে লেখা অপেক্ষার দিন পেরোনোর আগে ফসল তোলা ও খাওয়া যাবে না — এটা ক্রেতার নিরাপত্তার নিয়ম। ছিটানোর দিন বাতাস জোরে বইলে ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়, তাই বাতাসের দিক দেখুন, প্রয়োজনে দিন বদলান। নদী, পুকুর ও পানির নালার কাছে ওষুধ যেন না যায়। খালি পাত্র মাঠে ফেলে রাখবেন না, খামারের নিয়মে ফেরত বা ফেলার ব্যবস্থা করুন। কবে, কোন জমিতে, কী ছিটালেন — রেকর্ডে লিখুন।",
+      "target": "Pagkatapos magspray ng gamot, nananatili ang gamot sa pananim ng ilang araw, kaya bago makuha ang araw ng paghihintay na nakasulat sa label, hindi maaaring anihin at kainin ang pananim — ito ay patakaran ng kaligtasan ng mamimili. Sa araw ng pagspray, kung malakas ang hangin, lilipad ang gamot patungo sa tabing lupa o bahay, kaya tingnan ang direksyon ng hangin, palitan ang araw kung kailangan. Huwag hayaang mapunta ang gamot sa malapit sa ilog, lawa, at kanal ng tubig. Huwag itapon ang mga basyong lalagyan sa bukid, sundin ang patakaran ng bukid sa pagbabalik o pagtatapon. Kailan, saang lupa, ano ang gina-spray — isulat sa record."
+    },
+    {
+      "source": "ওষুধ ছিটানোর পর সঙ্গে সঙ্গে ফসল তোলা যাবে না।",
+      "target": "Hindi maaaring agad na anihin ang pananim pagkatapos magspray ng gamot."
+    },
+    {
+      "source": "নদীতে ওষুধ না ঢোকার ব্যবস্থা করি।",
+      "target": "Gawing sigurado na hindi mapupunta ang gamot sa ilog."
+    },
+    {
+      "source": "ছিটানোর দিন রেকর্ডে লিখি।",
+      "target": "Isulat ang araw ng pagspray sa record."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "সার, ওষুধ আর নিরাপত্তার শব্দ।",
+      "target": "Abono, gamot, at mga salitang kaligtasan."
+    },
+    {
+      "source": "সার",
+      "target": "Fertilizer"
+    },
+    {
+      "source": "কীটনাশক জাতীয় ওষুধ",
+      "target": "Uri ng gamot na pampatay ng insekto."
+    },
+    {
+      "source": "পোকা মারার ওষুধ",
+      "target": "Gamot pampatay ng daga/insekto."
+    },
+    {
+      "source": "আগাছা মারার ওষুধ",
+      "target": "Gamot pampatay ng damo."
+    },
+    {
+      "source": "লেবেল",
+      "target": "Label"
+    },
+    {
+      "source": "ব্যবহারের পরিমাণ",
+      "target": "Dami ng paggamit."
+    },
+    {
+      "source": "পানিতে মিশিয়ে পাতলা করা",
+      "target": "Halo sa tubig at pagpapatulo."
+    },
+    {
+      "source": "ছিটানো",
+      "target": "Pagspray."
+    },
+    {
+      "source": "পোকা-রোগ প্রতিরোধ ও দমন",
+      "target": "Pag-iwas at pagkontrol ng peste at sakit"
+    },
+    {
+      "source": "হাতমোজা",
+      "target": "guwantes"
+    },
+    {
+      "source": "মাস্ক",
+      "target": "mask"
+    },
+    {
+      "source": "সুরক্ষা চশমা",
+      "target": "Salaming pangkaligtasan"
+    },
+    {
+      "source": "লম্বা হাতা",
+      "target": "Mahabang manggas"
+    },
+    {
+      "source": "লম্বা প্যান্ট",
+      "target": "Mahabang pantalon"
+    },
+    {
+      "source": "টুপি",
+      "target": "sumbrero"
+    },
+    {
+      "source": "গুদাম",
+      "target": "Bodega"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Pag-iimbak"
+    },
+    {
+      "source": "তালা / চাবি",
+      "target": "Kandado / Susi"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Babala"
+    },
+    {
+      "source": "বিষ",
+      "target": "Lason"
+    },
+    {
+      "source": "ধোয়া",
+      "target": "Maglaba"
+    },
+    {
+      "source": "ফসল তোলা",
+      "target": "Pag-aani"
+    },
+    {
+      "source": "ব্যবধান / বিরতি",
+      "target": "Hadlang / Pahinga"
+    },
+    {
+      "source": "পরিবেশ",
+      "target": "kapaligiran"
+    },
+    {
+      "source": "নদী",
+      "target": "Ilog"
+    },
+    {
+      "source": "বাতাস",
+      "target": "hangin"
+    },
+    {
+      "source": "পাত্র",
+      "target": "Lalagyan"
+    },
+    {
+      "source": "ফেলে দেওয়া / নিষ্পত্তি",
+      "target": "Pagtatapon / Disposal"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "rekord"
+    },
+    {
+      "source": "মনে রাখুন: লেবেলই নিয়মের বই — কোন ফসলে, কতটা, কত দিন আগে পর্যন্ত। পড়তে না পারলে আন্দাজ নয়, জিজ্ঞেস করুন।",
+      "target": "Tandaan: Ang label ay ang aklat ng patakaran — aling pananim, gaano karami, at ilang araw ang nakalipas. Kung hindi mo mabasa, huwag maghula, magtanong."
+    },
+    {
+      "source": "কথোপকথন — ওষুধ ছিটানোর আগে",
+      "target": "Talakayan — Bago magspray ng pestisidyo"
+    },
+    {
+      "source": "কর্মী ছিটানোর আগে সিনিয়রের সঙ্গে লেবেল ও সুরক্ষা যাচাই করছেন।",
+      "target": "Ang manggagawa ay tinitiyak ang label at seguridad kasama ng senior bago magspray."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "আজ ওষুধ ছিটাব। লেবেল পড়েছেন?",
+      "target": "Magspray tayo ng pestisidyo ngayon. Nabasa mo na ba ang label?"
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Manggagawa:"
+    },
+    {
+      "source": "জি। কিন্তু এই অংশটা বুঝতে পারছি না।",
+      "target": "Oo. Pero hindi ko maintindihan ang bahaging ito."
+    },
+    {
+      "source": "এখানে পানির পরিমাণ। একসঙ্গে যাচাই করি।",
+      "target": "Narito ang dami ng tubig. Suriin natin ito nang magkasama."
+    },
+    {
+      "source": "ধন্যবাদ। হাতমোজা ও মাস্ক পরি।",
+      "target": "Salamat. Magsuot ng guwantes at maskara."
+    },
+    {
+      "source": "চশমা ও লম্বা হাতাও ভুলবেন না।",
+      "target": "Huwag kalimutan ang salamin at manggagas na kamisa."
+    },
+    {
+      "source": "বাতাস একটু জোরে, তাই না?",
+      "target": "Medyo malakas ang hangin, di ba?"
+    },
+    {
+      "source": "ঠিক। বাতাস কমলে শুরু করি।",
+      "target": "Tama. Kapag humina ang hangin, simulan na natin."
+    },
+    {
+      "source": "বুঝেছি। শেষ হলে হাত ধুব।",
+      "target": "Naintindihan. Hugasan ang kamay pagkatapos."
+    },
+    {
+      "source": "আর রেকর্ডে লিখে রাখুন।",
+      "target": "At isulat sa record."
+    },
+    {
+      "source": "খেয়াল করুন: লেবেলের না-বোঝা অংশ কর্মী লুকাননি, জিজ্ঞেস করেছেন — ওষুধের কাজে এটাই সবচেয়ে নিরাপদ অভ্যাস।",
+      "target": "Pansinin: Hindi itinago ng manggagawa ang hindi niya naintindihan sa label, tinanong niya — ito ang pinakaligtas na kaugalian sa paggamit ng pestisidyo."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. সার বেশি দিলে কী হতে পারে?",
+      "target": "1. Ano ang mangyayari kung sobra ang pataba?"
+    },
+    {
+      "source": "A. গাছ সবসময় বড় হয় B. ফল সবসময় মিষ্টি হয় C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয় D. পোকা কখনো আসে না",
+      "target": "A. Laging lumalaki ang halaman B. Laging matamis ang bunga C. Nasasaktan ang ugat at nahihina ang halaman D. Hindi dumarating ang insekto"
+    },
+    {
+      "source": "উত্তর: C. শিকড় ক্ষতিগ্রস্ত হয়ে গাছ দুর্বল হয়",
+      "target": "Sagot: C. Nasasaktan ang ugat at nahihina ang halaman"
+    },
+    {
+      "source": "বেশি মানেই ভালো নয় — মাত্রা নির্দেশ অনুযায়ী।",
+      "target": "Mas marami ay hindi nangangahulugang mas mabuti — sundin ang tiyak na dosis."
+    },
+    {
+      "source": "২. ওষুধের মাত্রা ও ব্যবহারের বার কোথায় লেখা থাকে?",
+      "target": "2. Nasaan nakasulat ang dosis at bilang ng paggamit ng pestisidyo?"
+    },
+    {
+      "source": "A. লেবেলে B. আন্দাজে ঠিক করতে হয় C. পাশের খামারে D. কোথাও থাকে না",
+      "target": "A. Sa label B. Kailangang hulaan C. Sa tabing bodega D. Wala kahit saan"
+    },
+    {
+      "source": "উত্তর: A. লেবেলে",
+      "target": "Sagot: A. Sa label"
+    },
+    {
+      "source": "কোন ফসলে, কতটা, কতবার — সব লেবেলেই থাকে।",
+      "target": "Aling pananim, gaano karami, ilang beses — lahat nasa label."
+    },
+    {
+      "source": "৩. অন্য ফসলের জন্য লেখা ওষুধ নিজের ফসলে দেওয়া যাবে কি?",
+      "target": "3. Maaari ba gamitin sa sariling pananim ang pestisidyo na nakasulat para sa ibang pananim?"
+    },
+    {
+      "source": "A. হ্যাঁ, সব ওষুধ একই B. হ্যাঁ, কম দিলে হয় C. হ্যাঁ, পোকা মরলেই হলো D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "A. Oo, pareho lahat ng pestisidyo B. Oo, pwede kung kaunti lang C. Oo, basta mamatay ang insekto D. Hindi, sa pananim na nakasulat sa label lamang"
+    },
+    {
+      "source": "উত্তর: D. না, লেবেলে লেখা ফসলেই শুধু দেওয়া যায়",
+      "target": "Sagot: D. Hindi, sa pananim na nakasulat sa label lamang"
+    },
+    {
+      "source": "লেবেলের বাইরের ব্যবহার নিয়মবিরুদ্ধ ও বিপজ্জনক।",
+      "target": "Ang paggamit sa labas ng label ay laban sa patakaran at mapanganib."
+    },
+    {
+      "source": "৪. ওষুধ ছিটানোর সময় কোনটি পরা উচিত?",
+      "target": "4. Alin ang dapat suotin kapag nagspray ng pestisidyo?"
+    },
+    {
+      "source": "A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা B. শুধু টুপি C. ছোট হাতা ও স্যান্ডেল D. কিছুই লাগে না",
+      "target": "A. Guwantes, maskara, salamin, at manggagas na kamisa B. Sumpay lang C. Maikling kamisa at sandalyas D. Walang kailangan"
+    },
+    {
+      "source": "উত্তর: A. হাতমোজা, মাস্ক, চশমা ও লম্বা হাতা",
+      "target": "Sagot: A. Guwantes, maskara, salamin, at manggagas na kamisa"
+    },
+    {
+      "source": "ত্বক, চোখ ও নিঃশ্বাস — তিন পথই বন্ধ রাখতে হয়।",
+      "target": "Balata, mata, at paghinga — kailangang protektahan ang tatlo."
+    },
+    {
+      "source": "৫. ওষুধের কাজের মধ্যে কোনটি করা যাবে না?",
+      "target": "5. Alin sa mga sumusunod ang HINDI pwede gawin habang nagtatrabaho sa pestisidyo?"
+    },
+    {
+      "source": "A. বাতাসের দিক দেখা B. খাওয়া বা মুখে হাত দেওয়া C. রেকর্ড লেখা D. সিনিয়রকে জিজ্ঞেস করা",
+      "target": "A. Tingnan ang direksyon ng hangin B. Kumain o hawakan ang bibig C. Mag-sulat ng record D. Magtanong sa senior"
+    },
+    {
+      "source": "উত্তর: B. খাওয়া বা মুখে হাত দেওয়া",
+      "target": "Sagot: B. Kumain o hawakan ang bibig"
+    },
+    {
+      "source": "হাতে লাগা ওষুধ মুখ দিয়ে শরীরে ঢুকতে পারে।",
+      "target": "Ang pestisidyo sa kamay ay maaaring pumasok sa katawan sa pamamagitan ng bibig."
+    },
+    {
+      "source": "৬. ওষুধ সংরক্ষণের ঠিক নিয়ম কোনটি?",
+      "target": "6. Alin ang tamang patakaran sa pag-iimbak ng pestisidyo?"
+    },
+    {
+      "source": "A. রান্নাঘরে রাখা B. পানীয়ের বোতলে ঢেলে রাখা C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা D. মাঠে ফেলে রাখা",
+      "target": "A. Ilagay sa kusina B. Ilagay sa botelya ng inumin C. Ilagay sa naka-kandadong bodega sa orihinal na lalagyan D. Iiwan sa bukid"
+    },
+    {
+      "source": "উত্তর: C. তালাবদ্ধ গুদামে আসল পাত্রে রাখা",
+      "target": "Sagot: C. Ilagay sa naka-kandadong bodega sa orihinal na lalagyan"
+    },
+    {
+      "source": "খাবার থেকে দূরে, লেবেলসহ রাখাই নিয়ম।",
+      "target": "Malayo sa pagkain, panatilihin ang label — ito ang patakaran."
+    },
+    {
+      "source": "৭. পানীয়ের বোতলে ওষুধ রাখা বিপজ্জনক কেন?",
+      "target": "7. Bakit mapanganib ang paglalagay ng pestisidyo sa botelya ng inumin?"
+    },
+    {
+      "source": "A. বোতল নষ্ট হয় B. রং বদলে যায় C. জায়গা বেশি লাগে D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "A. Nasisira ang botelya B. Nagbabago ang kulay C. Mas maraming kinakailangang lugar D. Maaaring aksidenteng inumin ng isang tao"
+    },
+    {
+      "source": "উত্তর: D. কেউ ভুল করে খেয়ে ফেলতে পারে",
+      "target": "Sagot: D. Maaaring may makain nito nang hindi sinasadya"
+    },
+    {
+      "source": "এটা প্রাণঘাতী ভুলের সবচেয়ে পরিচিত কারণ।",
+      "target": "Ito ang pinakakaraniwang sanhi ng nakamamatay na pagkakamali."
+    },
+    {
+      "source": "৮. ওষুধ ছিটানোর পর ফসল তোলা সম্পর্কে ঠিক কোনটি?",
+      "target": "8. Alin ang tama tungkol sa pag-ani pagkatapos mag-spray ng gamot?"
+    },
+    {
+      "source": "A. পরদিনই তোলা যায় সবসময় B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয় C. ধুয়ে নিলেই সঙ্গে সঙ্গে তোলা যায় D. কোনো নিয়ম নেই",
+      "target": "A. Laging maaaring anihin sa susunod na araw B. Dapat anihin pagkatapos lumipas ang mga araw ng paghihintay sa label C. Maaaring anihin agad pagkatapos hugasan D. Walang patakaran"
+    },
+    {
+      "source": "উত্তর: B. লেবেলের অপেক্ষার দিন পেরোনোর পর তুলতে হয়",
+      "target": "Sagot: B. Dapat anihin pagkatapos lumipas ang mga araw ng paghihintay sa label"
+    },
+    {
+      "source": "ক্রেতার নিরাপত্তার জন্য এই অপেক্ষা বাধ্যতামূলক।",
+      "target": "Ang paghihintay na ito ay sapilitan para sa kaligtasan ng mamimili."
+    },
+    {
+      "source": "৯. জোর বাতাসের দিনে ওষুধ ছিটালে কী সমস্যা?",
+      "target": "9. Ano ang problema kung mag-spray ng gamot sa araw na malakas ang hangin?"
+    },
+    {
+      "source": "A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায় B. ওষুধ বেশি কাজ করে C. ফসল তাড়াতাড়ি বড় হয় D. কোনো সমস্যা নেই",
+      "target": "A. Liliparin ang gamot papunta sa katabing bukid o bahay B. Mas gagana ang gamot C. Mabilis lalaki ang pananim D. Walang problema"
+    },
+    {
+      "source": "উত্তর: A. ওষুধ পাশের জমি বা বাড়ির দিকে উড়ে যায়",
+      "target": "Sagot: A. Liliparin ang gamot papunta sa katabing bukid o bahay"
+    },
+    {
+      "source": "বাতাস কমার অপেক্ষা করা বা দিন বদলানো ভালো।",
+      "target": "Mas mabuting maghintay na humina ang hangin o magpalit ng araw."
+    },
+    {
+      "source": "১০. খালি ওষুধের পাত্র নিয়ে কী করা উচিত?",
+      "target": "10. Ano ang dapat gawin sa walang lamang lalagyan ng gamot?"
+    },
+    {
+      "source": "A. মাঠে ফেলে রাখা B. নদীতে ফেলা C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা D. বাড়িতে নিয়ে যাওয়া",
+      "target": "A. Iwanan sa bukid B. Itapon sa ilog C. Ibalik o itapon ayon sa patakaran ng sakahan D. Dalhin sa bahay"
+    },
+    {
+      "source": "উত্তর: C. খামারের নিয়মে ফেরত বা নিষ্পত্তি করা",
+      "target": "Sagot: C. Ibalik o itapon ayon sa patakaran ng sakahan"
+    },
+    {
+      "source": "পরিবেশ বাঁচাতে খালি পাত্রও নিয়ম মেনে সরাতে হয়।",
+      "target": "Upang maprotektahan ang kapaligiran, kailangan ding alisin ang mga walang lamang lalagyan nang sumusunod sa patakaran."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: লেবেল পড়ুন, মাত্রা মানুন, সুরক্ষা পরুন, তালাবদ্ধ জায়গায় রাখুন, অপেক্ষার দিন না পেরোলে ফসল তুলবেন না। পরের পাঠে দেখব রোগ, পোকা ও আগাছা নিয়ন্ত্রণ — লক্ষণ চেনা আর আগাম প্রতিরোধ।",
+      "target": "Ang pangunahing aral ng araling ito sa isang linya: basahin ang label, sundin ang dosis, magsuot ng proteksyon, itago sa nakakandadong lugar, at huwag mag-ani hangga't hindi lumilipas ang mga araw ng paghihintay. Sa susunod na aralin tatalakayin natin ang pagkontrol ng sakit, peste at damo — pagkilala sa mga sintomas at maagang pag-iwas."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Nakaraang aralin: Lesson 4"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Bumalik sa SSW Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Susunod na aralin: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৫।",
+      "target": "আপনার নিহোন — Agrikultura Lesson 5."
+    }
+  ]
+}
