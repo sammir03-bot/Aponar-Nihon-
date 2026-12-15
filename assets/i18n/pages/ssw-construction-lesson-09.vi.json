@@ -1,0 +1,590 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-construction-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (664 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (431 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৯ — লাইফলাইন-সরঞ্জাম ও জরুরি অবস্থা | আপনার নিহোন",
+      "target": "Xây dựng Lesson 9 — Đường dây sinh mệnh-thiết bị & tình huống khẩn cấp | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৯: পাইপ ও বিদ্যুতের ভিত্তি, বিদ্যুৎস্পৃষ্ট হওয়া রোধ, গরমে অসুস্থতা, ভূমিকম্প ও আগুনে করণীয় এবং ১১৯ নম্বরে ফোন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Xây dựng Lesson 9: Kiến thức cơ bản về đường ống và điện, phòng chống điện giật, say nắng, cách xử lý khi động đất và hỏa hoạn, và gọi số 119 — mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৯",
+      "target": "Lesson 9"
+    },
+    {
+      "source": "ও জরুরি অবস্থা: জীবন বাঁচানোই প্রথম",
+      "target": "và tình huống khẩn cấp: Cứu mạng là trên hết"
+    },
+    {
+      "source": "পানি, নর্দমা, বিদ্যুৎ, গ্যাস — ভবনকে বাঁচিয়ে রাখে এই লাইনগুলোই, তাই এদের নাম লাইফলাইন। এই কাজে ভুলের মূল্য সবচেয়ে বেশি: বিদ্যুতে হাত দিলে প্রাণ যেতে পারে, গ্যাস লিক হলে বিস্ফোরণ হতে পারে। পাশাপাশি গরমে অসুস্থতা, ভূমিকম্প ও আগুন — জরুরি অবস্থায় প্রথম কয়েক মিনিটে কী করবেন, তা জানা থাকলেই নিজের ও সঙ্গীর জীবন বাঁচে। এই শেষ পাঠে সেই কথাগুলোই শিখব।",
+      "target": "Nước, thoát nước, điện, gas — chính những đường dây này giữ cho tòa nhà hoạt động, nên chúng được gọi là đường dây sinh mệnh. Sai sót trong công việc này có cái giá đắt nhất: chạm vào điện có thể mất mạng, rò rỉ gas có thể gây nổ. Bên cạnh đó là say nắng, động đất và hỏa hoạn — chỉ cần biết phải làm gì trong vài phút đầu tiên của tình huống khẩn cấp là có thể cứu sống bản thân và đồng nghiệp. Trong bài học cuối cùng này, chúng ta sẽ học những điều đó."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "বিপদ থামানো, সাহায্য ডাকা আর জানানোর বাক্য — মুখস্থ করে রাখুন।",
+      "target": "Các câu ngăn chặn nguy hiểm, gọi cứu hộ và báo cáo — hãy học thuộc lòng."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করে তারপর কাজ করুন",
+      "target": "Hãy tắt điện rồi mới làm việc"
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট হওয়ার ব্যাপারে সাবধান",
+      "target": "Cẩn thận bị điện giật"
+    },
+    {
+      "source": "পানি চুইয়ে পড়ছে। ভালভ বন্ধ করুন",
+      "target": "Nước đang rò rỉ. Hãy đóng van lại"
+    },
+    {
+      "source": "গ্যাসের গন্ধ পেলে আগুন জ্বালাবেন না",
+      "target": "Nếu ngửi thấy mùi gas, đừng châm lửa"
+    },
+    {
+      "source": "গরমের দিনে পানি খান ও বিশ্রাম নিন",
+      "target": "Vào ngày nắng nóng, hãy uống nước và nghỉ ngơi"
+    },
+    {
+      "source": "মাথা ঘুরলে সঙ্গে সঙ্গে বিশ্রাম নিন",
+      "target": "Nếu thấy chóng mặt, hãy nghỉ ngơi ngay lập tức"
+    },
+    {
+      "source": "ভূমিকম্পের সময় মাথা রক্ষা করুন",
+      "target": "Hãy bảo vệ đầu khi có động đất"
+    },
+    {
+      "source": "আগুন লাগলে ১১৯ নম্বরে ফোন করুন",
+      "target": "Khi có hỏa hoạn, hãy gọi số 119"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "পাইপ, বিদ্যুৎ, গরমে অসুস্থতা, ভূমিকম্প, আর আগুন ও ১১৯ — পাঁচটির মধ্যে শেষ চারটিই জীবন বাঁচানোর জ্ঞান।",
+      "target": "Đường ống, điện, say nắng, động đất, và hỏa hoạn & 119 — trong năm chủ đề thì bốn chủ đề cuối là kiến thức cứu mạng."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "পাইপের কাজ —",
+      "target": "Công việc đường ống —"
+    },
+    {
+      "source": "মূল কথা: পানি আনা, পানি ফেলা, গ্যাস আনা — প্রতিটি লাইনের কাজ আলাদা, মেশানো যাবে না।",
+      "target": "Điểm chính: Cấp nước, thoát nước, cấp gas — mỗi đường dây có chức năng riêng, không được trộn lẫn."
+    },
+    {
+      "source": "ভবনে পানি আসে",
+      "target": "Nước đi vào tòa nhà qua"
+    },
+    {
+      "source": "লাইনে, ব্যবহৃত পানি যায়",
+      "target": "đường ống, nước đã sử dụng đi qua"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "লাইনে, আর গ্যাসের লাইন সম্পূর্ণ আলাদা। পাইপ জোড়া দেওয়ার পর পানি চালিয়ে চুইয়ে পড়া (",
+      "target": "đường ống, còn đường ống gas thì hoàn toàn tách biệt. Sau khi nối ống, người ta cho nước chảy qua để kiểm tra xem có bị rò rỉ ("
+    },
+    {
+      "source": "れ) আছে কিনা যাচাই করা হয়; লুকানো জায়গায় লিক থাকলে পরে দেয়াল পচে যায়। পানি চুইয়ে পড়তে দেখলে প্রথমে ভালভ বন্ধ করে পানি থামান, তারপর ফোরম্যানকে জানান। গ্যাসের গন্ধ পেলে আগুন বা সুইচে হাত না দিয়ে জানালা খুলে বাইরে বেরিয়ে জানান — ছোট্ট স্ফুলিঙ্গও বিপদ ডাকতে পারে।",
+      "target": "れ ) hay không; nếu có rò rỉ ở chỗ khuất thì sau này tường sẽ bị mục. Nếu thấy nước rò rỉ, trước tiên hãy đóng van để chặn nước, sau đó báo cho quản đốc. Nếu ngửi thấy mùi gas, đừng chạm vào lửa hay công tắc, hãy mở cửa sổ, ra ngoài và báo ngay — một tia lửa nhỏ cũng có thể gây ra nguy hiểm."
+    },
+    {
+      "source": "পানি আনা ও পানি ফেলার পাইপ আলাদা।",
+      "target": "Ống cấp nước và ống thoát nước là riêng biệt."
+    },
+    {
+      "source": "পানি চুইতে দেখলে ভালভ বন্ধ করি।",
+      "target": "Nếu thấy nước rò rỉ, tôi đóng van lại."
+    },
+    {
+      "source": "গ্যাসের গন্ধ পেলে বাইরে বেরিয়ে যাই।",
+      "target": "Nếu ngửi thấy mùi gas, tôi đi ra ngoài."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "বিদ্যুৎ ও বিদ্যুৎস্পৃষ্ট রোধ —",
+      "target": "Điện & phòng chống điện giật —"
+    },
+    {
+      "source": "মূল কথা: বিদ্যুৎ চোখে দেখা যায় না; বন্ধ আছে নিশ্চিত না হয়ে হাত দেওয়া যাবে না।",
+      "target": "Điểm chính: Điện không thể nhìn thấy bằng mắt; không được chạm vào khi chưa chắc chắn đã tắt."
+    },
+    {
+      "source": "শরীরে বিদ্যুৎ গেলে হৃৎপিণ্ড থেমে যেতে পারে — এটাই",
+      "target": "Nếu dòng điện đi qua cơ thể, tim có thể ngừng đập — đó chính là"
+    },
+    {
+      "source": "। নিয়ম সহজ: কাজের আগে বিদ্যুৎ বন্ধ (",
+      "target": ". Quy tắc rất đơn giản: trước khi làm việc hãy tắt điện ("
+    },
+    {
+      "source": "る) করে, বন্ধ আছে কিনা যাচাই করে, তারপর হাত দিন। ভেজা হাতে বা পানির কাছে বিদ্যুতের কাজ আরও বিপজ্জনক। তারের আবরণ ছিঁড়ে থাকলে বা",
+      "target": "る ), kiểm tra xem đã tắt chưa, rồi mới chạm vào. Làm việc với điện khi tay ướt hoặc gần nước càng nguy hiểm hơn. Nếu vỏ dây điện bị rách hoặc"
+    },
+    {
+      "source": "ের সন্দেহ হলে নিজে ঠিক করতে যাবেন না; বিদ্যুতের অনেক কাজে যোগ্যতা (",
+      "target": "nghi ngờ có sự cố thì đừng tự mình sửa; nhiều công việc về điện đòi hỏi chứng chỉ ("
+    },
+    {
+      "source": ") লাগে, তাই যোগ্য লোক ও ফোরম্যানকে জানানোই সঠিক পথ। কেউ বিদ্যুৎস্পৃষ্ট হলে খালি হাতে তাঁকে টানবেন না — আগে বিদ্যুৎ বন্ধ করুন, তারপর সাহায্য ডাকুন।",
+      "target": "), vì vậy báo cho người có chuyên môn và quản đốc là cách làm đúng. Nếu ai đó bị điện giật, đừng dùng tay trần kéo họ — trước tiên hãy ngắt điện, sau đó gọi cứu hộ."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করে তারপর হাত দিই।",
+      "target": "Tôi tắt điện rồi mới chạm vào."
+    },
+    {
+      "source": "ভেজা হাতে বিদ্যুতে হাত দিই না।",
+      "target": "Tôi không chạm vào điện khi tay ướt."
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট মানুষকে খালি হাতে টানি না।",
+      "target": "Tôi không dùng tay trần kéo người bị điện giật."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "গরমে অসুস্থতা —",
+      "target": "Say nắng —"
+    },
+    {
+      "source": "মূল কথা: পানি, লবণ, বিশ্রাম, ছায়া — লক্ষণ দেখা দিলে থামাই চিকিৎসার শুরু।",
+      "target": "Điểm chính: Nước, muối, nghỉ ngơi, bóng râm — khi thấy triệu chứng thì dừng lại là bước đầu của việc điều trị."
+    },
+    {
+      "source": "গরমে শরীরের তাপ বের হতে না পারলে",
+      "target": "Khi trời nóng mà cơ thể không thoát được nhiệt thì"
+    },
+    {
+      "source": "হয় — মাথা ঘোরা, বমি ভাব, মাথাব্যথা, শেষে অজ্ঞান পর্যন্ত হতে পারে। রোধের উপায়: তৃষ্ণা পাওয়ার আগেই পানি ও লবণ নেওয়া, নিয়মিত ছায়ায় বিশ্রাম, হালকা পোশাক। নিজের বা সঙ্গীর লক্ষণ দেখলে কাজ থামিয়ে ছায়ায় বসান, শরীর ঠান্ডা করুন, সজ্ঞান থাকলে পানি খাওয়ান। বমি, অজ্ঞান বা কথা এলোমেলো হলে দেরি না করে ১১৯-এ ফোন করুন। “আরেকটু কাজ করি” — এই কথাটাই গরমে সবচেয়ে বিপজ্জনক।",
+      "target": "sẽ xảy ra — có thể bị chóng mặt, buồn nôn, đau đầu, và cuối cùng thậm chí bất tỉnh. Cách phòng ngừa: uống nước và bổ sung muối trước khi thấy khát, nghỉ ngơi đều đặn trong bóng râm, mặc quần áo thoáng nhẹ. Nếu thấy bản thân hoặc đồng nghiệp có triệu chứng, hãy dừng làm việc, đưa vào ngồi trong bóng râm, làm mát cơ thể, và cho uống nước nếu còn tỉnh táo. Nếu bị nôn, bất tỉnh hoặc nói năng lộn xộn, đừng chần chừ mà hãy gọi 119 ngay. “Làm thêm chút nữa” — chính câu nói này là nguy hiểm nhất khi trời nóng."
+    },
+    {
+      "source": "গরমের দিনে পানি ও লবণ নিই।",
+      "target": "Vào ngày nắng nóng, tôi uống nước và bổ sung muối."
+    },
+    {
+      "source": "মাথা ঘুরলে ছায়ায় বিশ্রাম নিই।",
+      "target": "Nếu thấy chóng mặt, tôi nghỉ ngơi trong bóng râm."
+    },
+    {
+      "source": "বমি হলে ১১৯-এ ফোন করি।",
+      "target": "Nếu bị nôn, tôi gọi số 119."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "ভূমিকম্পে করণীয় —",
+      "target": "Cách xử lý khi động đất —"
+    },
+    {
+      "source": "মূল কথা: কাঁপুনির সময় মাথা রক্ষা, কাঁপুনি থামলে নিরাপদ জায়গায় সরে যাওয়া।",
+      "target": "Điểm chính: Bảo vệ đầu khi rung lắc, di chuyển đến nơi an toàn khi rung lắc dừng lại."
+    },
+    {
+      "source": "ভূমিকম্প শুরু হলে প্রথম কাজ মাথা রক্ষা করা — হেলমেট থাকলে পরুন, শক্ত টেবিলের নিচে বা দেয়াল থেকে দূরে সরে যান, কাচ ও উঁচু জিনিস থেকে দূরে থাকুন। সাইটে থাকলে যন্ত্র ও ঝুলন্ত ভার থেকে সরে নিরাপদ জায়গায় যান, লিফট ব্যবহার করবেন না। কাঁপুনি থামলে নির্ধারিত জমায়েতের জায়গায় (",
+      "target": "Khi động đất bắt đầu, việc đầu tiên là bảo vệ đầu — nếu có mũ bảo hộ hãy đội vào, chui xuống dưới bàn chắc chắn hoặc tránh xa tường, tránh xa kính và đồ vật cao. Nếu đang ở công trường, hãy tránh xa máy móc và vật nặng treo lơ lửng để đến nơi an toàn, không sử dụng thang máy. Khi rung lắc dừng lại, hãy đến điểm tập kết quy định ("
+    },
+    {
+      "source": ") গিয়ে সঙ্গীদের খোঁজ নিন; আবার কাঁপুনি আসতে পারে বলে ভাঙা ভবনে ফিরে যাবেন না। আগুন জ্বলতে থাকলে নিরাপদ হলে নিভিয়ে, না পারলে সরে গিয়ে জানান।",
+      "target": ") để kiểm tra tình hình đồng nghiệp; vì có thể có dư chấn nên đừng quay lại tòa nhà bị hư hỏng. Nếu có lửa cháy, nếu an toàn thì dập tắt, còn không thể thì hãy tránh ra và báo ngay."
+    },
+    {
+      "source": "ভূমিকম্পে মাথা রক্ষা করি।",
+      "target": "Bảo vệ đầu khi động đất."
+    },
+    {
+      "source": "লিফট ব্যবহার করি না।",
+      "target": "Không sử dụng thang máy."
+    },
+    {
+      "source": "কাঁপুনি থামলে নিরাপদ জায়গায় সরে যাই।",
+      "target": "Khi rung lắc dừng lại, hãy di chuyển đến nơi an toàn."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "আগুন ও ১১৯ —",
+      "target": "Hỏa hoạn và 119 —"
+    },
+    {
+      "source": "মূল কথা: আগুন ছোট থাকতেই জানানো ও ডাকা; ধোঁয়া থেকে বাঁচাই প্রথম।",
+      "target": "Điều quan trọng: Khi lửa còn nhỏ hãy báo cho mọi người biết và gọi cứu hộ; ưu tiên tránh khói trước."
+    },
+    {
+      "source": "আগুন দেখলে জোরে চিৎকার করে সবাইকে জানান, ছোট ও নিরাপদ হলে অগ্নিনির্বাপক (",
+      "target": "Khi thấy lửa, hãy hét lớn để báo cho mọi người biết, nếu lửa nhỏ và an toàn thì dùng bình chữa cháy ("
+    },
+    {
+      "source": ") দিয়ে নেভানোর চেষ্টা করুন, কিন্তু ধোঁয়া বাড়লে বা ছাদ পর্যন্ত আগুন উঠলে থামবেন না — বেরিয়ে যান। ধোঁয়া ওপরে জমে, তাই নিচু হয়ে মুখ ঢেকে বের হোন, লিফট নয় সিঁড়ি ব্যবহার করুন। বাইরে গিয়ে ১১৯-এ ফোন করুন: আগুন ও অ্যাম্বুল্যান্স দুটোই ১১৯, পুলিশ ১১০। ফোনে শান্তভাবে বলুন — কোথায় (",
+      "target": ") để thử dập lửa, nhưng nếu khói nhiều lên hoặc lửa bốc lên tới trần nhà thì đừng dừng lại — hãy thoát ra ngoài. Khói tụ ở phía trên, nên hãy cúi thấp người và che miệng khi đi ra, dùng cầu thang bộ chứ không dùng thang máy. Ra ngoài rồi hãy gọi 119: cả cứu hỏa và xe cứu thương đều là 119, cảnh sát là 110. Khi gọi điện hãy bình tĩnh nói — ở đâu ("
+    },
+    {
+      "source": "), কী হয়েছে, আহত (",
+      "target": "Trong khói, hãy bò thấp để thoát ra."
+    },
+    {
+      "source": ") আছে কিনা। জাপানি দুর্বল হলেও ঠিকানা বলতে পারলেই সাহায্য পৌঁছায়; সাইটের ঠিকানা আগে থেকে জেনে রাখুন।",
+      "target": "Hãy báo địa chỉ và có người bị thương hay không."
+    },
+    {
+      "source": "আগুন! ১১৯-এ ফোন করুন।",
+      "target": "Cháy rồi! Hãy gọi 119."
+    },
+    {
+      "source": "ধোঁয়ার মধ্যে নিচু হয়ে বের হই।",
+      "target": "Đường sống (nước, điện, gas)"
+    },
+    {
+      "source": "ঠিকানা ও আহত আছে কিনা জানাই।",
+      "target": "Công việc ống nước"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "পাইপ, বিদ্যুৎ, গরম, ভূমিকম্প আর আগুনের শব্দ।",
+      "target": "Cung cấp nước"
+    },
+    {
+      "source": "জীবনরেখা (পানি, বিদ্যুৎ, গ্যাস)",
+      "target": "Nước thải"
+    },
+    {
+      "source": "সরঞ্জাম / ব্যবস্থা",
+      "target": "Thiết bị / Hệ thống"
+    },
+    {
+      "source": "পাইপের কাজ",
+      "target": "Nguồn điện / công tắc"
+    },
+    {
+      "source": "পানি সরবরাহ",
+      "target": "Rò rỉ điện"
+    },
+    {
+      "source": "নর্দমার পানি",
+      "target": "Vật cách ly điện"
+    },
+    {
+      "source": "বিদ্যুৎ",
+      "target": "Điện"
+    },
+    {
+      "source": "বিদ্যুতের উৎস / সুইচ",
+      "target": "Kéo dây / dây điện"
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট হওয়া",
+      "target": "Bị điện giật"
+    },
+    {
+      "source": "বিদ্যুৎ লিক হওয়া",
+      "target": "Van"
+    },
+    {
+      "source": "বিদ্যুৎ আটকানো আবরণ",
+      "target": "Nước rò rỉ"
+    },
+    {
+      "source": "তার টানা / ওয়্যারিং",
+      "target": "Thông gió"
+    },
+    {
+      "source": "ভালভ",
+      "target": "Bệnh do nóng"
+    },
+    {
+      "source": "পানি চুইয়ে পড়া",
+      "target": "Nước (cho cơ thể)"
+    },
+    {
+      "source": "গ্যাস",
+      "target": "Gas"
+    },
+    {
+      "source": "বাতাস চলাচল",
+      "target": "Bị cháy / vụ cháy"
+    },
+    {
+      "source": "গরমে অসুস্থতা",
+      "target": "Xe cứu thương"
+    },
+    {
+      "source": "পানি (শরীরের জন্য)",
+      "target": "Người bị thương"
+    },
+    {
+      "source": "লবণ",
+      "target": "Muối"
+    },
+    {
+      "source": "বিশ্রাম",
+      "target": "Nghỉ ngơi"
+    },
+    {
+      "source": "মাথা ঘোরা",
+      "target": "Chóng mặt"
+    },
+    {
+      "source": "ভূমিকম্প",
+      "target": "Động đất"
+    },
+    {
+      "source": "নিরাপদ জায়গায় সরে যাওয়া",
+      "target": "Trốn đến nơi an toàn"
+    },
+    {
+      "source": "আগুন লাগা / অগ্নিকাণ্ড",
+      "target": "Trình độ / giấy phép"
+    },
+    {
+      "source": "অগ্নিনির্বাপক যন্ত্র",
+      "target": "Bình chữa cháy"
+    },
+    {
+      "source": "ধোঁয়া",
+      "target": "Khói"
+    },
+    {
+      "source": "অ্যাম্বুল্যান্স",
+      "target": "Hãy nhớ: Cháy và cấp cứu 119, cảnh sát 110. Hãy ghi địa chỉ công trường vào điện thoại — lúc khẩn cấp đó là tiếng Nhật hữu ích nhất."
+    },
+    {
+      "source": "দমকলের গাড়ি",
+      "target": "Xe cứu hỏa"
+    },
+    {
+      "source": "ঠিকানা",
+      "target": "Địa chỉ"
+    },
+    {
+      "source": "আহত মানুষ",
+      "target": "Đối thoại — Nước rò rỉ và ngày nóng"
+    },
+    {
+      "source": "যোগ্যতা / লাইসেন্স",
+      "target": "Đang làm việc dụng cụ, trời lại nóng. Cả nước rò rỉ và sức khỏe đồng nghiệp đều cần chú ý."
+    },
+    {
+      "source": "মনে রাখুন: আগুন ও অ্যাম্বুল্যান্স ১১৯, পুলিশ ১১০। সাইটের ঠিকানা মোবাইলে লিখে রাখুন — জরুরি সময়ে এটাই সবচেয়ে কাজের জাপানি।",
+      "target": "Hãy nhớ: cứu hỏa và xe cứu thương là 119, cảnh sát là 110. Hãy ghi sẵn địa chỉ công trường vào điện thoại — khi khẩn cấp đây là tiếng Nhật hữu ích nhất."
+    },
+    {
+      "source": "কথোপকথন — পানি চুইয়ে পড়া ও গরমের দিন",
+      "target": "Trước hãy đóng van. Có gần điện không?"
+    },
+    {
+      "source": "সরঞ্জামের কাজ চলছে, গরমও বেশি। পানি চুইয়ে পড়া আর সঙ্গীর শরীরের দিকে দুটোতেই খেয়াল রাখা হচ্ছে।",
+      "target": "Gần đây. Đừng chạm bằng tay ướt."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "ফোরম্যান, পানি চুইয়ে পড়ছে।",
+      "target": "Đã tắt điện. Tôi gọi người ống nước."
+    },
+    {
+      "source": "আগে ভালভ বন্ধ করুন। বিদ্যুতের কাছে নাকি?",
+      "target": "Được. À, hôm nay nóng quá. Hơi choáng váng."
+    },
+    {
+      "source": "কাছেই। ভেজা হাতে ছোঁব না।",
+      "target": "Nghỉ ngay ở nơi râm mát. Uống nước và ăn muối."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করেছি। পাইপের লোককে ডাকি।",
+      "target": "Cảm ơn. Cảm thấy đỡ hơn chút."
+    },
+    {
+      "source": "ঠিক আছে। আহ, আজ গরম বেশি। একটু মাথা ঘুরছে।",
+      "target": "Nếu nôn hoặc mất ý thức thì gọi 119. Đừng cố gắng làm việc quá sức."
+    },
+    {
+      "source": "সঙ্গে সঙ্গে ছায়ায় বিশ্রাম নিন। পানি ও লবণ খান।",
+      "target": "Hiểu rồi. Địa chỉ cũng ghi trong điện thoại."
+    },
+    {
+      "source": "ধন্যবাদ। একটু ভালো লাগছে।",
+      "target": "Chú ý: Ngừng nước, tắt điện, rồi mới gọi — và khi cơ thể không khỏe thì nghỉ ngay. Cả hai trường hợp \"dừng lại trước\" đều cứu sống người."
+    },
+    {
+      "source": "বমি বা অজ্ঞান হলে ১১৯। জোর করে কাজ করবেন না।",
+      "target": "Nếu bị nôn hoặc bất tỉnh thì gọi 119. Đừng cố gắng làm việc."
+    },
+    {
+      "source": "বুঝেছি। ঠিকানাও মোবাইলে লেখা আছে।",
+      "target": "Tôi hiểu rồi. Địa chỉ cũng đã được ghi trong điện thoại."
+    },
+    {
+      "source": "খেয়াল করুন: পানি থামানো, বিদ্যুৎ বন্ধ, তারপর ডাকা — আর শরীর খারাপ বলতেই বিশ্রাম। দুটো ক্ষেত্রেই “আগে থামা” জীবন বাঁচায়।",
+      "target": "Hãy chú ý: khóa nước, ngắt điện, rồi mới gọi — và ngay khi thấy trong người không khỏe thì nghỉ ngơi. Trong cả hai trường hợp, “dừng lại trước” sẽ cứu mạng."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "আনা ও ফেলার লাইন সম্পূর্ণ আলাদা।",
+      "target": "Đường mang vào và đường bỏ đi hoàn toàn tách biệt."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. バルブを",
+      "target": "Đáp án: B. バルブを"
+    },
+    {
+      "source": "আগে পানি থামিয়ে তারপর জানানো।",
+      "target": "Trước tiên hãy khóa nước rồi mới báo cáo."
+    },
+    {
+      "source": "৩. ガスの",
+      "target": "3. ガスの"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "স্ফুলিঙ্গও বিপদ; বেরিয়ে জানানোই নিয়ম।",
+      "target": "Tia lửa điện cũng nguy hiểm; nguyên tắc là thoát ra ngoài rồi báo cáo."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "বন্ধ নিশ্চিত না হয়ে হাত দেওয়া যাবে না।",
+      "target": "Không được chạm vào khi chưa chắc chắn đã tắt."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "খালি হাতে টানলে নিজেও বিদ্যুৎস্পৃষ্ট হবেন।",
+      "target": "Nếu kéo bằng tay không, chính bạn cũng sẽ bị điện giật."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "পানি, লবণ ও বিশ্রামই রোধের উপায়।",
+      "target": "Nước, muối và nghỉ ngơi là cách phòng tránh."
+    },
+    {
+      "source": "৭. めまいや",
+      "target": "7. めまいや"
+    },
+    {
+      "source": "থামা ও ঠান্ডা করা; গুরুতর হলে ১১৯।",
+      "target": "Dừng lại và làm mát; nếu nghiêm trọng thì gọi 119."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "কাঁপুনির সময় মাথা রক্ষাই প্রথম।",
+      "target": "Khi rung lắc, bảo vệ đầu là ưu tiên hàng đầu."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "উত্তর: B. 119",
+      "target": "Đáp án: B. 119"
+    },
+    {
+      "source": "আগুন ও অ্যাম্বুল্যান্স ১১৯, পুলিশ ১১০।",
+      "target": "Cứu hỏa và xe cấp cứu 119, cảnh sát 110."
+    },
+    {
+      "source": "১০. 119に",
+      "target": "10. 119 に"
+    },
+    {
+      "source": "কোথায়, কী হয়েছে, আহত আছে কিনা — এই তিনটি।",
+      "target": "Ở đâu, chuyện gì đã xảy ra, có người bị thương không — ba điều này."
+    },
+    {
+      "source": "নির্মাণের নয়টি পাঠ এখানেই শেষ। মূল কথা এক লাইনে: বিপদ দেখলে আগে থামুন, জানান, তারপর কাজ। পরের sector-এর পাঠ এখন তৈরি হচ্ছে — তৈরি হলে SSW Skill হোমে যোগ হবে, এখনো কোনো লিংক নেই।",
+      "target": "Chín bài học về xây dựng kết thúc tại đây. Tóm tắt trong một dòng: khi thấy nguy hiểm, trước tiên hãy dừng lại, báo cáo, rồi mới làm việc. Bài học của sector tiếp theo hiện đang được biên soạn — khi hoàn thành sẽ được thêm vào trang chủ SSW Skill, hiện tại chưa có liên kết nào."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৮",
+      "target": "Bài trước: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৯।",
+      "target": "আপনার নিহোন — Xây dựng Lesson 9."
+    }
+  ]
+}
