@@ -307,7 +307,7 @@
         group('quiz-actions',
           button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy }),
           button(t('create'), create, { variant: 'primary', disabled: busy })));
-      const area = group('quiz-card quiz-view', header);
+      const area = group('quiz-card quiz-view quiz-library', header);
       if (shareNotice) {
         area.append(group('quiz-entry', el('p', t('shareCreated')),
           el('strong', shareNotice, { class: 'quiz-share-code' }),
@@ -387,7 +387,7 @@
             await dashboard();
           });
         }, { disabled: busy, variant: 'danger' }));
-        list.append(group('quiz-entry',
+        list.append(group('quiz-entry quiz-library-item',
           group('quiz-toolbar', el('h3', row.title || t('untitled')), el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
           ...(row.description ? [el('p', row.description)] : []), stats, actions));
       }

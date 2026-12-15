@@ -66,3 +66,45 @@ body.sensei-join {
 @media (prefers-reduced-motion: reduce) {
   .sensei-join *, .sensei-join *::before, .sensei-join *::after { animation: none !important; transition: none !important; }
 }
+
+
+/* SENSEI STUDIO v3 — guest entry only; removed when the game mounts. */
+body.sensei-join {
+  min-height: 100svh; display: grid; align-items: center;
+  background: radial-gradient(ellipse at 85% 8%, #59374f 0, transparent 28rem),
+    radial-gradient(ellipse at 5% 80%, #23444b 0, transparent 28rem), #100f20;
+  color: #faf8ff; font-family: Inter, "Noto Sans Bengali", "Noto Sans JP", system-ui,sans-serif;
+}
+.sensei-join .sensei-page {
+  width: min(100% - 1.5rem,29rem); margin: 0 auto;
+  padding-block: max(1rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-bottom));
+}
+.sensei-join .quiz-hero {
+  position: relative; isolation: isolate; overflow: hidden; margin-block-end: .85rem;
+  padding: 2rem 1.35rem; text-align: center;
+  border-color: #6c577a;
+  background: radial-gradient(circle at 85% 40%,#f6a9bb33 0 3.2rem,transparent 3.25rem),
+    repeating-radial-gradient(circle at 85% 40%,transparent 0 3.8rem,#f6a9bb18 3.85rem 3.95rem,transparent 4rem 5.2rem),
+    linear-gradient(120deg,#25223e,#59364d);
+  box-shadow: 0 16px 44px #06051266;
+}
+.sensei-join h1 {
+  color: #fff; background: none; font-size: clamp(2rem,9vw,3.15rem);
+  font-weight: 850; letter-spacing: -.025em; line-height: 1.15;
+}
+.sensei-join h1::after { content: ""; display: block; width: 2.7rem; height: .28rem; margin: .9rem auto 0; background: #f6a9bb; border-radius: 1rem; }
+.sensei-join .join-form { gap: 1.15rem; padding: clamp(1.1rem,5vw,1.65rem); border-color: #45425d; background: #1a192e; box-shadow: 0 12px 36px #08071366; }
+.sensei-join .join-form label > span { color: #e5def6; font-weight: 700; }
+.sensei-join .join-form #joinPin {
+  min-height: 5rem; color: #fff; border: 1px solid #82769e; border-radius: 1rem;
+  background: #141326; box-shadow: inset 0 2px 8px #0004; font-size: clamp(1.65rem,8vw,2.4rem);
+  letter-spacing: .25em; text-indent: .25em; font-variant-numeric: tabular-nums;
+}
+.sensei-join .join-form :is(input,select) { border-color: #625d7d; background: #141326; color: #faf8ff; }
+.sensei-join .join-form :is(input,select):focus { border-color: #f6c1de; outline: 2px solid #f6c1de; outline-offset: 2px; box-shadow: none; }
+.sensei-join .join-form button { min-height: 3.6rem; border-radius: .9rem; background: #a7f3d0; color: #102c25; box-shadow: 0 6px 18px #a7f3d01a; cursor: pointer; }
+.sensei-join .join-form button:disabled { opacity: .65; cursor: wait; }
+.sensei-join .join-form :focus-visible { outline: 3px solid #f6c1de; outline-offset: 3px; }
+.sensei-join #joinInfo:not(:empty) { color: #c2bed7; background: #25223a; padding: .7rem; border-radius: .7rem; overflow-wrap: anywhere; }
+.sensei-join #joinStatus:not(:empty) { color: #ffb9c8; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .sensei-join .sensei-page { animation: none !important; } }
