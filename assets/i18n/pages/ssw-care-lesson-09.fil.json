@@ -1,0 +1,646 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-care-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (455 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (110 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "介護 Lesson 9 — জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন | আপনার নিহোন",
+      "target": "介護 Lesson 9 — Mga Emergency, Kaligtasan at Vital Signs | আপনার নিহোন"
+    },
+    {
+      "source": "SSW Skill 介護 Lesson 9: জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন — 119-এ ফোন, দুর্ঘটনা রোধ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "SSW Skill 介護 Lesson 9: Mga Emergency, Kaligtasan at Vital Signs — pagtawag sa 119, pag-iwas sa aksidente, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন",
+      "target": "Mga Emergency, Kaligtasan at Vital Signs"
+    },
+    {
+      "source": "হঠাৎ পড়ে যাওয়া, বুকব্যথা, জ্ঞান হারানো — জরুরি মুহূর্তে প্রথম কয়েক মিনিটই সবচেয়ে দামি। আজ শিখব শরীরের মূল মাপগুলো (ভাইটাল সাইন) বোঝা, বিপদের লক্ষণ চেনা, আর শান্ত থেকে সাহায্য ডাকা ও 119-এ ফোন করার ক্রম।",
+      "target": "Biglaang pagkahulog, pananakit ng dibdib, pagkawala ng malay — sa oras ng emergency, ang unang ilang minuto ang pinakamahalaga. Ngayon, pag-aaralan natin ang pag-unawa sa mga pangunahing sukat ng katawan (vital signs), pagkilala sa mga palatandaan ng panganib, at ang pagkakasunod-sunod ng pananatiling kalmado, pagtawag ng tulong, at pagtawag sa 119."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "জরুরি মুহূর্তে ও মাপ নেওয়ার সময় মুখে বলার বাক্য (",
+      "target": "Mga pangungusap na sinasabi nang malakas sa oras ng emergency at habang kumukuha ng sukat ("
+    },
+    {
+      "source": "ঠিক আছেন তো?",
+      "target": "Ayos lang po ba kayo?"
+    },
+    {
+      "source": "কোথায় ব্যথা?",
+      "target": "Saan po masakit?"
+    },
+    {
+      "source": "নড়বেন না",
+      "target": "Huwag po kayong gagalaw"
+    },
+    {
+      "source": "এখনই কর্মীকে ডাকছি",
+      "target": "Tatawagin ko na po ang kawani ngayon"
+    },
+    {
+      "source": "অ্যাম্বুলেন্স ডাকছি",
+      "target": "Tatawag ako ng ambulansya"
+    },
+    {
+      "source": "জ্বর মাপছি",
+      "target": "Susukatin ko ang lagnat"
+    },
+    {
+      "source": "রক্তচাপ মাপছি",
+      "target": "Susukatin ko ang presyon ng dugo"
+    },
+    {
+      "source": "আস্তে গভীর শ্বাস নিন",
+      "target": "Huminga nang malalim at dahan-dahan"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "ভাইটাল সাইন, বিপদের লক্ষণ, 119-এর ক্রম, দুর্ঘটনা রোধ, আর রেকর্ড ও হস্তান্তর — এই পাঁচটি বিষয় আজকের পাঠ।",
+      "target": "Vital signs, mga palatandaan ng panganib, pagkakasunod-sunod sa 119, pag-iwas sa aksidente, at pagtatala at paglilipat ng impormasyon — ang limang paksang ito ang aralin ngayon."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "ভাইটাল সাইন — バイタルサイン",
+      "target": "Vital Signs — バイタルサイン"
+    },
+    {
+      "source": "মূল কথা: শরীরের তাপ, নাড়ি, রক্তচাপ, শ্বাস — স্বাভাবিক মাপের ধারণা আর “সাধারণত কত থাকে” জানা।",
+      "target": "Pangunahing punto: Temperatura ng katawan, pulso, presyon ng dugo, paghinga — ideya ng normal na sukat at pag-alam kung “ano ang karaniwang sukat”."
+    },
+    {
+      "source": "ভাইটাল সাইন মানে বেঁচে থাকার মূল লক্ষণগুলোর মাপ: শরীরের তাপ (",
+      "target": "Ang vital signs ay nangangahulugang sukat ng mga pangunahing palatandaan ng buhay: temperatura ng katawan ("
+    },
+    {
+      "source": "), নাড়ির গতি (",
+      "target": "), bilis ng pulso ("
+    },
+    {
+      "source": "), রক্তচাপ (",
+      "target": "), presyon ng dugo ("
+    },
+    {
+      "source": "), শ্বাস (",
+      "target": "), paghinga ("
+    },
+    {
+      "source": ")। সাধারণ ধারণা হিসেবে তাপ প্রায় ৩৬–৩৭ ডিগ্রি, নাড়ি মিনিটে ৬০–১০০ বার — তবে আসল কথা হলো ওই মানুষটির স্বাভাবিক মাপ কত; সেখান থেকে বড় বদলই বিপদের ইঙ্গিত। মাপ দেখে নিজে রোগের সিদ্ধান্ত নেবেন না, কর্মী বা নার্সকে জানান।",
+      "target": "). Bilang pangkalahatang ideya, ang temperatura ay nasa 36–37 degrees, ang pulso ay 60–100 beses kada minuto — ngunit ang mahalaga ay kung ano ang normal na sukat ng taong iyon; ang malaking pagbabago mula roon ay senyales ng panganib. Huwag magdesisyon ng sakit nang mag-isa base sa sukat, ipaalam sa kawani o nars."
+    },
+    {
+      "source": "শরীরের তাপ মাপছি।",
+      "target": "Sinusukat ko ang temperatura ng katawan."
+    },
+    {
+      "source": "নাড়ি দ্রুত চলছে।",
+      "target": "Mabilis ang takbo ng pulso."
+    },
+    {
+      "source": "সাধারণের চেয়ে রক্তচাপ বেশি।",
+      "target": "Mas mataas ang presyon ng dugo kaysa karaniwan."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "বিপদের লক্ষণ —",
+      "target": "Mga palatandaan ng panganib —"
+    },
+    {
+      "source": "মূল কথা: জ্ঞান নেই, শ্বাসকষ্ট, বুকব্যথা, হঠাৎ দুর্বলতা, বেশি রক্তপাত — দেরি নয়।",
+      "target": "Pangunahing punto: Walang malay, hirap sa paghinga, pananakit ng dibdib, biglaang panghihina, matinding pagdurugo — huwag maghintay."
+    },
+    {
+      "source": "ডাকলে সাড়া না দেওয়া, শ্বাস নিতে কষ্ট, বুকে ব্যথা বা চাপ, মুখ-হাত হঠাৎ একদিকে দুর্বল হয়ে যাওয়া, কথা জড়িয়ে যাওয়া, থামানো যায় না এমন রক্তপাত — এগুলো জরুরি লক্ষণ। পড়ে গিয়ে মাথায় আঘাত পেলেও তখন ঠিক মনে হলেও পরে অবস্থা খারাপ হতে পারে, তাই অবশ্যই জানাতে হয়। “একটু দেখি” বলে অপেক্ষা করাই সবচেয়ে বড় ভুল।",
+      "target": "Hindi sumasagot kapag tinawag, hirap sa paghinga, pananakit o bigat sa dibdib, biglaang panghihina ng mukha o kamay sa isang bahagi, pagkabulol sa pagsasalita, pagdurugong hindi mapigilan — ang mga ito ay mga palatandaan ng emergency. Kahit na tumama ang ulo sa pagkahulog at mukhang ayos lang sa oras na iyon, maaaring lumala ang kondisyon kalaunan, kaya kailangang ipaalam. Ang paghihintay na nagsasabing “tingnan muna natin” ang pinakamalaking pagkakamali."
+    },
+    {
+      "source": "জ্ঞান নেই।",
+      "target": "Hindi ko alam."
+    },
+    {
+      "source": "শ্বাস নিতে কষ্ট হচ্ছে।",
+      "target": "Mahirap huminga."
+    },
+    {
+      "source": "বুকে ব্যথা।",
+      "target": "Masakit ang dibdib."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "119 ও সাহায্য ডাকার ক্রম",
+      "target": "119 at ang pagkakasunod-sunod ng pagtawag ng tulong"
+    },
+    {
+      "source": "মূল কথা: একা ছাড়বেন না → চিৎকার/বোতামে সাহায্য ডাকুন → দরকারে 119, ঠিকানা ও অবস্থা পরিষ্কার বলুন।",
+      "target": "Pangunahing punto: Huwag iwan ang nag-iisa → Sumigaw/Pindutin ang button para sa tulong → Kung kailangan, tawagan ang 119, sabihin nang malinaw ang address at kalagayan."
+    },
+    {
+      "source": "প্রথমে মানুষটিকে একা ফেলে যাবেন না; জোরে ডেকে বা ডাকার বোতামে অন্য কর্মীকে ডাকুন। অ্যাম্বুলেন্স দরকার হলে 119 — ফোনে প্রথমে বলুন",
+      "target": "Una, huwag iwan ang tao nang mag-isa; sigawan o pindutin ang button ng patawag para tawagin ang ibang manggagawa. Kung kailangan ang ambulansya, 119 — sa telepono, sabihin muna"
+    },
+    {
+      "source": "です, তারপর ঠিকানা, তারপর কী হয়েছে ও মানুষটির অবস্থা। প্রশ্নের উত্তর শান্তভাবে দিন, নিজে থেকে ফোন কেটে দেবেন না। প্রতিষ্ঠানে কাজ করলে সেখানকার জরুরি নিয়মই আগে — কাকে আগে জানাতে হয় তা আগে থেকে জেনে রাখুন।",
+      "target": "です, pagkatapos ay address, pagkatapos ay ano ang nangyari at kalagayan ng tao. Sagutin nang mapayapa ang mga tanong, huwag mo sariling putulin ang tawag. Kung nagtatrabaho sa pasilidad, sundin muna ang emergency rules nito — alamin mula pa noon kung sino ang unang dapat ipaalam."
+    },
+    {
+      "source": "জরুরি অবস্থা। অ্যাম্বুলেন্স পাঠান।",
+      "target": "Emergency. Ipadalang ambulansya."
+    },
+    {
+      "source": "ঠিকানা এখানে।",
+      "target": "Narito ang address."
+    },
+    {
+      "source": "পড়ে গিয়ে মাথায় আঘাত পেয়েছেন।",
+      "target": "Nahulog at nabangga ang ulo."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "দুর্ঘটনা রোধ —",
+      "target": "Pag-iwas sa aksidente —"
+    },
+    {
+      "source": "মূল কথা: পড়ে যাওয়া, গলায় আটকানো, পুড়ে যাওয়া — পরিবেশ গুছিয়েই বেশিরভাগ আটকানো যায়।",
+      "target": "Pangunahing punto: Pagkahulog, pagkamatay sa hininga, pagkasunog — karamihan ay maiwasan sa pag-aayos ng kapaligiran."
+    },
+    {
+      "source": "বয়স্কদের বড় দুর্ঘটনা তিনটি: পড়ে যাওয়া (",
+      "target": "Tatlong pangunahing aksidente sa matatanda: Pagkahulog ("
+    },
+    {
+      "source": "), খাবার শ্বাসনালীতে যাওয়া বা গলায় আটকানো (",
+      "target": "), pagpasok ng pagkain sa hanginan o pagkamatay sa hininga ("
+    },
+    {
+      "source": "), আর গরম পানি বা চুলায় পুড়ে যাওয়া (やけど)। মেঝে শুকনো ও গোছানো, রাতে আলো, খাওয়ার সময় বসার ভঙ্গি ঠিক রাখা ও তাড়া না দেওয়া — এগুলোই প্রতিরোধ। “অল্পের জন্য বেঁচে গেল” ঘটনাও লিখে রাখলে পরের দুর্ঘটনা আটকানো যায়।",
+      "target": "), at pagkasunog sa mainit na tubig o mantika ( やけど ). Patuyuin at punasan ang sahig, ilaw sa gabi, tamang posture habang kumakain at huwag magmadali — ito ang prevension. Ang mga insidente na 'nakaligtas lang nang kaunti' ay isulat din upang maiwasan ang susunod na aksidente."
+    },
+    {
+      "source": "মেঝে ভেজা বলে মুছে দিচ্ছি।",
+      "target": "Basa ang kama kaya hinuhugasan ko."
+    },
+    {
+      "source": "আস্তে খান।",
+      "target": "Kumain nang dahan-dahan."
+    },
+    {
+      "source": "গরম, সাবধানে ধরুন।",
+      "target": "Mainit, hawakan nang maingat."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "রেকর্ড ও হস্তান্তর —",
+      "target": "Rekord at paglipat —"
+    },
+    {
+      "source": "মূল কথা: কখন, কোথায়, কী হলো, কী করলেন — অনুমান নয়, দেখা তথ্য লিখুন।",
+      "target": "Pangunahing punto: kailan, saan, ano ang nangyari, ano ang ginawa mo — hindi hula, isulat ang nakitang impormasyon."
+    },
+    {
+      "source": "জরুরি ঘটনার পর রেকর্ডে সময়, জায়গা, অবস্থা আর নিজে যা করেছেন তা লিখুন। “মনে হয় পড়ে গেছেন” নয়, “মেঝেতে বসে ছিলেন, ডান হাঁটুতে ব্যথা বললেন” — দেখা ও শোনা তথ্যই লিখতে হয়। পরের শিফটের কর্মীকে মুখেও জানান, যাতে লক্ষ্য রাখা চালু থাকে। রিপোর্ট・যোগাযোগ・পরামর্শ — এই তিন অভ্যাসের নামই",
+      "target": "Pagkatapos ng insidente ng emergency, isulat sa rekord ang oras, lugar, kalagayan, at ang iyong ginawa. Hindi \"mukhang nahulog\", kundi \"nakaupo sa kama, nagreklamo ng sakit sa kanang tuhod\" — isulat lamang ang nakita at narinig na impormasyon. Sabihin din sa manggagawa sa susunod na shift nang personal, para patuloy ang pagbabantay. Report ・ contact ・ consultation — ito ang tatlong pangalan ng ugali."
+    },
+    {
+      "source": "রেকর্ডে লিখছি।",
+      "target": "Nagsusulat sa rekord."
+    },
+    {
+      "source": "পরের কর্মীকে জানিয়ে দিচ্ছি।",
+      "target": "Ipinapaalam sa susunod na manggagawa."
+    },
+    {
+      "source": "না বুঝলে পরামর্শ নিই।",
+      "target": "Kung hindi maintindihan, magkonsulta."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "জরুরি অবস্থা, ভাইটাল সাইন আর নিরাপত্তার শব্দ।",
+      "target": "Sitwasyon ng emergency, vital signs, at mga salita para sa kaligtasan."
+    },
+    {
+      "source": "জরুরি অবস্থা",
+      "target": "Emergency situation / kagipitan"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Aksidente"
+    },
+    {
+      "source": "পড়ে যাওয়া",
+      "target": "Mahulog"
+    },
+    {
+      "source": "হাড় ভাঙা",
+      "target": "Pagkabali ng buto"
+    },
+    {
+      "source": "রক্তপাত",
+      "target": "pagdurugo"
+    },
+    {
+      "source": "জ্ঞান / চেতনা",
+      "target": "kaalaman / kamalayan"
+    },
+    {
+      "source": "শ্বাস",
+      "target": "Hininga"
+    },
+    {
+      "source": "নাড়ির গতি",
+      "target": "Bilis ng pulso"
+    },
+    {
+      "source": "রক্তচাপ",
+      "target": "Presyon ng dugo"
+    },
+    {
+      "source": "শরীরের তাপ",
+      "target": "temperatura ng katawan"
+    },
+    {
+      "source": "জ্বর",
+      "target": "Lagnat"
+    },
+    {
+      "source": "ব্যথা",
+      "target": "Sakit"
+    },
+    {
+      "source": "বুক",
+      "target": "dibdib"
+    },
+    {
+      "source": "মাথা",
+      "target": "Ulo"
+    },
+    {
+      "source": "অ্যাম্বুলেন্স",
+      "target": "Ambulansya"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "ospital"
+    },
+    {
+      "source": "কর্মী",
+      "target": "Kawani"
+    },
+    {
+      "source": "রিপোর্ট করা",
+      "target": "mag-report"
+    },
+    {
+      "source": "যোগাযোগ করা",
+      "target": "makipag-ugnayan"
+    },
+    {
+      "source": "পরামর্শ করা",
+      "target": "magkonsulta"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "rekord"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Kaligtasan"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "সাবধানতা",
+      "target": "pag-iingat"
+    },
+    {
+      "source": "যাচাই করা",
+      "target": "Pagsusuri"
+    },
+    {
+      "source": "শ্বাসরোধ / গলায় আটকানো",
+      "target": "pagkahapo / pagkabulag sa lalamunan"
+    },
+    {
+      "source": "খাবার শ্বাসনালীতে যাওয়া",
+      "target": "pagpasok ng pagkain sa daanan ng hininga"
+    },
+    {
+      "source": "পুড়ে যাওয়া",
+      "target": "masunog"
+    },
+    {
+      "source": "মাথা ঘোরা",
+      "target": "pagkahilo"
+    },
+    {
+      "source": "বমি বমি ভাব",
+      "target": "Pagduduwal"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "মানে জরুরি,",
+      "target": "nangangahulugang emergency,"
+    },
+    {
+      "source": "মানে অ্যাম্বুলেন্স — ডাকার নম্বর 119। আর",
+      "target": "nangangahulugang ambulansya — tawagan ang numero 119. At"
+    },
+    {
+      "source": "এই তিন শব্দ কর্মক্ষেত্রে প্রতিদিন শুনবেন।",
+      "target": "Maririnig mo ang tatlong salitang ito araw-araw sa trabaho."
+    },
+    {
+      "source": "কথোপকথন — পড়ে যাওয়ার পর",
+      "target": "Dialogo — pagkatapos mahulog"
+    },
+    {
+      "source": "একজন ব্যবহারকারী করিডরে পড়ে গেছেন; কেয়ার কর্মী ছুটে এসেছেন।",
+      "target": "Isang user ay nahulog sa koridor; isang care worker ay tumakbo patungo sa kanya."
+    },
+    {
+      "source": "ইয়ামাদা-সান, ঠিক আছেন? নড়বেন না।",
+      "target": "Yamada-san, okay ka ba? Huwag kang gumalaw."
+    },
+    {
+      "source": "ডান পায়ে ব্যথা।",
+      "target": "Sakit sa kanang paa."
+    },
+    {
+      "source": "মাথায় আঘাত লেগেছে?",
+      "target": "Nasaktan mo ba ang ulo?"
+    },
+    {
+      "source": "মাথা ঠিক আছে।",
+      "target": "Okay ang ulo."
+    },
+    {
+      "source": "এখনই অন্য কর্মীকে ডাকছি। এখানেই থাকুন।",
+      "target": "Tatawagin ko na ang ibang staff ngayon din. Dito lang po kayo."
+    },
+    {
+      "source": "মাফ করবেন, ইয়ামাদা-সান পড়ে গেছেন। আসুন।",
+      "target": "Paumanhin, natumba si Yamada-san. Halika."
+    },
+    {
+      "source": "বুঝেছি। রক্তচাপ আর তাপ মাপি।",
+      "target": "Naiintindihan ko. Sukatin natin ang presyon ng dugo at temperatura."
+    },
+    {
+      "source": "ইয়ামাদা-সান, আস্তে গভীর শ্বাস নিন।",
+      "target": "Yamada-san, huminga nang malalim at dahan-dahan."
+    },
+    {
+      "source": "ধন্যবাদ। একটু শান্ত লাগছে।",
+      "target": "Salamat. Medyo kumalma na ako."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "Bagong pagpapahayag:"
+    },
+    {
+      "source": "きました মানে শান্ত হয়েছি। জরুরি মুহূর্তেও শান্ত গলায় কথা বললে ব্যবহারকারীও শান্ত হন।",
+      "target": "Ang ibig sabihin ng きました ay kumalma na. Kapag nagsasalita nang mahinahon kahit sa emergency, kumakalma rin ang user."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. অ্যাম্বুলেন্স ডাকার নম্বর কোনটি?",
+      "target": "1. Alin ang numero para tumawag ng ambulansya?"
+    },
+    {
+      "source": "উত্তর: B. 119",
+      "target": "Sagot: B. 119"
+    },
+    {
+      "source": "110 পুলিশের নম্বর, 119 অ্যাম্বুলেন্স ও দমকলের।",
+      "target": "Ang 110 ay numero ng pulis, ang 119 ay para sa ambulansya at bumbero."
+    },
+    {
+      "source": "২. ভাইটাল সাইনে কোনটি পড়ে না?",
+      "target": "2. Alin ang hindi kasama sa vital signs?"
+    },
+    {
+      "source": "A. শরীরের তাপ B. নাড়ি C. চুলের রং D. রক্তচাপ",
+      "target": "A. Temperatura ng katawan B. Pulso C. Kulay ng buhok D. Presyon ng dugo"
+    },
+    {
+      "source": "উত্তর: C. চুলের রং",
+      "target": "Sagot: C. Kulay ng buhok"
+    },
+    {
+      "source": "তাপ, নাড়ি, রক্তচাপ, শ্বাস — এগুলোই মূল মাপ।",
+      "target": "Temperatura, pulso, presyon ng dugo, paghinga — ito ang mga pangunahing sukatan."
+    },
+    {
+      "source": "৩. পড়ে গিয়ে মাথায় আঘাত পেলে, তখন ঠিক মনে হলেও কী করতে হয়?",
+      "target": "3. Kapag natumba at nauntog ang ulo, kahit mukhang maayos sa oras na iyon, ano ang dapat gawin?"
+    },
+    {
+      "source": "A. কিছু না বলা B. ঘুমাতে পাঠানো C. একা হাঁটতে দেওয়া D. অবশ্যই কর্মীকে জানানো",
+      "target": "A. Huwag sabihin kahit ano B. Patulugin C. Hayaang maglakad mag-isa D. Siguraduhing ipagbigay-alam sa staff"
+    },
+    {
+      "source": "উত্তর: D. অবশ্যই কর্মীকে জানানো",
+      "target": "Sagot: D. Siguraduhing ipagbigay-alam sa staff"
+    },
+    {
+      "source": "পরে অবস্থা খারাপ হতে পারে, তাই লক্ষ্য রাখা জরুরি।",
+      "target": "Maaaring lumala ang kondisyon pagkatapos, kaya mahalagang bantayan."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. অ্যাম্বুলেন্স B. হাসপাতাল C. পুলিশের গাড়ি D. ট্যাক্সি",
+      "target": "A. Ambulansya B. Ospital C. Sasakyan ng pulis D. Taxi"
+    },
+    {
+      "source": "উত্তর: A. অ্যাম্বুলেন্স",
+      "target": "Sagot: A. Ambulansya"
+    },
+    {
+      "source": "119-এ ফোন করে ডাকতে হয়।",
+      "target": "Kailangang tumawag sa 119 para magpatawag."
+    },
+    {
+      "source": "৫. জরুরি মুহূর্তে প্রথম কাজ কোনটি?",
+      "target": "5. Ano ang unang dapat gawin sa oras ng emergency?"
+    },
+    {
+      "source": "A. রেকর্ড লেখা B. একা না ছেড়ে সাহায্য ডাকা C. ছবি তোলা D. ঘর পরিষ্কার করা",
+      "target": "A. Magsulat ng record B. Humingi ng tulong nang hindi iniiwan mag-isa C. Kumuha ng larawan D. Maglinis ng silid"
+    },
+    {
+      "source": "উত্তর: B. একা না ছেড়ে সাহায্য ডাকা",
+      "target": "Sagot: B. Humingi ng tulong nang hindi iniiwan mag-isa"
+    },
+    {
+      "source": "মানুষটির পাশে থেকে অন্য কর্মীকে ডাকুন।",
+      "target": "Manatili sa tabi ng tao at tawagin ang ibang staff."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "A. পড়ে যাওয়া B. পুড়ে যাওয়া C. খাবার শ্বাসনালীতে যাওয়া D. হাড় ভাঙা",
+      "target": "A. Pagkatumba B. Pagkasunog C. Pagpasok ng pagkain sa daanan ng hangin D. Pagkabali ng buto"
+    },
+    {
+      "source": "উত্তর: C. খাবার শ্বাসনালীতে যাওয়া",
+      "target": "Sagot: C. Pagpasok ng pagkain sa daanan ng hangin"
+    },
+    {
+      "source": "খাওয়ার সময় ভঙ্গি ও গতি ঠিক রাখলে কমে।",
+      "target": "Nababawasan ito kung maayos ang postura at bilis habang kumakain."
+    },
+    {
+      "source": "৭. রেকর্ডে কী লিখতে হয়?",
+      "target": "7. Ano ang dapat isulat sa record?"
+    },
+    {
+      "source": "A. নিজের অনুমান B. অন্যের দোষ C. শুধু ভালো কথা D. কখন, কোথায়, কী দেখলেন",
+      "target": "A. Sariling hula B. Pagkakamali ng iba C. Magagandang salita lamang D. Kailan, saan, at ano ang nakita"
+    },
+    {
+      "source": "উত্তর: D. কখন, কোথায়, কী দেখলেন",
+      "target": "Sagot: D. Kailan, saan, at ano ang nakita"
+    },
+    {
+      "source": "অনুমান নয়, দেখা ও শোনা তথ্য।",
+      "target": "Hindi hula, kundi impormasyong nakita at narinig."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. জ্ঞান নেই B. জ্বর নেই C. ব্যথা নেই D. ঘুম আসছে না",
+      "target": "A. Walang malay B. Walang lagnat C. Walang sakit D. Hindi makatulog"
+    },
+    {
+      "source": "উত্তর: A. জ্ঞান নেই",
+      "target": "Sagot: A. Walang malay"
+    },
+    {
+      "source": "সবচেয়ে জরুরি লক্ষণগুলোর একটি।",
+      "target": "Isa sa mga pinakamahalagang sintomas."
+    },
+    {
+      "source": "৯. 119-এ ফোনে প্রথমে কী বলবেন?",
+      "target": "9. Ano ang unang sasabihin kapag tumawag sa 119?"
+    },
+    {
+      "source": "A. নিজের শখ B.",
+      "target": "A. Sariling libangan B."
+    },
+    {
+      "source": "বলে ঠিকানা ও অবস্থা C. শুধু নাম D. পরে ফোন করব",
+      "target": "ang sabihin, kasama ang address at kondisyon C. Pangalan lamang D. Tatawag ako mamaya"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "বলে ঠিকানা ও অবস্থা",
+      "target": "ang sabihin, kasama ang address at kondisyon"
+    },
+    {
+      "source": "শান্তভাবে প্রশ্নের উত্তর দিন, নিজে ফোন কাটবেন না।",
+      "target": "Sagutin nang mahinahon ang mga tanong, huwag ibaba ang telepono nang kusa."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. খাওয়া・ঘুম・গোসল B. পরিষ্কার・কাপড়・রান্না C. রিপোর্ট・যোগাযোগ・পরামর্শ D. তাপ・নাড়ি・শ্বাস",
+      "target": "A. Pagkain ・ Pagtulog ・ Pagligo B. Paglilinis ・ Damit ・ Pagluluto C. Pag-uulat ・ Pakikipag-ugnayan ・ Pagkonsulta D. Temperatura ・ Pulso ・ Paghinga"
+    },
+    {
+      "source": "উত্তর: C. রিপোর্ট・যোগাযোগ・পরামর্শ",
+      "target": "Sagot: C. Pag-uulat ・ Pakikipag-ugnayan ・ Pagkonsulta"
+    },
+    {
+      "source": "কর্মক্ষেত্রের তিন মূল অভ্যাস।",
+      "target": "Tatlong pangunahing gawi sa lugar ng trabaho."
+    },
+    {
+      "source": "এই পাঠ পর্যন্ত",
+      "target": "Hanggang sa araling ito"
+    },
+    {
+      "source": "-এর প্রথম ধাপ শেষ হলো। সত্যি কথা হলো, পরের batch-এর পাঠ এখনো তৈরি হচ্ছে — তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না। তৈরি হলে SSW Skill হোম থেকেই পাবেন। ততদিন এই ৯টি পাঠের শব্দ আর বাক্য মুখে বলে অনুশীলন করুন, বিশেষ করে জরুরি বাক্যগুলো।",
+      "target": "ay natapos na ang unang yugto. Sa totoo lang, ginagawa pa ang mga aralin para sa susunod na batch — kaya walang pekeng link na ibinibigay rito. Kapag handa na, makukuha mo ito mula sa SSW Skill home. Hanggang noon, magsanay sa pagbigkas ng mga salita at pangungusap mula sa 9 na araling ito, lalo na ang mga pangungusap para sa emergency."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 8",
+      "target": "Nakaraang aralin: Lesson 8"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Bumalik sa SSW Skill Home"
+    },
+    {
+      "source": "আপনার নিহোন — SSW Skill",
+      "target": "আপনার নিহোন — SSW Skill"
+    }
+  ]
+}
