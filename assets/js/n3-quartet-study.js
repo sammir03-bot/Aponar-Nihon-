@@ -18,6 +18,8 @@
   const show = (hash, scroll = false) => {
     const destination = resolve(hash) || resolve('#guide-0');
     chapters.forEach(chapter => { chapter.hidden = chapter !== destination.chapter; });
+    // The first-paint selector must not keep hiding chapters after navigation.
+    document.documentElement.removeAttribute("data-an-chapter");
     select.value = destination.chapter.dataset.studyChapter;
     status.textContent = select.selectedOptions[0].textContent;
     current = destination;

@@ -4,8 +4,8 @@ test('QUARTET study guide opens from N3 with translated practice texts and mobil
   await page.goto('/n3.html');
   await page.locator('[data-track="quartet-study"]').click();
   await expect(page.locator('#study-chapter-select option')).toHaveCount(8);
-  await expect(page.locator('.sentence-note')).toHaveCount(125);
-  await expect(page.locator('.sentence')).toHaveCount(168);
+  await expect(page.locator('.sentence-note')).toHaveCount(304);
+  await expect(page.locator('.sentence')).toHaveCount(347);
   await expect(page.locator('.dialogue-meaning')).toHaveCount(27);
   await expect(page.locator('#aponarLanguageButton')).toBeVisible();
   for (let chapter = 0; chapter < 8; chapter++) {
@@ -17,7 +17,7 @@ test('QUARTET study guide opens from N3 with translated practice texts and mobil
   await page.getByLabel('অধ্যায় বেছে নিন').selectOption('3');
   await page.locator('#guide-3').getByRole('link', { name: /^Reading Lab/ }).click();
   await expect(page).toHaveURL(/#guide-3-part-6$/);
-  await expect(page.locator('#guide-3 .sentence-note')).toHaveCount(5);
+  await expect(page.locator('#guide-3 .sentence-note')).toHaveCount(57);
   expect(await page.locator('#guide-3 .sentence .jp ruby rt').count()).toBeGreaterThan(0);
   await page.reload();
   await expect(page.locator('#guide-3')).toBeVisible();
