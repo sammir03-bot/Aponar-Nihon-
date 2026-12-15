@@ -1,4 +1,7 @@
-/* Aponar Nihon service-worker base v28 (2026-11-21, Run 13 cache flush).
+/* N3 HOME KYOTO (2026-12-15): cache names bumped v63 -> v64 — N3 hub
+   replaced by the user-approved Kyoto x Tokyo design (14 languages,
+   real logo); precache pins the new page CSS/JS.
+   Aponar Nihon service-worker base v28 (2026-11-21, Run 13 cache flush).
    Cache names bumped v36 -> v37 so the activate handler deletes every
    v36 cache (which could hold pre-Run-10 i18n JS), and the precache
    list now pins the i18n assets at ?v=20261121.1.
@@ -39,8 +42,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v63";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v63";
+const STATIC_CACHE = "aponar-nihon-static-v64";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v64";
 
 const STATIC_ASSETS = [
   "/",
@@ -58,6 +61,8 @@ const STATIC_ASSETS = [
   "/n5.html",
   "/n4.html",
   "/n3.html",
+  "/assets/css/n3-home-kyoto.css?v=20261215.1",
+  "/assets/js/n3-home-kyoto.js?v=20261215.1",
   "/quiz.html",
   "/interview.html",
   "/japan-life.html",
