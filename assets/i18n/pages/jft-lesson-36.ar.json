@@ -3,12 +3,16 @@
   "targetLanguage": "ar",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (343 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1039 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — العلاقات الإنسانية 2: الاعتذار وعرض المساعدة | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: الاعتذار، التعبير عن التعازي، تقديم المساعدة وقول كلمات طيبة — القواعد، 30 كلمة، حوار وتمارين."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -32,7 +36,7 @@
     },
     {
       "source": "আগে এই বাক্যগুলো শিখুন",
-      "target": "ate these sentences first"
+      "target": "تعلّموا هذه الجمل أولاً"
     },
     {
       "source": "ক্ষমা চাওয়া ও সাহায্যের প্রস্তাবের সময় লাগবে এমন বাক্য।",
@@ -144,7 +148,7 @@
     },
     {
       "source": "です বলবেন।",
-      "target": "です."
+      "target": "です قل."
     },
     {
       "source": "জানালা খুলে দেব কি?",
@@ -500,7 +504,7 @@
     },
     {
       "source": "উত্তর: C.",
-      "target": ": C."
+      "target": "الإجابة: C."
     },
     {
       "source": "কাজের জায়গা ও বড় ভুলে এই রূপ ব্যবহার হয়।",
@@ -532,7 +536,7 @@
     },
     {
       "source": "উত্তর: B. お",
-      "target": ": B. お"
+      "target": "الإجابة: B. お"
     },
     {
       "source": "প্রস্তাব গ্রহণ করতে お",
@@ -540,7 +544,7 @@
     },
     {
       "source": "いします বলা হয়।",
-      "target": "いします."
+      "target": "いします يُقال."
     },
     {
       "source": "১০. てしまいました কখন ব্যবহার হয়?",
@@ -559,16 +563,20 @@
       "target": "يوضع في أحداث كارتكاب خطأ أو فقدان شيء."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "الخطوة التالية Elementary 2 (Lesson 37–54) ما زالت قيد الإعداد، لذا لا يُعطى رابطها في هذه اللحظة. وحتى ذلك الحين عد إلى صفحة JFT الرئيسية وراجع Lesson 34–36، وحاول إجراء محادثة حقيقية بعبارات الاعتذار والعرض التي تعلمتها اليوم."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "بدأت الخطوة التالية Elementary 2 — دروس عن الأشخاص من حولي بدءاً من Lesson 37. حاول اليوم إجراء حوار حقيقي باستخدام جمل الاعتذار والعرض التي تعلمتها."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "الدرس السابق: Lesson 35"
     },
     {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "الدرس التالي: Lesson 37"
+    },
+    {
       "source": "JFT হোমে ফিরুন",
-      "target": "عودوا إلى الوطن"
+      "target": "العودة إلى الرئيسية JFT"
     },
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 36।",

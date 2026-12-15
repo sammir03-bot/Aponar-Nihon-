@@ -3,12 +3,16 @@
   "targetLanguage": "ja",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — 人との関係2：謝ることと手伝うと言ってあげること | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36：謝罪、お悔やみ、助けの申し出、褒め言葉 — 文法、単語30、会話、練習問題。"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -400,7 +404,7 @@
     },
     {
       "source": "অনুশীলনী — ১০টি প্রশ্ন",
-      "target": "練習 十つの質問"
+      "target": "練習問題 — 10問"
     },
     {
       "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
@@ -559,12 +563,16 @@
       "target": "間違えたことや、なくしたことのようなときに使います。"
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "次のElementary 2（Lesson 37–54）はまだ作っています。ですから、今はそのリンクを出しません。その間、JFTのホームに戻ってLesson 34–36を復習してください。そして今日、勉強した謝る文と手伝うと言ってあげる文で、本当の会話をしてみてください。"
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "次のステップ Elementary 2 が始まりました — Lesson 37 から私の周りの人々についてのレッスン。今日学んだ謝罪と申し出の文で、本当の会話をしてみましょう。"
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "前のLesson：Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "次のレッスン：Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",

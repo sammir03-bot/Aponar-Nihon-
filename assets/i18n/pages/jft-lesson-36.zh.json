@@ -3,12 +3,16 @@
   "targetLanguage": "zh",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (348 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (989 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — 人际关系 2：道歉和提出帮助 | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36：道歉、表示哀悼、提供帮助及说好话 — 语法、30 个单词、会话及练习。"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -16,7 +20,7 @@
     },
     {
       "source": "JFT হোম",
-      "target": "在家"
+      "target": "JFT 首页"
     },
     {
       "source": "হোম",
@@ -144,7 +148,7 @@
     },
     {
       "source": "です বলবেন।",
-      "target": "です。"
+      "target": "です 请说。"
     },
     {
       "source": "জানালা খুলে দেব কি?",
@@ -532,7 +536,7 @@
     },
     {
       "source": "উত্তর: B. お",
-      "target": "答案:B."
+      "target": "答案：B. お"
     },
     {
       "source": "প্রস্তাব গ্রহণ করতে お",
@@ -540,7 +544,7 @@
     },
     {
       "source": "いします বলা হয়।",
-      "target": "いします。"
+      "target": "いします 这么说。"
     },
     {
       "source": "১০. てしまいました কখন ব্যবহার হয়?",
@@ -559,16 +563,20 @@
       "target": "用于犯错误或弄丢东西这样的事情。"
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "下一步 Elementary 2 (Lesson 37–54) 还在制作中，所以现在不提供它的链接。在此期间，请回到 JFT 首页，复习 Lesson 34–36，并试着用今天学到的道歉和提议的句子进行一次真正的会话。"
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "下一步 Elementary 2 已开始 — 从 Lesson 37 开始学习关于我周围的人。请尝试用今天学的道歉和提议句型进行真实的会话。"
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "上一课：Lesson 35"
     },
     {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "下一课：Lesson 37"
+    },
+    {
       "source": "JFT হোমে ফিরুন",
-      "target": "返回家."
+      "target": "返回 JFT 首页"
     },
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 36।",

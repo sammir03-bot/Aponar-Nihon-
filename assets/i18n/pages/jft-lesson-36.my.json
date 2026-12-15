@@ -3,12 +3,16 @@
   "targetLanguage": "my",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (351 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1016 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — လူမှုဆက်ဆံရေး 2: တောင်းပန်ခြင်းနှင့် အကူအညီ ကမ်းလှမ်းခြင်း | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: တောင်းပန်ခြင်း၊ နောင်တဖော်ပြခြင်း၊ အကူအညီကမ်းလှမ်းခြင်းနှင့် ကောင်းသောခံစားချက် ပြောခြင်း — သဒ္ဒါ၊ စကားလုံး 30၊ စကားပြောနှင့် လေ့ကျင့်ခန်း။"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -80,7 +84,7 @@
     },
     {
       "source": "গঠন ১",
-      "target": "ဖွဲ့စည်းပုံ ၁"
+      "target": "ဖွဲ့စည်းပုံ 1"
     },
     {
       "source": "কারণসহ ক্ষমা — てすみません",
@@ -104,7 +108,7 @@
     },
     {
       "source": "গঠন ২",
-      "target": "ဖွဲ့စည်းမှု ၂"
+      "target": "ဖွဲ့စည်းပုံ 2"
     },
     {
       "source": "অনুশোচনা — てしまって…",
@@ -128,7 +132,7 @@
     },
     {
       "source": "গঠন ৩",
-      "target": "ဖွဲ့စည်းပုံ ၃"
+      "target": "ဖွဲ့စည်းပုံ 3"
     },
     {
       "source": "প্রস্তাব দেওয়া — ましょうか",
@@ -160,7 +164,7 @@
     },
     {
       "source": "গঠন ৪",
-      "target": "ဖွဲ့စည်းပုံ ၄"
+      "target": "ဖွဲ့စည်းပုံ 4"
     },
     {
       "source": "সাহায্যের প্রস্তাব — てあげましょうか",
@@ -180,7 +184,7 @@
     },
     {
       "source": "গঠন ৫",
-      "target": "ဖွဲ့စည်းပုံ ၅"
+      "target": "ဖွဲ့စည်းပုံ 5"
     },
     {
       "source": "ভালো লাগা প্রকাশ — てよかったです",
@@ -208,7 +212,7 @@
     },
     {
       "source": "শব্দ — ৩০টি",
-      "target": "စကားလုံး ၃၀"
+      "target": "ဝေါဟာရ — 30 လုံး"
     },
     {
       "source": "ক্ষমা, ভুল আর সাহায্যের শব্দ।",
@@ -400,7 +404,7 @@
     },
     {
       "source": "অনুশীলনী — ১০টি প্রশ্ন",
-      "target": "လေ့ကျင့်ခန်း ၁၀ မေးခွန်း"
+      "target": "လေ့ကျင့်ခန်း — မေးခွန်း 10 ခု"
     },
     {
       "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
@@ -559,12 +563,16 @@
       "target": "အမှား လုပ်မိခြင်း သို့မဟုတ် ပျောက်ဆုံးခြင်းလို ဖြစ်ရပ်မှာ လိုက်ပါတယ်။"
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "နောက်အဆင့် Elementary 2 (Lesson 37–54) က အခု ပြင်ဆင်နေတုန်းပါ၊ ဒါကြောင့် ဒီအချိန်မှာ ၎င်းရဲ့ လင့်ခ်ကို မပေးထားပါဘူး။ အဲဒီအထိ JFT ပင်မစာမျက်နှာကို ပြန်သွားပြီး Lesson 34–36 ကို ပြန်လေ့ကျင့်ပါ၊ ဒီနေ့ သင်ခဲ့တဲ့ တောင်းပန်ခြင်းနှင့် ကမ်းလှမ်းခြင်း စာကြောင်းများဖြင့် တကယ့် စကားပြောခန်း တစ်ခု လုပ်ကြည့်ပါ။"
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "နောက်အဆင့် Elementary 2 စတင်ပါပြီ — Lesson 37 မှစ၍ ကျွန်ုပ်၏ပတ်ဝန်းကျင်မှ လူများအကြောင်း သင်ခန်းစာ။ ယနေ့သင်ယူခဲ့သော တောင်းပန်ခြင်းနှင့် ကမ်းလှမ်းခြင်း ဝါကျများဖြင့် တကယ့်စကားပြောဆိုမှု တစ်ခုလုပ်ရန် ကြိုးစားပါ။"
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "အရင်သင်ခန်းစာ: Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "နောက်သင်ခန်းစာ: Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",

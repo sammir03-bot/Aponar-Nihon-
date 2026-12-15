@@ -3,12 +3,16 @@
   "targetLanguage": "id",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — Hubungan Antarmanusia 2: Meminta Maaf dan Menawarkan Bantuan | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: Meminta maaf, mengungkapkan belasungkawa, menawarkan bantuan, dan mengatakan hal yang menyenangkan — tata bahasa, 30 kata, dialog, dan latihan."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -32,7 +36,7 @@
     },
     {
       "source": "আগে এই বাক্যগুলো শিখুন",
-      "target": "idididididididididididididididididididid"
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
     },
     {
       "source": "ক্ষমা চাওয়া ও সাহায্যের প্রস্তাবের সময় লাগবে এমন বাক্য।",
@@ -559,16 +563,20 @@
       "target": "Ini diletakkan pada kejadian seperti melakukan kesalahan atau menghilangkan."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "Langkah berikutnya, Elementary 2 (Lesson 37–54), masih dibuat, jadi saat ini tautannya tidak diberikan. Sampai saat itu, kembalilah ke beranda JFT dan ulangi Lesson 34–36, dan cobalah melakukan percakapan sungguhan dengan kalimat meminta maaf dan menawarkan yang dipelajari hari ini."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "Tahap selanjutnya Elementary 2 telah dimulai — pelajaran tentang manusia di sekitar mulai dari Lesson 37. Cobalah percakapan nyata menggunakan kalimat meminta maaf dan menawarkan yang dipelajari hari ini."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "Pelajaran sebelumnya: Lesson 35"
     },
     {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "Pelajaran selanjutnya: Lesson 37"
+    },
+    {
       "source": "JFT হোমে ফিরুন",
-      "target": "Kembalilah ke rumah."
+      "target": "Kembali ke beranda JFT"
     },
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 36।",

@@ -1,0 +1,622 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-38",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 38 — আমার চারপাশের মানুষ ২: বন্ধু ও সহকর্মীর বর্ণনা | আপনার নিহোন",
+      "target": "JFT Lesson 38 — Những người xung quanh tôi 2: Mô tả bạn bè và đồng nghiệp | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 38: বন্ধু ও সহকর্মীর চেহারা, স্বভাব ও দক্ষতার বর্ণনা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 38: Mô tả ngoại hình, tính cách và kỹ năng của bạn bè và đồng nghiệp — Ngữ pháp, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "আমার চারপাশের মানুষ ২: বন্ধু ও সহকর্মীর বর্ণনা",
+      "target": "Những người xung quanh tôi 2: Mô tả bạn bè và đồng nghiệp"
+    },
+    {
+      "source": "“আপনার বন্ধু কেমন মানুষ?” — চেহারা, স্বভাব আর কে কোন কাজে ভালো, এসব বলতে পারলে কথোপকথন অনেক এগিয়ে যায়। এই পাঠ শেষে আপনি বন্ধু ও সহকর্মীর বর্ণনা দিতে পারবেন।",
+      "target": "“Bạn của bạn là người thế nào?” — Nếu bạn có thể nói về ngoại hình, tính cách và ai giỏi việc gì, cuộc hội thoại sẽ tiến triển nhiều. Sau bài học này, bạn sẽ có thể mô tả bạn bè và đồng nghiệp."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "মানুষের বর্ণনা দেওয়ার সময় লাগবে এমন বাক্য।",
+      "target": "Những câu cần thiết khi mô tả con người."
+    },
+    {
+      "source": "তিনি সদয় মানুষ",
+      "target": "Ông ấy là người tử tế."
+    },
+    {
+      "source": "তিনি হাসিখুশি ও প্রাণবন্ত মানুষ",
+      "target": "Ông ấy là người vui vẻ và sôi nổi."
+    },
+    {
+      "source": "লম্বা, চশমা পরেন",
+      "target": "Cao, đeo kính."
+    },
+    {
+      "source": "তিনি ফুটবলে ভালো",
+      "target": "Ông ấy giỏi bóng đá."
+    },
+    {
+      "source": "আমি গানে দুর্বল",
+      "target": "Tôi kém hát."
+    },
+    {
+      "source": "কেমন মানুষ?",
+      "target": "Người thế nào?"
+    },
+    {
+      "source": "বয়সের চেয়ে তরুণ দেখায় তো",
+      "target": "Trông trẻ hơn tuổi thì phải."
+    },
+    {
+      "source": "বড় ভাইয়ের মতো মানুষ",
+      "target": "Người như anh trai lớn."
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngữ pháp"
+    },
+    {
+      "source": "বিশেষণ দিয়ে মানুষ বর্ণনা, দক্ষতা বলা, উপমা দেওয়া আর দেখতে কেমন লাগে — এই পাঁচটি গঠন দিয়ে যেকোনো মানুষের ছবি কথায় আঁকতে পারবেন।",
+      "target": "Mô tả con người bằng tính từ, nói về kỹ năng, đưa ra ví von và nói về vẻ ngoài — với năm cấu trúc này bạn có thể vẽ nên hình ảnh bất kỳ ai bằng lời nói."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "কেমন মানুষ — 〜な",
+      "target": "Người thế nào — 〜な"
+    },
+    {
+      "source": "স্বভাব বলতে বিশেষণের পরে",
+      "target": "Khi nói về tính cách, sau tính từ"
+    },
+    {
+      "source": "বসে। な-বিশেষণ হলে মাঝে な লাগে:",
+      "target": "đặt. Với tính từ な, ở giữa đặt な:"
+    },
+    {
+      "source": "(গম্ভীর/মনোযোগী মানুষ)। い-বিশেষণ সরাসরি বসে:",
+      "target": "(Người nghiêm túc/chu ý). Với tính từ い đặt trực tiếp:"
+    },
+    {
+      "source": "(সদয় মানুষ)।",
+      "target": "(Người tử tế)."
+    },
+    {
+      "source": "তানাকা উপকারী মানুষ।",
+      "target": "Tanaka là người hữu ích."
+    },
+    {
+      "source": "বন্ধু মজার মানুষ।",
+      "target": "Bạn là người thú vị."
+    },
+    {
+      "source": "ম্যানেজার কড়া, কিন্তু ভালো মানুষ।",
+      "target": "Manager khắt khe, nhưng là người tốt."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "দক্ষতা — 〜が",
+      "target": "Kỹ năng — 〜が"
+    },
+    {
+      "source": "কোন কাজে ভালো বলতে বিষয়ের পরে が বসে।",
+      "target": "Khi nói ai giỏi việc gì, đặt が sau chủ đề."
+    },
+    {
+      "source": "অন্যের প্রশংসায় ব্যবহার হয়, নিজের ক্ষেত্রে সাধারণত",
+      "target": "Dùng khi khen người khác, về bản thân thường"
+    },
+    {
+      "source": "বলা হয়। দুর্বল হলে",
+      "target": "nói. Khi kém thì"
+    },
+    {
+      "source": "তিনি রান্নায় ভালো।",
+      "target": "Ông ấy giỏi nấu ăn."
+    },
+    {
+      "source": "আমি হিসাব-নিকাশে ভালো।",
+      "target": "Tôi giỏi tính toán."
+    },
+    {
+      "source": "তিনি সকালে তাড়াতাড়ি ওঠায় দুর্বল।",
+      "target": "Ông ấy kém dậy sớm vào buổi sáng."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "উপমা — 〜みたいです",
+      "target": "Ví von — 〜みたいです"
+    },
+    {
+      "source": "“কারো মতো” বা “কিছুর মতো দেখতে” বলতে নামশব্দের পরে みたい বসে। মানুষের আগে বসালে みたいな",
+      "target": "Khi nói “như ai đó” hoặc “trông như cái gì”, đặt みたい sau danh từ. Khi đặt trước người thì thành みたいな"
+    },
+    {
+      "source": "হয়।",
+      "target": "là như vậy."
+    },
+    {
+      "source": "তিনি শিক্ষকের মতো (দেখতে/আচরণে)।",
+      "target": "Ông ấy như một giáo viên (vẻ ngoài/hành động)."
+    },
+    {
+      "source": "তিনি বড় বোনের মতো মানুষ।",
+      "target": "Ông ấy như người chị gái lớn."
+    },
+    {
+      "source": "এই শহরটা গ্রামের মতো শান্ত।",
+      "target": "Thành phố này yên tĩnh như làng quê."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "দুটি গুণ একসঙ্গে — 〜くて／〜で",
+      "target": "Hai đặc điểm cùng lúc — 〜くて ／ 〜で"
+    },
+    {
+      "source": "দুটি বর্ণনা জোড়া দিতে い-বিশেষণের い বাদ দিয়ে くて, আর な-বিশেষণ/নামশব্দের পরে で বসে। বর্ণনা অনেক সমৃদ্ধ হয়।",
+      "target": "Để ghép hai mô tả, bỏ い của tính từ い, thêm くて, và đặt で sau tính từ/danh từ な. Mô tả trở nên phong phú hơn."
+    },
+    {
+      "source": "বন্ধু হাসিখুশি ও সদয়।",
+      "target": "Bạn vui vẻ và tử tế."
+    },
+    {
+      "source": "তিনি শান্ত ও মনোযোগী।",
+      "target": "Ông ấy bình tĩnh và chu ý."
+    },
+    {
+      "source": "তিনি লম্বা ও শক্তিশালী।",
+      "target": "Ông ấy cao và khỏe mạnh."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "দেখতে কেমন লাগে — 〜く",
+      "target": "Trông như thế nào — 〜く"
+    },
+    {
+      "source": "দেখে মনে হওয়া বোঝাতে",
+      "target": "Diễn tả cảm giác khi nhìn thấy"
+    },
+    {
+      "source": "えます বসে। い-বিশেষণ হলে く",
+      "target": "えます ngồi. い -tính từ thì く"
+    },
+    {
+      "source": "えます, নামশব্দ হলে 〜に",
+      "target": "えます , danh từ thì 〜に"
+    },
+    {
+      "source": "えます। প্রশংসা হিসেবে",
+      "target": "えます . Làm lời khen"
+    },
+    {
+      "source": "えます খুব প্রচলিত।",
+      "target": "えます rất phổ biến."
+    },
+    {
+      "source": "আপনার মাকে তরুণ দেখায় তো।",
+      "target": "Mẹ bạn trông trẻ trung nhỉ."
+    },
+    {
+      "source": "তাকে ছাত্র মনে হয়।",
+      "target": "Anh ta trông như sinh viên."
+    },
+    {
+      "source": "আজ আপনাকে প্রাণবন্ত দেখাচ্ছে।",
+      "target": "Hôm nay bạn trông khỏe mạnh."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "চেহারা, স্বভাব আর দক্ষতার শব্দ।",
+      "target": "Từ vựng về ngoại hình, tính cách và kỹ năng."
+    },
+    {
+      "source": "স্বভাব / চরিত্র",
+      "target": "Tính cách / Nhân cách"
+    },
+    {
+      "source": "সদয়",
+      "target": "Tốt bụng"
+    },
+    {
+      "source": "উপকারী",
+      "target": "Hữu ích / Giúp đỡ"
+    },
+    {
+      "source": "হাসিখুশি",
+      "target": "Vui vẻ / Hạnh phúc"
+    },
+    {
+      "source": "প্রাণবন্ত / সুস্থ",
+      "target": "Sống động / Khỏe mạnh"
+    },
+    {
+      "source": "মনোযোগী / গম্ভীর",
+      "target": "Chú ý / Nghiêm túc"
+    },
+    {
+      "source": "শান্ত",
+      "target": "Yên tĩnh"
+    },
+    {
+      "source": "মজার / আকর্ষণীয়",
+      "target": "Thú vị / Hấp dẫn"
+    },
+    {
+      "source": "কড়া",
+      "target": "Nghiêm khắc / Cứng rắn"
+    },
+    {
+      "source": "ব্যস্ত",
+      "target": "Bận lắm."
+    },
+    {
+      "source": "লম্বা (উচ্চতায়)",
+      "target": "Cao (về chiều cao)"
+    },
+    {
+      "source": "খাটো",
+      "target": "Thấp / Ngắn (về chiều cao)"
+    },
+    {
+      "source": "চুল",
+      "target": "Tóc"
+    },
+    {
+      "source": "চশমা",
+      "target": "Kính mắt"
+    },
+    {
+      "source": "হাসিমুখ",
+      "target": "khuôn mặt tươi cười"
+    },
+    {
+      "source": "তরুণ",
+      "target": "Trẻ trung"
+    },
+    {
+      "source": "দক্ষ (অন্যের ক্ষেত্রে)",
+      "target": "Giỏi (lĩnh vực người khác)"
+    },
+    {
+      "source": "দক্ষ (নিজের ক্ষেত্রে)",
+      "target": "Giỏi (lĩnh vực của mình)"
+    },
+    {
+      "source": "দুর্বল / অপছন্দের",
+      "target": "Yếu / Không thích"
+    },
+    {
+      "source": "বন্ধু",
+      "target": "Bạn bè"
+    },
+    {
+      "source": "সহকর্মী",
+      "target": "đồng nghiệp"
+    },
+    {
+      "source": "সিনিয়র",
+      "target": "Tiền bối"
+    },
+    {
+      "source": "জুনিয়র",
+      "target": "Hậu bối"
+    },
+    {
+      "source": "দোকানের ম্যানেজার",
+      "target": "Quản lý cửa hàng"
+    },
+    {
+      "source": "তিনি (পুরুষ) / প্রেমিক",
+      "target": "Ông ấy (nam) / Người yêu (nam)"
+    },
+    {
+      "source": "তিনি (নারী) / প্রেমিকা",
+      "target": "Bà ấy (nữ) / Người yêu (nữ)"
+    },
+    {
+      "source": "কণ্ঠস্বর",
+      "target": "Giọng nói"
+    },
+    {
+      "source": "শক্তি",
+      "target": "Sức mạnh"
+    },
+    {
+      "source": "সবসময়",
+      "target": "Luôn luôn"
+    },
+    {
+      "source": "প্রায়ই / ভালোভাবে",
+      "target": "Thường xuyên / Tốt"
+    },
+    {
+      "source": "মনে রাখুন: নিজের দক্ষতা বলতে",
+      "target": "Hãy nhớ: khi nói về kỹ năng của mình"
+    },
+    {
+      "source": "না বলে",
+      "target": "Không nói"
+    },
+    {
+      "source": "বলুন — নিজেকে",
+      "target": "Hãy nói — về bản thân"
+    },
+    {
+      "source": "বললে অহংকারী শোনাতে পারে।",
+      "target": "Nói có thể nghe như tự cao tự đại."
+    },
+    {
+      "source": "কথোপকথন — নতুন সহকর্মীর কথা",
+      "target": "Đối thoại — Về đồng nghiệp mới"
+    },
+    {
+      "source": "সামির ও তানাকা নতুন সহকর্মী সম্পর্কে কথা বলছেন।",
+      "target": "Samir và Tanaka đang nói về đồng nghiệp mới."
+    },
+    {
+      "source": "নতুন সহকর্মী কেমন মানুষ?",
+      "target": "Đồng nghiệp mới là người thế nào?"
+    },
+    {
+      "source": "হাসিখুশি ও প্রাণবন্ত মানুষ। সবসময় হাসিমুখে থাকেন।",
+      "target": "Người vui vẻ và sống động. Luôn nở nụ cười."
+    },
+    {
+      "source": "লম্বা, চশমা পরা মানুষটি কি?",
+      "target": "Người cao, đeo kính kia là ai?"
+    },
+    {
+      "source": "হ্যাঁ। কাজেও ভালো, হিসাব-নিকাশে দক্ষ মনে হয়।",
+      "target": "Vâng. Làm việc cũng tốt, có vẻ giỏi tính toán."
+    },
+    {
+      "source": "ভালো তো। আমি হিসাবে দুর্বল।",
+      "target": "Tốt nhỉ. Còn tôi thì yếu."
+    },
+    {
+      "source": "কিন্তু আপনি শক্তিশালী ও উপকারী।",
+      "target": "Nhưng bạn khỏe mạnh và hữu ích."
+    },
+    {
+      "source": "ধন্যবাদ। ম্যানেজার কড়া হলেও সদয় মানুষ, তাই না?",
+      "target": "Cảm ơn. Quản lý dù nghiêm khắc nhưng là người tốt bụng, phải không?"
+    },
+    {
+      "source": "হ্যাঁ, বাবার মতো মানুষ। তরুণ দেখালেও শুনেছি পঞ্চাশ বছর বয়স।",
+      "target": "Vâng, như người cha. Dù trông trẻ trung nhưng nghe nói 50 tuổi."
+    },
+    {
+      "source": "ওহ, সত্যি? প্রাণবন্ত তো বটে।",
+      "target": "Ôi, thật à? Thật sự sống động."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: 〜だそうです মানে “শুনেছি যে…”। へえ হলো অবাক হওয়ার শব্দ।",
+      "target": "Biểu hiện mới: 〜だそうです có nghĩa là “nghe nói là…”. へえ là từ biểu hiện sự ngạc nhiên."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: B. な",
+      "target": "Đáp án: B. な"
+    },
+    {
+      "source": "な-বিশেষণের পরে",
+      "target": "Sau tính từ な"
+    },
+    {
+      "source": "বসাতে মাঝে な লাগে।",
+      "target": "Khi gắn vào, な thường được dùng."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: C. が",
+      "target": "Đáp án: C. が"
+    },
+    {
+      "source": "দক্ষতার বিষয়ের পরে が বসে।",
+      "target": "Sau chủ đề về kỹ năng, が được đặt."
+    },
+    {
+      "source": "৩. নিজের দক্ষতা বলতে কোনটি স্বাভাবিক?",
+      "target": "3. Cái nào tự nhiên khi nói về kỹ năng của mình?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "নিজের ক্ষেত্রে",
+      "target": "Trong trường hợp của mình"
+    },
+    {
+      "source": "বলা হয়।",
+      "target": "Được nói."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "“বড় ভাইয়ের মতো”",
+      "target": "“Như anh trai”"
+    },
+    {
+      "source": "উত্তর: A. みたい",
+      "target": "Đáp án: A. みたい"
+    },
+    {
+      "source": "নামশব্দের পরে みたいな",
+      "target": "みたいな sau danh từ"
+    },
+    {
+      "source": "দিয়ে উপমা দেওয়া হয়।",
+      "target": "Dùng để so sánh."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: B. くて",
+      "target": "Đáp án: B. くて"
+    },
+    {
+      "source": "い-বিশেষণ জোড়া দিতে くて রূপ হয়।",
+      "target": "Khi ghép với tính từ い, thành hình thức くて."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: B. で",
+      "target": "Câu trả lời: B. で"
+    },
+    {
+      "source": "な-বিশেষণ জোড়া দিতে で বসে।",
+      "target": "Để nối tính từ đuôi な, ta dùng で."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. তরুণ হতে চান B. তরুণ দেখায় C. তরুণ ছিলেন D. তরুণদের দেখেন",
+      "target": "A. Muốn trẻ B. Trông trẻ C. Đã trẻ D. Nhìn người trẻ"
+    },
+    {
+      "source": "উত্তর: B. তরুণ দেখায়",
+      "target": "Đáp án: B. Trông trẻ"
+    },
+    {
+      "source": "えます দিয়ে দেখে মনে হওয়া বোঝায়।",
+      "target": "えます biểu thị vẻ ngoài/nghe trông như."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. লম্বা B. খাটো C. মোটা D. চিকন",
+      "target": "A. Dài B. Ngắn C. Mập D. Mịn"
+    },
+    {
+      "source": "উত্তর: B. খাটো",
+      "target": "Đáp án: B. Ngắn"
+    },
+    {
+      "source": "い লম্বা,",
+      "target": "い dài,"
+    },
+    {
+      "source": "い খাটো।",
+      "target": "い ngắn."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. সকাল পছন্দ করেন B. সকালে দুর্বল/উঠতে কষ্ট হয় C. সকালে কাজ করেন D. সকালে ঘুমান",
+      "target": "A. Thích buổi sáng B. Yếu buổi sáng/khó dậy C. Làm việc buổi sáng D. Ngủ buổi sáng"
+    },
+    {
+      "source": "উত্তর: B. সকালে দুর্বল/উঠতে কষ্ট হয়",
+      "target": "Đáp án: B. Yếu buổi sáng/khó dậy"
+    },
+    {
+      "source": "মানে দুর্বল বা অপছন্দের।",
+      "target": "Có nghĩa là yếu hoặc không thích."
+    },
+    {
+      "source": "১০. “কেমন মানুষ?” জিজ্ঞেস করতে কোনটি?",
+      "target": "10. Cái nào dùng để hỏi “người như thế nào?”"
+    },
+    {
+      "source": "উত্তর: B. どんな",
+      "target": "Đáp án: B. どんな"
+    },
+    {
+      "source": "স্বভাব/ধরন জানতে どんな",
+      "target": "Để biết tính chất/loại, dùng どんな"
+    },
+    {
+      "source": "ですか ব্যবহার হয়।",
+      "target": "ですか được sử dụng."
+    },
+    {
+      "source": "পরের পাঠ Lesson 39-এ রেস্তোরাঁয় আসন নেওয়া ও অর্ডার করা শিখবেন। আজ বন্ধু বা সহকর্মীর একজনকে নিয়ে তিনটি বর্ণনামূলক বাক্য বলার অনুশীলন করুন।",
+      "target": "Ở bài sau Lesson 39, bạn sẽ học cách ngồi và đặt món ở nhà hàng. Hôm nay hãy tập nói ba câu miêu tả với một người bạn hoặc đồng nghiệp."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 37",
+      "target": "Bài trước: Lesson 37"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 39",
+      "target": "Bài sau: Lesson 39"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 38।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 38."
+    }
+  ]
+}

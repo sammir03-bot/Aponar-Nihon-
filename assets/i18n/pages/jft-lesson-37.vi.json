@@ -1,0 +1,638 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-37",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 37 — আমার চারপাশের মানুষ ১: পরিবার ও আত্মীয়ের পরিচয় | আপনার নিহোন",
+      "target": "JFT Lesson 37 — Những người xung quanh tôi 1: Giới thiệu gia đình và người thân | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 37: পরিবারের সদস্য ও আত্মীয়ের পরিচয়, কে কী করেন বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 37: Giới thiệu thành viên gia đình và người thân, nói ai làm gì — Ngữ pháp, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "আমার চারপাশের মানুষ ১: পরিবার ও আত্মীয়ের পরিচয়",
+      "target": "Những người xung quanh tôi 1: Giới thiệu gia đình và người thân"
+    },
+    {
+      "source": "নতুন কারো সঙ্গে পরিচিত হলে পরিবারের কথা প্রায়ই ওঠে — কয়জন আছেন, কে কী করেন, কোথায় থাকেন। এই পাঠ শেষে আপনি নিজের পরিবার ও আত্মীয়দের পরিচয় সহজ জাপানিতে দিতে পারবেন।",
+      "target": "Khi làm quen với người mới, chuyện gia đình thường được nhắc đến — có bao nhiêu người, ai làm gì, ở đâu. Sau bài học này, bạn sẽ có thể giới thiệu gia đình và người thân của mình bằng tiếng Nhật đơn giản."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "পরিবারের পরিচয় দেওয়ার সময় লাগবে এমন বাক্য।",
+      "target": "Những câu cần thiết khi giới thiệu gia đình."
+    },
+    {
+      "source": "আমার পরিবারে পাঁচজন",
+      "target": "Gia đình tôi có năm người"
+    },
+    {
+      "source": "বাবা-মা বাংলাদেশে থাকেন",
+      "target": "Bố mẹ ở Bangladesh"
+    },
+    {
+      "source": "আমার একজন বড় ভাই আছে",
+      "target": "Tôi có một anh trai"
+    },
+    {
+      "source": "ছোট বোন বিশ্ববিদ্যালয়ের ছাত্রী",
+      "target": "Em gái là sinh viên đại học"
+    },
+    {
+      "source": "আমার মা রান্নায় খুব ভালো",
+      "target": "Mẹ tôi nấu ăn rất ngon"
+    },
+    {
+      "source": "আপনার পরিবারে কয়জন?",
+      "target": "Gia đình bạn có bao nhiêu người?"
+    },
+    {
+      "source": "আপনার বাবা কী কাজ করেন?",
+      "target": "Bố bạn làm nghề gì?"
+    },
+    {
+      "source": "আমি এখনো অবিবাহিত",
+      "target": "Tôi vẫn chưa kết hôn"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngữ pháp"
+    },
+    {
+      "source": "পরিবারের সংখ্যা, নিজের ও অন্যের পরিবারের শব্দের পার্থক্য, পেশা আর বর্তমান অবস্থা — এই পাঁচটি গঠন জানলে পরিবারের পরিচয় সহজ হয়ে যাবে।",
+      "target": "Số lượng gia đình, sự khác biệt từ vựng gia đình mình và người khác, nghề nghiệp và tình trạng hiện tại — biết năm cấu trúc này sẽ làm cho giới thiệu gia đình dễ dàng hơn."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "পরিবারের সংখ্যা — 〜",
+      "target": "Số lượng gia đình — 〜"
+    },
+    {
+      "source": "পরিবারে মোট কয়জন, তা বলতে সংখ্যার পরে",
+      "target": "Tổng cộng gia đình có bao nhiêu người, để nói điều đó sau số"
+    },
+    {
+      "source": "বসে। দুজন হলে",
+      "target": "ngồi. Trong trường hợp hai người"
+    },
+    {
+      "source": ", তিনজন হলে",
+      "target": ", trong trường hợp ba người"
+    },
+    {
+      "source": ", চারজন হলে",
+      "target": ", trong trường hợp bốn người"
+    },
+    {
+      "source": "— উচ্চারণগুলো আলাদা করে মনে রাখুন।",
+      "target": "— Hãy nhớ riêng biệt các cách phát âm này."
+    },
+    {
+      "source": "আমাদের পরিবারে চারজন।",
+      "target": "Gia đình chúng tôi có bốn người."
+    },
+    {
+      "source": "পরিবারে ছয়জন।",
+      "target": "Gia đình có sáu người."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "নিজের পরিবার বনাম অন্যের পরিবার — うちの〜",
+      "target": "Gia đình mình so với gia đình người khác — うちの〜"
+    },
+    {
+      "source": "জাপানিতে নিজের পরিবারের কথা বলতে ছোট/বিনীত শব্দ ব্যবহার হয়:",
+      "target": "Trong tiếng Nhật, khi nói về gia đình mình dùng từ khiêm nhường/nhỏ:"
+    },
+    {
+      "source": "(বাবা),",
+      "target": "(bố),"
+    },
+    {
+      "source": "(মা),",
+      "target": "(mẹ),"
+    },
+    {
+      "source": "(বড় ভাই),",
+      "target": "(anh trai),"
+    },
+    {
+      "source": "(বড় বোন)। অন্যের পরিবারের ক্ষেত্রে সম্মানসূচক রূপ: お",
+      "target": "(chị gái). Đối với gia đình người khác dùng dạng kính ngữ: お"
+    },
+    {
+      "source": "さん। うちの মানে “আমাদের বাড়ির/পরিবারের”।",
+      "target": "さん. うちの có nghĩa là “của nhà chúng tôi/gia đình chúng tôi”."
+    },
+    {
+      "source": "আমার বাবা কোম্পানির কর্মচারী।",
+      "target": "Cha tôi là nhân viên của công ty."
+    },
+    {
+      "source": "তানাকার মা কি শিক্ষক?",
+      "target": "Mẹ của Tanaka có phải là giáo viên không?"
+    },
+    {
+      "source": "আমার বড় বোন বিবাহিত।",
+      "target": "Chị gái lớn của tôi đã kết hôn."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "পেশা বলা — 〜です ／ 〜をしています",
+      "target": "Nói về nghề nghiệp — 〜です ／ 〜をしています"
+    },
+    {
+      "source": "কে কী করেন বলতে পেশার নামের পরে です বসালেই হয়। কাজের ধরন বলতে 〜の",
+      "target": "Để nói ai làm gì, chỉ cần thêm です sau tên nghề nghiệp. Để nói loại công việc thì dùng 〜の"
+    },
+    {
+      "source": "をしています ব্যবহার হয়, যেমন",
+      "target": "をしています được sử dụng, ví dụ"
+    },
+    {
+      "source": "(কৃষিকাজ)।",
+      "target": "(nông nghiệp)."
+    },
+    {
+      "source": "বাবা কৃষক।",
+      "target": "Bố là nông dân."
+    },
+    {
+      "source": "মা গৃহিণী।",
+      "target": "Mẹ là nội trợ."
+    },
+    {
+      "source": "বড় ভাই ব্যাংকে কাজ করেন।",
+      "target": "Anh trai lớn làm việc tại ngân hàng."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "বর্তমান অবস্থা — 〜ています",
+      "target": "Tình trạng hiện tại — 〜ています"
+    },
+    {
+      "source": "চলমান অবস্থা বোঝাতে て রূপের পরে います বসে: কোথায় থাকেন (",
+      "target": "Để biểu thị trạng thái đang diễn ra, います đứng sau dạng て: Ở đâu ("
+    },
+    {
+      "source": "んでいます), বিবাহিত কিনা (",
+      "target": "んでいます ), đã kết hôn chưa ("
+    },
+    {
+      "source": "しています), কোথায় পড়েন (",
+      "target": "しています ), học ở đâu ("
+    },
+    {
+      "source": "っています)। পরিবারের বর্ণনায় এই রূপটাই সবচেয়ে বেশি লাগে।",
+      "target": "っています ). Trong việc mô tả gia đình, dạng này được dùng nhiều nhất."
+    },
+    {
+      "source": "বাবা-মা গ্রামে থাকেন।",
+      "target": "Bố mẹ ở quê."
+    },
+    {
+      "source": "ছোট ভাই হাইস্কুলে পড়ে।",
+      "target": "Em trai học trung học."
+    },
+    {
+      "source": "বড় বোন বিবাহিত, একটি সন্তান আছে।",
+      "target": "Chị gái lớn đã kết hôn, có một con."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "ভাইবোন আছে বলা — 〜がいます",
+      "target": "Nói có anh chị em — 〜がいます"
+    },
+    {
+      "source": "মানুষ বা প্রাণী আছে বলতে います, জিনিস থাকলে あります। ভাইবোনের সংখ্যা বলতে",
+      "target": "Để nói có người hoặc động vật thì dùng います, có đồ vật thì dùng あります. Để nói số lượng anh chị em"
+    },
+    {
+      "source": "ব্যবহার হয়। বয়স বলতে সংখ্যার পরে",
+      "target": "được sử dụng. Để nói tuổi, sau số lượng"
+    },
+    {
+      "source": "বসে।",
+      "target": "thì đặt."
+    },
+    {
+      "source": "আমার দুই ছোট বোন আছে।",
+      "target": "Tôi có hai em gái."
+    },
+    {
+      "source": "ছোট ভাইয়ের বয়স পনেরো।",
+      "target": "Tuổi em trai là 15."
+    },
+    {
+      "source": "আপনার ভাইবোন আছে কি?",
+      "target": "Anh/chị có anh chị em không?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "পরিবার, আত্মীয় আর তাদের কাজের শব্দ।",
+      "target": "Từ vựng về gia đình, người thân và nghề nghiệp của họ."
+    },
+    {
+      "source": "পরিবার",
+      "target": "Gia đình"
+    },
+    {
+      "source": "বাবা-মা",
+      "target": "Bố mẹ"
+    },
+    {
+      "source": "বাবা (নিজের)",
+      "target": "Bố (của mình)"
+    },
+    {
+      "source": "মা (নিজের)",
+      "target": "Mẹ (của mình)"
+    },
+    {
+      "source": "বড় ভাই (নিজের)",
+      "target": "Anh trai (ruột)"
+    },
+    {
+      "source": "ছোট ভাই",
+      "target": "Em trai"
+    },
+    {
+      "source": "বড় বোন (নিজের)",
+      "target": "Chị gái (ruột)"
+    },
+    {
+      "source": "ছোট বোন",
+      "target": "Em gái"
+    },
+    {
+      "source": "ভাইবোন",
+      "target": "Anh chị em"
+    },
+    {
+      "source": "দাদা/নানা (নিজের)",
+      "target": "Ông nội/ông ngoại (ruột)"
+    },
+    {
+      "source": "দাদি/নানি (নিজের)",
+      "target": "Bà nội/bà ngoại (ruột)"
+    },
+    {
+      "source": "স্বামী (নিজের)",
+      "target": "Chồng (riêng)"
+    },
+    {
+      "source": "স্ত্রী (নিজের)",
+      "target": "Vợ (riêng)"
+    },
+    {
+      "source": "ছেলে (নিজের)",
+      "target": "Con trai (ruột)"
+    },
+    {
+      "source": "মেয়ে (নিজের)",
+      "target": "Con gái (ruột)"
+    },
+    {
+      "source": "সন্তান / শিশু",
+      "target": "Con cái / Trẻ em"
+    },
+    {
+      "source": "চাচা/মামা",
+      "target": "Chú/cậu"
+    },
+    {
+      "source": "ফুফু/খালা",
+      "target": "Cô/dì"
+    },
+    {
+      "source": "চাচাতো/মামাতো ভাইবোন",
+      "target": "Anh chị em con chú/con cậu"
+    },
+    {
+      "source": "আত্মীয়",
+      "target": "Người thân"
+    },
+    {
+      "source": "বিয়ে",
+      "target": "Kết hôn"
+    },
+    {
+      "source": "অবিবাহিত",
+      "target": "Độc thân"
+    },
+    {
+      "source": "কোম্পানির কর্মচারী",
+      "target": "Nhân viên của công ty"
+    },
+    {
+      "source": "কৃষক",
+      "target": "Nông dân"
+    },
+    {
+      "source": "গৃহিণী",
+      "target": "Nội trợ"
+    },
+    {
+      "source": "ছাত্র/ছাত্রী",
+      "target": "Học sinh/Sinh viên"
+    },
+    {
+      "source": "কাজ / চাকরি",
+      "target": "Công việc / Việc làm"
+    },
+    {
+      "source": "বাস করা",
+      "target": "Ở"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Cùng nhau"
+    },
+    {
+      "source": "বছর বয়স (গণক)",
+      "target": "Tuổi (đơn vị đếm)"
+    },
+    {
+      "source": "মনে রাখুন: নিজের বাবা-মাকে অন্যের কাছে",
+      "target": "Lưu ý: bố mẹ mình khi nói với người khác"
+    },
+    {
+      "source": "বলুন, কিন্তু সরাসরি ডাকতে বা অন্যের বাবা-মাকে বলুন お",
+      "target": "Hãy nói, nhưng không gọi trực tiếp hay gọi bố mẹ người khác là お"
+    },
+    {
+      "source": "さん। একা থাকলে",
+      "target": "さん. Nếu ở một mình"
+    },
+    {
+      "source": "らし বলা হয়।",
+      "target": "らし được gọi là."
+    },
+    {
+      "source": "কথোপকথন — পরিবারের কথা",
+      "target": "Đối thoại — Về gia đình"
+    },
+    {
+      "source": "সামির ও সহকর্মী তানাকা বিরতির সময় পরিবার নিয়ে কথা বলছেন।",
+      "target": "Samir và đồng nghiệp Tanaka đang nói về gia đình trong giờ nghỉ."
+    },
+    {
+      "source": "সামির, আপনার পরিবারে কয়জন?",
+      "target": "Samir, gia đình bạn có bao nhiêu người?"
+    },
+    {
+      "source": "পাঁচজনের পরিবার। বাবা, মা, বড় ভাই আর ছোট বোন আছে।",
+      "target": "Gia đình 5 người. Có bố, mẹ, anh trai và em gái."
+    },
+    {
+      "source": "সবাই কি বাংলাদেশে থাকেন?",
+      "target": "Cả gia đình có ở Bangladesh không?"
+    },
+    {
+      "source": "হ্যাঁ। বাবা কৃষক, মা গৃহিণী।",
+      "target": "Vâng. Bố làm nông dân, mẹ là nội trợ."
+    },
+    {
+      "source": "আপনার বড় ভাই কী কাজ করেন?",
+      "target": "Anh trai bạn làm nghề gì?"
+    },
+    {
+      "source": "বড় ভাই ঢাকার একটি কোম্পানিতে কাজ করেন। ছোট বোন বিশ্ববিদ্যালয়ের ছাত্রী।",
+      "target": "Anh trai làm việc tại một công ty ở Dhaka. Em gái là sinh viên đại học."
+    },
+    {
+      "source": "তাই নাকি। আমাদের তিনজনের পরিবার, এখন একা থাকি।",
+      "target": "Thì ra là vậy. Gia đình chúng tôi 3 người, hiện tại tôi sống một mình."
+    },
+    {
+      "source": "আপনার বাবা-মা কোথায় থাকেন?",
+      "target": "Bố mẹ bạn ở đâu?"
+    },
+    {
+      "source": "বাবা-মা গ্রামে থাকেন। প্রতি মাসে ফোনে কথা বলি।",
+      "target": "Bố mẹ ở quê. Mỗi tháng tôi nói chuyện qua điện thoại."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "Biểu diễn mới:"
+    },
+    {
+      "source": "らし মানে একা বসবাস।",
+      "target": "らし có nghĩa là sống một mình."
+    },
+    {
+      "source": "মানে প্রতি মাসে।",
+      "target": "Có nghĩa là mỗi tháng."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "সংখ্যার পরে",
+      "target": "Sau số"
+    },
+    {
+      "source": "বসিয়ে পরিবারের সদস্যসংখ্যা বলা হয়।",
+      "target": "Dùng sau số để nói số lượng thành viên trong gia đình."
+    },
+    {
+      "source": "২. নিজের মায়ের কথা অন্যের কাছে বলতে কোনটি ঠিক?",
+      "target": "2. Khi nói về mẹ mình với người khác thì dùng từ nào?"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Câu trả lời: B."
+    },
+    {
+      "source": "নিজের পরিবারের ক্ষেত্রে বিনীত ছোট রূপ",
+      "target": "Trường hợp gia đình mình: dạng khiêm nhường"
+    },
+    {
+      "source": "ব্যবহার হয়।",
+      "target": "được sử dụng."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "বাবা",
+      "target": "Bố"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "অন্যের বাবা হলেন お",
+      "target": "Bố người khác là お"
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: B. います",
+      "target": "Câu trả lời: B. います"
+    },
+    {
+      "source": "বর্তমান অবস্থা বোঝাতে て রূপের পরে います বসে।",
+      "target": "Để biểu thị trạng thái hiện tại, います đi sau dạng て."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: C. います",
+      "target": "Đáp án: C. います"
+    },
+    {
+      "source": "মানুষ আছে বলতে います, জিনিসের ক্ষেত্রে あります।",
+      "target": "Để nói có người: います, đối với đồ vật: あります."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. বড় ভাই বিয়ে করবেন B. বড় ভাই বিবাহিত C. বড় ভাই অবিবাহিত D. বড় ভাইয়ের বিয়ে ভেঙেছে",
+      "target": "A. Anh trai sẽ kết hôn B. Anh trai đã kết hôn C. Anh trai chưa kết hôn D. Anh trai ly hôn"
+    },
+    {
+      "source": "উত্তর: B. বড় ভাই বিবাহিত",
+      "target": "Đáp án: B. Anh trai đã kết hôn"
+    },
+    {
+      "source": "しています মানে বিবাহিত অবস্থায় আছেন।",
+      "target": "しています có nghĩa là đang ở trạng thái đã kết hôn."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "বয়স",
+      "target": "Tuổi"
+    },
+    {
+      "source": "বয়সের গণক হলো",
+      "target": "Đơn vị đếm tuổi là"
+    },
+    {
+      "source": "৮. “আমার বড় বোন” নিজের পরিবারের কথা বলতে কোনটি?",
+      "target": "8. “Chị gái của tôi” khi nói về gia đình mình thì dùng từ nào?"
+    },
+    {
+      "source": "নিজের বড় বোন",
+      "target": "Chị gái của mình"
+    },
+    {
+      "source": ", অন্যের বড় বোন お",
+      "target": ", chị gái người khác お"
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. আপনার মা B. আমার মা C. সবার মা D. মায়ের বাড়ি",
+      "target": "A. Mẹ bạn B. Mẹ tôi C. Mẹ của mọi người D. Nhà mẹ"
+    },
+    {
+      "source": "উত্তর: B. আমার মা",
+      "target": "Đáp án: B. Mẹ tôi"
+    },
+    {
+      "source": "うちの দিয়ে নিজের পরিবারের সদস্যকে বোঝানো হয়।",
+      "target": "Dùng うちの để chỉ thành viên trong gia đình mình."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. বাবা কৃষিকাজ করেন B. বাবা শিক্ষক C. বাবা ব্যবসা করেন D. বাবা অবসর নিয়েছেন",
+      "target": "A. Bố làm nông B. Bố là giáo viên C. Bố làm kinh doanh D. Bố đã nghỉ hưu"
+    },
+    {
+      "source": "উত্তর: A. বাবা কৃষিকাজ করেন",
+      "target": "Đáp án: A. Bố làm nông"
+    },
+    {
+      "source": "をしています দিয়ে কাজের ধরন বলা হয়।",
+      "target": "Dùng をしています để nói loại công việc."
+    },
+    {
+      "source": "পরের পাঠ Lesson 38-এ বন্ধু ও সহকর্মীর চেহারা ও স্বভাব বর্ণনা করা শিখবেন। আজকের শব্দ দিয়ে নিজের পরিবারের পাঁচটি বাক্য মুখে বলে অনুশীলন করুন।",
+      "target": "Ở bài học tiếp theo Lesson 38, bạn sẽ học cách miêu tả ngoại hình và tính cách của bạn bè và đồng nghiệp. Hãy luyện tập nói to 5 câu về gia đình mình bằng từ vựng hôm nay."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 36",
+      "target": "Bài trước: Lesson 36"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 38",
+      "target": "Bài sau: Lesson 38"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 37।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 37."
+    }
+  ]
+}

@@ -3,12 +3,16 @@
   "targetLanguage": "fil",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — Relasyon ng mga Tao 2: Paghingi ng Tawad at Pag-aalok ng Tulong | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: Asking forgiveness, expressing condolences, offering help and saying compliments — grammar, 30 words, dialogue and exercises."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -559,12 +563,16 @@
       "target": "Inilalagay ito sa pangyayaring tulad ng pagkakamali o pagkawala."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "Ang susunod na hakbang, Elementary 2 (Lesson 37–54), ay ginagawa pa, kaya sa ngayon ay hindi ibinibigay ang link nito. Hanggang noon, bumalik sa JFT home at ulitin ang Lesson 34–36, at subukang magkaroon ng tunay na pag-uusap gamit ang mga pangungusap ng paghingi ng tawad at pag-aalok na natutunan ngayon."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "Next step Elementary 2 has started — lessons about people around me from Lesson 37. Try having a real conversation today using the learned sentences for forgiveness and offers."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "Nakaraang aralin: Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "Next lesson: Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",

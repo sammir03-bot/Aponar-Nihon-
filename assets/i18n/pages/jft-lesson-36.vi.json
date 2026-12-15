@@ -3,12 +3,16 @@
   "targetLanguage": "vi",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — Quan hệ giữa người với người 2: Xin lỗi và đề nghị giúp đỡ | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: Xin lỗi, bày tỏ chia buồn, đề nghị giúp đỡ và nói lời khen — Ngữ pháp, 30 từ vựng, hội thoại và bài tập."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -559,12 +563,16 @@
       "target": "Nó được dùng cho những sự việc như mắc lỗi hoặc làm mất đồ."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "Bước tiếp theo, Elementary 2 (Lesson 37–54), vẫn đang được chuẩn bị, vì vậy hiện tại chưa đưa liên kết đến nó. Trong lúc chờ đợi, hãy quay lại trang chủ JFT và ôn lại Lesson 34–36, và thử thực hiện một cuộc hội thoại thật bằng những câu xin lỗi và đề nghị đã học hôm nay."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "Bước tiếp theo Elementary 2 đã bắt đầu — Bài học về những người xung quanh tôi từ Lesson 37. Hãy thử thực hiện một cuộc hội thoại thực tế với các câu xin lỗi và đề nghị hôm nay đã học."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "Bài trước: Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "Bài tiếp theo: Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",

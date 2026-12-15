@@ -3,12 +3,16 @@
   "targetLanguage": "si",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (351 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1031 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — මිනිස් සම්බන්ධතා 2: සමාව සහ උදව් කිරීමට යෝජනාව | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: ක්ෂමා ඉල්ලීම, අනුශෝචනය පළ කිරීම, උපකාර යෝජනා දීම සහ සුන්දර කතා කිරීම — ව්‍යාකරණ, 30 ශබ්ද, සාකච්ඡාව සහ අභ්‍යාසය."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -532,7 +536,7 @@
     },
     {
       "source": "উত্তর: B. お",
-      "target": "පිළිතුර: B."
+      "target": "පිළිතුර: B. お"
     },
     {
       "source": "প্রস্তাব গ্রহণ করতে お",
@@ -559,16 +563,20 @@
       "target": "වැරැද්දක් කිරීම හෝ නැති කර ගැනීම වැනි සිදුවීමකදී යෙදේ."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "ඊළඟ පියවර වන Elementary 2 (Lesson 37–54) තවම සූදානම් වෙමින් පවතී, එබැවින් මෙම මොහොතේ එහි සබැඳිය දෙනු නොලැබේ. එතෙක් JFT මුල් පිටුවට ආපසු ගොස් Lesson 34–36 නැවත නැවත පාඩම් කරන්න, අද ඉගෙන ගත් සමාවේ සහ යෝජනාවේ වාක්‍ය යොදා ඇත්ත සංවාදයක් කිරීමට උත්සාහ කරන්න."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "ඊළඟ පියවර Elementary 2 ආරම්භ වී ඇත — Lesson 37 සිට මගේ ආසන්න මානවයින් ගැන පාඩම්. අද ඉගෙනගත් ක්ෂමා සහ යෝජනා වාක්‍ය භාවිතා කර සැබෑ සාකච්ඡාවක් කිරීමට උත්සාහ කරන්න."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "පෙර පාඩම: Lesson 35"
     },
     {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "ඊළඟ පාඩම: Lesson 37"
+    },
+    {
       "source": "JFT হোমে ফিরুন",
-      "target": "ජේ.එෆ්.ටී."
+      "target": "JFT මුල් පිටුවට ආපසු යන්න"
     },
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 36।",
