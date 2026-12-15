@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-care-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (797 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (372 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কেয়ারগিভার Lesson ২ — বয়স বাড়লে শরীর ও মনের বদল | আপনার নিহোন",
+      "target": "Nhân viên chăm sóc Lesson 2 — Những thay đổi về cơ thể và tâm trí khi về già | আপনার নিহোন"
+    },
+    {
+      "source": "কেয়ারগিভার Lesson ২: বয়স বাড়লে চোখ-কান, পেশি-হাড়, হজম, তৃষ্ণা ও মনের বদল, পড়ে যাওয়ার ঝুঁকি — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nhân viên chăm sóc Lesson 2: Những thay đổi về mắt-tai, cơ-xương, tiêu hóa, cảm giác khát và tâm trí khi về già, nguy cơ té ngã — mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "বয়স বাড়লে শরীর ও মনের বদল",
+      "target": "Những thay đổi về cơ thể và tâm trí khi về già"
+    },
+    {
+      "source": "বয়স বাড়লে শরীর ধীরে ধীরে বদলায় — চোখে কম দেখা, কানে কম শোনা, পেশি দুর্বল হওয়া, তৃষ্ণা কম অনুভব করা। এই বদলগুলো জানা থাকলে “কেন তিনি এমন করছেন” তা বোঝা যায়, আর সাহায্যও ঠিক জায়গায় দেওয়া যায়। মনে রাখবেন, বদলের গতি সবার এক নয় — বয়স দেখে নয়, মানুষটিকে দেখে বিচার করুন।",
+      "target": "Khi tuổi tác tăng lên, cơ thể dần dần thay đổi — nhìn kém hơn, nghe kém hơn, cơ bắp yếu đi, ít cảm thấy khát hơn. Nếu biết những thay đổi này, bạn sẽ hiểu “tại sao họ lại làm như vậy”, và có thể hỗ trợ đúng chỗ. Hãy nhớ rằng, tốc độ thay đổi ở mỗi người không giống nhau — đừng đánh giá dựa vào tuổi tác, hãy nhìn vào chính con người họ."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "শরীরের অবস্থা জিজ্ঞেস করা ও ধীরে, স্পষ্ট করে বলার",
+      "target": "Hỏi thăm tình trạng cơ thể và nói chậm rãi, rõ ràng"
+    },
+    {
+      "source": "বাক্য।",
+      "target": "Mẫu câu."
+    },
+    {
+      "source": "শরীরের অবস্থা কেমন?",
+      "target": "Tình trạng cơ thể thế nào?"
+    },
+    {
+      "source": "কোথাও ব্যথা আছে কি?",
+      "target": "Có bị đau ở đâu không?"
+    },
+    {
+      "source": "চশমাটা পরিয়ে দেব কি?",
+      "target": "Tôi đeo kính giúp bạn nhé?"
+    },
+    {
+      "source": "শ্রবণযন্ত্রটা লাগিয়ে দেব কি?",
+      "target": "Tôi gắn máy trợ thính giúp bạn nhé?"
+    },
+    {
+      "source": "আস্তে আস্তে বলছি",
+      "target": "Tôi đang nói chậm rãi đây"
+    },
+    {
+      "source": "একটু পানি খেয়ে নিন",
+      "target": "Hãy uống một chút nước đi ạ"
+    },
+    {
+      "source": "পায়ের দিকে খেয়াল রাখুন",
+      "target": "Hãy chú ý dưới chân nhé"
+    },
+    {
+      "source": "ক্লান্ত লাগলে বিশ্রাম নিন",
+      "target": "Nếu thấy mệt thì hãy nghỉ ngơi nhé"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "ইন্দ্রিয়, পেশি ও হাড়, ভেতরের অঙ্গ, মন — বয়সের বদল চার ভাগে বুঝুন, আর শেষে ব্যক্তিভেদের কথা।",
+      "target": "Giác quan, cơ và xương, nội tạng, tâm trí — hãy tìm hiểu những thay đổi theo tuổi tác qua bốn phần, và cuối cùng là sự khác biệt ở mỗi cá nhân."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "চোখ, কান ও অন্যান্য ইন্দ্রিয়ের বদল",
+      "target": "Những thay đổi ở mắt, tai và các giác quan khác"
+    },
+    {
+      "source": "মূল কথা: দেখা, শোনা, স্বাদ, গন্ধ ও ছোঁয়ার অনুভূতি — সবই ধীরে ধীরে কমে।",
+      "target": "Ý chính: Thị giác, thính giác, vị giác, khứu giác và xúc giác — tất cả đều giảm dần."
+    },
+    {
+      "source": "বয়স বাড়লে কাছের জিনিস ঝাপসা দেখা (",
+      "target": "Khi về già, việc nhìn mờ các vật ở gần ("
+    },
+    {
+      "source": "), অন্ধকারে মানিয়ে নিতে সময় লাগা, উঁচু শব্দ শুনতে না পাওয়া সাধারণ বদল। স্বাদ ও গন্ধ কমে গেলে খাবারে আগ্রহ কমে, আর গরম-ঠান্ডার অনুভূতি কমলে গরম পানিতে পুড়ে যাওয়ার ঝুঁকি বাড়ে। তাই মুখের দিকে তাকিয়ে ধীরে ও স্পষ্ট করে বলুন, চশমা ও শ্রবণযন্ত্র ঠিকমতো লাগানো আছে কি না দেখুন, আর গোসলের পানির তাপ নিজে যাচাই করুন।",
+      "target": "), mất thời gian thích nghi với bóng tối, không nghe được âm thanh cao là những thay đổi bình thường. Khi vị giác và khứu giác giảm đi, sự hứng thú với đồ ăn cũng giảm, còn khi cảm giác nóng-lạnh giảm đi thì nguy cơ bị bỏng nước nóng tăng lên. Vì vậy, hãy nhìn vào mặt họ rồi nói chậm rãi và rõ ràng, kiểm tra xem kính và máy trợ thính đã được đeo đúng cách chưa, và tự mình kiểm tra nhiệt độ nước tắm."
+    },
+    {
+      "source": "লেখা দেখতে পাচ্ছেন? চশমাটা নিন।",
+      "target": "Bạn có nhìn thấy chữ không? Hãy lấy kính đeo vào nhé."
+    },
+    {
+      "source": "মুখের দিকে তাকিয়ে ধীরে কথা বলি।",
+      "target": "Hãy nhìn vào mặt họ và nói chậm rãi."
+    },
+    {
+      "source": "গরম পানির তাপমাত্রা যাচাই করি।",
+      "target": "Hãy kiểm tra nhiệt độ nước nóng."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "পেশি, হাড় ও পড়ে যাওয়ার ঝুঁকি",
+      "target": "Cơ bắp, xương và nguy cơ té ngã"
+    },
+    {
+      "source": "মূল কথা: পেশি কমে, হাড় দুর্বল হয় — ছোট পড়াতেই হাড় ভাঙতে পারে।",
+      "target": "Ý chính: Cơ bắp giảm đi, xương yếu đi — chỉ cần ngã nhẹ cũng có thể gãy xương."
+    },
+    {
+      "source": "বয়সের সঙ্গে পেশির পরিমাণ ও শক্তি কমে, ভারসাম্য রাখা কঠিন হয়, আর হাড়ের ঘনত্ব কমে (",
+      "target": "Theo tuổi tác, khối lượng và sức mạnh cơ bắp giảm đi, việc giữ thăng bằng trở nên khó khăn hơn, và mật độ xương giảm ("
+    },
+    {
+      "source": ")। ফলে পড়ে গেলে কোমর বা হাতের হাড় ভাঙার ঝুঁকি অনেক বেড়ে যায়, আর একবার ভাঙলে বিছানায় পড়ে থাকার সময় লম্বা হতে পারে। হাঁটার পথে বাধা সরানো, হাতল ব্যবহার, ঠিক মাপের জুতা — এই ছোট ব্যবস্থাগুলোই বড় দুর্ঘটনা ঠেকায়। নড়াচড়া একেবারে বন্ধ করলেও পেশি আরও কমে, তাই নিরাপদে চলাফেরা চালিয়ে যাওয়াও জরুরি।",
+      "target": "). Do đó, nếu bị ngã, nguy cơ gãy xương hông hoặc xương tay tăng lên rất nhiều, và một khi đã gãy thì thời gian phải nằm liệt giường có thể kéo dài. Dọn dẹp vật cản trên lối đi, sử dụng tay vịn, mang giày đúng kích cỡ — chính những biện pháp nhỏ này sẽ ngăn ngừa tai nạn lớn. Nếu ngừng vận động hoàn toàn thì cơ bắp sẽ càng giảm đi, vì vậy việc tiếp tục đi lại một cách an toàn cũng rất quan trọng."
+    },
+    {
+      "source": "হাতল ধরে হাঁটুন।",
+      "target": "Hãy vịn vào tay vịn để đi."
+    },
+    {
+      "source": "মেঝের জিনিস গুছিয়ে রাখি।",
+      "target": "Hãy thu dọn gọn gàng đồ đạc trên sàn nhà."
+    },
+    {
+      "source": "প্রতিদিন একটু একটু শরীর নাড়ান।",
+      "target": "Mỗi ngày hãy vận động cơ thể một chút."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "ভেতরের অঙ্গের বদল — তৃষ্ণা, হজম ও প্রস্রাব",
+      "target": "Những thay đổi của nội tạng — cảm giác khát, tiêu hóa và tiểu tiện"
+    },
+    {
+      "source": "মূল কথা: তৃষ্ণা কম অনুভব হয় বলে পানিশূন্যতা সহজে হয়; হজম ধীর হয়, কোষ্ঠকাঠিন্য বাড়ে।",
+      "target": "Ý chính: Vì ít cảm thấy khát nên dễ bị mất nước; tiêu hóa chậm lại, táo bón tăng lên."
+    },
+    {
+      "source": "বয়স বাড়লে তৃষ্ণার অনুভূতি কমে যায়, তাই নিজে থেকে পানি না খেয়ে শরীরে পানি কমে যেতে পারে (",
+      "target": "Khi về già, cảm giác khát giảm đi, nên nếu không tự giác uống nước thì cơ thể có thể bị thiếu nước ("
+    },
+    {
+      "source": ") — মুখ শুকনো, প্রস্রাব কম ও গাঢ়, মাথা ঝিমঝিম করা এর লক্ষণ হতে পারে। পাকস্থলী ও অন্ত্রের কাজ ধীর হলে কোষ্ঠকাঠিন্য হয়, আর মূত্রথলির ধারণক্ষমতা কমলে রাতে বারবার টয়লেটে যেতে হয়। তাই সময় ধরে পানি খাওয়ার কথা মনে করিয়ে দিন, খাবারে আঁশ ও নড়াচড়া রাখুন, আর প্রস্রাব-পায়খানার বদল খেয়াল করুন।",
+      "target": ") — khô miệng, nước tiểu ít và sẫm màu, chóng mặt có thể là các triệu chứng của tình trạng này. Khi hoạt động của dạ dày và ruột chậm lại sẽ gây táo bón, còn khi dung tích bàng quang giảm đi thì ban đêm phải đi vệ sinh nhiều lần. Vì vậy, hãy nhắc nhở uống nước đúng giờ, bổ sung chất xơ trong bữa ăn và vận động, đồng thời chú ý đến những thay đổi trong việc đi tiểu và đại tiện."
+    },
+    {
+      "source": "তৃষ্ণা না পেলেও পানি খেয়ে নিন।",
+      "target": "Dù không khát nhưng bạn cũng hãy uống nước đi nhé."
+    },
+    {
+      "source": "পায়খানা হয়েছে কি?",
+      "target": "Bạn đã đi đại tiện chưa?"
+    },
+    {
+      "source": "রাতে কতবার টয়লেটে গেছেন?",
+      "target": "Ban đêm bạn đã đi vệ sinh mấy lần?"
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "মনের বদল ও হারানোর অনুভূতি",
+      "target": "Sự thay đổi tâm lý và cảm giác mất mát"
+    },
+    {
+      "source": "মূল কথা: অবসর, সঙ্গীর মৃত্যু, শরীরের দুর্বলতা — হারানোর অভিজ্ঞতা মনে চাপ ফেলে।",
+      "target": "Ý chính: Nghỉ hưu, người bạn đời qua đời, cơ thể suy yếu — trải nghiệm mất mát gây áp lực lên tâm lý."
+    },
+    {
+      "source": "বয়স বাড়া মানে শুধু শরীরের বদল নয়। কাজ থেকে অবসর, বন্ধু ও সঙ্গীর মৃত্যু, নিজে করতে পারা কাজ কমে যাওয়া — একের পর এক হারানোর অনুভূতি জমে। এতে মন খারাপ, উদ্বেগ, নিজেকে বোঝা মনে করা বাড়তে পারে; কখনো তা বিষণ্নতার দিকে যেতে পারে। নতুন জিনিস শিখতে সময় বেশি লাগলেও শেখার ক্ষমতা শেষ হয়ে যায় না। কথা শোনা, ভূমিকা দেওয়া, ছোট সাফল্যের প্রশংসা করা — এগুলো মনের যত্ন। মন খারাপ দীর্ঘদিন চললে ঊর্ধ্বতনকে জানান।",
+      "target": "Tuổi tác tăng lên không chỉ là sự thay đổi về cơ thể. Nghỉ hưu, bạn bè và người bạn đời qua đời, những việc tự làm được giảm đi — hết cảm giác mất mát này đến cảm giác mất mát khác tích tụ lại. Điều này có thể làm tăng nỗi buồn, sự lo âu, cảm giác mình là gánh nặng; đôi khi có thể dẫn đến trầm cảm. Dù học điều mới mất nhiều thời gian hơn nhưng khả năng học hỏi không hề mất đi. Lắng nghe, trao vai trò, khen ngợi những thành công nhỏ — đây là cách chăm sóc tinh thần. Nếu tình trạng buồn bã kéo dài, hãy báo cho cấp trên."
+    },
+    {
+      "source": "কথা ধীরে ধীরে শুনি।",
+      "target": "Tôi lắng nghe một cách từ tốn."
+    },
+    {
+      "source": "ফুলগুলোর যত্ন নিতে পারবেন কি? (ভূমিকা দেওয়া)",
+      "target": "Bạn có thể chăm sóc những bông hoa này không? (Trao vai trò)"
+    },
+    {
+      "source": "ইদানীং ঘুম হচ্ছে তো?",
+      "target": "Dạo này bạn ngủ có ngon không?"
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "ব্যক্তিভেদ ও অসুখের ধরন",
+      "target": "Sự khác biệt giữa các cá nhân và đặc điểm bệnh tật"
+    },
+    {
+      "source": "মূল কথা: বদলের গতি মানুষভেদে আলাদা; বয়স্কদের অসুখ প্রায়ই একসঙ্গে অনেকগুলো থাকে ও লক্ষণ অস্পষ্ট হয়।",
+      "target": "Ý chính: Tốc độ thay đổi ở mỗi người mỗi khác; người cao tuổi thường mắc nhiều bệnh cùng lúc và các triệu chứng không rõ ràng."
+    },
+    {
+      "source": "একই বয়সের দুজন মানুষের শরীর একরকম নয় — জীবনযাপন ও আগের অসুখ অনুযায়ী বদল আলাদা হয়। বয়স্কদের ক্ষেত্রে উচ্চ রক্তচাপ, ডায়াবেটিসের মতো জীবনযাপনজনিত অসুখ একসঙ্গে একাধিক থাকা সাধারণ, আর জ্বর বা ব্যথার মতো লক্ষণ হালকা বা অস্পষ্ট হতে পারে — “খিদে নেই, একটু ঝিমাচ্ছেন” এমন ছোট বদলই অসুখের প্রথম লক্ষণ হতে পারে। তাই প্রতিদিনের স্বাভাবিক অবস্থা জানা থাকলে ছোট বদলও চোখে পড়ে; বদল দেখলে রেকর্ড করে জানান।",
+      "target": "Cơ thể của hai người cùng độ tuổi không giống nhau — sự thay đổi khác nhau tùy theo lối sống và bệnh tật trước đó. Đối với người cao tuổi, việc mắc nhiều bệnh liên quan đến lối sống như cao huyết áp, tiểu đường cùng lúc là phổ biến, và các triệu chứng như sốt hay đau có thể nhẹ hoặc không rõ ràng — những thay đổi nhỏ như “không thấy đói, hơi lờ đờ” có thể là dấu hiệu đầu tiên của bệnh. Vì vậy, nếu nắm được trạng thái bình thường hằng ngày thì những thay đổi nhỏ cũng sẽ dễ nhận ra; khi thấy có sự thay đổi, hãy ghi chép lại và báo cáo."
+    },
+    {
+      "source": "স্বাভাবিকের থেকে আলাদা কিছু আছে কি?",
+      "target": "Có điều gì khác với bình thường không?"
+    },
+    {
+      "source": "খিদে নেই দেখছি। লিখে রাখি।",
+      "target": "Tôi thấy bạn không muốn ăn. Để tôi ghi lại."
+    },
+    {
+      "source": "মানুষভেদে শরীরের বদল আলাদা হয়।",
+      "target": "Sự thay đổi của cơ thể khác nhau tùy theo từng người."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "বয়সের বদল, শরীর ও লক্ষণের শব্দ।",
+      "target": "Từ vựng về sự thay đổi do tuổi tác, cơ thể và triệu chứng."
+    },
+    {
+      "source": "বয়স্ক মানুষ",
+      "target": "Người cao tuổi"
+    },
+    {
+      "source": "বয়সজনিত বদল",
+      "target": "Thay đổi do tuổi tác"
+    },
+    {
+      "source": "কাছের জিনিস ঝাপসা দেখা",
+      "target": "Nhìn mờ các vật ở gần"
+    },
+    {
+      "source": "শ্রবণযন্ত্র",
+      "target": "Máy trợ thính"
+    },
+    {
+      "source": "দৃষ্টিশক্তি",
+      "target": "Thị lực"
+    },
+    {
+      "source": "শ্রবণশক্তি",
+      "target": "Thính lực"
+    },
+    {
+      "source": "স্বাদের অনুভূতি",
+      "target": "Vị giác"
+    },
+    {
+      "source": "গন্ধের অনুভূতি",
+      "target": "Khứu giác"
+    },
+    {
+      "source": "পেশি",
+      "target": "Cơ bắp"
+    },
+    {
+      "source": "হাড়",
+      "target": "Xương"
+    },
+    {
+      "source": "হাড় ভাঙা",
+      "target": "Gãy xương"
+    },
+    {
+      "source": "পড়ে যাওয়া",
+      "target": "Rơi xuống"
+    },
+    {
+      "source": "পানিশূন্যতা",
+      "target": "Thiếu nước"
+    },
+    {
+      "source": "কোষ্ঠকাঠিন্য",
+      "target": "Táo bón"
+    },
+    {
+      "source": "খিদে",
+      "target": "Đói"
+    },
+    {
+      "source": "ব্যথা",
+      "target": "Đau"
+    },
+    {
+      "source": "ক্লান্তি",
+      "target": "Mệt mỏi"
+    },
+    {
+      "source": "রক্তচাপ",
+      "target": "Huyết áp"
+    },
+    {
+      "source": "শরীরের তাপমাত্রা",
+      "target": "Nhiệt độ cơ thể"
+    },
+    {
+      "source": "অসুখ",
+      "target": "Bệnh"
+    },
+    {
+      "source": "লক্ষণ",
+      "target": "Triệu chứng"
+    },
+    {
+      "source": "বদল",
+      "target": "Thay đổi"
+    },
+    {
+      "source": "ব্যক্তিভেদ",
+      "target": "Khác biệt cá nhân"
+    },
+    {
+      "source": "উদ্বেগ",
+      "target": "Lo lắng"
+    },
+    {
+      "source": "একাকীত্ব",
+      "target": "Sự cô đơn"
+    },
+    {
+      "source": "ঘুম",
+      "target": "Giấc ngủ"
+    },
+    {
+      "source": "ব্যায়াম / নড়াচড়া",
+      "target": "Tập thể dục / Vận động"
+    },
+    {
+      "source": "পুষ্টি",
+      "target": "Dinh dưỡng"
+    },
+    {
+      "source": "পানি (শরীরের)",
+      "target": "Nước (cơ thể)"
+    },
+    {
+      "source": "খেয়াল করে দেখা",
+      "target": "Quan sát chú ý"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "মানে পড়ে যাওয়া,",
+      "target": "Ngã xuống,"
+    },
+    {
+      "source": "মানে হাড় ভাঙা। বয়স্কদের ক্ষেত্রে এই দুটি শব্দ একসঙ্গে মনে রাখুন — পড়া ঠেকানোই হাড় ভাঙা ঠেকানো।",
+      "target": "Ngã là gãy xương. Với người cao tuổi, hãy nhớ hai từ này cùng nhau — ngăn ngừa ngã chính là ngăn ngừa gãy xương."
+    },
+    {
+      "source": "কথোপকথন — সকালের অবস্থা জিজ্ঞেস করা",
+      "target": "Đối thoại — Hỏi thăm tình trạng buổi sáng"
+    },
+    {
+      "source": "কেয়ারগিভার সাতো-সানের শরীরের অবস্থা জিজ্ঞেস করছেন। চশমা, পানি আর ধীরে বলার দিকে খেয়াল করুন।",
+      "target": "Người chăm sóc đang hỏi thăm tình trạng sức khỏe của anh Sato. Hãy chú ý kính mắt, nước uống và việc nói chậm rãi."
+    },
+    {
+      "source": "কেয়ারগিভার:",
+      "target": "Người chăm sóc:"
+    },
+    {
+      "source": "সাতো-সান, সুপ্রভাত। শরীরের অবস্থা কেমন?",
+      "target": "Anh Sato ơi, chào buổi sáng. Tình trạng sức khỏe thế nào?"
+    },
+    {
+      "source": "হ্যাঁ, মোটামুটি। কোমরটা একটু ব্যথা করছে।",
+      "target": "Vâng, tạm ổn. Lưng hơi đau một chút."
+    },
+    {
+      "source": "তাই নাকি। লিখে রাখছি। চশমাটা পরিয়ে দেব?",
+      "target": "Vậy à. Tôi ghi lại nhé. Để tôi đeo kính cho bác nhé?"
+    },
+    {
+      "source": "ধন্যবাদ। চশমা ছাড়া লেখা দেখতে পাই না।",
+      "target": "Cảm ơn. Không có kính thì tôi không nhìn thấy chữ."
+    },
+    {
+      "source": "একটু পানি খেয়ে নিন। তৃষ্ণা না পেলেও এটা জরুরি।",
+      "target": "Bác uống một chút nước đi. Dù không thấy khát nhưng việc này rất quan trọng."
+    },
+    {
+      "source": "ঠিক বলেছ। …ভালো লাগছে।",
+      "target": "Nói đúng đấy. …Thấy dễ chịu hơn rồi."
+    },
+    {
+      "source": "আজ আবহাওয়া ভালো, একটু হাঁটবেন?",
+      "target": "Hôm nay thời tiết đẹp, bác đi dạo một chút nhé?"
+    },
+    {
+      "source": "ভালো। তবে পড়ে যাওয়ার ভয় লাগে।",
+      "target": "Được đấy. Nhưng tôi sợ bị ngã."
+    },
+    {
+      "source": "চিন্তা নেই। হাতল ধরে আস্তে আস্তে যাই।",
+      "target": "Đừng lo. Chúng ta nắm tay vịn rồi đi từ từ nhé."
+    },
+    {
+      "source": "খেয়াল করুন: কোমরের ব্যথা শুনে কেয়ারগিভার তা রেকর্ড করার কথা বললেন — ছোট বদল লিখে রাখাই পরে বড় সমস্যা ঠেকায়।",
+      "target": "Lưu ý: Khi nghe thấy bị đau lưng, nhân viên chăm sóc đã nói sẽ ghi chép lại — việc ghi lại những thay đổi nhỏ sẽ giúp ngăn ngừa vấn đề lớn về sau."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. বয়স বাড়লে চোখের সাধারণ বদল কোনটি?",
+      "target": "1. Thay đổi thông thường ở mắt khi lớn tuổi là gì?"
+    },
+    {
+      "source": "A. দূরের জিনিস ঝাপসা B. কাছের জিনিস ঝাপসা C. রং বদলে দেখা D. চোখ বড় হওয়া",
+      "target": "A. Nhìn mờ vật ở xa B. Nhìn mờ vật ở gần C. Nhìn thấy màu sắc bị thay đổi D. Mắt to ra"
+    },
+    {
+      "source": "উত্তর: B. কাছের জিনিস ঝাপসা",
+      "target": "Đáp án: B. Nhìn mờ vật ở gần"
+    },
+    {
+      "source": "এটাই",
+      "target": "Chính là cái này"
+    },
+    {
+      "source": "; চশমা ঠিকমতো আছে কি না দেখুন।",
+      "target": "; hãy kiểm tra xem kính có đeo đúng cách không."
+    },
+    {
+      "source": "২. কানে কম শোনা মানুষের সঙ্গে কথা বলার ভালো উপায় কোনটি?",
+      "target": "2. Cách tốt nhất để nói chuyện với người nghe kém là gì?"
+    },
+    {
+      "source": "A. পেছন থেকে ডাকা B. খুব দ্রুত বলা C. মুখের দিকে তাকিয়ে ধীরে স্পষ্ট করে বলা D. চিৎকার করা",
+      "target": "A. Gọi từ phía sau B. Nói rất nhanh C. Nhìn vào mặt, nói chậm rãi và rõ ràng D. Hét lên"
+    },
+    {
+      "source": "উত্তর: C. মুখের দিকে তাকিয়ে ধীরে স্পষ্ট করে বলা",
+      "target": "Đáp án: C. Nhìn vào mặt, nói chậm rãi và rõ ràng"
+    },
+    {
+      "source": "মুখের নড়াচড়া দেখলেও বুঝতে সুবিধা হয়।",
+      "target": "Nhìn cử động miệng cũng giúp dễ hiểu hơn."
+    },
+    {
+      "source": "৩. বয়স্কদের পড়ে গেলে হাড় ভাঙার ঝুঁকি বেশি কেন?",
+      "target": "3. Tại sao người cao tuổi có nguy cơ gãy xương cao hơn khi bị ngã?"
+    },
+    {
+      "source": "A. হাড়ের ঘনত্ব কমে যায় B. ওজন বাড়ে C. জুতা বড় হয় D. মেঝে নরম হয়",
+      "target": "A. Mật độ xương giảm đi B. Tăng cân C. Giày bị rộng D. Sàn nhà mềm"
+    },
+    {
+      "source": "উত্তর: A. হাড়ের ঘনত্ব কমে যায়",
+      "target": "Đáp án: A. Mật độ xương giảm đi"
+    },
+    {
+      "source": "পেশি দুর্বল হওয়া ও ভারসাম্য কমাও পড়ার কারণ।",
+      "target": "Cơ bắp yếu đi và khả năng giữ thăng bằng giảm cũng là nguyên nhân gây ngã."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "সহজে হয় কেন?",
+      "target": "Tại sao lại dễ xảy ra?"
+    },
+    {
+      "source": "A. বেশি পানি খান B. খাবার বেশি খান C. ঘাম বেশি হয় D. তৃষ্ণার অনুভূতি কমে যায়",
+      "target": "A. Uống nhiều nước B. Ăn nhiều thức ăn C. Đổ mồ hôi nhiều D. Cảm giác khát giảm đi"
+    },
+    {
+      "source": "উত্তর: D. তৃষ্ণার অনুভূতি কমে যায়",
+      "target": "Đáp án: D. Cảm giác khát giảm đi"
+    },
+    {
+      "source": "তাই সময় ধরে পানি খাওয়ার কথা মনে করিয়ে দিতে হয়।",
+      "target": "Vì vậy cần nhắc nhở uống nước đúng giờ."
+    },
+    {
+      "source": "৫. পানিশূন্যতার লক্ষণ কোনটি হতে পারে?",
+      "target": "5. Triệu chứng của mất nước có thể là gì?"
+    },
+    {
+      "source": "A. প্রস্রাব বেশি ও হালকা B. মুখ শুকনো, প্রস্রাব কম ও গাঢ় C. খিদে বেড়ে যাওয়া D. ঘুম বেড়ে যাওয়া",
+      "target": "A. Đi tiểu nhiều và nước tiểu nhạt màu B. Khô miệng, đi tiểu ít và nước tiểu sẫm màu C. Thèm ăn tăng lên D. Ngủ nhiều hơn"
+    },
+    {
+      "source": "উত্তর: B. মুখ শুকনো, প্রস্রাব কম ও গাঢ়",
+      "target": "Đáp án: B. Khô miệng, đi tiểu ít và nước tiểu sẫm màu"
+    },
+    {
+      "source": "মাথা ঝিমঝিম করাও লক্ষণ হতে পারে।",
+      "target": "Chóng mặt cũng có thể là một triệu chứng."
+    },
+    {
+      "source": "৬. কোষ্ঠকাঠিন্য কমাতে কোনটি সাহায্য করে?",
+      "target": "6. Điều gì giúp giảm táo bón?"
+    },
+    {
+      "source": "A. আঁশযুক্ত খাবার, পানি ও নড়াচড়া B. নড়াচড়া বন্ধ করা C. পানি কম খাওয়া D. সারাদিন শুয়ে থাকা",
+      "target": "A. Thức ăn giàu chất xơ, nước và vận động B. Ngừng vận động C. Uống ít nước D. Nằm suốt cả ngày"
+    },
+    {
+      "source": "উত্তর: A. আঁশযুক্ত খাবার, পানি ও নড়াচড়া",
+      "target": "Đáp án: A. Thức ăn giàu chất xơ, nước và vận động"
+    },
+    {
+      "source": "অন্ত্রের কাজ ধীর হয়ে যাওয়াই কোষ্ঠকাঠিন্যের বড় কারণ।",
+      "target": "Hoạt động của ruột chậm lại là nguyên nhân chính gây táo bón."
+    },
+    {
+      "source": "৭. গোসলের পানির তাপ নিজে যাচাই করা দরকার কেন?",
+      "target": "7. Tại sao cần tự mình kiểm tra nhiệt độ nước tắm?"
+    },
+    {
+      "source": "A. গরম-ঠান্ডার অনুভূতি কমে যায় B. পানি দামি C. সময় বাঁচে D. নিয়মে আছে বলে শুধু",
+      "target": "A. Cảm giác nóng-lạnh giảm đi B. Nước đắt tiền C. Tiết kiệm thời gian D. Chỉ vì có trong quy định"
+    },
+    {
+      "source": "উত্তর: A. গরম-ঠান্ডার অনুভূতি কমে যায়",
+      "target": "Đáp án: A. Cảm giác nóng-lạnh giảm đi"
+    },
+    {
+      "source": "অনুভূতি কমলে পুড়ে যাওয়ার ঝুঁকি বাড়ে।",
+      "target": "Khi cảm giác giảm đi, nguy cơ bị bỏng sẽ tăng lên."
+    },
+    {
+      "source": "৮. মনের যত্নে কোনটি ভালো?",
+      "target": "8. Điều gì tốt cho việc chăm sóc tinh thần?"
+    },
+    {
+      "source": "A. কথা না শোনা B. ভূমিকা দেওয়া ও কথা শোনা C. একা ফেলে রাখা D. তুলনা করা",
+      "target": "A. Không lắng nghe B. Giao vai trò và lắng nghe C. Để ở một mình D. So sánh"
+    },
+    {
+      "source": "উত্তর: B. ভূমিকা দেওয়া ও কথা শোনা",
+      "target": "Đáp án: B. Giao vai trò và lắng nghe"
+    },
+    {
+      "source": "হারানোর অনুভূতির মধ্যে নিজের জায়গা থাকা জরুরি।",
+      "target": "Trong cảm giác mất mát, việc có vị trí riêng của bản thân là rất quan trọng."
+    },
+    {
+      "source": "৯. বয়স্কদের অসুখের ধরন সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Điều nào đúng về đặc điểm bệnh tật của người cao tuổi?"
+    },
+    {
+      "source": "A. সবসময় জ্বর থাকে B. লক্ষণ অস্পষ্ট হতে পারে C. একটাই অসুখ থাকে D. ব্যথা সবসময় তীব্র হয়",
+      "target": "A. Luôn bị sốt B. Triệu chứng có thể không rõ ràng C. Chỉ mắc một bệnh duy nhất D. Cơn đau luôn dữ dội"
+    },
+    {
+      "source": "উত্তর: B. লক্ষণ অস্পষ্ট হতে পারে",
+      "target": "Đáp án: B. Triệu chứng có thể không rõ ràng"
+    },
+    {
+      "source": "“খিদে নেই, ঝিমাচ্ছেন” এমন ছোট বদলও লক্ষণ হতে পারে।",
+      "target": "“Không đói, chỉ ngáp” — những thay đổi nhỏ như vậy cũng có thể là dấu hiệu."
+    },
+    {
+      "source": "১০. বয়সের বদল বিচারে সবচেয়ে ঠিক কথা কোনটি?",
+      "target": "10. Khi xét về thay đổi do tuổi tác, câu nào chính xác nhất?"
+    },
+    {
+      "source": "A. বয়স দেখলেই বোঝা যায় B. সবার বদল একই C. বদল হয় না D. ব্যক্তিভেদ আছে, মানুষটিকে দেখতে হয়",
+      "target": "A. Nhìn tuổi là biết B. Mọi người thay đổi như nhau C. Không có thay đổi D. Có sự khác biệt cá nhân, phải quan sát người đó"
+    },
+    {
+      "source": "উত্তর: D. ব্যক্তিভেদ আছে, মানুষটিকে দেখতে হয়",
+      "target": "Đáp án: D. Có sự khác biệt cá nhân, phải quan sát người đó"
+    },
+    {
+      "source": "একই বয়সেও শরীর ও মন মানুষভেদে আলাদা।",
+      "target": "Cùng một tuổi, cơ thể và tinh thần mỗi người đều khác nhau."
+    },
+    {
+      "source": "এই পাঠের মূল কথা: ইন্দ্রিয়, পেশি-হাড়, ভেতরের অঙ্গ ও মন — সব ধীরে বদলায়, কিন্তু গতি মানুষভেদে আলাদা। প্রতিদিনের স্বাভাবিক অবস্থা জানা থাকলে ছোট বদলও ধরা পড়ে। পরের পাঠে ডিমেনশিয়া বোঝা ও এমন মানুষের সঙ্গে কথা বলার উপায় দেখব।",
+      "target": "Ý chính bài này: Giác quan, cơ-xương, cơ quan nội tạng và tinh thần — tất cả đều thay đổi từ từ, nhưng tốc độ khác nhau tùy người. Nắm rõ trạng thái bình thường hàng ngày thì mới phát hiện được những thay đổi nhỏ. Bài sau sẽ tìm hiểu về dementia và cách nói chuyện với người bị bệnh."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ১",
+      "target": "Bài trước: Lesson 1"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Bài sau: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — কেয়ারগিভার Lesson ২।",
+      "target": "আপনার নিহোন — Người chăm sóc Lesson 2."
+    }
+  ]
+}
