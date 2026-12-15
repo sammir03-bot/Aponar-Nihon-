@@ -48,6 +48,10 @@ export function mountProjector(root, { pin, token, i18n }) {
       if (timer && state.ends) {
         timer.textContent = number(Math.max(0, Math.ceil((state.ends - now) / 1000))) + ' s';
       }
+      const ready = root.querySelector('.projector-countdown');
+      if (ready && state.ends) {
+        ready.textContent = number(Math.max(1, Math.ceil((state.ends - now) / 1000)));
+      }
     } catch {
       if (!state) root.replaceChildren(panel(t('missing')));
     } finally {
@@ -141,7 +145,9 @@ export function mountProjector(root, { pin, token, i18n }) {
         group('projector-names', ...(state.players || []).map(player =>
           el('span', player.nickname, { class: 'poll-word' }))));
     } else if (state.phase === 'getready') {
-      body = panel(t('getReady'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+      body = panel(t('getReady'),
+        el('p', number(Math.max(1, Math.ceil((state.ends - state.now) / 1000))), { class: 'stage-countdown projector-countdown', 'aria-hidden': 'true' }),
+        el('p', quiz('question') + ' ' + number(state.index + 1) +
         ' / ' + number(state.count), { class: 'projector-answered' }));
     } else if (state.phase === 'reading' || state.phase === 'question') {
       const q = state.question;
@@ -194,6 +200,8 @@ export function mountProjector(root, { pin, token, i18n }) {
       toggle.setAttribute('aria-pressed', String(!muted));
       body.append(toggle);
     }
+    body.dataset.senseiPhase = state.phase;
+    body.dataset.senseiRole = 'projector';
     root.replaceChildren(body);
   }
 

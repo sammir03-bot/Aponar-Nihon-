@@ -605,6 +605,9 @@ export function mountGame(root, initial) {
     }));
     const firstQuestion = !root.querySelector('.play-prompt') &&
       (state.phase === 'question' || state.phase === 'reveal');
+    body.dataset.senseiPhase = state.phase;
+    body.dataset.senseiRole = host ? 'host' : 'player';
+    body.dataset.senseiMode = state.mode;
     root.replaceChildren(body);
     if (firstQuestion) {
       const heading = body.querySelector('h2, .poll-hint');

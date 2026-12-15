@@ -60,7 +60,7 @@ function share(root, row, back) {
         projector: mode === 'live' && projector.checked
       }, 'Bearer ' + data.session.access_token);
       if (mode === 'live') {
-        const { mountGame } = await import('./sensei-game.js');
+        const { mountGame } = await import('./sensei-game.js?v=8');
         mountGame(root, { pin, token, host: true, back, i18n, shareDetails });
       } else {
         root.replaceChildren(panel(t('share'), el('h3', row.title), shareDetails(pin), cancel));

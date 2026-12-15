@@ -1503,3 +1503,35 @@ test('AI generation: panel, editable preview, regenerate, add to builder', async
     .some(quiz => quiz.questions.length === 4
       && quiz.questions[1].key.correct_option_id === quiz.questions[1].options[2].id)).toBe(true);
 });
+
+
+test('studio library filters real teacher quiz summaries without writing data', async ({ page }) => {
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state);
+  seedPlayQuiz(state, true);
+  const [first, second] = [...state.quizzes.values()];
+  second.status = 'published';
+  second.jlpt_level = 'N3';
+  second.category = '文法';
+  await page.goto('/sensei-hub.html');
+  const search = page.getByRole('searchbox', { name: 'Search quizzes' });
+  const status = page.getByLabel('Quiz status', { exact: true });
+  const firstCard = page.locator('.quiz-library-item').filter({ has: page.getByRole('heading', { name: first.title, exact: true }) });
+  const secondCard = page.locator('.quiz-library-item').filter({ has: page.getByRole('heading', { name: second.title, exact: true }) });
+  await expect(firstCard).toBeVisible();
+  await expect(secondCard).toBeVisible();
+  await expect(secondCard).toContainText('N3');
+  await search.fill('Ｎ３ 文法');
+  await expect(firstCard).toBeHidden();
+  await expect(secondCard).toBeVisible();
+  await status.selectOption('draft');
+  await expect(secondCard).toBeHidden();
+  await expect(page.getByText('No quizzes match your search.')).toBeVisible();
+  await search.clear();
+  await expect(firstCard).toBeVisible();
+  await expect(secondCard).toBeHidden();
+  await status.selectOption('');
+  await expect(secondCard).toBeVisible();
+  expect(state.quizWrites).toBe(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+});
