@@ -27,6 +27,7 @@ export function mountGame(root, initial) {
   let lastPhase = state?.phase;
   let lastPlayers = state?.players?.length ?? 0;
   let lastTickSecond = -1;
+  let renderedBeat = '';
   if (state?.mode === 'live' || state?.mode === 'self' || host) {
     import('./sensei-stage.js').then(module => {
       stage = module;
@@ -608,8 +609,41 @@ export function mountGame(root, initial) {
     body.dataset.senseiPhase = state.phase;
     body.dataset.senseiRole = host ? 'host' : 'player';
     body.dataset.senseiMode = state.mode;
+    const beat = state.phase + ':' + state.index;
+    const sameBeat = renderedBeat === beat;
+    renderedBeat = beat;
+    // A server refresh is not a new question. Don't replay the entrance
+    // animation on every roster or answered-count update.
+    if (sameBeat) body.classList.add('stage-refresh');
+    if (['reading', 'question', 'reveal', 'intermission'].includes(state.phase) &&
+        Number.isInteger(state.index) && state.count > 0) {
+      const track = el('progress', '', { class: 'stage-course-progress', max: state.count,
+        value: Math.min(state.count, state.index + 1), 'aria-label': quiz('question') });
+      body.insertBefore(track, body.children[1] || null);
+    }
+    if (state.phase === 'reveal' && !host && !state.reveal.hidden) {
+      if (state.reveal.correct === true) body.dataset.senseiOutcome = 'correct';
+      if (state.reveal.correct === false) body.dataset.senseiOutcome = 'incorrect';
+      const feedback = body.querySelector('.play-feedback');
+      const reviewArea = body.querySelector('.play-review');
+      if (feedback && reviewArea) body.insertBefore(feedback, reviewArea);
+    }
+    // Preserve the student's caret while other students answer or send Q&A.
+    // Never carry focus or selection into a different question/phase.
+    const active = document.activeElement;
+    const selector = sameBeat && root.contains(active) && active.matches('input:not([readonly]), textarea')
+      ? (active.closest('.play-qa-form') ? '.play-qa-form input' : active.closest('form.play-options') ? 'form.play-options input:not([readonly]), form.play-options textarea' : null)
+      : null;
+    const selection = selector ? [active.selectionStart, active.selectionEnd, active.selectionDirection] : null;
     root.replaceChildren(body);
-    if (firstQuestion) {
+    if (selector) {
+      const replacement = body.querySelector(selector);
+      if (replacement) {
+        replacement.focus({ preventScroll: true });
+        if (selection[0] !== null && selection[1] !== null) replacement.setSelectionRange(...selection);
+      }
+    }
+    if (firstQuestion && !selector) {
       const heading = body.querySelector('h2, .poll-hint');
       if (heading) {
         heading.tabIndex = -1;

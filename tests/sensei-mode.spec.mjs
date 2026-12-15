@@ -1158,6 +1158,7 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     await page.getByRole('button', { name: 'Skip', exact: true }).click();
     // Big screen shows the question and options; the phone shows tiles only.
     await expect(projector.locator('.projector-option')).toHaveCount(2);
+    await expect(projector.locator('.stage-course-progress')).toHaveAttribute('value', '1');
     await expect(projector.getByText(/Answered · 0 \/ 1/)).toBeVisible();
     await expect(student.page.getByRole('button', { name: 'Choice 1' })).toBeVisible();
     await expect(student.page.getByText('Look at the big screen, then tap your answer tile.'))
@@ -1521,6 +1522,10 @@ test('studio library filters real teacher quiz summaries without writing data', 
   await expect(firstCard).toBeVisible();
   await expect(secondCard).toBeVisible();
   await expect(secondCard).toContainText('N3');
+  await expect(secondCard.locator('.library-lead').getByRole('button', { name: 'Share', exact: true })).toBeVisible();
+  await expect(firstCard.locator('.library-lead').getByRole('button', { name: 'Edit', exact: true })).toBeVisible();
+  await expect(secondCard.locator('.library-management').getByRole('button', { name: 'Duplicate', exact: true })).toBeVisible();
+  await expect(page.locator('body')).toHaveAttribute('data-sensei-view', 'dashboard');
   await search.fill('Ｎ３ 文法');
   await expect(firstCard).toBeHidden();
   await expect(secondCard).toBeVisible();

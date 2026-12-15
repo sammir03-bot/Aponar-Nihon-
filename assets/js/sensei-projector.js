@@ -17,6 +17,7 @@ export function mountProjector(root, { pin, token, i18n }) {
   let stage = null;
   let sound = null;
   let lastPhase;
+  let renderedBeat = '';
   let lastPlayers = 0;
   import('./sensei-stage.js').then(module => {
     stage = module;
@@ -202,6 +203,14 @@ export function mountProjector(root, { pin, token, i18n }) {
     }
     body.dataset.senseiPhase = state.phase;
     body.dataset.senseiRole = 'projector';
+    const beat = state.phase + ':' + state.index;
+    if (beat === renderedBeat) body.classList.add('stage-refresh');
+    renderedBeat = beat;
+    if (['reading', 'question', 'reveal', 'intermission'].includes(state.phase) &&
+        Number.isInteger(state.index) && state.count > 0) {
+      body.insertBefore(el('progress', '', { class: 'stage-course-progress', max: state.count,
+        value: Math.min(state.count, state.index + 1), 'aria-label': quiz('question') }), body.children[1] || null);
+    }
     root.replaceChildren(body);
   }
 

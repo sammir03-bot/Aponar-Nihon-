@@ -281,6 +281,7 @@
 
     function openPlay(action, row, back = dashboard) {
       view = 'play';
+      document.body.dataset.senseiView = 'play';
       window.ANSenseiPlay[action](content, row, back);
       window.scrollTo(0, 0);
     }
@@ -441,10 +442,22 @@
         if (row.content_language && i18n.languages[row.content_language]) {
           metadata.append(el('span', i18n.languages[row.content_language].label));
         }
+        // Keep every existing action visible and keyboard reachable. Put the
+        // two most common actions in a distinct row; never hide management.
+        const launch = actions.querySelector('.primary');
+        const editAction = actions.firstElementChild;
+        const lead = group('quiz-actions library-lead');
+        if (launch) lead.append(launch);
+        else if (row.status === 'draft') editAction.classList.add('primary');
+        lead.append(editAction);
+        actions.classList.add('library-management');
         const card = group('quiz-entry quiz-library-item',
-          group('quiz-toolbar', el('h3', row.title || t('untitled')), el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
-          ...(metadata.children.length ? [metadata] : []),
-          ...(row.description ? [el('p', row.description)] : []), stats, actions);
+          group('library-cover', el('span', '', { class: 'library-cover-mark', 'aria-hidden': 'true' }),
+            el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
+          group('library-card-content', el('h3', row.title || t('untitled')),
+            ...(metadata.children.length ? [metadata] : []),
+            ...(row.description ? [el('p', row.description)] : [])),
+          stats, lead, actions);
         list.append(card);
         entries.push({ row, node: card, haystack: [row.title, row.description, row.category, row.jlpt_level,
           row.content_language, i18n.languages[row.content_language]?.label].filter(Boolean).join(' ').normalize('NFKC').toLocaleLowerCase() });
@@ -1095,8 +1108,9 @@
         : issues.length ? '⚠ ' + t('notReadyPublish') + ' (' + number(issues.length) + ')'
         : '✓ ' + t('readyPublish'), { class: 'quiz-note quiz-readiness' });
       content.append(group('quiz-card quiz-editor-top',
-        group('quiz-toolbar', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
-        steps, actions, statusNode, readiness));
+        group('quiz-toolbar editor-heading', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
+        group('editor-workspace', steps, actions),
+        group('editor-state', statusNode, readiness)));
       if (errors.length) {
         const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
         for (const error of errors) {
@@ -1118,6 +1132,7 @@
     function render(focusHeading = false) {
       home.textContent = sensei('home');
       if (view === 'play') return;
+      document.body.dataset.senseiView = view;
       content.replaceChildren();
       if (view === 'dashboard') renderDashboard();
       else if (view === 'preview') content.append(renderPreview());
