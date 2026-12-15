@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (972 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -231,8 +231,8 @@
       "target": "Danh sách bài học"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18, Elementary 1-এর সব Lesson 19–36 এবং Elementary 2-এর Lesson 37–45 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "Các bài học được sắp xếp theo trình tự sách Irodori của Japan Foundation: trước tiên Starter (A1) 18 bài, sau đó Elementary 1 và 2 (A2) thêm 36 bài. Hoàn thành Starter đạt A1, hoàn thành Elementary 1 đạt khoảng A2.1, và hoàn thành cả Elementary 1 và 2 chuẩn bị cho A2.2. Hiện tại Lesson 1–18 của Starter, tất cả Lesson 19–36 của Elementary 1 và Lesson 37–45 của Elementary 2 đã hoàn thành. Các bài còn lại đang ra mắt lần lượt — những bài chưa hoàn thành được ghi rõ là “đang chuẩn bị” ở đây."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter (Lesson 1–18), Elementary 1 (19–36) ও Elementary 2 (37–54) — মোট ৫৪টি পাঠই তৈরি।",
+      "target": "Các bài học được sắp xếp theo trình tự sách của Japan Foundation - Irodori: trước tiên là Starter (A1) 18 bài, sau đó là Elementary 1 và 2 (A2) thêm 36 bài. Hoàn thành Starter đạt A1, hoàn thành Elementary 1 đạt khoảng A2.1, và hoàn thành cả Elementary 1 và 2 đạt chuẩn bị cho A2.2. Hiện có Starter (Lesson 1–18), Elementary 1 (19–36) và Elementary 2 (37–54) — tổng cộng 54 bài."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -419,12 +419,40 @@
       "target": "Lesson 45 — Sự kiện và phong tục hàng năm 1: Năm mới và lễ hội theo mùa"
     },
     {
-      "source": "Elementary 2-এর বাকি পাঠ (Lesson 46–54, A2)",
-      "target": "Các bài còn lại của Elementary 2 (Lesson 46–54, A2)"
+      "source": "Lesson 46 — বার্ষিক অনুষ্ঠান ও রীতি ২: ওবোন ও গ্রীষ্মের উৎসব",
+      "target": "Lesson 46 — Lễ hội và phong tục hàng năm 2: Obon và lễ hội mùa hè"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Được rồi."
+      "source": "Lesson 47 — শহরের অফিসে ১: ঠিকানা বদল ও কাগজপত্র",
+      "target": "Lesson 47 — Văn phòng thành phố 1: Thay đổi địa chỉ và thủ tục hành chính"
+    },
+    {
+      "source": "Lesson 48 — শহরের অফিসে ২: বীমা, কর ও নোটিশ",
+      "target": "Lesson 48 — Văn phòng thành phố 2: Bảo hiểm, thuế và thông báo"
+    },
+    {
+      "source": "Lesson 49 — ডাক ও পার্সেল: চিঠি ও প্যাকেজ পাঠানো",
+      "target": "Lesson 49 — Bưu chính và bưu kiện: Gửi thư và gói hàng"
+    },
+    {
+      "source": "Lesson 50 — ব্যাংক ও টাকা: অ্যাকাউন্ট ও পাঠানো",
+      "target": "Lesson 50 — Ngân hàng và tiền tệ: Tài khoản và chuyển tiền"
+    },
+    {
+      "source": "Lesson 51 — দুর্যোগ ও নিরাপত্তা ১: ভূমিকম্প ও আগুন",
+      "target": "Lesson 51 — Thiên tai và an toàn 1: Động đất và cháy"
+    },
+    {
+      "source": "Lesson 52 — দুর্যোগ ও নিরাপত্তা ২: টাইফুন, বৃষ্টি ও আশ্রয়",
+      "target": "Lesson 52 — Thiên tai và an toàn 2: Bão, mưa và trú ẩn"
+    },
+    {
+      "source": "Lesson 53 — কাজ খোঁজা ১: চাকরির খবর ও আবেদন",
+      "target": "Lesson 53 — Tìm việc 1: Tin tuyển dụng và nộp đơn"
+    },
+    {
+      "source": "Lesson 54 — কাজ খোঁজা ২: সাক্ষাৎকার ও ভবিষ্যৎ পরিকল্পনা",
+      "target": "Lesson 54 — Tìm việc 2: Phỏng vấn và kế hoạch tương lai"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -433,6 +461,10 @@
     {
       "source": "পাঠের পাশাপাশি আলাদা অনুশীলনী অংশও তৈরি হচ্ছে। এখন প্রতিটি পাঠের ভেতরেই শব্দ ও ছোট অনুশীলনী আছে।",
       "target": "Ngoài các bài học, các phần thực hành khác cũng được tạo ra. Giờ đây, mỗi bài học đều có những từ ngữ và những bài tập nhỏ."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Được rồi."
     },
     {
       "source": "শব্দভান্ডার",

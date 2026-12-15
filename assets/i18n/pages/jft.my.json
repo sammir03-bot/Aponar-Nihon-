@@ -3,7 +3,7 @@
   "targetLanguage": "my",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (351 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1016 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (332 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (575 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (398 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -231,8 +231,8 @@
       "target": "သင်ခန်းစာ စာရင်း"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18, Elementary 1-এর সব Lesson 19–36 এবং Elementary 2-এর Lesson 37–45 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "သင်ခန်းစာများကို Japan Foundation ၏ Irodori စာအုပ်အစီအစဉ်အတိုင်း စီစဉ်ထားပါသည်- ပထမ Starter (A1) သင်ခန်းစာ 18 ခု၊ ထို့နောက် Elementary 1 နှင့် 2 (A2) သင်ခန်းစာ 36 ခု ထပ်မံ။ Starter ပြီးလျှင် A1၊ Elementary 1 ပြီးလျှင် A2.1 ခန့်၊ Elementary 1 နှင့် 2 နှစ်ခုလုံးပြီးလျှင် A2.2 အတွက် ပြင်ဆင်မှု ဖြစ်ပါသည်။ ယခု Starter Lesson 1–18၊ Elementary 1 Lesson 19–36 အားလုံးနှင့် Elementary 2 Lesson 37–45 အဆင်သင့်ဖြစ်ပါသည်။ ကျန်သင်ခန်းစာများ တစ်ဆင့်ချင်း လာနေပါသည် — မပြီးသေးသည့်အရာကို ရိုးသားစွာ “ပြင်ဆင်နေသည်” ဟု ရေးထားပါသည်။"
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter (Lesson 1–18), Elementary 1 (19–36) ও Elementary 2 (37–54) — মোট ৫৪টি পাঠই তৈরি।",
+      "target": "သင်ခန်းစာများကို Japan Foundation ၏ Irodori စာအုပ်အစီအစဉ်အတိုင်း စီစဉ်ထားပါသည်: ပထမဦးစွာ Starter ( A1 ) သင်ခန်းစာ 18 ခု၊ ထို့နောက် Elementary 1 နှင့် 2 ( A2 ) နောက်ထပ် သင်ခန်းစာ 36 ခု ဖြစ်ပါသည်။ Starter ပြီးဆုံးပါက A1 ၊ Elementary 1 ပြီးဆုံးပါက အကြမ်းဖျင်း A2.1 ၊ နှင့် Elementary 1 နှင့် 2 နှစ်ခုလုံး ပြီးဆုံးပါက A2.2 အတွက် ပြင်ဆင်ပြီး ဖြစ်ပါသည်။ ယခု Starter ( Lesson 1–18), Elementary 1 (19–36) နှင့် Elementary 2 (37–54) — စုစုပေါင်း သင်ခန်းစာ 54 ခုလုံး အဆင်သင့်ဖြစ်နေပါပြီ။"
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -419,12 +419,40 @@
       "target": "Lesson 45 — နှစ်စဉ်အခမ်းအနားနှင့် ထုံးတမ်းများ 1: နှစ်သစ်နှင့် ရာသီအခမ်းအနားများ"
     },
     {
-      "source": "Elementary 2-এর বাকি পাঠ (Lesson 46–54, A2)",
-      "target": "Elementary 2 ၏ ကျန်သင်ခန်းစာများ (Lesson 46–54, A2)"
+      "source": "Lesson 46 — বার্ষিক অনুষ্ঠান ও রীতি ২: ওবোন ও গ্রীষ্মের উৎসব",
+      "target": "Lesson 46 — နှစ်ပတ်လည် အခမ်းအနားနှင့် ဓလေ့ထုံးတမ်း 2: အိုဘွန်နှင့် နွေရာသီပွဲတော်"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "ပြင်ဆင်နေတာပါ။"
+      "source": "Lesson 47 — শহরের অফিসে ১: ঠিকানা বদল ও কাগজপত্র",
+      "target": "Lesson 47 — မြို့နယ်ရုံးတွင် 1: လိပ်စာပြောင်းလဲခြင်းနှင့် စာရွက်စာတမ်းများ"
+    },
+    {
+      "source": "Lesson 48 — শহরের অফিসে ২: বীমা, কর ও নোটিশ",
+      "target": "Lesson 48 — မြို့နယ်ရုံးတွင် 2: အာမခံ၊ အခွန်နှင့် အကြောင်းကြားစာ"
+    },
+    {
+      "source": "Lesson 49 — ডাক ও পার্সেল: চিঠি ও প্যাকেজ পাঠানো",
+      "target": "Lesson 49 — ရေးစာနှင့် ပစ္စည်း: လက်ရေးနှင့် ပိတ်ပစ္စည်း ပေးပို့ခြင်း"
+    },
+    {
+      "source": "Lesson 50 — ব্যাংক ও টাকা: অ্যাকাউন্ট ও পাঠানো",
+      "target": "Lesson 50 — ဘဏ်နှင့် ငွေ: အကောင့်နှင့် ပေးပို့ခြင်း"
+    },
+    {
+      "source": "Lesson 51 — দুর্যোগ ও নিরাপত্তা ১: ভূমিকম্প ও আগুন",
+      "target": "Lesson 51 — သဘာဝဘေးအန္တရာယ်နှင့် ဘေးကင်းရေး 1: ငလျင်နှင့် မီးဘေး"
+    },
+    {
+      "source": "Lesson 52 — দুর্যোগ ও নিরাপত্তা ২: টাইফুন, বৃষ্টি ও আশ্রয়",
+      "target": "Lesson 52 — သဘာဝဘေးအန္တရာယ်နှင့် ဘေးကင်းရေး 2: တိုင်ဖွန်းမုန်တိုင်း၊ မိုးရွာခြင်းနှင့် ခိုလှုံရာနေရာ"
+    },
+    {
+      "source": "Lesson 53 — কাজ খোঁজা ১: চাকরির খবর ও আবেদন",
+      "target": "Lesson 53 — အလုပ်ရှာဖွေခြင်း 1: အလုပ်အကိုင်သတင်းနှင့် လျှောက်ထားခြင်း"
+    },
+    {
+      "source": "Lesson 54 — কাজ খোঁজা ২: সাক্ষাৎকার ও ভবিষ্যৎ পরিকল্পনা",
+      "target": "Lesson 54 — အလုပ်ရှာဖွေခြင်း 2: အင်တာဗျူးနှင့် အနာဂတ်အစီအစဉ်"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -433,6 +461,10 @@
     {
       "source": "পাঠের পাশাপাশি আলাদা অনুশীলনী অংশও তৈরি হচ্ছে। এখন প্রতিটি পাঠের ভেতরেই শব্দ ও ছোট অনুশীলনী আছে।",
       "target": "သင်ခန်းစာတွေအပြင် လေ့ကျင့်ခန်းအပိုင်းတွေလည်း ဖန်တီးနေပါတယ်။ စာသင်ခန်းတိုင်းမှာ စကားလုံးတွေနဲ့ လေ့ကျင့်ခန်းတွေရှိတယ်။"
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "ပြင်ဆင်နေတာပါ။"
     },
     {
       "source": "শব্দভান্ডার",
