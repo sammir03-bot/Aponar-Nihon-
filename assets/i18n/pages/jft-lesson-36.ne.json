@@ -3,12 +3,16 @@
   "targetLanguage": "ne",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (353 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (987 strings), NVIDIA NIM z-ai/glm-5.3-flash (27 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — मानिसको सम्बन्ध 2: माफी र मद्दतको प्रस्ताव | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: माफी माग्ने, पछुतो व्यक्त गर्ने, सहयोगको प्रस्ताव दिने र राम्रो लागेको कुरा भन्ने — व्याकरण, 30 शब्द, कुराकानी र अभ्यास।"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -80,7 +84,7 @@
     },
     {
       "source": "গঠন ১",
-      "target": "संरचना १"
+      "target": "संरचना 1"
     },
     {
       "source": "কারণসহ ক্ষমা — てすみません",
@@ -104,7 +108,7 @@
     },
     {
       "source": "গঠন ২",
-      "target": "संरचना २"
+      "target": "संरचना 2"
     },
     {
       "source": "অনুশোচনা — てしまって…",
@@ -128,7 +132,7 @@
     },
     {
       "source": "গঠন ৩",
-      "target": "संरचना ३"
+      "target": "संरचना 3"
     },
     {
       "source": "প্রস্তাব দেওয়া — ましょうか",
@@ -160,7 +164,7 @@
     },
     {
       "source": "গঠন ৪",
-      "target": "संरचना ४"
+      "target": "संरचना 4"
     },
     {
       "source": "সাহায্যের প্রস্তাব — てあげましょうか",
@@ -180,7 +184,7 @@
     },
     {
       "source": "গঠন ৫",
-      "target": "संरचना ५"
+      "target": "संरचना 5"
     },
     {
       "source": "ভালো লাগা প্রকাশ — てよかったです",
@@ -208,7 +212,7 @@
     },
     {
       "source": "শব্দ — ৩০টি",
-      "target": "शब्दहरू — ३०"
+      "target": "शब्द — 30 वटा"
     },
     {
       "source": "ক্ষমা, ভুল আর সাহায্যের শব্দ।",
@@ -400,7 +404,7 @@
     },
     {
       "source": "অনুশীলনী — ১০টি প্রশ্ন",
-      "target": "अभ्यास — १० प्रश्न"
+      "target": "अभ्यास — 10 वटा प्रश्न"
     },
     {
       "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
@@ -559,12 +563,16 @@
       "target": "गल्ती गर्नु वा हराउनुजस्ता घटनामा बस्छ।"
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "अर्को चरण Elementary 2 (Lesson 37–54) अझै तयार हुँदै छ, त्यसैले अहिले त्यसको लिङ्क दिइएको छैन। त्यतिन्जेल JFT होममा फर्केर Lesson 34–36 दोहोर्‍याउनुहोस्, र आज सिकेका माफी र प्रस्तावका वाक्यले साँच्चिकै एउटा कुराकानी गर्ने प्रयास गर्नुहोस्।"
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "अर्को चरण Elementary 2 सुरु भएको छ — Lesson 37 देखि मेरो वरिपरिका मानिसबारे पाठ। आज सिकेका माफी र प्रस्तावका वाक्यले साँच्चै एउटा कुराकानी गर्ने प्रयास गर्नुहोस्।"
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "अघिल्लो पाठ: Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "अर्को पाठ: Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",

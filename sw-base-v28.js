@@ -39,8 +39,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v62";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v62";
+const STATIC_CACHE = "aponar-nihon-static-v63";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v63";
 
 const STATIC_ASSETS = [
   "/",

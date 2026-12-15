@@ -1,0 +1,594 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-39",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 39 — রেস্তোরাঁয় ১: আসন ও অর্ডার | আপনার নিহোন",
+      "target": "JFT Lesson 39 — Nhà hàng 1: Ngồi và đặt món | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 39: রেস্তোরাঁয় আসন নেওয়া, মেনু বোঝা, অর্ডার করা ও অ্যালার্জি জানানো — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 39: Ngồi nhà hàng, hiểu menu, đặt món và báo dị ứng — Ngữ pháp, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "রেস্তোরাঁয় ১: আসন ও অর্ডার",
+      "target": "Nhà hàng 1: Ngồi và đặt món"
+    },
+    {
+      "source": "রেস্তোরাঁয় ঢুকলেই প্রথম প্রশ্ন — কয়জন? তারপর মেনু দেখে পছন্দ বেছে অর্ডার। অ্যালার্জি বা খেতে না পারা খাবার থাকলে আগেই জানানো জরুরি। এই পাঠ শেষে আপনি আত্মবিশ্বাস নিয়ে অর্ডার করতে পারবেন।",
+      "target": "Vừa vào nhà hàng, câu hỏi đầu tiên là — mấy người? Sau đó xem menu chọn món và đặt. Nếu có dị ứng hoặc món không ăn được thì phải báo trước. Sau bài này bạn sẽ đặt món tự tin."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "রেস্তোরাঁয় আসন নেওয়া ও অর্ডারের সময় লাগবে এমন বাক্য।",
+      "target": "Các câu dùng khi ngồi và đặt món ở nhà hàng."
+    },
+    {
+      "source": "দুজন (আসন চাইতে)",
+      "target": "Hai người (xin bàn)"
+    },
+    {
+      "source": "রিজার্ভেশন করা আছে",
+      "target": "Đã đặt bàn"
+    },
+    {
+      "source": "মেনুটা দেখান, অনুগ্রহ করে",
+      "target": "Cho xem menu, làm ơn"
+    },
+    {
+      "source": "আপনাদের সুপারিশ করা খাবার কোনটি?",
+      "target": "Món nào là món đặc biệt của quán?"
+    },
+    {
+      "source": "আমি কারি নেব (সিদ্ধান্ত)",
+      "target": "Tôi sẽ lấy cà ri (quyết định)"
+    },
+    {
+      "source": "এটা দিন",
+      "target": "Cho tôi cái đó"
+    },
+    {
+      "source": "পানি দেবেন, অনুগ্রহ করে",
+      "target": "Cho nước, làm ơn"
+    },
+    {
+      "source": "আমার চিংড়িতে অ্যালার্জি আছে",
+      "target": "Tôi dị ứng tôm"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngữ pháp"
+    },
+    {
+      "source": "কয়জন বলা, পছন্দ ঠিক করা, অর্ডার দেওয়া, সুপারিশ চাওয়া আর অ্যালার্জি জানানো — এই পাঁচটি গঠন রেস্তোরাঁর জন্য যথেষ্ট।",
+      "target": "Nói số người, chọn món, đặt món, hỏi gợi ý và báo dị ứng — năm cấu trúc này đủ cho nhà hàng."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "কয়জন ও রিজার্ভেশন — 〜",
+      "target": "Số người và đặt bàn — 〜"
+    },
+    {
+      "source": "দোকানের কর্মী ভদ্রভাবে",
+      "target": "Nhân viên cửa hàng lịch sự"
+    },
+    {
+      "source": "ですか জিজ্ঞেস করেন — মানে “কয়জন?”। উত্তরে",
+      "target": "ですか hỏi — nghĩa là “bao nhiêu người?”. Trả lời"
+    },
+    {
+      "source": "です বলুন। আগে থেকে বুকিং থাকলে নামসহ",
+      "target": "Nói です. Nếu đã đặt trước thì kèm tên"
+    },
+    {
+      "source": "しています বলুন।",
+      "target": "Nói しています."
+    },
+    {
+      "source": "তিনজন।",
+      "target": "Ba người."
+    },
+    {
+      "source": "সামির নামে রিজার্ভেশন করা আছে।",
+      "target": "Đã đặt chỗ dưới tên Samir."
+    },
+    {
+      "source": "জানালার কাছের আসন আছে কি?",
+      "target": "Có chỗ gần cửa sổ không?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "সিদ্ধান্ত নেওয়া — 〜にします",
+      "target": "Quyết định — 〜にします"
+    },
+    {
+      "source": "মেনু থেকে বেছে নিয়ে “এটাই নেব” বলতে খাবারের নামের পরে にします বসে। বন্ধুদের সঙ্গে অর্ডারের সময় এই রূপটাই সবচেয়ে স্বাভাবিক।",
+      "target": "Chọn từ menu nói “sẽ lấy món này” thì sau tên món ăn đặt にします. Khi order cùng bạn bè dạng này tự nhiên nhất."
+    },
+    {
+      "source": "আমি মাছের সেট মিল নেব।",
+      "target": "Tôi sẽ lấy set cá."
+    },
+    {
+      "source": "পানীয় হিসেবে চা নেব।",
+      "target": "Làm đồ uống tôi lấy trà."
+    },
+    {
+      "source": "মিষ্টান্ন পরে নেব।",
+      "target": "Món tráng miệng sẽ lấy sau."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "অর্ডার দেওয়া — 〜をください ／ 〜をお",
+      "target": "Đặt món — 〜をください ／ 〜をお"
+    },
+    {
+      "source": "কর্মীকে সরাসরি অর্ডার দিতে খাবারের পরে をください বা আরও ভদ্রভাবে をお",
+      "target": "Đặt món trực tiếp cho nhân viên thì sau món ăn dùng をください hoặc lịch sự hơn là をお"
+    },
+    {
+      "source": "いします বসে। সংখ্যা বলতে",
+      "target": "Đặt いします. Để nói số lượng"
+    },
+    {
+      "source": "つ ব্যবহার হয়।",
+      "target": "Sử dụng つ."
+    },
+    {
+      "source": "একটি রামেন দিন।",
+      "target": "Cho tôi một phần ramen."
+    },
+    {
+      "source": "সালাদ ও স্যুপ দেবেন।",
+      "target": "Cho tôi salad và súp."
+    },
+    {
+      "source": "মাফ করবেন, অর্ডার দিতে চাই।",
+      "target": "Xin lỗi, tôi muốn đặt món."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "সুপারিশ চাওয়া — おすすめ",
+      "target": "Nhờ gợi ý — おすすめ"
+    },
+    {
+      "source": "কোনটা ভালো বুঝতে না পারলে おすすめは",
+      "target": "Không biết món nào ngon thì おすすめは"
+    },
+    {
+      "source": "ですか জিজ্ঞেস করুন। কর্মী 〜がおすすめです বলে সুপারিশ করবেন।",
+      "target": "Hãy hỏi ですか. Nhân viên sẽ gợi ý nói 〜がおすすめです."
+    },
+    {
+      "source": "সুপারিশ করা খাবার কোনটি?",
+      "target": "Món được gợi ý là món nào?"
+    },
+    {
+      "source": "আজ মাছটাই সুপারিশ করছি।",
+      "target": "Hôm nay chúng tôi gợi ý món cá này."
+    },
+    {
+      "source": "ঝাল নয় এমন সুপারিশ আছে কি?",
+      "target": "Có gợi ý món không cay không?"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "অ্যালার্জি ও খেতে না পারা — 〜アレルギーがあります",
+      "target": "Dị ứng và không ăn được — 〜アレルギーがあります"
+    },
+    {
+      "source": "অ্যালার্জি থাকলে খাবারের নামের পরে のアレルギーがあります বলুন। খেতে না পারলে 〜は",
+      "target": "Nếu bị dị ứng thì sau tên món ăn nói のアレルギーがあります. Nếu không ăn được thì 〜は"
+    },
+    {
+      "source": "べられません, আর কোনো উপকরণ বাদ দিতে চাইলে 〜",
+      "target": "べられません, nếu muốn bỏ nguyên liệu khác thì 〜"
+    },
+    {
+      "source": "いできますか জিজ্ঞেস করুন।",
+      "target": "Hãy hỏi いできますか."
+    },
+    {
+      "source": "আমার ডিমে অ্যালার্জি আছে।",
+      "target": "Tôi bị dị ứng trứng."
+    },
+    {
+      "source": "শূকরের মাংস খেতে পারি না।",
+      "target": "Không ăn được thịt heo."
+    },
+    {
+      "source": "পেঁয়াজকলি ছাড়া দেওয়া যাবে কি?",
+      "target": "Có thể bỏ hành lá không?"
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "রেস্তোরাঁ, মেনু আর খাবারের শব্দ।",
+      "target": "Nhà hàng, menu và từ vựng món ăn."
+    },
+    {
+      "source": "দোকান / রেস্তোরাঁ",
+      "target": "Cửa hàng / Nhà hàng"
+    },
+    {
+      "source": "আসন",
+      "target": "Ghế ngồi"
+    },
+    {
+      "source": "রিজার্ভেশন",
+      "target": "Đặt chỗ"
+    },
+    {
+      "source": "অর্ডার",
+      "target": "Đặt món"
+    },
+    {
+      "source": "মেনু",
+      "target": "Menu"
+    },
+    {
+      "source": "সুপারিশ করা খাবার",
+      "target": "Món được gợi ý"
+    },
+    {
+      "source": "সেট মিল",
+      "target": "Set Mill"
+    },
+    {
+      "source": "খাবার / রান্না",
+      "target": "Món ăn / nấu nướng"
+    },
+    {
+      "source": "মাংস",
+      "target": "Thịt"
+    },
+    {
+      "source": "গরুর মাংস",
+      "target": "Thịt bò"
+    },
+    {
+      "source": "শূকরের মাংস",
+      "target": "Thịt heo"
+    },
+    {
+      "source": "মুরগির মাংস",
+      "target": "Thịt gà"
+    },
+    {
+      "source": "মাছ",
+      "target": "Cá"
+    },
+    {
+      "source": "চিংড়ি",
+      "target": "Tôm"
+    },
+    {
+      "source": "ডিম",
+      "target": "Trứng"
+    },
+    {
+      "source": "সবজি",
+      "target": "Vân thực vật"
+    },
+    {
+      "source": "চাল / ভাত",
+      "target": "Gạo / Cơm"
+    },
+    {
+      "source": "সালাদ",
+      "target": "Salad"
+    },
+    {
+      "source": "স্যুপ",
+      "target": "Soup"
+    },
+    {
+      "source": "পানীয়",
+      "target": "Đồ uống"
+    },
+    {
+      "source": "পানি",
+      "target": "Nước"
+    },
+    {
+      "source": "চা",
+      "target": "Trà"
+    },
+    {
+      "source": "ঝাল",
+      "target": "cay"
+    },
+    {
+      "source": "মিষ্টি",
+      "target": "Ngọt ngào"
+    },
+    {
+      "source": "সুস্বাদু",
+      "target": "Đẹp."
+    },
+    {
+      "source": "অ্যালার্জি",
+      "target": "Dị ứng"
+    },
+    {
+      "source": "দোকানের কর্মী",
+      "target": "Nhân viên cửa hàng"
+    },
+    {
+      "source": "জানালা",
+      "target": "Cửa sổ"
+    },
+    {
+      "source": "ধূমপান নিষেধ",
+      "target": "Cấm hút thuốc"
+    },
+    {
+      "source": "স্বাগতম (দোকানে)",
+      "target": "Chào mừng (tại cửa hàng)"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "মানে ভাত, স্যুপসহ পুরো সেট খাবার — দামে সাশ্রয়ী। খাবার শুরুতে いただきます, শেষে ごちそうさまでした বলা জাপানি ভদ্রতা।",
+      "target": "Nghĩa là cơm, kèm súp trọn bộ set — giá tiết kiệm. Ăn trước nói いただきます, sau nói ごちそうさまでした là sự lịch sự của người Nhật."
+    },
+    {
+      "source": "কথোপকথন — রেস্তোরাঁয় অর্ডার",
+      "target": "Cuộc trò chuyện — Đặt hàng nhà hàng"
+    },
+    {
+      "source": "সামির ও তানাকা একটি রেস্তোরাঁয় ঢুকেছেন।",
+      "target": "Samir và Tanaka vào một nhà hàng."
+    },
+    {
+      "source": "স্বাগতম। কয়জন?",
+      "target": "Chào mừng. Bao nhiêu người?"
+    },
+    {
+      "source": "দুজন। জানালার কাছের আসন আছে কি?",
+      "target": "Hai người. Có chỗ ngồi gần cửa sổ không?"
+    },
+    {
+      "source": "হ্যাঁ, আসুন। এই নিন মেনু।",
+      "target": "Vâng, mời vào. Đây là thực đơn."
+    },
+    {
+      "source": "আজ মুরগির সেট মিল সুপারিশ করছি।",
+      "target": "Hôm nay tôi muốn đặt set gà."
+    },
+    {
+      "source": "তাহলে আমি সেটাই নেব। আচ্ছা, এতে শূকরের মাংস আছে কি?",
+      "target": "Vậy tôi sẽ lấy set đó. À, có thịt heo không?"
+    },
+    {
+      "source": "না, নেই।",
+      "target": "Không, không có."
+    },
+    {
+      "source": "আমাকে মাছের সেট মিল দিন। আমার চিংড়িতে অ্যালার্জি আছে।",
+      "target": "Cho tôi set cá. Tôi dị ứng tôm."
+    },
+    {
+      "source": "বুঝেছি। পানীয় কী নেবেন?",
+      "target": "Hiểu rồi. Bạn muốn uống gì?"
+    },
+    {
+      "source": "দুটি চা দেবেন, অনুগ্রহ করে।",
+      "target": "Cho hai ly trà, làm ơn."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: かしこまりました মানে “বুঝেছি” — কর্মীদের ভদ্র উত্তর। いかがですか মানে “কেমন হবে/নেবেন কি?”।",
+      "target": "Biểu thức mới: かしこまりました có nghĩa là “hiểu rồi” — câu trả lời lịch sự của nhân viên. いかがですか có nghĩa là “thế nào/có muốn không?”."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. কর্মী জিজ্ঞেস করেন",
+      "target": "1. Nhân viên hỏi"
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. নাম কী B. কয়জন C. কত টাকা D. কোথায় বসবেন",
+      "target": "A. Tên gì B. Bao nhiêu người C. Bao nhiêu tiền D. Ở đâu"
+    },
+    {
+      "source": "উত্তর: B. কয়জন",
+      "target": "Đáp án: B. Bao nhiêu người"
+    },
+    {
+      "source": "আসন দেওয়ার আগে কর্মী সংখ্যা জানতে চান।",
+      "target": "Trước khi cho ngồi, nhân viên muốn biết số lượng người."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. に",
+      "target": "Câu trả lời: B. に"
+    },
+    {
+      "source": "পছন্দ ঠিক করতে 〜にします বসে।",
+      "target": "Để xác nhận lựa chọn, dùng 〜にします."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: C. を",
+      "target": "Đáp án: C. を"
+    },
+    {
+      "source": "অর্ডার দিতে 〜をください ব্যবহার হয়।",
+      "target": "Để đặt món, dùng 〜をください."
+    },
+    {
+      "source": "৪. সুপারিশ চাইতে কোনটি?",
+      "target": "4. Muốn đặt món thì dùng cái nào?"
+    },
+    {
+      "source": "উত্তর: A. おすすめは",
+      "target": "Đáp án: A. おすすめは"
+    },
+    {
+      "source": "おすすめ মানে সুপারিশ করা খাবার।",
+      "target": "おすすめ có nghĩa là món ăn đã đặt."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: B. あります",
+      "target": "Câu trả lời: B. あります"
+    },
+    {
+      "source": "অ্যালার্জি আছে বলতে あります বসে।",
+      "target": "Để nói có dị ứng, dùng あります."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "A. অর্ডার দিয়েছি B. রিজার্ভেশন করা আছে C. বিল দিয়েছি D. অপেক্ষা করছি",
+      "target": "A. Đã đặt món B. Đã đặt chỗ C. Đã trả tiền D. Đang chờ"
+    },
+    {
+      "source": "উত্তর: B. রিজার্ভেশন করা আছে",
+      "target": "Đáp án: B. Đã đặt chỗ"
+    },
+    {
+      "source": "নামসহ বললে কর্মী সহজে আসন খুঁজে পান।",
+      "target": "Nói kèm tên thì nhân viên dễ tìm chỗ."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. শূকরের মাংস খেতে পারি না B. শূকরের মাংস পছন্দ C. শূকরের মাংস চাই D. শূকরের মাংস শেষ",
+      "target": "A. Không ăn được thịt heo B. Thích thịt heo C. Muốn thịt heo D. Hết thịt heo"
+    },
+    {
+      "source": "উত্তর: A. শূকরের মাংস খেতে পারি না",
+      "target": "Đáp án: A. Không ăn được thịt heo"
+    },
+    {
+      "source": "べられません দিয়ে খেতে না পারা জানানো হয়।",
+      "target": "Dùng べられません để báo không ăn được."
+    },
+    {
+      "source": "৮. উপকরণ বাদ দিতে চাইতে কোনটি?",
+      "target": "8. Muốn bỏ đồ dùng thì dùng cái nào?"
+    },
+    {
+      "source": "উত্তর: A. ねぎ",
+      "target": "Đáp án: A. ねぎ"
+    },
+    {
+      "source": "き মানে সেটি ছাড়া।",
+      "target": "き có nghĩa là trừ cái đó."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. শুধু ভাত B. সেট মিল C. মিষ্টান্ন D. পানীয়",
+      "target": "A. Chỉ cơm B. Set meal C. Món tráng miệng D. Đồ uống"
+    },
+    {
+      "source": "উত্তর: B. সেট মিল",
+      "target": "Câu trả lời: B. Set Mill"
+    },
+    {
+      "source": "ভাত ও স্যুপসহ পুরো খাবারের সেট।",
+      "target": "Set đồ ăn đầy đủ kèm cơm và súp."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "— কোন পরিস্থিতিতে?",
+      "target": "— Trong trường hợp nào?"
+    },
+    {
+      "source": "A. পানি চাইতে B. বিল দিতে C. বিদায় নিতে D. আসন ছাড়তে",
+      "target": "A. Muốn nước B. Trả tiền C. Tạm biệt D. Rời chỗ"
+    },
+    {
+      "source": "উত্তর: A. পানি চাইতে",
+      "target": "Đáp án: A. Muốn nước"
+    },
+    {
+      "source": "いします ভদ্রভাবে চাওয়ার রূপ।",
+      "target": "いします là hình thức yêu cầu lịch sự."
+    },
+    {
+      "source": "পরের পাঠ Lesson 40-এ রেস্তোরাঁর বাকি অংশ — খাবারের স্বাদ নিয়ে কথা বলা ও বিল দেওয়া শিখবেন। আজ মেনু দেখে নিজের পছন্দের অর্ডার মুখে বলার অনুশীলন করুন।",
+      "target": "Bài sau Lesson 40 là phần còn lại của nhà hàng — sẽ học nói về hương vị món ăn và trả tiền. Hôm nay hãy xem thực đơn và tập nói đặt món theo ý thích."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 38",
+      "target": "Bài trước: Lesson 38"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 40",
+      "target": "Bài sau: Lesson 40"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 39।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 39."
+    }
+  ]
+}

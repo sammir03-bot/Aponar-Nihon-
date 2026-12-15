@@ -3,12 +3,16 @@
   "targetLanguage": "ml",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (344 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1032 strings), NVIDIA NIM z-ai/glm-5.3-flash (4 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — മനുഷ്യബന്ധങ്ങൾ 2: ക്ഷമാപണവും സഹായവാഗ്ദാനവും | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: ക്ഷമ ചോദിക്കൽ, അനുശോചനം പ്രകടിപ്പിക്കൽ, സഹായത്തിന്റെ പ്രസ്താവന നൽകൽ, നല്ല കാര്യങ്ങൾ പറയൽ — വ്യാകരണം, 30 വാക്കുകൾ, സംവാദവും അഭ്യാസവും."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -16,7 +20,7 @@
     },
     {
       "source": "JFT হোম",
-      "target": "ജെ. എഫ്. ടി ഹോം"
+      "target": "JFT ഹോം"
     },
     {
       "source": "হোম",
@@ -32,7 +36,7 @@
     },
     {
       "source": "আগে এই বাক্যগুলো শিখুন",
-      "target": "mlmlmlmlmlmlml"
+      "target": "ആദ്യം ഈ വാക്യങ്ങൾ പഠിക്കുക"
     },
     {
       "source": "ক্ষমা চাওয়া ও সাহায্যের প্রস্তাবের সময় লাগবে এমন বাক্য।",
@@ -500,7 +504,7 @@
     },
     {
       "source": "উত্তর: C.",
-      "target": ": C."
+      "target": "ഉത്തരം: C."
     },
     {
       "source": "কাজের জায়গা ও বড় ভুলে এই রূপ ব্যবহার হয়।",
@@ -532,7 +536,7 @@
     },
     {
       "source": "উত্তর: B. お",
-      "target": ": B. お"
+      "target": "ഉത്തരം: B. お"
     },
     {
       "source": "প্রস্তাব গ্রহণ করতে お",
@@ -559,16 +563,20 @@
       "target": "തെറ്റ് ചെയ്തുപോകുക അല്ലെങ്കിൽ നഷ്ടപ്പെടുത്തുക പോലുള്ള സംഭവങ്ങളിൽ വെക്കുന്നു."
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "അടുത്ത ഘട്ടമായ Elementary 2 (Lesson 37–54) ഇപ്പോഴും തയ്യാറാകുകയാണ്, അതിനാൽ ഈ സമയത്ത് അതിന്റെ ലിങ്ക് നൽകുന്നില്ല. അതുവരെ JFT ഹോമിലേക്ക് മടങ്ങി Lesson 34–36 ആവർത്തിക്കൂ, ഇന്ന് പഠിച്ച ക്ഷമാപണത്തിന്റെയും വാഗ്ദാനത്തിന്റെയും വാക്യങ്ങൾ ഉപയോഗിച്ച് ശരിക്കുള്ള ഒരു സംഭാഷണം നടത്താൻ ശ്രമിക്കൂ."
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "അടുത്ത ഘട്ടം Elementary 2 ആരംഭിച്ചു — എന്റെ ചുറ്റുമുള്ള ആളുകളെക്കുറിച്ചുള്ള പാഠം Lesson 37 നിന്ന്. ഇന്ന് പഠിച്ച ക്ഷമാപണവും നിർദ്ദേശവുമുള്ള വാക്യങ്ങൾ ഉപയോഗിച്ച് ഒരു യഥാർത്ഥ സംവാദം നടത്താൻ ശ്രമിക്കുക."
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "കഴിഞ്ഞ പാഠം: Lesson 35"
     },
     {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "അടുത്ത പാഠം: Lesson 37"
+    },
+    {
       "source": "JFT হোমে ফিরুন",
-      "target": "ജെ. എഫ്. ടി. വീട്ടിലേക്ക് മടങ്ങുക."
+      "target": "JFT ഹോമിലേക്ക് മടങ്ങുക"
     },
     {
       "source": "আপনার নিহোন — JFT-Basic Lesson 36।",

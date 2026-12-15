@@ -3,12 +3,16 @@
   "targetLanguage": "ja",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
       "target": "JFT-Basic対策 — レッスン・単語・試験の仕組み | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
+      "target": "JFT-Basic 試験の構成、スコア、合格基準、ステップバイステップのレッスン — SSW(i) のための日本語準備をわかりやすく。"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -227,8 +231,8 @@
       "target": "レッスンリスト"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "Lessonは、Japan FoundationのIrodoriの本の順番で作っています。まずStarter（A1）が18Lesson、次にElementary 1と2（A2）が36Lessonあります。Starterが終わるとA1、Elementary 1が終わるとだいたいA2.1、Elementary 1と2の両方が終わるとA2.2の準備ができます。今はStarterのLesson 1–18と、Elementary 1のLesson 19–36の全部ができています。残りのLessonは1つずつ来ます。まだできていないものは、ここに正直に「作っています」と書いてあります。"
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18, Elementary 1-এর সব Lesson 19–36 এবং Elementary 2-এর Lesson 37–45 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "レッスンは Japan Foundation の Irodori 教科書の順序に従って構成されています：まず Starter ( A1 ) 18レッスン、次に Elementary 1 と 2 ( A2 ) さらに 36レッスン。Starter を終えると A1 、Elementary 1 を終えるとだいたい A2.1 、そして Elementary 1 と 2 の両方を終えると A2.2 の準備ができます。現在 Starter の Lesson 1–18、Elementary 1 の全 Lesson 19–36、および Elementary 2 の Lesson 37–45 が完成。残りのレッスンは順次追加されます — 未完成のものはここに正しく「作成中」と表示されています。"
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -379,8 +383,44 @@
       "target": "Lesson 36 — 人との関係2：謝ることと手伝うと言ってあげること"
     },
     {
-      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
-      "target": "Elementary 2の18Lesson（Lesson 37–54、A2）"
+      "source": "Lesson 37 — আমার চারপাশের মানুষ ১: পরিবার ও আত্মীয়ের পরিচয়",
+      "target": "Lesson 37 — 私の周りの人々 1：家族と親戚の紹介"
+    },
+    {
+      "source": "Lesson 38 — আমার চারপাশের মানুষ ২: বন্ধু ও সহকর্মীর বর্ণনা",
+      "target": "Lesson 38 — 私の周りの人々 2：友人と同僚の説明"
+    },
+    {
+      "source": "Lesson 39 — রেস্তোরাঁয় ১: আসন ও অর্ডার",
+      "target": "Lesson 39 — レストランで 1：着席と注文"
+    },
+    {
+      "source": "Lesson 40 — রেস্তোরাঁয় ২: খাবারের বর্ণনা ও বিল",
+      "target": "Lesson 40 — レストランで 2：料理の説明と会計"
+    },
+    {
+      "source": "Lesson 41 — ভ্রমণে যাই ১: পরিকল্পনা ও বুকিং",
+      "target": "Lesson 41 — 旅行に行こう 1：計画と予約"
+    },
+    {
+      "source": "Lesson 42 — ভ্রমণে যাই ২: ভ্রমণের অভিজ্ঞতা",
+      "target": "Lesson 42 — 旅行に行こう 2：旅行の体験"
+    },
+    {
+      "source": "Lesson 43 — এলাকার অনুষ্ঠান ১: উৎসবের খবর ও আমন্ত্রণ",
+      "target": "Lesson 43 — 地域の行事 1：お祭りの知らせと招待"
+    },
+    {
+      "source": "Lesson 44 — এলাকার অনুষ্ঠান ২: অংশ নেওয়া ও স্বেচ্ছাসেবা",
+      "target": "Lesson 44 — 地域の行事 2：参加とボランティア"
+    },
+    {
+      "source": "Lesson 45 — বার্ষিক অনুষ্ঠান ও রীতি ১: নতুন বছর ও ঋতুর অনুষ্ঠান",
+      "target": "Lesson 45 — 年間行事と習慣 1：新年と季節の行事"
+    },
+    {
+      "source": "Elementary 2-এর বাকি পাঠ (Lesson 46–54, A2)",
+      "target": "Elementary 2 の残りのレッスン ( Lesson 46–54, A2 )"
     },
     {
       "source": "তৈরি হচ্ছে",

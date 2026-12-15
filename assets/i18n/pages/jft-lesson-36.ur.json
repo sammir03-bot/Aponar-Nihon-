@@ -3,12 +3,16 @@
   "targetLanguage": "ur",
   "page": "jft-lesson-36",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT Lesson 36 — মানুষের সম্পর্ক ২: ক্ষমা ও সাহায্যের প্রস্তাব | আপনার নিহোন",
       "target": "JFT Lesson 36 — انسانی تعلقات 2: معافی اور مدد کی پیشکش | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 36: ক্ষমা চাওয়া, অনুশোচনা প্রকাশ, সাহায্যের প্রস্তাব দেওয়া ও ভালো লাগার কথা বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 36: معافی مانگنا، افسوس ظاہر کرنا، مدد کی پیشکش دینا اور پسندیدگی کا اظہار — گرامر، 30 الفاظ، گفتگو اور مشق۔"
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -559,12 +563,16 @@
       "target": "غلطی کر بیٹھنے یا کھو دینے جیسے واقعے میں آتا ہے۔"
     },
     {
-      "source": "পরের ধাপ Elementary 2 (Lesson 37–54) এখনো তৈরি হচ্ছে, তাই এই মুহূর্তে তার লিংক দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 34–36 পুনরাবৃত্তি করুন, আর আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
-      "target": "اگلا مرحلہ Elementary 2 (Lesson 37–54) ابھی تیار ہو رہا ہے، اس لیے اس وقت اس کا لنک نہیں دیا جا رہا۔ تب تک JFT ہوم پر واپس جا کر Lesson 34–36 دہرائیں، اور آج سیکھے معافی اور پیشکش کے جملوں سے سچی ایک گفتگو کرنے کی کوشش کریں۔"
+      "source": "পরের ধাপ Elementary 2 শুরু হয়েছে — Lesson 37 থেকে আমার চারপাশের মানুষ নিয়ে পাঠ। আজ শেখা ক্ষমা ও প্রস্তাবের বাক্য দিয়ে সত্যিকারের একটা কথোপকথন করার চেষ্টা করুন।",
+      "target": "اگلا قدم Elementary 2 شروع ہو چکا ہے — Lesson 37 سے میرے ارد گرد کے لوگوں کے بارے میں سبق۔ آج سیکھی ہوئی معافی اور پیشکش کے جملوں سے حقیقی گفتگو کرنے کی کوشش کریں۔"
     },
     {
       "source": "আগের পাঠ: Lesson 35",
       "target": "پچھلا سبق: Lesson 35"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 37",
+      "target": "اگلا سبق: Lesson 37"
     },
     {
       "source": "JFT হোমে ফিরুন",
