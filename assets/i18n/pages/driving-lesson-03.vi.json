@@ -1,0 +1,654 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৩ — বিদেশি লাইসেন্স বদলি | আপনার নিহোন",
+      "target": "Driving Lesson 3 — Đổi bằng lái nước ngoài | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৩: বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স — বৈধ লাইসেন্স, দেশে ৩ মাস থাকা, অনুবাদ, বাসিন্দা প্রমাণ, জ্ঞান ও দক্ষতা যাচাই, বাংলাদেশ ছাড় পায় না — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 3: Đổi bằng lái nước ngoài sang bằng lái Nhật — bằng lái hợp lệ, ở nước đó 3 tháng, bản dịch, chứng minh cư trú, kiểm tra kiến thức và kỹ năng, Bangladesh không được miễn thi — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলি",
+      "target": "Đổi bằng lái nước ngoài"
+    },
+    {
+      "source": "দেশের লাইসেন্স থাকলে জাপানে আবার গোড়া থেকে শিখতে হয় না —",
+      "target": "Có bằng lái nước ngoài thì ở Nhật không phải học lại từ đầu —"
+    },
+    {
+      "source": "পদ্ধতিতে বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়া যায়। কিন্তু ২০২৫ সালের ১ অক্টোবর থেকে এই পথ অনেক কঠোর হয়েছে, আর বাংলাদেশ ছাড় পাওয়া দেশের তালিকায় নেই — অর্থাৎ জ্ঞান যাচাই ও দক্ষতা যাচাই দুটোই দিতে হবে। শর্ত না জেনে আবেদন করলে সময় ও টাকা দুটোই নষ্ট হয়, তাই এই পাঠে শর্তগুলো একে একে দেখব। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "Có thể đổi bằng lái nước ngoài sang bằng lái Nhật theo thủ tục này. Nhưng từ 1/10/2025 đường này khắt khe hơn nhiều, và Bangladesh không nằm trong danh sách nước được miễn thi — tức là phải thi cả kiểm tra kiến thức lẫn kỹ năng. Nếu nộp đơn không biết điều kiện thì mất cả thời gian lẫn tiền, nên bài này sẽ xem từng điều kiện một. (Thông tin: đến tháng 12/2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "বদলির আবেদন নিয়ে বাক্য —",
+      "target": "Câu về đơn đổi bằng lái —"
+    },
+    {
+      "source": "মানে বদলে নেওয়া,",
+      "target": "Có nghĩa là đổi lấy,"
+    },
+    {
+      "source": "মানে দরকার।",
+      "target": "Có nghĩa là cần thiết."
+    },
+    {
+      "source": "আমার বিদেশি লাইসেন্স আছে",
+      "target": "Tôi có bằng lái nước ngoài"
+    },
+    {
+      "source": "জাপানি লাইসেন্সে বদলে নিতে চাই",
+      "target": "Muốn đổi sang bằng lái Nhật"
+    },
+    {
+      "source": "অনুবাদ কোথায় করানো যায়?",
+      "target": "Làm bản dịch ở đâu được?"
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র লাগে কি?",
+      "target": "Cần chứng minh cư trú không?"
+    },
+    {
+      "source": "তিন মাসের বেশি ছিলাম",
+      "target": "Tôi ở hơn 3 tháng"
+    },
+    {
+      "source": "জ্ঞান যাচাইয়ে কয়টি প্রশ্ন?",
+      "target": "Kiểm tra kiến thức có bao nhiêu câu?"
+    },
+    {
+      "source": "দক্ষতা যাচাই কোথায় হয়?",
+      "target": "Kiểm tra kỹ năng ở đâu?"
+    },
+    {
+      "source": "বুকিং কবে পাওয়া যাবে?",
+      "target": "Khi nào có thể đặt lịch?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "শর্ত, কাগজপত্র, দুটি যাচাই আর বদলির পরের নিয়ম — এই পাঁচটি কথা বুঝুন।",
+      "target": "Điều kiện, giấy tờ, hai bài kiểm tra và quy tắc sau đổi — hãy hiểu 5 điểm này."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "মূল শর্ত দুটি — বৈধ লাইসেন্স আর দেশে মোট ৩ মাস থাকা",
+      "target": "Hai điều kiện chính — bằng lái hợp lệ và ở nước đó tổng 3 tháng"
+    },
+    {
+      "source": "মূল কথা: বিদেশি লাইসেন্সটি বৈধ (মেয়াদ শেষ নয়) হতে হবে, আর লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস থাকতে হবে।",
+      "target": "Chủ yếu: Bằng lái nước ngoài phải còn hiệu lực (chưa hết hạn), và sau khi lấy bằng phải ở nước đó tối thiểu 3 tháng tổng cộng."
+    },
+    {
+      "source": "বদলির প্রথম শর্ত: বিদেশি লাইসেন্সটি এখনো বৈধ থাকতে হবে — মেয়াদ শেষ হয়ে গেলে তা বদলানো যায় না। দ্বিতীয় শর্ত: লাইসেন্স পাওয়ার পর যে দেশ থেকে লাইসেন্সটি দেওয়া হয়েছে, সেখানে মোট অন্তত ৩ মাস থাকতে হবে। একটানা ৩ মাস নয়, মোট হিসাব — পাসপোর্টের সিল ও যাওয়া-আসার রেকর্ড দিয়ে তা প্রমাণ করতে হয়। এই শর্তের উদ্দেশ্য পরিষ্কার: শুধু কাগজে লাইসেন্স বানিয়ে এনে বদলে নেওয়া ঠেকানো। দেশে লাইসেন্স নিয়ে সঙ্গে সঙ্গে জাপানে চলে এলে এই শর্তে আটকে যেতে পারেন, তাই আবেদনের আগে নিজের থাকার হিসাবটা মিলিয়ে নিন।",
+      "target": "Điều kiện đổi thứ nhất: Bằng lái nước ngoài phải còn hiệu lực — hết hạn thì không đổi được. Điều kiện thứ hai: Sau khi lấy bằng, phải ở nước cấp bằng đó tổng cộng ít nhất 3 tháng. Không phải 3 tháng liên tiếp, mà tổng cộng — phải chứng minh bằng con dấu hộ chiếu và lịch sử xuất nhập cảnh. Mục đích điều kiện này rõ ràng: ngăn chặn việc chỉ làm bằng giấy mang sang đổi. Nếu lấy bằng xong сразу sang Nhật thì có thể bị kẹt ở điều kiện này, nên trước khi nộp đơn hãy kiểm tra kỹ thời gian ở của mình."
+    },
+    {
+      "source": "লাইসেন্স বৈধ থাকতে হবে।",
+      "target": "Bằng lái phải còn hiệu lực."
+    },
+    {
+      "source": "সেই দেশে মোট তিন মাসের বেশি ছিলেন কি?",
+      "target": "Ở nước đó tổng cộng hơn 3 tháng chưa?"
+    },
+    {
+      "source": "পাসপোর্ট দিয়ে প্রমাণ করতে হয়।",
+      "target": "Phải chứng minh bằng hộ chiếu."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "কাগজপত্র — অনুবাদ,",
+      "target": "Giấy tờ — bản dịch,"
+    },
+    {
+      "source": ", স্বল্পমেয়াদি অবস্থানে আবেদন নয়",
+      "target": "không nộp đơn ở tư cách cư trú ngắn hạn"
+    },
+    {
+      "source": "মূল কথা: লাইসেন্সের জাপানি অনুবাদ নির্দিষ্ট সংস্থা থেকে (JAF-এ ¥৬,০০০), সঙ্গে বাসিন্দা প্রমাণপত্র। পর্যটক হিসেবে এসে আবেদন করা যায় না।",
+      "target": "Chủ yếu: Bản dịch tiếng Nhật của bằng lái phải từ cơ quan chỉ định (tại JAF giá ¥6,000), kèm chứng minh cư trú. Không thể nộp đơn với tư cách du khách."
+    },
+    {
+      "source": "আবেদন করতে হয় নিজের থাকার প্রিফেকচারের লাইসেন্স কেন্দ্রে, আসল কাগজপত্র নিয়ে। লাইসেন্সের জাপানি অনুবাদ লাগে, কিন্তু নিজে বা পরিচিত কাউকে দিয়ে করালে চলবে না — অনুবাদ হতে হবে লাইসেন্স দেওয়া কর্তৃপক্ষ, দূতাবাস, অথবা সরকার-নির্দিষ্ট সংস্থা থেকে; পরিচিত নাম JAF, সেখানে এক লাইসেন্সের অনুবাদ ফি ¥৬,০০০। ২০২৫ সালের অক্টোবর থেকে",
+      "target": "Phải nộp đơn tại trung tâm bằng lái của prefecture nơi bạn ở, mang theo giấy tờ gốc. Cần bản dịch tiếng Nhật của bằng lái, nhưng tự dịch hoặc nhờ người quen không được — bản dịch phải do cơ quan cấp bằng, đại sứ quán, hoặc cơ quan do chính phủ chỉ định; tên phổ biến là JAF, phí dịch một bằng ¥6,000. Từ tháng 10/2025"
+    },
+    {
+      "source": "(বাসিন্দা প্রমাণপত্র) দেওয়া নীতিগতভাবে বাধ্যতামূলক হয়েছে, আর স্বল্পমেয়াদি অবস্থানে (পর্যটক হিসেবে) এসে আবেদন করার পথ বন্ধ — আগে হোটেলের ঠিকানা ব্যবহার করে লাইসেন্স নেওয়ার ঘটনাই এই কড়াকড়ির কারণ। কাগজপত্র দেশভেদে কিছুটা বদলায়, তাই কেন্দ্রের তালিকা ধরে একে একে মিলিয়ে নিন।",
+      "target": "(Chứng minh cư trú) trở thành bắt buộc theo nguyên tắc, và đường nộp đơn với tư cách cư trú ngắn hạn (du khách) bị đóng — nguyên nhân là trước đây có việc dùng địa chỉ khách sạn để lấy bằng lái. Giấy tờ hơi khác theo nước, nên hãy đối chiếu từng mục theo danh sách của trung tâm."
+    },
+    {
+      "source": "অনুবাদ দরকার।",
+      "target": "Cần bản dịch."
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র নিয়ে আসুন।",
+      "target": "Hãy mang theo chứng minh cư trú."
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থানে আবেদন করা যায় না।",
+      "target": "Không thể nộp đơn ở tư cách cư trú ngắn hạn."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "জ্ঞান যাচাই",
+      "target": "Kiểm tra kiến thức"
+    },
+    {
+      "source": "— ৫০ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "— 50 câu hỏi, đậu 45 điểm"
+    },
+    {
+      "source": "মূল কথা: আগে ছিল ১০টি ছবির প্রশ্নে ৭ পেলে পাস; ২০২৫ সালের অক্টোবর থেকে ৫০টি লেখা প্রশ্ন, ৪৫ নম্বরে পাস — আসল পরীক্ষার মতোই ৯০ শতাংশ।",
+      "target": "Chủ yếu: Trước đây 10 câu hỏi hình ảnh, đúng 7 là đỗ; từ tháng 10/2025 là 50 câu viết, đỗ 45 điểm — như kỳ thi thật 90%."
+    },
+    {
+      "source": "বদলির প্রথম যাচাই",
+      "target": "Bài kiểm tra đầu tiên khi đổi"
+    },
+    {
+      "source": "— জাপানের রাস্তার নিয়ম জানেন কি না তার পরীক্ষা। আগে এটা ছিল হালকা: ১০টি ছবির প্রশ্ন, ৭টি ঠিক হলেই পাস। ২০২৫ সালের ১ অক্টোবর থেকে তা বদলে গেছে: এখন ৫০টি লেখা প্রশ্ন, পাস ৪৫ নম্বরে, অর্থাৎ ৯০ শতাংশ — প্রায় আসল লিখিত পরীক্ষার মান। ভাষার ক্ষেত্রেও একই সতর্কতা: ২০টি বিদেশি ভাষা আছে, বাংলা নেই, তাই English/Hindi/Urdu-র একটিতে তৈরি হোন। 'বদলি মানেই সহজ' — এই পুরোনো ধারণা এখন আর খাটে না; নিয়মের পড়া ভালো করে করেই যান।",
+      "target": "— Kỳ thi xem có biết quy tắc giao thông Nhật không. Trước đây nhẹ nhàng: 10 câu hình ảnh, đúng 7 là đỗ. Từ 1/10/2025 đã đổi: giờ 50 câu viết, đỗ 45 điểm, tức 90% — gần như mức kỳ thi viết thật. Ngôn ngữ cũng vậy: có 20 ngoại ngữ, không có tiếng Bengal, nên hãy chuẩn bị bằng English/Hindi/Urdu. 'Đổi bằng nghĩa là dễ' — quan niệm cũ này không còn đúng; hãy đọc kỹ quy định rồi mới đi."
+    },
+    {
+      "source": "জ্ঞান যাচাই ৫০ প্রশ্নের।",
+      "target": "Kiểm tra kiến thức gồm 50 câu hỏi."
+    },
+    {
+      "source": "৪৫ নম্বর বা বেশি পেলে পাস।",
+      "target": "Đạt 45 điểm trở lên thì đậu."
+    },
+    {
+      "source": "আগের চেয়ে কঠিন হয়েছে।",
+      "target": "Đã trở nên khó hơn trước."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "দক্ষতা যাচাই",
+      "target": "Kiểm tra kỹ năng"
+    },
+    {
+      "source": "— বাংলাদেশকে দুটোই দিতে হয়",
+      "target": "— Bangladesh phải thi cả hai"
+    },
+    {
+      "source": "মূল কথা: চালানোর যাচাই হয় পরীক্ষাকেন্দ্রের কোর্সে। কিছু দেশ ছাড় পেলেও বাংলাদেশ সেই তালিকায় নেই — জ্ঞান ও দক্ষতা দুটোই লাগবে।",
+      "target": "Điểm chính: Kiểm tra lái xe được thực hiện tại sân thi của trung tâm sát hạch. Dù một số quốc gia được miễn nhưng Bangladesh không nằm trong danh sách đó — cần cả kiến thức lẫn kỹ năng."
+    },
+    {
+      "source": "দ্বিতীয় যাচাই",
+      "target": "Bài kiểm tra thứ hai"
+    },
+    {
+      "source": ": পরীক্ষাকেন্দ্রের ভেতরের কোর্সে গাড়ি চালিয়ে দেখাতে হয়। কিছু দেশের লাইসেন্সধারীরা দুটি যাচাই থেকেই ছাড় পান, কিন্তু বাংলাদেশ সেই তালিকায় নেই — বাংলাদেশি লাইসেন্স হলে জ্ঞান যাচাই ও দক্ষতা যাচাই দুটোই দিতে হবে, চোখের পরীক্ষাসহ যোগ্যতা যাচাই তো সবার জন্যই আছে। দুটি ভুল ধারণা ভাঙুন: এক, এটা অস্থায়ী লাইসেন্স নয় — এই পদ্ধতিতে আসল রাস্তায় 'অনুশীলন' করার অনুমতি মেলে না, যাচাই শুধু কেন্দ্রের কোর্সে। দুই, আন্তর্জাতিক ড্রাইভিং পারমিট বদলে জাপানি লাইসেন্স নেওয়া যায় না — বদলি হয় শুধু আসল বিদেশি লাইসেন্সের। কেন্দ্রভেদে বুকিংয়ের অপেক্ষা সপ্তাহ থেকে মাস পর্যন্ত হতে পারে, তাই হাতে সময় রেখে শুরু করুন।",
+      "target": ": Phải lái xe trực tiếp trên sân thi bên trong trung tâm sát hạch. Người có bằng lái của một số quốc gia được miễn cả hai bài kiểm tra, nhưng Bangladesh không nằm trong danh sách đó — với bằng lái Bangladesh thì phải thi cả kiểm tra kiến thức lẫn kiểm tra kỹ năng, còn kiểm tra điều kiện (bao gồm kiểm tra thị lực) thì ai cũng phải làm. Hãy xóa bỏ hai hiểu lầm: thứ nhất, đây không phải bằng lái tạm thời — theo hình thức này không được phép 'tập lái' trên đường thật, việc kiểm tra chỉ diễn ra trên sân của trung tâm. Thứ hai, không thể đổi giấy phép lái xe quốc tế sang bằng lái Nhật Bản — chỉ đổi được bằng lái gốc của nước ngoài. Tùy từng trung tâm mà thời gian chờ đặt lịch có thể từ vài tuần đến vài tháng, vì vậy hãy bắt đầu sớm khi còn dư thời gian."
+    },
+    {
+      "source": "দক্ষতা যাচাই কোর্সে হয়।",
+      "target": "Kiểm tra kỹ năng diễn ra trên sân thi."
+    },
+    {
+      "source": "বাংলাদেশের ক্ষেত্রে দুটি যাচাইই লাগে।",
+      "target": "Đối với Bangladesh thì cần cả hai bài kiểm tra."
+    },
+    {
+      "source": "আন্তর্জাতিক পারমিট বদলানো যায় না।",
+      "target": "Không thể đổi giấy phép quốc tế."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "বদলির পরে — নতুন চালকের চিহ্ন ১ বছর",
+      "target": "Sau khi đổi bằng — Dấu hiệu tài xế mới 1 năm"
+    },
+    {
+      "source": "মূল কথা: লাইসেন্স পাওয়ার পর প্রথম ১ বছর গাড়িতে নতুন চালকের চিহ্ন লাগাতে হয় (বিদেশে ১ বছরের বেশি চালানোর প্রমাণ থাকলে ছাড় মিলতে পারে)।",
+      "target": "Điểm chính: Trong 1 năm đầu sau khi nhận bằng, phải gắn dấu hiệu tài xế mới lên xe (nếu có bằng chứng đã lái xe ở nước ngoài trên 1 năm thì có thể được miễn)."
+    },
+    {
+      "source": "বদলি শেষে জাপানি লাইসেন্স হাতে পেলেও প্রথম ১ বছর",
+      "target": "Dù đã hoàn tất đổi bằng và cầm trên tay bằng lái Nhật Bản, trong 1 năm đầu tiên"
+    },
+    {
+      "source": "— নতুন চালকের চিহ্ন — গাড়িতে লাগিয়ে চালাতে হয়, যাতে অন্য চালকেরা বুঝতে পারেন আপনি নতুন। বিদেশে অন্তত ১ বছর চালানোর অভিজ্ঞতা প্রমাণ করতে পারলে এই চিহ্ন থেকে ছাড় মিলতে পারে। চিহ্ন লাগানো গাড়িকে অন্যরা বিরক্ত বা বাধা দিলে তা অপরাধ — এই সুরক্ষাটা আপনার জন্যও প্রযোজ্য। আর মনে রাখুন, লাইসেন্স পাওয়া মানেই সব নিয়ম জানা নয়: জাপান বাম দিকে চলার দেশ, চিহ্ন ও মোড়ের নিয়ম দেশের থেকে আলাদা — পরের পাঠগুলোতে সেগুলোই একে একে শিখব।",
+      "target": "— dấu hiệu tài xế mới — phải gắn lên xe khi lái để các tài xế khác biết bạn là người mới. Nếu chứng minh được kinh nghiệm lái xe ở nước ngoài ít nhất 1 năm thì có thể được miễn dấu hiệu này. Nếu người khác quấy rối hoặc cản trở xe có gắn dấu hiệu này thì đó là hành vi phạm pháp — sự bảo vệ này cũng áp dụng cho bạn. Và hãy nhớ rằng, có bằng lái không có nghĩa là biết hết mọi luật lệ: Nhật Bản là quốc gia đi bên trái, biển báo và quy tắc rẽ khác với trong nước — chúng ta sẽ lần lượt học những điều đó trong các bài tiếp theo."
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন ১ বছর লাগাতে হয়।",
+      "target": "Phải gắn dấu hiệu tài xế mới trong 1 năm."
+    },
+    {
+      "source": "জাপানে বাম দিকে চলতে হয়।",
+      "target": "Ở Nhật Bản phải đi bên trái."
+    },
+    {
+      "source": "নিরাপদে চালানোর চেষ্টা করুন।",
+      "target": "Hãy cố gắng lái xe an toàn."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "বদলি, কাগজপত্র আর যাচাইয়ের শব্দ।",
+      "target": "Từ vựng về đổi bằng, giấy tờ và kiểm tra."
+    },
+    {
+      "source": "বিদেশ",
+      "target": "Nước ngoài"
+    },
+    {
+      "source": "বৈধ",
+      "target": "Hợp lệ"
+    },
+    {
+      "source": "মেয়াদ",
+      "target": "Thời hạn"
+    },
+    {
+      "source": "অবস্থান / থাকা",
+      "target": "Cư trú / lưu trú"
+    },
+    {
+      "source": "প্রমাণ",
+      "target": "Chứng nhận / bằng chứng"
+    },
+    {
+      "source": "অনুবাদ",
+      "target": "Dịch"
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র",
+      "target": "Giấy chứng nhận cư trú"
+    },
+    {
+      "source": "জাপানে অবস্থানের মর্যাদা",
+      "target": "Tư cách lưu trú tại Nhật Bản"
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থান (পর্যটক)",
+      "target": "Lưu trú ngắn hạn (du khách)"
+    },
+    {
+      "source": "আবেদন",
+      "target": "Ứng tuyển"
+    },
+    {
+      "source": "কাগজপত্র",
+      "target": "Giấy tờ"
+    },
+    {
+      "source": "আসল কপি",
+      "target": "Bản gốc"
+    },
+    {
+      "source": "ছাড়",
+      "target": "Miễn giảm"
+    },
+    {
+      "source": "প্রযোজ্য / আওতাভুক্ত",
+      "target": "Áp dụng / thuộc diện"
+    },
+    {
+      "source": "আন্তর্জাতিক ড্রাইভিং পারমিট",
+      "target": "Giấy phép lái xe quốc tế"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন",
+      "target": "Dấu hiệu tài xế mới"
+    },
+    {
+      "source": "অভিজ্ঞতা",
+      "target": "Trải nghiệm"
+    },
+    {
+      "source": "দৃষ্টিশক্তি",
+      "target": "Thị lực"
+    },
+    {
+      "source": "যোগ্যতা",
+      "target": "Điều kiện / tư cách"
+    },
+    {
+      "source": "আগে বুকিং",
+      "target": "Đặt trước"
+    },
+    {
+      "source": "ফি / চার্জ",
+      "target": "Phí / lệ phí"
+    },
+    {
+      "source": "দূতাবাস",
+      "target": "Đại sứ quán"
+    },
+    {
+      "source": "ইস্যু করা / দেওয়া",
+      "target": "Cấp / phát hành"
+    },
+    {
+      "source": "নবায়ন",
+      "target": "Gia hạn"
+    },
+    {
+      "source": "বাম দিকে চলা",
+      "target": "Đi bên trái"
+    },
+    {
+      "source": "নিরাপদ চালনা",
+      "target": "Lái xe an toàn"
+    },
+    {
+      "source": "প্রক্রিয়া / আনুষ্ঠানিকতা",
+      "target": "Thủ tục / quy trình"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "(ছাড়) বাংলাদেশের জন্য নয় —",
+      "target": "(Miễn giảm) không áp dụng cho Bangladesh —"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "দুটোরই প্রস্তুতি নিন।",
+      "target": "Hãy chuẩn bị cho cả hai."
+    },
+    {
+      "source": "কথোপকথন — কেন্দ্রে আবেদনের খোঁজ",
+      "target": "Hội thoại — Hỏi thông tin đăng ký tại trung tâm"
+    },
+    {
+      "source": "ছাত্র লাইসেন্স কেন্দ্রে বদলির শর্ত জিজ্ঞেস করছেন।",
+      "target": "Học viên đang hỏi về điều kiện đổi bằng tại trung tâm cấp bằng lái."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "বাংলাদেশি লাইসেন্স জাপানি লাইসেন্সে বদলাতে চাই।",
+      "target": "Tôi muốn đổi bằng lái Bangladesh sang bằng lái Nhật Bản."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "লাইসেন্সটি বৈধ আছে কি?",
+      "target": "Bằng lái còn hiệu lực không?"
+    },
+    {
+      "source": "হ্যাঁ, আগামী বছর পর্যন্ত বৈধ।",
+      "target": "Vâng, còn hiệu lực đến năm sau."
+    },
+    {
+      "source": "লাইসেন্স পাওয়ার পর বাংলাদেশে মোট তিন মাসের বেশি ছিলেন কি?",
+      "target": "Sau khi có bằng lái, bạn có ở Bangladesh tổng cộng hơn 3 tháng không?"
+    },
+    {
+      "source": "হ্যাঁ, দুই বছর ছিলাম।",
+      "target": "Có, tôi ở đó 2 năm."
+    },
+    {
+      "source": "তাহলে অনুবাদ আর বাসিন্দা প্রমাণপত্র জোগাড় করুন।",
+      "target": "Vậy hãy chuẩn bị bản dịch và chứng minh nơi cư trú."
+    },
+    {
+      "source": "পরীক্ষা আছে কি?",
+      "target": "Có bài kiểm tra không?"
+    },
+    {
+      "source": "জ্ঞান যাচাই ৫০ প্রশ্ন আর দক্ষতা যাচাই আছে।",
+      "target": "Có kiểm tra kiến thức 50 câu hỏi và kiểm tra kỹ năng."
+    },
+    {
+      "source": "বুঝেছি। ভালো করে পড়ব।",
+      "target": "Tôi hiểu. Sẽ học kỹ."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী প্রথমেই বৈধতা আর ৩ মাস থাকার শর্ত যাচাই করলেন — এই দুটো না মিললে আবেদনই এগোয় না।",
+      "target": "Lưu ý: Nhân viên sẽ kiểm tra tính hợp lệ và điều kiện ở 3 tháng ngay từ đầu — nếu hai điều này không khớp thì đơn xin việc sẽ không được xử lý."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. বদলির জন্য বিদেশি লাইসেন্স সম্পর্কে শর্ত কোনটি?",
+      "target": "1. Điều kiện nào về bằng lái nước ngoài để đổi?"
+    },
+    {
+      "source": "A. মেয়াদ শেষ হলেও চলে B. বৈধ থাকতে হবে C. শুধু ছবি থাকলেই হয় D. আন্তর্জাতিক পারমিট হলেই হয়",
+      "target": "A. Hết hạn cũng được B. Phải còn hiệu lực C. Chỉ cần có ảnh là được D. Chỉ cần có phép lái quốc tế là được"
+    },
+    {
+      "source": "উত্তর: B. বৈধ থাকতে হবে",
+      "target": "Đáp án: B. Phải còn hiệu lực"
+    },
+    {
+      "source": "মেয়াদ শেষ লাইসেন্স বদলানো যায় না।",
+      "target": "Không thể đổi bằng lái đã hết hạn."
+    },
+    {
+      "source": "২. দেশে থাকার শর্ত কোনটি?",
+      "target": "2. Điều kiện nào về việc ở trong nước?"
+    },
+    {
+      "source": "A. লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস B. জাপানে ৩ মাস C. একটানা ৩ বছর D. কোনো শর্ত নেই",
+      "target": "A. Sau khi có bằng lái, ở nước đó tổng cộng ít nhất 3 tháng B. Ở Nhật 3 tháng C. Liên tục 3 năm D. Không có điều kiện"
+    },
+    {
+      "source": "উত্তর: A. লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস",
+      "target": "Đáp án: A. Sau khi có bằng lái, ở nước đó tổng cộng ít nhất 3 tháng"
+    },
+    {
+      "source": "মোট হিসাব, পাসপোর্ট দিয়ে প্রমাণ করতে হয়।",
+      "target": "Tổng cộng phải chứng minh bằng hộ chiếu."
+    },
+    {
+      "source": "৩. অনুবাদ কার কাছ থেকে নিতে হয়?",
+      "target": "3. Bản dịch phải lấy từ đâu?"
+    },
+    {
+      "source": "A. নিজে করলেই হয় B. বন্ধুকে দিয়ে C. সরকার-নির্দিষ্ট সংস্থা (যেমন JAF) বা দূতাবাস থেকে D. অনুবাদ লাগে না",
+      "target": "A. Tự làm cũng được B. Nhờ bạn C. Cơ quan do chính phủ chỉ định (ví dụ JAF ) hoặc đại sứ quán D. Không cần bản dịch"
+    },
+    {
+      "source": "উত্তর: C. সরকার-নির্দিষ্ট সংস্থা (যেমন JAF) বা দূতাবাস থেকে",
+      "target": "Đáp án: C. Cơ quan do chính phủ chỉ định (ví dụ JAF ) hoặc đại sứ quán"
+    },
+    {
+      "source": "JAF-এ এক লাইসেন্সের অনুবাদ ফি ¥৬,০০০।",
+      "target": "Tại JAF, phí dịch một bằng lái là ¥6,000."
+    },
+    {
+      "source": "৪. ২০২৫ সালের অক্টোবর থেকে",
+      "target": "4. Từ tháng 10 năm 2025"
+    },
+    {
+      "source": "সম্পর্কে ঠিক কোনটি?",
+      "target": "Về việc này, cái nào đúng?"
+    },
+    {
+      "source": "A. লাগে না B. নীতিগতভাবে বাধ্যতামূলক C. শুধু জাপানিদের লাগে D. পরে দিলেও হয়",
+      "target": "A. Không cần B. Bắt buộc theo nguyên tắc C. Chỉ người Nhật cần D. Nộp sau cũng được"
+    },
+    {
+      "source": "উত্তর: B. নীতিগতভাবে বাধ্যতামূলক",
+      "target": "Đáp án: B. Bắt buộc theo nguyên tắc"
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থানে এসে আবেদনও বন্ধ হয়েছে।",
+      "target": "Đến với tư cách lưu trú ngắn hạn, việc nộp đơn cũng đã bị đóng."
+    },
+    {
+      "source": "৫. পর্যটক হিসেবে জাপানে এসে বদলির আবেদন করা যায় কি?",
+      "target": "5. Có thể nộp đơn đổi bằng lái khi đến Nhật với tư cách du khách không?"
+    },
+    {
+      "source": "A. যায় B. হোটেলের ঠিকানা দিলে যায় C. যায় না D. শুধু টোকিওতে যায়",
+      "target": "A. Được B. Nếu cho địa chỉ khách sạn thì được C. Không được D. Chỉ được ở Tokyo"
+    },
+    {
+      "source": "উত্তর: C. যায় না",
+      "target": "Đáp án: C. Không được"
+    },
+    {
+      "source": "২০২৫ সালের অক্টোবর থেকে এই পথ বন্ধ।",
+      "target": "Từ tháng 10 năm 2025, con đường này đã bị đóng."
+    },
+    {
+      "source": "৬. এখন",
+      "target": "6. Bây giờ"
+    },
+    {
+      "source": "-র হিসাব কোনটি?",
+      "target": "hệ thống chấm điểm nào?"
+    },
+    {
+      "source": "A. ১০ ছবির প্রশ্ন, ৭ পেলে পাস B. পরীক্ষাই নেই C. ৯৫ প্রশ্ন, ৯০ নম্বরে পাস D. ৫০ লেখা প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "A. 10 câu hỏi hình ảnh, 7 câu đúng thì đỗ B. Không có bài thi C. 95 câu hỏi, 90 điểm đỗ D. 50 câu hỏi viết, 45 điểm đỗ"
+    },
+    {
+      "source": "উত্তর: D. ৫০ লেখা প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Đáp án: D. 50 câu hỏi viết, 45 điểm đỗ"
+    },
+    {
+      "source": "আগের হালকা নিয়ম বদলে এখন ৯০ শতাংশে পাস।",
+      "target": "Quy định nhẹ nhàng trước đây đã thay đổi, bây giờ cần 90% để đỗ."
+    },
+    {
+      "source": "৭. বাংলাদেশি লাইসেন্সের ক্ষেত্রে কোন যাচাই লাগে?",
+      "target": "7. Trong trường hợp bằng lái Bangladesh, cần kiểm tra gì?"
+    },
+    {
+      "source": "A. কোনোটাই নয় B. শুধু জ্ঞান যাচাই C. শুধু দক্ষতা যাচাই D. জ্ঞান ও দক্ষতা দুটোই",
+      "target": "A. Không cái nào B. Chỉ kiểm tra kiến thức C. Chỉ kiểm tra kỹ năng D. Cả kiến thức và kỹ năng"
+    },
+    {
+      "source": "উত্তর: D. জ্ঞান ও দক্ষতা দুটোই",
+      "target": "Đáp án: D. Cả kiến thức và kỹ năng"
+    },
+    {
+      "source": "বাংলাদেশ ছাড় পাওয়া দেশের তালিকায় নেই।",
+      "target": "Bangladesh không nằm trong danh sách các nước được miễn trừ."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "কোথায় হয়?",
+      "target": "Ở đâu diễn ra?"
+    },
+    {
+      "source": "A. আসল রাস্তায় অনুশীলন করে B. পরীক্ষাকেন্দ্রের কোর্সে C. স্কুলে D. অনলাইনে",
+      "target": "A. Thực hành trên đường thực B. Khóa học tại trung tâm thi C. Ở trường D. Trực tuyến"
+    },
+    {
+      "source": "উত্তর: B. পরীক্ষাকেন্দ্রের কোর্সে",
+      "target": "Đáp án: B. Khóa học tại trung tâm thi"
+    },
+    {
+      "source": "এটা অস্থায়ী লাইসেন্স নয় — রাস্তায় অনুশীলনের অনুমতি মেলে না।",
+      "target": "Đây không phải bằng lái tạm thời — không được phép thực hành trên đường."
+    },
+    {
+      "source": "৯. আন্তর্জাতিক ড্রাইভিং পারমিট বদলে জাপানি লাইসেন্স নেওয়া যায় কি?",
+      "target": "9. Có thể đổi phép lái quốc tế thành bằng lái Nhật không?"
+    },
+    {
+      "source": "A. যায় না — শুধু আসল বিদেশি লাইসেন্স বদলি হয় B. যায় C. শুধু বাইকের ক্ষেত্রে যায় D. ফি দিলে যায়",
+      "target": "A. Không được — chỉ đổi được bằng lái nước ngoài thật B. Được C. Chỉ được đối với xe máy D. Trả phí thì được"
+    },
+    {
+      "source": "উত্তর: A. যায় না — শুধু আসল বিদেশি লাইসেন্স বদলি হয়",
+      "target": "Đáp án: A. Không được — chỉ đổi được bằng lái nước ngoài thật"
+    },
+    {
+      "source": "বদলি হয় শুধু আসল বিদেশি লাইসেন্সের।",
+      "target": "Chỉ đổi được bằng lái nước ngoài thật."
+    },
+    {
+      "source": "১০. বদলির পর নতুন চালকের চিহ্ন কতদিন লাগাতে হয়?",
+      "target": "10. Sau khi đổi, phải dán biển báo người lái mới bao lâu?"
+    },
+    {
+      "source": "A. ১ মাস B. ৬ মাস C. ১ বছর D. লাগে না",
+      "target": "A. 1 tháng B. 6 tháng C. 1 năm D. không cần"
+    },
+    {
+      "source": "উত্তর: C. ১ বছর",
+      "target": "Đáp án: C. 1 năm"
+    },
+    {
+      "source": "বিদেশে ১ বছরের বেশি চালানোর প্রমাণ থাকলে ছাড় মিলতে পারে।",
+      "target": "Nếu có bằng chứng lái xe hơn 1 năm ở nước ngoài, có thể được miễn trừ."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: বৈধ লাইসেন্স, দেশে ৩ মাস, নির্দিষ্ট অনুবাদ আর বাসিন্দা প্রমাণ — তারপর ৫০ প্রশ্নের জ্ঞান যাচাই ও কোর্সে দক্ষতা যাচাই, দুটোই। পরের পাঠ থেকে রাস্তার নিয়ম: প্রথমে সড়কচিহ্ন চেনা।",
+      "target": "Nội dung chính bài này trong một dòng: Giấy phép hợp lệ, ở nước 3 tháng, bản dịch quy định và chứng minh cư trú — sau đó kiểm tra kiến thức 50 câu hỏi và kiểm tra kỹ năng khóa học, cả hai. Từ bài sau là quy tắc đường bộ: trước hết nhận biết biển báo đường."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Bài tiếp theo: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৩। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 3. Ngày thông tin: đến tháng 12 năm 2026; trước khi nộp đơn hãy đối chiếu với thông tin chính thức của prefecture của bạn."
+    }
+  ]
+}

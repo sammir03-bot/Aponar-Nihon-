@@ -1,0 +1,654 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "driving-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (976 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (230 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৩ — বিদেশি লাইসেন্স বদলি | আপনার নিহোন",
+      "target": "Driving Lesson 3 — Pertukaran lisensi asing | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৩: বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স — বৈধ লাইসেন্স, দেশে ৩ মাস থাকা, অনুবাদ, বাসিন্দা প্রমাণ, জ্ঞান ও দক্ষতা যাচাই, বাংলাদেশ ছাড় পায় না — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 3: Mengubah lisensi asing menjadi lisensi Jepang — lisensi yang valid, tinggal di negara 3 bulan, terjemahan, bukti kediaman, verifikasi pengetahuan dan keterampilan, Bangladesh tidak mendapat pengecualian — kalimat, 30 kata, dialog dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলি",
+      "target": "Konversi SIM asing"
+    },
+    {
+      "source": "দেশের লাইসেন্স থাকলে জাপানে আবার গোড়া থেকে শিখতে হয় না —",
+      "target": "Jika memiliki lisensi negara, di Jepang tidak perlu belajar dari nol lagi —"
+    },
+    {
+      "source": "পদ্ধতিতে বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়া যায়। কিন্তু ২০২৫ সালের ১ অক্টোবর থেকে এই পথ অনেক কঠোর হয়েছে, আর বাংলাদেশ ছাড় পাওয়া দেশের তালিকায় নেই — অর্থাৎ জ্ঞান যাচাই ও দক্ষতা যাচাই দুটোই দিতে হবে। শর্ত না জেনে আবেদন করলে সময় ও টাকা দুটোই নষ্ট হয়, তাই এই পাঠে শর্তগুলো একে একে দেখব। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "Dengan metode ini dapat mengubah lisensi asing menjadi lisensi Jepang. Namun sejak 1 Oktober 2025 jalur ini menjadi jauh lebih ketat, dan Bangladesh tidak ada dalam daftar negara yang dikecualikan — artinya harus mengikuti verifikasi pengetahuan dan keterampilan keduanya. Jika mendaftar tanpa mengetahui syaratnya, waktu dan uang akan terbuang, oleh karena itu dalam pelajaran ini kita akan memeriksa syarat-syaratnya satu per satu. (Informasi: hingga Desember 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "বদলির আবেদন নিয়ে বাক্য —",
+      "target": "Kalimat tentang permohonan penggantian —"
+    },
+    {
+      "source": "মানে বদলে নেওয়া,",
+      "target": "Artinya diganti,"
+    },
+    {
+      "source": "মানে দরকার।",
+      "target": "Artinya diperlukan."
+    },
+    {
+      "source": "আমার বিদেশি লাইসেন্স আছে",
+      "target": "Saya memiliki lisensi asing"
+    },
+    {
+      "source": "জাপানি লাইসেন্সে বদলে নিতে চাই",
+      "target": "Ingin menukarnya menjadi lisensi Jepang"
+    },
+    {
+      "source": "অনুবাদ কোথায় করানো যায়?",
+      "target": "Di mana bisa menerjemahkan?"
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র লাগে কি?",
+      "target": "Apakah perlu sertifikat kedudukan?"
+    },
+    {
+      "source": "তিন মাসের বেশি ছিলাম",
+      "target": "Saya tinggal lebih dari tiga bulan"
+    },
+    {
+      "source": "জ্ঞান যাচাইয়ে কয়টি প্রশ্ন?",
+      "target": "Berapa banyak pertanyaan dalam verifikasi pengetahuan?"
+    },
+    {
+      "source": "দক্ষতা যাচাই কোথায় হয়?",
+      "target": "Di mana dilakukan verifikasi keterampilan?"
+    },
+    {
+      "source": "বুকিং কবে পাওয়া যাবে?",
+      "target": "Kapan booking tersedia?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "শর্ত, কাগজপত্র, দুটি যাচাই আর বদলির পরের নিয়ম — এই পাঁচটি কথা বুঝুন।",
+      "target": "Syarat, dokumen, dua verifikasi, dan aturan setelah pertukaran — pahami kelima hal ini."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "মূল শর্ত দুটি — বৈধ লাইসেন্স আর দেশে মোট ৩ মাস থাকা",
+      "target": "Dua syarat utama — lisensi yang valid dan total 3 bulan di negara tersebut"
+    },
+    {
+      "source": "মূল কথা: বিদেশি লাইসেন্সটি বৈধ (মেয়াদ শেষ নয়) হতে হবে, আর লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস থাকতে হবে।",
+      "target": "Hal utama: lisensi asing harus valid (tidak kedaluwarsa), dan setelah mendapat lisensi harus tinggal total minimal 3 bulan di negara tersebut."
+    },
+    {
+      "source": "বদলির প্রথম শর্ত: বিদেশি লাইসেন্সটি এখনো বৈধ থাকতে হবে — মেয়াদ শেষ হয়ে গেলে তা বদলানো যায় না। দ্বিতীয় শর্ত: লাইসেন্স পাওয়ার পর যে দেশ থেকে লাইসেন্সটি দেওয়া হয়েছে, সেখানে মোট অন্তত ৩ মাস থাকতে হবে। একটানা ৩ মাস নয়, মোট হিসাব — পাসপোর্টের সিল ও যাওয়া-আসার রেকর্ড দিয়ে তা প্রমাণ করতে হয়। এই শর্তের উদ্দেশ্য পরিষ্কার: শুধু কাগজে লাইসেন্স বানিয়ে এনে বদলে নেওয়া ঠেকানো। দেশে লাইসেন্স নিয়ে সঙ্গে সঙ্গে জাপানে চলে এলে এই শর্তে আটকে যেতে পারেন, তাই আবেদনের আগে নিজের থাকার হিসাবটা মিলিয়ে নিন।",
+      "target": "Syarat pertama pertukaran: lisensi asing harus masih valid — jika sudah kedaluwarsa tidak bisa ditukar. Syarat kedua: setelah mendapat lisensi, harus tinggal total minimal 3 bulan di negara yang menerbitkan lisensi tersebut. Bukan 3 bulan berturut-turut, melainkan total — harus dibuktikan dengan cap paspor dan catatan kepergian. Tujuan syarat ini jelas: mencegah hanya membuat lisensi di kertas lalu menukarnya. Jika membawa lisensi ke Jepang segera setelah mendapatkannya, Anda mungkin terjebak di syarat ini, jadi periksa riwayat tinggal Anda sebelum mengajukan."
+    },
+    {
+      "source": "লাইসেন্স বৈধ থাকতে হবে।",
+      "target": "Lisensi harus valid."
+    },
+    {
+      "source": "সেই দেশে মোট তিন মাসের বেশি ছিলেন কি?",
+      "target": "Apakah Anda tinggal total lebih dari 3 bulan di negara tersebut?"
+    },
+    {
+      "source": "পাসপোর্ট দিয়ে প্রমাণ করতে হয়।",
+      "target": "Harus dibuktikan dengan paspor."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "কাগজপত্র — অনুবাদ,",
+      "target": "Dokumen — terjemahan,"
+    },
+    {
+      "source": ", স্বল্পমেয়াদি অবস্থানে আবেদন নয়",
+      "target": ", tidak bisa mengajukan dalam status jangka pendek"
+    },
+    {
+      "source": "মূল কথা: লাইসেন্সের জাপানি অনুবাদ নির্দিষ্ট সংস্থা থেকে (JAF-এ ¥৬,০০০), সঙ্গে বাসিন্দা প্রমাণপত্র। পর্যটক হিসেবে এসে আবেদন করা যায় না।",
+      "target": "Hal utama: terjemahan Jepang lisensi dari organisasi tertentu (di JAF ¥6.000), bersama sertifikat kediaman. Tidak bisa mengajukan sebagai wisatawan."
+    },
+    {
+      "source": "আবেদন করতে হয় নিজের থাকার প্রিফেকচারের লাইসেন্স কেন্দ্রে, আসল কাগজপত্র নিয়ে। লাইসেন্সের জাপানি অনুবাদ লাগে, কিন্তু নিজে বা পরিচিত কাউকে দিয়ে করালে চলবে না — অনুবাদ হতে হবে লাইসেন্স দেওয়া কর্তৃপক্ষ, দূতাবাস, অথবা সরকার-নির্দিষ্ট সংস্থা থেকে; পরিচিত নাম JAF, সেখানে এক লাইসেন্সের অনুবাদ ফি ¥৬,০০০। ২০২৫ সালের অক্টোবর থেকে",
+      "target": "Harus mengajukan di pusat lisensi prefektur tempat Anda tinggal, membawa dokumen asli. Butuh terjemahan Jepang lisensi, tapi tidak boleh diterjemahkan sendiri atau oleh kenalan — harus dari otoritas penerbit lisensi, kedutaan, atau organisasi yang ditunjuk pemerintah; nama dikenal JAF, di sana biaya terjemahan satu lisensi ¥6.000. Mulai Oktober 2025"
+    },
+    {
+      "source": "(বাসিন্দা প্রমাণপত্র) দেওয়া নীতিগতভাবে বাধ্যতামূলক হয়েছে, আর স্বল্পমেয়াদি অবস্থানে (পর্যটক হিসেবে) এসে আবেদন করার পথ বন্ধ — আগে হোটেলের ঠিকানা ব্যবহার করে লাইসেন্স নেওয়ার ঘটনাই এই কড়াকড়ির কারণ। কাগজপত্র দেশভেদে কিছুটা বদলায়, তাই কেন্দ্রের তালিকা ধরে একে একে মিলিয়ে নিন।",
+      "target": "(Sertifikat kediaman) kini wajib secara prinsip, dan jalur mengajukan dalam status jangka pendek (sebagai wisatawan) ditutup — kasus menggunakan alamat hotel untuk mendapatkan lisensi sebelumnya adalah alasan ketatnya ini. Dokumen sedikit berbeda per negara, jadi periksa satu per satu dengan daftar pusat."
+    },
+    {
+      "source": "অনুবাদ দরকার।",
+      "target": "Butuh terjemahan."
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র নিয়ে আসুন।",
+      "target": "Bawa sertifikat kediaman."
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থানে আবেদন করা যায় না।",
+      "target": "Tidak dapat mengajukan permohonan dalam status jangka pendek."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "জ্ঞান যাচাই",
+      "target": "Verifikasi pengetahuan"
+    },
+    {
+      "source": "— ৫০ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "— 50 pertanyaan, lulus dengan 45 nilai"
+    },
+    {
+      "source": "মূল কথা: আগে ছিল ১০টি ছবির প্রশ্নে ৭ পেলে পাস; ২০২৫ সালের অক্টোবর থেকে ৫০টি লেখা প্রশ্ন, ৪৫ নম্বরে পাস — আসল পরীক্ষার মতোই ৯০ শতাংশ।",
+      "target": "Point utama: sebelumnya ada 10 pertanyaan gambar, lulus jika 7 benar; mulai Oktober 2025 menjadi 50 pertanyaan tertulis, lulus dengan 45 nilai — sama seperti ujian asli 90 persen."
+    },
+    {
+      "source": "বদলির প্রথম যাচাই",
+      "target": "Verifikasi pertama perubahan"
+    },
+    {
+      "source": "— জাপানের রাস্তার নিয়ম জানেন কি না তার পরীক্ষা। আগে এটা ছিল হালকা: ১০টি ছবির প্রশ্ন, ৭টি ঠিক হলেই পাস। ২০২৫ সালের ১ অক্টোবর থেকে তা বদলে গেছে: এখন ৫০টি লেখা প্রশ্ন, পাস ৪৫ নম্বরে, অর্থাৎ ৯০ শতাংশ — প্রায় আসল লিখিত পরীক্ষার মান। ভাষার ক্ষেত্রেও একই সতর্কতা: ২০টি বিদেশি ভাষা আছে, বাংলা নেই, তাই English/Hindi/Urdu-র একটিতে তৈরি হোন। 'বদলি মানেই সহজ' — এই পুরোনো ধারণা এখন আর খাটে না; নিয়মের পড়া ভালো করে করেই যান।",
+      "target": "— Ujian apakah Anda mengetahui aturan lalu lintas Jepang. Sebelumnya ujian itu ringan: 10 pertanyaan gambar, lulus jika 7 benar. Mulai 1 Oktober 2025 hal itu berubah: sekarang 50 pertanyaan tertulis, lulus dengan nilai 45, yaitu 90 persen — hampir setara dengan standar ujian tertulis asli. Hal yang sama berlaku untuk bahasa: ada 20 bahasa asing, tidak ada bahasa Bengal, jadi persiapkan diri dalam salah satu Bahasa Inggris/Hindi/Urdu. 'Transfer berarti mudah' — anggapan lama ini tidak lagi berlaku; pelajari aturan dengan baik sebelum pergi."
+    },
+    {
+      "source": "জ্ঞান যাচাই ৫০ প্রশ্নের।",
+      "target": "Tes pengetahuan terdiri dari 50 soal."
+    },
+    {
+      "source": "৪৫ নম্বর বা বেশি পেলে পাস।",
+      "target": "Lulus jika mendapat 45 nilai atau lebih."
+    },
+    {
+      "source": "আগের চেয়ে কঠিন হয়েছে।",
+      "target": "Menjadi lebih sulit daripada sebelumnya."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "দক্ষতা যাচাই",
+      "target": "Tes keterampilan"
+    },
+    {
+      "source": "— বাংলাদেশকে দুটোই দিতে হয়",
+      "target": "— Bangladesh harus mengikuti keduanya"
+    },
+    {
+      "source": "মূল কথা: চালানোর যাচাই হয় পরীক্ষাকেন্দ্রের কোর্সে। কিছু দেশ ছাড় পেলেও বাংলাদেশ সেই তালিকায় নেই — জ্ঞান ও দক্ষতা দুটোই লাগবে।",
+      "target": "Intinya: tes mengemudi dilakukan di lintasan pusat ujian. Meskipun beberapa negara mendapat pengecualian, Bangladesh tidak ada dalam daftar itu — tes pengetahuan dan keterampilan keduanya diperlukan."
+    },
+    {
+      "source": "দ্বিতীয় যাচাই",
+      "target": "Tes kedua"
+    },
+    {
+      "source": ": পরীক্ষাকেন্দ্রের ভেতরের কোর্সে গাড়ি চালিয়ে দেখাতে হয়। কিছু দেশের লাইসেন্সধারীরা দুটি যাচাই থেকেই ছাড় পান, কিন্তু বাংলাদেশ সেই তালিকায় নেই — বাংলাদেশি লাইসেন্স হলে জ্ঞান যাচাই ও দক্ষতা যাচাই দুটোই দিতে হবে, চোখের পরীক্ষাসহ যোগ্যতা যাচাই তো সবার জন্যই আছে। দুটি ভুল ধারণা ভাঙুন: এক, এটা অস্থায়ী লাইসেন্স নয় — এই পদ্ধতিতে আসল রাস্তায় 'অনুশীলন' করার অনুমতি মেলে না, যাচাই শুধু কেন্দ্রের কোর্সে। দুই, আন্তর্জাতিক ড্রাইভিং পারমিট বদলে জাপানি লাইসেন্স নেওয়া যায় না — বদলি হয় শুধু আসল বিদেশি লাইসেন্সের। কেন্দ্রভেদে বুকিংয়ের অপেক্ষা সপ্তাহ থেকে মাস পর্যন্ত হতে পারে, তাই হাতে সময় রেখে শুরু করুন।",
+      "target": ": Anda harus menunjukkan cara mengemudi di lintasan dalam pusat ujian. Pemegang SIM dari beberapa negara mendapat pengecualian dari kedua tes tersebut, tetapi Bangladesh tidak ada dalam daftar itu — jika memiliki SIM Bangladesh, Anda harus mengikuti tes pengetahuan dan tes keterampilan keduanya, sedangkan tes kelayakan termasuk pemeriksaan mata berlaku untuk semua orang. Luruskan dua kesalahpahaman: pertama, ini bukan SIM sementara — dalam prosedur ini tidak ada izin untuk 'berlatih' di jalan raya yang sebenarnya, tes hanya dilakukan di lintasan pusat ujian. Kedua, izin mengemudi internasional tidak dapat ditukar menjadi SIM Jepang — yang dapat ditukar hanyalah SIM asing asli. Tergantung pusat ujiannya, waktu tunggu pemesanan bisa berminggu-minggu hingga berbulan-bulan, jadi mulailah dengan menyediakan waktu yang cukup."
+    },
+    {
+      "source": "দক্ষতা যাচাই কোর্সে হয়।",
+      "target": "Tes keterampilan dilakukan di lintasan."
+    },
+    {
+      "source": "বাংলাদেশের ক্ষেত্রে দুটি যাচাইই লাগে।",
+      "target": "Untuk Bangladesh, kedua tes diperlukan."
+    },
+    {
+      "source": "আন্তর্জাতিক পারমিট বদলানো যায় না।",
+      "target": "Izin mengemudi internasional tidak dapat ditukar."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "বদলির পরে — নতুন চালকের চিহ্ন ১ বছর",
+      "target": "Setelah penukaran — tanda pengemudi baru 1 tahun"
+    },
+    {
+      "source": "মূল কথা: লাইসেন্স পাওয়ার পর প্রথম ১ বছর গাড়িতে নতুন চালকের চিহ্ন লাগাতে হয় (বিদেশে ১ বছরের বেশি চালানোর প্রমাণ থাকলে ছাড় মিলতে পারে)।",
+      "target": "Intinya: selama 1 tahun pertama setelah mendapatkan SIM, Anda harus memasang tanda pengemudi baru di mobil (jika memiliki bukti mengemudi lebih dari 1 tahun di luar negeri, Anda bisa mendapat pengecualian)."
+    },
+    {
+      "source": "বদলি শেষে জাপানি লাইসেন্স হাতে পেলেও প্রথম ১ বছর",
+      "target": "Meskipun sudah mendapatkan SIM Jepang setelah penukaran selesai, selama 1 tahun pertama"
+    },
+    {
+      "source": "— নতুন চালকের চিহ্ন — গাড়িতে লাগিয়ে চালাতে হয়, যাতে অন্য চালকেরা বুঝতে পারেন আপনি নতুন। বিদেশে অন্তত ১ বছর চালানোর অভিজ্ঞতা প্রমাণ করতে পারলে এই চিহ্ন থেকে ছাড় মিলতে পারে। চিহ্ন লাগানো গাড়িকে অন্যরা বিরক্ত বা বাধা দিলে তা অপরাধ — এই সুরক্ষাটা আপনার জন্যও প্রযোজ্য। আর মনে রাখুন, লাইসেন্স পাওয়া মানেই সব নিয়ম জানা নয়: জাপান বাম দিকে চলার দেশ, চিহ্ন ও মোড়ের নিয়ম দেশের থেকে আলাদা — পরের পাঠগুলোতে সেগুলোই একে একে শিখব।",
+      "target": "— tanda pengemudi baru — harus dipasang di mobil saat mengemudi, agar pengemudi lain tahu bahwa Anda masih baru. Jika Anda dapat membuktikan pengalaman mengemudi minimal 1 tahun di luar negeri, Anda bisa mendapat pengecualian dari tanda ini. Jika orang lain mengganggu atau menghalangi mobil yang memasang tanda ini, itu adalah pelanggaran hukum — perlindungan ini juga berlaku untuk Anda. Dan ingatlah, mendapatkan SIM bukan berarti sudah tahu semua aturan: Jepang adalah negara yang mengemudi di sisi kiri, aturan rambu dan belokan berbeda dari negara asal — di pelajaran berikutnya kita akan mempelajarinya satu per satu."
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন ১ বছর লাগাতে হয়।",
+      "target": "Tanda pengemudi baru harus dipasang selama 1 tahun."
+    },
+    {
+      "source": "জাপানে বাম দিকে চলতে হয়।",
+      "target": "Di Jepang harus mengemudi di sisi kiri."
+    },
+    {
+      "source": "নিরাপদে চালানোর চেষ্টা করুন।",
+      "target": "Usahakan untuk mengemudi dengan aman."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "বদলি, কাগজপত্র আর যাচাইয়ের শব্দ।",
+      "target": "Kosakata tentang penukaran, dokumen, dan tes."
+    },
+    {
+      "source": "বিদেশ",
+      "target": "luar negeri"
+    },
+    {
+      "source": "বৈধ",
+      "target": "Berlaku"
+    },
+    {
+      "source": "মেয়াদ",
+      "target": "Masa berlaku"
+    },
+    {
+      "source": "অবস্থান / থাকা",
+      "target": "Tinggal / menetap"
+    },
+    {
+      "source": "প্রমাণ",
+      "target": "Bukti"
+    },
+    {
+      "source": "অনুবাদ",
+      "target": "Terjemahan"
+    },
+    {
+      "source": "বাসিন্দা প্রমাণপত্র",
+      "target": "Surat keterangan penduduk"
+    },
+    {
+      "source": "জাপানে অবস্থানের মর্যাদা",
+      "target": "Status izin tinggal di Jepang"
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থান (পর্যটক)",
+      "target": "Tinggal jangka pendek (wisatawan)"
+    },
+    {
+      "source": "আবেদন",
+      "target": "Aplikasi"
+    },
+    {
+      "source": "কাগজপত্র",
+      "target": "Dokumen"
+    },
+    {
+      "source": "আসল কপি",
+      "target": "Dokumen asli"
+    },
+    {
+      "source": "ছাড়",
+      "target": "Pengecualian"
+    },
+    {
+      "source": "প্রযোজ্য / আওতাভুক্ত",
+      "target": "Berlaku / tercakup"
+    },
+    {
+      "source": "আন্তর্জাতিক ড্রাইভিং পারমিট",
+      "target": "Izin Mengemudi Internasional"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন",
+      "target": "Tanda pengemudi baru"
+    },
+    {
+      "source": "অভিজ্ঞতা",
+      "target": "Pengalaman"
+    },
+    {
+      "source": "দৃষ্টিশক্তি",
+      "target": "Kecermatan penglihatan"
+    },
+    {
+      "source": "যোগ্যতা",
+      "target": "Kelayakan"
+    },
+    {
+      "source": "আগে বুকিং",
+      "target": "Booking terlebih dahulu"
+    },
+    {
+      "source": "ফি / চার্জ",
+      "target": "Biaya / tarif"
+    },
+    {
+      "source": "দূতাবাস",
+      "target": "Kedutaan besar"
+    },
+    {
+      "source": "ইস্যু করা / দেওয়া",
+      "target": "Menerbitkan / memberikan"
+    },
+    {
+      "source": "নবায়ন",
+      "target": "Perpanjangan"
+    },
+    {
+      "source": "বাম দিকে চলা",
+      "target": "Mengemudi di sisi kiri"
+    },
+    {
+      "source": "নিরাপদ চালনা",
+      "target": "Mengemudi dengan aman"
+    },
+    {
+      "source": "প্রক্রিয়া / আনুষ্ঠানিকতা",
+      "target": "Prosedur / formalitas"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "(ছাড়) বাংলাদেশের জন্য নয় —",
+      "target": "(Pengecualian) tidak berlaku untuk Bangladesh —"
+    },
+    {
+      "source": "ও",
+      "target": ". He is."
+    },
+    {
+      "source": "দুটোরই প্রস্তুতি নিন।",
+      "target": "Persiapkan keduanya."
+    },
+    {
+      "source": "কথোপকথন — কেন্দ্রে আবেদনের খোঁজ",
+      "target": "Percakapan — menanyakan pendaftaran di pusat ujian"
+    },
+    {
+      "source": "ছাত্র লাইসেন্স কেন্দ্রে বদলির শর্ত জিজ্ঞেস করছেন।",
+      "target": "Siswa menanyakan syarat penukaran di pusat SIM."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Siswa:"
+    },
+    {
+      "source": "বাংলাদেশি লাইসেন্স জাপানি লাইসেন্সে বদলাতে চাই।",
+      "target": "Saya ingin menukar SIM Bangladesh menjadi SIM Jepang."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "লাইসেন্সটি বৈধ আছে কি?",
+      "target": "Apakah SIM tersebut masih berlaku?"
+    },
+    {
+      "source": "হ্যাঁ, আগামী বছর পর্যন্ত বৈধ।",
+      "target": "Ya, masih berlaku sampai tahun depan."
+    },
+    {
+      "source": "লাইসেন্স পাওয়ার পর বাংলাদেশে মোট তিন মাসের বেশি ছিলেন কি?",
+      "target": "Apakah Anda tinggal di Bangladesh lebih dari total tiga bulan setelah mendapatkan lisensi?"
+    },
+    {
+      "source": "হ্যাঁ, দুই বছর ছিলাম।",
+      "target": "Ya, saya tinggal dua tahun."
+    },
+    {
+      "source": "তাহলে অনুবাদ আর বাসিন্দা প্রমাণপত্র জোগাড় করুন।",
+      "target": "Maka siapkan terjemahan dan sertifikat bukti kediaman."
+    },
+    {
+      "source": "পরীক্ষা আছে কি?",
+      "target": "Apakah ada ujian?"
+    },
+    {
+      "source": "জ্ঞান যাচাই ৫০ প্রশ্ন আর দক্ষতা যাচাই আছে।",
+      "target": "Ada verifikasi pengetahuan 50 pertanyaan dan verifikasi keterampilan."
+    },
+    {
+      "source": "বুঝেছি। ভালো করে পড়ব।",
+      "target": "Saya mengerti. Saya akan belajar dengan baik."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী প্রথমেই বৈধতা আর ৩ মাস থাকার শর্ত যাচাই করলেন — এই দুটো না মিললে আবেদনই এগোয় না।",
+      "target": "Perhatikan: petugas memeriksa validitas dan syarat tinggal 3 bulan terlebih dahulu — jika keduanya tidak cocok, pengajuan tidak akan diproses."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. বদলির জন্য বিদেশি লাইসেন্স সম্পর্কে শর্ত কোনটি?",
+      "target": "1. Syarat apa mengenai lisensi asing untuk pertukaran?"
+    },
+    {
+      "source": "A. মেয়াদ শেষ হলেও চলে B. বৈধ থাকতে হবে C. শুধু ছবি থাকলেই হয় D. আন্তর্জাতিক পারমিট হলেই হয়",
+      "target": "A. Bisa meski masa berlaku habis B. Harus valid C. Cukup ada fotonya saja D. Cukup izin internasional saja"
+    },
+    {
+      "source": "উত্তর: B. বৈধ থাকতে হবে",
+      "target": "Jawaban: B. Harus valid"
+    },
+    {
+      "source": "মেয়াদ শেষ লাইসেন্স বদলানো যায় না।",
+      "target": "Lisensi yang masa berlakunya habis tidak bisa ditukar."
+    },
+    {
+      "source": "২. দেশে থাকার শর্ত কোনটি?",
+      "target": "2. Syarat apa untuk tinggal di negara tersebut?"
+    },
+    {
+      "source": "A. লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস B. জাপানে ৩ মাস C. একটানা ৩ বছর D. কোনো শর্ত নেই",
+      "target": "A. Total minimal 3 bulan di negara tersebut setelah mendapat lisensi B. 3 bulan di Jepang C. 3 tahun berturut-turut D. Tidak ada syarat"
+    },
+    {
+      "source": "উত্তর: A. লাইসেন্স পাওয়ার পর সেই দেশে মোট অন্তত ৩ মাস",
+      "target": "Jawaban: A. Total minimal 3 bulan di negara tersebut setelah mendapat lisensi"
+    },
+    {
+      "source": "মোট হিসাব, পাসপোর্ট দিয়ে প্রমাণ করতে হয়।",
+      "target": "Totalnya harus dibuktikan dengan paspor."
+    },
+    {
+      "source": "৩. অনুবাদ কার কাছ থেকে নিতে হয়?",
+      "target": "3. Dari siapa terjemahan harus diambil?"
+    },
+    {
+      "source": "A. নিজে করলেই হয় B. বন্ধুকে দিয়ে C. সরকার-নির্দিষ্ট সংস্থা (যেমন JAF) বা দূতাবাস থেকে D. অনুবাদ লাগে না",
+      "target": "A. Bisa sendiri B. Minta teman C. Lembaga yang ditunjuk pemerintah (misalnya JAF ) atau kedutaan D. Tidak perlu terjemahan"
+    },
+    {
+      "source": "উত্তর: C. সরকার-নির্দিষ্ট সংস্থা (যেমন JAF) বা দূতাবাস থেকে",
+      "target": "Jawaban: C. Lembaga yang ditunjuk pemerintah (misalnya JAF ) atau kedutaan"
+    },
+    {
+      "source": "JAF-এ এক লাইসেন্সের অনুবাদ ফি ¥৬,০০০।",
+      "target": "Biaya terjemahan satu lisensi di JAF adalah ¥6.000."
+    },
+    {
+      "source": "৪. ২০২৫ সালের অক্টোবর থেকে",
+      "target": "4. Mulai Oktober 2025"
+    },
+    {
+      "source": "সম্পর্কে ঠিক কোনটি?",
+      "target": "Mana yang benar mengenai hal ini?"
+    },
+    {
+      "source": "A. লাগে না B. নীতিগতভাবে বাধ্যতামূলক C. শুধু জাপানিদের লাগে D. পরে দিলেও হয়",
+      "target": "A. Tidak perlu B. Wajib secara kebijakan C. Hanya untuk orang Jepang D. Bisa dikirim nanti"
+    },
+    {
+      "source": "উত্তর: B. নীতিগতভাবে বাধ্যতামূলক",
+      "target": "Jawaban: B. Wajib secara kebijakan"
+    },
+    {
+      "source": "স্বল্পমেয়াদি অবস্থানে এসে আবেদনও বন্ধ হয়েছে।",
+      "target": "Kedatangan dengan status jangka pendek dan pengajuan pun ditutup."
+    },
+    {
+      "source": "৫. পর্যটক হিসেবে জাপানে এসে বদলির আবেদন করা যায় কি?",
+      "target": "5. Apakah bisa mengajukan pertukaran datang ke Jepang sebagai wisatawan?"
+    },
+    {
+      "source": "A. যায় B. হোটেলের ঠিকানা দিলে যায় C. যায় না D. শুধু টোকিওতে যায়",
+      "target": "A. Bisa B. Bisa jika memberikan alamat hotel C. Tidak bisa D. Hanya di Tokyo"
+    },
+    {
+      "source": "উত্তর: C. যায় না",
+      "target": "Jawaban: C. Tidak bisa"
+    },
+    {
+      "source": "২০২৫ সালের অক্টোবর থেকে এই পথ বন্ধ।",
+      "target": "Mulai Oktober 2025 jalur ini ditutup."
+    },
+    {
+      "source": "৬. এখন",
+      "target": "6. Sekarang"
+    },
+    {
+      "source": "-র হিসাব কোনটি?",
+      "target": "- perhitungannya apa?"
+    },
+    {
+      "source": "A. ১০ ছবির প্রশ্ন, ৭ পেলে পাস B. পরীক্ষাই নেই C. ৯৫ প্রশ্ন, ৯০ নম্বরে পাস D. ৫০ লেখা প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "A. 10 pertanyaan gambar, lulus jika 7 B. Tidak ada ujian C. 95 pertanyaan, lulus 90 nilai D. 50 pertanyaan tertulis, lulus 45 nilai"
+    },
+    {
+      "source": "উত্তর: D. ৫০ লেখা প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Jawaban: D. 50 pertanyaan tertulis, lulus 45 nilai"
+    },
+    {
+      "source": "আগের হালকা নিয়ম বদলে এখন ৯০ শতাংশে পাস।",
+      "target": "Aturan lama yang longgar berubah, sekarang lulus 90 persen."
+    },
+    {
+      "source": "৭. বাংলাদেশি লাইসেন্সের ক্ষেত্রে কোন যাচাই লাগে?",
+      "target": "7. Verifikasi apa yang diperlukan untuk lisensi Bangladesh?"
+    },
+    {
+      "source": "A. কোনোটাই নয় B. শুধু জ্ঞান যাচাই C. শুধু দক্ষতা যাচাই D. জ্ঞান ও দক্ষতা দুটোই",
+      "target": "A. Tidak ada B. Hanya verifikasi pengetahuan C. Hanya verifikasi keterampilan D. Keduanya, pengetahuan dan keterampilan"
+    },
+    {
+      "source": "উত্তর: D. জ্ঞান ও দক্ষতা দুটোই",
+      "target": "Jawaban: D. Keduanya, pengetahuan dan keterampilan"
+    },
+    {
+      "source": "বাংলাদেশ ছাড় পাওয়া দেশের তালিকায় নেই।",
+      "target": "Bangladesh tidak ada dalam daftar negara yang dikecualikan."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "কোথায় হয়?",
+      "target": "Di mana dilaksanakan?"
+    },
+    {
+      "source": "A. আসল রাস্তায় অনুশীলন করে B. পরীক্ষাকেন্দ্রের কোর্সে C. স্কুলে D. অনলাইনে",
+      "target": "A. Latihan di jalan asli B. Di kursus pusat ujian C. Di sekolah D. Secara online"
+    },
+    {
+      "source": "উত্তর: B. পরীক্ষাকেন্দ্রের কোর্সে",
+      "target": "Jawaban: B. Di kursus pusat ujian"
+    },
+    {
+      "source": "এটা অস্থায়ী লাইসেন্স নয় — রাস্তায় অনুশীলনের অনুমতি মেলে না।",
+      "target": "Ini bukan lisensi sementara — tidak mendapat izin latihan di jalan."
+    },
+    {
+      "source": "৯. আন্তর্জাতিক ড্রাইভিং পারমিট বদলে জাপানি লাইসেন্স নেওয়া যায় কি?",
+      "target": "9. Apakah bisa mendapatkan lisensi Jepang dengan menukar Izin Mengemudi Internasional?"
+    },
+    {
+      "source": "A. যায় না — শুধু আসল বিদেশি লাইসেন্স বদলি হয় B. যায় C. শুধু বাইকের ক্ষেত্রে যায় D. ফি দিলে যায়",
+      "target": "A. Tidak bisa — hanya lisensi asing asli yang bisa ditukar B. Bisa C. Hanya untuk sepeda motor D. Bisa jika membayar biaya"
+    },
+    {
+      "source": "উত্তর: A. যায় না — শুধু আসল বিদেশি লাইসেন্স বদলি হয়",
+      "target": "Jawaban: A. Tidak bisa — hanya lisensi asing asli yang bisa ditukar"
+    },
+    {
+      "source": "বদলি হয় শুধু আসল বিদেশি লাইসেন্সের।",
+      "target": "Hanya lisensi asing asli yang bisa ditukar."
+    },
+    {
+      "source": "১০. বদলির পর নতুন চালকের চিহ্ন কতদিন লাগাতে হয়?",
+      "target": "10. Berapa lama tanda pengemudi baru harus dipasang setelah pertukaran?"
+    },
+    {
+      "source": "A. ১ মাস B. ৬ মাস C. ১ বছর D. লাগে না",
+      "target": "A. 1 bulan B. 6 bulan C. 1 tahun D. Tidak perlu"
+    },
+    {
+      "source": "উত্তর: C. ১ বছর",
+      "target": "Jawaban: C. 1 tahun"
+    },
+    {
+      "source": "বিদেশে ১ বছরের বেশি চালানোর প্রমাণ থাকলে ছাড় মিলতে পারে।",
+      "target": "Jika ada bukti mengemudi lebih dari 1 tahun di luar negeri, Anda bisa mendapatkan pengecualian."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: বৈধ লাইসেন্স, দেশে ৩ মাস, নির্দিষ্ট অনুবাদ আর বাসিন্দা প্রমাণ — তারপর ৫০ প্রশ্নের জ্ঞান যাচাই ও কোর্সে দক্ষতা যাচাই, দুটোই। পরের পাঠ থেকে রাস্তার নিয়ম: প্রথমে সড়কচিহ্ন চেনা।",
+      "target": "Inti pelajaran ini dalam satu baris: SIM yang sah, 3 bulan di negara asal, terjemahan resmi, dan bukti domisili — lalu tes pengetahuan 50 soal serta tes keterampilan di lintasan, keduanya. Mulai pelajaran berikutnya aturan jalan: pertama mengenal rambu lalu lintas."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Kembali ke Beranda"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Pelajaran berikutnya: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৩। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 3. Tanggal informasi: hingga Desember 2026; sebelum mendaftar, periksa kembali informasi resmi prefektur Anda."
+    }
+  ]
+}

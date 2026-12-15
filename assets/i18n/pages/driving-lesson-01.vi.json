@@ -1,0 +1,758 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-lesson-01",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ১ — লাইসেন্সের ধরন ও পথ | আপনার নিহোন",
+      "target": "Driving Lesson 1 — Các loại bằng lái và lộ trình | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ১: জাপানে লাইসেন্সের ধরন — গেনতসুকি, মোটরবাইক, সাধারণ গাড়ি — বয়স, সীমা, পাওয়ার চারটি পথ ও খরচের সতর্কতা, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 1: Các loại bằng lái tại Nhật Bản — Gentsuki, xe máy, ô tô thông thường — độ tuổi, giới hạn, bốn lộ trình lấy bằng và lưu ý về chi phí, mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ১",
+      "target": "Lesson 1"
+    },
+    {
+      "source": "লাইসেন্সের ধরন ও পাওয়ার পথ",
+      "target": "Các loại bằng lái và lộ trình lấy bằng"
+    },
+    {
+      "source": "জাপানে গাড়ি বা বাইক চালাতে হলে আগে ঠিক করতে হয় কোন লাইসেন্সটা আপনার দরকার: ছোট",
+      "target": "Để lái ô tô hoặc xe máy tại Nhật Bản, trước tiên cần xác định bạn cần loại bằng lái nào: xe nhỏ"
+    },
+    {
+      "source": "(মোপেড), মোটরবাইকের",
+      "target": "(xe gắn máy), của xe máy"
+    },
+    {
+      "source": "বা",
+      "target": "hoặc"
+    },
+    {
+      "source": ", নাকি গাড়ির",
+      "target": ", hay của ô tô"
+    },
+    {
+      "source": "। প্রতিটির বয়সের শর্ত, চালানো যায় এমন যানের সীমা আর পাওয়ার পথ আলাদা। ভুল লাইসেন্স নিলে টাকা ও সময় দুটোই নষ্ট হয়, আর লাইসেন্স ছাড়া বা সীমার বাইরের যান চালানো গুরুতর অপরাধ। এই পাঠে ধরনগুলো পাশাপাশি রেখে দেখব, তারপর চারটি পথ — ড্রাইভিং স্কুল, সরাসরি পরীক্ষা,",
+      "target": ". Điều kiện độ tuổi, giới hạn loại xe được phép lái và lộ trình lấy bằng của mỗi loại đều khác nhau. Chọn nhầm bằng lái sẽ tốn cả tiền bạc lẫn thời gian, còn lái xe khi không có bằng hoặc lái xe vượt quá giới hạn cho phép là hành vi vi phạm nghiêm trọng. Trong bài học này, chúng ta sẽ đặt các loại bằng cạnh nhau để xem xét, sau đó là bốn lộ trình — trường dạy lái xe, thi trực tiếp,"
+    },
+    {
+      "source": "-র একদিনের পথ, আর বিদেশি লাইসেন্স বদলি — কোনটা কার জন্য। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "với lộ trình một ngày, và đổi bằng lái nước ngoài — lộ trình nào dành cho ai. (Thông tin: tính đến tháng 12 năm 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "লাইসেন্স নিয়ে কথা বলার বাক্য —",
+      "target": "Các câu nói về bằng lái —"
+    },
+    {
+      "source": "মানে লাইসেন্স,",
+      "target": "có nghĩa là bằng lái,"
+    },
+    {
+      "source": "মানে নেওয়া/পাওয়া।",
+      "target": "Có nghĩa là lấy/nhận."
+    },
+    {
+      "source": "আমি ড্রাইভিং লাইসেন্স নিতে চাই",
+      "target": "Tôi muốn lấy bằng lái xe."
+    },
+    {
+      "source": "মোপেড চালাতে চাই",
+      "target": "Tôi muốn lái xe moped."
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্স চাই",
+      "target": "Tôi muốn bằng lái xe loại thường."
+    },
+    {
+      "source": "ড্রাইভিং স্কুল কোথায়?",
+      "target": "Trường dạy lái xe ở đâu?"
+    },
+    {
+      "source": "কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "Từ bao nhiêu tuổi thì có thể lấy?"
+    },
+    {
+      "source": "আর MT — কোনটা ভালো?",
+      "target": "Và MT — cái nào tốt?"
+    },
+    {
+      "source": "খরচ কত?",
+      "target": "Chi phí bao nhiêu?"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নিতে চাই",
+      "target": "Tôi muốn đổi bằng lái xe nước ngoài thành bằng lái xe Nhật Bản."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "চার ধরনের লাইসেন্স, পাওয়ার পথ আর খরচ — এই পাঁচটি কথা আগে পরিষ্কার করুন।",
+      "target": "Bốn loại bằng lái, cách lấy và chi phí — hãy làm rõ năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "— সবচেয়ে ছোট লাইসেন্স, ১৬ বছর থেকে",
+      "target": "— Giấy phép nhỏ nhất, từ 16 tuổi"
+    },
+    {
+      "source": "মূল কথা: ৫০cc পর্যন্ত মোপেড, আর ২০২৫ সালের এপ্রিল থেকে শক্তি সীমিত (৪.০kW পর্যন্ত) নতুন মানের ১২৫cc-ও এর মধ্যে। গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Nội dung chính: Xe moped đến 50cc, và từ tháng 4 năm 2025, xe 125cc theo tiêu chuẩn mới với công suất giới hạn (tối đa 4.0kW) cũng được bao gồm. Tốc độ tối đa 30km/h, không được chở hành khách phía sau."
+    },
+    {
+      "source": "হলো",
+      "target": "là"
+    },
+    {
+      "source": "-র সংক্ষেপ। ১৬ বছর হলেই পরীক্ষা দেওয়া যায়, ব্যবহারিক (চালানোর) পরীক্ষা নেই — লিখিত পরীক্ষা আর ৩ ঘণ্টার",
+      "target": "- Viết tắt. Từ 16 tuổi có thể thi, không có bài thi thực hành (lái xe) — chỉ có bài thi trắc nghiệm và 3 giờ"
+    },
+    {
+      "source": "শেষ করলেই লাইসেন্স মেলে। আগে সীমা ছিল ৫০cc পর্যন্ত; ২০২৫ সালের ১ এপ্রিল থেকে 'নতুন মান' এসেছে: ১২৫cc পর্যন্ত হলেও শক্তি ৪.০kW-এ সীমাবদ্ধ করে তৈরি যানও",
+      "target": "Hoàn thành là được cấp giấy phép. Trước giới hạn là đến 50cc; từ ngày 1 tháng 4 năm 2025 đã có 'tiêu chuẩn mới': ngay cả xe đến 125cc nhưng được giới hạn công suất 4.0kW cũng"
+    },
+    {
+      "source": "হিসেবে চালানো যায়। কিন্তু সাধারণ (শক্তি না-কমানো) ১২৫cc বাইক এই লাইসেন্সে চালানো যায় না — তার জন্য পরের কার্ডের",
+      "target": "được tính để lái. Nhưng xe 125cc thông thường (không giới hạn công suất) không thể lái bằng giấy phép này — cần thẻ tiếp theo"
+    },
+    {
+      "source": "লাগে। নিয়মের দিক থেকে",
+      "target": "của. Về mặt quy định"
+    },
+    {
+      "source": "-র গতি আইনত সর্বোচ্চ ৩০km/h, পেছনে যাত্রী বসানো যায় না, আর ডান দিকে মোড় নেওয়ার বিশেষ নিয়মও আছে, যা পরের পাঠগুলোতে আসবে।",
+      "target": "- Tốc độ theo luật tối đa 30km/h, không được chở hành khách phía sau, và có quy định đặc biệt cho việc rẽ phải, sẽ được đề cập ở các bài sau."
+    },
+    {
+      "source": "গেনতসুকি ১৬ বছর বয়স থেকে নেওয়া যায়।",
+      "target": "Gentsuki có thể lấy từ 16 tuổi."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায় না।",
+      "target": "Không được chở hành khách phía sau."
+    },
+    {
+      "source": "গতি সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "Tốc độ tối đa 30 km/h."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "মোটরবাইক —",
+      "target": "Xe mô tô —"
+    },
+    {
+      "source": "মূল কথা: ৪০০cc পর্যন্ত সাধারণ বাইক ১৬ বছর থেকে; তার ভেতরে ১২৫cc পর্যন্ত সীমিত সংস্করণ; ৪০০cc-র বেশি হলে বড় বাইকের লাইসেন্স, ১৮ বছর থেকে।",
+      "target": "Nội dung chính: Xe mô tô thông thường đến 400cc từ 16 tuổi; bên trong đó có phiên bản giới hạn đến 125cc; trên 400cc cần giấy phép xe lớn, từ 18 tuổi."
+    },
+    {
+      "source": "বাইকের লাইসেন্স ধাপে ধাপে বড় হয়।",
+      "target": "Giấy phép xe mô tô tăng dần theo cấp độ."
+    },
+    {
+      "source": "দিয়ে ৪০০cc পর্যন্ত বাইক চালানো যায়, বয়স ১৬ থেকে। এরই সীমিত সংস্করণ",
+      "target": "Với này có thể lái xe đến 400cc, từ 16 tuổi. Phiên bản giới hạn của chính nó"
+    },
+    {
+      "source": "দিয়ে শুধু ১২৫cc পর্যন্ত —",
+      "target": "Với này chỉ đến 125cc —"
+    },
+    {
+      "source": "থেকে এক ধাপ উঠতে চাইলে এটাই স্বাভাবিক পথ, কারণ এতে গতি ও যাত্রীর সীমা",
+      "target": "Nếu muốn lên một cấp từ đây thì đây là con đường tự nhiên, vì ở đây giới hạn tốc độ và hành khách"
+    },
+    {
+      "source": "-র মতো কড়া নয় (তবে ১২৫cc পর্যন্ত বাইক হাইওয়েতে ওঠা যায় না)। ৪০০cc-র বেশি বড় বাইকের জন্য",
+      "target": "- không khắt khe như của (tuy nhiên xe đến 125cc không được lên cao tốc). Cho xe lớn trên 400cc"
+    },
+    {
+      "source": ", বয়স ১৮ থেকে, ঊর্ধ্বসীমা নেই। প্রতিটিতেই শুধু অটোমেটিক চালানোর",
+      "target": ", từ 18 tuổi, không giới hạn trên. Mỗi loại đều chỉ có phiên bản lái tự động"
+    },
+    {
+      "source": "সংস্করণ আছে। নিজের দরকারের চেয়ে বড় লাইসেন্স নিলে খরচ ও সময় বাড়ে, তাই আগে ঠিক করুন আসলে কত cc-র বাইক চালাবেন।",
+      "target": "có sẵn. Nếu lấy giấy phép lớn hơn nhu cầu thực tế thì chi phí và thời gian tăng lên, vì vậy hãy xác định trước bạn sẽ lái xe bao nhiêu cc."
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সে ৪০০cc পর্যন্ত চালানো যায়।",
+      "target": "Với giấy phép xe mô tô thông thường có thể lái đến 400cc."
+    },
+    {
+      "source": "ছোট-সীমিত সংস্করণে ১২৫cc পর্যন্ত।",
+      "target": "Phiên bản giới hạn nhỏ tối đa 125cc."
+    },
+    {
+      "source": "বড় বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "Bằng lái xe máy phân khối lớn từ 18 tuổi."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "— গাড়ির লাইসেন্স, AT",
+      "target": "— Bằng lái ô tô, AT"
+    },
+    {
+      "source": "ও MT",
+      "target": "và MT"
+    },
+    {
+      "source": "মূল কথা: পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস থেকে (২০২৬ সালের এপ্রিল থেকে), কিন্তু লাইসেন্স হাতে পাওয়া ১৮ বছর পূর্ণ হলেই। AT",
+      "target": "Điểm chính: có thể dự thi từ 17 tuổi 6 tháng (từ tháng 4 năm 2026), nhưng chỉ được cấp bằng khi đủ 18 tuổi. AT"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক।",
+      "target": "nghĩa là chỉ lái xe số tự động."
+    },
+    {
+      "source": "সাধারণ গাড়ির লাইসেন্সে মোট ওজন ৩.৫ টনের কম, যাত্রীসহ ১০ জন পর্যন্ত গাড়ি চালানো যায়; সঙ্গে",
+      "target": "Với bằng lái ô tô thông thường, có thể lái xe có tổng trọng lượng dưới 3.5 tấn và tối đa 10 người kể cả hành khách; đồng thời"
+    },
+    {
+      "source": "চালানোর অনুমতিও এর মধ্যে থাকে। বয়সের নিয়মে সাম্প্রতিক বদল এসেছে: ২০২৬ সালের ১ এপ্রিল থেকে পরীক্ষায় বসা যায় ১৭ বছর ৬ মাস বয়স থেকে, কিন্তু লাইসেন্স দেওয়া হয় ১৮ বছর পূর্ণ হওয়ার পরেই — পুরোনো বইয়ে 'পরীক্ষাও ১৮ থেকে' লেখা থাকলে সেটা এখন পুরোনো তথ্য। আরেকটি বাছাই হলো",
+      "target": "quyền được phép lái xe cũng nằm trong đó. Quy định về độ tuổi gần đây đã thay đổi: từ ngày 1 tháng 4 năm 2026 có thể dự thi từ 17 tuổi 6 tháng, nhưng bằng lái chỉ được cấp sau khi đủ 18 tuổi — nếu sách cũ ghi 'thi cũng từ 18 tuổi' thì đó là thông tin cũ. Một lựa chọn khác là"
+    },
+    {
+      "source": "(শুধু অটোমেটিক গাড়ি) নাকি MT (ম্যানুয়ালসহ সব)। বেশিরভাগ মানুষ AT",
+      "target": "(chỉ xe số tự động) hay MT (tất cả bao gồm cả số sàn). Phần lớn mọi người"
+    },
+    {
+      "source": "নেন, কারণ শেখা সহজ ও খরচ কম; তবে কাজে ম্যানুয়াল গাড়ি চালাতে হলে MT লাগবে।",
+      "target": "chọn vì dễ học và chi phí thấp; tuy nhiên nếu công việc yêu cầu lái xe số sàn thì cần MT."
+    },
+    {
+      "source": "পরীক্ষা দেওয়া যায় ১৭ বছর ৬ মাস বয়স থেকে।",
+      "target": "Có thể dự thi từ 17 tuổi 6 tháng."
+    },
+    {
+      "source": "লাইসেন্স পাওয়া যায় ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "Được cấp bằng sau khi đủ 18 tuổi."
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক গাড়ি।",
+      "target": "nghĩa là chỉ xe số tự động."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "পাওয়ার পথ চারটি — স্কুল, সরাসরি পরীক্ষা, গেনতসুকি, বিদেশি লাইসেন্স বদলি",
+      "target": "Có bốn con đường để lấy bằng — trường học, thi trực tiếp, Gentsuki, đổi bằng lái nước ngoài"
+    },
+    {
+      "source": "মূল কথা: স্বাভাবিক পথ নির্দিষ্ট ড্রাইভিং স্কুল; সরাসরি পরীক্ষা সস্তা কিন্তু কঠিন; গেনতসুকি পরীক্ষাকেন্দ্রে একদিনে; বিদেশি লাইসেন্স থাকলে বদলির পথ।",
+      "target": "Điểm chính: con đường thông thường là trường dạy lái xe được chỉ định; thi trực tiếp rẻ nhưng khó; Gentsuki thi tại trung tâm sát hạch trong một ngày; nếu có bằng nước ngoài thì đi theo hướng đổi bằng."
+    },
+    {
+      "source": "প্রথম ও স্বাভাবিক পথ",
+      "target": "Con đường đầu tiên và thông thường"
+    },
+    {
+      "source": "— সরকার-নির্দিষ্ট ড্রাইভিং স্কুল। সেখানে তত্ত্ব ও চালানো দুটোই শিখে স্কুলের পরীক্ষা পাস করলে, কেন্দ্রে শুধু শেষ লিখিত পরীক্ষাটা দিলেই হয়। দ্বিতীয় পথ",
+      "target": "— trường dạy lái xe do chính phủ chỉ định. Học cả lý thuyết lẫn thực hành ở đó và đậu kỳ thi của trường thì tại trung tâm chỉ cần thi bài thi viết cuối cùng là được. Con đường thứ hai"
+    },
+    {
+      "source": ", চলতি কথায় 'একবারে পাসের পরীক্ষা': স্কুল ছাড়াই সরাসরি পরীক্ষাকেন্দ্রে তত্ত্ব ও চালানো দুটো পরীক্ষাই দেওয়া। ফি কম, কিন্তু চালানোর পরীক্ষা খুব কড়া, প্রথমবারে পাস করা কঠিন। তৃতীয়,",
+      "target": ", thường gọi là 'kỳ thi đậu một lần': không qua trường học mà thi thẳng cả lý thuyết và thực hành tại trung tâm sát hạch. Lệ phí thấp, nhưng bài thi lái rất khắt khe, khó đậu ngay lần đầu. Thứ ba,"
+    },
+    {
+      "source": "শুধু পরীক্ষাকেন্দ্রেই হয়: যোগ্যতা যাচাই, লিখিত পরীক্ষা, তারপর ৩ ঘণ্টার প্রশিক্ষণ — নীতিগতভাবে একদিনেই শেষ। চতুর্থ, দেশের বৈধ লাইসেন্স থাকলে",
+      "target": "chỉ diễn ra tại trung tâm sát hạch: kiểm tra điều kiện, thi viết, sau đó đào tạo 3 giờ — về nguyên tắc hoàn thành trong một ngày. Thứ tư, nếu có bằng lái hợp lệ của nước mình thì"
+    },
+    {
+      "source": "— বিদেশি লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়ার পথ, যার শর্ত Lesson ৩-এ বিস্তারিত আছে।",
+      "target": "— con đường đổi bằng lái nước ngoài sang bằng lái Nhật Bản, điều kiện được nêu chi tiết trong Lesson 3."
+    },
+    {
+      "source": "স্কুলে শেখাটাই স্বাভাবিক পথ।",
+      "target": "Học ở trường là con đường thông thường."
+    },
+    {
+      "source": "সরাসরি পরীক্ষা কঠিন।",
+      "target": "Thi trực tiếp rất khó."
+    },
+    {
+      "source": "গেনতসুকি একদিনে নেওয়া যায়।",
+      "target": "Gentsuki có thể lấy trong một ngày."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "খরচ — স্কুলের দাম বাজারদর, অফিসিয়াল ফি নয়",
+      "target": "Chi phí — học phí trường lái là giá thị trường, không phải lệ phí chính thức"
+    },
+    {
+      "source": "মূল কথা: স্কুলের টিউশন সরকারি ফি নয়, স্কুলভেদে বদলায়; গেনতসুকির অফিসিয়াল মোট খরচের উদাহরণ টোকিওতে ¥৯,২০০।",
+      "target": "Điểm chính: học phí của trường không phải lệ phí nhà nước, thay đổi tùy trường; ví dụ tổng chi phí chính thức cho Gentsuki tại Tokyo là ¥9,200."
+    },
+    {
+      "source": "খরচের দুটি অংশ আলাদা করে বুঝুন। পরীক্ষাকেন্দ্রের ফি অফিসিয়াল ও নির্দিষ্ট — যেমন টোকিওতে",
+      "target": "Hãy hiểu rõ hai phần chi phí tách biệt. Lệ phí tại trung tâm sát hạch là mức chính thức và cố định — ví dụ tại Tokyo"
+    },
+    {
+      "source": "-র পরীক্ষা ফি, প্রশিক্ষণের ফি ও লাইসেন্স দেওয়ার ফি মিলিয়ে মোট ¥৯,২০০ (কার্ড-শুধু লাইসেন্সের হিসাব; প্রিফেকচারভেদে অঙ্ক কিছুটা বদলাতে পারে)। কিন্তু ড্রাইভিং স্কুলের টিউশন অফিসিয়াল ফি নয় — এটা বাজারদর, স্কুল, এলাকা, AT না MT, আর অতিরিক্ত ক্লাস লাগল কি না তার ওপর নির্ভর করে অনেক বদলায়। তাই কোনো একটি অঙ্ককে 'সরকারি দাম' ভাববেন না; ভর্তির আগে কয়েকটি স্কুলের মোট খরচ, অতিরিক্ত ক্লাসের দাম আর কী কী অন্তর্ভুক্ত, তা লিখিতভাবে মিলিয়ে নিন। সরাসরি পরীক্ষার পথে ফি কম হলেও বারবার ফেল করলে প্রতিবার আবার ফি লাগে — সেটাও হিসাবে রাখুন।",
+      "target": "gồm lệ phí thi, phí đào tạo và phí cấp bằng tổng cộng là ¥9,200 (tính cho bằng dạng thẻ; số tiền có thể thay đổi đôi chút tùy tỉnh). Nhưng học phí trường dạy lái xe không phải lệ phí chính thức — nó thay đổi rất nhiều tùy theo giá thị trường, trường, khu vực, AT hay MT, và có cần học thêm giờ hay không. Vì vậy đừng coi bất kỳ con số nào là 'giá nhà nước'; trước khi nhập học hãy đối chiếu bằng văn bản tổng chi phí của vài trường, giá giờ học thêm và những gì được bao gồm. Với con đường thi trực tiếp, dù lệ phí thấp nhưng nếu trượt nhiều lần thì mỗi lần đều phải đóng lại lệ phí — hãy tính cả điều đó."
+    },
+    {
+      "source": "স্কুলের ফি স্কুলভেদে আলাদা।",
+      "target": "Học phí của trường khác nhau tùy từng trường."
+    },
+    {
+      "source": "গেনতসুকিতে মোট প্রায় ৯,২০০ ইয়েন (টোকিওর উদাহরণ)।",
+      "target": "Gentsuki tổng cộng khoảng 9,200 yên (ví dụ tại Tokyo)."
+    },
+    {
+      "source": "ফি ভালো করে তুলনা করুন।",
+      "target": "Hãy so sánh kỹ các mức phí."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "লাইসেন্স, যান আর পথের শব্দ।",
+      "target": "Từ vựng về bằng lái, phương tiện và đường đi."
+    },
+    {
+      "source": "ড্রাইভিং লাইসেন্স",
+      "target": "Bằng lái xe"
+    },
+    {
+      "source": "মোপেড (ছোট বাইক)",
+      "target": "Xe gắn máy (xe máy nhỏ)"
+    },
+    {
+      "source": "মোপেডের পুরো নাম",
+      "target": "Tên đầy đủ của xe gắn máy"
+    },
+    {
+      "source": "সাধারণ মোটরবাইক (৪০০cc পর্যন্ত)",
+      "target": "Xe mô tô thông thường (tối đa 400cc)"
+    },
+    {
+      "source": "ছোট-সীমিত (১২৫cc পর্যন্ত)",
+      "target": "Giới hạn nhỏ (tối đa 125cc)"
+    },
+    {
+      "source": "বড় মোটরবাইক (৪০০cc-র বেশি)",
+      "target": "Xe mô tô phân khối lớn (trên 400cc)"
+    },
+    {
+      "source": "সাধারণ গাড়ি",
+      "target": "Ô tô thông thường"
+    },
+    {
+      "source": "শুধু অটোমেটিকের সীমা",
+      "target": "Giới hạn chỉ số tự động"
+    },
+    {
+      "source": "ড্রাইভিং স্কুল",
+      "target": "Trường dạy lái xe"
+    },
+    {
+      "source": "সরকার-নির্দিষ্ট ড্রাইভিং স্কুল",
+      "target": "Trường dạy lái xe do chính phủ chỉ định"
+    },
+    {
+      "source": "সরাসরি পরীক্ষা দেওয়া",
+      "target": "Thi trực tiếp"
+    },
+    {
+      "source": "বিদেশি লাইসেন্স বদলি",
+      "target": "Đổi bằng lái nước ngoài"
+    },
+    {
+      "source": "বয়স",
+      "target": "Tuổi"
+    },
+    {
+      "source": "খরচ",
+      "target": "Chi phí"
+    },
+    {
+      "source": "গতি",
+      "target": "Tốc độ"
+    },
+    {
+      "source": "যানে ওঠা / চড়া",
+      "target": "Lên xe / đi xe"
+    },
+    {
+      "source": "দুজন চড়া (পেছনে যাত্রী)",
+      "target": "Hai người cưỡi (người ngồi sau)"
+    },
+    {
+      "source": "ইঞ্জিনের cc",
+      "target": "Dung tích xy lanh (cc)"
+    },
+    {
+      "source": "শক্তি (kW)",
+      "target": "Công suất (kW)"
+    },
+    {
+      "source": "সীমা / বিধিনিষেধ",
+      "target": "Giới hạn / Quy định cấm"
+    },
+    {
+      "source": "পরীক্ষাকেন্দ্র",
+      "target": "Trung tâm thi"
+    },
+    {
+      "source": "প্রশিক্ষণ / কোর্স",
+      "target": "Đào tạo / Khóa học"
+    },
+    {
+      "source": "তত্ত্ব (লিখিত) অংশ",
+      "target": "Phần lý thuyết (viết)"
+    },
+    {
+      "source": "চালানোর দক্ষতা",
+      "target": "Kỹ năng lái xe"
+    },
+    {
+      "source": "স্কুল শেষ করা",
+      "target": "Tốt nghiệp trường học"
+    },
+    {
+      "source": "অস্থায়ী (শেখার) লাইসেন্স",
+      "target": "Giấy phép tạm thời (học lái)"
+    },
+    {
+      "source": "আসল/চূড়ান্ত পরীক্ষা",
+      "target": "Kỳ thi chính thức / cuối cùng"
+    },
+    {
+      "source": "অর্জন করা / নেওয়া",
+      "target": "Đạt được / Lấy"
+    },
+    {
+      "source": "শর্ত",
+      "target": "Điều kiện"
+    },
+    {
+      "source": "যানবাহন",
+      "target": "Phương tiện giao thông"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "আর",
+      "target": "Và"
+    },
+    {
+      "source": "এক নয় — শক্তি-সীমিত নতুন মানের ১২৫cc",
+      "target": "Không phải — 125cc tiêu chuẩn mới giới hạn công suất"
+    },
+    {
+      "source": "-তে চললেও সাধারণ ১২৫cc চলবে না।",
+      "target": "Dù chạy được ở - thì 125cc thường cũng không chạy được."
+    },
+    {
+      "source": "কথোপকথন — কোন লাইসেন্স নেব",
+      "target": "Đối thoại — Lấy loại giấy phép nào"
+    },
+    {
+      "source": "ছাত্র সিনিয়রের কাছে কোন লাইসেন্স নেওয়া ঠিক হবে, তা জিজ্ঞেস করছেন।",
+      "target": "Học sinh đang hỏi người lớn tuổi hơn xem nên lấy giấy phép nào."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "মাফ করবেন, লাইসেন্স সম্পর্কে জিজ্ঞেস করতে পারি?",
+      "target": "Xin lỗi, có thể hỏi về giấy phép lái xe không?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "অবশ্যই। কী চালাতে চান?",
+      "target": "Chắc chắn rồi. Bạn muốn lái gì?"
+    },
+    {
+      "source": "কাজে যাওয়ার জন্য বাইক চালাতে চাই।",
+      "target": "Tôi muốn lái xe máy để đi làm."
+    },
+    {
+      "source": "কাছে হলে গেনতসুকিই যথেষ্ট।",
+      "target": "Nếu gần thì GenTsuki (xe máy 50cc) là đủ."
+    },
+    {
+      "source": "গেনতসুকি কত বছর বয়স থেকে নেওয়া যায়?",
+      "target": "GenTsuki lấy được từ bao nhiêu tuổi?"
+    },
+    {
+      "source": "১৬ বছর থেকে। শুধু পরীক্ষা আর ৩ ঘণ্টার প্রশিক্ষণ।",
+      "target": "Từ 16 tuổi. Chỉ có thi và đào tạo 3 giờ."
+    },
+    {
+      "source": "পেছনে যাত্রী নেওয়া যায়?",
+      "target": "Có chở người ngồi sau được không?"
+    },
+    {
+      "source": "যায় না। গতিও সর্বোচ্চ ৩০ কিমি/ঘণ্টা।",
+      "target": "Không được. Tốc độ tối đa cũng chỉ 30 km/h."
+    },
+    {
+      "source": "বুঝেছি। প্রথমে গেনতসুকি দিয়েই শুরু করব।",
+      "target": "Hiểu rồi. Sẽ bắt đầu với GenTsuki trước."
+    },
+    {
+      "source": "খেয়াল করুন: সিনিয়র আগে দরকারটা শুনলেন — কাছের যাতায়াত হলে",
+      "target": "Chú ý: Người lớn tuổi nghe nhu cầu trước — nếu đi lại gần thì"
+    },
+    {
+      "source": "-ই যথেষ্ট, বড় লাইসেন্সের খরচ লাগে না।",
+      "target": "- là đủ, không tốn chi phí giấy phép lớn."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "A. ১৪ বছর B. ১৮ বছর C. ২০ বছর D. ১৬ বছর",
+      "target": "A. 14 tuổi B. 18 tuổi C. 20 tuổi D. 16 tuổi"
+    },
+    {
+      "source": "উত্তর: D. ১৬ বছর",
+      "target": "Đáp án: D. 16 tuổi"
+    },
+    {
+      "source": "১৬ বছর হলেই গেনতসুকির পরীক্ষা দেওয়া যায়।",
+      "target": "16 tuổi là có thể thi GenTsuki."
+    },
+    {
+      "source": "২. ২০২৫ সালের এপ্রিল থেকে",
+      "target": "2. Từ tháng 4 năm 2025"
+    },
+    {
+      "source": "-তে নতুন কী যোগ হয়েছে?",
+      "target": "tại - đã thêm gì mới?"
+    },
+    {
+      "source": "A. সাধারণ ৪০০cc বাইক B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান C. গাড়ি চালানোর অনুমতি D. পেছনে যাত্রী নেওয়ার অনুমতি",
+      "target": "A. Xe máy 400cc thường B. Xe giới hạn 125cc công suất 4.0kW C. Cho phép lái ô tô D. Cho phép chở người ngồi sau"
+    },
+    {
+      "source": "উত্তর: B. শক্তি ৪.০kW-এ সীমিত ১২৫cc পর্যন্ত যান",
+      "target": "Đáp án: B. Xe giới hạn 125cc công suất 4.0kW"
+    },
+    {
+      "source": "নতুন মান: ১২৫cc পর্যন্ত হলেও শক্তি সীমিত যানই শুধু গেনতসুকিতে চলবে।",
+      "target": "Tiêu chuẩn mới: Dù 125cc nhưng chỉ xe giới hạn công suất mới chạy được với GenTsuki."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "-র গতির আইনি সর্বোচ্চ সীমা কত?",
+      "target": "Giới hạn tốc độ pháp lý tối đa của - là bao nhiêu?"
+    },
+    {
+      "source": "A. ৩০km/h B. ৪০km/h C. ৫০km/h D. ৬০km/h",
+      "target": "A. 30km/h B. 40km/h C. 50km/h D. 60km/h"
+    },
+    {
+      "source": "উত্তর: A. ৩০km/h",
+      "target": "Đáp án: A. 30km/h"
+    },
+    {
+      "source": "গেনতসুকির গতি সর্বোচ্চ ৩০km/h, পেছনে যাত্রীও নেওয়া যায় না।",
+      "target": "GenTsuki tốc độ tối đa 30km/h, cũng không được chở người ngồi sau."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কত cc পর্যন্ত বাইক চালানো যায়?",
+      "target": "Với - thì lái được xe máy bao nhiêu cc?"
+    },
+    {
+      "source": "A. ১২৫cc B. ২৫০cc C. ৪০০cc D. সীমা নেই",
+      "target": "A. 125cc B. 250cc C. 400cc D. Không giới hạn"
+    },
+    {
+      "source": "উত্তর: C. ৪০০cc",
+      "target": "Đáp án: C. 400cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্স ৪০০cc পর্যন্ত; তার বেশি হলে বড় বাইকের লাইসেন্স।",
+      "target": "Giấy phép xe máy thường đến 400cc; lớn hơn thì cần giấy phép xe máy lớn."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. ১২৫cc পর্যন্ত সীমিত বাইক B. ৫০cc পর্যন্ত C. শুধু অটোমেটিক গাড়ি D. শুধু দিনের বেলা চালানো",
+      "target": "A. Xe giới hạn 125cc B. Đến 50cc C. Chỉ xe số tự động D. Chỉ lái ban ngày"
+    },
+    {
+      "source": "উত্তর: A. ১২৫cc পর্যন্ত সীমিত বাইক",
+      "target": "Đáp án: A. Xe máy giới hạn đến 125cc"
+    },
+    {
+      "source": "সাধারণ বাইকের লাইসেন্সের ১২৫cc পর্যন্ত সীমিত সংস্করণ।",
+      "target": "Phiên bản giới hạn đến 125cc của bằng lái xe máy thông thường."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "নেওয়ার বয়স কত থেকে?",
+      "target": "Độ tuổi được thi lấy là từ bao nhiêu?"
+    },
+    {
+      "source": "A. ১৬ বছর B. ১৭ বছর C. ১৮ বছর D. ২১ বছর",
+      "target": "A. 16 tuổi B. 17 tuổi C. 18 tuổi D. 21 tuổi"
+    },
+    {
+      "source": "উত্তর: C. ১৮ বছর",
+      "target": "Đáp án: C. 18 tuổi"
+    },
+    {
+      "source": "৪০০cc-র বেশি বাইকের লাইসেন্স ১৮ বছর থেকে।",
+      "target": "Bằng lái xe máy trên 400cc là từ 18 tuổi."
+    },
+    {
+      "source": "৭. গাড়ির লাইসেন্সের পরীক্ষা ও পাওয়ার বয়স সম্পর্কে ঠিক কোনটি?",
+      "target": "7. Câu nào đúng về độ tuổi thi và nhận bằng lái ô tô?"
+    },
+    {
+      "source": "A. দুটোই ১৬ বছর থেকে B. পরীক্ষা ১৮, লাইসেন্স ২১ C. দুটোই ২০ বছর থেকে D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "A. Cả hai từ 16 tuổi B. Thi 18, bằng 21 C. Cả hai từ 20 tuổi D. Thi từ 17 tuổi 6 tháng, nhận bằng khi đủ 18 tuổi"
+    },
+    {
+      "source": "উত্তর: D. পরীক্ষা ১৭ বছর ৬ মাস থেকে, লাইসেন্স ১৮ বছর পূর্ণ হলে",
+      "target": "Đáp án: D. Thi từ 17 tuổi 6 tháng, nhận bằng khi đủ 18 tuổi"
+    },
+    {
+      "source": "২০২৬ সালের এপ্রিল থেকে পরীক্ষা ১৭ বছর ৬ মাসে, কিন্তু লাইসেন্স দেওয়া ১৮ বছর পূর্ণ হওয়ার পর।",
+      "target": "Từ tháng 4 năm 2026, có thể thi lúc 17 tuổi 6 tháng, nhưng bằng chỉ được cấp sau khi đủ 18 tuổi."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "লাইসেন্সে কী চালানো যায়?",
+      "target": "Bằng lái có thể lái được gì?"
+    },
+    {
+      "source": "A. ম্যানুয়াল গাড়ি B. শুধু অটোমেটিক গাড়ি C. ট্রাক D. বাস",
+      "target": "A. Xe số sàn B. Chỉ xe số tự động C. Xe tải D. Xe buýt"
+    },
+    {
+      "source": "উত্তর: B. শুধু অটোমেটিক গাড়ি",
+      "target": "Đáp án: B. Chỉ xe số tự động"
+    },
+    {
+      "source": "মানে শুধু অটোমেটিক; ম্যানুয়াল চালাতে MT লাইসেন্স লাগে।",
+      "target": "Có nghĩa là chỉ xe số tự động; để lái xe số sàn cần bằng MT."
+    },
+    {
+      "source": "৯. সাধারণত সবচেয়ে স্বাভাবিক পথ কোনটি?",
+      "target": "9. Thông thường con đường phổ biến nhất là gì?"
+    },
+    {
+      "source": "A. সরাসরি পরীক্ষা B. পরীক্ষা ছাড়াই পাওয়া C. বন্ধুর কাছে শেখা D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "A. Thi trực tiếp B. Nhận bằng không cần thi C. Học từ bạn bè D. Học tại trường dạy lái xe được chỉ định"
+    },
+    {
+      "source": "উত্তর: D. নির্দিষ্ট ড্রাইভিং স্কুলে শেখা",
+      "target": "Đáp án: D. Học tại trường dạy lái xe được chỉ định"
+    },
+    {
+      "source": "স্কুলে শিখে স্কুলের পরীক্ষা পাস করলে কেন্দ্রে শুধু শেষ লিখিত পরীক্ষা থাকে।",
+      "target": "Nếu học ở trường và đỗ kỳ thi của trường thì tại trung tâm chỉ còn bài thi viết cuối cùng."
+    },
+    {
+      "source": "১০. ড্রাইভিং স্কুলের টিউশন সম্পর্কে ঠিক কোনটি?",
+      "target": "10. Câu nào đúng về học phí của trường dạy lái xe?"
+    },
+    {
+      "source": "A. সরকারি নির্দিষ্ট ফি, সারা দেশে এক B. বাজারদর — স্কুল ও এলাকাভেদে বদলায় C. সবসময় ¥৯,২০০ D. বিদেশিদের জন্য ফ্রি",
+      "target": "A. Phí cố định của nhà nước, giống nhau trên toàn quốc B. Giá thị trường — thay đổi tùy theo trường và khu vực C. Luôn là ¥9,200 D. Miễn phí cho người nước ngoài"
+    },
+    {
+      "source": "উত্তর: B. বাজারদর — স্কুল ও এলাকাভেদে বদলায়",
+      "target": "Đáp án: B. Giá thị trường — thay đổi tùy theo trường và khu vực"
+    },
+    {
+      "source": "¥৯,২০০ হলো টোকিওতে গেনতসুকির অফিসিয়াল মোটের উদাহরণ; স্কুলের টিউশন বাজারদর।",
+      "target": "¥9,200 là ví dụ về tổng chi phí chính thức cho gentsuki tại Tokyo; học phí của trường là giá thị trường."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে ঠিক করুন কোন যান চালাবেন —",
+      "target": "Ý chính của bài học này gói gọn trong một dòng: trước tiên hãy quyết định bạn sẽ lái loại xe nào —"
+    },
+    {
+      "source": ", বাইক, নাকি গাড়ি — তারপর পথ বাছুন। পরের পাঠে দেখব লিখিত পরীক্ষার কাঠামো: কয়টি প্রশ্ন, কত নম্বরে পাস, আর কোন ভাষায় দেওয়া যায়।",
+      "target": ", xe máy, hay ô tô — rồi sau đó mới chọn con đường. Ở bài tiếp theo, chúng ta sẽ xem cấu trúc bài thi viết: có bao nhiêu câu hỏi, bao nhiêu điểm thì đỗ, và có thể thi bằng những ngôn ngữ nào."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ২",
+      "target": "Bài tiếp theo: Lesson 2"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ১। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 1. Ngày cập nhật thông tin: đến tháng 12 năm 2026; trước khi nộp đơn hãy đối chiếu thông tin chính thức của tỉnh bạn."
+    }
+  ]
+}

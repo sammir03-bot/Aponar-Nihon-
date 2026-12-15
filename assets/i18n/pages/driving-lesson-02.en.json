@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "driving-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (711 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (515 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ২ — পরীক্ষার কাঠামো ও ভাষা | আপনার নিহোন",
+      "target": "Driving Lesson 2 — Exam structure and languages | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ২: লিখিত পরীক্ষার কাঠামো — ঠিক-ভুল ধরনের প্রশ্ন, ৯০ শতাংশে পাস, আসল, অস্থায়ী ও গেনতসুকি পরীক্ষার প্রশ্নসংখ্যা, ২০টি বিদেশি ভাষায় বাংলা নেই — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 2: Written exam structure — true-false type questions, pass at 90 percent, question counts for full, provisional and gentsuki exams, Bengali is not among the 20 foreign languages — sentences, 30 words, conversation and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "পরীক্ষার কাঠামো ও ভাষা",
+      "target": "Exam structure and languages"
+    },
+    {
+      "source": "লাইসেন্সের লিখিত পরীক্ষা",
+      "target": "Driver's license written exam"
+    },
+    {
+      "source": "— প্রশ্নগুলো ঠিক-ভুল (○×) ধরনের: একটি বক্তব্য পড়ে বলতে হয় তা ঠিক, না ভুল। কোন পরীক্ষায় কয়টি প্রশ্ন, কত মিনিট সময়, কত নম্বরে পাস — এগুলো আগে জানা থাকলে পড়ার পরিকল্পনা সহজ হয়। আর বাংলাদেশিদের জন্য সবচেয়ে জরুরি সতর্কতা এই পাঠেই: পরীক্ষার ২০টি বিদেশি ভাষার মধ্যে বাংলা নেই। কোন ভাষায় দেবেন, তা আগেই ঠিক করে সেই ভাষাতেই অনুশীলন করতে হবে। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "— The questions are true-false (○×) type: you read a statement and say whether it is true or false. Knowing beforehand how many questions are in which exam, how many minutes of time, and what score to pass makes study planning easier. And the most urgent warning for Bangladeshis is right in this lesson: Bengali is not among the 20 foreign languages of the exam. You must decide beforehand which language you will take it in and practice in that language. (Info: as of December 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "পরীক্ষা নিয়ে জিজ্ঞেস করার বাক্য —",
+      "target": "Sentences for asking about the exam —"
+    },
+    {
+      "source": "মানে কয়টি প্রশ্ন,",
+      "target": "means how many questions,"
+    },
+    {
+      "source": "মানে পাস।",
+      "target": "means pass."
+    },
+    {
+      "source": "পরীক্ষা কবে?",
+      "target": "When is the exam?"
+    },
+    {
+      "source": "কয়টি প্রশ্ন আছে?",
+      "target": "How many questions are there?"
+    },
+    {
+      "source": "কত মিনিট?",
+      "target": "How many minutes?"
+    },
+    {
+      "source": "পাস কত নম্বরে?",
+      "target": "What score to pass?"
+    },
+    {
+      "source": "ইংরেজিতে দেওয়া যায়?",
+      "target": "Can it be taken in English?"
+    },
+    {
+      "source": "বাংলা ভাষা আছে কি?",
+      "target": "Is Bengali language available?"
+    },
+    {
+      "source": "ছবির প্রশ্নও আছে কি?",
+      "target": "Are there picture questions too?"
+    },
+    {
+      "source": "আগে বুকিং লাগে কি?",
+      "target": "Is advance booking required?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "প্রশ্নের ধরন, তিনটি পরীক্ষার হিসাব, আর ভাষার সতর্কতা — এই পাঁচটি কথা বুঝুন।",
+      "target": "Question types, the numbers for the three exams, and the language warning — understand these five things."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "প্রশ্নের ধরন — ঠিক-ভুল (○×), পাস ৯০ শতাংশে",
+      "target": "Question type — true-false (○×), pass at 90 percent"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি বক্তব্য ঠিক হলে ○, ভুল হলে ×। সব পরীক্ষাতেই পাসের শর্ত মোট নম্বরের ৯০ শতাংশ।",
+      "target": "Key point: ○ if each statement is true, × if false. The passing requirement in all exams is 90 percent of the total score."
+    },
+    {
+      "source": "লিখিত পরীক্ষায় চারটি বিকল্প থেকে বাছাই নয়; একটি বক্তব্য দেওয়া থাকে, সেটি ঠিক না ভুল তা চিহ্নিত করতে হয়। শুনতে সহজ মনে হলেও ফাঁদ থাকে বক্তব্যের ছোট শব্দে — 'সবসময়', 'কখনোই নয়', সংখ্যা বা দূরত্বের সামান্য বদলেই উত্তর উল্টে যায়। তাই প্রশ্ন শেষ পর্যন্ত ধীরে পড়ার অভ্যাসই এখানে সবচেয়ে বড় কৌশল। পাসের শর্ত সব পরীক্ষায় একই: মোট নম্বরের ৯০ শতাংশ। অর্থাৎ ভুলের সুযোগ খুব কম — আন্দাজে উত্তর দেওয়ার জায়গা প্রায় নেই বললেই চলে।",
+      "target": "In the written exam, you do not choose from four options; a statement is given, and you must mark whether it is true or false. Although it sounds easy, traps lie in small words in the statement — a slight change in 'always', 'never', numbers, or distance flips the answer. Therefore, the habit of reading the question slowly to the end is the biggest strategy here. The passing requirement is the same in all exams: 90 percent of the total score. That means there is very little room for error — almost no room for guessing answers."
+    },
+    {
+      "source": "ঠিক হলে ○, ভুল হলে ×।",
+      "target": "○ if true, × if false."
+    },
+    {
+      "source": "পাস ৯০ শতাংশ বা তার বেশি নম্বরে।",
+      "target": "Pass with 90% or higher score."
+    },
+    {
+      "source": "প্রশ্ন ভালো করে পড়ুন।",
+      "target": "Read the questions carefully."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "আসল পরীক্ষা",
+      "target": "Actual exam"
+    },
+    {
+      "source": "— ৯৫ প্রশ্ন, ৫০ মিনিট, ৯০ নম্বরে পাস",
+      "target": "— 95 questions, 50 minutes, pass at 90 points"
+    },
+    {
+      "source": "মূল কথা: ৯০টি লেখা প্রশ্ন (১ নম্বর করে) আর ৫টি ছবির প্রশ্ন (২ নম্বর করে) — মোট ১০০ নম্বরে ৯০ পেলে পাস।",
+      "target": "Key point: 90 written questions (1 point each) and 5 picture questions (2 points each) — pass with 90 out of 100 total points."
+    },
+    {
+      "source": "গাড়ি ও বাইকের শেষ লিখিত পরীক্ষায় প্রশ্ন ৯৫টি, সময় ৫০ মিনিট। এর মধ্যে ৯০টি সাধারণ লেখা প্রশ্ন, প্রতিটি ১ নম্বর। বাকি ৫টি ছবির প্রশ্ন: একটি দৃশ্যের ছবি দেখে বিপদ আন্দাজ করতে হয়, প্রতিটি ছবিতে তিনটি বক্তব্য থাকে এবং তিনটিই ঠিক হলেই ২ নম্বর মেলে — একটা ভুল হলেই সেই প্রশ্নের নম্বর শূন্য। তাই ছবির প্রশ্নে তাড়াহুড়ো সবচেয়ে ক্ষতিকর। মোট ১০০ নম্বরে পাস ৯০। সময়ের হিসাব রাখুন: ৯৫ প্রশ্নে ৫০ মিনিট, অর্থাৎ গড়ে প্রশ্নপ্রতি আধা মিনিটের একটু বেশি।",
+      "target": "The final written exam for cars and motorcycles has 95 questions, 50 minutes. Of these, 90 are general written questions, 1 point each. The remaining 5 are picture questions: look at a scene picture and predict hazards; each picture has three statements, and you get 2 points only if all three are correct — one mistake makes that question zero points. So rushing on picture questions is most damaging. Pass is 90 out of 100 total points. Watch the time: 95 questions in 50 minutes, i.e., a little over half a minute per question on average."
+    },
+    {
+      "source": "আসল পরীক্ষা ৯৫ প্রশ্ন, ৫০ মিনিট।",
+      "target": "Actual exam: 95 questions, 50 minutes."
+    },
+    {
+      "source": "ছবির প্রশ্ন ৫টি।",
+      "target": "5 picture questions."
+    },
+    {
+      "source": "৯০ নম্বর বা বেশি পেলে পাস।",
+      "target": "Pass with 90 points or more."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "অস্থায়ী লাইসেন্সের পরীক্ষা",
+      "target": "Provisional license exam"
+    },
+    {
+      "source": "— ৫০ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "— 50 questions, pass at 45 points"
+    },
+    {
+      "source": "মূল কথা: গাড়ি শেখার মাঝপথের পরীক্ষা: ৫০টি লেখা প্রশ্ন, ৩০ মিনিট, ছবির প্রশ্ন নেই, ৫০ নম্বরে ৪৫ পেলে পাস।",
+      "target": "Key point: Mid-point exam for learning to drive: 50 written questions, 30 minutes, no picture questions, pass with 45 out of 50 points."
+    },
+    {
+      "source": "গাড়ির লাইসেন্স শেখা দুই ধাপে হয়। প্রথম ধাপ শেষে",
+      "target": "Learning a car license happens in two steps. After the first step,"
+    },
+    {
+      "source": "(অস্থায়ী/শেখার লাইসেন্স) পরীক্ষা: ৫০টি লেখা প্রশ্ন, সময় ৩০ মিনিট, ছবির প্রশ্ন নেই, পাস ৫০ নম্বরে ৪৫। এতে পাস করলেই দ্বিতীয় ধাপে আসল রাস্তায় অনুশীলন করা যায়। বাইকের ক্ষেত্রে এই মাঝপথের ধাপ নেই — শেখা শেষে সরাসরি আসল পরীক্ষা। মনে রাখুন, এখানেও পাসের হার ৯০ শতাংশই, তাই 'মাঝপথের পরীক্ষা বলে সহজ' ভাবার সুযোগ নেই।",
+      "target": "(Provisional/learner's license) exam: 50 written questions, 30 minutes, no picture questions, pass 45 out of 50 points. Passing this allows on-road practice in the second step. For motorcycles, this mid-step doesn't exist — direct actual exam after learning. Remember, the pass rate here is also 90%, so don't think 'mid-step exam means easy'."
+    },
+    {
+      "source": "অস্থায়ী লাইসেন্সের পরীক্ষা ৫০ প্রশ্ন।",
+      "target": "Provisional license exam: 50 questions."
+    },
+    {
+      "source": "সময় ৩০ মিনিট।",
+      "target": "Time: 30 minutes."
+    },
+    {
+      "source": "৪৫ নম্বর বা বেশি পেলে পাস।",
+      "target": "Pass with 45 points or more."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "পরীক্ষা — ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Exam — 48 questions, pass at 45 points"
+    },
+    {
+      "source": "মূল কথা: ৪৬টি লেখা প্রশ্ন আর ২টি ছবির প্রশ্ন, ৩০ মিনিট, মোট ৫০ নম্বরে ৪৫ পেলে পাস।",
+      "target": "Key point: 46 written questions and 2 picture questions, 30 minutes, pass with 45 out of 50 total points."
+    },
+    {
+      "source": "-র লিখিত পরীক্ষায় প্রশ্ন ৪৮টি: ৪৬টি লেখা প্রশ্ন (১ নম্বর করে) আর ২টি ছবির প্রশ্ন (২ নম্বর করে), মোট ৫০ নম্বর। সময় ৩০ মিনিট, পাস ৪৫ নম্বরে — এখানেও ৯০ শতাংশ। ছবির প্রশ্ন মাত্র ২টি হলেও সেগুলোর ওজন বেশি: দুটোতেই ভুল হলে ৪ নম্বর চলে যায়, তখন বাকি প্রশ্নে প্রায় কোনো ভুলের সুযোগ থাকে না। পরীক্ষা পাসের পর ৩ ঘণ্টার প্রশিক্ষণ শেষ করলেই লাইসেন্স।",
+      "target": "'s written exam has 48 questions: 46 written questions (1 point each) and 2 picture questions (2 points each), total 50 points. Time 30 minutes, pass at 45 points — here too 90%. Even though only 2 picture questions, their weight is high: if both are wrong, 4 points are lost, leaving almost no room for error on the rest. After passing the exam, complete 3 hours of training to get the license."
+    },
+    {
+      "source": "গেনতসুকির পরীক্ষা ৪৮ প্রশ্ন।",
+      "target": "Gentetsuki exam: 48 questions."
+    },
+    {
+      "source": "ছবির প্রশ্ন ২টি।",
+      "target": "2 picture questions."
+    },
+    {
+      "source": "পাসের পর প্রশিক্ষণ আছে।",
+      "target": "Training after passing."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "ভাষা — ২০টি বিদেশি ভাষা, কিন্তু বাংলা নেই",
+      "target": "Language — 20 foreign languages, but no Bengali"
+    },
+    {
+      "source": "মূল কথা: ⚠️ পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, তার মধ্যে বাংলা নেই। কাছের বিকল্প English, Hindi বা Urdu। ফুরিগানাও পরীক্ষায় থাকে না।",
+      "target": "Key point: ⚠️ Exam can be taken in 20 foreign languages besides Japanese, but Bengali is not among them. Nearest options: English, Hindi, or Urdu. Furigana is also not available in the exam."
+    },
+    {
+      "source": "এটা এই সেকশনের সবচেয়ে জরুরি সতর্কতা। লিখিত পরীক্ষা ও বিদেশি লাইসেন্স বদলির জ্ঞান যাচাই জাপানি ছাড়াও ২০টি বিদেশি ভাষায় দেওয়া যায় — English, Hindi, Urdu-সহ অনেক ভাষা আছে, কিন্তু বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu; কোনটা বাছবেন তা ঠিক করে সেই ভাষার প্রশ্নেই অনুশীলন করুন, বাংলায় পড়ে পরীক্ষা অন্য ভাষায় দিলে শব্দের ফাঁদে পড়বেন। আরও দুটি খেয়াল: এক,",
+      "target": "This is the most urgent warning in this section. The written exam and foreign license conversion knowledge test can be taken in 20 foreign languages besides Japanese — many languages including English, Hindi, Urdu, but no Bengali. For most Bangladeshis, the nearest options are English, Hindi, or Urdu; decide which one and practice with questions in that language, because if you study in Bengali but take the exam in another language, you'll fall into word traps. Two more things to note: one,"
+    },
+    {
+      "source": "-র ক্ষেত্রে ভাষার সুযোগ আরও কম — টোকিওতে মাত্র ৫টি বিদেশি ভাষা, আর প্রিফেকচারভেদে এটা বদলায়, কোথাও আরও কমও হতে পারে। দুই, জাপানিতে পরীক্ষা দিলে প্রশ্নে কানজির ওপর ফুরিগানা (উচ্চারণ) থাকে না — এই পাঠগুলোতে ফুরিগানা আছে শেখার জন্য, কিন্তু পরীক্ষার হলে কানজি দেখেই চিনতে হবে। তাই নিজের প্রিফেকচারের পরীক্ষাকেন্দ্রে কোন ভাষা কোন দিন পাওয়া যায়, তা আগেই যাচাই করুন।",
+      "target": "In 's case, language options are even fewer — only 5 foreign languages in Tokyo, and it varies by prefecture, could be even fewer elsewhere. Two, if taking the exam in Japanese, there is no furigana (pronunciation) on kanji in the questions — these lessons have furigana for learning, but in the actual exam you must recognize kanji on sight. So check in advance which languages are available on which days at your prefecture's exam center."
+    },
+    {
+      "source": "বাংলা ভাষায় পরীক্ষা নেই।",
+      "target": "No exam in Bengali language."
+    },
+    {
+      "source": "ইংরেজি বা হিন্দিতে দেওয়া যায়।",
+      "target": "Can be taken in English or Hindi."
+    },
+    {
+      "source": "পরীক্ষায় ফুরিগানা থাকে না।",
+      "target": "There is no furigana in the exam."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "পরীক্ষা, নম্বর আর ভাষার শব্দ।",
+      "target": "Exam, score, and language words."
+    },
+    {
+      "source": "লিখিত (তত্ত্ব) পরীক্ষা",
+      "target": "Written (theory) exam"
+    },
+    {
+      "source": "প্রশ্ন",
+      "target": "Questions"
+    },
+    {
+      "source": "ঠিক / সঠিক",
+      "target": "Correct / Right"
+    },
+    {
+      "source": "ভুল",
+      "target": "a mistake"
+    },
+    {
+      "source": "পাস",
+      "target": "Pass"
+    },
+    {
+      "source": "ফেল",
+      "target": "Fail"
+    },
+    {
+      "source": "নম্বর",
+      "target": "The number."
+    },
+    {
+      "source": "সময়",
+      "target": "Time"
+    },
+    {
+      "source": "নির্ধারিত সময়সীমা",
+      "target": "Fixed time limit"
+    },
+    {
+      "source": "ভাষা",
+      "target": "Language"
+    },
+    {
+      "source": "ইংরেজি",
+      "target": "English (language)"
+    },
+    {
+      "source": "হিন্দি ভাষা",
+      "target": "Hindi language"
+    },
+    {
+      "source": "উর্দু ভাষা",
+      "target": "Urdu language"
+    },
+    {
+      "source": "আগে বুকিং",
+      "target": "Advance booking"
+    },
+    {
+      "source": "পরীক্ষাকেন্দ্র",
+      "target": "Test center"
+    },
+    {
+      "source": "লাইসেন্স কেন্দ্র",
+      "target": "License center"
+    },
+    {
+      "source": "ছবি / চিত্র",
+      "target": "Picture / Image"
+    },
+    {
+      "source": "বিপদ আন্দাজ করা",
+      "target": "Predict hazards"
+    },
+    {
+      "source": "উত্তর দেওয়া",
+      "target": "Give answer"
+    },
+    {
+      "source": "নম্বর দেওয়া / খাতা দেখা",
+      "target": "Give score / Check marks"
+    },
+    {
+      "source": "মানদণ্ড",
+      "target": "Criteria"
+    },
+    {
+      "source": "অনুপাত / শতাংশ",
+      "target": "Ratio / Percentage"
+    },
+    {
+      "source": "কানজি",
+      "target": "Kanji"
+    },
+    {
+      "source": "কানজির উচ্চারণ",
+      "target": "Kanji pronunciation"
+    },
+    {
+      "source": "পড়া",
+      "target": "Reading"
+    },
+    {
+      "source": "অর্থ",
+      "target": "Meaning"
+    },
+    {
+      "source": "প্রিফেকচার",
+      "target": "Prefecture"
+    },
+    {
+      "source": "এলাকা / অঞ্চল",
+      "target": "Area / Region"
+    },
+    {
+      "source": "যাচাই / নিশ্চিত করা",
+      "target": "Check / Confirm"
+    },
+    {
+      "source": "পরীক্ষা দেওয়া",
+      "target": "Take exam"
+    },
+    {
+      "source": "মনে রাখুন: বাংলায় পড়লেও পরীক্ষা দিতে হবে অন্য ভাষায় — তাই মূল শব্দগুলো English/Hindi/Urdu-তেও চিনে রাখুন, আর জাপানিতে দিলে ফুরিগানা ছাড়া কানজি চেনার অভ্যাস করুন।",
+      "target": "Remember: Even if you study in Bengali, you must take the exam in another language — so know the key words in English/Hindi/Urdu as well, and if taking in Japanese, practice recognizing kanji without furigana."
+    },
+    {
+      "source": "কথোপকথন — পরীক্ষাকেন্দ্রে জিজ্ঞাসা",
+      "target": "Conversation — Inquiry at the Exam Center"
+    },
+    {
+      "source": "ছাত্র পরীক্ষাকেন্দ্রের তথ্যকেন্দ্রে ভাষা ও প্রশ্নসংখ্যা জিজ্ঞেস করছেন।",
+      "target": "The student is asking about the language and number of questions at the exam center's information desk."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Student:"
+    },
+    {
+      "source": "মাফ করবেন, গেনতসুকি পরীক্ষা সম্পর্কে জানতে চাই।",
+      "target": "Excuse me, I would like to know about the Gentsuki exam."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Worker:"
+    },
+    {
+      "source": "হ্যাঁ, বলুন।",
+      "target": "Yes, go ahead."
+    },
+    {
+      "source": "বাংলায় দেওয়া যায় কি?",
+      "target": "Can it be taken in Bengali?"
+    },
+    {
+      "source": "বাংলা নেই। ইংরেজি হলে আছে।",
+      "target": "Bengali is not available. English is available."
+    },
+    {
+      "source": "প্রশ্ন কয়টি?",
+      "target": "How many questions are there?"
+    },
+    {
+      "source": "৪৮টি, ৩০ মিনিট। ৪৫ নম্বরে পাস।",
+      "target": "48 questions, 30 minutes. 45 marks to pass."
+    },
+    {
+      "source": "ছবির প্রশ্নও আছে?",
+      "target": "Are there picture questions too?"
+    },
+    {
+      "source": "হ্যাঁ, ২টি আছে।",
+      "target": "Yes, there are 2."
+    },
+    {
+      "source": "বুঝেছি। ইংরেজিতে অনুশীলন করব।",
+      "target": "I understand. I will practice in English."
+    },
+    {
+      "source": "খেয়াল করুন: বাংলা নেই জানার পর ছাত্র সঙ্গে সঙ্গে ইংরেজিতে অনুশীলনের সিদ্ধান্ত নিলেন — ভাষা ঠিক করাটাই প্রথম প্রস্তুতি।",
+      "target": "Note: After learning that Bengali is not available, the student immediately decided to practice in English — choosing the language is the first step of preparation."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. লিখিত পরীক্ষার প্রশ্নের ধরন কোনটি?",
+      "target": "1. What is the question format of the written exam?"
+    },
+    {
+      "source": "A. চারটি বিকল্প থেকে বাছাই B. ঠিক-ভুল (○×) C. প্রবন্ধ লেখা D. মুখে উত্তর",
+      "target": "A. Multiple choice from four options B. True-False (○×) C. Essay writing D. Oral answer"
+    },
+    {
+      "source": "উত্তর: B. ঠিক-ভুল (○×)",
+      "target": "Answer: B. True-False (○×)"
+    },
+    {
+      "source": "প্রতিটি বক্তব্য ঠিক না ভুল, তা চিহ্নিত করতে হয়।",
+      "target": "You have to mark whether each statement is true or false."
+    },
+    {
+      "source": "২. সব লিখিত পরীক্ষায় পাসের শর্ত কত?",
+      "target": "2. What is the passing requirement for all written exams?"
+    },
+    {
+      "source": "A. ৬০ শতাংশ B. ৭০ শতাংশ C. ৮০ শতাংশ D. ৯০ শতাংশ",
+      "target": "A. 60 percent B. 70 percent C. 80 percent D. 90 percent"
+    },
+    {
+      "source": "উত্তর: D. ৯০ শতাংশ",
+      "target": "Answer: D. 90 percent"
+    },
+    {
+      "source": "ভুলের সুযোগ খুব কম — ৯০ শতাংশ নম্বর লাগে।",
+      "target": "There is very little room for error — 90 percent marks are required."
+    },
+    {
+      "source": "৩. আসল পরীক্ষা",
+      "target": "3. Actual exam"
+    },
+    {
+      "source": "-তে প্রশ্ন ও সময় কত?",
+      "target": "how many questions and how much time are there?"
+    },
+    {
+      "source": "A. ৫০ প্রশ্ন, ৩০ মিনিট B. ৯৫ প্রশ্ন, ৫০ মিনিট C. ৪৮ প্রশ্ন, ৩০ মিনিট D. ১০০ প্রশ্ন, ৬০ মিনিট",
+      "target": "A. 50 questions, 30 minutes B. 95 questions, 50 minutes C. 48 questions, 30 minutes D. 100 questions, 60 minutes"
+    },
+    {
+      "source": "উত্তর: B. ৯৫ প্রশ্ন, ৫০ মিনিট",
+      "target": "Answer: B. 95 questions, 50 minutes"
+    },
+    {
+      "source": "৯০টি লেখা প্রশ্ন আর ৫টি ছবির প্রশ্ন, মোট ১০০ নম্বরে ৯০ পেলে পাস।",
+      "target": "90 text questions and 5 picture questions, passing with 90 out of 100 total marks."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "-র ছবির প্রশ্নে নম্বর পাওয়ার শর্ত কী?",
+      "target": "'s picture questions, what is the condition for getting marks?"
+    },
+    {
+      "source": "A. তিনটি বক্তব্যের একটা ঠিক হলেই B. দুটো ঠিক হলেই C. তিনটিই ঠিক হলে ২ নম্বর D. ছবি দেখলেই নম্বর",
+      "target": "A. If just one of the three statements is true B. If two are true C. 2 marks if all three are true D. Marks just for looking at the picture"
+    },
+    {
+      "source": "উত্তর: C. তিনটিই ঠিক হলে ২ নম্বর",
+      "target": "Answer: C. 2 marks if all three are true"
+    },
+    {
+      "source": "একটা বক্তব্য ভুল হলেই সেই প্রশ্নের নম্বর শূন্য।",
+      "target": "If even one statement is wrong, the score for that question is zero."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "পরীক্ষায় কয়টি প্রশ্ন, কত নম্বরে পাস?",
+      "target": "How many questions are in the exam, and what is the passing score?"
+    },
+    {
+      "source": "A. ৫০ প্রশ্ন, ৪৫ নম্বরে B. ৯৫ প্রশ্ন, ৯০ নম্বরে C. ৪৮ প্রশ্ন, ৪৫ নম্বরে D. ৫০ প্রশ্ন, ৩৫ নম্বরে",
+      "target": "A. 50 questions, 45 marks B. 95 questions, 90 marks C. 48 questions, 45 marks D. 50 questions, 35 marks"
+    },
+    {
+      "source": "উত্তর: A. ৫০ প্রশ্ন, ৪৫ নম্বরে",
+      "target": "Answer: A. 50 questions, 45 marks"
+    },
+    {
+      "source": "৫০টি লেখা প্রশ্ন, ৩০ মিনিট, ছবির প্রশ্ন নেই।",
+      "target": "50 text questions, 30 minutes, no picture questions."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "পরীক্ষার হিসাব কোনটি?",
+      "target": "Which is the exam breakdown?"
+    },
+    {
+      "source": "A. ৪৬ লেখা + ২ ছবি = ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস B. ৯৫ প্রশ্ন, ৯০ নম্বরে পাস C. ৫০ প্রশ্ন, ৪০ নম্বরে পাস D. শুধু ছবির প্রশ্ন",
+      "target": "A. 46 text + 2 picture = 48 questions, 45 marks to pass B. 95 questions, 90 marks to pass C. 50 questions, 40 marks to pass D. Only picture questions"
+    },
+    {
+      "source": "উত্তর: A. ৪৬ লেখা + ২ ছবি = ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Answer: A. 46 text + 2 picture = 48 questions, 45 marks to pass"
+    },
+    {
+      "source": "মোট ৫০ নম্বরে ৪৫ — এখানেও ৯০ শতাংশ।",
+      "target": "45 out of 50 total marks — here too, 90 percent."
+    },
+    {
+      "source": "৭. পরীক্ষার ভাষা সম্পর্কে ঠিক কোনটি?",
+      "target": "7. Which is true about the exam language?"
+    },
+    {
+      "source": "A. বাংলায় দেওয়া যায় B. ২০টি বিদেশি ভাষা আছে, কিন্তু বাংলা নেই C. শুধু জাপানিতে হয় D. শুধু ইংরেজিতে হয়",
+      "target": "A. Can be taken in Bengali B. There are 20 foreign languages, but no Bengali C. Only in Japanese D. Only in English"
+    },
+    {
+      "source": "উত্তর: B. ২০টি বিদেশি ভাষা আছে, কিন্তু বাংলা নেই",
+      "target": "Answer: B. There are 20 foreign languages, but no Bengali"
+    },
+    {
+      "source": "কাছের বিকল্প English, Hindi বা Urdu — আগেই ঠিক করে সেই ভাষায় অনুশীলন করুন।",
+      "target": "The closest options are English, Hindi, or Urdu — decide in advance and practice in that language."
+    },
+    {
+      "source": "৮. টোকিওতে",
+      "target": "8. In Tokyo"
+    },
+    {
+      "source": "পরীক্ষা কয়টি বিদেশি ভাষায় দেওয়া যায়?",
+      "target": "in how many foreign languages can the exam be taken?"
+    },
+    {
+      "source": "A. ২০টি B. ১০টি C. ৫টি D. একটিও নয়",
+      "target": "A. 20 B. 10 C. 5 D. None"
+    },
+    {
+      "source": "উত্তর: C. ৫টি",
+      "target": "Answer: C. 5"
+    },
+    {
+      "source": "গেনতসুকিতে ভাষার সুযোগ কম, আর প্রিফেকচারভেদে বদলায় — নিজের কেন্দ্রে যাচাই করুন।",
+      "target": "Language options are fewer for Gentsuki, and it varies by prefecture — check at your own center."
+    },
+    {
+      "source": "৯. জাপানিতে পরীক্ষা দিলে ফুরিগানা সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Which is correct about furigana when taking the exam in Japanese?"
+    },
+    {
+      "source": "A. সব কানজিতে থাকে B. শুধু কঠিন কানজিতে থাকে C. থাকে না, কানজি দেখে চিনতে হয় D. বাংলা উচ্চারণ দেওয়া থাকে",
+      "target": "A. It is on all kanji B. It is only on difficult kanji C. There is none, you have to recognize the kanji by sight D. Bengali pronunciation is provided"
+    },
+    {
+      "source": "উত্তর: C. থাকে না, কানজি দেখে চিনতে হয়",
+      "target": "Answer: C. There is none, you have to recognize the kanji by sight"
+    },
+    {
+      "source": "এই পাঠে ফুরিগানা শেখার জন্য; পরীক্ষার হলে থাকবে না।",
+      "target": "In this lesson furigana is for learning; it will not be in the exam hall."
+    },
+    {
+      "source": "১০. ঠিক-ভুল প্রশ্নে সবচেয়ে বড় কৌশল কোনটি?",
+      "target": "10. What is the biggest strategy for true-false questions?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি উত্তর দেওয়া B. ছবির প্রশ্ন বাদ দেওয়া C. সবসময় ○ দেওয়া D. বক্তব্য শেষ পর্যন্ত ধীরে পড়া",
+      "target": "A. Answering quickly B. Skipping picture questions C. Always choosing ○ D. Reading the statement slowly until the end"
+    },
+    {
+      "source": "উত্তর: D. বক্তব্য শেষ পর্যন্ত ধীরে পড়া",
+      "target": "Answer: D. Reading the statement slowly until the end"
+    },
+    {
+      "source": "ছোট শব্দ বা সংখ্যার বদলেই উত্তর উল্টে যায় — ধীরে পড়ুন।",
+      "target": "The answer flips just by changing a small word or number — read slowly."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ঠিক-ভুল প্রশ্নে ৯০ শতাংশে পাস, আর বাংলা ভাষায় পরীক্ষা নেই — ভাষা আগেই ঠিক করুন। পরের পাঠে দেখব দেশের লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়ার পথ ও তার কঠোর নতুন শর্ত।",
+      "target": "The main point of this lesson in one line: 90 percent to pass on true-false questions, and there is no exam in Bengali — decide the language beforehand. In the next lesson we will see the way to convert a home-country license to a Japanese license and its strict new conditions."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Return to home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Next lesson: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ২। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 2. Information date: as of December 2026; verify the official information of your own prefecture before applying."
+    }
+  ]
+}

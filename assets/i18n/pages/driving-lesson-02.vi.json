@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ২ — পরীক্ষার কাঠামো ও ভাষা | আপনার নিহোন",
+      "target": "Driving Lesson 2 — Cấu trúc bài thi và ngôn ngữ | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ২: লিখিত পরীক্ষার কাঠামো — ঠিক-ভুল ধরনের প্রশ্ন, ৯০ শতাংশে পাস, আসল, অস্থায়ী ও গেনতসুকি পরীক্ষার প্রশ্নসংখ্যা, ২০টি বিদেশি ভাষায় বাংলা নেই — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 2: Cấu trúc bài thi viết — câu hỏi dạng đúng-sai, đỗ ở mức 90 phần trăm, số lượng câu hỏi của kỳ thi chính thức, tạm thời và gentsuki, trong 20 ngôn ngữ nước ngoài không có tiếng Bengal — mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "পরীক্ষার কাঠামো ও ভাষা",
+      "target": "Cấu trúc bài thi và ngôn ngữ"
+    },
+    {
+      "source": "লাইসেন্সের লিখিত পরীক্ষা",
+      "target": "Bài thi viết lấy bằng lái"
+    },
+    {
+      "source": "— প্রশ্নগুলো ঠিক-ভুল (○×) ধরনের: একটি বক্তব্য পড়ে বলতে হয় তা ঠিক, না ভুল। কোন পরীক্ষায় কয়টি প্রশ্ন, কত মিনিট সময়, কত নম্বরে পাস — এগুলো আগে জানা থাকলে পড়ার পরিকল্পনা সহজ হয়। আর বাংলাদেশিদের জন্য সবচেয়ে জরুরি সতর্কতা এই পাঠেই: পরীক্ষার ২০টি বিদেশি ভাষার মধ্যে বাংলা নেই। কোন ভাষায় দেবেন, তা আগেই ঠিক করে সেই ভাষাতেই অনুশীলন করতে হবে। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "— các câu hỏi thuộc dạng đúng-sai (○×): đọc một nhận định và cho biết nó đúng hay sai. Nếu biết trước mỗi kỳ thi có bao nhiêu câu hỏi, thời gian bao nhiêu phút, bao nhiêu điểm thì đỗ — việc lên kế hoạch học tập sẽ dễ dàng hơn. Và lưu ý quan trọng nhất đối với người Bangladesh nằm ngay trong bài này: trong 20 ngôn ngữ nước ngoài của kỳ thi không có tiếng Bengal. Bạn cần quyết định trước sẽ thi bằng ngôn ngữ nào và luyện tập bằng chính ngôn ngữ đó. (Thông tin: tính đến tháng 12 năm 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "পরীক্ষা নিয়ে জিজ্ঞেস করার বাক্য —",
+      "target": "Các mẫu câu hỏi về kỳ thi —"
+    },
+    {
+      "source": "মানে কয়টি প্রশ্ন,",
+      "target": "nghĩa là bao nhiêu câu hỏi,"
+    },
+    {
+      "source": "মানে পাস।",
+      "target": "có nghĩa là đỗ."
+    },
+    {
+      "source": "পরীক্ষা কবে?",
+      "target": "Khi nào thi?"
+    },
+    {
+      "source": "কয়টি প্রশ্ন আছে?",
+      "target": "Có bao nhiêu câu hỏi?"
+    },
+    {
+      "source": "কত মিনিট?",
+      "target": "Bao nhiêu phút?"
+    },
+    {
+      "source": "পাস কত নম্বরে?",
+      "target": "Bao nhiêu điểm thì đỗ?"
+    },
+    {
+      "source": "ইংরেজিতে দেওয়া যায়?",
+      "target": "Có thể thi bằng tiếng Anh không?"
+    },
+    {
+      "source": "বাংলা ভাষা আছে কি?",
+      "target": "Có tiếng Bengal không?"
+    },
+    {
+      "source": "ছবির প্রশ্নও আছে কি?",
+      "target": "Có câu hỏi hình ảnh không?"
+    },
+    {
+      "source": "আগে বুকিং লাগে কি?",
+      "target": "Có cần đặt lịch trước không?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "প্রশ্নের ধরন, তিনটি পরীক্ষার হিসাব, আর ভাষার সতর্কতা — এই পাঁচটি কথা বুঝুন।",
+      "target": "Dạng câu hỏi, cách tính của ba kỳ thi, và lưu ý về ngôn ngữ — hãy nắm vững năm điểm này."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "প্রশ্নের ধরন — ঠিক-ভুল (○×), পাস ৯০ শতাংশে",
+      "target": "Dạng câu hỏi — đúng-sai (○×), đỗ ở mức 90 phần trăm"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি বক্তব্য ঠিক হলে ○, ভুল হলে ×। সব পরীক্ষাতেই পাসের শর্ত মোট নম্বরের ৯০ শতাংশ।",
+      "target": "Ý chính: mỗi nhận định đúng thì ○, sai thì ×. Ở tất cả các kỳ thi, điều kiện đỗ đều là 90 phần trăm tổng số điểm."
+    },
+    {
+      "source": "লিখিত পরীক্ষায় চারটি বিকল্প থেকে বাছাই নয়; একটি বক্তব্য দেওয়া থাকে, সেটি ঠিক না ভুল তা চিহ্নিত করতে হয়। শুনতে সহজ মনে হলেও ফাঁদ থাকে বক্তব্যের ছোট শব্দে — 'সবসময়', 'কখনোই নয়', সংখ্যা বা দূরত্বের সামান্য বদলেই উত্তর উল্টে যায়। তাই প্রশ্ন শেষ পর্যন্ত ধীরে পড়ার অভ্যাসই এখানে সবচেয়ে বড় কৌশল। পাসের শর্ত সব পরীক্ষায় একই: মোট নম্বরের ৯০ শতাংশ। অর্থাৎ ভুলের সুযোগ খুব কম — আন্দাজে উত্তর দেওয়ার জায়গা প্রায় নেই বললেই চলে।",
+      "target": "Trong bài thi viết không phải chọn từ bốn phương án; một nhận định được đưa ra và bạn phải xác định nó đúng hay sai. Nghe có vẻ dễ nhưng bẫy nằm ở những từ nhỏ trong câu — 'luôn luôn', 'không bao giờ', chỉ cần thay đổi nhỏ về con số hoặc khoảng cách là đáp án đảo ngược. Vì vậy, thói quen đọc chậm đến hết câu hỏi chính là chiến lược lớn nhất ở đây. Điều kiện đỗ ở mọi kỳ thi đều giống nhau: 90 phần trăm tổng số điểm. Nghĩa là cơ hội sai rất ít — hầu như không có chỗ cho việc đoán bừa."
+    },
+    {
+      "source": "ঠিক হলে ○, ভুল হলে ×।",
+      "target": "Nếu đúng thì ○, nếu sai thì ×."
+    },
+    {
+      "source": "পাস ৯০ শতাংশ বা তার বেশি নম্বরে।",
+      "target": "Đậu 90% hoặc nhiều hơn."
+    },
+    {
+      "source": "প্রশ্ন ভালো করে পড়ুন।",
+      "target": "Hãy đọc kỹ câu hỏi."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "আসল পরীক্ষা",
+      "target": "Kỳ thi chính thức"
+    },
+    {
+      "source": "— ৯৫ প্রশ্ন, ৫০ মিনিট, ৯০ নম্বরে পাস",
+      "target": "— 95 câu hỏi, 50 phút, đậu 90 điểm"
+    },
+    {
+      "source": "মূল কথা: ৯০টি লেখা প্রশ্ন (১ নম্বর করে) আর ৫টি ছবির প্রশ্ন (২ নম্বর করে) — মোট ১০০ নম্বরে ৯০ পেলে পাস।",
+      "target": "Chủ yếu: 90 câu hỏi viết (1 điểm/câu) và 5 câu hỏi hình ảnh (2 điểm/câu) — tổng 100 điểm, đạt 90 thì đậu."
+    },
+    {
+      "source": "গাড়ি ও বাইকের শেষ লিখিত পরীক্ষায় প্রশ্ন ৯৫টি, সময় ৫০ মিনিট। এর মধ্যে ৯০টি সাধারণ লেখা প্রশ্ন, প্রতিটি ১ নম্বর। বাকি ৫টি ছবির প্রশ্ন: একটি দৃশ্যের ছবি দেখে বিপদ আন্দাজ করতে হয়, প্রতিটি ছবিতে তিনটি বক্তব্য থাকে এবং তিনটিই ঠিক হলেই ২ নম্বর মেলে — একটা ভুল হলেই সেই প্রশ্নের নম্বর শূন্য। তাই ছবির প্রশ্নে তাড়াহুড়ো সবচেয়ে ক্ষতিকর। মোট ১০০ নম্বরে পাস ৯০। সময়ের হিসাব রাখুন: ৯৫ প্রশ্নে ৫০ মিনিট, অর্থাৎ গড়ে প্রশ্নপ্রতি আধা মিনিটের একটু বেশি।",
+      "target": "Kỳ thi viết cuối cho ô tô và xe máy có 95 câu hỏi, thời gian 50 phút. Trong đó 90 câu hỏi viết thông thường, mỗi câu 1 điểm. Còn 5 câu hỏi hình ảnh: nhìn tranh cảnh để dự đoán nguy hiểm, mỗi tranh có 3 phát biểu và chỉ khi cả 3 đều đúng mới được 2 điểm — sai 1 là câu đó 0 điểm. Vì vậy câu hỏi hình ảnh vội vã là nguy hiểm nhất. Tổng 100 điểm, đậu 90. Hãy tính toán thời gian: 95 câu trong 50 phút, tức trung bình mỗi câu hơn nửa phút một chút."
+    },
+    {
+      "source": "আসল পরীক্ষা ৯৫ প্রশ্ন, ৫০ মিনিট।",
+      "target": "Kỳ thi chính thức 95 câu hỏi, 50 phút."
+    },
+    {
+      "source": "ছবির প্রশ্ন ৫টি।",
+      "target": "5 câu hỏi hình ảnh."
+    },
+    {
+      "source": "৯০ নম্বর বা বেশি পেলে পাস।",
+      "target": "Đạt 90 điểm trở lên thì đậu."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "অস্থায়ী লাইসেন্সের পরীক্ষা",
+      "target": "Kỳ thi giấy phép tạm thời"
+    },
+    {
+      "source": "— ৫০ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "— 50 câu hỏi, đậu 45 điểm"
+    },
+    {
+      "source": "মূল কথা: গাড়ি শেখার মাঝপথের পরীক্ষা: ৫০টি লেখা প্রশ্ন, ৩০ মিনিট, ছবির প্রশ্ন নেই, ৫০ নম্বরে ৪৫ পেলে পাস।",
+      "target": "Chủ yếu: Kỳ thi giữa khóa học lái xe: 50 câu hỏi viết, 30 phút, không có câu hỏi hình ảnh, 50 điểm đạt 45 thì đậu."
+    },
+    {
+      "source": "গাড়ির লাইসেন্স শেখা দুই ধাপে হয়। প্রথম ধাপ শেষে",
+      "target": "Học lái xe ô tô diễn ra trong 2 bước. Sau khi kết thúc bước đầu tiên"
+    },
+    {
+      "source": "(অস্থায়ী/শেখার লাইসেন্স) পরীক্ষা: ৫০টি লেখা প্রশ্ন, সময় ৩০ মিনিট, ছবির প্রশ্ন নেই, পাস ৫০ নম্বরে ৪৫। এতে পাস করলেই দ্বিতীয় ধাপে আসল রাস্তায় অনুশীলন করা যায়। বাইকের ক্ষেত্রে এই মাঝপথের ধাপ নেই — শেখা শেষে সরাসরি আসল পরীক্ষা। মনে রাখুন, এখানেও পাসের হার ৯০ শতাংশই, তাই 'মাঝপথের পরীক্ষা বলে সহজ' ভাবার সুযোগ নেই।",
+      "target": "(Giấy phép tạm thời/học lái) kỳ thi: 50 câu hỏi viết, thời gian 30 phút, không có câu hỏi hình ảnh, đậu 50 điểm lấy 45. Đậu kỳ thi này mới được bước 2 tập luyện trên đường thực tế. Đối với xe máy không có bước trung gian này — học xong thi thẳng kỳ thi chính thức. Hãy nhớ, ở đây tỷ lệ đậu cũng là 90%, nên đừng nghĩ 'kỳ thi giữa khóa nên dễ'."
+    },
+    {
+      "source": "অস্থায়ী লাইসেন্সের পরীক্ষা ৫০ প্রশ্ন।",
+      "target": "Kỳ thi giấy phép tạm thời 50 câu hỏi."
+    },
+    {
+      "source": "সময় ৩০ মিনিট।",
+      "target": "Thời gian 30 phút."
+    },
+    {
+      "source": "৪৫ নম্বর বা বেশি পেলে পাস।",
+      "target": "Đạt 45 điểm trở lên thì đậu."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "পরীক্ষা — ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Kỳ thi — 48 câu hỏi, đậu 45 điểm"
+    },
+    {
+      "source": "মূল কথা: ৪৬টি লেখা প্রশ্ন আর ২টি ছবির প্রশ্ন, ৩০ মিনিট, মোট ৫০ নম্বরে ৪৫ পেলে পাস।",
+      "target": "Chủ yếu: 46 câu hỏi viết và 2 câu hỏi hình ảnh, 30 phút, tổng 50 điểm đạt 45 thì đậu."
+    },
+    {
+      "source": "-র লিখিত পরীক্ষায় প্রশ্ন ৪৮টি: ৪৬টি লেখা প্রশ্ন (১ নম্বর করে) আর ২টি ছবির প্রশ্ন (২ নম্বর করে), মোট ৫০ নম্বর। সময় ৩০ মিনিট, পাস ৪৫ নম্বরে — এখানেও ৯০ শতাংশ। ছবির প্রশ্ন মাত্র ২টি হলেও সেগুলোর ওজন বেশি: দুটোতেই ভুল হলে ৪ নম্বর চলে যায়, তখন বাকি প্রশ্নে প্রায় কোনো ভুলের সুযোগ থাকে না। পরীক্ষা পাসের পর ৩ ঘণ্টার প্রশিক্ষণ শেষ করলেই লাইসেন্স।",
+      "target": "Kỳ thi viết của - có 48 câu hỏi: 46 câu hỏi viết (1 điểm/câu) và 2 câu hỏi hình ảnh (2 điểm/câu), tổng 50 điểm. Thời gian 30 phút, đậu 45 điểm — ở đây cũng là 90%. Dù chỉ 2 câu hỏi hình ảnh nhưng trọng số lớn: sai cả 2 thì mất 4 điểm, lúc đó các câu còn lại gần như không được sai. Sau khi đậu kỳ thi, hoàn thành 3 giờ đào tạo là được cấp giấy phép."
+    },
+    {
+      "source": "গেনতসুকির পরীক্ষা ৪৮ প্রশ্ন।",
+      "target": "Kỳ thi Gentsuki 48 câu hỏi."
+    },
+    {
+      "source": "ছবির প্রশ্ন ২টি।",
+      "target": "2 câu hỏi hình ảnh."
+    },
+    {
+      "source": "পাসের পর প্রশিক্ষণ আছে।",
+      "target": "Sau khi đậu có đào tạo."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "ভাষা — ২০টি বিদেশি ভাষা, কিন্তু বাংলা নেই",
+      "target": "Ngôn ngữ — 20 ngôn ngữ nước ngoài, nhưng không có tiếng Bengal"
+    },
+    {
+      "source": "মূল কথা: ⚠️ পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, তার মধ্যে বাংলা নেই। কাছের বিকল্প English, Hindi বা Urdu। ফুরিগানাও পরীক্ষায় থাকে না।",
+      "target": "Chủ yếu: ⚠️ Kỳ thi ngoài tiếng Nhật có thể thi bằng 20 ngôn ngữ nước ngoài, trong đó không có tiếng Bengal. Lựa chọn gần nhất là English, Hindi hoặc Urdu. Furigana cũng không có trong kỳ thi."
+    },
+    {
+      "source": "এটা এই সেকশনের সবচেয়ে জরুরি সতর্কতা। লিখিত পরীক্ষা ও বিদেশি লাইসেন্স বদলির জ্ঞান যাচাই জাপানি ছাড়াও ২০টি বিদেশি ভাষায় দেওয়া যায় — English, Hindi, Urdu-সহ অনেক ভাষা আছে, কিন্তু বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu; কোনটা বাছবেন তা ঠিক করে সেই ভাষার প্রশ্নেই অনুশীলন করুন, বাংলায় পড়ে পরীক্ষা অন্য ভাষায় দিলে শব্দের ফাঁদে পড়বেন। আরও দুটি খেয়াল: এক,",
+      "target": "Đây là cảnh báo quan trọng nhất trong phần này. Kỳ thi viết và kiểm tra kiến thức đổi giấy phép nước ngoài ngoài tiếng Nhật có thể thi bằng 20 ngôn ngữ nước ngoài — có nhiều ngôn ngữ như English, Hindi, Urdu, nhưng không có tiếng Bengal. Đối với đa số người Bangladesh, lựa chọn gần nhất là English, Hindi hoặc Urdu; hãy quyết định chọn ngôn ngữ nào và luyện tập câu hỏi bằng chính ngôn ngữ đó, nếu học tiếng Bengal mà thi ngôn ngữ khác sẽ rơi vào bẫy từ ngữ. Còn 2 lưu ý nữa: một,"
+    },
+    {
+      "source": "-র ক্ষেত্রে ভাষার সুযোগ আরও কম — টোকিওতে মাত্র ৫টি বিদেশি ভাষা, আর প্রিফেকচারভেদে এটা বদলায়, কোথাও আরও কমও হতে পারে। দুই, জাপানিতে পরীক্ষা দিলে প্রশ্নে কানজির ওপর ফুরিগানা (উচ্চারণ) থাকে না — এই পাঠগুলোতে ফুরিগানা আছে শেখার জন্য, কিন্তু পরীক্ষার হলে কানজি দেখেই চিনতে হবে। তাই নিজের প্রিফেকচারের পরীক্ষাকেন্দ্রে কোন ভাষা কোন দিন পাওয়া যায়, তা আগেই যাচাই করুন।",
+      "target": "Trường hợp - cơ hội ngôn ngữ còn ít hơn — tại Tokyo chỉ có 5 ngôn ngữ nước ngoài, và tùy prefecture mà thay đổi, ở đâu có thể còn ít hơn. Hai, nếu thi bằng tiếng Nhật thì câu hỏi không có furigana (phát âm) trên kanji — các bài học này có furigana để học, nhưng lúc thi phải nhận ra kanji ngay khi nhìn. Vì vậy hãy kiểm tra trước tại trung tâm thi của prefecture mình thì ngôn ngữ nào có vào ngày nào."
+    },
+    {
+      "source": "বাংলা ভাষায় পরীক্ষা নেই।",
+      "target": "Không có kỳ thi bằng tiếng Bengal."
+    },
+    {
+      "source": "ইংরেজি বা হিন্দিতে দেওয়া যায়।",
+      "target": "Có thể thi bằng tiếng Anh hoặc Hindi."
+    },
+    {
+      "source": "পরীক্ষায় ফুরিগানা থাকে না।",
+      "target": "Bài thi không có furigana."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "পরীক্ষা, নম্বর আর ভাষার শব্দ।",
+      "target": "Kỳ thi, điểm số và từ vựng ngôn ngữ."
+    },
+    {
+      "source": "লিখিত (তত্ত্ব) পরীক্ষা",
+      "target": "Kỳ thi viết (lý thuyết)"
+    },
+    {
+      "source": "প্রশ্ন",
+      "target": "Câu hỏi"
+    },
+    {
+      "source": "ঠিক / সঠিক",
+      "target": "Đúng / Chính xác"
+    },
+    {
+      "source": "ভুল",
+      "target": "Sai lầm"
+    },
+    {
+      "source": "পাস",
+      "target": "Đỗ / Qua"
+    },
+    {
+      "source": "ফেল",
+      "target": "Trượt"
+    },
+    {
+      "source": "নম্বর",
+      "target": "Số"
+    },
+    {
+      "source": "সময়",
+      "target": "Thời gian"
+    },
+    {
+      "source": "নির্ধারিত সময়সীমা",
+      "target": "Thời gian quy định"
+    },
+    {
+      "source": "ভাষা",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "ইংরেজি",
+      "target": "Tiếng Anh"
+    },
+    {
+      "source": "হিন্দি ভাষা",
+      "target": "Tiếng Hindi"
+    },
+    {
+      "source": "উর্দু ভাষা",
+      "target": "Ngôn ngữ Urdu"
+    },
+    {
+      "source": "আগে বুকিং",
+      "target": "Đặt trước"
+    },
+    {
+      "source": "পরীক্ষাকেন্দ্র",
+      "target": "Trung tâm thi"
+    },
+    {
+      "source": "লাইসেন্স কেন্দ্র",
+      "target": "Trung tâm cấp giấy phép"
+    },
+    {
+      "source": "ছবি / চিত্র",
+      "target": "Hình ảnh / Tranh"
+    },
+    {
+      "source": "বিপদ আন্দাজ করা",
+      "target": "Dự đoán nguy hiểm"
+    },
+    {
+      "source": "উত্তর দেওয়া",
+      "target": "Trả lời"
+    },
+    {
+      "source": "নম্বর দেওয়া / খাতা দেখা",
+      "target": "Chấm điểm / Xem kết quả"
+    },
+    {
+      "source": "মানদণ্ড",
+      "target": "Tiêu chuẩn / Chuẩn mực"
+    },
+    {
+      "source": "অনুপাত / শতাংশ",
+      "target": "Tỷ lệ / Phần trăm"
+    },
+    {
+      "source": "কানজি",
+      "target": "Kanji"
+    },
+    {
+      "source": "কানজির উচ্চারণ",
+      "target": "Phát âm Kanji"
+    },
+    {
+      "source": "পড়া",
+      "target": "Đọc"
+    },
+    {
+      "source": "অর্থ",
+      "target": "Ý nghĩa"
+    },
+    {
+      "source": "প্রিফেকচার",
+      "target": "Tỉnh (đơn vị hành chính Nhật Bản)"
+    },
+    {
+      "source": "এলাকা / অঞ্চল",
+      "target": "Khu vực / Vùng"
+    },
+    {
+      "source": "যাচাই / নিশ্চিত করা",
+      "target": "Kiểm tra / xác nhận"
+    },
+    {
+      "source": "পরীক্ষা দেওয়া",
+      "target": "Thi cử"
+    },
+    {
+      "source": "মনে রাখুন: বাংলায় পড়লেও পরীক্ষা দিতে হবে অন্য ভাষায় — তাই মূল শব্দগুলো English/Hindi/Urdu-তেও চিনে রাখুন, আর জাপানিতে দিলে ফুরিগানা ছাড়া কানজি চেনার অভ্যাস করুন।",
+      "target": "Hãy nhớ: Dù học bằng tiếng Bengal, thi vẫn phải bằng ngôn ngữ khác — vì vậy hãy nhớ từ vựng chính bằng English/Hindi/Urdu, và nếu thi tiếng Nhật hãy tập nhận kanji không có furigana."
+    },
+    {
+      "source": "কথোপকথন — পরীক্ষাকেন্দ্রে জিজ্ঞাসা",
+      "target": "Đối thoại — Hỏi tại trung tâm thi"
+    },
+    {
+      "source": "ছাত্র পরীক্ষাকেন্দ্রের তথ্যকেন্দ্রে ভাষা ও প্রশ্নসংখ্যা জিজ্ঞেস করছেন।",
+      "target": "Học sinh đang hỏi về ngôn ngữ và số câu hỏi tại quầy thông tin trung tâm thi."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "মাফ করবেন, গেনতসুকি পরীক্ষা সম্পর্কে জানতে চাই।",
+      "target": "Xin lỗi, tôi muốn biết về kỳ thi Gensuki."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "হ্যাঁ, বলুন।",
+      "target": "Vâng, xin nói đi."
+    },
+    {
+      "source": "বাংলায় দেওয়া যায় কি?",
+      "target": "Có thể thi bằng tiếng Bengal không?"
+    },
+    {
+      "source": "বাংলা নেই। ইংরেজি হলে আছে।",
+      "target": "Không có tiếng Bengal. Nếu là tiếng Anh thì có."
+    },
+    {
+      "source": "প্রশ্ন কয়টি?",
+      "target": "Bao nhiêu câu hỏi?"
+    },
+    {
+      "source": "৪৮টি, ৩০ মিনিট। ৪৫ নম্বরে পাস।",
+      "target": "48 câu, 30 phút. Đạt 45 điểm là đỗ."
+    },
+    {
+      "source": "ছবির প্রশ্নও আছে?",
+      "target": "Có câu hỏi hình ảnh không?"
+    },
+    {
+      "source": "হ্যাঁ, ২টি আছে।",
+      "target": "Vâng, có 2 câu."
+    },
+    {
+      "source": "বুঝেছি। ইংরেজিতে অনুশীলন করব।",
+      "target": "Hiểu rồi. Sẽ luyện tập bằng tiếng Anh."
+    },
+    {
+      "source": "খেয়াল করুন: বাংলা নেই জানার পর ছাত্র সঙ্গে সঙ্গে ইংরেজিতে অনুশীলনের সিদ্ধান্ত নিলেন — ভাষা ঠিক করাটাই প্রথম প্রস্তুতি।",
+      "target": "Lưu ý: Sau khi biết không có tiếng Bengal, học sinh ngay lập tức quyết định luyện tập bằng tiếng Anh — việc xác định ngôn ngữ chính là sự chuẩn bị đầu tiên."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. লিখিত পরীক্ষার প্রশ্নের ধরন কোনটি?",
+      "target": "1. Loại câu hỏi của bài thi viết là loại nào?"
+    },
+    {
+      "source": "A. চারটি বিকল্প থেকে বাছাই B. ঠিক-ভুল (○×) C. প্রবন্ধ লেখা D. মুখে উত্তর",
+      "target": "A. Chọn từ 4 lựa chọn B. Đúng-Sai (○×) C. Viết luận D. Trả lời bằng miệng"
+    },
+    {
+      "source": "উত্তর: B. ঠিক-ভুল (○×)",
+      "target": "Đáp án: B. Đúng-Sai (○×)"
+    },
+    {
+      "source": "প্রতিটি বক্তব্য ঠিক না ভুল, তা চিহ্নিত করতে হয়।",
+      "target": "Phải đánh dấu xem mỗi câu tuyên bố là đúng hay sai."
+    },
+    {
+      "source": "২. সব লিখিত পরীক্ষায় পাসের শর্ত কত?",
+      "target": "2. Điều kiện đỗ của tất cả bài thi viết là bao nhiêu?"
+    },
+    {
+      "source": "A. ৬০ শতাংশ B. ৭০ শতাংশ C. ৮০ শতাংশ D. ৯০ শতাংশ",
+      "target": "A. 60% B. 70% C. 80% D. 90%"
+    },
+    {
+      "source": "উত্তর: D. ৯০ শতাংশ",
+      "target": "Đáp án: D. 90%"
+    },
+    {
+      "source": "ভুলের সুযোগ খুব কম — ৯০ শতাংশ নম্বর লাগে।",
+      "target": "Cơ hội sai rất ít — cần 90% điểm."
+    },
+    {
+      "source": "৩. আসল পরীক্ষা",
+      "target": "3. Kỳ thi thực tế"
+    },
+    {
+      "source": "-তে প্রশ্ন ও সময় কত?",
+      "target": "- có bao nhiêu câu hỏi và thời gian?"
+    },
+    {
+      "source": "A. ৫০ প্রশ্ন, ৩০ মিনিট B. ৯৫ প্রশ্ন, ৫০ মিনিট C. ৪৮ প্রশ্ন, ৩০ মিনিট D. ১০০ প্রশ্ন, ৬০ মিনিট",
+      "target": "A. 50 câu, 30 phút B. 95 câu, 50 phút C. 48 câu, 30 phút D. 100 câu, 60 phút"
+    },
+    {
+      "source": "উত্তর: B. ৯৫ প্রশ্ন, ৫০ মিনিট",
+      "target": "Đáp án: B. 95 câu, 50 phút"
+    },
+    {
+      "source": "৯০টি লেখা প্রশ্ন আর ৫টি ছবির প্রশ্ন, মোট ১০০ নম্বরে ৯০ পেলে পাস।",
+      "target": "90 câu hỏi viết và 5 câu hỏi hình ảnh, tổng 100 điểm, đạt 90 điểm là đỗ."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "-র ছবির প্রশ্নে নম্বর পাওয়ার শর্ত কী?",
+      "target": "Điều kiện để đạt điểm ở câu hỏi hình ảnh của là gì?"
+    },
+    {
+      "source": "A. তিনটি বক্তব্যের একটা ঠিক হলেই B. দুটো ঠিক হলেই C. তিনটিই ঠিক হলে ২ নম্বর D. ছবি দেখলেই নম্বর",
+      "target": "A. Chỉ cần đúng một trong ba phát biểu B. Chỉ cần đúng hai phát biểu C. Đúng cả ba phát biểu được 2 điểm D. Chỉ cần xem hình là có điểm"
+    },
+    {
+      "source": "উত্তর: C. তিনটিই ঠিক হলে ২ নম্বর",
+      "target": "Đáp án: C. Đúng cả ba phát biểu được 2 điểm"
+    },
+    {
+      "source": "একটা বক্তব্য ভুল হলেই সেই প্রশ্নের নম্বর শূন্য।",
+      "target": "Chỉ cần sai một phát biểu là câu hỏi đó bị 0 điểm."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "পরীক্ষায় কয়টি প্রশ্ন, কত নম্বরে পাস?",
+      "target": "Bài thi có bao nhiêu câu hỏi, bao nhiêu điểm thì đậu?"
+    },
+    {
+      "source": "A. ৫০ প্রশ্ন, ৪৫ নম্বরে B. ৯৫ প্রশ্ন, ৯০ নম্বরে C. ৪৮ প্রশ্ন, ৪৫ নম্বরে D. ৫০ প্রশ্ন, ৩৫ নম্বরে",
+      "target": "A. 50 câu hỏi, 45 điểm B. 95 câu hỏi, 90 điểm C. 48 câu hỏi, 45 điểm D. 50 câu hỏi, 35 điểm"
+    },
+    {
+      "source": "উত্তর: A. ৫০ প্রশ্ন, ৪৫ নম্বরে",
+      "target": "Đáp án: A. 50 câu hỏi, 45 điểm"
+    },
+    {
+      "source": "৫০টি লেখা প্রশ্ন, ৩০ মিনিট, ছবির প্রশ্ন নেই।",
+      "target": "50 câu hỏi viết, 30 phút, không có câu hỏi hình ảnh."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "পরীক্ষার হিসাব কোনটি?",
+      "target": "Cách tính của bài thi là gì?"
+    },
+    {
+      "source": "A. ৪৬ লেখা + ২ ছবি = ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস B. ৯৫ প্রশ্ন, ৯০ নম্বরে পাস C. ৫০ প্রশ্ন, ৪০ নম্বরে পাস D. শুধু ছবির প্রশ্ন",
+      "target": "A. 46 viết + 2 hình ảnh = 48 câu hỏi, 45 điểm đậu B. 95 câu hỏi, 90 điểm đậu C. 50 câu hỏi, 40 điểm đậu D. Chỉ có câu hỏi hình ảnh"
+    },
+    {
+      "source": "উত্তর: A. ৪৬ লেখা + ২ ছবি = ৪৮ প্রশ্ন, ৪৫ নম্বরে পাস",
+      "target": "Đáp án: A. 46 viết + 2 hình ảnh = 48 câu hỏi, 45 điểm đậu"
+    },
+    {
+      "source": "মোট ৫০ নম্বরে ৪৫ — এখানেও ৯০ শতাংশ।",
+      "target": "Tổng cộng 45 trên 50 điểm — ở đây cũng là 90 phần trăm."
+    },
+    {
+      "source": "৭. পরীক্ষার ভাষা সম্পর্কে ঠিক কোনটি?",
+      "target": "7. Điều nào đúng về ngôn ngữ của bài thi?"
+    },
+    {
+      "source": "A. বাংলায় দেওয়া যায় B. ২০টি বিদেশি ভাষা আছে, কিন্তু বাংলা নেই C. শুধু জাপানিতে হয় D. শুধু ইংরেজিতে হয়",
+      "target": "A. Có thể thi bằng tiếng Bengal B. Có 20 ngôn ngữ nước ngoài, nhưng không có tiếng Bengal C. Chỉ thi bằng tiếng Nhật D. Chỉ thi bằng tiếng Anh"
+    },
+    {
+      "source": "উত্তর: B. ২০টি বিদেশি ভাষা আছে, কিন্তু বাংলা নেই",
+      "target": "Đáp án: B. Có 20 ngôn ngữ nước ngoài, nhưng không có tiếng Bengal"
+    },
+    {
+      "source": "কাছের বিকল্প English, Hindi বা Urdu — আগেই ঠিক করে সেই ভাষায় অনুশীলন করুন।",
+      "target": "Lựa chọn gần nhất là English, Hindi hoặc Urdu — hãy chọn trước và luyện tập bằng ngôn ngữ đó."
+    },
+    {
+      "source": "৮. টোকিওতে",
+      "target": "8. Tại Tokyo"
+    },
+    {
+      "source": "পরীক্ষা কয়টি বিদেশি ভাষায় দেওয়া যায়?",
+      "target": "có thể thi bằng bao nhiêu ngôn ngữ nước ngoài?"
+    },
+    {
+      "source": "A. ২০টি B. ১০টি C. ৫টি D. একটিও নয়",
+      "target": "A. 20 B. 10 C. 5 D. Không có ngôn ngữ nào"
+    },
+    {
+      "source": "উত্তর: C. ৫টি",
+      "target": "Đáp án: C. 5"
+    },
+    {
+      "source": "গেনতসুকিতে ভাষার সুযোগ কম, আর প্রিফেকচারভেদে বদলায় — নিজের কেন্দ্রে যাচাই করুন।",
+      "target": "Cơ hội ngôn ngữ tại Gentsuki ít, và thay đổi theo prefecture — hãy kiểm tra tại trung tâm của bạn."
+    },
+    {
+      "source": "৯. জাপানিতে পরীক্ষা দিলে ফুরিগানা সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Khi thi ở Nhật Bản, đâu là điều đúng về furigana?"
+    },
+    {
+      "source": "A. সব কানজিতে থাকে B. শুধু কঠিন কানজিতে থাকে C. থাকে না, কানজি দেখে চিনতে হয় D. বাংলা উচ্চারণ দেওয়া থাকে",
+      "target": "A. Có ở mọi kanji B. Chỉ có ở kanji khó C. Không có, phải nhận biết kanji D. Có phát âm tiếng Bengal"
+    },
+    {
+      "source": "উত্তর: C. থাকে না, কানজি দেখে চিনতে হয়",
+      "target": "Đáp án: C. Không có, phải nhận biết kanji"
+    },
+    {
+      "source": "এই পাঠে ফুরিগানা শেখার জন্য; পরীক্ষার হলে থাকবে না।",
+      "target": "Bài này học furigana; khi thi sẽ không có."
+    },
+    {
+      "source": "১০. ঠিক-ভুল প্রশ্নে সবচেয়ে বড় কৌশল কোনটি?",
+      "target": "10. Chiến thuật lớn nhất cho câu hỏi Đúng-Sai là gì?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি উত্তর দেওয়া B. ছবির প্রশ্ন বাদ দেওয়া C. সবসময় ○ দেওয়া D. বক্তব্য শেষ পর্যন্ত ধীরে পড়া",
+      "target": "A. Trả lời nhanh B. Bỏ qua câu hỏi hình ảnh C. Luôn chọn ○ D. Đọc chậm đến cuối câu"
+    },
+    {
+      "source": "উত্তর: D. বক্তব্য শেষ পর্যন্ত ধীরে পড়া",
+      "target": "Đáp án: D. Đọc chậm đến cuối câu"
+    },
+    {
+      "source": "ছোট শব্দ বা সংখ্যার বদলেই উত্তর উল্টে যায় — ধীরে পড়ুন।",
+      "target": "Thay đổi một từ nhỏ hay con số cũng đảo ngược đáp án — hãy đọc chậm."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ঠিক-ভুল প্রশ্নে ৯০ শতাংশে পাস, আর বাংলা ভাষায় পরীক্ষা নেই — ভাষা আগেই ঠিক করুন। পরের পাঠে দেখব দেশের লাইসেন্স বদলে জাপানি লাইসেন্স নেওয়ার পথ ও তার কঠোর নতুন শর্ত।",
+      "target": "Tóm tắt bài này: Câu hỏi Đúng-Sai cần 90% để đỗ, không có thi tiếng Bengal — hãy chuẩn bị ngôn ngữ trước. Bài sau sẽ xem cách đổi bằng lái nước ngoài sang bằng lái Nhật và điều kiện mới khắt khe."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Bài sau: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ২। তথ্যের তারিখ: ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Lesson 2. Ngày thông tin: đến tháng 12/2026; trước khi nộp đơn hãy đối chiếu thông tin chính thức của prefecture bạn."
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "driving-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (821 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (385 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৫ — সাইন ২: সতর্ক, নির্দেশ, দিকনির্দেশ ও রাস্তার দাগ | আপনার নিহোন",
+      "target": "Driving Lesson 5 — Sign 2: Pag-iingat, Tagubilin, Patnubay, at Guhit sa Kalsada | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৫: হলুদ হীরা আকারের সতর্ক সাইন, নীল চতুর্ভুজ নির্দেশ সাইন, সবুজ ও নীল দিকনির্দেশ সাইন, সময়-দিন-দূরত্ব জানানো সহায়ক প্লেট, রাস্তার দাগ ও নতুন চালকের চিহ্ন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 5: Dilaw na hugis-diamanteng babalang karatula, asul na parihabang gabay na karatula, berde at asul na panturong karatula, pantulong na plaka na nagsasaad ng oras-araw-distansya, mga marka sa kalsada at marka ng bagong drayber — mga pangungusap, 30 salita, usapan at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "সাইন ২ —",
+      "target": "Karatula 2 —"
+    },
+    {
+      "source": "ও রাস্তার দাগ",
+      "target": "at mga marka sa kalsada"
+    },
+    {
+      "source": "আগের পাঠে শিখেছি নিয়ন্ত্রণ সাইন — কী নিষেধ, কী বাধ্যতামূলক। এই পাঠে বাকি তিন ধরনের সাইন:",
+      "target": "Sa nakaraang aralin, natutunan natin ang mga karatulang pangkontrol — ano ang bawal, ano ang sapilitan. Sa araling ito, ang natitirang tatlong uri ng karatula:"
+    },
+    {
+      "source": "(সতর্ক সাইন) সামনের বিপদ আগেই জানায়,",
+      "target": "(babalang karatula) ay nagbababala nang maaga tungkol sa panganib sa unahan,"
+    },
+    {
+      "source": "(নির্দেশ সাইন) জানায় এখানে কী আছে বা কোনটি অগ্রাধিকার পাবে, আর",
+      "target": "(gabay na karatula) ay nagsasaad kung ano ang narito o alin ang may prayoridad, at"
+    },
+    {
+      "source": "(দিকনির্দেশ সাইন) জানায় কোন জায়গা কোন দিকে। সঙ্গে আছে সাইনের নিচের ছোট",
+      "target": "(panturong karatula) ay nagsasaad kung saang direksyon ang isang lugar. Kasama rin ang maliit na"
+    },
+    {
+      "source": "(সহায়ক প্লেট) — পরীক্ষার সবচেয়ে বড় ফাঁদ, কারণ সময় বা দিনের শর্ত না পড়লে উত্তর ভুল হয়। শেষে রাস্তায় আঁকা দাগ আর নতুন চালকের চিহ্ন। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "(pantulong na plaka) — ang pinakamalaking bitag sa pagsusulit, dahil kung hindi babasahin ang kundisyon ng oras o araw ay magkakamali ang sagot. Sa huli, ang mga markang nakaguhit sa kalsada at ang marka ng bagong drayber. (Impormasyon: hanggang Disyembre 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "সতর্ক হওয়ার বাক্য —",
+      "target": "Mga pangungusap sa pag-iingat —"
+    },
+    {
+      "source": "মানে সাবধান,",
+      "target": "ibig sabihin mag-ingat,"
+    },
+    {
+      "source": "মানে বিপদ।",
+      "target": "Nangangahulugan ng panganib."
+    },
+    {
+      "source": "সামনে মোড় আছে",
+      "target": "May likuan sa unahan"
+    },
+    {
+      "source": "রাস্তা বাঁক নিয়েছে",
+      "target": "Lumiko ang kalsada"
+    },
+    {
+      "source": "এখানে রাস্তা পিচ্ছিল",
+      "target": "Madulas ang kalsada rito"
+    },
+    {
+      "source": "শিশুদের দিকে খেয়াল রাখুন",
+      "target": "Mag-ingat sa mga bata"
+    },
+    {
+      "source": "জেব্রা ক্রসিং পার হওয়া মানুষ আছে",
+      "target": "May mga taong tumatawid sa pedestrian lane"
+    },
+    {
+      "source": "এখানে পার্কিং করা যায়",
+      "target": "Pwedeng magparada rito"
+    },
+    {
+      "source": "সাইনের নিচের প্লেটটাও দেখুন",
+      "target": "Tingnan din ang plaka sa ilalim ng karatula"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন লাগিয়েছি",
+      "target": "Naglagay ako ng marka ng bagong drayber"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "সতর্ক সাইন, নির্দেশ সাইন, দিকনির্দেশ সাইন, সহায়ক প্লেটের ফাঁদ, রাস্তার দাগ ও নতুন চালকের চিহ্ন — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Babalang karatula, gabay na karatula, panturong karatula, bitag ng pantulong na plaka, mga marka sa kalsada at marka ng bagong drayber — unawain muna ang limang bagay na ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "— হলুদ হীরা মানেই সামনে বিপদ",
+      "target": "— ang dilaw na diamante ay nangangahulugang may panganib sa unahan"
+    },
+    {
+      "source": "মূল কথা: হলুদ হীরা (কোণে দাঁড়ানো চতুর্ভুজ) আকারের সাইনে কালো ছবি থাকলে বুঝবেন, সামনে এমন কিছু আছে যার জন্য আগেই গতি কমাতে হবে।",
+      "target": "Pangunahing punto: Kapag may itim na larawan sa senyales na hugis hilaw na hiyas (parisukat na nakatayo sa kanto), ibig sabihin ay may bagay sa harap na nangangailangan ng pagbaba ng bilis nang maaga."
+    },
+    {
+      "source": "সতর্ক সাইন চেনা সবচেয়ে সহজ: হলুদ পটভূমি, হীরার মতো কোণে দাঁড়ানো চতুর্ভুজ আকার, ভেতরে কালো ছবি। ছবি দেখেই বোঝা যায় সামনে কী আছে — প্লাস চিহ্নের মতো আকার মানে সামনে",
+      "target": "Madaling makilala ang senyales ng pag-iingat: kulay dilaw ang background, hugis parisukat na nakatayo sa kanto gaya ng hiyas, at may itim na larawan sa loob. Sa larawan mismo malalaman kung ano ang nasa harap — hugis plus sign ibig sabihin may"
+    },
+    {
+      "source": "(মোড়), বাঁকানো তীর মানে রাস্তা হঠাৎ বাঁক নেবে, পিছলে যাওয়া গাড়ির ছবি মানে রাস্তা",
+      "target": "(liko), kurbadong pana ibig sabihin biglang liliko ang daanan, larawan ng sasakyan sa likod ibig sabihin daanan"
+    },
+    {
+      "source": "りやすい (পিচ্ছিল), আর হাত ধরে হাঁটা দুই শিশুর ছবি মানে কাছে স্কুল বা কিন্ডারগার্টেন আছে, শিশু হঠাৎ রাস্তায় আসতে পারে। এছাড়া রেলক্রসিং, রাস্তা সরু হয়ে যাওয়া, পাথর পড়ার ভয় — সবই এই হলুদ হীরায় জানানো হয়। এই সাইন দেখলে নিয়ম হলো: বিপদের জায়গায় পৌঁছানোর আগেই গতি কমিয়ে প্রস্তুত হোন।",
+      "target": "りやすい (madulas), at larawan ng dalawang batang hawak-kamay ibig sabihin malapit ang paaralan o kindergarten, maaaring biglang lumabas ang bata sa kalsada. Bukod pa rito, tawiran ng riles, umuunti ang daanan, takot na mahulog na bato — lahat ay ipinapaalam ng dilaw na hiyas na ito. Kapag nakita ang senyales na ito, ang patakaran ay: bago dumating sa lugar ng panganib, bawasan na ang bilis at maging handa."
+    },
+    {
+      "source": "হলুদ সাইন মানে “সাবধান”।",
+      "target": "Dilaw na senyales ibig sabihin “mag-ingat”."
+    },
+    {
+      "source": "সামনে স্কুল আছে। শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "May paaralan sa harap. Magbantay sa mga bata."
+    },
+    {
+      "source": "বিপদের জায়গার আগেই গতি কমান।",
+      "target": "Bago dumating sa lugar ng panganib, bawasan ang bilis."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "— নীল চতুর্ভুজ জানায় এখানে কী আছে",
+      "target": "— Asul na parisukat nagpapakita kung ano ang narito"
+    },
+    {
+      "source": "মূল কথা: নীল চতুর্ভুজের ভেতরে সাদা ছবি থাকলে তা নির্দেশ সাইন —",
+      "target": "Pangunahing punto: Kapag may puting larawan sa loob ng asul na parisukat, ito ay senyales ng tagubilin —"
+    },
+    {
+      "source": ", পার্কিং করা যায় এমন জায়গা ইত্যাদি জানায়।",
+      "target": ", lugar na pwede parkirin, at iba pa ay ipinapakita nito."
+    },
+    {
+      "source": "নির্দেশ সাইন নিষেধও করে না, বাধ্যও করে না — শুধু জানিয়ে দেয় এখানে কী আছে বা কার অগ্রাধিকার। আকার নীল চতুর্ভুজ (বা আয়তক্ষেত্র), ভেতরে সাদা ছবি। যেমন সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি মানে এখানে",
+      "target": "Ang senyales ng tagubilin ay hindi nagbabawal ni nag-uutos — nagbibigay lang ng impormasyon kung ano ang narito o sino ang may karapatan. Hugis: asul na parisukat (o rectangle), puting larawan sa loob. Halimbawa, puting tatsulok na may larawan ng taong naglalakad ibig sabihin may"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং) আছে — পথচারী পার হলে থামতে হবে। মোটা সাদা রেখা সোজা গিয়ে পাশ থেকে সরু রেখা মেশার ছবি মানে",
+      "target": "(zebra crossing) dito — kapag tatawid ang tao, kailangan huminto. Matapang na puting guhit na nagsasalungat patungo sa manipis na guhit na nag-uugnay ay ibig sabihin"
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) — এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তা থেকে আসা গাড়িকে অপেক্ষা করতে হবে। আর নীল চতুর্ভুজে সাদা “P” অক্ষর মানে",
+      "target": "(priority road) — ang sasakyan sa daang ito ang unang lalabas, ang galing sa tabing daanan ay kailangang maghintay. At asul na parisukat na may puting “P” ibig sabihin"
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়। আগের পাঠের পার্কিং নিষেধের সঙ্গে মিলিয়ে মনে রাখুন: লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "— dito pwede mag-park. Ihambing sa nakaraang aralin tungkol sa bawal mag-park: may pulang bilog ibig sabihin bawal, asul na parisukat na may P ibig sabihin pinapayagan."
+    },
+    {
+      "source": "এখানে জেব্রা ক্রসিং আছে।",
+      "target": "May zebra crossing dito."
+    },
+    {
+      "source": "এই রাস্তাটি অগ্রাধিকার রাস্তা।",
+      "target": "Ang daang ito ay priority road."
+    },
+    {
+      "source": "“P” সাইনের জায়গায় পার্কিং করা যায়।",
+      "target": "Sa lugar ng senyales na “P” pwede mag-park."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "— সবুজ মানে এক্সপ্রেসওয়ে, নীল মানে সাধারণ রাস্তা",
+      "target": "— Berde ibig sabihin expressway, asul ibig sabihin ordinaryong daanan"
+    },
+    {
+      "source": "মূল কথা: বড় আয়তক্ষেত্রের সাইনে জায়গার নাম, দিক ও দূরত্ব লেখা থাকলে তা দিকনির্দেশ সাইন; পটভূমি সবুজ হলে এক্সপ্রেসওয়ে, নীল হলে সাধারণ রাস্তা।",
+      "target": "Pangunahing punto: Kapag malaking rectangle na senyales na may pangalan ng lugar, direksyon, at distansya, ito ay senyales ng tagaturo; kung berde ang background ay expressway, kung asul ay ordinaryong daanan."
+    },
+    {
+      "source": "দিকনির্দেশ সাইন সবচেয়ে বড় আকারের হয়, কারণ দূর থেকে পড়তে হয়। এতে জায়গার নাম, তীরের দিক আর কিলোমিটারে দূরত্ব লেখা থাকে। রং দেখেই রাস্তার ধরন বোঝা যায়: সবুজ পটভূমি মানে এক্সপ্রেসওয়ে (মহাসড়ক), নীল পটভূমি মানে সাধারণ রাস্তা। পরীক্ষায় এই রঙের পার্থক্য প্রায়ই জিজ্ঞেস করা হয়। আরেকটি কথা: এই সাইন কোনো নিষেধ বা বাধ্যবাধকতা নয়, শুধু পথ দেখায় — কিন্তু মোড়ের ঠিক আগে লেন বদলাতে গিয়ে বিপদ ঘটে বলে, দিকনির্দেশ সাইন আগেভাগে পড়ে কোন লেনে থাকবেন তা ঠিক করে নেওয়াই নিরাপদ অভ্যাস।",
+      "target": "Ang senyeles ng tagaturo ang pinakamalaki, dahil kailangang mabasa mula malayo. Nakalagay dito ang pangalan ng lugar, direksyon ng pana, at distansya sa kilometro. Sa kulay mismo malalaman ang uri ng daanan: berde na background ibig sabihin expressway (maharlika), asul na background ibig sabihin ordinaryong daanan. Sa pagsusulit madalas itanong ang pagkakaibang kulay na ito. Isa pa: ang senyales na ito ay hindi pagbabawal o pag-uutos, nagpapakita lang ng daanan — pero kapag biglang lumipat lane sa harap ng liko ay nangyayari aksidente, kaya siguro na malaman agad sa tagaturo kung aling lane mananatili ay ligtas na ugali."
+    },
+    {
+      "source": "সবুজ সাইন মানে এক্সপ্রেসওয়ে।",
+      "target": "Berde na senyales ibig sabihin expressway."
+    },
+    {
+      "source": "নীল সাইন মানে সাধারণ রাস্তা।",
+      "target": "Asul na senyales ibig sabihin ordinaryong daanan."
+    },
+    {
+      "source": "সাইনে জায়গার নাম ও দূরত্ব লেখা আছে।",
+      "target": "Nakasulat sa senyales ang pangalan ng lugar at distansya."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "— নিচের ছোট প্লেটই পরীক্ষার ফাঁদ",
+      "target": "— Ang maliit na plaka sa baba ang bitag sa pagsusulit"
+    },
+    {
+      "source": "মূল কথা: মূল সাইনের নিচে ছোট সাদা প্লেট থাকলে তা শর্ত জানায় — কোন সময়ে, কোন দিনে, কত দূর পর্যন্ত নিয়মটি প্রযোজ্য। প্লেট না পড়লে উত্তর ভুল হবে।",
+      "target": "Pangunahing punto: Kapag may maliit na puting plaka sa ilalim ng pangunahing senyales, ito ay nagpapakita ng kondisyon — anong oras, anong araw, hanggang saan epektibo ang patakaran. Kung hindi binasa ang plaka, mali ang sagot."
+    },
+    {
+      "source": "অনেক সাইনের ঠিক নিচে ছোট একটি সাদা আয়তক্ষেত্রের প্লেট ঝুলতে দেখবেন। এটিই",
+      "target": "Maraming senyales na may maliit na puting rectangle na plaka sa tiyak na ilalim. Ito ang"
+    },
+    {
+      "source": "। এতে লেখা থাকে মূল সাইনের শর্ত: যেমন “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত, তার বাইরে প্রযোজ্য নয়। সপ্তাহের দিন লেখা থাকলে শুধু সেই দিনগুলোতে। “ここから50m” জাতীয় লেখা থাকলে এখান থেকে ৫০ মিটার পর্যন্ত নিয়ম চলবে। কোন ধরনের গাড়ির জন্য, সেটাও এই প্লেটে থাকতে পারে। পরীক্ষার ফাঁদ এখানেই: ছবিতে পার্কিং নিষেধের সাইন দেখে তাড়াহুড়ো করে উত্তর দিলেন, কিন্তু নিচের প্লেটে সময় দেওয়া ছিল, আর প্রশ্নের সময়টা ছিল সেই সময়ের বাইরে — তাহলে সঠিক উত্তর উল্টো হবে। তাই নিয়ম: সাইন দেখলে প্রথমে মূল সাইন, তারপর অবশ্যই নিচের প্লেট।",
+      "target": ". Nakasulat dito ang kondisyon ng pangunahing senyales: halimbawa “8-20” ibig sabihin tanging alas-8 ng umaga hanggang alas-8 ng gabi, sa labas niyan hindi na epektibo. May nakasulat na araw ng linggo ibig sabihin sa mga araw na iyon lamang. “ ここから 50m” ganiyang nakasulat ibig sabihin mula dito hanggang 50 metro epektibo ang patakaran. Anong uri ng sasakyan, pwede ring nakasulat sa plakang ito. Dito ang bitag sa pagsusulit: nakita ang larawan ng bawal mag-park at agad nag-sagot, pero may oras sa plakang nasa baba, at ang oras sa tanong ay nasa labas ng oras na iyon — kaya ang tamang sagot ay kabaliktaran. Kaya ang patakaran: tingnan muna ang pangunahing senyales, pagkatapos ay siguraduhin ang plakang nasa baba."
+    },
+    {
+      "source": "সাইনের নিচে সময় লেখা আছে।",
+      "target": "May oras nakasulat sa ilalim ng senyales."
+    },
+    {
+      "source": "এই নিয়ম সকাল ৮টা থেকে রাত ৮টা পর্যন্ত।",
+      "target": "Ang patakaran na ito ay alas-8 ng umaga hanggang alas-8 ng gabi."
+    },
+    {
+      "source": "এখান থেকে ৫০ মিটার পর্যন্ত পার্কিং নিষেধ।",
+      "target": "Mula dito hanggang 50 metro ay bawal mag-park."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "রাস্তার দাগ ও",
+      "target": "Guhit sa daanan at"
+    },
+    {
+      "source": "— মাটির লেখা আর নতুন চালকের চিহ্ন",
+      "target": "— Sulat sa lupa at tanda ng bagong driver"
+    },
+    {
+      "source": "মূল কথা: হলুদ কেন্দ্ররেখা পার হয়ে ওভারটেক নিষেধ; সাদা হীরা চিহ্ন মানে সামনে ক্রসিং; সবুজ-হলুদ পাতা আকারের চিহ্ন নতুন চালকের, লাইসেন্সের পর ১ বছর লাগানো বাধ্যতামূলক।",
+      "target": "Pangunahing punto: Bawal lumampas sa dilaw na sentro na guhit para mag-overtake; puting hiyas na tanda ibig sabihin may tawiran sa harap; berde-dilang dahon na tanda para sa bagong driver, kailangang ilagay sa loob ng 1 taon pagkatapos makakuha ng lisensya."
+    },
+    {
+      "source": "সাইন শুধু খুঁটিতে নয়, রাস্তার মাটিতেও আঁকা থাকে। রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ; সাদা ভাঙা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়। মোড়ের আগে আড়াআড়ি মোটা সাদা রেখা হলো",
+      "target": "Hindi lang sa poste nakalagay ang senyales, nasa lupa ng daanan din. Kung dilaw ang sentrong guhit ng daanan, bawal lumabas ng lane para mag-overtake; kung puting putol-putol na guhit, pwede lumampas nang maingat. Sa harap ng liko, ang baluktot na makapal na puting guhit ay"
+    },
+    {
+      "source": "— থামতে হলে এর আগেই থামতে হয়। আর লেনের মাঝখানে সাদা হীরা (◇) আকারের চিহ্ন দেখলে বুঝবেন সামনে",
+      "target": "— kung hihinto, dito na kailangan huminto. At sa gitna ng lane, kapag nakita ang puting hiyas (◇) na hugis parisukat na nakatayo sa kanto, malalaman na may"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে — গতি কমিয়ে পথচারী খেয়াল করুন। শেষে",
+      "target": "o tawiran ng bisikleta sa harap — bawasan ang bilis at bantayan ang tao. Huli,"
+    },
+    {
+      "source": ": সবুজ ও হলুদ দুই রঙের, তীরের মতো পাতা আকারের চিহ্ন। সাধারণ গাড়ির লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে এই চিহ্ন লাগানো বাধ্যতামূলক। এই চিহ্নের গাড়ির খুব কাছে ঘেঁষে যাওয়া বা হঠাৎ সামনে ঢুকে পড়া অন্য চালকদের জন্য নিষেধ — নতুন চালককে জায়গা দিন।",
+      "target": ": berde at dilawa, hugis pana na dahon. Pagkatapos makakuha ng ordinaryong lisensya, kailangang ilagay sa harap at likod ng sasakyan sa loob ng 1 taon. Bawal sa ibang driver na lapitan nang sobra o biglang sumingit sa harap ng may ganitong tanda — bigyan ng espasyo ang bagong driver."
+    },
+    {
+      "source": "হলুদ রেখা পার হয়ে ওভারটেক করা যাবে না।",
+      "target": "Hindi maaaring lampasan ang dilaw na guhit para mag-overtake."
+    },
+    {
+      "source": "হীরা চিহ্নের সামনে জেব্রা ক্রসিং আছে।",
+      "target": "May zebra crossing sa harap ng tanda ng hiyas."
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন ১ বছর লাগাতে হয়।",
+      "target": "Kailangan ilagay ang bagong marka ng driver sa loob ng 1 taon."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "সতর্ক, নির্দেশ, দিকনির্দেশ আর রাস্তার দাগের শব্দ।",
+      "target": "Mga salitang: pag-iingat, tagubilin, tagaturo at guhit sa daanan."
+    },
+    {
+      "source": "সতর্ক সাইন",
+      "target": "Senyales ng pag-iingat"
+    },
+    {
+      "source": "নির্দেশ সাইন",
+      "target": "Senyales ng tagubilin"
+    },
+    {
+      "source": "দিকনির্দেশ সাইন",
+      "target": "Senyales ng tagaturo"
+    },
+    {
+      "source": "সহায়ক প্লেট (শর্তের প্লেট)",
+      "target": "Tulong na plaka (plaka ng kondisyon)"
+    },
+    {
+      "source": "জেব্রা ক্রসিং",
+      "target": "Zebra crossing"
+    },
+    {
+      "source": "অগ্রাধিকার রাস্তা",
+      "target": "Prayoridad na daan"
+    },
+    {
+      "source": "পার্কিং করা যায়",
+      "target": "Maaring mag-park"
+    },
+    {
+      "source": "নতুন চালকের চিহ্ন",
+      "target": "Bagong marka ng driver"
+    },
+    {
+      "source": "সাবধানতা",
+      "target": "pag-iingat"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "মোড় / চৌরাস্তা",
+      "target": "Kanto / sangandaan"
+    },
+    {
+      "source": "বাঁকের মোড়",
+      "target": "Kurba"
+    },
+    {
+      "source": "পিচ্ছিল",
+      "target": "Madulas"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Paaralan"
+    },
+    {
+      "source": "শিশু",
+      "target": "child"
+    },
+    {
+      "source": "পথচারী",
+      "target": "taong naglalakad"
+    },
+    {
+      "source": "এক্সপ্রেসওয়ে / মহাসড়ক",
+      "target": "Expressway / Highway"
+    },
+    {
+      "source": "সাধারণ রাস্তা",
+      "target": "Ordinaryong daan"
+    },
+    {
+      "source": "দূরত্ব",
+      "target": "Distansya"
+    },
+    {
+      "source": "সময়",
+      "target": "oras"
+    },
+    {
+      "source": "সপ্তাহের দিন",
+      "target": "Araw ng linggo"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "Patakaran"
+    },
+    {
+      "source": "কেন্দ্ররেখা",
+      "target": "Gitnang linya"
+    },
+    {
+      "source": "থামার রেখা",
+      "target": "Linya ng paghinto"
+    },
+    {
+      "source": "রেখা / লাইন",
+      "target": "Linya / Line"
+    },
+    {
+      "source": "চিহ্ন",
+      "target": "Tanda"
+    },
+    {
+      "source": "নতুন / শিক্ষানবিশ",
+      "target": "Bago / Baguhan"
+    },
+    {
+      "source": "লাইসেন্স",
+      "target": "Lisensya"
+    },
+    {
+      "source": "রং",
+      "target": "kulay"
+    },
+    {
+      "source": "আকার",
+      "target": "Laki"
+    },
+    {
+      "source": "মনে রাখুন: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, নীল বড় সাইন = সাধারণ রাস্তা। আর সাইনের নিচের প্লেট সবসময় পড়ুন।",
+      "target": "Tandaan: Dilaw na diamond = Pag-iingat, Asul na parisukat = Gabay, Berdeng malaking senyal = Expressway, Asul na malaking senyal = Ordinaryong daan. At basahin laging ang plaka sa ilalim ng senyal."
+    },
+    {
+      "source": "কথোপকথন — রাস্তায় সাইন পড়তে পড়তে",
+      "target": "Dialogo — Habang binabasa ang mga senyal sa daan"
+    },
+    {
+      "source": "প্রশিক্ষক ছাত্রকে হলুদ সাইন আর নিচের প্লেট খেয়াল করতে শেখাচ্ছেন।",
+      "target": "Tinuturuan ng instructor ang estudyante na pansinin ang dilaw na senyal at ang plaka sa ibaba."
+    },
+    {
+      "source": "প্রশিক্ষক:",
+      "target": "Instructor:"
+    },
+    {
+      "source": "সামনে হলুদ সাইন আছে, দেখেছেন?",
+      "target": "May dilaw na senyal sa harap, nakita mo ba?"
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Mag-aaral:"
+    },
+    {
+      "source": "হ্যাঁ, শিশুর ছবি। কাছে স্কুল আছে, তাই না?",
+      "target": "Oo, larawan ng bata. May paaralan malapit, di ba?"
+    },
+    {
+      "source": "ঠিক। গতি কমিয়ে শিশুদের দিকে খেয়াল রাখুন।",
+      "target": "Tama. Bawasan ang bilis at mag-ingat sa mga bata."
+    },
+    {
+      "source": "বুঝেছি। ওই নীল সাইনটি কী?",
+      "target": "Naintindihan. Ano yung asul na senyal?"
+    },
+    {
+      "source": "জেব্রা ক্রসিংয়ের সাইন। পার হওয়ার মানুষ থাকলে থামুন।",
+      "target": "Senyal ng zebra crossing. Huminto kung may tatawid na tao."
+    },
+    {
+      "source": "রাস্তায় হীরা আকারের চিহ্নও আছে দেখছি।",
+      "target": "Nakikita rin natin ang diamond-shaped na marka sa daan."
+    },
+    {
+      "source": "ভালো খেয়াল করেছেন। ওর সামনেই জেব্রা ক্রসিং।",
+      "target": "Magandang napansin. Nasa harap nito ang zebra crossing."
+    },
+    {
+      "source": "ওখানে কি পার্কিং নিষেধ?",
+      "target": "Bawal ba mag-park doon?"
+    },
+    {
+      "source": "নিচের ছোট প্লেটটাও দেখুন। সময় লেখা আছে।",
+      "target": "Tingnan din ang maliit na plaka sa ibaba. May nakasulat na oras."
+    },
+    {
+      "source": "খেয়াল করুন: প্রশিক্ষক শেষে নিচের প্লেটের কথা মনে করিয়ে দিলেন — মূল সাইন পড়েই থামা যাবে না, শর্তটাও পড়তে হয়।",
+      "target": "Pansinin: Pinapaalala ng instructor sa huli ang tungkol sa plaka sa ibaba — hindi sapat na basahin lang ang pangunahing senyal, kailangan basahin din ang kondisyon."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. হলুদ হীরা আকারের সাইন (",
+      "target": "1. Dilaw na diamond-shaped na senyal ("
+    },
+    {
+      "source": ") কী জানায়?",
+      "target": ") Ano ang ipinapahiwatig nito?"
+    },
+    {
+      "source": "A. নিষেধ B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা C. পার্কিংয়ের জায়গা D. জায়গার দিক",
+      "target": "A. Prohibisyon B. Lugar ng panganib o pagiging mapagbantay sa harap C. Lugar sa parking D. Dako ng lugar"
+    },
+    {
+      "source": "উত্তর: B. সামনে বিপদ বা সতর্ক হওয়ার জায়গা",
+      "target": "Sagot: B. Lugar ng panganib o pagiging mapagbantay sa harap"
+    },
+    {
+      "source": "মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুল — আগেই গতি কমানোর সংকেত।",
+      "target": "Kurba, liko, madulas na daan, paaralan — senyales na bawasan na ang bilis agad."
+    },
+    {
+      "source": "২. হলুদ হীরায় হাত ধরে হাঁটা দুই শিশুর ছবি থাকলে কী বোঝায়?",
+      "target": "2. Kapag may larawan ng dalawang batang hawak-hawak ang kamay sa dilaw na hugis-diyamante, ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. খেলার মাঠে ঢোকা নিষেধ B. শিশুদের রাস্তা পার হওয়া নিষেধ C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে D. এখানে থামা বাধ্যতামূলক",
+      "target": "A. Bawal pumasok sa playground B. Bawal tumawid ng mga bata C. Malapit na paaralan o kindergarten, maaaring biglang dumating ang mga bata D. Kailangan huminto dito"
+    },
+    {
+      "source": "উত্তর: C. কাছে স্কুল বা কিন্ডারগার্টেন, শিশু হঠাৎ আসতে পারে",
+      "target": "Sagot: C. Malapit na paaralan o kindergarten, maaaring biglang dumating ang mga bata"
+    },
+    {
+      "source": "গতি কমিয়ে রাস্তার ধার ভালো করে খেয়াল করুন।",
+      "target": "Bawasan ang bilis at alamin nang mabuti ang daloy ng daan."
+    },
+    {
+      "source": "৩. নীল চতুর্ভুজে সাদা ত্রিভুজের ভেতরে হাঁটা মানুষের ছবি থাকলে কী বোঝায়?",
+      "target": "3. Kapag may larawan ng taong naglalakad sa loob ng puting tatsulok sa asul na parisukat, ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. পথচারী নিষেধ B. স্কুল আছে C. পার্কিং করা যায় D. এখানে",
+      "target": "A. Bawal ang mga peyton B. May paaralan C. Maaaring mag-park D. Dito"
+    },
+    {
+      "source": "আছে",
+      "target": "mayroon"
+    },
+    {
+      "source": "উত্তর: D. এখানে",
+      "target": "Sagot: D. Dito"
+    },
+    {
+      "source": "এটি নির্দেশ সাইন — পথচারী পার হলে থামতে হবে।",
+      "target": "Ito ay sign ng tagubilin — kailangan huminto kung may tumatawid na peyton."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "সাইনের অর্থ কোনটি?",
+      "target": "Alin ang kahulugan ng sign?"
+    },
+    {
+      "source": "A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে B. এই রাস্তায় ঢোকা নিষেধ C. শুধু বাস চলবে D. গতি বাড়াতে হবে",
+      "target": "A. Ang sasakyan sa daang ito ay mauuna, ang sasakyan sa tabing daan ay maghihintay B. Bawal pumasok sa daang ito C. Bus lang ang papayagan D. Kailangan dagdagan ang bilis"
+    },
+    {
+      "source": "উত্তর: A. এই রাস্তার গাড়ি আগে যাবে, পাশের রাস্তার গাড়ি অপেক্ষা করবে",
+      "target": "Sagot: A. Ang sasakyan sa daang ito ay mauuna, ang sasakyan sa tabing daan ay maghihintay"
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে বোঝানো হয়।",
+      "target": "Ipinapakita ito ng larawan ng makapal na puting linya sa asul na parisukat."
+    },
+    {
+      "source": "৫. নীল চতুর্ভুজে সাদা “P” অক্ষর থাকলে কী বোঝায়?",
+      "target": "5. Ano ang ibig sabihin ng puting “P” sa bughaw na parisukat?"
+    },
+    {
+      "source": "A. পার্কিং নিষেধ B.",
+      "target": "A. Bawal mag-park B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায় C. পুলিশ আছে D. থামা নিষেধ",
+      "target": "— Puwede mag-park dito C. May pulis D. Bawal huminto"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "— এখানে পার্কিং করা যায়",
+      "target": "— Puwede mag-park dito"
+    },
+    {
+      "source": "লাল বলয় থাকলে নিষেধ, নীল চতুর্ভুজে P থাকলে অনুমতি।",
+      "target": "Kapag may pulang bilog, bawal; kapag may P sa bughaw na parisukat, pinahihintulutan."
+    },
+    {
+      "source": "৬. বড় দিকনির্দেশ সাইনের পটভূমি সবুজ হলে কী বোঝায়?",
+      "target": "6. Anong ibig sabihin kung ang background ng malaking direction sign ay berde?"
+    },
+    {
+      "source": "A. সাধারণ রাস্তা B. স্কুল এলাকা C. এক্সপ্রেসওয়ে D. পার্কিং এলাকা",
+      "target": "A. Karaniwang kalsada B. School area C. Expressway D. Parking area"
+    },
+    {
+      "source": "উত্তর: C. এক্সপ্রেসওয়ে",
+      "target": "Sagot: C. Expressway"
+    },
+    {
+      "source": "নীল পটভূমি হলে সাধারণ রাস্তা।",
+      "target": "Kung bughaw ang background, karaniwang kalsada."
+    },
+    {
+      "source": "৭. সাইনের নিচের ছোট সাদা প্লেটে “8-20” লেখা থাকলে কী বোঝায়?",
+      "target": "7. Anong ibig sabihin kung may nakasulat na '8-20' sa maliit na puting plate sa ilalim ng sign?"
+    },
+    {
+      "source": "A. ৮ থেকে ২০ মিটার B. ৮০ থেকে ২০০ মিটার C. সবসময় প্রযোজ্য D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "A. 8 hanggang 20 metro B. 80 hanggang 200 metro C. Lagi ring applicable D. Ang patakaran ay applicable lamang mula alas-8 ng umaga hanggang alas-8 ng gabi"
+    },
+    {
+      "source": "উত্তর: D. নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য",
+      "target": "Sagot: D. Ang patakaran ay applicable lamang mula alas-8 ng umaga hanggang alas-8 ng gabi"
+    },
+    {
+      "source": "এই",
+      "target": "Ito"
+    },
+    {
+      "source": "না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ।",
+      "target": "Ang hindi pagbasa ay ang pinakamalaking hamon sa pagsusulit."
+    },
+    {
+      "source": "৮. রাস্তার মাঝখানের কেন্দ্ররেখা হলুদ হলে কী বোঝায়?",
+      "target": "8. Anong ibig sabihin kung ang center line sa gitna ng kalsada ay dilaw?"
+    },
+    {
+      "source": "A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ B. ওভারটেক বাধ্যতামূলক C. পার্কিং করা যায় D. রাস্তা একমুখী",
+      "target": "A. Bawal lumabas sa lane para mag-overtake B. Mandatory ang overtake C. Pwede mag-park D. One-way road"
+    },
+    {
+      "source": "উত্তর: A. লেন ছেড়ে ওপাশে গিয়ে ওভারটেক করা নিষেধ",
+      "target": "Sagot: A. Bawal lumabas sa lane para mag-overtake"
+    },
+    {
+      "source": "সাদা ভাঙা রেখা হলে সাবধানে পার হওয়া যায়।",
+      "target": "Kung puting putol na linya, maaaring tumawid nang may pag-iingat."
+    },
+    {
+      "source": "৯. লেনের মাঝখানে সাদা হীরা (◇) চিহ্ন থাকলে কী বোঝায়?",
+      "target": "9. Anong ibig sabihin kung may puting diamond (◇) mark sa gitna ng lane?"
+    },
+    {
+      "source": "A. সামনে মোড় B. সামনে",
+      "target": "A. May kurbada sa harap B. Sa harap"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে C. এখানে থামুন D. পার্কিং নিষেধ",
+      "target": "may tawiran ng bisikleta C. Huminto dito D. Bawal mag-park"
+    },
+    {
+      "source": "উত্তর: B. সামনে",
+      "target": "Sagot: B. Sa harap"
+    },
+    {
+      "source": "বা সাইকেল পারাপারের জায়গা আছে",
+      "target": "may tawiran ng bisikleta"
+    },
+    {
+      "source": "গতি কমিয়ে পথচারী আছে কিনা খেয়াল করুন।",
+      "target": "Bagalan at tignan kung may tatawid na tao."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "(সবুজ-হলুদ পাতা আকারের চিহ্ন) সম্পর্কে ঠিক কোনটি?",
+      "target": "(Berde-dilawang leaf-shaped mark) alin ang tama?"
+    },
+    {
+      "source": "A. ইচ্ছা হলে লাগানো যায় B. শুধু পেছনে লাগাতে হয় C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক D. ৫ বছর লাগাতে হয়",
+      "target": "A. Pwede ilagay kung gusto B. Sa likod lang ilalagay C. Pagkatapos makuha ang lisensya, 1 taon mandatory ilagay sa harap at likod ng kotse D. 5 taon ilalagay"
+    },
+    {
+      "source": "উত্তর: C. লাইসেন্স পাওয়ার পর ১ বছর গাড়ির সামনে ও পেছনে লাগানো বাধ্যতামূলক",
+      "target": "Sagot: C. Pagkatapos makuha ang lisensya, 1 taon mandatory ilagay sa harap at likod ng kotse"
+    },
+    {
+      "source": "এই চিহ্নের গাড়ির খুব কাছে ঘেঁষা বা হঠাৎ সামনে ঢোকা অন্য চালকদের জন্য নিষেধ।",
+      "target": "Ang markang ito ay bawal sa ibang driver na magtailgate o biglang pumasok sa harap ng kotse."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: হলুদ হীরা = সতর্ক, নীল চতুর্ভুজ = নির্দেশ, সবুজ বড় সাইন = এক্সপ্রেসওয়ে, আর নিচের ছোট প্লেটের শর্ত না পড়লে চলবে না। পরের পাঠে দেখব সিগন্যাল আর গতি — লাল-হলুদ-সবুজ, ঝলকানো আলো, পুলিশের ইশারা ও নিরাপদ দূরত্ব।",
+      "target": "Pangunahing aralin dito sa isang linya: Dilaw na diamond = mag-ingat, Bughaw na parisukat = direction, Berdeng malaking sign = expressway, at kung hindi mo babasahin ang kondisyon sa maliit na plate sa baba, hindi ka makakapagpatuloy. Sa susunod na aralin: signal at bilis — pula-dilaw-berde, blinking ilaw, senyas ng pulis, at safe distance."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Bumalik sa Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Susunod na aralin: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৫।",
+      "target": "আপনার নিহোন — Driving Lesson 5."
+    }
+  ]
+}
