@@ -64,6 +64,7 @@
  const forms=i=>'<ul class="formula-list">'+i.forms.map(f=>'<li>'+ruby(f)+'</li>').join('')+'</ul>';
  const masterclass = makeMasterclass?.({root, course, deep, ruby, esc, bn, plain, readSaved, save, dynT});
  function navigation(){
+  if (masterclass) document.body.dataset.quartetChapter = String(current.chapter);
   document.getElementById('course-progress').value = learned.size;
   document.getElementById('progress-text').textContent = dynT('qt.progressOf',{a:bn(learned.size),b:bn(course.lessons.length)});
   chapterSelect.value=String(current.chapter);

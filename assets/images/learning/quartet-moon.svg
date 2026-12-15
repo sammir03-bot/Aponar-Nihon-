@@ -1,0 +1,32 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .light{animation:shimmer 2.3s ease-in-out 2}
+      @keyframes shimmer{50%{opacity:.35}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#21194e"/><stop offset=".69" stop-color="#9366be"/><stop offset="1" stop-color="#f8a3d0"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#fffac7"/><stop offset="1" stop-color="#c189ff" stop-opacity="0"/></radialGradient>
+    <pattern id="stars" width="139" height="52" patternUnits="userSpaceOnUse">
+      <path fill="#fedfff" d="M28 10l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/><circle cx="63" cy="34" r="1" fill="white"/><circle cx="95" cy="7" r=".8" fill="#fec"/><circle cx="123" cy="29" r="1.3" fill="#faf"/>
+    </pattern>
+    <g id="cedar" fill="#1c173e"><path d="M0 0l-10 30 6-3-13 25 9-4-15 30h46L8 48l9 4L4 27l6 3z"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h700v140H0z"/>
+  <path fill="url(#stars)" d="M0 0h700v80H0z"/>
+  <circle class="light" cx="333" cy="54" r="105" fill="url(#halo)"/>
+  <circle cx="333" cy="54" r="37" fill="#fff1c8"/>
+  <path fill="#edc4fe" opacity=".5" d="M197 55l97-5 34 5zm154-18 52-4 81 5z"/>
+  <path fill="#654692" d="M0 50l95-19 80 35 51-3 97 22 84-12 36-24 47 8 56-18 154 22v79H0z"/>
+  <path fill="#3b2b68" d="M0 48l177 28 48-9 84 27 82-12 61-13 47 4 111-54 90 7v114H0z"/>
+  <path fill="#694f99" d="M145 97h440v43H145z"/>
+  <path fill="#e9aada" d="M292 100h78l-22 3h-37zm16 8h58l-19 2h-33zm-20 9h98l-38 2h-79zm26 8h67l-21 3h-60zm-34 8h107l-46 5z"/>
+  <path fill="#191635" d="M0 52l110 3 137 39 74 6-115 10 46 11-83 19H0zm700-33L511 71l-31 21-92 13 81 5-51 9 91 21h191z"/>
+  <use href="#cedar" x="232" y="22"/><use href="#cedar" x="207" y="6"/><use href="#cedar" x="475" y="20"/><use href="#cedar" x="496" y="9"/>
+  <g fill="#35193c">
+    <path d="M370 45h9l-3 64h-11zm51 0h9l5 64h-11zM357 62h86v5h-86zm39-16h8v18h-8z"/>
+    <path d="M348 34q52 12 104 0l-6 10q-46 8-92 0z"/><path fill="#f38385" d="M354 44q46 8 92 0l-3 5q-43 8-86 0zM370 51h3l-4 49h-3zm51 0h3l4 49h-3z"/>
+  </g>
+  <g class="light" fill="#ffe59b"><circle cx="270" cy="80" r="2"/><circle cx="176" cy="93" r="2"/><circle cx="417" cy="16" r="1.8"/><circle cx="467" cy="102" r="2"/><circle cx="446" cy="86" r="1.4"/><circle cx="201" cy="114" r="1.4"/></g>
+</svg>

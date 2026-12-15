@@ -1,0 +1,36 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .lights{animation:pulse 2.2s ease-in-out 2}
+      @keyframes pulse{50%{opacity:.79}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#321f3c"/><stop offset=".66" stop-color="#ba5352"/><stop offset="1" stop-color="#ffc674"/></linearGradient>
+    <radialGradient id="paper"><stop stop-color="#fff2a1"/><stop offset=".7" stop-color="#ffb446"/><stop offset="1" stop-color="#f15c2d"/></radialGradient>
+    <radialGradient id="halo"><stop stop-color="#ffce54" stop-opacity=".75"/><stop offset="1" stop-color="#ff762d" stop-opacity="0"/></radialGradient>
+    <pattern id="shops" width="64" height="60" patternUnits="userSpaceOnUse">
+      <rect width="64" height="60" fill="#502437"/><path fill="#ea8443" d="M4 2h54v32H4zM12 40h40v20H12z"/>
+      <path stroke="#6c2a2b" stroke-width="3" d="M4 15h54M14 0v35M25 0v35M36 0v35M48 0v35M32 40v20"/>
+    </pattern>
+    <g id="lantern">
+      <circle fill="url(#halo)" r="58"/>
+      <path fill="#ffab44" d="M-1 20h2l2 17h-6z"/><rect x="-8" y="-26" width="16" height="52" rx="2" fill="#321a2c"/>
+      <rect x="-18" y="-22" width="36" height="44" rx="15" fill="url(#paper)"/>
+      <path fill="none" stroke="#a33c25" opacity=".4" d="M-15-15q15 4 30 0m-33 7q18 4 36 0m-36 7q18 4 36 0m-36 7q18 4 36 0m-32 7q14 4 28 0"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h700v140H0z"/>
+  <circle cx="366" cy="88" r="23" fill="#ffce79"/>
+  <path fill="#773449" d="M228 140V67l38 7v15h23V71h18v26h24v12h16V94h16v14h11V91h24V81h12V67h11v17h52v56z"/>
+  <path fill="url(#shops)" d="M0 0h139l72 56 58 31 38 27 28 26H0zm700 0H561l-72 56-58 31-38 27-28 26h335z"/>
+  <g id="roof" fill="#291b30"><path d="M0 0h135l104 63-39-2L0 26zm0 71 201-10 87 38-135-15L0 89zm298 36 37 25-133-19z"/><path stroke="#321c2b" stroke-width="8" d="M188 51v89m76-49v49m44-22v22"/></g>
+  <use href="#roof" transform="translate(700) scale(-1 1)"/>
+  <path fill="none" stroke="#261329" stroke-width="3" d="M0 0q350 81 700 0M120 0q230 59 460 0"/>
+  <g class="lights">
+  <use href="#lantern" transform="translate(350 55) scale(.53)"/><use href="#lantern" transform="translate(299 52) scale(.67)"/><use href="#lantern" transform="translate(401 52) scale(.67)"/>
+  <use href="#lantern" transform="translate(239 51) scale(.93)"/><use href="#lantern" transform="translate(461 51) scale(.93)"/>
+  <use href="#lantern" transform="translate(155 45) scale(1.25)"/><use href="#lantern" transform="translate(545 45) scale(1.25)"/>
+  <use href="#lantern" transform="translate(47 39) scale(1.68)"/><use href="#lantern" transform="translate(653 39) scale(1.68)"/>
+  </g>
+</svg>

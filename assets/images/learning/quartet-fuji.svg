@@ -1,0 +1,29 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .clouds{animation:drift 4.5s ease-out}
+      :target .wake{animation:drift 2s ease-in-out alternate 2}
+      @keyframes drift{from{transform:translateX(-20px)}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#67b5e5"/><stop offset=".68" stop-color="#e6f7f5"/><stop offset=".69" stop-color="#81d5ea"/><stop offset="1" stop-color="#3389c1"/></linearGradient>
+    <linearGradient id="slope" x2=".3" y2="1"><stop stop-color="#4367aa"/><stop offset="1" stop-color="#83c4dd"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h700v140H0z"/>
+  <circle cx="429" cy="49" r="30" fill="#ffdfa8"/>
+  <g class="clouds" fill="#fff" opacity=".8">
+    <path d="M62 43q24-8 62-9 10-22 31-12 29-31 62 7 26-7 44 8l60 5zm358 15 67-7q12-17 29-10 28-35 57-2 29-13 60 13l47 5z"/>
+    <path d="M230 20l55-5 39 4zm204 0 56-6 46 6z"/>
+  </g>
+  <path fill="url(#slope)" d="M148 100Q273 80 330 24l14-1 9 2 12-1q55 50 186 76Z"/>
+  <path fill="#3665a7" d="M348 27l17-3q55 50 186 76H402l-39-38 16 7z"/>
+  <path fill="white" d="M288 56l42-32 14-1 9 2 12-1 43 31-29-11 17 19-31-18 2 12-15-16-15 24 4-21-22 13 6-10z"/>
+  <path fill="#5596b1" d="M0 47l88 16 53-9 90 25 43-5 68 23 99-25 20 5 121-36 118 21v39H0z"/>
+  <path fill="#226581" d="M0 59l75 10 60-8 112 28 92 11-339 2zm700-5L558 69l-50 16-150 15h342z"/>
+  <path fill="#376699" opacity=".43" d="M213 103h275l-99 21-29 16h-36l-24-14z"/>
+  <path class="wake" fill="none" stroke="#cef8ff" stroke-width="2" d="M107 111h101m29 12h89m-59 9h43m96-21h63m-95 15h87m-36-8h91m-54 17h135m-463-6h66m111-19h51"/>
+  <path fill="#163f60" d="M0 75l193 30-78 6 62 5-78 24H0zm700-1-179 30 105 5-133 31h207zM391 117h25l-5 4h-15z"/>
+  <path fill="white" d="M404 94l-12 21h12zm2 6v15h8z"/>
+  <path fill="none" stroke="#31587f" stroke-width="1.7" d="M228 55q6-1 10 4 4-5 10-5m-40 12q5-1 8 3 4-4 9-4m259-40q5-2 9 3 4-5 10-5"/>
+</svg>
