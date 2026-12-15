@@ -75,3 +75,32 @@ for (const [level, total, grammarCount, kanjiTotal] of [['n4', 7, 2, 210], ['n5'
     }
   });
 }
+
+test('N5 editorial studio keeps all six course cards and progress controls at 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 740 });
+  await page.goto('/n5.html');
+  await expect(page.locator('[data-library-grid] .lh-resource-card')).toHaveCount(6);
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(244, 242, 237)');
+  await expect(page.locator('[data-continue]')).toBeVisible();
+  await expect(page.locator('[data-progress-value]')).toBeVisible();
+  await expect(page.locator('[data-library-filter="all"]')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('N5 shares the N3 landscape tone preference without changing course progress', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 740 });
+  await page.goto('/n5.html');
+  const toggle = page.locator('[data-n5-tone]');
+  await expect(toggle).toBeVisible();
+  await expect(page.locator('body')).toHaveAttribute('data-tone', 'day');
+  await toggle.click();
+  await expect(page.locator('body')).toHaveAttribute('data-tone', 'night');
+  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(8, 14, 28)');
+  await page.reload();
+  await expect(page.locator('body')).toHaveAttribute('data-tone', 'night');
+  await expect(page.locator('[data-library-grid] .lh-resource-card')).toHaveCount(6);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await toggle.click();
+  await expect(page.locator('body')).toHaveAttribute('data-tone', 'day');
+});

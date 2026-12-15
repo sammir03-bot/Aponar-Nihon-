@@ -44,3 +44,18 @@ test('QUARTET study guide remains readable when preference storage is unavailabl
   await expect(page.locator('#guide-1')).toBeVisible();
   await expect(page.locator('#guide-1 .sentence')).toHaveCount(65);
 });
+
+for (const [volume, route, hash] of [[1, 'n3', '#guide-1-part-6'], [2, 'n2', '#guide-1-part-5']]) {
+  test(`QUARTET ${volume} passage preserves ruby, Bengali meaning and note in the new reader at 320px`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 740 });
+    await page.goto(`/${route}-quartet-study-guide.html${hash}`);
+    const sentence = page.locator('#guide-1 .sentence:visible').first();
+    await expect(sentence).toBeVisible();
+    await expect(sentence).toHaveCSS('display', 'grid');
+    await expect(sentence.locator('.jp').first()).toBeVisible();
+    await expect(sentence.locator('ruby rt').first()).toBeVisible();
+    await expect(sentence.locator('.sentence-note').first()).toBeVisible();
+    expect(await sentence.evaluate(node => node.getBoundingClientRect().width <= innerWidth)).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  });
+}

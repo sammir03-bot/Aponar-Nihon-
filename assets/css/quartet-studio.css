@@ -133,3 +133,76 @@ body.quartet-page{background:var(--qs-bg);color:var(--qs-text);font:17px/1.85 Qu
  .quartet-page #panel,.quartet-page .card,.quartet-page .example,.quartet-guide .study-chapter,.quartet-guide details,.quartet-guide .formula,.quartet-guide .notice,.quartet-guide .sentence-note{background:white;color:black;border-color:#999}
  .quartet-page h1,.quartet-page h2,.quartet-page h3,.quartet-page p,.quartet-page rt,.quartet-page .meaning,.quartet-page .meta,.quartet-page .tip,.quartet-page .example .translation,.quartet-guide td,.quartet-guide th{color:black!important;background:transparent}
 }
+
+
+/* Passage Reader / QUARTET I + II. Scoped to guide pages, not grammar
+   workspaces. Preserve chapter colours, every source sentence and its ruby,
+   translation, note and existing deep links. Print keeps the previous layout. */
+@media screen {
+  body.quartet-guide {
+    --qr-paper:#202f40; --qr-ink:#f4f5f0; --qr-muted:#bbc9d7;
+    --qr-edge:#42576d; --qr-note:#223d38; --qr-note-ink:#def0df;
+    --qr-number:#314963; --qr-ruby:#c0d3ed;
+  }
+  body.quartet-guide[data-quartet-volume="1"] {
+    --qr-paper:#fffefa; --qr-ink:#213b37; --qr-muted:#52655d;
+    --qr-edge:#d6dfd4; --qr-note:#eaf2e9; --qr-note-ink:#263e34;
+    --qr-number:#e6ede4; --qr-ruby:#54675f;
+  }
+  body.quartet-guide #study-content { width:min(100%,1000px); min-width:0; padding-inline:clamp(10px,2.2vw,24px); }
+  body.quartet-guide #study-content [data-study-chapter] { min-width:0; padding:clamp(15px,3vw,32px); border-radius:20px; }
+  body.quartet-guide #study-content [data-study-chapter] :is(.sentence-guide,.card) { min-width:0; max-width:100%; }
+  body.quartet-guide #study-content [data-study-chapter] .sentence-guide {
+    display:grid; grid-template-columns:minmax(0,1fr); gap:14px; margin-block:18px 26px;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .card:has(>.sentence-guide) {
+    padding:clamp(12px,2vw,20px); border-radius:15px; background:transparent;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence {
+    display:grid; grid-template-columns:minmax(0,1fr); gap:10px; min-width:0;
+    border:1px solid var(--qr-edge); border-inline-start:4px solid var(--lesson-accent,var(--qs-accent));
+    border-radius:14px; padding:clamp(14px,2.4vw,24px); margin-block:14px;
+    background:var(--qr-paper); color:var(--qr-ink); box-shadow:0 3px 12px #00000008;
+    overflow-wrap:anywhere; scroll-margin-top:24px;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence-guide>.sentence { margin:0; }
+  body.quartet-guide #study-content [data-study-chapter] .sentence:last-child { border:1px solid var(--qr-edge); border-inline-start:4px solid var(--lesson-accent,var(--qs-accent)); }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.sentence-label {
+    justify-self:start; max-width:100%; width:fit-content; margin:0; padding:4px 10px;
+    border-radius:6px; font-size:13px; line-height:1.7; font-weight:700;
+    color:var(--lesson-accent,var(--qr-ink)); background:var(--lesson-tint,var(--qr-number));
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.jp {
+    margin:0; padding:5px 0 12px; border-block-end:1px solid var(--qr-edge);
+    font-size:clamp(20px,2.5vw,25px); line-height:2.55; letter-spacing:.015em;
+    color:var(--qr-ink); font-weight:500; word-break:normal; overflow-wrap:anywhere;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.jp ruby { ruby-align:center; }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.jp rt { color:var(--qr-ruby); font-weight:400; letter-spacing:0; }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>p:not(.jp,.sentence-label,.sentence-note),
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.bn-meaning {
+    margin:0; color:var(--qr-ink); font-size:clamp(16px,1.8vw,18px); line-height:1.95;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.sentence-note {
+    margin:0; padding:11px 13px; border:1px solid var(--qr-edge);
+    border-inline-start:3px solid var(--lesson-accent,var(--qs-accent)); border-radius:9px;
+    background:var(--qr-note); color:var(--qr-note-ink); font-size:15px; line-height:1.95;
+  }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.sentence-note :is(b,strong) { color:inherit; }
+  body.quartet-guide #study-content [data-study-chapter] .sentence>.sentence-note rt { color:var(--qr-muted); }
+  body.quartet-guide #study-content [data-study-chapter] .skill-nav { gap:8px; padding-block-end:13px; border-block-end:1px solid var(--qr-edge); }
+  body.quartet-guide #study-content [data-study-chapter] .skill-nav a { min-height:44px; line-height:1.55; overflow-wrap:anywhere; max-width:100%; }
+  body.quartet-guide #study-content [data-study-chapter] :is(h3[id],h4[id]) { scroll-margin-top:22px; }
+  body.quartet-guide #study-toolbar select { min-height:48px; max-width:100%; }
+  body.quartet-guide #study-content :is(a,button,summary):focus-visible,
+  body.quartet-guide #study-toolbar select:focus-visible { outline:3px solid var(--qs-accent); outline-offset:3px; }
+  @media(max-width:520px) {
+    body.quartet-guide #study-content { padding-inline:8px; }
+    body.quartet-guide #study-content [data-study-chapter] { padding:11px; border-radius:13px; }
+    body.quartet-guide #study-content [data-study-chapter] .card:has(>.sentence-guide) { padding:9px; }
+    body.quartet-guide #study-content [data-study-chapter] .sentence { padding:12px 11px; gap:8px; border-radius:11px; }
+    body.quartet-guide #study-content [data-study-chapter] .sentence>.jp { font-size:20px; line-height:2.5; }
+    body.quartet-guide #study-content [data-study-chapter] .sentence>.sentence-note { padding:9px 10px; }
+    body.quartet-guide #study-content [data-study-chapter] .sentence-guide { gap:10px; }
+  }
+}
