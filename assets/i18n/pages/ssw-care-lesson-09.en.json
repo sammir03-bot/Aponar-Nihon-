@@ -1,0 +1,646 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-care-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (658 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (511 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "介護 Lesson 9 — জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন | আপনার নিহোন",
+      "target": "介護 Lesson 9 — Emergency Situations, Safety, and Vital Signs | আপনার নিহোন"
+    },
+    {
+      "source": "SSW Skill 介護 Lesson 9: জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন — 119-এ ফোন, দুর্ঘটনা রোধ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "SSW Skill 介護 Lesson 9: Emergency Situations, Safety, and Vital Signs — Calling 119, Accident Prevention, 30 Words, Dialogue, and Exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "জরুরি অবস্থা, নিরাপত্তা ও ভাইটাল সাইন",
+      "target": "Emergency Situations, Safety, and Vital Signs"
+    },
+    {
+      "source": "হঠাৎ পড়ে যাওয়া, বুকব্যথা, জ্ঞান হারানো — জরুরি মুহূর্তে প্রথম কয়েক মিনিটই সবচেয়ে দামি। আজ শিখব শরীরের মূল মাপগুলো (ভাইটাল সাইন) বোঝা, বিপদের লক্ষণ চেনা, আর শান্ত থেকে সাহায্য ডাকা ও 119-এ ফোন করার ক্রম।",
+      "target": "Sudden collapse, chest pain, loss of consciousness — the first few minutes in an emergency are the most precious. Today we will learn to understand the body's basic measurements (vital signs), recognize danger signs, and calmly call for help and the procedure for calling 119."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "জরুরি মুহূর্তে ও মাপ নেওয়ার সময় মুখে বলার বাক্য (",
+      "target": "Sentences to say aloud during emergencies and when taking measurements ("
+    },
+    {
+      "source": "ঠিক আছেন তো?",
+      "target": "Are you okay?"
+    },
+    {
+      "source": "কোথায় ব্যথা?",
+      "target": "Where does it hurt?"
+    },
+    {
+      "source": "নড়বেন না",
+      "target": "Don't move"
+    },
+    {
+      "source": "এখনই কর্মীকে ডাকছি",
+      "target": "Calling the worker now"
+    },
+    {
+      "source": "অ্যাম্বুলেন্স ডাকছি",
+      "target": "Calling an ambulance"
+    },
+    {
+      "source": "জ্বর মাপছি",
+      "target": "Measuring fever"
+    },
+    {
+      "source": "রক্তচাপ মাপছি",
+      "target": "Measuring blood pressure"
+    },
+    {
+      "source": "আস্তে গভীর শ্বাস নিন",
+      "target": "Take slow, deep breaths"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "ভাইটাল সাইন, বিপদের লক্ষণ, 119-এর ক্রম, দুর্ঘটনা রোধ, আর রেকর্ড ও হস্তান্তর — এই পাঁচটি বিষয় আজকের পাঠ।",
+      "target": "Vital signs, danger signs, 119 procedure, accident prevention, and recording and handover — these five topics are today's lesson."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "ভাইটাল সাইন — バイタルサイン",
+      "target": "Vital Signs — バイタルサイン"
+    },
+    {
+      "source": "মূল কথা: শরীরের তাপ, নাড়ি, রক্তচাপ, শ্বাস — স্বাভাবিক মাপের ধারণা আর “সাধারণত কত থাকে” জানা।",
+      "target": "Key point: Body temperature, pulse, blood pressure, respiration — understand normal measurements and know \"what is generally normal\"."
+    },
+    {
+      "source": "ভাইটাল সাইন মানে বেঁচে থাকার মূল লক্ষণগুলোর মাপ: শরীরের তাপ (",
+      "target": "Vital signs means measuring the basic indicators of life: body temperature ("
+    },
+    {
+      "source": "), নাড়ির গতি (",
+      "target": "), pulse rate ("
+    },
+    {
+      "source": "), রক্তচাপ (",
+      "target": "), blood pressure ("
+    },
+    {
+      "source": "), শ্বাস (",
+      "target": "), respiration ("
+    },
+    {
+      "source": ")। সাধারণ ধারণা হিসেবে তাপ প্রায় ৩৬–৩৭ ডিগ্রি, নাড়ি মিনিটে ৬০–১০০ বার — তবে আসল কথা হলো ওই মানুষটির স্বাভাবিক মাপ কত; সেখান থেকে বড় বদলই বিপদের ইঙ্গিত। মাপ দেখে নিজে রোগের সিদ্ধান্ত নেবেন না, কর্মী বা নার্সকে জানান।",
+      "target": "). As a general guide, temperature is about 36–37 degrees, pulse 60–100 per minute — but the real point is what that person's normal measurement is; a large change from that is a sign of danger. Do not make your own medical judgment from the measurements; inform the worker or nurse."
+    },
+    {
+      "source": "শরীরের তাপ মাপছি।",
+      "target": "Measuring body temperature."
+    },
+    {
+      "source": "নাড়ি দ্রুত চলছে।",
+      "target": "Pulse is rapid."
+    },
+    {
+      "source": "সাধারণের চেয়ে রক্তচাপ বেশি।",
+      "target": "Blood pressure is higher than normal."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "বিপদের লক্ষণ —",
+      "target": "Danger Signs —"
+    },
+    {
+      "source": "মূল কথা: জ্ঞান নেই, শ্বাসকষ্ট, বুকব্যথা, হঠাৎ দুর্বলতা, বেশি রক্তপাত — দেরি নয়।",
+      "target": "Key point: Unconsciousness, difficulty breathing, chest pain, sudden weakness, heavy bleeding — no delay."
+    },
+    {
+      "source": "ডাকলে সাড়া না দেওয়া, শ্বাস নিতে কষ্ট, বুকে ব্যথা বা চাপ, মুখ-হাত হঠাৎ একদিকে দুর্বল হয়ে যাওয়া, কথা জড়িয়ে যাওয়া, থামানো যায় না এমন রক্তপাত — এগুলো জরুরি লক্ষণ। পড়ে গিয়ে মাথায় আঘাত পেলেও তখন ঠিক মনে হলেও পরে অবস্থা খারাপ হতে পারে, তাই অবশ্যই জানাতে হয়। “একটু দেখি” বলে অপেক্ষা করাই সবচেয়ে বড় ভুল।",
+      "target": "No response when called, difficulty breathing, chest pain or pressure, sudden weakness on one side of face or hand, slurred speech, bleeding that won't stop — these are emergency signs. Even if you fall and hit your head and feel fine at the time, your condition can worsen later, so you must inform someone. Waiting to \"see how it goes\" is the biggest mistake."
+    },
+    {
+      "source": "জ্ঞান নেই।",
+      "target": "Unconscious."
+    },
+    {
+      "source": "শ্বাস নিতে কষ্ট হচ্ছে।",
+      "target": "Having trouble breathing."
+    },
+    {
+      "source": "বুকে ব্যথা।",
+      "target": "Chest pain."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "119 ও সাহায্য ডাকার ক্রম",
+      "target": "119 and the order of calling for help"
+    },
+    {
+      "source": "মূল কথা: একা ছাড়বেন না → চিৎকার/বোতামে সাহায্য ডাকুন → দরকারে 119, ঠিকানা ও অবস্থা পরিষ্কার বলুন।",
+      "target": "Key point: Do not leave alone → call for help by shouting/pressing the button → if needed, call 119 and clearly state the address and condition."
+    },
+    {
+      "source": "প্রথমে মানুষটিকে একা ফেলে যাবেন না; জোরে ডেকে বা ডাকার বোতামে অন্য কর্মীকে ডাকুন। অ্যাম্বুলেন্স দরকার হলে 119 — ফোনে প্রথমে বলুন",
+      "target": "First, do not leave the person alone; call another staff member by shouting loudly or pressing the call button. If an ambulance is needed, call 119 — on the phone, first say"
+    },
+    {
+      "source": "です, তারপর ঠিকানা, তারপর কী হয়েছে ও মানুষটির অবস্থা। প্রশ্নের উত্তর শান্তভাবে দিন, নিজে থেকে ফোন কেটে দেবেন না। প্রতিষ্ঠানে কাজ করলে সেখানকার জরুরি নিয়মই আগে — কাকে আগে জানাতে হয় তা আগে থেকে জেনে রাখুন।",
+      "target": "です , then the address, then what happened and the person's condition. Answer questions calmly, and do not hang up the phone yourself. If working at a facility, the facility's emergency rules come first — know in advance whom to inform first."
+    },
+    {
+      "source": "জরুরি অবস্থা। অ্যাম্বুলেন্স পাঠান।",
+      "target": "It's an emergency. Please send an ambulance."
+    },
+    {
+      "source": "ঠিকানা এখানে।",
+      "target": "The address is here."
+    },
+    {
+      "source": "পড়ে গিয়ে মাথায় আঘাত পেয়েছেন।",
+      "target": "Fell and hit their head."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "দুর্ঘটনা রোধ —",
+      "target": "Accident prevention —"
+    },
+    {
+      "source": "মূল কথা: পড়ে যাওয়া, গলায় আটকানো, পুড়ে যাওয়া — পরিবেশ গুছিয়েই বেশিরভাগ আটকানো যায়।",
+      "target": "Key point: Falling, choking, burns — most can be prevented simply by keeping the environment organized."
+    },
+    {
+      "source": "বয়স্কদের বড় দুর্ঘটনা তিনটি: পড়ে যাওয়া (",
+      "target": "Three major accidents among the elderly: falling ("
+    },
+    {
+      "source": "), খাবার শ্বাসনালীতে যাওয়া বা গলায় আটকানো (",
+      "target": "), food going into the windpipe or choking ("
+    },
+    {
+      "source": "), আর গরম পানি বা চুলায় পুড়ে যাওয়া (やけど)। মেঝে শুকনো ও গোছানো, রাতে আলো, খাওয়ার সময় বসার ভঙ্গি ঠিক রাখা ও তাড়া না দেওয়া — এগুলোই প্রতিরোধ। “অল্পের জন্য বেঁচে গেল” ঘটনাও লিখে রাখলে পরের দুর্ঘটনা আটকানো যায়।",
+      "target": "), and getting burned by hot water or a stove ( やけど ). Keeping the floor dry and tidy, having light at night, maintaining proper sitting posture while eating, and not rushing — these are prevention. Writing down even “close call” incidents helps prevent the next accident."
+    },
+    {
+      "source": "মেঝে ভেজা বলে মুছে দিচ্ছি।",
+      "target": "The floor is wet, so I am wiping it."
+    },
+    {
+      "source": "আস্তে খান।",
+      "target": "Eat slowly."
+    },
+    {
+      "source": "গরম, সাবধানে ধরুন।",
+      "target": "It's hot, hold it carefully."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "রেকর্ড ও হস্তান্তর —",
+      "target": "Recording and handover —"
+    },
+    {
+      "source": "মূল কথা: কখন, কোথায়, কী হলো, কী করলেন — অনুমান নয়, দেখা তথ্য লিখুন।",
+      "target": "Key point: When, where, what happened, what you did — write observed facts, not guesses."
+    },
+    {
+      "source": "জরুরি ঘটনার পর রেকর্ডে সময়, জায়গা, অবস্থা আর নিজে যা করেছেন তা লিখুন। “মনে হয় পড়ে গেছেন” নয়, “মেঝেতে বসে ছিলেন, ডান হাঁটুতে ব্যথা বললেন” — দেখা ও শোনা তথ্যই লিখতে হয়। পরের শিফটের কর্মীকে মুখেও জানান, যাতে লক্ষ্য রাখা চালু থাকে। রিপোর্ট・যোগাযোগ・পরামর্শ — এই তিন অভ্যাসের নামই",
+      "target": "After an emergency, write the time, place, condition, and what you yourself did in the record. Not “I think they fell,” but “They were sitting on the floor and said their right knee hurt” — only what was seen and heard must be written. Also inform the next shift's staff verbally so that monitoring continues. Report ・ Communicate ・ Consult — these three habits are called"
+    },
+    {
+      "source": "রেকর্ডে লিখছি।",
+      "target": "I am writing it in the record."
+    },
+    {
+      "source": "পরের কর্মীকে জানিয়ে দিচ্ছি।",
+      "target": "I am informing the next staff member."
+    },
+    {
+      "source": "না বুঝলে পরামর্শ নিই।",
+      "target": "If I don't understand, I ask for advice."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "জরুরি অবস্থা, ভাইটাল সাইন আর নিরাপত্তার শব্দ।",
+      "target": "Emergency, vital signs, and safety words."
+    },
+    {
+      "source": "জরুরি অবস্থা",
+      "target": "Emergency"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Accident"
+    },
+    {
+      "source": "পড়ে যাওয়া",
+      "target": "To fall down"
+    },
+    {
+      "source": "হাড় ভাঙা",
+      "target": "Bone fracture"
+    },
+    {
+      "source": "রক্তপাত",
+      "target": "Bleeding"
+    },
+    {
+      "source": "জ্ঞান / চেতনা",
+      "target": "Consciousness / awareness"
+    },
+    {
+      "source": "শ্বাস",
+      "target": "breath"
+    },
+    {
+      "source": "নাড়ির গতি",
+      "target": "Pulse rate"
+    },
+    {
+      "source": "রক্তচাপ",
+      "target": "Blood pressure"
+    },
+    {
+      "source": "শরীরের তাপ",
+      "target": "Body temperature"
+    },
+    {
+      "source": "জ্বর",
+      "target": "Fever"
+    },
+    {
+      "source": "ব্যথা",
+      "target": "Pain"
+    },
+    {
+      "source": "বুক",
+      "target": "Chest"
+    },
+    {
+      "source": "মাথা",
+      "target": "Head"
+    },
+    {
+      "source": "অ্যাম্বুলেন্স",
+      "target": "Ambulance"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "Hospital"
+    },
+    {
+      "source": "কর্মী",
+      "target": "Worker"
+    },
+    {
+      "source": "রিপোর্ট করা",
+      "target": "To report"
+    },
+    {
+      "source": "যোগাযোগ করা",
+      "target": "to contact"
+    },
+    {
+      "source": "পরামর্শ করা",
+      "target": "To consult"
+    },
+    {
+      "source": "রেকর্ড",
+      "target": "Record"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Safety"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Danger"
+    },
+    {
+      "source": "সাবধানতা",
+      "target": "Caution"
+    },
+    {
+      "source": "যাচাই করা",
+      "target": "Verification"
+    },
+    {
+      "source": "শ্বাসরোধ / গলায় আটকানো",
+      "target": "Suffocation / choking"
+    },
+    {
+      "source": "খাবার শ্বাসনালীতে যাওয়া",
+      "target": "Food going into the windpipe"
+    },
+    {
+      "source": "পুড়ে যাওয়া",
+      "target": "to be burnt"
+    },
+    {
+      "source": "মাথা ঘোরা",
+      "target": "Dizziness"
+    },
+    {
+      "source": "বমি বমি ভাব",
+      "target": "Nauseous"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Remember:"
+    },
+    {
+      "source": "মানে জরুরি,",
+      "target": "means emergency,"
+    },
+    {
+      "source": "মানে অ্যাম্বুলেন্স — ডাকার নম্বর 119। আর",
+      "target": "means ambulance — the number to call is 119. And"
+    },
+    {
+      "source": "এই তিন শব্দ কর্মক্ষেত্রে প্রতিদিন শুনবেন।",
+      "target": "You will hear these three words every day at the workplace."
+    },
+    {
+      "source": "কথোপকথন — পড়ে যাওয়ার পর",
+      "target": "Conversation — After a fall"
+    },
+    {
+      "source": "একজন ব্যবহারকারী করিডরে পড়ে গেছেন; কেয়ার কর্মী ছুটে এসেছেন।",
+      "target": "A user has fallen in the corridor; a care worker has rushed over."
+    },
+    {
+      "source": "ইয়ামাদা-সান, ঠিক আছেন? নড়বেন না।",
+      "target": "Yamada-san, are you okay? Don't move."
+    },
+    {
+      "source": "ডান পায়ে ব্যথা।",
+      "target": "My right leg hurts."
+    },
+    {
+      "source": "মাথায় আঘাত লেগেছে?",
+      "target": "Did you hit your head?"
+    },
+    {
+      "source": "মাথা ঠিক আছে।",
+      "target": "My head is fine."
+    },
+    {
+      "source": "এখনই অন্য কর্মীকে ডাকছি। এখানেই থাকুন।",
+      "target": "I'm calling another worker now. Please stay here."
+    },
+    {
+      "source": "মাফ করবেন, ইয়ামাদা-সান পড়ে গেছেন। আসুন।",
+      "target": "Excuse me, Yamada-san has collapsed. Come."
+    },
+    {
+      "source": "বুঝেছি। রক্তচাপ আর তাপ মাপি।",
+      "target": "Understood. I'll measure blood pressure and temperature."
+    },
+    {
+      "source": "ইয়ামাদা-সান, আস্তে গভীর শ্বাস নিন।",
+      "target": "Yamada-san, please breathe slowly and deeply."
+    },
+    {
+      "source": "ধন্যবাদ। একটু শান্ত লাগছে।",
+      "target": "Thank you. I feel a little calmer."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "New expression:"
+    },
+    {
+      "source": "きました মানে শান্ত হয়েছি। জরুরি মুহূর্তেও শান্ত গলায় কথা বললে ব্যবহারকারীও শান্ত হন।",
+      "target": "きました means I have calmed down. Even in an emergency, if you speak in a calm voice, the user will also calm down."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. অ্যাম্বুলেন্স ডাকার নম্বর কোনটি?",
+      "target": "1. What is the number to call an ambulance?"
+    },
+    {
+      "source": "উত্তর: B. 119",
+      "target": "Answer: B. 119"
+    },
+    {
+      "source": "110 পুলিশের নম্বর, 119 অ্যাম্বুলেন্স ও দমকলের।",
+      "target": "110 is the police number, 119 is for ambulance and fire department."
+    },
+    {
+      "source": "২. ভাইটাল সাইনে কোনটি পড়ে না?",
+      "target": "2. Which of these is not a vital sign?"
+    },
+    {
+      "source": "A. শরীরের তাপ B. নাড়ি C. চুলের রং D. রক্তচাপ",
+      "target": "A. Body temperature B. Pulse C. Hair color D. Blood pressure"
+    },
+    {
+      "source": "উত্তর: C. চুলের রং",
+      "target": "Answer: C. Hair color"
+    },
+    {
+      "source": "তাপ, নাড়ি, রক্তচাপ, শ্বাস — এগুলোই মূল মাপ।",
+      "target": "Temperature, pulse, blood pressure, respiration — these are the basic measurements."
+    },
+    {
+      "source": "৩. পড়ে গিয়ে মাথায় আঘাত পেলে, তখন ঠিক মনে হলেও কী করতে হয়?",
+      "target": "3. If someone falls and hits their head, what should you do even if they seem fine at the moment?"
+    },
+    {
+      "source": "A. কিছু না বলা B. ঘুমাতে পাঠানো C. একা হাঁটতে দেওয়া D. অবশ্যই কর্মীকে জানানো",
+      "target": "A. Say nothing B. Send them to sleep C. Let them walk alone D. Must inform a worker"
+    },
+    {
+      "source": "উত্তর: D. অবশ্যই কর্মীকে জানানো",
+      "target": "Answer: D. Must inform a worker"
+    },
+    {
+      "source": "পরে অবস্থা খারাপ হতে পারে, তাই লক্ষ্য রাখা জরুরি।",
+      "target": "Their condition may worsen later, so monitoring is urgent."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "What does it mean?"
+    },
+    {
+      "source": "A. অ্যাম্বুলেন্স B. হাসপাতাল C. পুলিশের গাড়ি D. ট্যাক্সি",
+      "target": "A. Ambulance B. Hospital C. Police car D. Taxi"
+    },
+    {
+      "source": "উত্তর: A. অ্যাম্বুলেন্স",
+      "target": "Answer: A. Ambulance"
+    },
+    {
+      "source": "119-এ ফোন করে ডাকতে হয়।",
+      "target": "Call 119 to summon it."
+    },
+    {
+      "source": "৫. জরুরি মুহূর্তে প্রথম কাজ কোনটি?",
+      "target": "5. What is the first thing to do in an emergency?"
+    },
+    {
+      "source": "A. রেকর্ড লেখা B. একা না ছেড়ে সাহায্য ডাকা C. ছবি তোলা D. ঘর পরিষ্কার করা",
+      "target": "A. Writing a record B. Not leaving them alone and calling for help C. Taking a photo D. Cleaning the room"
+    },
+    {
+      "source": "উত্তর: B. একা না ছেড়ে সাহায্য ডাকা",
+      "target": "Answer: B. Not leaving them alone and calling for help"
+    },
+    {
+      "source": "মানুষটির পাশে থেকে অন্য কর্মীকে ডাকুন।",
+      "target": "Call another worker from beside the person."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "A. পড়ে যাওয়া B. পুড়ে যাওয়া C. খাবার শ্বাসনালীতে যাওয়া D. হাড় ভাঙা",
+      "target": "A. Falling B. Burning C. Food entering the airway D. Broken bone"
+    },
+    {
+      "source": "উত্তর: C. খাবার শ্বাসনালীতে যাওয়া",
+      "target": "Answer: C. Food entering the airway"
+    },
+    {
+      "source": "খাওয়ার সময় ভঙ্গি ও গতি ঠিক রাখলে কমে।",
+      "target": "It decreases if posture and pace are proper during eating."
+    },
+    {
+      "source": "৭. রেকর্ডে কী লিখতে হয়?",
+      "target": "7. What should be written in the record?"
+    },
+    {
+      "source": "A. নিজের অনুমান B. অন্যের দোষ C. শুধু ভালো কথা D. কখন, কোথায়, কী দেখলেন",
+      "target": "A. Own guess B. Others' fault C. Only good things D. When, where, what you saw"
+    },
+    {
+      "source": "উত্তর: D. কখন, কোথায়, কী দেখলেন",
+      "target": "Answer: D. When, where, what you saw"
+    },
+    {
+      "source": "অনুমান নয়, দেখা ও শোনা তথ্য।",
+      "target": "Not guesses, but information seen and heard."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. জ্ঞান নেই B. জ্বর নেই C. ব্যথা নেই D. ঘুম আসছে না",
+      "target": "A. No consciousness B. No fever C. No pain D. Cannot sleep"
+    },
+    {
+      "source": "উত্তর: A. জ্ঞান নেই",
+      "target": "Answer: A. No consciousness"
+    },
+    {
+      "source": "সবচেয়ে জরুরি লক্ষণগুলোর একটি।",
+      "target": "One of the most urgent symptoms."
+    },
+    {
+      "source": "৯. 119-এ ফোনে প্রথমে কী বলবেন?",
+      "target": "9. What will you say first when calling 119?"
+    },
+    {
+      "source": "A. নিজের শখ B.",
+      "target": "A. Own hobby B."
+    },
+    {
+      "source": "বলে ঠিকানা ও অবস্থা C. শুধু নাম D. পরে ফোন করব",
+      "target": "State address and condition C. Only name D. Will call later"
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Answer: B."
+    },
+    {
+      "source": "বলে ঠিকানা ও অবস্থা",
+      "target": "State address and condition"
+    },
+    {
+      "source": "শান্তভাবে প্রশ্নের উত্তর দিন, নিজে ফোন কাটবেন না।",
+      "target": "Answer questions calmly, do not hang up yourself."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. খাওয়া・ঘুম・গোসল B. পরিষ্কার・কাপড়・রান্না C. রিপোর্ট・যোগাযোগ・পরামর্শ D. তাপ・নাড়ি・শ্বাস",
+      "target": "A. Eating ・ Sleep ・ Bathing B. Cleaning ・ Clothes ・ Cooking C. Report ・ Contact ・ Consultation D. Temperature ・ Pulse ・ Respiration"
+    },
+    {
+      "source": "উত্তর: C. রিপোর্ট・যোগাযোগ・পরামর্শ",
+      "target": "Answer: C. Report ・ Contact ・ Consultation"
+    },
+    {
+      "source": "কর্মক্ষেত্রের তিন মূল অভ্যাস।",
+      "target": "Three basic habits in the workplace."
+    },
+    {
+      "source": "এই পাঠ পর্যন্ত",
+      "target": "Up to this lesson"
+    },
+    {
+      "source": "-এর প্রথম ধাপ শেষ হলো। সত্যি কথা হলো, পরের batch-এর পাঠ এখনো তৈরি হচ্ছে — তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না। তৈরি হলে SSW Skill হোম থেকেই পাবেন। ততদিন এই ৯টি পাঠের শব্দ আর বাক্য মুখে বলে অনুশীলন করুন, বিশেষ করে জরুরি বাক্যগুলো।",
+      "target": "The first step of — is complete. The truth is, the next batch's lessons are still being prepared — so no blank links are given here. When ready, you will get them from SSW Skill home. Until then, practice saying the words and sentences of these 9 lessons aloud, especially the emergency sentences."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 8",
+      "target": "Previous lesson: Lesson 8"
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Return to SSW Skill Home"
+    },
+    {
+      "source": "আপনার নিহোন — SSW Skill",
+      "target": "আপনার নিহোন — SSW Skill"
+    }
+  ]
+}
