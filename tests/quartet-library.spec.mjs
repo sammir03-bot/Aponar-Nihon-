@@ -115,3 +115,19 @@ test('N3 landscape cards preserve bookmarks, study progress and day mode', async
   await expect(page.locator('#exam')).toHaveClass(/wide/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('localized N3 hubs show translated card captions, search and flashcards at phone width', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  for (const [locale, caption, word] of [['en', 'Four skills', 'spring'], ['ar', 'أربع مهارات', 'الربيع']]) {
+    await page.goto('/' + locale + '/n3/');
+    await expect(page.locator('html')).toHaveAttribute('lang', locale);
+    await expect(page.locator('#layout > #course [data-scene]')).toHaveCount(9);
+    await page.locator('#searchBtn').click();
+    await page.locator('#library-search').fill(caption);
+    await expect(page.locator('[data-scene]:visible')).toHaveCount(1);
+    await expect(page.locator('[data-scene="quartet-study"]')).toBeVisible();
+    await page.locator('#flash .textbtn').click();
+    await expect(page.locator('#example p')).toContainText(word);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+});

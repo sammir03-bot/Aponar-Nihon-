@@ -465,3 +465,26 @@ body:has(#pop[open]){overflow:hidden}
  .mast .brand svg{width:24px;height:24px}
  .mast .menu{width:34px}
 }
+
+/* Localized captions can wrap. Keep the landscape and train on the right. */
+#hero{direction:ltr}
+:root[dir=rtl] #hero .copy{direction:rtl;align-items:flex-end}
+:root[dir=rtl] #grid .words{text-align:start}
+:root[dir=rtl] #grid .wide .words{align-self:flex-end}
+html:not(:lang(bn)) #hero h1 em{letter-spacing:normal;font-family:bn,sans-serif;font-size:.7em}
+#course>.row h2,.words,.filters button,.bottom-nav a,.topnav a{min-width:0;overflow-wrap:anywhere}
+#result,.popwrap{flex-shrink:0}
+@media(max-width:680px){
+ html:not(:lang(bn)) #hero .copy{max-width:73%}
+ html:not(:lang(bn)) #hero h1{font-size:clamp(26px,7vw,37px);overflow-wrap:anywhere}
+ html:not(:lang(bn)) #hero .primary{max-width:100%;padding-inline:11px}
+ html:not(:lang(bn)) .bottom-nav a{font-size:11px}
+ html:not(:lang(bn)) #course>.row h2{font-size:18px;gap:6px}
+ html:not(:lang(bn)) .filters{gap:2px}
+ html:not(:lang(bn)) .filters button{padding-inline:3px;font-size:12px}
+}
+@media(scripting:none){
+ .weekly,.switch,.mast .menu,#replay,#flash,#result{display:none}
+ #grid .panorama{display:none}
+ #grid .words{margin-top:0;border-top:4px solid var(--c)}
+}
