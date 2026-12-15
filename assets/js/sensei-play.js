@@ -19,7 +19,7 @@ function shareDetails(pin, large = false) {
     }
   });
   return group('play-share' + (large ? ' play-share-large' : ''), qr,
-    group('play-pin', el('span', t('pin')), el('strong', pin)), link, copy, status);
+    group('play-invite', group('play-pin', el('span', t('pin')), el('strong', pin)), link, copy, status));
 }
 
 function share(root, row, back) {
@@ -60,7 +60,7 @@ function share(root, row, back) {
         projector: mode === 'live' && projector.checked
       }, 'Bearer ' + data.session.access_token);
       if (mode === 'live') {
-        const { mountGame } = await import('./sensei-game.js');
+        const { mountGame } = await import('./sensei-game.js?v=10');
         mountGame(root, { pin, token, host: true, back, i18n, shareDetails });
       } else {
         root.replaceChildren(panel(t('share'), el('h3', row.title), shareDetails(pin), cancel));
@@ -71,11 +71,16 @@ function share(root, row, back) {
       self.disabled = live.disabled = cancel.disabled = false;
     }
   }
-  root.replaceChildren(panel(t('share'), el('h3', row.title),
-    group('quiz-entry', field(t('deadline'), deadline), field(t('timer'), on), self),
-    group('quiz-entry', field(t('teamMode'), teamMode), field(t('teamCount'), teamCount),
-      field(t('autoAdvance'), autoAdvance), field(t('speedBonus'), speedBonus),
-      field(t('hideAnswer'), hideAnswer), field(t('projectorMode'), projector), live), status, cancel));
+  const selfCard = group('quiz-entry session-mode session-self', el('span', '', { class: 'session-mark', 'aria-hidden': 'true' }),
+    field(t('deadline'), deadline), field(t('timer'), on), self);
+  const liveCard = group('quiz-entry session-mode session-live', el('span', '', { class: 'session-mark', 'aria-hidden': 'true' }),
+    field(t('teamMode'), teamMode), field(t('teamCount'), teamCount),
+    field(t('autoAdvance'), autoAdvance), field(t('speedBonus'), speedBonus),
+    field(t('hideAnswer'), hideAnswer), field(t('projectorMode'), projector), live);
+  live.classList.add('primary');
+  const setup = panel(t('share'), el('h3', row.title), group('session-choices', liveCard, selfCard), status, cancel);
+  setup.classList.add('session-setup');
+  root.replaceChildren(setup);
 }
 
 

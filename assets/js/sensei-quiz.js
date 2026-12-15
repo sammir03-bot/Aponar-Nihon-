@@ -133,6 +133,8 @@
     let aiGen = null;
     let shareNotice = '';
     let importOpen = false;
+    let libraryQuery = '';
+    let libraryStatus = '';
     const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
 
     function warnUnsaved(event) {
@@ -279,6 +281,7 @@
 
     function openPlay(action, row, back = dashboard) {
       view = 'play';
+      document.body.dataset.senseiView = 'play';
       window.ANSenseiPlay[action](content, row, back);
       window.scrollTo(0, 0);
     }
@@ -307,7 +310,7 @@
         group('quiz-actions',
           button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy }),
           button(t('create'), create, { variant: 'primary', disabled: busy })));
-      const area = group('quiz-card quiz-view', header);
+      const area = group('quiz-card quiz-view quiz-library', header);
       if (shareNotice) {
         area.append(group('quiz-entry', el('p', t('shareCreated')),
           el('strong', shareNotice, { class: 'quiz-share-code' }),
@@ -343,6 +346,52 @@
       }
       if (dashboardError) area.append(el('p', sensei(dashboardError), { role: 'alert' }));
       const list = group('quiz-cards');
+      const entries = [];
+      // Search/filter operate on the teacher's already-loaded quiz summaries.
+      // No extra queries, no writes, and no rebuilding inputs on each keystroke.
+      if (!dashboardState && cards.length) {
+        const search = el('input', '', { type: 'search', placeholder: t('librarySearch'), autocomplete: 'off' });
+        search.value = libraryQuery;
+        const searchLabel = group('quiz-field library-search');
+        const searchWrapper = el('label', '', { class: 'quiz-field' });
+        searchWrapper.append(el('span', t('librarySearch')), search);
+        searchLabel.append(searchWrapper);
+        const status = el('select', '', { 'aria-label': t('libraryStatus') });
+        for (const key of ['', 'draft', 'published', 'archived']) {
+          status.add(new Option(key ? t(key) : t('libraryAll'), key));
+        }
+        status.value = libraryStatus;
+        const statusLabel = el('label', '', { class: 'quiz-field library-status' });
+        statusLabel.append(el('span', t('libraryStatus')), status);
+        const count = el('p', '', { class: 'library-count', role: 'status' });
+        const empty = el('p', t('libraryNoMatch'), { class: 'quiz-empty library-no-match', hidden: '' });
+        const normalize = text => String(text ?? '').normalize('NFKC').toLocaleLowerCase();
+        const update = () => {
+          libraryQuery = search.value;
+          libraryStatus = status.value;
+          const terms = normalize(libraryQuery).trim().split(/\s+/u).filter(Boolean);
+          let visible = 0;
+          for (const { row, node, haystack } of entries) {
+            const matches = (!libraryStatus || row.status === libraryStatus) &&
+              terms.every(term => haystack.includes(term));
+            node.hidden = !matches;
+            if (matches) visible++;
+          }
+          count.textContent = number(visible) + ' / ' + number(cards.length) + ' · ' + sensei('quizzes');
+          empty.hidden = visible !== 0;
+        };
+        const summary = el('dl', '', { class: 'library-summary' });
+        for (const [label, value] of [
+          [sensei('quizzes'), cards.length],
+          [t('questions'), cards.reduce((sum, row) => sum + (row.quiz_questions?.length || 0), 0)],
+          [t('libraryReady'), cards.filter(row => row.status === 'published').length]
+        ]) summary.append(group('library-metric', el('dt', label), el('dd', number(value))));
+        area.append(summary, group('library-tools', searchLabel, statusLabel), count, empty);
+        search.addEventListener('input', update);
+        status.addEventListener('change', update);
+        // Initial filtering runs after all existing action buttons are mounted.
+        list.addEventListener('sensei:library-ready', update, { once: true });
+      }
       for (const row of cards) {
         const questions = row.quiz_questions || [];
         const seconds = questions.reduce((sum, q) => sum + (q.time_limit_sec ?? 30), 0);
@@ -387,11 +436,34 @@
             await dashboard();
           });
         }, { disabled: busy, variant: 'danger' }));
-        list.append(group('quiz-entry',
-          group('quiz-toolbar', el('h3', row.title || t('untitled')), el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
-          ...(row.description ? [el('p', row.description)] : []), stats, actions));
+        const metadata = group('library-meta');
+        if (row.jlpt_level) metadata.append(el('span', row.jlpt_level, { class: 'library-level' }));
+        if (row.category) metadata.append(el('span', row.category));
+        if (row.content_language && i18n.languages[row.content_language]) {
+          metadata.append(el('span', i18n.languages[row.content_language].label));
+        }
+        // Keep every existing action visible and keyboard reachable. Put the
+        // two most common actions in a distinct row; never hide management.
+        const launch = actions.querySelector('.primary');
+        const editAction = actions.firstElementChild;
+        const lead = group('quiz-actions library-lead');
+        if (launch) lead.append(launch);
+        else if (row.status === 'draft') editAction.classList.add('primary');
+        lead.append(editAction);
+        actions.classList.add('library-management');
+        const card = group('quiz-entry quiz-library-item',
+          group('library-cover', el('span', '', { class: 'library-cover-mark', 'aria-hidden': 'true' }),
+            el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
+          group('library-card-content', el('h3', row.title || t('untitled')),
+            ...(metadata.children.length ? [metadata] : []),
+            ...(row.description ? [el('p', row.description)] : [])),
+          stats, lead, actions);
+        list.append(card);
+        entries.push({ row, node: card, haystack: [row.title, row.description, row.category, row.jlpt_level,
+          row.content_language, i18n.languages[row.content_language]?.label].filter(Boolean).join(' ').normalize('NFKC').toLocaleLowerCase() });
       }
       area.append(list);
+      list.dispatchEvent(new Event('sensei:library-ready'));
       const more = el('ul', '', { class: 'sensei-hub-list' });
       for (const key of ['classes', 'results', 'settings']) {
         const item = el('li', '', { class: 'sensei-hub-entry' });
@@ -1036,8 +1108,9 @@
         : issues.length ? '⚠ ' + t('notReadyPublish') + ' (' + number(issues.length) + ')'
         : '✓ ' + t('readyPublish'), { class: 'quiz-note quiz-readiness' });
       content.append(group('quiz-card quiz-editor-top',
-        group('quiz-toolbar', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
-        steps, actions, statusNode, readiness));
+        group('quiz-toolbar editor-heading', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
+        group('editor-workspace', steps, actions),
+        group('editor-state', statusNode, readiness)));
       if (errors.length) {
         const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
         for (const error of errors) {
@@ -1059,6 +1132,7 @@
     function render(focusHeading = false) {
       home.textContent = sensei('home');
       if (view === 'play') return;
+      document.body.dataset.senseiView = view;
       content.replaceChildren();
       if (view === 'dashboard') renderDashboard();
       else if (view === 'preview') content.append(renderPreview());

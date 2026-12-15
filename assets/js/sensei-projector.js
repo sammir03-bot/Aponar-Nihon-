@@ -17,6 +17,7 @@ export function mountProjector(root, { pin, token, i18n }) {
   let stage = null;
   let sound = null;
   let lastPhase;
+  let renderedBeat = '';
   let lastPlayers = 0;
   import('./sensei-stage.js').then(module => {
     stage = module;
@@ -47,6 +48,10 @@ export function mountProjector(root, { pin, token, i18n }) {
       const timer = root.querySelector('.projector-timer');
       if (timer && state.ends) {
         timer.textContent = number(Math.max(0, Math.ceil((state.ends - now) / 1000))) + ' s';
+      }
+      const ready = root.querySelector('.projector-countdown');
+      if (ready && state.ends) {
+        ready.textContent = number(Math.max(1, Math.ceil((state.ends - now) / 1000)));
       }
     } catch {
       if (!state) root.replaceChildren(panel(t('missing')));
@@ -141,7 +146,9 @@ export function mountProjector(root, { pin, token, i18n }) {
         group('projector-names', ...(state.players || []).map(player =>
           el('span', player.nickname, { class: 'poll-word' }))));
     } else if (state.phase === 'getready') {
-      body = panel(t('getReady'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+      body = panel(t('getReady'),
+        el('p', number(Math.max(1, Math.ceil((state.ends - state.now) / 1000))), { class: 'stage-countdown projector-countdown', 'aria-hidden': 'true' }),
+        el('p', quiz('question') + ' ' + number(state.index + 1) +
         ' / ' + number(state.count), { class: 'projector-answered' }));
     } else if (state.phase === 'reading' || state.phase === 'question') {
       const q = state.question;
@@ -193,6 +200,16 @@ export function mountProjector(root, { pin, token, i18n }) {
       toggle.classList.add('stage-sound-toggle');
       toggle.setAttribute('aria-pressed', String(!muted));
       body.append(toggle);
+    }
+    body.dataset.senseiPhase = state.phase;
+    body.dataset.senseiRole = 'projector';
+    const beat = state.phase + ':' + state.index;
+    if (beat === renderedBeat) body.classList.add('stage-refresh');
+    renderedBeat = beat;
+    if (['reading', 'question', 'reveal', 'intermission'].includes(state.phase) &&
+        Number.isInteger(state.index) && state.count > 0) {
+      body.insertBefore(el('progress', '', { class: 'stage-course-progress', max: state.count,
+        value: Math.min(state.count, state.index + 1), 'aria-label': quiz('question') }), body.children[1] || null);
     }
     root.replaceChildren(body);
   }

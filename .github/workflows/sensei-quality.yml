@@ -1,0 +1,66 @@
+name: Sensei Hub Quality
+
+on:
+  pull_request:
+    paths:
+      - 'sensei-*.html'
+      - 'assets/css/sensei-*.css'
+      - 'assets/js/sensei-*.js'
+      - 'tests/sensei-*.mjs'
+      - 'tests/fixtures/sensei-room.mjs'
+      - 'tools/build_sensei_locales.mjs'
+      - 'workers/api/src/sensei-*.ts'
+      - 'supabase/migrations/*sensei*'
+      - '.github/workflows/sensei-quality.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sensei-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sensei-browser:
+    name: Sensei / ${{ matrix.project }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [chromium-mobile, chromium-desktop]
+    env:
+      SENSEI_SCREENSHOTS: sensei-screenshots
+      SENSEI_PHASE3_SCREENSHOTS: sensei-phase3-screenshots
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Check Sensei JavaScript syntax
+        run: |
+          for file in assets/js/sensei-*.js tests/sensei-mode.spec.mjs; do node --check "$file"; done
+      - name: Build site
+        run: npm run build
+      - name: Install browser runner
+        run: npm install --no-save @playwright/test@1.62.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Create screenshot directories
+        run: mkdir -p "$SENSEI_SCREENSHOTS" "$SENSEI_PHASE3_SCREENSHOTS"
+      - name: Run Sensei browser tests
+        run: npx playwright test tests/sensei-mode.spec.mjs --project=${{ matrix.project }}
+      - name: Upload visual review and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sensei-${{ matrix.project }}-review
+          path: |
+            sensei-screenshots/
+            sensei-phase3-screenshots/
+            test-results/
+            playwright-report/
+          if-no-files-found: ignore
+          retention-days: 7

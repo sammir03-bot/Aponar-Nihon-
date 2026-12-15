@@ -1,6 +1,11 @@
 (() => {
   const messages = {
     "en": {
+      "quiz.librarySearch": "Search quizzes",
+      "quiz.libraryStatus": "Quiz status",
+      "quiz.libraryAll": "All statuses",
+      "quiz.libraryNoMatch": "No quizzes match your search.",
+      "quiz.libraryReady": "Ready to play",
       "quiz.create": "Create quiz",
       "quiz.empty": "Create a quiz to get started.",
       "quiz.edit": "Edit",
@@ -116,6 +121,11 @@
       "quiz.aiSignIn": "Sign in as a teacher to use AI."
     },
     "bn": {
+      "quiz.librarySearch": "কুইজ খুঁজুন",
+      "quiz.libraryStatus": "কুইজের অবস্থা",
+      "quiz.libraryAll": "সব অবস্থা",
+      "quiz.libraryNoMatch": "খোঁজার সঙ্গে কোনো কুইজ মেলেনি।",
+      "quiz.libraryReady": "খেলার জন্য প্রস্তুত",
       "quiz.create": "কুইজ তৈরি করুন",
       "quiz.empty": "শুরু করতে একটি কুইজ তৈরি করুন।",
       "quiz.edit": "সম্পাদনা",
@@ -231,6 +241,11 @@
       "quiz.aiSignIn": "AI ব্যবহার করতে সেনসেই হিসেবে সাইন ইন করুন।"
     },
     "ja": {
+      "quiz.librarySearch": "クイズを検索",
+      "quiz.libraryStatus": "公開状態",
+      "quiz.libraryAll": "すべての状態",
+      "quiz.libraryNoMatch": "一致するクイズがありません。",
+      "quiz.libraryReady": "プレイ可能",
       "quiz.create": "クイズを作成",
       "quiz.empty": "まずクイズを作成してください。",
       "quiz.edit": "編集",
@@ -346,6 +361,11 @@
       "quiz.aiSignIn": "AIを使うには先生としてサインインしてください。"
     },
     "vi": {
+      "quiz.librarySearch": "Tìm bài quiz",
+      "quiz.libraryStatus": "Trạng thái quiz",
+      "quiz.libraryAll": "Tất cả trạng thái",
+      "quiz.libraryNoMatch": "Không có bài quiz phù hợp.",
+      "quiz.libraryReady": "Sẵn sàng chơi",
       "quiz.create": "Tạo bài đố",
       "quiz.empty": "Tạo một bài đố để bắt đầu.",
       "quiz.edit": "Sửa",
@@ -461,6 +481,11 @@
       "quiz.aiSignIn": "Đăng nhập với tư cách giáo viên để dùng AI."
     },
     "ne": {
+      "quiz.librarySearch": "क्विज खोज्नुहोस्",
+      "quiz.libraryStatus": "क्विजको स्थिति",
+      "quiz.libraryAll": "सबै स्थिति",
+      "quiz.libraryNoMatch": "खोजसँग मिल्ने क्विज छैन।",
+      "quiz.libraryReady": "खेल्न तयार",
       "quiz.create": "क्विज बनाउनुहोस्",
       "quiz.empty": "सुरु गर्न क्विज बनाउनुहोस्।",
       "quiz.edit": "सम्पादन",
@@ -576,6 +601,11 @@
       "quiz.aiSignIn": "AI प्रयोग गर्न शिक्षकका रूपमा साइन इन गर्नुहोस्।"
     },
     "hi": {
+      "quiz.librarySearch": "क्विज़ खोजें",
+      "quiz.libraryStatus": "क्विज़ की स्थिति",
+      "quiz.libraryAll": "सभी स्थितियाँ",
+      "quiz.libraryNoMatch": "खोज से मेल खाने वाला कोई क्विज़ नहीं है।",
+      "quiz.libraryReady": "खेलने के लिए तैयार",
       "quiz.create": "क्विज़ बनाएँ",
       "quiz.empty": "शुरू करने के लिए एक क्विज़ बनाएँ।",
       "quiz.edit": "संपादित करें",
@@ -691,6 +721,11 @@
       "quiz.aiSignIn": "AI इस्तेमाल करने के लिए शिक्षक के रूप में साइन इन करें।"
     },
     "ur": {
+      "quiz.librarySearch": "کوئز تلاش کریں",
+      "quiz.libraryStatus": "کوئز کی حالت",
+      "quiz.libraryAll": "تمام حالتیں",
+      "quiz.libraryNoMatch": "تلاش سے کوئی کوئز نہیں ملا۔",
+      "quiz.libraryReady": "کھیلنے کے لیے تیار",
       "quiz.create": "کوئز بنائیں",
       "quiz.empty": "شروع کرنے کے لیے ایک کوئز بنائیں۔",
       "quiz.edit": "ترمیم",
@@ -806,6 +841,11 @@
       "quiz.aiSignIn": "AI استعمال کرنے کے لیے استاد کے طور پر سائن ان کریں۔"
     },
     "my": {
+      "quiz.librarySearch": "ပဟေဠိများ ရှာရန်",
+      "quiz.libraryStatus": "ပဟေဠိ အခြေအနေ",
+      "quiz.libraryAll": "အခြေအနေ အားလုံး",
+      "quiz.libraryNoMatch": "ရှာဖွေမှုနှင့် ကိုက်ညီသော ပဟေဠိ မရှိပါ။",
+      "quiz.libraryReady": "ကစားရန် အသင့်",
       "quiz.create": "ဉာဏ်စမ်းဖန်တီးရန်",
       "quiz.empty": "စတင်ရန် ဉာဏ်စမ်းတစ်ခု ဖန်တီးပါ။",
       "quiz.edit": "တည်းဖြတ်ရန်",
@@ -921,6 +961,11 @@
       "quiz.aiSignIn": "AI သုံးရန် ဆရာအဖြစ် ဆိုင်းအင်ဝင်ပါ။"
     },
     "zh": {
+      "quiz.librarySearch": "搜索测验",
+      "quiz.libraryStatus": "测验状态",
+      "quiz.libraryAll": "全部状态",
+      "quiz.libraryNoMatch": "没有符合搜索条件的测验。",
+      "quiz.libraryReady": "可以开始",
       "quiz.create": "创建测验",
       "quiz.empty": "创建一个测验即可开始。",
       "quiz.edit": "编辑",
@@ -1036,6 +1081,11 @@
       "quiz.aiSignIn": "请以教师身份登录后使用 AI。"
     },
     "si": {
+      "quiz.librarySearch": "ප්‍රශ්නාවලි සොයන්න",
+      "quiz.libraryStatus": "ප්‍රශ්නාවලි තත්ත්වය",
+      "quiz.libraryAll": "සියලු තත්ත්ව",
+      "quiz.libraryNoMatch": "සෙවුමට ගැළපෙන ප්‍රශ්නාවලි නැත.",
+      "quiz.libraryReady": "ක්‍රීඩා කිරීමට සූදානම්",
       "quiz.create": "ප්‍රශ්නාවලියක් සාදන්න",
       "quiz.empty": "ආරම්භ කිරීමට ප්‍රශ්නාවලියක් සාදන්න.",
       "quiz.edit": "සංස්කරණය",
@@ -1151,6 +1201,11 @@
       "quiz.aiSignIn": "AI භාවිතයට ගුරුවරයෙකු ලෙස පිවිසෙන්න."
     },
     "fil": {
+      "quiz.librarySearch": "Maghanap ng quiz",
+      "quiz.libraryStatus": "Katayuan ng quiz",
+      "quiz.libraryAll": "Lahat ng katayuan",
+      "quiz.libraryNoMatch": "Walang quiz na tumugma sa paghahanap.",
+      "quiz.libraryReady": "Handa nang laruin",
       "quiz.create": "Gumawa ng pagsusulit",
       "quiz.empty": "Gumawa ng pagsusulit para magsimula.",
       "quiz.edit": "I-edit",
@@ -1266,6 +1321,11 @@
       "quiz.aiSignIn": "Mag-sign in bilang guro para gumamit ng AI."
     },
     "id": {
+      "quiz.librarySearch": "Cari kuis",
+      "quiz.libraryStatus": "Status kuis",
+      "quiz.libraryAll": "Semua status",
+      "quiz.libraryNoMatch": "Tidak ada kuis yang cocok.",
+      "quiz.libraryReady": "Siap dimainkan",
       "quiz.create": "Buat kuis",
       "quiz.empty": "Buat kuis untuk memulai.",
       "quiz.edit": "Edit",
@@ -1381,6 +1441,11 @@
       "quiz.aiSignIn": "Masuk sebagai guru untuk memakai AI."
     },
     "ar": {
+      "quiz.librarySearch": "البحث عن الاختبارات",
+      "quiz.libraryStatus": "حالة الاختبار",
+      "quiz.libraryAll": "جميع الحالات",
+      "quiz.libraryNoMatch": "لا توجد اختبارات مطابقة للبحث.",
+      "quiz.libraryReady": "جاهز للعب",
       "quiz.create": "إنشاء اختبار",
       "quiz.empty": "أنشئ اختبارًا لتبدأ.",
       "quiz.edit": "تعديل",
@@ -1496,6 +1561,11 @@
       "quiz.aiSignIn": "سجّل الدخول كمعلم لاستخدام الذكاء الاصطناعي."
     },
     "ml": {
+      "quiz.librarySearch": "ക്വിസുകൾ തിരയുക",
+      "quiz.libraryStatus": "ക്വിസിന്റെ നില",
+      "quiz.libraryAll": "എല്ലാ നിലകളും",
+      "quiz.libraryNoMatch": "തിരയലുമായി പൊരുത്തപ്പെടുന്ന ക്വിസുകളില്ല.",
+      "quiz.libraryReady": "കളിക്കാൻ തയ്യാർ",
       "quiz.create": "ക്വിസ് സൃഷ്ടിക്കുക",
       "quiz.empty": "തുടങ്ങാൻ ഒരു ക്വിസ് സൃഷ്ടിക്കുക.",
       "quiz.edit": "തിരുത്തുക",
