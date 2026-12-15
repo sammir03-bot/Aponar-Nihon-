@@ -3,12 +3,16 @@
   "targetLanguage": "si",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs + masked batch translation (Groq qwen/qwen3.8-27b / Antigravity Gemini / Muse) for Lesson 28-36",
-  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand preservation and Bengali-residue validation. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "generatedBy": "validated reuse from prior JFT packs (351 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1031 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
       "source": "JFT-Basic প্রস্তুতি — পাঠ, শব্দ ও পরীক্ষার কাঠামো | আপনার নিহোন",
       "target": "JFT-Basic සූදානම: පාඩම්, ශබ්ද සහ විභාග ව් යුහය | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic পরীক্ষার কাঠামো, স্কোর, পাসের নিয়ম ও ধাপে ধাপে পাঠ — SSW(i)-এর জন্য জাপানি ভাষার প্রস্তুতি সহজ ভাষায়।",
+      "target": "JFT-Basic ප්‍රතිඵල සංරච්චනය, ලකුණු, ජයගැනීමේ නියම සහ පියවර පියවර පාඩම් — SSW(i) සඳහා ජපාන් භාෂා සුදුසු භාෂාවෙන් සූදානම්."
     },
     {
       "source": "মূল কনটেন্টে যান",
@@ -227,8 +231,8 @@
       "target": "පාඩම් ලැයිස්තුව"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18 এবং Elementary 1-এর সব Lesson 19–36 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "පාඩම් සකස් කර ඇත්තේ Japan Foundation හි Irodori පොතේ අනුපිළිවෙළ අනුවය: මුලින් Starter (A1) පාඩම් 18 ක්, ඉන්පසු Elementary 1 සහ 2 (A2) තවත් පාඩම් 36 ක්. Starter අවසන් කළ විට A1 ද, Elementary 1 අවසන් කළ විට ආසන්න වශයෙන් A2.1 ද, Elementary 1 සහ 2 දෙකම අවසන් කළ විට A2.2 සඳහා සූදානම ද ලැබේ. දැන් Starter හි Lesson 1–18 සහ Elementary 1 හි සියලුම Lesson 19–36 සූදානම්ය. ඉතිරි පාඩම් එකින් එක පැමිණේ — තවම සූදානම් නැති ඒවා මෙහි අවංකව “සූදානම් වෙමින් පවතී” ලෙස ලියා ඇත."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18, Elementary 1-এর সব Lesson 19–36 এবং Elementary 2-এর Lesson 37–45 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
+      "target": "පාඩම් Japan Foundation -ගේ Irodori පොතේ ප්‍රමාණය අනුව සකසා ඇත: මුලින්ම Starter ( A1 ) 18 පාඩම්, පසුව Elementary 1 හා 2 ( A2 ) වෙතින් වැඩි 36 පාඩම්। Starter අවසන් කිරීමෙන් A1 , Elementary 1 අවසන් කිරීමෙන් අනුමානයෙන් A2.1 , සහ Elementary 1 හා 2 දෙකම අවසන් කිරීමෙන් A2.2 -ට සූදානම් වේ। දැන් Starter -ගේ Lesson 1–18, Elementary 1-ගේ සියලු Lesson 19–36 සහ Elementary 2-ගේ Lesson 37–45 සාදා ඇත. තවත් පාඩම් එකිනෙකා ආවේ — එය නොසාදා ඇත්නම්, එය මෙහි සැකසුම් ලෙස “සාදා ගත වෙමි” ලියා ඇත."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -379,8 +383,44 @@
       "target": "Lesson 36 — මිනිස් සම්බන්ධතා 2: සමාව සහ උදව් කිරීමට යෝජනාව"
     },
     {
-      "source": "Elementary 2-এর ১৮টি পাঠ (Lesson 37–54, A2)",
-      "target": "Elementary 2 හි පාඩම් 18 ක් (Lesson 37–54, A2)"
+      "source": "Lesson 37 — আমার চারপাশের মানুষ ১: পরিবার ও আত্মীয়ের পরিচয়",
+      "target": "Lesson 37 — මගේ ආසන්න මානවයින් 1: පවුල සහ ආදරණීයයින්ගේ හැඳින්වීම"
+    },
+    {
+      "source": "Lesson 38 — আমার চারপাশের মানুষ ২: বন্ধু ও সহকর্মীর বর্ণনা",
+      "target": "Lesson 38 — මගේ ආසන්න මානවයින් 2: මිතුරු සහ සහකාරීන්ගේ විස්තරය"
+    },
+    {
+      "source": "Lesson 39 — রেস্তোরাঁয় ১: আসন ও অর্ডার",
+      "target": "Lesson 39 — ආහාර ශාලාවේ 1: ආසන සහ ඇඩර්"
+    },
+    {
+      "source": "Lesson 40 — রেস্তোরাঁয় ২: খাবারের বর্ণনা ও বিল",
+      "target": "Lesson 40 — ආහාර ශාලාවේ 2: ආහාර විස්තරය සහ බිල්"
+    },
+    {
+      "source": "Lesson 41 — ভ্রমণে যাই ১: পরিকল্পনা ও বুকিং",
+      "target": "Lesson 41 — ගමන් යමු 1: සැලසුම සහ බුකින්"
+    },
+    {
+      "source": "Lesson 42 — ভ্রমণে যাই ২: ভ্রমণের অভিজ্ঞতা",
+      "target": "Lesson 42 — ගමන් යමු 2: ගමන් අත්දැකීම"
+    },
+    {
+      "source": "Lesson 43 — এলাকার অনুষ্ঠান ১: উৎসবের খবর ও আমন্ত্রণ",
+      "target": "Lesson 43 — ප්‍රදේශීය ස්වාධීනිය 1: උත්සව ප්‍රවෘත්ති සහ ආමන්ත්‍රණ"
+    },
+    {
+      "source": "Lesson 44 — এলাকার অনুষ্ঠান ২: অংশ নেওয়া ও স্বেচ্ছাসেবা",
+      "target": "Lesson 44 — ප්‍රදේශීය ස්වාධීනිය 2: ක්ෂේත්‍රයේ දායකත්වය සහ ස්වේච්ඡා සේවාව"
+    },
+    {
+      "source": "Lesson 45 — বার্ষিক অনুষ্ঠান ও রীতি ১: নতুন বছর ও ঋতুর অনুষ্ঠান",
+      "target": "Lesson 45 — වාර්ෂික ස්වාධීනිය සහ ආචාර 1: අලුත් වසර සහ උතුරු ස්වාධීනිය"
+    },
+    {
+      "source": "Elementary 2-এর বাকি পাঠ (Lesson 46–54, A2)",
+      "target": "Elementary 2-ගේ තවත් පාඩම් ( Lesson 46–54, A2 )"
     },
     {
       "source": "তৈরি হচ্ছে",
