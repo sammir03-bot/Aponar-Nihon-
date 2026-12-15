@@ -1,0 +1,191 @@
+/* Screen-only chapter skins. The reader owns the chapter, theme and font size. */
+.quartet-masterclass[data-quartet-chapter="1"] {
+  --panorama: url("../images/learning/quartet-zen.svg");
+  --ink: #10614f; --light: #8be5bd; --night: #0d211f;
+  --radius: 12px; --control: 24px;
+}
+.quartet-masterclass[data-quartet-chapter="2"] {
+  --panorama: url("../images/learning/quartet-lanterns.svg");
+  --ink: #894808; --light: #ffca73; --night: #261c19;
+  --radius: 20px 5px; --control: 9px;
+}
+.quartet-masterclass[data-quartet-chapter="3"] {
+  --panorama: url("../images/learning/quartet-fuji.svg");
+  --ink: #096395; --light: #85d9ff; --night: #0a2033;
+  --radius: 24px; --control: 24px;
+}
+.quartet-masterclass[data-quartet-chapter="4"] {
+  --panorama: url("../images/learning/quartet-moon.svg");
+  --ink: #6e409e; --light: #d8adff; --night: #1c1531;
+  --radius: 19px; --control: 14px;
+}
+.quartet-masterclass[data-quartet-chapter="5"] {
+  --panorama: url("../images/learning/quartet-maple.svg");
+  --ink: #a03c20; --light: #ffa97e; --night: #2a1918;
+  --radius: 5px; --control: 5px;
+}
+.quartet-masterclass[data-quartet-chapter="6"] {
+  --panorama: url("../images/learning/quartet-midnight.svg");
+  --ink: #3e43ae; --light: #a7baff; --night: #0b1128;
+  --radius: 5px 20px; --control: 6px;
+}
+
+.quartet-masterclass[data-quartet-chapter] {
+  --panel: #fff;
+  --fg: var(--night);
+  --accent: var(--ink);
+  --brand: var(--accent);
+  --bg: color-mix(in srgb, var(--ink) 5%, white);
+  --soft: color-mix(in srgb, var(--accent) 8%, var(--panel));
+  --line: color-mix(in srgb, var(--accent) 22%, var(--panel));
+  --muted: color-mix(in srgb, var(--fg) 75%, var(--panel));
+  --paper: var(--soft);
+  --shade: color-mix(in srgb, var(--night) 9%, transparent);
+  --lift: 0 6px 19px var(--shade);
+  --gutter: clamp(15px, 4vw, 32px);
+}
+.quartet-masterclass[data-quartet-chapter][data-reader-theme="dark"] {
+  --bg: var(--night);
+  --panel: color-mix(in srgb, var(--night) 95%, white);
+  --accent: var(--light);
+  --fg: #f6f6ff;
+  --shade: #0003;
+  --warm: #3a2523;
+}
+.quartet-masterclass[data-quartet-chapter] #panel {
+  padding: var(--gutter);
+  border-radius: 20px;
+  box-shadow: var(--lift);
+}
+/* Reserve the illustration's space even on slow connections. Keep type off the artwork. */
+[data-quartet-chapter] #panel::before {
+  content: "";
+  display: block;
+  width: calc(100% + 2 * var(--gutter));
+  aspect-ratio: 5 / 1;
+  min-height: 94px;
+  margin: calc(-1 * var(--gutter)) calc(-1 * var(--gutter)) 18px;
+  border-radius: 19px 19px 0 0;
+  background: var(--soft) var(--panorama) center / cover no-repeat;
+}
+[data-reader-theme="dark"] #panel::before { filter: brightness(.8) saturate(.9); }
+[data-quartet-chapter] .course-picker { box-shadow: var(--lift); }
+[data-quartet-chapter] .lesson-overline { font-size: 13px; gap: 8px; flex-wrap: wrap; }
+[data-quartet-chapter] .lesson-overline > span:first-child { color: var(--accent); font-weight: 700; }
+[data-quartet-chapter] .lesson-overline > span:last-child {
+  padding: 2px 10px; background: var(--soft); color: var(--accent); border-radius: var(--control);
+}
+[data-quartet-chapter] .lesson-overline span span { color: var(--muted); }
+.quartet-masterclass[data-quartet-chapter] .grammar-title { margin: 10px 0 0; line-height: 2; }
+[data-quartet-chapter] .lesson-chips span {
+  font-size: 11px; background: var(--soft); border-color: transparent; border-radius: var(--control);
+}
+[data-quartet-chapter] .lesson-heading { padding-bottom: 15px; }
+[data-quartet-chapter] .lesson-jumps button { font-size: 12px; min-height: 42px; }
+[data-quartet-chapter] .section-heading > span {
+  display: inline-grid; place-items: center; min-width: 36px; height: 36px; padding: 0;
+  background: var(--soft); color: var(--accent); border: 0; border-radius: var(--control);
+}
+.quartet-masterclass[data-quartet-chapter] rt { color: var(--accent); }
+.quartet-masterclass[data-quartet-chapter] :is(.tab,.btn,.option,.lesson-jumps button,.lesson-link,.reader-controls button) {
+  border-radius: var(--control);
+}
+.quartet-masterclass[data-quartet-chapter] .tabs { border-radius: calc(var(--control) + 4px); }
+.quartet-masterclass[data-quartet-chapter] .tab[aria-selected="true"] {
+  background: var(--accent); color: var(--panel);
+}
+[data-quartet-chapter] .course-progress progress { height: 7px; }
+.quartet-masterclass[data-quartet-chapter] :is(.meaning-model,.form-build,.formula-list,.example,.comparison-pair,.self-check details,.revision-row,.quiz-item) {
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+[data-quartet-chapter] .form-build > *, [data-quartet-chapter] .form-build p { min-width: 0; }
+.quartet-masterclass[data-quartet-chapter] :is(.revision-row,.quiz-item) {
+  padding: clamp(12px, 3vw, 22px); margin: 18px 0;
+}
+.quartet-masterclass[data-quartet-chapter] .example-label { color: var(--accent); font-size: 12px; font-weight: 700; }
+[data-quartet-chapter] .worked-badge { border: 1px solid var(--line); font-size: 10px; }
+[data-quartet-chapter] .example .translation { padding-top: 8px; border-top: 1px solid var(--line); }
+[data-quartet-chapter] .sentence-parts { border-radius: var(--control); }
+[data-quartet-chapter] .form-output p { font-weight: 700; }
+[data-quartet-chapter] .option[data-result] { border-inline-start-width: 5px; }
+[data-quartet-chapter] .option[data-result="correct"] { background: color-mix(in srgb, var(--good) 12%, var(--panel)); }
+[data-quartet-chapter] .option[data-result="wrong"] { background: color-mix(in srgb, var(--bad) 12%, var(--panel)); }
+
+/* Garden: an ink margin and a quiet reading surface. */
+.quartet-masterclass[data-quartet-chapter="1"] :is(.example,.form-build,.revision-row,.quiz-item) {
+  border-inline-start: 4px solid var(--accent);
+  background: linear-gradient(105deg, var(--soft), var(--panel) 42%);
+}
+[data-quartet-chapter="1"] .section-heading::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+
+/* Lanterns: gold double frames with contrasting seals. */
+.quartet-masterclass[data-quartet-chapter="2"] :is(.example,.form-build,.formula-list,.quiz-item,.revision-row) {
+  border: 3px double var(--line);
+  background: radial-gradient(ellipse at top right, var(--soft), transparent 60%);
+}
+[data-quartet-chapter="2"] .section-heading > span {
+  color: var(--panel); background: var(--accent); border-radius: 50%;
+  outline: 1px solid var(--accent); outline-offset: 2px;
+}
+
+/* Fuji: floating cards and soft wave-shaped corners. */
+.quartet-masterclass[data-quartet-chapter="3"] :is(.example,.form-build,.quiz-item,.revision-row) {
+  background: linear-gradient(175deg, var(--soft), var(--panel) 140px);
+  box-shadow: var(--lift); margin-block: 20px;
+}
+[data-quartet-chapter="3"] .section-heading > span { border-radius: 50% 50% 50% 10%; }
+[data-quartet-chapter="3"] .form-output { background: var(--soft); padding: 6px 10px; border-radius: 14px; }
+
+/* Moon: translucent lavender borders over a softly lit surface. */
+.quartet-masterclass[data-quartet-chapter="4"] :is(.example,.form-build,.formula-list,.quiz-item,.revision-row) {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--soft), var(--panel) 72%) padding-box,
+              linear-gradient(125deg, var(--accent), var(--line) 36%, var(--line) 68%, var(--accent)) border-box;
+  box-shadow: var(--lift);
+}
+[data-quartet-chapter="4"] .section-heading > span { box-shadow: inset 0 0 0 1px var(--line), 0 3px 9px var(--line); }
+
+/* Maple: stacked stationery and a folded corner. */
+.quartet-masterclass[data-quartet-chapter="5"] :is(.example,.form-build,.quiz-item,.revision-row) {
+  background: linear-gradient(225deg, var(--line) 13px, transparent 14px),
+              linear-gradient(0deg, var(--soft), var(--panel) 80px);
+  box-shadow: 0 3px var(--panel), 0 4px var(--line);
+  margin-block-end: 22px;
+}
+[data-quartet-chapter="5"] .section-heading > span { color: var(--panel); background: var(--accent); }
+[data-quartet-chapter="5"] .example-label { padding-inline-end: 10px; }
+
+/* Midnight: angular cards, narrow light strips and segmented progress. */
+.quartet-masterclass[data-quartet-chapter="6"] :is(.example,.form-build,.formula-list,.quiz-item,.revision-row) {
+  background: linear-gradient(90deg, var(--accent), #20bcce) top left / 42% 3px no-repeat,
+              linear-gradient(135deg, var(--soft), transparent 65%);
+}
+[data-quartet-chapter="6"] .section-heading > span { border: 1px solid var(--accent); border-radius: 3px 11px; }
+[data-quartet-chapter="6"] .course-progress progress {
+  mask-image: repeating-linear-gradient(90deg, black 0 9px, transparent 9px 11px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Activate SVG keyframes from the host document. Some browsers do not propagate reduced-motion preferences into SVG images. */
+  .quartet-masterclass[data-quartet-chapter="1"] { --panorama: url("../images/learning/quartet-zen.svg#motion"); }
+  .quartet-masterclass[data-quartet-chapter="2"] { --panorama: url("../images/learning/quartet-lanterns.svg#motion"); }
+  .quartet-masterclass[data-quartet-chapter="3"] { --panorama: url("../images/learning/quartet-fuji.svg#motion"); }
+  .quartet-masterclass[data-quartet-chapter="4"] { --panorama: url("../images/learning/quartet-moon.svg#motion"); }
+  .quartet-masterclass[data-quartet-chapter="5"] { --panorama: url("../images/learning/quartet-maple.svg#motion"); }
+  .quartet-masterclass[data-quartet-chapter="6"] { --panorama: url("../images/learning/quartet-midnight.svg#motion"); }
+  [data-quartet-chapter] :is(button,.lesson-link) {
+    transition: transform .14s ease, background-color .18s ease, border-color .18s ease;
+  }
+  [data-quartet-chapter] button:enabled:active { transform: scale(.98); }
+  [data-quartet-chapter] progress::-webkit-progress-value { transition: width .25s ease; }
+  [data-quartet-chapter] :is(.lesson-heading,.self-check details[open] > div,.feedback) {
+    animation: quartet-reveal .22s ease-out;
+  }
+}
+@keyframes quartet-reveal {
+  from { opacity: .45; transform: translateY(5px); }
+}
+@media (hover: hover) {
+  .quartet-masterclass[data-quartet-chapter] :is(.option,.lesson-jumps button):enabled:hover { border-color: var(--accent); }
+}

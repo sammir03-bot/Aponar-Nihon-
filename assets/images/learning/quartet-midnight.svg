@@ -1,0 +1,39 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .train{animation:cross 4.8s ease-in-out}
+      @keyframes cross{from{transform:translateX(-530px)}}
+      :target .beacon{animation:blink 1.4s ease-in-out 3}
+      @keyframes blink{50%{opacity:.22}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1344"/><stop offset=".53" stop-color="#4044a7"/><stop offset=".86" stop-color="#da77ba"/></linearGradient>
+    <pattern id="offices" width="18" height="16" patternUnits="userSpaceOnUse">
+      <rect width="18" height="16" fill="#191c50"/><path fill="#7a86fd" d="M2 3h4v2H2zm6 0h4v2H8zm1 7h4v2H9z"/><path fill="#f7b7a0" d="M2 8h4v2H2z"/>
+    </pattern>
+    <pattern id="tower" width="12" height="11" patternUnits="userSpaceOnUse">
+      <rect width="12" height="11" fill="#13163a"/><path stroke="#52daef" stroke-width="2" d="M2 3h4m2 0h2m-5 4h5"/>
+    </pattern>
+    <pattern id="windows" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="#c4d4f9"/><path fill="#1e3462" d="M1 3h12v6H1zm14 0h4v9h-4z"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h700v140H0z"/>
+  <circle cx="310" cy="45" r="29" fill="#ecaccf"/>
+  <path fill="#41439a" d="M0 85h126V49h36v41h21V40h18v21h48V41h17v40h22V65h36v24h21V70h37v11h18V56h13v37h66V42h46v28h30V28h89v28h56v84H0z"/>
+  <g stroke="#ff8c77" fill="none">
+    <path stroke-width="3" d="M350 8v37m-27 63q23-29 25-71h4q4 45 25 71m-42-19h30m-27-11h24m-19-14h14"/>
+    <path d="M330 99l32-22-20-11 12-11m16 44-32-22 20-11-12-11"/>
+  </g>
+  <path stroke="#ffcf98" stroke-width="4" d="M344 40h12m-17 29h22m-27 22h32"/>
+  <path fill="url(#offices)" d="M0 20h53v47h48V33h27v74h26V61h57V25h32v74h15V60h23v25h24v17h85V76h33V39h41v56h30V72h32v21h30V50h70V9h74v131H0z"/>
+  <path fill="url(#tower)" d="M0 52h94V20h22v7h4v80h60V82h39v29h63V89h15v22h65V97h36V58h18v55h67V36h28v51h35V26h46v42h108v72H0z"/>
+  <path stroke="#a6a0ff" stroke-width="2" d="M211 25h32m180 14h42m18-3h28m-281-9v-9m210 20V21"/>
+  <g class="beacon" fill="#ff799d"><circle cx="350" cy="9" r="2.5"/><circle cx="230" cy="18" r="2"/><circle cx="440" cy="21" r="2"/></g>
+  <path fill="#101438" d="M0 112h700v28H0z"/><path stroke="#696cd0" d="M0 118h700M0 129h700"/>
+  <g class="train">
+    <path fill="url(#windows)" d="M240 112V98h210l23 14z"/>
+    <path stroke="#ff5d88" stroke-width="2" d="M240 108h224"/><path stroke="#101438" d="M283 98v14m60-14v14m60-14v14"/>
+  </g>
+  <path stroke="#5becf7" stroke-width="2" d="M0 113h700m-606 7h64m289 0h142m-371 14h145"/>
+  <path stroke="#fb69b9" stroke-width="2" d="M20 127h146m165-3h140m22 10h131"/>
+</svg>

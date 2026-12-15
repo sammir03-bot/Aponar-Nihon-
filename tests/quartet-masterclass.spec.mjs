@@ -80,3 +80,30 @@ test('an unavailable expanded course offers retry and never silently drops to sh
   await page.getByRole('button', { name: 'আবার চেষ্টা করুন', exact: true }).click();
   await expect(page.locator('#panel .example')).toHaveCount(10);
 });
+
+test('chapter art follows the active lesson and fits a narrow reader', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/n3-quartet-grammar.html');
+  const art = new Set();
+  for (const chapter of course.chapters) {
+    const first = course.lessons.find(item => item.chapter === chapter.id);
+    await page.goto('/n3-quartet-grammar.html#' + first.id + '/lesson');
+    await expect(page.locator('body')).toHaveAttribute('data-quartet-chapter', String(chapter.id));
+    const src = await page.locator('#panel').evaluate(async panel => {
+      const url = getComputedStyle(panel, '::before').backgroundImage.match(/url\("([^"]+)"\)/)?.[1];
+      if (!url) throw new Error('Missing chapter illustration');
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      return url;
+    });
+    expect(src).not.toContain('#motion');
+    art.add(src);
+    await expect(page.locator('.lesson-heading')).toHaveCSS('animation-name', 'none');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+  expect(art.size).toBe(course.chapters.length);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect.poll(() => page.locator('#panel').evaluate(el => getComputedStyle(el, '::before').backgroundImage)).toContain('#motion');
+});

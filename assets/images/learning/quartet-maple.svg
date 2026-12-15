@@ -1,0 +1,37 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .leaves{animation:breeze 4.4s ease-out}
+      @keyframes breeze{from{transform:translate(-14px,-64px)}45%{transform:translate(13px,-28px)}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f9d1a0"/><stop offset=".7" stop-color="#fff2d1"/><stop offset="1" stop-color="#e7a264"/></linearGradient>
+    <path id="leaf" d="M0 1l-10 3 3-4-9-9 10 3-2-9 5 5 3-13 4 14 5-5-2 10 10-5-9 10 3 3L1 1v8h-2z"/>
+    <g id="grove">
+      <circle cx="6" cy="15" r="40" fill="#c85324"/><circle cx="48" cy="5" r="34" fill="#e98724"/>
+      <circle cx="22" cy="36" r="28" fill="#a43818"/><circle cx="65" cy="32" r="32" fill="#cb471b"/>
+      <circle cx="98" cy="22" r="34" fill="#f69935"/><circle cx="102" cy="45" r="24" fill="#de591a"/>
+    </g>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h700v140H0z"/>
+  <circle cx="375" cy="49" r="33" fill="#fff4d9"/>
+  <path fill="#e9ad6a" d="M0 27l123-14 81 42 47-10 89 22 83-12 34-17 95 15L700 9v100H0z"/>
+  <path fill="#c06b3c" d="M0 73q126-91 305 8l104 1q123-79 291-51v65H0z"/>
+  <path fill="#e6a568" d="M0 96h700v44H0z"/>
+  <path stroke="#ffe1a5" stroke-width="2" d="M276 102h82m-42 12h75m-90 8h50m19 6h57m-105 6h63m-8-28h53"/>
+  <use href="#grove" transform="translate(149 36) scale(1.2)"/><use href="#grove" transform="translate(428 42) scale(.9)"/>
+  <use href="#grove" transform="translate(0 26) scale(1.6)"/><use href="#grove" transform="translate(531 34) scale(1.8)"/>
+  <path fill="#643320" d="M0 82l172 4 126 14-64 14 71 26H0zm700-11L509 83l-95 17 54 11-71 29h303z"/>
+  <path fill="#79331d" d="M232 106Q350 20 468 106H430Q350 45 270 106Z"/>
+  <path fill="none" stroke="#b73219" stroke-width="5" d="M232 96Q350 10 468 96M234 84Q350-2 466 84M261 65v14m28-30v17m29-25v14m31-18v16m32-12v15m28-7v16m30 0v16"/>
+  <path fill="#60311e" d="M0 0h188l56 24 32-12 39 11-38-6-33 15-85-19L0 56zm700 0v24L553 9l-82 22-47-9 42 2 56-24z"/>
+  <g fill="#c34b19">
+    <use href="#leaf" transform="translate(198 32) rotate(133)"/><use href="#leaf" transform="translate(260 23) rotate(49)"/><use href="#leaf" transform="translate(451 27) rotate(108)"/><use href="#leaf" transform="translate(492 27) rotate(150)"/>
+  </g>
+  <g class="leaves" fill="#d9551b">
+    <use href="#leaf" transform="translate(271 111) rotate(27) scale(.6)"/><use href="#leaf" transform="translate(309 41) rotate(-47) scale(.58)"/>
+    <use href="#leaf" transform="translate(417 42) rotate(-30) scale(.38)"/><use href="#leaf" transform="translate(394 104) rotate(42) scale(.42)"/>
+    <use href="#leaf" transform="translate(470 74) rotate(-22) scale(.62)" fill="#ffbd49"/>
+  </g>
+</svg>

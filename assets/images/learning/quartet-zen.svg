@@ -1,0 +1,32 @@
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 140">
+  <style>
+    @media(prefers-reduced-motion:no-preference){
+      :target .petals{animation:fall 4.6s ease-out}
+      @keyframes fall{from{transform:translate(-36px,-58px)}50%{transform:translate(7px,-24px)}}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b5dad1"/><stop offset=".7" stop-color="#fcf2d6"/></linearGradient>
+    <g id="sakura"><path fill="#ffaeb3" d="M0 0C-13-14 10-16 0 0C11-12 18 5 0 0C17 5 2 19 0 0C-1 19-19 6 0 0C-18 6-12-13 0 0"/><circle r="2" fill="#fff1cc"/></g>
+    <g id="pine"><path d="M0 0l-12 27 6-3-11 18 9-4-16 24h48L9 39l8 4L6 24l6 3Z"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h700v140H0z"/>
+  <circle cx="326" cy="56" r="36" fill="#f78874"/>
+  <path fill="#fff6df" d="M226 47h89l-41 2-74 1zm101 15 86-4 29 3-74 2z"/>
+  <path fill="#89beb0" d="M0 72L133 28l42 17 21-3 97 43 73-7 48-15 45-22 41 6 34-19 166 24v88H0"/>
+  <path fill="#519888" d="M0 35q98-21 227 45l41 9 81-2 63-14q107 3 165-43l123-8v118H0"/>
+  <path fill="#306c60" d="M0 50l96 5 66 21 124 27 79-9 52-4 47-17 75-4 161-48v119H0"/>
+  <path fill="#afd8bd" d="M0 100h700v40H0z"/>
+  <g fill="#ffefd0"><path d="M265 108h86l-15 2h-53zm23 8h79l-10 2h-57zm-26 8h77l10 2h-90zm24 10h104l-47 2z"/></g>
+  <g fill="#163f3d">
+    <path d="M384 98v-77h2v77zM356 99V83h59v16zm6-21V65h47v14zm4-21V47h38v10z"/>
+    <path d="M355 46q18-2 30-16 12 14 31 16l-5 3h-51zm-8 18q21-2 38-12 14 10 38 12l-6 4h-63zm-9 18q30-2 47-12 23 12 48 12l-7 4h-80z"/>
+    <path d="M700 54L582 76l-69 13-118 6-57 6 150 5 116 12-130 7-46 15h272zM0 45l104 28 81 17 53 17-101 10 93 23H0z"/>
+    <use href="#pine" x="447" y="40"/><use href="#pine" x="468" y="34"/><use href="#pine" x="194" y="42"/><use href="#pine" x="168" y="25"/>
+  </g>
+  <path stroke="#f7da9a" stroke-width="5" stroke-dasharray="4 5" d="M360 90h53m-46-17h39m-34-20h28"/>
+  <path fill="#443b3a" d="M0 0h121l67 21 29-8 58 8-56-3-37 11-80-14-102 37zm700 0v30l-83-18-99 19-47-4 45-1 88-26Z"/>
+  <g fill="#ffc9c2"><circle cx="64" cy="16" r="43"/><circle cx="122" cy="12" r="30"/><circle cx="162" cy="9" r="24"/><circle cx="211" cy="19" r="13"/><circle cx="581" cy="11" r="28"/><circle cx="544" cy="11" r="20"/><circle cx="665" cy="4" r="41"/></g>
+  <use href="#sakura" x="163" y="26"/><use href="#sakura" x="195" y="14"/><use href="#sakura" x="227" y="22"/><use href="#sakura" x="241" y="17"/><use href="#sakura" x="512" y="28"/><use href="#sakura" x="556" y="31"/><use href="#sakura" x="622" y="24"/>
+  <path class="petals" fill="#ffacb3" d="M244 60q-12-9 1-6zm38 23q-14 3-5-5zm122-50q1 9-8 6zm94 38q-12-5-6 4zm-277 22q13-7 7 4zm72 24q-10-7-9 1z"/>
+</svg>
