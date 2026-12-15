@@ -2,7 +2,9 @@ import { expect, test } from '@playwright/test';
 
 test('QUARTET study guide opens from N3 with translated practice texts and mobile navigation', async ({ page }) => {
   await page.goto('/n3.html');
-  await page.locator('[data-track="quartet-study"]').click();
+  await page.locator('#grid article .course').nth(6).click();
+  await expect(page.locator('#inside a.primary')).toHaveAttribute('href', '/n3-quartet-study-guide.html');
+  await page.goto('/n3-quartet-study-guide.html');
   await expect(page.locator('#study-chapter-select option')).toHaveCount(8);
   await expect(page.locator('.sentence-note')).toHaveCount(125);
   await expect(page.locator('.sentence')).toHaveCount(168);
