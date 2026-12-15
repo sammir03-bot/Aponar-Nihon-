@@ -355,7 +355,7 @@
         const searchWrapper = el('label', '', { class: 'quiz-field' });
         searchWrapper.append(el('span', t('librarySearch')), search);
         searchLabel.append(searchWrapper);
-        const status = el('select');
+        const status = el('select', '', { 'aria-label': t('libraryStatus') });
         for (const key of ['', 'draft', 'published', 'archived']) {
           status.add(new Option(key ? t(key) : t('libraryAll'), key));
         }
