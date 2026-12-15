@@ -10,7 +10,7 @@ test('Kyoto x Tokyo N3 hub filters and search expose QUARTET without losing othe
   await expect(cards).toHaveCount(2);
   await page.locator('[data-cat="all"]').click();
   await expect(cards).toHaveCount(9);
-  await page.locator('#searchBtn').click();
+  if (!(await page.locator('#q').isVisible())) await page.locator('#searchBtn').click();
   await page.locator('#q').fill('kanji');
   await expect(cards).toHaveCount(1);
   await page.locator('#q').fill('অজানারিসোর্স');
