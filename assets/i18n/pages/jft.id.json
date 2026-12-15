@@ -3,7 +3,7 @@
   "targetLanguage": "id",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (502 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (470 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -231,8 +231,8 @@
       "target": "Daftar pelajaran"
     },
     {
-      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter-এর Lesson 1–18, Elementary 1-এর সব Lesson 19–36 এবং Elementary 2-এর Lesson 37–45 তৈরি। বাকি পাঠ একে একে আসছে — যা তৈরি হয়নি, তা এখানে সৎভাবে “তৈরি হচ্ছে” লেখা আছে।",
-      "target": "Pelajaran disusun mengikuti urutan buku Irodori Japan Foundation: pertama Starter (A1) 18 pelajaran, lalu Elementary 1 dan 2 (A2) 36 pelajaran lagi. Menyelesaikan Starter mendapatkan A1, menyelesaikan Elementary 1 sekitar A2.1, dan menyelesaikan Elementary 1 dan 2 keduanya mempersiapkan A2.2. Saat ini Lesson 1–18 Starter, semua Lesson 19–36 Elementary 1, dan Lesson 37–45 Elementary 2 sudah dibuat. Pelajaran tersisa datang satu per satu — yang belum dibuat tertulis dengan benar sebagai \"sedang dibuat\" di sini."
+      "source": "পাঠগুলো Japan Foundation-এর Irodori বইয়ের ক্রম অনুসরণ করে সাজানো হচ্ছে: প্রথমে Starter (A1) ১৮টি পাঠ, তারপর Elementary 1 ও 2 (A2) আরও ৩৬টি পাঠ। Starter শেষ করলে A1, Elementary 1 শেষ করলে মোটামুটি A2.1, আর Elementary 1 ও 2 দুটোই শেষ করলে A2.2-এর প্রস্তুতি হয়। এখন Starter (Lesson 1–18), Elementary 1 (19–36) ও Elementary 2 (37–54) — মোট ৫৪টি পাঠই তৈরি।",
+      "target": "Pelajaran-pelajaran ini disusun mengikuti urutan buku Irodori dari Japan Foundation: pertama Starter ( A1 ) 18 pelajaran, lalu Elementary 1 dan 2 ( A2 ) 36 pelajaran lagi. Menyelesaikan Starter mempersiapkan A1 , menyelesaikan Elementary 1 kira-kira mempersiapkan A2.1 , dan menyelesaikan keduanya Elementary 1 dan 2 mempersiapkan A2.2 . Sekarang Starter ( Lesson 1–18), Elementary 1 (19–36) dan Elementary 2 (37–54) — total 54 pelajaran sudah siap."
     },
     {
       "source": "Lesson 1 — অভিবাদন ও আত্মপরিচয়",
@@ -419,12 +419,40 @@
       "target": "Lesson 45 — Acara Tahunan dan Adat 1: Tahun Baru dan Acara Musiman"
     },
     {
-      "source": "Elementary 2-এর বাকি পাঠ (Lesson 46–54, A2)",
-      "target": "Sisa pelajaran Elementary 2 (Lesson 46–54, A2)"
+      "source": "Lesson 46 — বার্ষিক অনুষ্ঠান ও রীতি ২: ওবোন ও গ্রীষ্মের উৎসব",
+      "target": "Lesson 46 — Acara Tahunan dan Tradisi 2: Obon dan Festival Musim Panas"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Bersiaplah."
+      "source": "Lesson 47 — শহরের অফিসে ১: ঠিকানা বদল ও কাগজপত্র",
+      "target": "Lesson 47 — Di Kantor Kota 1: Perubahan Alamat dan Dokumen"
+    },
+    {
+      "source": "Lesson 48 — শহরের অফিসে ২: বীমা, কর ও নোটিশ",
+      "target": "Lesson 48 — Di Kantor Kota 2: Asuransi, Pajak, dan Pemberitahuan"
+    },
+    {
+      "source": "Lesson 49 — ডাক ও পার্সেল: চিঠি ও প্যাকেজ পাঠানো",
+      "target": "Lesson 49 — Pos dan Paket: Mengirim Surat dan Paket"
+    },
+    {
+      "source": "Lesson 50 — ব্যাংক ও টাকা: অ্যাকাউন্ট ও পাঠানো",
+      "target": "Lesson 50 — Bank dan Uang: Rekening dan Pengiriman"
+    },
+    {
+      "source": "Lesson 51 — দুর্যোগ ও নিরাপত্তা ১: ভূমিকম্প ও আগুন",
+      "target": "Lesson 51 — Bencana dan Keselamatan 1: Gempa Bumi dan Kebakaran"
+    },
+    {
+      "source": "Lesson 52 — দুর্যোগ ও নিরাপত্তা ২: টাইফুন, বৃষ্টি ও আশ্রয়",
+      "target": "Lesson 52 — Bencana dan Keselamatan 2: Topan, Hujan, dan Tempat Pengungsian"
+    },
+    {
+      "source": "Lesson 53 — কাজ খোঁজা ১: চাকরির খবর ও আবেদন",
+      "target": "Lesson 53 — Mencari Kerja 1: Lowongan Kerja dan Lamaran"
+    },
+    {
+      "source": "Lesson 54 — কাজ খোঁজা ২: সাক্ষাৎকার ও ভবিষ্যৎ পরিকল্পনা",
+      "target": "Lesson 54 — Mencari Kerja 2: Wawancara dan Rencana Masa Depan"
     },
     {
       "source": "শব্দ, কাঞ্জি ও মক টেস্ট",
@@ -433,6 +461,10 @@
     {
       "source": "পাঠের পাশাপাশি আলাদা অনুশীলনী অংশও তৈরি হচ্ছে। এখন প্রতিটি পাঠের ভেতরেই শব্দ ও ছোট অনুশীলনী আছে।",
       "target": "Selain pelajaran, ada juga bagian latihan yang dibuat. Sekarang setiap pelajaran memiliki kata-kata dan latihan kecil."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Bersiaplah."
     },
     {
       "source": "শব্দভান্ডার",

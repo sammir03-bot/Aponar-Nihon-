@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-lesson-50",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (972 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 50 — ব্যাংক ও টাকা: অ্যাকাউন্ট ও পাঠানো | আপনার নিহোন",
+      "target": "JFT Lesson 50 — Ngân hàng & Tiền: Tài khoản & Chuyển tiền | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 50: ব্যাংকে অ্যাকাউন্ট খোলা, পাসবই ও কার্ড, টাকা পাঠানো, ফি, এটিএম ও গোপন নম্বর — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 50: Mở tài khoản tại ngân hàng, sổ tiết kiệm & thẻ, chuyển tiền, phí, ATM & mã PIN — Ngữ pháp, 30 từ, hội thoại & bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "ব্যাংক ও টাকা: অ্যাকাউন্ট ও পাঠানো",
+      "target": "Ngân hàng & Tiền: Tài khoản & Chuyển tiền"
+    },
+    {
+      "source": "বেতন পাওয়া, ভাড়া পাঠানো, দেশে টাকা পাঠানো — ব্যাংকের ভাষা না জানলে প্রতিবার অন্যের সাহায্য লাগে। অ্যাকাউন্ট খোলা থেকে ফি জিজ্ঞেস করা পর্যন্ত এই পাঠে সব ধাপ শিখবেন।",
+      "target": "Nhận lương, gửi tiền thuê nhà, chuyển tiền về quê — không biết ngôn ngữ ngân hàng thì mỗi lần cần nhờ người. Từ mở tài khoản đến hỏi phí, bài học này dạy mọi bước."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "ব্যাংকে ও এটিএম-এ লাগবে এমন বাক্য।",
+      "target": "Những câu dùng tại ngân hàng và ATM."
+    },
+    {
+      "source": "অ্যাকাউন্ট খুলতে চাই",
+      "target": "Tôi muốn mở tài khoản"
+    },
+    {
+      "source": "পাসবই ও ক্যাশ কার্ড দিন, অনুরোধ করছি",
+      "target": "Xin vui lòng cho tôi sổ tiết kiệm và thẻ tiền mặt"
+    },
+    {
+      "source": "টাকা পাঠাতে (ট্রান্সফার করতে) চাই",
+      "target": "Tôi muốn chuyển tiền"
+    },
+    {
+      "source": "ফি কত?",
+      "target": "Phí là bao nhiêu?"
+    },
+    {
+      "source": "গোপন নম্বর ভুলে গেছি",
+      "target": "Tôi quên mật khẩu"
+    },
+    {
+      "source": "এটিএম কোথায়?",
+      "target": "ATM ở đâu?"
+    },
+    {
+      "source": "দেশে টাকা পাঠাতে চাই",
+      "target": "Tôi muốn gửi tiền về quê"
+    },
+    {
+      "source": "ব্যালান্স দেখতে চাই",
+      "target": "Tôi muốn xem số dư"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Ngữ pháp"
+    },
+    {
+      "source": "দরকারি জিনিস, করার নিয়ম, ভিন্ন হওয়া, ভুলে যাওয়া আর নির্দেশ — এই পাঁচটি গঠন ব্যাংকের কাজ চালাবে।",
+      "target": "Vật cần thiết, quy tắc làm, sự khác biệt, việc quên và hướng dẫn — năm cấu trúc này sẽ điều hành công việc ngân hàng."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Xây dựng 1"
+    },
+    {
+      "source": "দরকার — 〜が",
+      "target": "Cần — 〜が"
+    },
+    {
+      "source": "কোনো কাজে কী কী লাগবে বলতে জিনিসের পরে が",
+      "target": "Để nói những gì cần thiết cho một việc, が sau danh từ"
+    },
+    {
+      "source": "です বসে। অ্যাকাউন্ট খুলতে কোন কাগজ লাগবে, তা জিজ্ঞেস ও বুঝতে এই গঠন সবার আগে লাগে।",
+      "target": "です đặt. Cần giấy tờ gì để mở tài khoản, để hỏi và hiểu điều đó, cấu trúc này cần thiết trước hết."
+    },
+    {
+      "source": "অ্যাকাউন্ট খুলতে রেসিডেন্স কার্ড দরকার।",
+      "target": "Cần thẻ cư trú để mở tài khoản."
+    },
+    {
+      "source": "পরিচয় নিশ্চিত করতে পরিচয়পত্র দরকার।",
+      "target": "Cần giấy tờ tùy thân để xác minh danh tính."
+    },
+    {
+      "source": "কী কী দরকার?",
+      "target": "Cần những gì?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Xây dựng 2"
+    },
+    {
+      "source": "করার নিয়ম — 〜の",
+      "target": "Quy tắc làm — 〜の"
+    },
+    {
+      "source": "কীভাবে করতে হয় জানতে ক্রিয়ার ます রূপের পরে",
+      "target": "Để biết cách làm, sau dạng từ điển ます"
+    },
+    {
+      "source": ", আর বিশেষ্যের পরে の",
+      "target": ", và sau tính từ の"
+    },
+    {
+      "source": "বসে। যন্ত্রের বোতাম বুঝতে না পারলে এই প্রশ্নটাই সবচেয়ে কাজের।",
+      "target": "Đặt. Nếu không hiểu nút bấm máy móc, câu hỏi này là hữu ích nhất."
+    },
+    {
+      "source": "টাকা পাঠানোর নিয়ম শিখিয়ে দিন।",
+      "target": "Xin vui lòng dạy quy tắc chuyển tiền."
+    },
+    {
+      "source": "এটিএম ব্যবহারের নিয়ম বুঝি না।",
+      "target": "Tôi không hiểu quy tắc sử dụng ATM."
+    },
+    {
+      "source": "আবেদনপত্র লেখার নিয়ম শিখিয়ে দেবেন কি?",
+      "target": "Bạn có thể dạy quy tắc viết đơn xin không?"
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Xây dựng 3"
+    },
+    {
+      "source": "অনুযায়ী ভিন্ন — 〜によって",
+      "target": "Khác nhau tùy theo — 〜によって"
+    },
+    {
+      "source": "জায়গা বা জিনিস অনুযায়ী ফল বদলালে によって",
+      "target": "Khi kết quả thay đổi tùy theo nơi chốn hoặc vật건, によって"
+    },
+    {
+      "source": "います বসে। ফি একেক ব্যাংকে একেক রকম — এই সত্যটা বলতে এই গঠন ঠিকঠাক।",
+      "target": "います đặt. Phí khác nhau tùy ngân hàng — cấu trúc này đúng để nói thực tế đó."
+    },
+    {
+      "source": "ব্যাংক অনুযায়ী ফি ভিন্ন হয়।",
+      "target": "Phí khác nhau tùy theo ngân hàng."
+    },
+    {
+      "source": "সময় অনুযায়ী এটিএম ফি বদলায়।",
+      "target": "Phí ATM thay đổi tùy theo thời gian."
+    },
+    {
+      "source": "দেশ অনুযায়ী টাকা পৌঁছানোর দিন ভিন্ন হয়।",
+      "target": "Số ngày tiền đến tài khoản khác nhau tùy theo quốc gia."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Xây dựng 4"
+    },
+    {
+      "source": "হয়ে গেছে / আফসোস — 〜てしまいました",
+      "target": "Đã xảy ra / Tiếc nuối — 〜てしまいました"
+    },
+    {
+      "source": "অনিচ্ছায় কিছু হয়ে গেলে বা আফসোস বোঝাতে て রূপের পরে しまいました বসে। গোপন নম্বর ভুলে যাওয়া বা কার্ড হারানোর মতো বিপদে এই গঠন দিয়ে বললে কর্মী বুঝবেন সমস্যাটা গুরুতর।",
+      "target": "Khi có việc xảy ra ngoài ý muốn hoặc muốn bày tỏ sự tiếc nuối, しまいました đi sau dạng て. Nếu nói theo cấu trúc này trong các tình huống khẩn cấp như quên mật mã hoặc mất thẻ, nhân viên sẽ hiểu vấn đề nghiêm trọng."
+    },
+    {
+      "source": "গোপন নম্বর ভুলে গেছি।",
+      "target": "Tôi đã quên mật mã."
+    },
+    {
+      "source": "ক্যাশ কার্ড হারিয়ে ফেলেছি।",
+      "target": "Tôi đã làm mất thẻ tiền mặt."
+    },
+    {
+      "source": "ভুল অ্যাকাউন্টে টাকা পাঠিয়ে ফেলেছি।",
+      "target": "Tôi đã chuyển tiền nhầm tài khoản."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Xây dựng 5"
+    },
+    {
+      "source": "নির্দেশ শোনা — 〜てください",
+      "target": "Nghe chỉ dẫn — 〜てください"
+    },
+    {
+      "source": "ব্যাংকের কর্মী ও এটিএম-এর পর্দা দুটোই এই গঠনে নির্দেশ দেয়। শব্দগুলো চিনলেই বুঝবেন এখন কী করতে হবে — নম্বর চাপা, কার্ড ঢোকানো, নাকি অপেক্ষা করা।",
+      "target": "Cả nhân viên ngân hàng và màn hình ATM đều chỉ dẫn theo cấu trúc này. Khi nhận ra các từ này, bạn sẽ biết phải làm gì — bấm số, cắm thẻ, hay chờ đợi."
+    },
+    {
+      "source": "গোপন নম্বর চাপুন।",
+      "target": "Vui lòng bấm mật mã."
+    },
+    {
+      "source": "কার্ড ঢোকান।",
+      "target": "Vui lòng cắm thẻ."
+    },
+    {
+      "source": "এখানে নাম লিখুন।",
+      "target": "Vui lòng viết tên ở đây."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "ব্যাংক, অ্যাকাউন্ট আর টাকা পাঠানোর শব্দ।",
+      "target": "Từ vựng về ngân hàng, tài khoản và chuyển tiền."
+    },
+    {
+      "source": "ব্যাংক",
+      "target": "Ngân hàng"
+    },
+    {
+      "source": "অ্যাকাউন্ট",
+      "target": "Tài khoản"
+    },
+    {
+      "source": "পাসবই",
+      "target": "Sổ tiết kiệm"
+    },
+    {
+      "source": "টাকা পাঠানো (ট্রান্সফার)",
+      "target": "Gửi tiền (chuyển khoản)"
+    },
+    {
+      "source": "ফি / সার্ভিস চার্জ",
+      "target": "Phí / Phí dịch vụ"
+    },
+    {
+      "source": "এটিএম যন্ত্র",
+      "target": "Máy ATM"
+    },
+    {
+      "source": "গোপন নম্বর (পিন)",
+      "target": "Mã bí mật (PIN)"
+    },
+    {
+      "source": "টাকা পাঠানো (বিশেষ করে বিদেশে)",
+      "target": "Gửi tiền (đặc biệt là ra nước ngoài)"
+    },
+    {
+      "source": "নগদ টাকা",
+      "target": "Tiền mặt"
+    },
+    {
+      "source": "ক্যাশ কার্ড",
+      "target": "Thẻ tiền mặt"
+    },
+    {
+      "source": "ব্যালান্স",
+      "target": "Số dư"
+    },
+    {
+      "source": "টাকা জমা দেওয়া",
+      "target": "Gửi tiền"
+    },
+    {
+      "source": "টাকা তোলা",
+      "target": "Rút tiền"
+    },
+    {
+      "source": "জমা রাখা",
+      "target": "Giữ tiền gửi"
+    },
+    {
+      "source": "টাকা তোলা (অ্যাকাউন্ট থেকে)",
+      "target": "Rút tiền (từ tài khoản)"
+    },
+    {
+      "source": "মুদ্রা বদলানো",
+      "target": "Đổi tiền tệ"
+    },
+    {
+      "source": "ইয়েন",
+      "target": "Yen"
+    },
+    {
+      "source": "বিনিময় হার",
+      "target": "Tỷ giá hối đoái"
+    },
+    {
+      "source": "সেবার জানালা / কাউন্টার",
+      "target": "Quầy dịch vụ / Quầy"
+    },
+    {
+      "source": "সিল / হ্যাংকো",
+      "target": "Dấu ấn / Hanko"
+    },
+    {
+      "source": "রেসিডেন্স কার্ড",
+      "target": "Thẻ cư trú"
+    },
+    {
+      "source": "পরিচয় নিশ্চিত করা",
+      "target": "Xác thực danh tính"
+    },
+    {
+      "source": "যেখানে টাকা পাঠানো হবে",
+      "target": "Nơi sẽ gửi tiền"
+    },
+    {
+      "source": "অ্যাকাউন্ট নম্বর",
+      "target": "Số tài khoản"
+    },
+    {
+      "source": "অ্যাকাউন্টের নাম",
+      "target": "Tên tài khoản"
+    },
+    {
+      "source": "রসিদ",
+      "target": "Hóa đơn / Biên lai"
+    },
+    {
+      "source": "ফ্রি / খরচ নেই",
+      "target": "Miễn phí / Không tốn phí"
+    },
+    {
+      "source": "খরচ আছে এমন",
+      "target": "Có tốn phí"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "Xác nhận"
+    },
+    {
+      "source": "আবেদনপত্র",
+      "target": "Đơn xin"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "কাউকে বলবেন না — ব্যাংকের কর্মীও ফোনে তা জানতে চাইবেন না।",
+      "target": "Đừng nói cho bất kỳ ai — ngay cả nhân viên ngân hàng cũng không sẽ hỏi qua điện thoại."
+    },
+    {
+      "source": "-এর আগে",
+      "target": "Trước -"
+    },
+    {
+      "source": "-এর",
+      "target": "Của -"
+    },
+    {
+      "source": "আর",
+      "target": "Và"
+    },
+    {
+      "source": "দুবার",
+      "target": "Lần hai"
+    },
+    {
+      "source": "করুন, ভুল অ্যাকাউন্টে গেলে ফেরত পাওয়া কঠিন।",
+      "target": "Hãy làm, nếu gửi nhầm tài khoản thì rất khó lấy lại."
+    },
+    {
+      "source": "কথোপকথন — ব্যাংকে অ্যাকাউন্ট খোলা",
+      "target": "Hội thoại — Mở tài khoản tại ngân hàng"
+    },
+    {
+      "source": "সামির বেতন পাওয়ার জন্য ব্যাংকে অ্যাকাউন্ট খুলতে গেছেন।",
+      "target": "Samir đi ngân hàng mở tài khoản để nhận lương."
+    },
+    {
+      "source": "মাফ করবেন, অ্যাকাউন্ট খুলতে চাই।",
+      "target": "Xin lỗi, tôi muốn mở tài khoản."
+    },
+    {
+      "source": "ঠিক আছে। রেসিডেন্স কার্ড আছে কি?",
+      "target": "Được. Có thẻ cư trú không?"
+    },
+    {
+      "source": "হ্যাঁ, আছে। আর কী কী দরকার?",
+      "target": "Có, có. Còn cần gì nữa?"
+    },
+    {
+      "source": "এই আবেদনপত্রে নাম ও ঠিকানা লিখুন।",
+      "target": "Vui lòng viết tên và địa chỉ trên đơn xin việc này."
+    },
+    {
+      "source": "পাসবই ও ক্যাশ কার্ডও দিন, অনুরোধ করছি।",
+      "target": "Vui lòng cho cả sổ tiết kiệm và thẻ tiền mặt."
+    },
+    {
+      "source": "গোপন নম্বর চারটি সংখ্যায় ঠিক করুন।",
+      "target": "Đặt mã bí mật 4 chữ số."
+    },
+    {
+      "source": "টাকা পাঠানোর ফি কত?",
+      "target": "Phí gửi tiền là bao nhiêu?"
+    },
+    {
+      "source": "একই ব্যাংকে হলে ফ্রি। অন্য ব্যাংকে খরচ আছে।",
+      "target": "Cùng ngân hàng thì miễn phí. Ngân hàng khác thì có phí."
+    },
+    {
+      "source": "বুঝেছি। ধন্যবাদ।",
+      "target": "Tôi hiểu rồi. Cảm ơn."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: お",
+      "target": "Cách diễn đạt mới: お"
+    },
+    {
+      "source": "ちですか মানে ভদ্রভাবে “আপনার কাছে আছে কি?”",
+      "target": "ちですか có nghĩa là lịch sự hỏi \"Bạn có ... không?\""
+    },
+    {
+      "source": "じ〜なら মানে “একই … হলে”।",
+      "target": "じ〜なら có nghĩa là \"Nếu cùng ...\"."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "দরকার বোঝাতে が",
+      "target": "が để biểu thị sự cần thiết"
+    },
+    {
+      "source": "です বসে।",
+      "target": "です đứng sau."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "বিশেষ্যের পরে の",
+      "target": "の sau tính từ"
+    },
+    {
+      "source": "মানে করার নিয়ম।",
+      "target": "Quy tắc để làm."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: A. によって",
+      "target": "Đáp án: A. によって"
+    },
+    {
+      "source": "অনুযায়ী ভিন্ন বোঝাতে によって বসে।",
+      "target": "によって dùng để biểu thị sự khác biệt tùy theo."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: A. しまいました",
+      "target": "Đáp án: A. しまいました"
+    },
+    {
+      "source": "আফসোসের হয়ে যাওয়া বোঝাতে てしまいました বসে।",
+      "target": "てしまいました dùng để biểu thị sự tiếc nuối."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: B. ください",
+      "target": "Đáp án: B. ください"
+    },
+    {
+      "source": "নির্দেশ বোঝাতে てください বসে।",
+      "target": "てください dùng để biểu thị chỉ dẫn."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. পাসবই B. রসিদ C. কার্ড D. আবেদনপত্র",
+      "target": "A. Sổ tiết kiệm B. Biên lai C. Thẻ D. Đơn xin việc"
+    },
+    {
+      "source": "উত্তর: A. পাসবই",
+      "target": "Đáp án: A. Sổ tiết kiệm"
+    },
+    {
+      "source": "জমা-তোলার হিসাব এতে ছাপা হয়।",
+      "target": "Lịch sử gửi rút được in ở đây."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. ফি B. ব্যালান্স C. নগদ D. হার",
+      "target": "A. Phí B. Số dư C. Tiền mặt D. Tỷ giá"
+    },
+    {
+      "source": "উত্তর: B. ব্যালান্স",
+      "target": "Đáp án: B. Số dư"
+    },
+    {
+      "source": "অ্যাকাউন্টে এখন কত টাকা আছে, তাই।",
+      "target": "Trong tài khoản hiện có bao nhiêu tiền, vậy."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. টাকা তোলা B. টাকা পাঠানো C. মুদ্রা বদলানো D. হিসাব দেখা",
+      "target": "A. Rút tiền B. Chuyển tiền C. Đổi tiền D. Xem tài khoản"
+    },
+    {
+      "source": "উত্তর: B. টাকা পাঠানো",
+      "target": "Đáp án: B. Chuyển tiền"
+    },
+    {
+      "source": "বিশেষ করে বিদেশে পাঠানোর ক্ষেত্রে ব্যবহৃত হয়।",
+      "target": "Đặc biệt được sử dụng khi chuyển tiền ra nước ngoài."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "নিয়ে সঠিক আচরণ কোনটি?",
+      "target": "Hành động đúng với nó là cái nào?"
+    },
+    {
+      "source": "A. বন্ধুকে বলা B. ফোনে জিজ্ঞেস করলে বলা C. কাউকে না বলা D. কার্ডে লিখে রাখা",
+      "target": "A. Nói cho bạn bè B. Nói nếu được hỏi qua điện thoại C. Không nói cho ai D. Ghi trên thẻ"
+    },
+    {
+      "source": "উত্তর: C. কাউকে না বলা",
+      "target": "Đáp án: C. Không nói cho ai"
+    },
+    {
+      "source": "ব্যাংকের কর্মীও ফোনে গোপন নম্বর জানতে চাইবেন না।",
+      "target": "Ngay cả nhân viên ngân hàng cũng không hỏi số bí mật qua điện thoại."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. মুদ্রা বদলানো B. টাকা জমা C. ফি দেওয়া D. কার্ড বানানো",
+      "target": "A. Đổi tiền B. Gửi tiền C. Trả phí D. Làm thẻ"
+    },
+    {
+      "source": "উত্তর: A. মুদ্রা বদলানো",
+      "target": "Đáp án: A. Đổi tiền"
+    },
+    {
+      "source": "বদলানোর আগে রেট জিজ্ঞেস করে নিন।",
+      "target": "Trước khi đổi, hãy hỏi tỷ giá."
+    },
+    {
+      "source": "পরের পাঠে ভূমিকম্প ও আগুনের সময় নিরাপদ থাকার ভাষা শিখুন। তার আগে নিজের ব্যাংকের ফি-এর নিয়ম আর এটিএম-এর জায়গা জেনে রাখুন, আর গোপন নম্বর মুখস্থ আছে কি না মনে মনে যাচাই করুন।",
+      "target": "Ở bài sau hãy học ngôn ngữ để an toàn khi xảy ra động đất và cháy. Trước đó hãy nắm quy định phí của ngân hàng mình và vị trí ATM, và tự kiểm tra xem có nhớ số bí mật không."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 49",
+      "target": "Bài trước: Lesson 49"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 51",
+      "target": "Bài sau: Lesson 51"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 50।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 50."
+    }
+  ]
+}

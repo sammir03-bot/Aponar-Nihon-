@@ -3,7 +3,7 @@
   "targetLanguage": "ja",
   "page": "jft-lesson-45",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (967 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -591,12 +591,16 @@
       "target": "鳴ります。"
     },
     {
-      "source": "Lesson 46–54 এখনো তৈরি হচ্ছে, তাই সেগুলোর লিংক এখন দেওয়া হচ্ছে না। ততদিন JFT হোমে ফিরে Lesson 43–45 পুনরাবৃত্তি করুন, আর প্রতিবেশীকে ঋতুর রীতি নিয়ে একটি প্রশ্ন করার চেষ্টা করুন।",
-      "target": "Lesson 46～54はまだ作成中なので、それらのリンクはまだ出していません。それまでJFTホームに戻ってLesson 43～45を復習し、近所の人に季節の習慣について質問してみてください。"
+      "source": "পরের পাঠে ওবোন ও গ্রীষ্মের উৎসবের কথা আসবে। তার আগে প্রতিবেশীকে ঋতুর রীতি নিয়ে একটি প্রশ্ন করার চেষ্টা করুন।",
+      "target": "次のレッスンではお盆と夏祭りの話が出ます。その前に、隣人に季節の習慣について質問してみてください。"
     },
     {
       "source": "আগের পাঠ: Lesson 44",
       "target": "前のレッスン：Lesson 44"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 46",
+      "target": "次のレッスン：Lesson 46"
     },
     {
       "source": "JFT হোমে ফিরুন",
