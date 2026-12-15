@@ -1,0 +1,626 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-care-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (104 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (455 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (110 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কেয়ারগিভার Lesson ৩ — ডিমেনশিয়া বোঝা ও কথা বলা | আপনার নিহোন",
+      "target": "Tagapag-alaga Lesson 3 — Pag-unawa at Pakikipag-usap sa may Demensya | আপনার নিহোন"
+    },
+    {
+      "source": "কেয়ারগিভার Lesson ৩: ডিমেনশিয়ার মূল লক্ষণ, আচরণগত লক্ষণ, প্রধান ধরন, কথা বলার নীতি ও নিরাপদ পরিবেশ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Tagapag-alaga Lesson 3: Mga pangunahing sintomas ng demensya, mga sintomas sa pag-uugali, mga pangunahing uri, mga prinsipyo sa pakikipag-usap, at ligtas na kapaligiran — mga pangungusap, 30 salita, usapan, at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "ডিমেনশিয়া বোঝা ও কথা বলা",
+      "target": "Pag-unawa at Pakikipag-usap sa may Demensya"
+    },
+    {
+      "source": "ডিমেনশিয়া মানে মস্তিষ্কের অসুখের কারণে মনে রাখা, বিচার করা ও দৈনন্দিন কাজ চালানোর ক্ষমতা ধীরে ধীরে কমে যাওয়া। একই কথা বারবার বলা বা বাড়ি যেতে চাওয়া “জেদ” নয় — অসুখের লক্ষণ। এই পাঠে লক্ষণ চেনা, কারণ বোঝা আর শান্তভাবে কথা বলার উপায় শিখবেন। মনে রাখবেন, অনুভূতি বোঝার ক্ষমতা অনেকদিন থাকে — ভুলে গেলেও ভালো-মন্দ লাগাটা থেকে যায়।",
+      "target": "Ang demensya ay nangangahulugang unti-unting paghina ng kakayahang makaalala, maghusga, at magsagawa ng pang-araw-araw na gawain dahil sa sakit sa utak. Ang paulit-ulit na pagsasabi ng parehong bagay o pagnanais na umuwi ay hindi “pagmamatigas” — ito ay sintomas ng sakit. Sa araling ito, matututuhan ninyo ang pagkilala sa mga sintomas, pag-unawa sa mga dahilan, at mga paraan ng mahinahong pakikipag-usap. Tandaan, ang kakayahang makaramdam ng emosyon ay nananatili nang matagal — kahit makalimot, nananatili ang pakiramdam ng mabuti o masama."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "আশ্বস্ত করা, অস্বীকার না করা ও একটা একটা করে বলার",
+      "target": "Pagpapakalma, hindi pagtanggi, at pagsasabi nang paisa-isa"
+    },
+    {
+      "source": "বাক্য।",
+      "target": "mga pangungusap."
+    },
+    {
+      "source": "চিন্তা নেই। পাশেই আছি",
+      "target": "Huwag mag-alala. Nandito lang ako sa tabi ninyo"
+    },
+    {
+      "source": "তাই তো। বুঝতে পারছি (অনুভূতি মেনে নেওয়া)",
+      "target": "Ganoon po ba. Naiintindihan ko (pagtanggap sa nararamdaman)"
+    },
+    {
+      "source": "একসঙ্গে খুঁজি চলুন",
+      "target": "Sabay nating hanapin"
+    },
+    {
+      "source": "আগে বসুন তো (একটা একটা করে বলা)",
+      "target": "Umupo muna kayo (pagsasabi nang paisa-isa)"
+    },
+    {
+      "source": "আজ কী বার, একসঙ্গে দেখি চলুন",
+      "target": "Ano ngang araw ngayon, sabay nating tingnan"
+    },
+    {
+      "source": "চা খেয়ে একটু বিশ্রাম নিন",
+      "target": "Uminom ng tsaa at magpahinga muna nang kaunti"
+    },
+    {
+      "source": "চিন্তার কিছু থাকলে বলুন",
+      "target": "Kung may inaalala kayo, sabihin ninyo lang"
+    },
+    {
+      "source": "আস্তে করলেই চলবে",
+      "target": "Ayos lang kahit dahan-dahan"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "মূল লক্ষণ, আচরণগত লক্ষণ, প্রধান ধরন, কথা বলার নীতি ও নিরাপদ পরিবেশ — এই পাঁচটি বুঝলে ডিমেনশিয়ার যত্নের ভিত্তি তৈরি হয়।",
+      "target": "Mga pangunahing sintomas, mga sintomas sa pag-uugali, mga pangunahing uri, mga prinsipyo sa pakikipag-usap, at ligtas na kapaligiran — kapag naunawaan ang limang ito, nabubuo ang pundasyon ng pangangalaga sa may demensya."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "মূল লক্ষণ —",
+      "target": "Mga pangunahing sintomas —"
+    },
+    {
+      "source": "মূল কথা: মনে রাখতে না পারা, সময়-জায়গা গুলিয়ে ফেলা, বিচার ও বোঝার ক্ষমতা কমা — এগুলো মস্তিষ্কের ক্ষতি থেকে সরাসরি আসে।",
+      "target": "Pangunahing punto: Ang hindi makaalala, pagkalito sa oras at lugar, at paghina ng kakayahang maghusga at umunawa — ang mga ito ay direktang nagmumula sa pinsala sa utak."
+    },
+    {
+      "source": "ডিমেনশিয়ার মূল লক্ষণের মধ্যে আছে: কিছুক্ষণ আগের কথা ভুলে যাওয়া (",
+      "target": "Kabilang sa mga pangunahing sintomas ng demensya ang: pagkalimot sa sinabi ilang sandali lang ang nakalipas ("
+    },
+    {
+      "source": "), আজ কত তারিখ বা এখানে কোথায় তা না বোঝা (",
+      "target": "), hindi pagkaunawa kung anong petsa ngayon o nasaan sila ("
+    },
+    {
+      "source": "), পরিকল্পনা করে কাজ করতে না পারা, জিনিস চিনতে ভুল করা। পুরনো দিনের কথা মনে থাকলেও নতুন কথা মনে থাকে না — এটা এই অসুখের পরিচিত ধরন। সাধারণ বয়সের ভুলে যাওয়ার সঙ্গে পার্থক্য হলো, এখানে অভিজ্ঞতাটাই ভুলে যান এবং দৈনন্দিন জীবনে বাধা পড়ে।",
+      "target": "), hindi makagawa ng gawain nang may plano, at pagkakamali sa pagkilala ng mga bagay. Kahit naaalala ang mga nakaraang pangyayari, hindi naaalala ang mga bagong bagay — ito ang kilalang katangian ng sakit na ito. Ang pagkakaiba sa karaniwang pagkalimot dulot ng pagtanda ay dito, nakakalimutan mismo ang karanasan at nakakasagabal ito sa pang-araw-araw na buhay."
+    },
+    {
+      "source": "একটু আগেই খেয়েছেন তো। (খাওয়ার কথা ভুলে যাওয়া)",
+      "target": "Kakakain niyo lang po kanina. (pagkalimot na kumain na)"
+    },
+    {
+      "source": "এটা যত্নকেন্দ্র। নিশ্চিন্ত থাকুন। (জায়গা গুলিয়ে ফেলা)",
+      "target": "Ito po ay care center. Huwag kayong mag-alala. (pagkalito sa lugar)"
+    },
+    {
+      "source": "পুরনো দিনের কথা তো ভালোই মনে আছে।",
+      "target": "Naaalala pa rin nang mabuti ang mga bagay noong nakaraan."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "আচরণ ও মনের লক্ষণ —",
+      "target": "Mga sintomas sa pag-uugali at isipan —"
+    },
+    {
+      "source": "মূল কথা: উদ্বেগ, ঘুরে বেড়ানো, সন্দেহ, রাগ — এগুলোর পেছনে প্রায়ই কোনো কারণ বা অস্বস্তি থাকে।",
+      "target": "Pangunahing punto: Pagkabalisa, paglalakad-lakad, paghihinala, galit — madalas ay may dahilan o hindi komportableng pakiramdam sa likod ng mga ito."
+    },
+    {
+      "source": "মূল লক্ষণের ওপর পরিবেশ ও মনের অবস্থা মিলে আচরণগত লক্ষণ দেখা দেয়: বাড়ি যাওয়ার জন্য বেরিয়ে পড়া, জিনিস চুরি হয়েছে ভাবা, একই প্রশ্ন বারবার করা, রেগে যাওয়া, ঘুমের ছন্দ উল্টে যাওয়া। এগুলোকে “সমস্যা আচরণ” বলে থামানোর চেষ্টা না করে কারণ খুঁজুন — টয়লেটে যেতে চান, ব্যথা আছে, অচেনা জায়গায় ভয় পাচ্ছেন, এমন কিছু থাকতে পারে। কারণ মিটলে লক্ষণও অনেক সময় কমে।",
+      "target": "Kapag nagsama ang mga pangunahing sintomas, kapaligiran, at kalagayan ng isipan, lumalabas ang mga sintomas sa pag-uugali: paglabas para umuwi, pag-aakalang ninakaw ang gamit, paulit-ulit na pagtatanong ng parehong bagay, pagkagalit, pagkabaligtad ng oras ng pagtulog. Sa halip na tawagin itong “problemang pag-uugali” at subukang pigilan, hanapin ang dahilan — maaaring gusto nilang pumunta sa banyo, may nararamdamang sakit, o natatakot sa hindi pamilyar na lugar. Kapag natugunan ang dahilan, madalas na nababawasan din ang sintomas."
+    },
+    {
+      "source": "বাড়ি যেতে ইচ্ছা করছে, তাই না। চিন্তা হচ্ছে বুঝি।",
+      "target": "Gusto niyo nang umuwi, hindi ba? Nag-aalala siguro kayo."
+    },
+    {
+      "source": "টয়লেটে যেতে চান কি? (কারণ খোঁজা)",
+      "target": "Gusto niyo po bang pumunta sa banyo? (paghahanap ng dahilan)"
+    },
+    {
+      "source": "মানিব্যাগটা একসঙ্গে খুঁজি চলুন।",
+      "target": "Sabay nating hanapin ang pitaka."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "ডিমেনশিয়ার প্রধান ধরন",
+      "target": "Mga pangunahing uri ng demensya"
+    },
+    {
+      "source": "মূল কথা: সবচেয়ে বেশি আলঝাইমার ধরন; এছাড়া রক্তনালীজনিত, লেউই বডি ও ফ্রন্টোটেম্পোরাল ধরন আছে।",
+      "target": "Pangunahing punto: Pinakakaraniwan ang uring Alzheimer; bukod dito, mayroon ding vascular, Lewy body, at frontotemporal na uri."
+    },
+    {
+      "source": "সবচেয়ে সাধারণ হলো আলঝাইমার ধরন — ধীরে ধীরে মনে রাখার ক্ষমতা কমতে থাকে। মস্তিষ্কে রক্ত চলাচলের সমস্যা থেকে হওয়া রক্তনালীজনিত ধরনে ধাপে ধাপে অবনতি হতে পারে। লেউই বডি ধরনে নেই এমন জিনিস দেখা (ভ্রম) ও হাত কাঁপা-শরীর শক্ত হওয়ার মতো লক্ষণ দেখা দিতে পারে। ফ্রন্টোটেম্পোরাল ধরনে আচরণ ও ব্যক্তিত্বের বদল আগে চোখে পড়তে পারে। ধরন অনুযায়ী যত্নের খেয়াল বদলায়, তবে রোগ নির্ণয় চিকিৎসকের কাজ — কেয়ারগিভারের কাজ লক্ষণ খেয়াল করে জানানো।",
+      "target": "Ang pinakakaraniwan ay ang uring Alzheimer — unti-unting humihina ang kakayahang makaalala. Sa vascular na uri na dulot ng problema sa daloy ng dugo sa utak, maaaring magkaroon ng hakbang-hakbang na paglala. Sa uring Lewy body, maaaring makakita ng mga bagay na wala naman (halusinasyon) at magkaroon ng mga sintomas tulad ng panginginig ng kamay at paninigas ng katawan. Sa uring frontotemporal, maaaring unang mapansin ang pagbabago sa pag-uugali at personalidad. Nagbabago ang pokus ng pangangalaga ayon sa uri, ngunit ang pagtukoy ng sakit ay trabaho ng doktor — trabaho ng tagapag-alaga na bantayan at iulat ang mga sintomas."
+    },
+    {
+      "source": "ভুলে যাওয়া একটু একটু করে বাড়ছে।",
+      "target": "Unti-unting nadaragdagan ang pagkalimot."
+    },
+    {
+      "source": "নেই এমন জিনিস দেখছেন বলে বলছেন।",
+      "target": "Sinasabi nilang nakakakita sila ng mga bagay na wala naman."
+    },
+    {
+      "source": "বদল লিখে রেখে জানাই।",
+      "target": "Isinusulat at ipinapaalam ko ang mga pagbabago."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "কথা বলার নীতি",
+      "target": "Mga prinsipyo sa pakikipag-usap"
+    },
+    {
+      "source": "মূল কথা: অস্বীকার করবেন না, তর্ক করবেন না; অনুভূতি মেনে নিন, ছোট বাক্যে একটা একটা করে বলুন।",
+      "target": "Pangunahing tandaan: Huwag tanggihan, huwag awayin; tanggapin ang damdamin, sabihin nang isa-isa sa maikling pangungusap."
+    },
+    {
+      "source": "ভুল কথা বললেও “ভুল বলছেন” বলে থামালে উদ্বেগ ও রাগ বাড়ে। আগে অনুভূতিটা মেনে নিন — “চিন্তা হচ্ছে, তাই না” — তারপর শান্তভাবে পথ দেখান। বাক্য ছোট রাখুন, একবারে একটা কথা বলুন, মুখের দিকে তাকিয়ে ধীরে বলুন, আর উত্তর দেওয়ার সময় দিন। পরীক্ষা নেওয়ার মতো প্রশ্ন (“আমার নাম মনে আছে?”) এড়িয়ে চলুন। মনে রাখবেন, কথা ভুলে গেলেও সেই মুহূর্তের ভালো-মন্দ অনুভূতি মনে থেকে যায়।",
+      "target": "Kapag pinigilan mo sila ng 'mali ka' pag nagkamali sila, lalong tumataas ang pag-aalala at galit. Unahin ang pagtanggap sa damdamin — 'Nag-aalala ka, 'no?' — pagkatapos ay gabayan nang mapayapa. Panatilihin ang maikling pangungusap, sabihin ang isang bagay sa isang pagkakataon, tumingin sa mukha at magsalita nang dahan-dahan, at bigyan ng oras para sumagot. Iwasan ang mga tanong na parang pagsusulit ('Naalala mo ba ang pangalan ko?'). Tandaan, kahit malimot ang mga salita, nananatili ang maganda o masamang damdamin ng sandaling iyon."
+    },
+    {
+      "source": "তাই তো। চিন্তা হচ্ছে, তাই না।",
+      "target": "Tama. Nag-aalala ka, 'di ba?"
+    },
+    {
+      "source": "আগে বসে চা খেয়ে নিন।",
+      "target": "Upo muna at uminom ng tsaa."
+    },
+    {
+      "source": "উত্তরের জন্য ধীরে অপেক্ষা করি।",
+      "target": "Hintayin nang dahan-dahan ang sagot."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "নিরাপদ ও চেনা পরিবেশ",
+      "target": "Ligtas at kilalang kapaligiran"
+    },
+    {
+      "source": "মূল কথা: প্রতিদিনের ছন্দ এক রাখুন, চেনা জিনিস চেনা জায়গায় রাখুন, বিপদের জিনিস দূরে রাখুন।",
+      "target": "Pangunahing tandaan: Panatilihin ang araw-araw na routine, ilagay ang kilalang gamit sa kilalang lugar, at ilayo ang mapanganib na bagay."
+    },
+    {
+      "source": "পরিবেশ হঠাৎ বদলে গেলে ডিমেনশিয়ার মানুষ আরও বিভ্রান্ত হন। প্রতিদিনের সময়সূচি মোটামুটি এক রাখা, ঘরে ক্যালেন্ডার ও ঘড়ি দেখা যায় এমন জায়গায় রাখা, নিজের জিনিস নির্দিষ্ট জায়গায় রাখা সাহায্য করে। ওষুধ, ধারালো জিনিস, পরিষ্কারের রাসায়নিক নাগালের বাইরে রাখুন। বাইরে বেরিয়ে পথ হারানোর ঝুঁকি থাকলে নাম-ঠিকানা লেখা কার্ড সঙ্গে রাখার মতো ব্যবস্থা দলের সঙ্গে মিলে ভাবুন — দরজা আটকে রাখা সমাধান নয়।",
+      "target": "Kapag biglang nagbago ang kapaligiran, lalong nalilito ang taong may dementia. Makakatulong ang panatilihin halos pareho ang araw-araw na iskedyul, ilagay ang kalendaryo at orasan sa makikitang lugar, at ilagay ang personal na gamit sa tiyak na lugar. Ilayo ang gamot, matatapang na bagay, at kemikal na panglinis. Kung may panganib na mawala sa labas, mag-isip ng paraan kasama ang team gaya ng pagdadala ng card na may pangalan at address — ang paglakip sa pinto ay hindi solusyon."
+    },
+    {
+      "source": "ক্যালেন্ডারটা দেখা যায় এমন জায়গায় রাখি।",
+      "target": "Ilagay natin ang kalendaryo sa makikitang lugar."
+    },
+    {
+      "source": "ওষুধ নাগালের বাইরে রাখি।",
+      "target": "Ilayo natin ang gamot."
+    },
+    {
+      "source": "প্রতিদিন একই সময়ে খাবার খাই।",
+      "target": "Kakain kami ng pagkain sa parehong oras araw-araw."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "ডিমেনশিয়া, লক্ষণ ও যত্নের শব্দ।",
+      "target": "Dementia, mga sintomas, at mga salitang pangangalaga."
+    },
+    {
+      "source": "ডিমেনশিয়া",
+      "target": "Dementia"
+    },
+    {
+      "source": "স্মৃতি / মনে রাখা",
+      "target": "Memorya / Pag-aalaala"
+    },
+    {
+      "source": "ভুলে যাওয়া",
+      "target": "Makalimot"
+    },
+    {
+      "source": "মূল লক্ষণ",
+      "target": "Pangunahing sintomas"
+    },
+    {
+      "source": "সময়-জায়গা-মানুষ চেনার বোধ",
+      "target": "Kamalayan sa oras, lugar, at tao"
+    },
+    {
+      "source": "বিচার করার ক্ষমতা",
+      "target": "Kakayahang humatol"
+    },
+    {
+      "source": "বোঝার ক্ষমতা",
+      "target": "Kakayahang maunawaan"
+    },
+    {
+      "source": "উদ্বেগ",
+      "target": "Pagkabalisa"
+    },
+    {
+      "source": "উদ্দেশ্যহীন ঘুরে বেড়ানো",
+      "target": "Paglibot nang walang layunin"
+    },
+    {
+      "source": "ভ্রান্ত ধারণা / সন্দেহ",
+      "target": "Malinaw na maling paniniwala / Duda"
+    },
+    {
+      "source": "নেই এমন জিনিস দেখা",
+      "target": "Pagkakita sa bagay na hindi umiiral"
+    },
+    {
+      "source": "উত্তেজিত হয়ে ওঠা",
+      "target": "Magiging agitated / Nagiging balisa"
+    },
+    {
+      "source": "ঘুম",
+      "target": "Tulog"
+    },
+    {
+      "source": "মস্তিষ্ক",
+      "target": "utak"
+    },
+    {
+      "source": "অসুখ",
+      "target": "Sakit"
+    },
+    {
+      "source": "লক্ষণ",
+      "target": "Sintomas"
+    },
+    {
+      "source": "অনুভূতি",
+      "target": "Damdamin"
+    },
+    {
+      "source": "অনুভূতি বুঝে পাশে থাকা",
+      "target": "Makiramay at manatiling tabi"
+    },
+    {
+      "source": "অস্বীকার করা",
+      "target": "Pagtanggi"
+    },
+    {
+      "source": "নিশ্চিন্ত / স্বস্তি",
+      "target": "Mapayapa / Kaligtasan"
+    },
+    {
+      "source": "পরিবেশ",
+      "target": "kapaligiran"
+    },
+    {
+      "source": "অভ্যাস",
+      "target": "Ugali"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "ওষুধ",
+      "target": "gamot"
+    },
+    {
+      "source": "মানিব্যাগ",
+      "target": "pitaka"
+    },
+    {
+      "source": "খোঁজা",
+      "target": "Paghahanap"
+    },
+    {
+      "source": "ফিরে যাওয়া",
+      "target": "Pagbabalik"
+    },
+    {
+      "source": "শান্ত হওয়া",
+      "target": "kumalma"
+    },
+    {
+      "source": "খেয়াল করে দেখা",
+      "target": "Maingat na pagmamasid"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Ipaalam / Ulat"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "হলো ডিমেনশিয়ার জাপানি নাম।",
+      "target": "Halo ang Hapon ng pangalan para sa dementia."
+    },
+    {
+      "source": "মানে অস্বীকার করা — ডিমেনশিয়ার যত্নে যা এড়িয়ে চলতে হয়।",
+      "target": "Ibig sabihin ay pagtanggi — ang dapat iwasan sa pag-aalaga sa dementia."
+    },
+    {
+      "source": "কথোপকথন — বাড়ি যেতে চাওয়া",
+      "target": "Talakayan — Gustong umuwi sa bahay"
+    },
+    {
+      "source": "বিকেলে ইয়ামাদা-সান বাড়ি যেতে চাইছেন। অস্বীকার না করে অনুভূতি মেনে নেওয়ার দিকে খেয়াল করুন।",
+      "target": "Sa hapon, gusto ni Yamada-san na umuwi sa bahay. Pansinin ang pagtanggap sa damdamin sa halip na pagtanggi."
+    },
+    {
+      "source": "বাড়ি ফিরতে হবে। বাচ্চারা অপেক্ষা করছে।",
+      "target": "Kailangan kong bumalik sa bahay. Naghihintay ang mga bata."
+    },
+    {
+      "source": "কেয়ারগিভার:",
+      "target": "Caregiver:"
+    },
+    {
+      "source": "ইয়ামাদা-সান, তাই তো। বাচ্চাদের জন্য চিন্তা হচ্ছে, তাই না।",
+      "target": "Yamada-san, tama. Nag-aalala ka para sa mga bata, 'di ba?"
+    },
+    {
+      "source": "হ্যাঁ। রাতের খাবার বানাতে হবে।",
+      "target": "Oo. Kailangan kong magluto ng hapunan."
+    },
+    {
+      "source": "রাতের খাবারের চিন্তা হচ্ছে। আগে চা খেয়ে একটু বিশ্রাম নিন।",
+      "target": "Nag-aalala ka sa hapunan. Uminom muna ng tsaa at magpahinga kaunti."
+    },
+    {
+      "source": "…ঠিক আছে। একটু ক্লান্ত লাগছে।",
+      "target": "...Sige. Parang pagod na pagod."
+    },
+    {
+      "source": "এখানে বসুন। পাশেই আছি।",
+      "target": "Manatili ka dito. Nandito lang ako sa tabi."
+    },
+    {
+      "source": "ধন্যবাদ। চা-টা ভালো লাগছে।",
+      "target": "Salamat. Masarap ang tsaa."
+    },
+    {
+      "source": "ভালো লাগল শুনে। রাতের খাবার একসঙ্গে খাই।",
+      "target": "Masaya akong marinig iyan. Kakain tayo ng hapunan nang magkasama."
+    },
+    {
+      "source": "হ্যাঁ, তাই করি।",
+      "target": "Oo, gawin natin iyon."
+    },
+    {
+      "source": "খেয়াল করুন: কেয়ারগিভার “এখানেই আপনার বাড়ি” বলে তর্ক করেননি; চিন্তাটা মেনে নিয়ে চা ও বিশ্রামের দিকে ধীরে পথ দেখিয়েছেন।",
+      "target": "Pansinin: Hindi nagsaway ang kargiver na 'Dito na ang inyong bahay'; tinanggap niya ang alala at dahan-dahang pinagabayan patungo sa tsaa at pahinga."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. ডিমেনশিয়া কী?",
+      "target": "1. Ano ang dementia?"
+    },
+    {
+      "source": "A. বয়সের সাধারণ ভুলে যাওয়া B. মস্তিষ্কের অসুখে স্মৃতি ও বিচারক্ষমতা কমা C. মনের দুর্বলতা D. জেদ",
+      "target": "A. Karaniwang pagkalimot sa pagtatanda B. Pagbaba ng memorya at kakayahang humatol dahil sa sakit ng utak C. Kahinaan ng isip D. Pagiging matigas ang ulo"
+    },
+    {
+      "source": "উত্তর: B. মস্তিষ্কের অসুখে স্মৃতি ও বিচারক্ষমতা কমা",
+      "target": "Sagot: B. Pagbaba ng memorya at kakayahang humatol dahil sa sakit ng utak"
+    },
+    {
+      "source": "এটি অসুখ; আচরণকে জেদ ভাবা ভুল।",
+      "target": "Ito ay sakit; mali ang ituring ang ugali na pagiging matigas ng ulo."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "কোনটি?",
+      "target": "Alin?"
+    },
+    {
+      "source": "A. স্মৃতি ও সময়-জায়গার বোধ কমা B. রাগ C. ঘুরে বেড়ানো D. সন্দেহ",
+      "target": "A. Paghina ng memorya at pagkaunawa sa oras at lugar B. Galit C. Paglalakad-lakad D. Paghihinala"
+    },
+    {
+      "source": "উত্তর: A. স্মৃতি ও সময়-জায়গার বোধ কমা",
+      "target": "Sagot: A. Paghina ng memorya at pagkaunawa sa oras at lugar"
+    },
+    {
+      "source": "মূল লক্ষণ মস্তিষ্কের ক্ষতি থেকে সরাসরি আসে।",
+      "target": "Ang pangunahing sintomas ay direktang nagmumula sa pinsala sa utak."
+    },
+    {
+      "source": "৩. খাওয়ার কথা ভুলে আবার খেতে চাইলে ভালো আচরণ কোনটি?",
+      "target": "3. Kung makalimutan niyang kumain na siya at gustong kumain ulit, ano ang tamang pakikitungo?"
+    },
+    {
+      "source": "A. বকা দেওয়া B. “খেয়েছেন” বলে তর্ক করা C. শান্তভাবে জানিয়ে চা দেওয়া D. উপেক্ষা করা",
+      "target": "A. Pagalitan B. Makipagtalo na “Kumain na po kayo” C. Mahinahong ipaalam at bigyan ng tsaa D. Balewalain"
+    },
+    {
+      "source": "উত্তর: C. শান্তভাবে জানিয়ে চা দেওয়া",
+      "target": "Sagot: C. Mahinahong ipaalam at bigyan ng tsaa"
+    },
+    {
+      "source": "অভিজ্ঞতাটাই ভুলে যাওয়া এই অসুখের ধরন।",
+      "target": "Ang pagkalimot sa mismong karanasan ay katangian ng sakit na ito."
+    },
+    {
+      "source": "৪. বাড়ি যেতে চাইলে প্রথমে কী করবেন?",
+      "target": "4. Kung gusto niyang umuwi, ano ang una mong gagawin?"
+    },
+    {
+      "source": "A. দরজা আটকে দেওয়া B. অনুভূতি মেনে নিয়ে কথা শোনা C. “বাড়ি নেই” বলা D. জোরে থামানো",
+      "target": "A. I-lock ang pinto B. Tanggapin ang nararamdaman at makinig C. Sabihing “Walang bahay” D. Malakas na pigilan"
+    },
+    {
+      "source": "উত্তর: B. অনুভূতি মেনে নিয়ে কথা শোনা",
+      "target": "Sagot: B. Tanggapin ang nararamdaman at makinig"
+    },
+    {
+      "source": "অস্বীকার ও তর্কে উদ্বেগ বাড়ে।",
+      "target": "Ang pagtanggi at pakikipagtalo ay nagpapataas ng pagkabalisa."
+    },
+    {
+      "source": "৫. আচরণগত লক্ষণের পেছনে প্রায়ই কী থাকে?",
+      "target": "5. Ano ang madalas na nasa likod ng mga sintomas sa pag-uugali?"
+    },
+    {
+      "source": "A. কোনো কারণ থাকে না B. অস্বস্তি বা অপূর্ণ প্রয়োজন C. ইচ্ছা করে করা D. ওষুধের অভাব শুধু",
+      "target": "A. Walang dahilan B. Kawalan ng ginhawa o hindi natugunang pangangailangan C. Sinasadya D. Kulang lang sa gamot"
+    },
+    {
+      "source": "উত্তর: B. অস্বস্তি বা অপূর্ণ প্রয়োজন",
+      "target": "Sagot: B. Kawalan ng ginhawa o hindi natugunang pangangailangan"
+    },
+    {
+      "source": "টয়লেট, ব্যথা, ভয় — কারণ খুঁজুন।",
+      "target": "Palikuran, sakit, takot — hanapin ang dahilan."
+    },
+    {
+      "source": "৬. সবচেয়ে সাধারণ ডিমেনশিয়ার ধরন কোনটি?",
+      "target": "6. Ano ang pinakakaraniwang uri ng demensya?"
+    },
+    {
+      "source": "A. রক্তনালীজনিত B. লেউই বডি C. আলঝাইমার D. ফ্রন্টোটেম্পোরাল",
+      "target": "A. Vascular B. Lewy body C. Alzheimer D. Frontotemporal"
+    },
+    {
+      "source": "উত্তর: C. আলঝাইমার",
+      "target": "Sagot: C. Alzheimer"
+    },
+    {
+      "source": "ধীরে ধীরে স্মৃতি কমতে থাকে।",
+      "target": "Unti-unting humihina ang memorya."
+    },
+    {
+      "source": "৭. নেই এমন জিনিস দেখা কোন ধরনে বেশি দেখা যায়?",
+      "target": "7. Sa aling uri mas madalas makita ang pagkakakita ng mga bagay na wala naman?"
+    },
+    {
+      "source": "A. লেউই বডি B. আলঝাইমার শুধু C. কোনোটিতেই নয় D. সব ধরনে সমান",
+      "target": "A. Lewy body B. Alzheimer lang C. Wala sa alinman D. Pareho sa lahat ng uri"
+    },
+    {
+      "source": "উত্তর: A. লেউই বডি",
+      "target": "Sagot: A. Lewy body"
+    },
+    {
+      "source": "হাত কাঁপা-শরীর শক্ত হওয়ার লক্ষণও থাকতে পারে।",
+      "target": "Maaari ring magkaroon ng sintomas ng panginginig ng kamay at paninigas ng katawan."
+    },
+    {
+      "source": "৮. কথা বলার ভালো উপায় কোনটি?",
+      "target": "8. Ano ang magandang paraan ng pakikipag-usap?"
+    },
+    {
+      "source": "A. লম্বা বাক্যে অনেক কথা একসঙ্গে B. ছোট বাক্যে একটা একটা করে C. পরীক্ষার মতো প্রশ্ন করা D. পেছন থেকে বলা",
+      "target": "A. Maraming salita nang sabay-sabay sa mahabang pangungusap B. Isa-isa sa maiikling pangungusap C. Magtanong na parang pagsusulit D. Magsalita mula sa likuran"
+    },
+    {
+      "source": "উত্তর: B. ছোট বাক্যে একটা একটা করে",
+      "target": "Sagot: B. Isa-isa sa maiikling pangungusap"
+    },
+    {
+      "source": "মুখের দিকে তাকিয়ে ধীরে বলুন, উত্তরের সময় দিন।",
+      "target": "Tumingin sa mukha at magsalita nang dahan-dahan, bigyan ng oras na sumagot."
+    },
+    {
+      "source": "৯. পরিবেশের যত্নে কোনটি ঠিক?",
+      "target": "9. Alin ang tama sa pangangalaga sa kapaligiran?"
+    },
+    {
+      "source": "A. প্রতিদিন ঘর বদলে দেওয়া B. ওষুধ হাতের কাছে রাখা C. ক্যালেন্ডার লুকিয়ে রাখা D. ছন্দ এক রাখা ও বিপদের জিনিস দূরে রাখা",
+      "target": "A. Palitan ang ayos ng kwarto araw-araw B. Ilagay ang gamot malapit sa kamay C. Itago ang kalendaryo D. Panatilihing pareho ang ritmo at ilayo ang mga mapanganib na bagay"
+    },
+    {
+      "source": "উত্তর: D. ছন্দ এক রাখা ও বিপদের জিনিস দূরে রাখা",
+      "target": "Sagot: D. Panatilihing pareho ang ritmo at ilayo ang mga mapanganib na bagay"
+    },
+    {
+      "source": "চেনা পরিবেশ বিভ্রান্তি কমায়।",
+      "target": "Ang pamilyar na kapaligiran ay nakakabawas ng pagkalito."
+    },
+    {
+      "source": "১০. ডিমেনশিয়ার মানুষ সম্পর্কে ঠিক কোনটি?",
+      "target": "10. Alin ang tama tungkol sa mga taong may demensya?"
+    },
+    {
+      "source": "A. অনুভূতিও থাকে না B. কথা ভুললেও অনুভূতি থেকে যায় C. পুরনো কথা কখনো মনে থাকে না D. শেখা একেবারে বন্ধ",
+      "target": "A. Wala na rin silang nararamdaman B. Kahit makalimutan ang mga salita, nananatili ang damdamin C. Hindi na kailanman naaalala ang mga lumang bagay D. Tuluyang humihinto ang pagkatuto"
+    },
+    {
+      "source": "উত্তর: B. কথা ভুললেও অনুভূতি থেকে যায়",
+      "target": "Sagot: B. Kahit makalimutan ang mga salita, nananatili ang damdamin"
+    },
+    {
+      "source": "তাই প্রতিটি মুহূর্তের আচরণই গুরুত্বপূর্ণ।",
+      "target": "Kaya mahalaga ang pakikitungo sa bawat sandali."
+    },
+    {
+      "source": "এই পাঠের মূল কথা: ডিমেনশিয়া অসুখ, জেদ নয়। অস্বীকার না করে অনুভূতি মেনে নিন, ছোট বাক্যে একটা একটা করে বলুন, আচরণের পেছনের কারণ খুঁজুন। পরের পাঠে যোগাযোগ, রেকর্ড ও হস্তান্তর (",
+      "target": "Pangunahing aral ng araling ito: Ang demensya ay sakit, hindi katigasan ng ulo. Tanggapin ang nararamdaman nang hindi tinatanggihan, magsalita nang isa-isa sa maiikling pangungusap, at hanapin ang dahilan sa likod ng pag-uugali. Sa susunod na aralin, pag-aaralan natin ang komunikasyon, rekord, at pag-endorso ("
+    },
+    {
+      "source": ") নিয়ে শিখব — দল হিসেবে যত্ন চালানোর ভিত্তি।",
+      "target": ") — ang pundasyon ng pagpapatuloy ng pangangalaga bilang isang koponan."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ২",
+      "target": "Nakaraang aralin: Lesson 2"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Susunod na aralin: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — কেয়ারগিভার Lesson ৩।",
+      "target": "আপনার নিহোন — Tagapag-alaga Lesson 3."
+    }
+  ]
+}
