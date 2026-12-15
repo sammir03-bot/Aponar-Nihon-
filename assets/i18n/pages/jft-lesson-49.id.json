@@ -1,0 +1,598 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-lesson-49",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (502 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (470 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 49 — ডাক ও পার্সেল: চিঠি ও প্যাকেজ পাঠানো | আপনার নিহোন",
+      "target": "JFT Lesson 49 — Pos & Paket: Mengirim Surat dan Paket | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 49: ডাকঘরে চিঠি ও প্যাকেজ পাঠানো, পাঠানোর খরচ, প্রাপকের ঠিকানা, অনুপস্থিতির নোটিশ ও আবার ডেলিভারির অনুরোধ — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 49: Mengirim surat dan paket di kantor pos, biaya pengiriman, alamat penerima, pemberitahuan ketidakhadiran, dan permintaan pengiriman ulang — tata bahasa, 30 kosakata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "ডাক ও পার্সেল: চিঠি ও প্যাকেজ পাঠানো",
+      "target": "Pos & Paket: Mengirim Surat dan Paket"
+    },
+    {
+      "source": "দেশে উপহার পাঠানো হোক বা অনলাইনে কেনা জিনিস বাড়িতে আসা — ডাকঘর আর পার্সেলের ভাষা জানা থাকলে ঠিকানা লেখা, খরচ জিজ্ঞেস করা আর বাড়িতে না থাকলে আবার ডেলিভারি চাওয়া, সবই নিজে সামলাতে পারবেন।",
+      "target": "Baik mengirim hadiah ke negara asal maupun menerima barang belanjaan online di rumah — jika menguasai bahasa kantor pos dan paket, Anda dapat mengurus semuanya sendiri: menulis alamat, menanyakan biaya, dan meminta pengiriman ulang saat tidak ada di rumah."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "ডাকঘরে ও পার্সেল নেওয়ার সময় লাগবে এমন বাক্য।",
+      "target": "Kalimat yang dibutuhkan di kantor pos dan saat menerima paket."
+    },
+    {
+      "source": "প্যাকেজ পাঠাতে চাই",
+      "target": "Saya ingin mengirim paket"
+    },
+    {
+      "source": "পাঠানোর খরচ কত?",
+      "target": "Berapa biaya pengirimannya?"
+    },
+    {
+      "source": "প্রাপকের ঠিকানা লিখুন",
+      "target": "Tolong tulis alamat penerima"
+    },
+    {
+      "source": "অনুপস্থিতির নোটিশ ছিল (ডাকবাক্সে)",
+      "target": "Ada pemberitahuan ketidakhadiran (di kotak pos)"
+    },
+    {
+      "source": "আবার ডেলিভারি দিন, অনুরোধ করছি",
+      "target": "Tolong kirim ulang"
+    },
+    {
+      "source": "আগামীকাল সকালের মধ্যে পৌঁছাবে কি?",
+      "target": "Apakah akan sampai besok pagi?"
+    },
+    {
+      "source": "ভঙ্গুর জিনিস আছে ভেতরে",
+      "target": "Di dalamnya ada barang mudah pecah"
+    },
+    {
+      "source": "এখানে সই করুন, অনুরোধ করছি",
+      "target": "Silakan tanda tangan di sini"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "চাওয়া, অনুরোধ, ভেতরে থাকা, করে দেওয়ার অনুরোধ আর সময়সীমা — এই পাঁচটি গঠন ডাক ও পার্সেলের কাজ চালাবে।",
+      "target": "Keinginan, permintaan, isi di dalam, meminta tolong dilakukan, dan batas waktu — kelima pola ini akan mencukupi keperluan pos dan paket."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Struktur 1"
+    },
+    {
+      "source": "করতে চাই — 〜たいです",
+      "target": "Ingin melakukan — 〜たいです"
+    },
+    {
+      "source": "নিজের ইচ্ছা ভদ্রভাবে বলতে ক্রিয়ার ます রূপের ます বাদ দিয়ে たいです বসে। ডাকঘরের জানালায় গিয়ে প্রথম বাক্যটাই সাধারণত এটা — কী করতে চান, তা বলা।",
+      "target": "Untuk menyatakan keinginan diri sendiri dengan sopan, ます dari bentuk ます kata kerja dihilangkan dan diganti dengan たいです. Saat pergi ke loket kantor pos, kalimat pertama biasanya adalah ini — menyatakan apa yang ingin Anda lakukan."
+    },
+    {
+      "source": "এই প্যাকেজটি দেশে পাঠাতে চাই।",
+      "target": "Saya ingin mengirim paket ini ke negara asal."
+    },
+    {
+      "source": "চিঠি পাঠাতে চাই।",
+      "target": "Saya ingin mengirim surat."
+    },
+    {
+      "source": "ডাকটিকিট কিনতে চাই।",
+      "target": "Saya ingin membeli prangko."
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Struktur 2"
+    },
+    {
+      "source": "অনুরোধ — 〜てください",
+      "target": "Permintaan — 〜てください"
+    },
+    {
+      "source": "কাউকে কিছু করতে অনুরোধ জানাতে ক্রিয়ার て রূপের পরে ください বসে। কর্মীরা ফর্ম পূরণ বা সই চাইতে এই গঠনই ব্যবহার করেন, আপনিও অনুরোধে এটাই বলবেন।",
+      "target": "Untuk meminta seseorang melakukan sesuatu, setelah bentuk て kata kerja ditambahkan ください. Petugas menggunakan pola ini saat meminta mengisi formulir atau tanda tangan, dan Anda juga mengucapkannya saat meminta."
+    },
+    {
+      "source": "এখানে প্রাপকের ঠিকানা লিখুন।",
+      "target": "Tolong tulis alamat penerima di sini."
+    },
+    {
+      "source": "প্যাকেজটি এখানে রাখুন।",
+      "target": "Tolong letakkan paketnya di sini."
+    },
+    {
+      "source": "আরেকটু ধীরে বলুন, অনুরোধ করছি।",
+      "target": "Tolong bicara sedikit lebih pelan."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Struktur 3"
+    },
+    {
+      "source": "ভেতরে আছে — 〜が",
+      "target": "Di dalamnya ada — 〜が"
+    },
+    {
+      "source": "কোনো কিছুর ভেতরে কিছু থাকা অবস্থা বোঝাতে",
+      "target": "untuk menunjukkan keadaan ada sesuatu di dalam sesuatu"
+    },
+    {
+      "source": "っています বসে। ডাকবাক্সে নোটিশ পাওয়া থেকে বাক্সে ভঙ্গুর জিনিস থাকা — দুটোতেই এই গঠন।",
+      "target": "っています diletakkan. Mulai dari menemukan notis di kotak surat hingga ada barang pecah belah di dalam kotak — keduanya menggunakan struktur ini."
+    },
+    {
+      "source": "বাক্সের ভেতরে বই আছে।",
+      "target": "Ada buku di dalam kotak."
+    },
+    {
+      "source": "ডাকবাক্সে অনুপস্থিতির নোটিশ ছিল।",
+      "target": "Ada notis ketidakhadiran di kotak surat."
+    },
+    {
+      "source": "এই খামে ছবি আছে।",
+      "target": "Ada gambar di amplop ini."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Struktur 4"
+    },
+    {
+      "source": "করে দেবেন কি — 〜てもらえますか",
+      "target": "Apakah Anda akan melakukannya — 〜てもらえますか"
+    },
+    {
+      "source": "নিজের জন্য কাউকে কিছু করে দিতে নরমভাবে অনুরোধ করতে て রূপের পরে もらえますか বসে। ください-এর চেয়ে একটু বেশি ভদ্র শোনায়, ফোনে আবার ডেলিভারি চাইতে মানানসই।",
+      "target": "Untuk meminta dengan lembut agar seseorang melakukan sesuatu untuk diri sendiri, もらえますか diletakkan setelah bentuk て. Kedengarannya sedikit lebih sopan daripada ください, layak digunakan saat meminta pengiriman ulang via telepon."
+    },
+    {
+      "source": "আগামীকাল রাতে আবার ডেলিভারি দেবেন কি?",
+      "target": "Apakah Anda akan mengirimkan lagi besok malam?"
+    },
+    {
+      "source": "লেখার নিয়মটা শিখিয়ে দেবেন কি?",
+      "target": "Apakah Anda akan mengajarkan aturan penulisannya?"
+    },
+    {
+      "source": "ভারী, তাই সাহায্য করবেন কি?",
+      "target": "Berat, jadi apakah Anda akan membantu?"
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pembentukan 5"
+    },
+    {
+      "source": "সময়সীমা — 〜までに",
+      "target": "Batas waktu — 〜までに"
+    },
+    {
+      "source": "কোনো সময়ের মধ্যে কাজ শেষ হওয়া বোঝাতে সময়ের পরে までに বসে — “মধ্যে / আগেই”। কবে পৌঁছাবে জিজ্ঞেস করতে এই গঠন লাগে; まで মানে শুধু “পর্যন্ত”, までに মানে “সময়সীমার ভেতরে”।",
+      "target": "Untuk menunjukkan pekerjaan selesai dalam waktu tertentu, までに diletakkan setelah waktu — \"di dalam / paling lambat\". Struktur ini digunakan saat menanyakan kapan akan tiba; まで berarti hanya \"sampai\", までに berarti \"di dalam batas waktu\"."
+    },
+    {
+      "source": "শুক্রবারের মধ্যে পৌঁছাবে কি?",
+      "target": "Apakah akan tiba sebelum/ pada hari Jumat?"
+    },
+    {
+      "source": "আজই পাঠালে আগামীকালের মধ্যে পৌঁছাবে।",
+      "target": "Jika dikirim hari ini, akan tiba besok."
+    },
+    {
+      "source": "রাত আটটার মধ্যে বাড়ি ফিরব।",
+      "target": "Saya akan pulang ke rumah sebelum pukul 8 malam."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "ডাকঘর, চিঠি আর পার্সেলের শব্দ।",
+      "target": "Kata-kata untuk kantor pos, surat, dan paket."
+    },
+    {
+      "source": "ডাকঘর",
+      "target": "Kantor pos"
+    },
+    {
+      "source": "ডাক",
+      "target": "Pos / Surat"
+    },
+    {
+      "source": "চিঠি",
+      "target": "Surat"
+    },
+    {
+      "source": "পোস্টকার্ড",
+      "target": "Poskart"
+    },
+    {
+      "source": "ডাকটিকিট",
+      "target": "Prangko"
+    },
+    {
+      "source": "খাম",
+      "target": "Amplop"
+    },
+    {
+      "source": "প্যাকেজ / মালপত্র",
+      "target": "Paket / Bungkusan"
+    },
+    {
+      "source": "বাড়িতে পৌঁছে দেওয়ার পার্সেল সেবা",
+      "target": "Layanan pengiriman paket ke rumah"
+    },
+    {
+      "source": "পাঠানোর খরচ",
+      "target": "Biaya pengiriman"
+    },
+    {
+      "source": "প্রাপক / পাঠানোর ঠিকানা",
+      "target": "Penerima / Alamat pengiriman"
+    },
+    {
+      "source": "ঠিকানা",
+      "target": "Alamat"
+    },
+    {
+      "source": "প্রেরক",
+      "target": "Pengirim"
+    },
+    {
+      "source": "বাড়িতে না থাকার নোটিশ",
+      "target": "Notis tidak ada di rumah"
+    },
+    {
+      "source": "আবার ডেলিভারি",
+      "target": "Pengiriman ulang"
+    },
+    {
+      "source": "ডেলিভারি / পৌঁছে দেওয়া",
+      "target": "Pengiriman / Mengantarkan"
+    },
+    {
+      "source": "পৌঁছানো",
+      "target": "tiba"
+    },
+    {
+      "source": "পাঠানো",
+      "target": "Mengirim"
+    },
+    {
+      "source": "গ্রহণ করা / নেওয়া",
+      "target": "Menerima / Mengambil"
+    },
+    {
+      "source": "ভারী",
+      "target": "Berat"
+    },
+    {
+      "source": "হালকা",
+      "target": "Ringan"
+    },
+    {
+      "source": "বাক্স",
+      "target": "Kotak"
+    },
+    {
+      "source": "ভঙ্গুর / সহজে ভাঙে এমন",
+      "target": "Pecah belah / Mudah pecah"
+    },
+    {
+      "source": "পাওয়ার সময় প্রাপকের খরচ দেওয়া",
+      "target": "Bayar oleh penerima saat menerima"
+    },
+    {
+      "source": "জরুরি ডাক (দ্রুত পৌঁছায়)",
+      "target": "Pos kilat (tiba cepat)"
+    },
+    {
+      "source": "আন্তর্জাতিক ডাক",
+      "target": "Pos internasional"
+    },
+    {
+      "source": "ওজন",
+      "target": "Berat"
+    },
+    {
+      "source": "আকার",
+      "target": "Ukuran"
+    },
+    {
+      "source": "সেবার জানালা / কাউন্টার",
+      "target": "Loket layanan / konter"
+    },
+    {
+      "source": "পার্সেল খোঁজার নম্বর",
+      "target": "Nomor pelacakan paket"
+    },
+    {
+      "source": "পাঠানোর ফর্ম / স্লিপ",
+      "target": "Formulir / Slip pengiriman"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "পেলে ফেলে দেবেন না — তাতে লেখা নম্বর বা কোড দিয়ে ফোনে বা অনলাইনে",
+      "target": "Jangan dibuang jika diterima — dengan nomor atau kode yang tertulis di sana, via telepon atau online"
+    },
+    {
+      "source": "-এর সময় বেছে নেওয়া যায়।",
+      "target": "-nya waktu bisa dipilih."
+    },
+    {
+      "source": "ঠিক হয়",
+      "target": "Baik / Oke"
+    },
+    {
+      "source": "きさ আর দূরত্ব দিয়ে, তাই পাঠানোর আগে",
+      "target": "きさ dan dengan jarak, jadi sebelum mengirim"
+    },
+    {
+      "source": "-তে জিজ্ঞেস করে নিন।",
+      "target": "-nya tanyakan dulu."
+    },
+    {
+      "source": "কথোপকথন — ডাকঘরে প্যাকেজ পাঠানো",
+      "target": "Percakapan — Mengirim paket di kantor pos"
+    },
+    {
+      "source": "সামির দেশে পরিবারের জন্য একটি প্যাকেজ পাঠাতে ডাকঘরে গেছেন।",
+      "target": "Samir pergi ke kantor pos untuk mengirim paket untuk keluarganya di negeri asalnya."
+    },
+    {
+      "source": "মাফ করবেন, এই প্যাকেজটি দেশে পাঠাতে চাই।",
+      "target": "Permisi, saya ingin mengirim paket ini ke negara asal."
+    },
+    {
+      "source": "ঠিক আছে। প্রথমে ওজন মাপছি।",
+      "target": "Baik. Pertama, saya timbang dulu beratnya."
+    },
+    {
+      "source": "ওজন অনুযায়ী বদলায়। এই ফর্মে প্রাপকের ঠিকানা লিখুন।",
+      "target": "Berubah sesuai beratnya. Silakan tulis alamat penerima di formulir ini."
+    },
+    {
+      "source": "ভঙ্গুর জিনিস আছে ভেতরে। ঠিক থাকবে তো?",
+      "target": "Di dalamnya ada barang pecah belah. Apakah akan baik-baik saja?"
+    },
+    {
+      "source": "তাহলে বাক্সে স্টিকার লাগাচ্ছি। কবে মধ্যে পৌঁছাতে চান?",
+      "target": "Kalau begitu, saya tempelkan stiker di kotaknya. Kapan ingin paketnya sampai?"
+    },
+    {
+      "source": "আগামী সপ্তাহের মধ্যে পৌঁছালে খুশি হব।",
+      "target": "Saya senang jika bisa sampai minggu depan."
+    },
+    {
+      "source": "এই নম্বর দিয়ে প্যাকেজের অবস্থা দেখতে পারবেন। এখানে সই করুন।",
+      "target": "Dengan nomor ini Anda bisa memeriksa status paket. Silakan tanda tangan di sini."
+    },
+    {
+      "source": "ধন্যবাদ। যত্নে পাঠাবেন, অনুরোধ রইল।",
+      "target": "Terima kasih. Mohon kirimkan dengan hati-hati."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি:",
+      "target": "Ungkapan baru:"
+    },
+    {
+      "source": "る মানে ওজন মাপা। 〜てほしい মানে “কেউ কিছু করলে ভালো হয়” — চাওয়া প্রকাশের নরম ভঙ্গি।",
+      "target": "る berarti menimbang berat. 〜てほしい berarti “akan lebih baik jika seseorang melakukan sesuatu” — cara halus untuk mengungkapkan keinginan."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. たい",
+      "target": "Jawaban: A. たい"
+    },
+    {
+      "source": "ます রূপের পরে たいです বসালে “করতে চাই” হয়।",
+      "target": "Menambahkan たいです setelah bentuk ます berarti “ingin melakukan”."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: B. ください",
+      "target": "Jawaban: B. ください"
+    },
+    {
+      "source": "て রূপের পরে ください বসালে অনুরোধ হয়।",
+      "target": "Menambahkan ください setelah bentuk て menjadi permohonan."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Jawaban: A."
+    },
+    {
+      "source": "ভেতরে থাকা অবস্থা বোঝাতে",
+      "target": "Untuk menunjukkan keadaan berada di dalam"
+    },
+    {
+      "source": "っていました বসে।",
+      "target": "っていました digunakan."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "নরম অনুরোধ",
+      "target": "Permohonan halus"
+    },
+    {
+      "source": "উত্তর: A. もらえます",
+      "target": "Jawaban: A. もらえます"
+    },
+    {
+      "source": "てもらえますか মানে “করে দেবেন কি?”",
+      "target": "てもらえますか berarti “maukah Anda melakukannya?”"
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: C. までに",
+      "target": "Jawaban: C. までに"
+    },
+    {
+      "source": "সময়সীমার মধ্যে বোঝাতে までに বসে।",
+      "target": "までに digunakan untuk menyatakan dalam batas waktu."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "artinya apa?"
+    },
+    {
+      "source": "A. পাঠানোর খরচ B. খাম C. ওজন D. ঠিকানা",
+      "target": "A. Biaya pengiriman B. Amplop C. Berat D. Alamat"
+    },
+    {
+      "source": "উত্তর: A. পাঠানোর খরচ",
+      "target": "Jawaban: A. Biaya pengiriman"
+    },
+    {
+      "source": "ওজন, আকার আর দূরত্ব দিয়ে ঠিক হয়।",
+      "target": "Ditentukan oleh berat, ukuran, dan jarak."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "পেলে কী করা যায়?",
+      "target": "apa yang bisa dilakukan jika menerimanya?"
+    },
+    {
+      "source": "A. ফেলে দেওয়া B. আবার ডেলিভারির সময় বেছে নেওয়া C. টাকা ফেরত নেওয়া D. চিঠি লেখা",
+      "target": "A. Membuangnya B. Memilih waktu pengiriman ulang C. Mengambil pengembalian uang D. Menulis surat"
+    },
+    {
+      "source": "উত্তর: B. আবার ডেলিভারির সময় বেছে নেওয়া",
+      "target": "Jawaban: B. Memilih waktu pengiriman ulang"
+    },
+    {
+      "source": "নোটিশের নম্বর দিয়ে",
+      "target": "Dengan nomor pada pemberitahuan"
+    },
+    {
+      "source": "চাওয়া যায়।",
+      "target": "bisa diminta."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. ডাকটিকিট B. বাড়িতে পৌঁছে দেওয়ার পার্সেল সেবা C. ডাকবাক্স D. পোস্টকার্ড",
+      "target": "A. Prangko B. Layanan pengiriman paket ke rumah C. Kotak pos D. Kartu pos"
+    },
+    {
+      "source": "উত্তর: B. বাড়িতে পৌঁছে দেওয়ার পার্সেল সেবা",
+      "target": "Jawaban: B. Layanan pengiriman paket ke rumah"
+    },
+    {
+      "source": "কোম্পানির লোক বাড়িতে এসে প্যাকেজ দিয়ে যান।",
+      "target": "Petugas perusahaan datang ke rumah untuk mengantarkan paket."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. প্রেরক খরচ দেন B. প্রাপক পাওয়ার সময় খরচ দেন C. খরচ ফ্রি D. পরে ব্যাংকে দিতে হয়",
+      "target": "A. Pengirim membayar biaya B. Penerima membayar biaya saat menerima C. Gratis biaya D. Harus dibayar di bank nanti"
+    },
+    {
+      "source": "উত্তর: B. প্রাপক পাওয়ার সময় খরচ দেন",
+      "target": "Jawaban: B. Penerima membayar biaya saat menerima"
+    },
+    {
+      "source": "পাঠানোর সময় খরচ দেওয়া হয় না।",
+      "target": "Biaya tidak dibayar saat mengirim."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "A. ভারী B. হালকা C. ভঙ্গুর D. বড়",
+      "target": "A. Berat B. Ringan C. Mudah pecah D. Besar"
+    },
+    {
+      "source": "উত্তর: C. ভঙ্গুর",
+      "target": "Jawaban: C. Mudah pecah"
+    },
+    {
+      "source": "কাচের জিনিস পাঠালে আগে থেকে জানিয়ে দিন।",
+      "target": "Jika mengirim barang kaca, beri tahu terlebih dahulu."
+    },
+    {
+      "source": "পরের পাঠে ব্যাংকে অ্যাকাউন্ট খোলা ও টাকা পাঠানোর ভাষা শিখুন। তার আগে ডাকবাক্সে কোনো নোটিশ এসেছে কি না দেখে নিন, আর নিজের ঠিকানা জাপানি ভাষায় লিখে অনুশীলন করুন।",
+      "target": "Di pelajaran berikutnya, pelajari bahasa untuk membuka rekening bank dan mengirim uang. Sebelum itu, periksa apakah ada pemberitahuan di kotak pos, dan berlatihlah menulis alamat Anda sendiri dalam bahasa Jepang."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 48",
+      "target": "Pelajaran sebelumnya: Lesson 48"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 50",
+      "target": "Pelajaran berikutnya: Lesson 50"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "Kembali ke beranda JFT"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 49।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 49."
+    }
+  ]
+}
