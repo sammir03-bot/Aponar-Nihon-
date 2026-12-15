@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-construction-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (640 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (455 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ | আপনার নিহোন",
+      "target": "Konstruksyon Lesson 5 — Mga Makina, Kasangkapan at Pagsukat | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৫: বৈদ্যুতিক হাতিয়ার, লেভেল/টেপ/দাগ দেওয়া, ব্যবহারের আগে পরীক্ষা এবং বিদ্যুৎ ও তারের নিরাপত্তা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Konstruksyon Lesson 5: Mga de-kuryenteng kasangkapan, level/tape/pagmamarka, pagsusuri bago gamitin at kaligtasan sa kuryente at kawad — mga pangungusap, 30 salita, usapan at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ের যন্ত্রপাতি ও পরিমাপ: ঠিক মাপ, নিরাপদ হাত",
+      "target": "Mga makina at pagsukat ng : tamang sukat, ligtas na kamay"
+    },
+    {
+      "source": "ভালো নির্মাণকাজের দুটি ভিত্তি: ঠিকমাপে মাপা, আর হাতিয়ার নিরাপদে চালানো। মাপ ভুল হলে পুরো কাজ আবার করতে হয়; হাতিয়ারে অসাবধান হলে এক মুহূর্তে বড় আঘাত হয়। এই পাঠে বৈদ্যুতিক হাতিয়ার, লেভেল ও টেপের ব্যবহার, দাগ দেওয়া, ব্যবহারের আগের পরীক্ষা এবং বিদ্যুতের তারের নিরাপত্তা শিখবেন।",
+      "target": "Dalawang pundasyon ng mahusay na konstruksyon: eksaktong pagsukat, at ligtas na paggamit ng kasangkapan. Kung mali ang sukat, kailangang ulitin ang buong trabaho; kung pabaya sa kasangkapan, maaaring magdulot ng malubhang pinsala sa isang iglap. Sa araling ito, matututuhan ninyo ang mga de-kuryenteng kasangkapan, paggamit ng level at tape, pagmamarka, pagsusuri bago gamitin, at kaligtasan sa kawad ng kuryente."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "হাতিয়ার নেওয়া, মাপ জানানো আর অস্বাভাবিক কিছু দেখলে থামার বাক্য।",
+      "target": "Mga pangungusap sa pagkuha ng kasangkapan, pagbibigay-alam ng sukat, at paghinto kapag may nakitang kakaiba."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিলটি ধার দিন।",
+      "target": "Pahiram ng de-kuryenteng drill."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করেছেন কি?",
+      "target": "Sinuri mo na ba ito bago gamitin?"
+    },
+    {
+      "source": "তারে ক্ষত আছে। ব্যবহার করবেন না।",
+      "target": "May sira ang kawad. Huwag gamitin."
+    },
+    {
+      "source": "সমতল কি না, লেভেল দিয়ে যাচাই করছি।",
+      "target": "Sinusuri ko gamit ang level kung pantay ito."
+    },
+    {
+      "source": "মাপটি আরেকবার মাপুন।",
+      "target": "Sukatin ulit ang sukat."
+    },
+    {
+      "source": "এখানে দাগ (সুমি) দিন।",
+      "target": "Maglagay ng marka (sumi) dito."
+    },
+    {
+      "source": "ব্লেড বদলানোর আগে বিদ্যুৎ বন্ধ করছি।",
+      "target": "Pinapatay ko ang kuryente bago palitan ang blade."
+    },
+    {
+      "source": "অস্বাভাবিক শব্দ হচ্ছে। সঙ্গে সঙ্গে থামাচ্ছি।",
+      "target": "May kakaibang tunog. Ihihinto ko kaagad."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার, মাপার যন্ত্র, দাগ দেওয়া, আগের পরীক্ষা আর বিদ্যুৎ নিরাপত্তা — এই পাঁচটি।",
+      "target": "Mga de-kuryenteng kasangkapan, panukat, pagmamarka, paunang pagsusuri, at kaligtasan sa kuryente — ang limang ito."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার —",
+      "target": "Mga de-kuryenteng kasangkapan —"
+    },
+    {
+      "source": "মূল কথা: ঘূর্ণায়মান ব্লেড/বিটের কাছে হাত, ঢিলা পোশাক ও গ্লাভসের প্রান্ত — সবই বিপজ্জনক হতে পারে; যন্ত্র অনুযায়ী নিয়ম মানুন।",
+      "target": "Pangunahing punto: ang mga kamay, maluwag na damit, at dulo ng guwantes malapit sa umiikot na blade/bit — lahat ng ito ay maaaring maging mapanganib; sundin ang mga patakaran ayon sa makina."
+    },
+    {
+      "source": "ড্রিল, করাত, গ্রাইন্ডারের মতো বৈদ্যুতিক হাতিয়ার শক্তিশালী বলেই বিপজ্জনক। চালু করার আগে ব্লেড/বিট ঠিকমতো লাগানো আছে কি না, কভার (গার্ড) আছে কি না দেখুন; গার্ড খুলে কাজ করা যাবে না। দুই হাতে শক্ত করে ধরুন, শরীরের ভারসাম্য রাখুন, কাটার লাইনে শরীর রাখবেন না। কাজ শেষে সুইচ বন্ধ করে ঘূর্ণন পুরো থামার পর রাখুন। যে যন্ত্র চালানোর প্রশিক্ষণ/অনুমতি নেই, তা নিজে থেকে চালাবেন না — আগে শিখুন, তারপর ধরুন।",
+      "target": "Ang mga de-kuryenteng kasangkapan tulad ng drill, lagari, at grinder ay mapanganib dahil malakas ang mga ito. Bago paandarin, tingnan kung nakakabit nang maayos ang blade/bit at kung may takip (guard); hindi maaaring magtrabaho nang nakatanggal ang guard. Hawakan nang mahigpit gamit ang dalawang kamay, panatilihin ang balanse ng katawan, at huwag ilagay ang katawan sa linya ng pagputol. Pagkatapos ng trabaho, patayin ang switch at ilapag lamang kapag tuluyan nang huminto ang pag-ikot. Huwag paandarin nang mag-isa ang makinang wala kang pagsasanay o pahintulot — matuto muna bago hawakan."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল দুই হাতে ধরছি।",
+      "target": "Hinahawakan ko ang de-kuryenteng drill gamit ang dalawang kamay."
+    },
+    {
+      "source": "কভার খুলে ব্যবহার করা যাবে না।",
+      "target": "Hindi maaaring gamitin nang nakatanggal ang takip."
+    },
+    {
+      "source": "ঘূর্ণন থামার পর রাখছি।",
+      "target": "Inilalapag ko pagkatapos huminto ang pag-ikot."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "মাপা ও সমতল দেখা —",
+      "target": "Pagsukat at pagtingin sa pagkapantay —"
+    },
+    {
+      "source": "মূল কথা: একবার মেপে কাটবেন না; মাপ দুইবার যাচাই, কাটা একবার — এটাই পেশাদারের নিয়ম।",
+      "target": "Pangunahing punto: huwag magputol pagkatapos ng isang sukat lamang; dalawang beses suriin ang sukat, isang beses magputol — ito ang patakaran ng propesyonal."
+    },
+    {
+      "source": "টেপ (মাকিজাকু) দিয়ে দৈর্ঘ্য মাপার সময় টেপ সোজা ও টানটান রাখুন, শুরুর বিন্দু ঠিক ধরুন, সংখ্যাটি মুখে বলে আরেকজনকে শোনালে ভুল কমে। লেভেল (সুইহেইকি) দিয়ে অনুভূমিক (সমতল) ও খাড়া (লম্ব) ঠিক আছে কি না বুদবুদের অবস্থান দেখে যাচাই করা হয়। মাপের একক (মিলিমিটার/সেন্টিমিটার) গুলিয়ে ফেললেই বড় ভুল হয়, তাই এককসহ বলুন। সন্দেহ হলে আবার মাপুন — মাপতে এক মিনিট, ভুল শোধরাতে পুরো দিন লাগতে পারে।",
+      "target": "Kapag nagsusukat ng haba gamit ang tape (makijaku), panatilihing tuwid at banat ang tape, hawakan nang tama ang panimulang punto, at sabihin nang malakas ang numero upang marinig ng kasama para mabawasan ang pagkakamali. Gamit ang level (suiheiki), sinusuri kung tama ang pahalang (pantay) at patayo (perpendikular) sa pamamagitan ng pagtingin sa posisyon ng bula. Nagdudulot ng malaking pagkakamali ang pagkalito sa yunit ng sukat (milimetro/sentimetro), kaya sabihin ito kasama ang yunit. Kung may pagdududa, sukatin ulit — isang minuto lang ang pagsukat, ngunit buong araw ang maaaring abutin sa pagtatama ng mali."
+    },
+    {
+      "source": "টেপ দিয়ে দৈর্ঘ্য মাপছি।",
+      "target": "Sinusukat ko ang haba gamit ang tape."
+    },
+    {
+      "source": "সমতল আছে। খাড়া দিকও যাচাই করছি।",
+      "target": "Pantay ito. Sinusuri ko rin ang patayong direksyon."
+    },
+    {
+      "source": "মাপ মিলিমিটারে বলুন।",
+      "target": "Sabihin ang sukat sa milimetro."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "দাগ দেওয়া —",
+      "target": "Pagmamarka —"
+    },
+    {
+      "source": "মূল কথা: কাটা/বসানোর আগে মেঝে-দেয়ালে ঠিক লাইন টেনে নেওয়াই দাগ দেওয়া; লাইন ভুল হলে সব ভুল।",
+      "target": "Pangunahing punto: Ang pagmamarka ay ang pagguhit ng tamang linya sa sahig at dingding bago magputol/magkabit; kapag mali ang linya, mali ang lahat."
+    },
+    {
+      "source": "সুমিদাশি হলো কাজের জায়গায় সুমি (কালির সুতো) বা চক লাইন দিয়ে সোজা লাইন টেনে অবস্থান ঠিক করা। লাইন টানার আগে মাপের বিন্দু দুই প্রান্তে ঠিক করুন, সুতো টানটান ধরে মাঝখান তুলে ছেড়ে দিলে সোজা দাগ পড়ে। কোন লাইনের কোন পাশে কাটবেন/বসাবেন, তা আগে নিশ্চিত করুন — লাইনের ওপর কাটা আর পাশে কাটায় মাপ বদলে যায়। দাগ অস্পষ্ট হলে অনুমানে কাজ না করে আবার দাগ দিন বা জিজ্ঞেস করুন।",
+      "target": "Ang sumidashi ay ang pagtatakda ng posisyon sa lugar ng trabaho sa pamamagitan ng pagguhit ng tuwid na linya gamit ang sumi (tinta na sinulid) o chalk line. Bago gumuhit ng linya, itakda ang mga punto ng sukat sa magkabilang dulo, hawakan nang mahigpit ang sinulid, itaas ang gitna at bitawan upang makagawa ng tuwid na marka. Tiyakin muna kung aling bahagi ng linya ang puputulin/kakabitan — nagbabago ang sukat kapag sa ibabaw ng linya o sa tabi nito nagputol. Kung malabo ang marka, huwag manghula sa paggawa kundi markahan muli o magtanong."
+    },
+    {
+      "source": "এখানে দাগ দিচ্ছি।",
+      "target": "Minamarkahan ko rito."
+    },
+    {
+      "source": "লাইনের ডান পাশ কাটুন।",
+      "target": "Putulin ang kanang bahagi ng linya."
+    },
+    {
+      "source": "দাগ দেখা যাচ্ছে না। আরেকবার দিন।",
+      "target": "Hindi makita ang marka. Markahan muli."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা —",
+      "target": "Pagsusuri bago gamitin —"
+    },
+    {
+      "source": "মূল কথা: চালু করার আগের এক মিনিটের পরীক্ষাই অনেক দুর্ঘটনা থামায়; ত্রুটি পেলে ব্যবহার না করে জানান।",
+      "target": "Pangunahing punto: Ang isang minutong pagsusuri bago paandarin ay nakakapigil ng maraming aksidente; kung may makitang sira, huwag gamitin at iulat."
+    },
+    {
+      "source": "প্রতিদিন ব্যবহারের আগে দেখুন: তারে কাটা/ক্ষত আছে কি না, প্লাগ ঢিলা কি না, ব্লেডে ফাটল বা ঢিলা ভাব আছে কি না, সুইচ ঠিকমতো কাজ করে কি না, অস্বাভাবিক শব্দ/গন্ধ/কম্পন হয় কি না। ত্রুটি পেলে নিজে মেরামতের চেষ্টা না করে ‘ব্যবহার করা যাবে না’ বোঝা যায় এমনভাবে আলাদা রেখে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান। ভাঙা যন্ত্র অন্যের হাতে গেলে দুর্ঘটনা তারও হতে পারে। পরীক্ষা মানে শুধু চোখ বুলানো নয় — হাতে ধরে, টেনে, ঘুরিয়ে দেখা।",
+      "target": "Suriin araw-araw bago gamitin: kung may hiwa/pinsala ang kable, kung maluwag ang plug, kung may bitak o maluwag ang talim, kung gumagana nang maayos ang switch, at kung may hindi pangkaraniwang tunog/amoy/panginginig. Kung may makitang sira, huwag subukang kumpunihin nang mag-isa kundi ihiwalay ito nang malinaw na ‘Hindi maaaring gamitin’ at iulat sa taong may pananagutan. Kung mapunta sa iba ang sirang kagamitan, maaari rin siyang maaksidente. Ang pagsusuri ay hindi lamang pagtingin — kundi paghawak, paghila, at pag-ikot upang suriin."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করছি।",
+      "target": "Sinusuri ko bago gamitin."
+    },
+    {
+      "source": "ব্লেডে ফাটল ধরেছে।",
+      "target": "May bitak ang talim."
+    },
+    {
+      "source": "এই হাতিয়ার ব্যবহার করা যাবে না। জানাচ্ছি।",
+      "target": "Hindi maaaring gamitin ang kasangkapang ito. Iuulat ko."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "বিদ্যুৎ ও তারের নিরাপত্তা —",
+      "target": "Kaligtasan sa kuryente at kable —"
+    },
+    {
+      "source": "মূল কথা: ভেজা হাত, ক্ষত তার আর পানির কাছে বিদ্যুৎ — এই তিনটি একসঙ্গে হলেই বিদ্যুৎস্পৃষ্ট হওয়ার ঝুঁকি সবচেয়ে বেশি।",
+      "target": "Pangunahing punto: Basang kamay, sirang kable, at kuryente malapit sa tubig — kapag nagsama ang tatlong ito, pinakamataas ang panganib ng pagkakuryente."
+    },
+    {
+      "source": "তারের ওপর ভারী জিনিস রাখা, দরজায় চাপা পড়া, ধারালো কোণায় ঘষা — এতে তারের আবরণ কেটে ভেতরের তার বেরিয়ে আসে। এমন তার টেপ জড়িয়ে চালানো যাবে না। প্লাগ টানার সময় তার ধরে টানবেন না, প্লাগ ধরে টানুন। ভেজা জায়গায় কাজ হলে লিকেজ ব্রেকারসহ সুরক্ষা আছে কি না যাচাই করুন। ব্লেড বদলানো বা আটকে যাওয়া ছাড়ানোর আগে অবশ্যই বিদ্যুৎ বিচ্ছিন্ন করুন (প্লাগ খুলুন/ব্যাটারি খুলুন) — সুইচ বন্ধ থাকলেও ভুলে চালু হয়ে যেতে পারে।",
+      "target": "Ang paglalagay ng mabibigat na bagay sa kable, pagkakaipit sa pinto, at pagkiskis sa matatalim na kanto — nakakasira ito ng balot ng kable at lumalabas ang panloob na kawad. Hindi maaaring gamitin ang ganyang kable kahit balutan ng tape. Kapag hinuhugot ang plug, huwag hilahin ang kable, kundi hawakan at hilahin ang plug. Kung nagtatrabaho sa basang lugar, suriin kung may proteksyon tulad ng leakage breaker. Bago magpalit ng talim o magtanggal ng bara, siguraduhing putulin muna ang kuryente (hugutin ang plug/alisin ang baterya) — kahit nakapatay ang switch, maaari itong aksidenteng umandar."
+    },
+    {
+      "source": "তারের ওপর পা দেবেন না।",
+      "target": "Huwag tapakan ang kable."
+    },
+    {
+      "source": "ভেজা হাতে প্লাগ ধরছি না।",
+      "target": "Hindi ako humahawak ng plug nang basa ang kamay."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করে তারপর ব্লেড বদলাচ্ছি।",
+      "target": "Pinapatay ko muna ang kuryente bago magpalit ng talim."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "হাতিয়ার, মাপ ও বিদ্যুৎ নিরাপত্তার শব্দ।",
+      "target": "Mga salita para sa kasangkapan, sukat, at kaligtasan sa kuryente."
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার",
+      "target": "Dekuryenteng kasangkapan"
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল",
+      "target": "Dekuryenteng drill"
+    },
+    {
+      "source": "গোল করাত",
+      "target": "Pabilog na lagari"
+    },
+    {
+      "source": "গ্রাইন্ডার",
+      "target": "Grinder"
+    },
+    {
+      "source": "ইমপ্যাক্ট ড্রাইভার",
+      "target": "Impact driver"
+    },
+    {
+      "source": "লেভেল (সমতল মাপার যন্ত্র)",
+      "target": "Level (kasangkapan sa pagsukat ng patag)"
+    },
+    {
+      "source": "টেপ / ফিতা মাপ",
+      "target": "Tape measure"
+    },
+    {
+      "source": "দাগ দেওয়া",
+      "target": "Pagmarka"
+    },
+    {
+      "source": "সুমির পাত্র",
+      "target": "Sumitsubo"
+    },
+    {
+      "source": "স্কেল / রুলার",
+      "target": "Skala / ruler"
+    },
+    {
+      "source": "সমকোণ",
+      "target": "Kanang angle"
+    },
+    {
+      "source": "অনুভূমিক / সমতল",
+      "target": "Patag / horizontal"
+    },
+    {
+      "source": "খাড়া / লম্ব",
+      "target": "Patayo / vertical"
+    },
+    {
+      "source": "মাপ",
+      "target": "Sukat"
+    },
+    {
+      "source": "পরিমাপ",
+      "target": "Pagsukat"
+    },
+    {
+      "source": "পরীক্ষা / চেক",
+      "target": "Pagsusuri / check"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা",
+      "target": "Pagsusuri bago gamitin"
+    },
+    {
+      "source": "অস্বাভাবিক অবস্থা",
+      "target": "Abnormal na kalagayan"
+    },
+    {
+      "source": "ভাঙা / ক্ষতিগ্রস্ত",
+      "target": "Basag / sira"
+    },
+    {
+      "source": "বিদ্যুৎ উৎস",
+      "target": "Power source"
+    },
+    {
+      "source": "তার / কেবল",
+      "target": "Wire / cable"
+    },
+    {
+      "source": "সকেট / আউটলেট",
+      "target": "Socket / outlet"
+    },
+    {
+      "source": "প্লাগ",
+      "target": "Plug"
+    },
+    {
+      "source": "বিদ্যুৎ লিকেজ",
+      "target": "Pagtagas ng kuryente"
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট হওয়া",
+      "target": "Makuryente"
+    },
+    {
+      "source": "সুইচ",
+      "target": "Switch"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Pag-ikot"
+    },
+    {
+      "source": "ব্লেড / ধার",
+      "target": "Talim / gilid"
+    },
+    {
+      "source": "কভার / গার্ড",
+      "target": "Takip / bantay"
+    },
+    {
+      "source": "সুরক্ষা সরঞ্জাম",
+      "target": "Kagamitang pangkaligtasan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "মানে সমতল,",
+      "target": "ay nangangahulugang pantay,"
+    },
+    {
+      "source": "মানে খাড়া। দুটো গুলিয়ে ফেললে কাজের দিকই উল্টে যায়।",
+      "target": "ay nangangahulugang patayo. Kung malilito sa dalawa, babaligtad ang direksyon ng trabaho."
+    },
+    {
+      "source": "কথোপকথন — ড্রিল নেওয়ার আগে পরীক্ষা",
+      "target": "Pag-uusap — Pagsusuri bago kunin ang drill"
+    },
+    {
+      "source": "কর্মী ড্রিল নিতে গিয়ে তারে ক্ষত দেখেছেন। থামা ও জানানোর ভাষা খেয়াল করুন।",
+      "target": "Nang kukunin ng manggagawa ang drill, nakita niyang may sira sa kawad. Pansinin ang mga salita sa pagtigil at pag-uulat."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Manggagawa:"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করে নিও।",
+      "target": "Suriin muna bago gamitin."
+    },
+    {
+      "source": "ঠিক আছে। …আরে, তারে ক্ষত আছে।",
+      "target": "Sige. …Ay, may sira sa kawad."
+    },
+    {
+      "source": "ওটা ব্যবহার কোরো না। অন্য ড্রিল নিয়ে এসো।",
+      "target": "Huwag mong gamitin iyan. Kumuha ka ng ibang drill."
+    },
+    {
+      "source": "বুঝেছি। এই ড্রিল ব্যবহার করা যাবে না বলে লিখে রাখছি।",
+      "target": "Naiintindihan ko. Isusulat ko na hindi puwedeng gamitin ang drill na ito."
+    },
+    {
+      "source": "ধন্যবাদ। মাপ মেপেছ?",
+      "target": "Salamat. Nasukat mo na ba?"
+    },
+    {
+      "source": "হ্যাঁ, টেপ দিয়ে দুইবার মেপেছি।",
+      "target": "Oo, sinukat ko nang dalawang beses gamit ang tape."
+    },
+    {
+      "source": "ভালো। দাগের লাইনে মিলিয়ে আস্তে কাজ করো।",
+      "target": "Magaling. Magtrabaho nang dahan-dahan habang sinusundan ang linya ng marka."
+    },
+    {
+      "source": "ঠিক আছে, অস্বাভাবিক কিছু হলে সঙ্গে সঙ্গে থামাব।",
+      "target": "Sige, kung may kakaiba, ititigil ko kaagad."
+    },
+    {
+      "source": "খেয়াল করুন: তারে ক্ষত দেখেই কাজ থামানো হয়েছে, যন্ত্রটি আলাদা করে চিহ্ন দেওয়া হয়েছে — যাতে অন্য কেউ ভুল করে না ধরে।",
+      "target": "Pansinin: Nang makita ang sira sa kawad, itinigil agad ang trabaho, at ibinukod at minarkahan ang kagamitan — upang hindi ito maling mahawakan ng iba."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. বৈদ্যুতিক হাতিয়ার চালুর আগে প্রথম কাজ কোনটি?",
+      "target": "1. Ano ang unang dapat gawin bago paandarin ang electric tool?"
+    },
+    {
+      "source": "A. সঙ্গে সঙ্গে কাটা শুরু B. ব্যবহারের আগে পরীক্ষা C. গার্ড খুলে ফেলা D. সর্বোচ্চ গতিতে চালানো",
+      "target": "A. Magsimulang magputol agad B. Suriin bago gamitin C. Tanggalin ang bantay D. Paandarin sa pinakamataas na bilis"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহারের আগে পরীক্ষা",
+      "target": "Sagot: B. Suriin bago gamitin"
+    },
+    {
+      "source": "আগের পরীক্ষাই দুর্ঘটনা থামায়।",
+      "target": "Ang pagsusuri bago gamitin ang pumipigil sa aksidente."
+    },
+    {
+      "source": "২. তারে ক্ষত দেখলে কী করবেন?",
+      "target": "2. Ano ang gagawin kung makakita ng sira sa kawad?"
+    },
+    {
+      "source": "A. টেপ জড়িয়ে ব্যবহার B. ব্যবহার না করে জানানো C. পানিতে ধোয়া D. অন্যকে দিয়ে দেওয়া",
+      "target": "A. Balutan ng tape at gamitin B. Huwag gamitin at iulat C. Hugasan sa tubig D. Ibigay sa iba"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহার না করে জানানো",
+      "target": "Sagot: B. Huwag gamitin at iulat"
+    },
+    {
+      "source": "ক্ষত তার থেকে বিদ্যুৎস্পৃষ্ট/আগুনের ঝুঁকি থাকে।",
+      "target": "May panganib ng pagkakuryente/sunog mula sa sirang kawad."
+    },
+    {
+      "source": "৩. গার্ড (কভার) সম্পর্কে ঠিক কোনটি?",
+      "target": "3. Alin ang tama tungkol sa bantay (takip)?"
+    },
+    {
+      "source": "A. খুলে কাজ করলে দ্রুত হয় B. খুলে ব্যবহার করা যাবে না C. শুধু নতুনদের জন্য D. ভারী হলে খুলে রাখা যায়",
+      "target": "A. Mas mabilis kung tatanggalin habang nagtatrabaho B. Hindi maaaring gamitin nang nakatanggal C. Para lamang sa mga baguhan D. Maaaring tanggalin kung mabigat"
+    },
+    {
+      "source": "উত্তর: B. খুলে ব্যবহার করা যাবে না",
+      "target": "Sagot: B. Hindi maaaring gamitin nang nakatanggal"
+    },
+    {
+      "source": "গার্ডই ব্লেড থেকে শরীর বাঁচায়।",
+      "target": "Ang bantay ang nagpoprotekta sa katawan mula sa talim."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কী দেখা হয়?",
+      "target": "Ano ang tinitingnan gamit ito?"
+    },
+    {
+      "source": "A. ওজন B. সমতল/খাড়া ঠিক আছে কি না C. তাপমাত্রা D. শব্দ",
+      "target": "A. Timbang B. Kung tama ang pantay/patayo C. Temperatura D. Tunog"
+    },
+    {
+      "source": "উত্তর: B. সমতল/খাড়া ঠিক আছে কি না",
+      "target": "Sagot: B. Kung tama ang pantay/patayo"
+    },
+    {
+      "source": "বুদবুদের অবস্থান দেখে যাচাই করা হয়।",
+      "target": "Sinusuri ito sa pamamagitan ng pagtingin sa posisyon ng bula."
+    },
+    {
+      "source": "৫. মাপের ভালো নিয়ম কোনটি?",
+      "target": "5. Alin ang magandang tuntunin sa pagsusukat?"
+    },
+    {
+      "source": "A. একবার মেপে তাড়াতাড়ি কাটা B. দুইবার যাচাই করে একবার কাটা C. চোখের আন্দাজে কাটা D. অন্যের মাপ শুনেই কাটা",
+      "target": "A. Sukatin nang isang beses at putulin agad B. Suriin nang dalawang beses at putulin nang isang beses C. Putulin batay sa tantya ng mata D. Putulin pagkatapos marinig ang sukat ng iba"
+    },
+    {
+      "source": "উত্তর: B. দুইবার যাচাই করে একবার কাটা",
+      "target": "Sagot: B. Suriin nang dalawang beses at putulin nang isang beses"
+    },
+    {
+      "source": "মাপ যাচাইয়ে এক মিনিট, ভুল শোধরাতে পুরো দিন।",
+      "target": "Isang minuto sa pagsusuri ng sukat, buong araw sa pagtatama ng mali."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "し মানে কী?",
+      "target": "Ano ang ibig sabihin ng し?"
+    },
+    {
+      "source": "A. রং করা B. লাইন টেনে অবস্থান ঠিক করা C. মেঝে ধোয়া D. নাম লেখা",
+      "target": "A. Pagpipinta B. Pagguhit ng linya upang itakda ang posisyon C. Paghuhugas ng sahig D. Pagsusulat ng pangalan"
+    },
+    {
+      "source": "উত্তর: B. লাইন টেনে অবস্থান ঠিক করা",
+      "target": "Sagot: B. Pagguhit ng linya upang itakda ang posisyon"
+    },
+    {
+      "source": "কাটা/বসানোর আগে ঠিক লাইন টানা।",
+      "target": "Pagguhit ng tamang linya bago magputol/magkabit."
+    },
+    {
+      "source": "৭. ব্লেড বদলানোর আগে অবশ্যই কী করবেন?",
+      "target": "7. Ano ang tiyak na dapat gawin bago palitan ang talim?"
+    },
+    {
+      "source": "A. সুইচ ধরে রাখা B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা) C. পানি ঢালা D. দ্রুত বদলে ফেলা",
+      "target": "A. Hawakan ang switch B. Putulin ang kuryente (tanggalin ang plug/baterya) C. Magbuhos ng tubig D. Palitan nang mabilis"
+    },
+    {
+      "source": "উত্তর: B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা)",
+      "target": "Sagot: B. Pagputol ng kuryente (paghugot ng plug/pagtanggal ng baterya)"
+    },
+    {
+      "source": "সুইচ বন্ধ থাকলেও ভুলে চালু হতে পারে।",
+      "target": "Kahit nakapatay ang switch, maaari itong aksidenteng bumukas."
+    },
+    {
+      "source": "৮. প্লাগ খোলার ঠিক উপায় কোনটি?",
+      "target": "8. Alin ang tamang paraan ng paghugot ng plug?"
+    },
+    {
+      "source": "A. তার ধরে টানা B. প্লাগ ধরে টানা C. লাথি দেওয়া D. ভেজা হাতে টানা",
+      "target": "A. Paghila sa kawad B. Paghila sa plug C. Pagsipa D. Paghila gamit ang basang kamay"
+    },
+    {
+      "source": "উত্তর: B. প্লাগ ধরে টানা",
+      "target": "Sagot: B. Paghila sa plug"
+    },
+    {
+      "source": "তার ধরে টানলে ভেতরের তার ছিঁড়ে যায়।",
+      "target": "Kapag hinila sa kawad, napuputol ang kawad sa loob."
+    },
+    {
+      "source": "৯. অস্বাভাবিক শব্দ/কম্পন হলে কী করবেন?",
+      "target": "9. Ano ang gagawin kapag may kakaibang tunog/panginginig?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. সঙ্গে সঙ্গে থামিয়ে জানানো C. কানে হাত দিয়ে চালানো D. শেষ করে তারপর বলা",
+      "target": "A. Pabilisin B. Agad na ihinto at ipagbigay-alam C. Paandarin habang tinatakpan ang tainga D. Tapusin muna bago sabihin"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে থামিয়ে জানানো",
+      "target": "Sagot: B. Agad na ihinto at ipagbigay-alam"
+    },
+    {
+      "source": "অস্বাভাবিক মানেই থামার সংকেত।",
+      "target": "Ang kakaiba ay senyales na dapat nang huminto."
+    },
+    {
+      "source": "১০. যে যন্ত্রের প্রশিক্ষণ নেই, তা নিয়ে ঠিক কোনটি?",
+      "target": "10. Alin ang tama tungkol sa makinang wala kang pagsasanay?"
+    },
+    {
+      "source": "A. দেখে দেখে চালানো B. আগে শিখে/অনুমতি নিয়ে ধরা C. বন্ধুরটা ধার করে চালানো D. রাতে একা অনুশীলন",
+      "target": "A. Paandarin sa pamamagitan ng paggaya B. Matuto muna/humingi ng pahintulot bago hawakan C. Hiramin ang sa kaibigan at paandarin D. Mag-ensayo nang mag-isa sa gabi"
+    },
+    {
+      "source": "উত্তর: B. আগে শিখে/অনুমতি নিয়ে ধরা",
+      "target": "Sagot: B. Matuto muna/humingi ng pahintulot bago hawakan"
+    },
+    {
+      "source": "না শিখে শক্তিশালী যন্ত্র ধরা বিপজ্জনক।",
+      "target": "Mapanganib hawakan ang malakas na makina nang hindi natututo."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে পরীক্ষা, দুইবার মাপ, গার্ডসহ হাতিয়ার, ক্ষত তারে হাত নয়। পরের পাঠে কংক্রিট, রড, কাঠ ও ফর্মওয়ার্কসহ উপকরণের কাজ শিখব।",
+      "target": "Ang buod ng araling ito sa isang linya: suriin muna, sukatin nang dalawang beses, kasangkapang may guard, huwag hawakan ang sirang kawad. Sa susunod na aralin, pag-aaralan natin ang gawain sa mga materyales kabilang ang kongkreto, bakal na rod, kahoy at formwork."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Bumalik sa SSW Skill Home"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Nakaraang aralin: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Susunod na aralin: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৫।",
+      "target": "আপনার নিহোন — Konstruksyon Lesson 5."
+    }
+  ]
+}

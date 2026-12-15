@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-construction-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (664 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (431 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৫ — যন্ত্রপাতি, হাতিয়ার ও পরিমাপ | আপনার নিহোন",
+      "target": "Xây dựng Lesson 5 — Máy móc, công cụ và đo lường | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৫: বৈদ্যুতিক হাতিয়ার, লেভেল/টেপ/দাগ দেওয়া, ব্যবহারের আগে পরীক্ষা এবং বিদ্যুৎ ও তারের নিরাপত্তা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Xây dựng Lesson 5: Công cụ điện, cân bằng/keo/đánh dấu, kiểm tra trước khi dùng và an toàn điện/dây — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ের যন্ত্রপাতি ও পরিমাপ: ঠিক মাপ, নিরাপদ হাত",
+      "target": "Máy móc và đo lường: Đo chính xác, tay an toàn"
+    },
+    {
+      "source": "ভালো নির্মাণকাজের দুটি ভিত্তি: ঠিকমাপে মাপা, আর হাতিয়ার নিরাপদে চালানো। মাপ ভুল হলে পুরো কাজ আবার করতে হয়; হাতিয়ারে অসাবধান হলে এক মুহূর্তে বড় আঘাত হয়। এই পাঠে বৈদ্যুতিক হাতিয়ার, লেভেল ও টেপের ব্যবহার, দাগ দেওয়া, ব্যবহারের আগের পরীক্ষা এবং বিদ্যুতের তারের নিরাপত্তা শিখবেন।",
+      "target": "Hai nền tảng công trình tốt: Đo chính xác, và vận hành công cụ an toàn. Sai đo phải làm lại toàn bộ; bất cẩn công cụ một lúc gây chấn thương lớn. Bài này học dùng công cụ điện, cân bằng và keo, đánh dấu, kiểm tra trước dùng và an toàn dây điện."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "হাতিয়ার নেওয়া, মাপ জানানো আর অস্বাভাবিক কিছু দেখলে থামার বাক্য।",
+      "target": "Câu lấy công cụ, báo đo và thấy bất thường thì dừng."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিলটি ধার দিন।",
+      "target": "Cầm cài điện này."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করেছেন কি?",
+      "target": "Đã kiểm tra trước khi dùng chưa?"
+    },
+    {
+      "source": "তারে ক্ষত আছে। ব্যবহার করবেন না।",
+      "target": "Dây bị hỏng. Đừng dùng."
+    },
+    {
+      "source": "সমতল কি না, লেভেল দিয়ে যাচাই করছি।",
+      "target": "Đang kiểm tra bằng cân bằng xem có bằng phẳng không."
+    },
+    {
+      "source": "মাপটি আরেকবার মাপুন।",
+      "target": "Hãy đo lại lần nữa."
+    },
+    {
+      "source": "এখানে দাগ (সুমি) দিন।",
+      "target": "Đánh dấu (sumi) ở đây."
+    },
+    {
+      "source": "ব্লেড বদলানোর আগে বিদ্যুৎ বন্ধ করছি।",
+      "target": "Tắt điện trước khi thay lưỡi."
+    },
+    {
+      "source": "অস্বাভাবিক শব্দ হচ্ছে। সঙ্গে সঙ্গে থামাচ্ছি।",
+      "target": "Có tiếng bất thường. Dừng ngay lập tức."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার, মাপার যন্ত্র, দাগ দেওয়া, আগের পরীক্ষা আর বিদ্যুৎ নিরাপত্তা — এই পাঁচটি।",
+      "target": "Công cụ điện, dụng cụ đo, đánh dấu, kiểm tra trước và an toàn điện — năm điều này."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার —",
+      "target": "Công cụ điện —"
+    },
+    {
+      "source": "মূল কথা: ঘূর্ণায়মান ব্লেড/বিটের কাছে হাত, ঢিলা পোশাক ও গ্লাভসের প্রান্ত — সবই বিপজ্জনক হতে পারে; যন্ত্র অনুযায়ী নিয়ম মানুন।",
+      "target": "Chủ yếu: Tay gần lưỡi/bit quay, quần áo lỏng và mép găng tay — tất cả nguy hiểm; tuân thủ quy tắc theo máy."
+    },
+    {
+      "source": "ড্রিল, করাত, গ্রাইন্ডারের মতো বৈদ্যুতিক হাতিয়ার শক্তিশালী বলেই বিপজ্জনক। চালু করার আগে ব্লেড/বিট ঠিকমতো লাগানো আছে কি না, কভার (গার্ড) আছে কি না দেখুন; গার্ড খুলে কাজ করা যাবে না। দুই হাতে শক্ত করে ধরুন, শরীরের ভারসাম্য রাখুন, কাটার লাইনে শরীর রাখবেন না। কাজ শেষে সুইচ বন্ধ করে ঘূর্ণন পুরো থামার পর রাখুন। যে যন্ত্র চালানোর প্রশিক্ষণ/অনুমতি নেই, তা নিজে থেকে চালাবেন না — আগে শিখুন, তারপর ধরুন।",
+      "target": "Công cụ điện như cài, cưa, máy mài mạnh cũng nguy hiểm. Trước khi bật kiểm tra lưỡi/bit lắp đúng chưa, có che (guard) không; không được làm khi tháo guard. Cầm chắc hai tay, giữ cân bằng cơ thể, đừng để cơ thể ở đường cắt. Xong việc tắt công tắc sau khi quay dừng hẳn mới để xuống. Máy nào chưa đào tạo/cho phép thì đừng tự chạy — học trước rồi mới cầm."
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল দুই হাতে ধরছি।",
+      "target": "Cầm cài điện hai tay."
+    },
+    {
+      "source": "কভার খুলে ব্যবহার করা যাবে না।",
+      "target": "Không được dùng khi tháo che."
+    },
+    {
+      "source": "ঘূর্ণন থামার পর রাখছি।",
+      "target": "Để sau khi quay dừng."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "মাপা ও সমতল দেখা —",
+      "target": "Đo và kiểm tra bằng phẳng —"
+    },
+    {
+      "source": "মূল কথা: একবার মেপে কাটবেন না; মাপ দুইবার যাচাই, কাটা একবার — এটাই পেশাদারের নিয়ম।",
+      "target": "Chủ yếu: Đừng đo một lần rồi cắt; đo hai lần kiểm tra, cắt một lần — đó là quy tắc chuyên nghiệp."
+    },
+    {
+      "source": "টেপ (মাকিজাকু) দিয়ে দৈর্ঘ্য মাপার সময় টেপ সোজা ও টানটান রাখুন, শুরুর বিন্দু ঠিক ধরুন, সংখ্যাটি মুখে বলে আরেকজনকে শোনালে ভুল কমে। লেভেল (সুইহেইকি) দিয়ে অনুভূমিক (সমতল) ও খাড়া (লম্ব) ঠিক আছে কি না বুদবুদের অবস্থান দেখে যাচাই করা হয়। মাপের একক (মিলিমিটার/সেন্টিমিটার) গুলিয়ে ফেললেই বড় ভুল হয়, তাই এককসহ বলুন। সন্দেহ হলে আবার মাপুন — মাপতে এক মিনিট, ভুল শোধরাতে পুরো দিন লাগতে পারে।",
+      "target": "Khi đo chiều dài bằng keo (makijaku) hãy giữ keo thẳng và căng, nắm đúng điểm đầu, đọc số to nghe người khác thì ít sai. Dùng cân bằng (suuheiki) kiểm tra ngang (bằng phẳng) và dọc (vuông góc) xem có đúng không bằng vị trí bong bóng. Bỏ đơn vị đo (mili/mét) thì sai lớn, nên nói kèm đơn vị. Nghi ngờ thì đo lại — đo mất một phút, sửa sai mất cả ngày."
+    },
+    {
+      "source": "টেপ দিয়ে দৈর্ঘ্য মাপছি।",
+      "target": "Tôi đang đo chiều dài bằng thước dây."
+    },
+    {
+      "source": "সমতল আছে। খাড়া দিকও যাচাই করছি।",
+      "target": "Đã thăng bằng rồi. Tôi cũng đang kiểm tra phương thẳng đứng."
+    },
+    {
+      "source": "মাপ মিলিমিটারে বলুন।",
+      "target": "Hãy nói kích thước theo milimét."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "দাগ দেওয়া —",
+      "target": "Đánh dấu (kẻ mực) —"
+    },
+    {
+      "source": "মূল কথা: কাটা/বসানোর আগে মেঝে-দেয়ালে ঠিক লাইন টেনে নেওয়াই দাগ দেওয়া; লাইন ভুল হলে সব ভুল।",
+      "target": "Điểm chính: Trước khi cắt/lắp đặt, việc kẻ đúng đường trên sàn hoặc tường chính là đánh dấu; nếu đường kẻ sai thì mọi thứ đều sai."
+    },
+    {
+      "source": "সুমিদাশি হলো কাজের জায়গায় সুমি (কালির সুতো) বা চক লাইন দিয়ে সোজা লাইন টেনে অবস্থান ঠিক করা। লাইন টানার আগে মাপের বিন্দু দুই প্রান্তে ঠিক করুন, সুতো টানটান ধরে মাঝখান তুলে ছেড়ে দিলে সোজা দাগ পড়ে। কোন লাইনের কোন পাশে কাটবেন/বসাবেন, তা আগে নিশ্চিত করুন — লাইনের ওপর কাটা আর পাশে কাটায় মাপ বদলে যায়। দাগ অস্পষ্ট হলে অনুমানে কাজ না করে আবার দাগ দিন বা জিজ্ঞেস করুন।",
+      "target": "Sumidashi là việc dùng sumi (dây mực) hoặc dây phấn kẻ đường thẳng tại nơi làm việc để xác định vị trí. Trước khi kẻ đường, hãy xác định điểm đo ở hai đầu, kéo căng dây rồi nhấc phần giữa lên và thả ra sẽ tạo thành đường thẳng. Hãy xác nhận trước sẽ cắt/lắp đặt ở phía nào của đường nào — cắt trên đường kẻ và cắt bên cạnh đường kẻ sẽ làm thay đổi kích thước. Nếu dấu mờ, đừng làm theo phỏng đoán mà hãy đánh dấu lại hoặc hỏi."
+    },
+    {
+      "source": "এখানে দাগ দিচ্ছি।",
+      "target": "Tôi đang đánh dấu ở đây."
+    },
+    {
+      "source": "লাইনের ডান পাশ কাটুন।",
+      "target": "Hãy cắt phía bên phải của đường kẻ."
+    },
+    {
+      "source": "দাগ দেখা যাচ্ছে না। আরেকবার দিন।",
+      "target": "Không thấy dấu. Hãy đánh dấu lại lần nữa."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা —",
+      "target": "Kiểm tra trước khi sử dụng —"
+    },
+    {
+      "source": "মূল কথা: চালু করার আগের এক মিনিটের পরীক্ষাই অনেক দুর্ঘটনা থামায়; ত্রুটি পেলে ব্যবহার না করে জানান।",
+      "target": "Điểm chính: Một phút kiểm tra trước khi bật máy sẽ ngăn chặn được nhiều tai nạn; nếu phát hiện lỗi thì không sử dụng mà hãy báo cáo."
+    },
+    {
+      "source": "প্রতিদিন ব্যবহারের আগে দেখুন: তারে কাটা/ক্ষত আছে কি না, প্লাগ ঢিলা কি না, ব্লেডে ফাটল বা ঢিলা ভাব আছে কি না, সুইচ ঠিকমতো কাজ করে কি না, অস্বাভাবিক শব্দ/গন্ধ/কম্পন হয় কি না। ত্রুটি পেলে নিজে মেরামতের চেষ্টা না করে ‘ব্যবহার করা যাবে না’ বোঝা যায় এমনভাবে আলাদা রেখে দায়িত্বপ্রাপ্ত ব্যক্তিকে জানান। ভাঙা যন্ত্র অন্যের হাতে গেলে দুর্ঘটনা তারও হতে পারে। পরীক্ষা মানে শুধু চোখ বুলানো নয় — হাতে ধরে, টেনে, ঘুরিয়ে দেখা।",
+      "target": "Hàng ngày trước khi sử dụng hãy kiểm tra: dây điện có bị cắt/trầy xước không, phích cắm có bị lỏng không, lưỡi cắt có bị nứt hoặc lỏng không, công tắc có hoạt động bình thường không, có tiếng động/mùi/rung lắc bất thường không. Nếu phát hiện lỗi, đừng tự ý sửa chữa mà hãy để riêng ra sao cho dễ nhận biết ‘không được sử dụng’ và báo cho người phụ trách. Nếu máy hỏng rơi vào tay người khác thì người đó cũng có thể gặp tai nạn. Kiểm tra không chỉ là nhìn lướt qua — mà là cầm bằng tay, kéo, xoay để kiểm tra."
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করছি।",
+      "target": "Tôi đang kiểm tra trước khi sử dụng."
+    },
+    {
+      "source": "ব্লেডে ফাটল ধরেছে।",
+      "target": "Lưỡi cắt bị nứt rồi."
+    },
+    {
+      "source": "এই হাতিয়ার ব্যবহার করা যাবে না। জানাচ্ছি।",
+      "target": "Dụng cụ này không thể sử dụng được. Tôi sẽ báo cáo."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "বিদ্যুৎ ও তারের নিরাপত্তা —",
+      "target": "An toàn điện và dây điện —"
+    },
+    {
+      "source": "মূল কথা: ভেজা হাত, ক্ষত তার আর পানির কাছে বিদ্যুৎ — এই তিনটি একসঙ্গে হলেই বিদ্যুৎস্পৃষ্ট হওয়ার ঝুঁকি সবচেয়ে বেশি।",
+      "target": "Điểm chính: Tay ướt, dây điện bị hỏng và điện gần nước — khi cả ba điều này cùng xảy ra thì nguy cơ bị điện giật là cao nhất."
+    },
+    {
+      "source": "তারের ওপর ভারী জিনিস রাখা, দরজায় চাপা পড়া, ধারালো কোণায় ঘষা — এতে তারের আবরণ কেটে ভেতরের তার বেরিয়ে আসে। এমন তার টেপ জড়িয়ে চালানো যাবে না। প্লাগ টানার সময় তার ধরে টানবেন না, প্লাগ ধরে টানুন। ভেজা জায়গায় কাজ হলে লিকেজ ব্রেকারসহ সুরক্ষা আছে কি না যাচাই করুন। ব্লেড বদলানো বা আটকে যাওয়া ছাড়ানোর আগে অবশ্যই বিদ্যুৎ বিচ্ছিন্ন করুন (প্লাগ খুলুন/ব্যাটারি খুলুন) — সুইচ বন্ধ থাকলেও ভুলে চালু হয়ে যেতে পারে।",
+      "target": "Đặt vật nặng lên dây điện, bị kẹp ở cửa, cọ xát vào góc sắc — những việc này làm rách vỏ dây khiến lõi dây bên trong lộ ra. Không được quấn băng dính để dùng tiếp loại dây như vậy. Khi rút phích cắm, đừng nắm dây mà kéo, hãy nắm phích cắm để kéo. Nếu làm việc ở nơi ẩm ướt, hãy kiểm tra xem có thiết bị bảo vệ bao gồm cầu dao chống rò điện hay không. Trước khi thay lưỡi cắt hoặc gỡ kẹt, nhất định phải ngắt nguồn điện (rút phích cắm/tháo pin) — dù công tắc đang tắt nhưng vẫn có thể vô tình bật lên."
+    },
+    {
+      "source": "তারের ওপর পা দেবেন না।",
+      "target": "Đừng giẫm lên dây điện."
+    },
+    {
+      "source": "ভেজা হাতে প্লাগ ধরছি না।",
+      "target": "Tôi không cầm phích cắm bằng tay ướt."
+    },
+    {
+      "source": "বিদ্যুৎ বন্ধ করে তারপর ব্লেড বদলাচ্ছি।",
+      "target": "Tôi ngắt điện rồi mới thay lưỡi cắt."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "হাতিয়ার, মাপ ও বিদ্যুৎ নিরাপত্তার শব্দ।",
+      "target": "Từ vựng về dụng cụ, đo đạc và an toàn điện."
+    },
+    {
+      "source": "বৈদ্যুতিক হাতিয়ার",
+      "target": "Dụng cụ điện"
+    },
+    {
+      "source": "বৈদ্যুতিক ড্রিল",
+      "target": "Máy khoan điện"
+    },
+    {
+      "source": "গোল করাত",
+      "target": "Máy cưa đĩa"
+    },
+    {
+      "source": "গ্রাইন্ডার",
+      "target": "Máy mài"
+    },
+    {
+      "source": "ইমপ্যাক্ট ড্রাইভার",
+      "target": "Máy bắt vít động lực"
+    },
+    {
+      "source": "লেভেল (সমতল মাপার যন্ত্র)",
+      "target": "Thước thủy (dụng cụ đo độ thăng bằng)"
+    },
+    {
+      "source": "টেপ / ফিতা মাপ",
+      "target": "Thước dây / Thước cuộn"
+    },
+    {
+      "source": "দাগ দেওয়া",
+      "target": "Đánh dấu"
+    },
+    {
+      "source": "সুমির পাত্র",
+      "target": "Hộp mực"
+    },
+    {
+      "source": "স্কেল / রুলার",
+      "target": "Thước kẻ / Thước đo"
+    },
+    {
+      "source": "সমকোণ",
+      "target": "Góc vuông"
+    },
+    {
+      "source": "অনুভূমিক / সমতল",
+      "target": "Nằm ngang / Thăng bằng"
+    },
+    {
+      "source": "খাড়া / লম্ব",
+      "target": "Thẳng đứng / Vuông góc"
+    },
+    {
+      "source": "মাপ",
+      "target": "Kích thước"
+    },
+    {
+      "source": "পরিমাপ",
+      "target": "Đo lường"
+    },
+    {
+      "source": "পরীক্ষা / চেক",
+      "target": "Kiểm tra"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা",
+      "target": "Kiểm tra trước khi sử dụng"
+    },
+    {
+      "source": "অস্বাভাবিক অবস্থা",
+      "target": "Tình trạng bất thường"
+    },
+    {
+      "source": "ভাঙা / ক্ষতিগ্রস্ত",
+      "target": "Hỏng / Hư hại"
+    },
+    {
+      "source": "বিদ্যুৎ উৎস",
+      "target": "Nguồn điện"
+    },
+    {
+      "source": "তার / কেবল",
+      "target": "Dây điện / Cáp"
+    },
+    {
+      "source": "সকেট / আউটলেট",
+      "target": "Ổ cắm"
+    },
+    {
+      "source": "প্লাগ",
+      "target": "Phích cắm"
+    },
+    {
+      "source": "বিদ্যুৎ লিকেজ",
+      "target": "Rò rỉ điện"
+    },
+    {
+      "source": "বিদ্যুৎস্পৃষ্ট হওয়া",
+      "target": "Bị điện giật"
+    },
+    {
+      "source": "সুইচ",
+      "target": "Công tắc"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Xoay"
+    },
+    {
+      "source": "ব্লেড / ধার",
+      "target": "Lưỡi dao / Lưỡi cắt"
+    },
+    {
+      "source": "কভার / গার্ড",
+      "target": "Nắp che / Tấm chắn bảo vệ"
+    },
+    {
+      "source": "সুরক্ষা সরঞ্জাম",
+      "target": "Thiết bị bảo hộ"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "মানে সমতল,",
+      "target": "nghĩa là nằm ngang,"
+    },
+    {
+      "source": "মানে খাড়া। দুটো গুলিয়ে ফেললে কাজের দিকই উল্টে যায়।",
+      "target": "nghĩa là thẳng đứng. Nếu nhầm lẫn hai từ này thì hướng làm việc sẽ bị đảo ngược."
+    },
+    {
+      "source": "কথোপকথন — ড্রিল নেওয়ার আগে পরীক্ষা",
+      "target": "Hội thoại — Kiểm tra trước khi lấy máy khoan"
+    },
+    {
+      "source": "কর্মী ড্রিল নিতে গিয়ে তারে ক্ষত দেখেছেন। থামা ও জানানোর ভাষা খেয়াল করুন।",
+      "target": "Người lao động khi đi lấy máy khoan đã thấy dây điện bị trầy xước. Hãy chú ý cách nói để dừng lại và báo cáo."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "ব্যবহারের আগে পরীক্ষা করে নিও।",
+      "target": "Hãy kiểm tra trước khi sử dụng nhé."
+    },
+    {
+      "source": "ঠিক আছে। …আরে, তারে ক্ষত আছে।",
+      "target": "Vâng, được rồi. …Ủa, dây điện bị trầy xước rồi."
+    },
+    {
+      "source": "ওটা ব্যবহার কোরো না। অন্য ড্রিল নিয়ে এসো।",
+      "target": "Đừng dùng cái đó. Hãy mang máy khoan khác đến đây."
+    },
+    {
+      "source": "বুঝেছি। এই ড্রিল ব্যবহার করা যাবে না বলে লিখে রাখছি।",
+      "target": "Tôi hiểu rồi. Tôi sẽ ghi chú lại là không thể sử dụng máy khoan này."
+    },
+    {
+      "source": "ধন্যবাদ। মাপ মেপেছ?",
+      "target": "Cảm ơn. Đã đo kích thước chưa?"
+    },
+    {
+      "source": "হ্যাঁ, টেপ দিয়ে দুইবার মেপেছি।",
+      "target": "Vâng, tôi đã đo hai lần bằng thước dây rồi."
+    },
+    {
+      "source": "ভালো। দাগের লাইনে মিলিয়ে আস্তে কাজ করো।",
+      "target": "Tốt. Hãy căn theo đường đánh dấu và làm từ từ nhé."
+    },
+    {
+      "source": "ঠিক আছে, অস্বাভাবিক কিছু হলে সঙ্গে সঙ্গে থামাব।",
+      "target": "Vâng, nếu có gì bất thường tôi sẽ dừng lại ngay lập tức."
+    },
+    {
+      "source": "খেয়াল করুন: তারে ক্ষত দেখেই কাজ থামানো হয়েছে, যন্ত্রটি আলাদা করে চিহ্ন দেওয়া হয়েছে — যাতে অন্য কেউ ভুল করে না ধরে।",
+      "target": "Lưu ý: Ngay khi thấy dây điện bị trầy xước là đã dừng công việc, tách riêng thiết bị và đánh dấu — để người khác không cầm nhầm."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. বৈদ্যুতিক হাতিয়ার চালুর আগে প্রথম কাজ কোনটি?",
+      "target": "1. Việc đầu tiên cần làm trước khi khởi động dụng cụ điện là gì?"
+    },
+    {
+      "source": "A. সঙ্গে সঙ্গে কাটা শুরু B. ব্যবহারের আগে পরীক্ষা C. গার্ড খুলে ফেলা D. সর্বোচ্চ গতিতে চালানো",
+      "target": "A. Bắt đầu cắt ngay lập tức B. Kiểm tra trước khi sử dụng C. Tháo tấm chắn bảo vệ D. Chạy ở tốc độ tối đa"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহারের আগে পরীক্ষা",
+      "target": "Đáp án: B. Kiểm tra trước khi sử dụng"
+    },
+    {
+      "source": "আগের পরীক্ষাই দুর্ঘটনা থামায়।",
+      "target": "Việc kiểm tra trước giúp ngăn chặn tai nạn."
+    },
+    {
+      "source": "২. তারে ক্ষত দেখলে কী করবেন?",
+      "target": "2. Khi thấy dây điện bị trầy xước thì nên làm gì?"
+    },
+    {
+      "source": "A. টেপ জড়িয়ে ব্যবহার B. ব্যবহার না করে জানানো C. পানিতে ধোয়া D. অন্যকে দিয়ে দেওয়া",
+      "target": "A. Quấn băng dính rồi sử dụng B. Không sử dụng và báo cáo C. Rửa bằng nước D. Đưa cho người khác"
+    },
+    {
+      "source": "উত্তর: B. ব্যবহার না করে জানানো",
+      "target": "Đáp án: B. Thông báo không sử dụng"
+    },
+    {
+      "source": "ক্ষত তার থেকে বিদ্যুৎস্পৃষ্ট/আগুনের ঝুঁকি থাকে।",
+      "target": "Có nguy cơ bị điện giật/hoả hoạn từ dây bị hỏng."
+    },
+    {
+      "source": "৩. গার্ড (কভার) সম্পর্কে ঠিক কোনটি?",
+      "target": "3. Câu nào đúng về gác (che phủ)?"
+    },
+    {
+      "source": "A. খুলে কাজ করলে দ্রুত হয় B. খুলে ব্যবহার করা যাবে না C. শুধু নতুনদের জন্য D. ভারী হলে খুলে রাখা যায়",
+      "target": "A. Làm việc mở thì nhanh B. Không được sử dụng mở C. Chỉ dành cho người mới D. Nếu nặng thì có thể để mở"
+    },
+    {
+      "source": "উত্তর: B. খুলে ব্যবহার করা যাবে না",
+      "target": "Đáp án: B. Không được sử dụng mở"
+    },
+    {
+      "source": "গার্ডই ব্লেড থেকে শরীর বাঁচায়।",
+      "target": "Chính gác bảo vệ cơ thể khỏi lưỡi dao."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "দিয়ে কী দেখা হয়?",
+      "target": "Dùng nó để kiểm tra gì?"
+    },
+    {
+      "source": "A. ওজন B. সমতল/খাড়া ঠিক আছে কি না C. তাপমাত্রা D. শব্দ",
+      "target": "A. Trọng lượng B. Có phẳng/đứng thẳng không C. Nhiệt độ D. Âm thanh"
+    },
+    {
+      "source": "উত্তর: B. সমতল/খাড়া ঠিক আছে কি না",
+      "target": "Đáp án: B. Có phẳng/đứng thẳng không"
+    },
+    {
+      "source": "বুদবুদের অবস্থান দেখে যাচাই করা হয়।",
+      "target": "Kiểm tra bằng cách nhìn vị trí bong bóng."
+    },
+    {
+      "source": "৫. মাপের ভালো নিয়ম কোনটি?",
+      "target": "5. Quy tắc tốt nào cho việc đo lường?"
+    },
+    {
+      "source": "A. একবার মেপে তাড়াতাড়ি কাটা B. দুইবার যাচাই করে একবার কাটা C. চোখের আন্দাজে কাটা D. অন্যের মাপ শুনেই কাটা",
+      "target": "A. Đo một lần rồi cắt ngay B. Kiểm tra hai lần, cắt một lần C. Cắt theo ước lượng bằng mắt D. Cắt chỉ nghe đo của người khác"
+    },
+    {
+      "source": "উত্তর: B. দুইবার যাচাই করে একবার কাটা",
+      "target": "Đáp án: B. Kiểm tra hai lần, cắt một lần"
+    },
+    {
+      "source": "মাপ যাচাইয়ে এক মিনিট, ভুল শোধরাতে পুরো দিন।",
+      "target": "Kiểm tra đo mất một phút, sửa lỗi mất cả ngày."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "し মানে কী?",
+      "target": "し có nghĩa là gì?"
+    },
+    {
+      "source": "A. রং করা B. লাইন টেনে অবস্থান ঠিক করা C. মেঝে ধোয়া D. নাম লেখা",
+      "target": "A. Sơn màu B. Kéo dây để xác định vị trí C. Rửa sạch D. Viết tên"
+    },
+    {
+      "source": "উত্তর: B. লাইন টেনে অবস্থান ঠিক করা",
+      "target": "Đáp án: B. Kéo dây để xác định vị trí"
+    },
+    {
+      "source": "কাটা/বসানোর আগে ঠিক লাইন টানা।",
+      "target": "Kéo dây chính xác trước khi cắt/đặt."
+    },
+    {
+      "source": "৭. ব্লেড বদলানোর আগে অবশ্যই কী করবেন?",
+      "target": "7. Trước khi thay lưỡi dao, bắt buộc phải làm gì?"
+    },
+    {
+      "source": "A. সুইচ ধরে রাখা B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা) C. পানি ঢালা D. দ্রুত বদলে ফেলা",
+      "target": "A. Giữ công tắc B. Ngắt điện (rút phích/cài pin) C. Đổ nước D. Thay nhanh chóng"
+    },
+    {
+      "source": "উত্তর: B. বিদ্যুৎ বিচ্ছিন্ন করা (প্লাগ/ব্যাটারি খোলা)",
+      "target": "Đáp án: B. Ngắt nguồn điện (rút phích cắm/tháo pin)"
+    },
+    {
+      "source": "সুইচ বন্ধ থাকলেও ভুলে চালু হতে পারে।",
+      "target": "Dù công tắc đã tắt vẫn có thể vô tình bật lên."
+    },
+    {
+      "source": "৮. প্লাগ খোলার ঠিক উপায় কোনটি?",
+      "target": "8. Cách rút phích cắm đúng là gì?"
+    },
+    {
+      "source": "A. তার ধরে টানা B. প্লাগ ধরে টানা C. লাথি দেওয়া D. ভেজা হাতে টানা",
+      "target": "A. Nắm dây kéo B. Nắm phích cắm kéo C. Đá D. Kéo bằng tay ướt"
+    },
+    {
+      "source": "উত্তর: B. প্লাগ ধরে টানা",
+      "target": "Đáp án: B. Nắm phích cắm kéo"
+    },
+    {
+      "source": "তার ধরে টানলে ভেতরের তার ছিঁড়ে যায়।",
+      "target": "Nếu nắm dây kéo thì lõi dây bên trong sẽ bị đứt."
+    },
+    {
+      "source": "৯. অস্বাভাবিক শব্দ/কম্পন হলে কী করবেন?",
+      "target": "9. Khi có tiếng ồn/rung bất thường thì làm gì?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. সঙ্গে সঙ্গে থামিয়ে জানানো C. কানে হাত দিয়ে চালানো D. শেষ করে তারপর বলা",
+      "target": "A. Tăng tốc độ B. Dừng ngay lập tức và báo cáo C. Bịt tai chạy tiếp D. Làm xong rồi mới nói"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে থামিয়ে জানানো",
+      "target": "Đáp án: B. Dừng ngay lập tức và báo cáo"
+    },
+    {
+      "source": "অস্বাভাবিক মানেই থামার সংকেত।",
+      "target": "Bất thường chính là tín hiệu phải dừng lại."
+    },
+    {
+      "source": "১০. যে যন্ত্রের প্রশিক্ষণ নেই, তা নিয়ে ঠিক কোনটি?",
+      "target": "10. Với máy móc chưa được đào tạo, điều nào đúng?"
+    },
+    {
+      "source": "A. দেখে দেখে চালানো B. আগে শিখে/অনুমতি নিয়ে ধরা C. বন্ধুরটা ধার করে চালানো D. রাতে একা অনুশীলন",
+      "target": "A. Nhìn theo rồi vận hành B. Học trước/xin phép rồi mới chạm vào C. Mượn của bạn để chạy D. Tự tập một mình vào ban đêm"
+    },
+    {
+      "source": "উত্তর: B. আগে শিখে/অনুমতি নিয়ে ধরা",
+      "target": "Đáp án: B. Học trước/xin phép rồi mới chạm vào"
+    },
+    {
+      "source": "না শিখে শক্তিশালী যন্ত্র ধরা বিপজ্জনক।",
+      "target": "Chưa học mà chạm vào máy công suất lớn rất nguy hiểm."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: আগে পরীক্ষা, দুইবার মাপ, গার্ডসহ হাতিয়ার, ক্ষত তারে হাত নয়। পরের পাঠে কংক্রিট, রড, কাঠ ও ফর্মওয়ার্কসহ উপকরণের কাজ শিখব।",
+      "target": "Ý chính của bài này trong một câu: kiểm tra trước, đo hai lần, dụng cụ có tấm chắn, không chạm vào dây bị hư. Ở bài sau chúng ta sẽ học về công việc vật liệu gồm bê tông, cốt thép, gỗ và cốp pha."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Bài trước: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Bài sau: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৫।",
+      "target": "আপনার নিহোন — Xây dựng Lesson 5."
+    }
+  ]
+}

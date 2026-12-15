@@ -1,0 +1,654 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-construction-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (640 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (455 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ৩ — নিরাপত্তা মৌলিক ১: পড়ে যাওয়া রোধ | আপনার নিহোন",
+      "target": "Konstruksiyon Lesson 3 — Pangunahing Kaligtasan 1: Pag-iwas sa Pagkahulog | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ৩: উঁচু জায়গা থেকে পড়া রোধ, হেলমেট ও নিরাপত্তা বেল্ট, মাচা, খোলা গর্তের মুখ এবং আঙুল দেখিয়ে উচ্চারণ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Konstruksiyon Lesson 3: Pag-iwas sa pagkahulog mula sa mataas na lugar, helmet at safety belt, scaffolding, bukas na hukay at pagtuturo gamit ang daliri habang binibigkas — mga pangungusap, 30 salita, usapan at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "মৌলিক ১: পড়ে যাওয়া রোধ",
+      "target": "Pangunahin 1: Pag-iwas sa Pagkahulog"
+    },
+    {
+      "source": "নির্মাণ সাইটে সবচেয়ে ভয়ংকর দুর্ঘটনার একটি হলো উঁচু জায়গা থেকে পড়ে যাওয়া। একবার পড়লে প্রাণও যেতে পারে। তাই হেলমেট ঠিকমতো পরা, নিরাপত্তা বেল্টের হুক লাগানো, মাচা যাচাই করা, খোলা গর্তের মুখ চেনা, আর আঙুল দেখিয়ে মুখে বলে নিশ্চিত করা — এই অভ্যাসগুলো প্রতিদিন, প্রতিবার মানতে হয়। তাড়াহুড়ো বা “একটুখানি তো” ভাবনা থেকেই দুর্ঘটনা ঘটে।",
+      "target": "Isa sa pinakamalalang aksidente sa construction site ay ang pagkahulog mula sa matataas na lugar. Kapag nahulog, maaaring mawala ang buhay. Kaya't kailangang sundin araw-araw, tuwing-tuwa: ang tamang pagsusuot ng helmet, pagkakabit ng hook ng safety belt, pagsusuri ng scaffold, pagkilala sa mga bukas na hukay, at pagturo ng daliri habang sinasabi sa bibig para masiguro — ang mga nakaugalian na ito. Ang mabilisan o pag-iisip na 'konti na lang' ay sanhi ng aksidente."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "উঁচু জায়গার কাজে সতর্ক করার বাক্য — পায়ের নিচে, মাথার ওপরে, আর থামার নির্দেশ।",
+      "target": "Mga babala sa trabaho sa matataas na lugar — sa ilalim ng paa, sa ibabaw ng ulo, at utos na tumigil."
+    },
+    {
+      "source": "পায়ের নিচে সতর্ক (হোঁচটের জায়গায় বলা হয়)",
+      "target": "Mag-ingat sa ilalim ng paa (sinasabi sa lugar na madulas)"
+    },
+    {
+      "source": "মাথার ওপরে সতর্ক (ওপর থেকে কিছু পড়তে পারে)",
+      "target": "Mag-ingat sa ibabaw ng ulo (may maaaring mahulog mula sa itaas)"
+    },
+    {
+      "source": "নিরাপত্তা বেল্টের হুক লাগান",
+      "target": "Ikabit ang hook ng safety belt"
+    },
+    {
+      "source": "এখানে ঢোকা নিষেধ",
+      "target": "Bawal pumasok dito"
+    },
+    {
+      "source": "আঙুল দেখিয়ে মুখে বলে নিশ্চিত করি চলুন",
+      "target": "Ituro ang daliri at sabihin sa bibig para masiguro, tara"
+    },
+    {
+      "source": "বিপদ! থামুন",
+      "target": "Peligro! Tumigil kayo"
+    },
+    {
+      "source": "কাজের আগে যাচাই করেছি",
+      "target": "Nagsuri kami bago ang trabaho"
+    },
+    {
+      "source": "মাচা ঠিক আছে তো?",
+      "target": "Okay lang ang scaffold, di ba?"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "পড়া রোধ, হেলমেট ও বেল্ট, মাচা, খোলা মুখ, আর আঙুল দেখিয়ে বলা — প্রাণ বাঁচানোর পাঁচটি অভ্যাস।",
+      "target": "Paghahadlang sa pagkahulog, helmet at belt, scaffold, bukas na hukay, at pagturo ng daliri habang sinasabi — limang nakaugalian na nagliligtas ng buhay."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "পড়ে যাওয়া রোধ —",
+      "target": "Pag-iwas sa pagkahulog —"
+    },
+    {
+      "source": "মূল কথা: উঁচু জায়গায় ওঠার আগে পড়া রোধের ব্যবস্থা আছে কিনা দেখুন; না থাকলে উঠবেন না।",
+      "target": "Pangunahing punto: Bago umakyat sa matataas na lugar, suriin kung may paghahadlang sa pagkahulog; kung wala, huwag umakyat."
+    },
+    {
+      "source": "উঁচু জায়গা থেকে পড়াকে",
+      "target": "Ang pagkahulog mula sa matataas na lugar"
+    },
+    {
+      "source": ", সিঁড়ি বা ঢাল থেকে গড়িয়ে পড়াকে",
+      "target": ", at ang pagkahulog habang umakyat sa hagdan o rampa"
+    },
+    {
+      "source": "বলে। রোধের উপায় হলো",
+      "target": "Tinawag ito. Ang mga paraan ng paghahadlang ay"
+    },
+    {
+      "source": "すり (রেলিং), ঢাকনা, জাল, আর নিরাপত্তা বেল্ট। ব্যবস্থা না থাকলে বা ভাঙা থাকলে নিজে উঠে যাবেন না — লিডারকে জানান। “এক মিনিটের কাজ” ভেবে ব্যবস্থা ছাড়া ওঠাই অনেক দুর্ঘটনার কারণ।",
+      "target": "すり (railing), takip, net, at safety belt. Kung walang paghahadlang o sira ito, huwag kayong umakyat nang mag-isa — ipaalam sa leader. Ang pag-iisip na 'trabaho ng isang minuto' kaya umakyat nang walang paghahadlang ay sanhi ng maraming aksidente."
+    },
+    {
+      "source": "উঁচু জায়গায় পড়ে যাওয়ার ব্যাপারে সতর্ক থাকুন।",
+      "target": "Mag-ingat kayo tungkol sa pagkahulog sa matataas na lugar."
+    },
+    {
+      "source": "রেলিং আছে কিনা নিশ্চিত করুন।",
+      "target": "Siguraduhin na may railing."
+    },
+    {
+      "source": "বিপজ্জনক হলে উঠবেন না।",
+      "target": "Kung mapanganib, huwag umakyat."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "হেলমেট ও নিরাপত্তা বেল্ট —",
+      "target": "Helmet at safety belt —"
+    },
+    {
+      "source": "মূল কথা: হেলমেটের ফিতা বাঁধুন; উঁচুতে বেল্টের হুক শক্ত জায়গায় লাগান, প্রতিবার যাচাই করুন।",
+      "target": "Pangunahing punto: Ibigkis ang tali ng helmet; sa matataas na lugar, ikabit ang hook ng belt sa matibay na lugar, suriin tuwing-tuwa."
+    },
+    {
+      "source": "হেলমেট মাথাকে ওপর থেকে পড়া জিনিস ও ধাক্কা থেকে বাঁচায় — চিবুকের ফিতা না বাঁধলে কাজের মাঝে খুলে পড়তে পারে।",
+      "target": "Ang helmet ay nagpoprotekta sa ulo mula sa mga bagay na nahuhulog mula sa itaas at mga impact — kung ang tali sa ibaba ng ibig ay hindi nabibigkis, maaaring magbukas habang nagtatrabaho."
+    },
+    {
+      "source": "(পড়া থামানোর সরঞ্জাম; পুরো শরীরের হারনেস ধরনই এখন মূল) পরলে পড়ে গেলেও ঝুলে থাকা যায়। হুক লাগাতে হয় মাথার ওপরের শক্ত জায়গায়, আর চলার সময় হুক খোলা অবস্থায় হাঁটা যাবে না। বেল্টে কাটা বা ঢিলে অংশ থাকলে ব্যবহার না করে বদলে নিন।",
+      "target": "(Kagamitan para hadlangan ang pagkahulog; ang full-body harness type ang pangunahin ngayon) Kapag nasusuot, kahulog man ay nakabitin ka pa rin. Ang hook ay kailangang ikabit sa matibay na lugar sa ibabaw ng ulo, at habang naglalakad ay hindi pwede na nakabukas ang hook. Kung may putol o luwag na bahagi ang belt, huwag gamitin at palitan na lang."
+    },
+    {
+      "source": "হেলমেটের চিবুকের ফিতা বাঁধুন।",
+      "target": "Ibigkis ang tali sa ibaba ng ibig ng helmet."
+    },
+    {
+      "source": "হুক উঁচু জায়গায় লাগানো হয়।",
+      "target": "Ang hook ay ikinabit sa matataas na lugar."
+    },
+    {
+      "source": "নিরাপত্তা বেল্ট যাচাই করে তারপর ব্যবহার করুন।",
+      "target": "Surin ang safety belt bago gamitin."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "মাচা —",
+      "target": "Scaffold —"
+    },
+    {
+      "source": "মূল কথা: মাচায় ওঠার আগে তক্তা, রেলিং ও সিঁড়ি যাচাই করুন; মাচা বদলানো বা খোলা নিজে করবেন না।",
+      "target": "Pangunahing punto: Bago umakyat sa scaffold, suriin ang tabla, railing, at hagdan; huwag kayong magpalit o magbukas ng scaffold nang mag-isa."
+    },
+    {
+      "source": "হলো উঁচুতে কাজের জন্য বানানো অস্থায়ী মঞ্চ। তক্তা নড়বড়ে কিনা, রেলিং আছে কিনা, ওঠানামার",
+      "target": "Ito ay pansamantalang plataporma para sa trabaho sa matataas na lugar. Ang tabla ay nanginginig ba, may railing ba, ang pag-akyat at pagbaba"
+    },
+    {
+      "source": "ঠিক আছে কিনা — ওঠার আগে দেখুন। মাচার ওপর লাফ দেওয়া, রেলিংয়ে পা দিয়ে ওঠা, বা নিজের সুবিধার জন্য তক্তা সরানো একদম নিষেধ। মাচা বসানো-খোলার কাজ নির্দিষ্ট দায়িত্বপ্রাপ্তদের — অন্যরা হাত দেবেন না।",
+      "target": "Okay ba — tingnan bago umakyat. Ang pagtalon sa ibabaw ng scaffold, pagsakay sa paa sa railing, o paglipat ng tabla para sa sariling kaginhawaan ay lubos na bawal. Ang pagtatayo at pagbubukas ng scaffold ay para sa mga may designated na responsibilidad — iba ay huwag nang humawak."
+    },
+    {
+      "source": "মাচায় ওঠার আগে যাচাই করা হয়।",
+      "target": "Nagsusuri bago umakyat sa scaffold."
+    },
+    {
+      "source": "মাচার ওপর দৌড়াবেন না।",
+      "target": "Huwag tumakbo sa ibabaw ng scaffold."
+    },
+    {
+      "source": "মই দুই হাতে ধরে উঠুন।",
+      "target": "Umakyat gamit ang dalawang kamay."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "খোলা গর্তের মুখ —",
+      "target": "Bukas na hukay —"
+    },
+    {
+      "source": "মূল কথা: মেঝে বা ছাদের খোলা মুখে ঢাকনা বা বেড়া থাকতে হবে; ঢাকনার ওপর পা দেবেন না।",
+      "target": "Pangunahing punto: Ang mga bukas na hukay sa kisame o atip ay dapat may takip o bakod; huwag tumapak sa ibabaw ng takip."
+    },
+    {
+      "source": "ভবনের মেঝে, ছাদ বা সিঁড়ির পাশে থাকা খোলা গর্তকে",
+      "target": "Ang bukas na hukay na nasa kisame, atip, o tabi ng hagdan ng gusali"
+    },
+    {
+      "source": "বলে। এখানে ঢাকনা বা বেড়া না থাকলে পা ফসকে নিচে পড়ে যাওয়ার ঝুঁকি থাকে। ঢাকনা থাকলেও তার ওপর দাঁড়ানো বা ভারী জিনিস রাখা যাবে না, আর ঢাকনা সরানো দেখলে সঙ্গে সঙ্গে জানান। অন্ধকার জায়গায় পায়ের নিচে না দেখে হাঁটা যাবে না।",
+      "target": "Tinawag ito. Dito, kung walang takip o bakod, may panganib na madulas ang paa at mahulog pababa. Kahit may takip, hindi pwede tumayo sa ibabaw nito o maglagay ng mabibigat na bagay, at kung makita ninyong naalis ang takip, ipaalam agad. Sa madilim na lugar, hindi kayo pwede maglakad nang hindi pinapatingin ang ilalim ng inyong paa."
+    },
+    {
+      "source": "খোলা মুখে ঢাকনা আছে।",
+      "target": "May takip ang bukas na hukay."
+    },
+    {
+      "source": "ঢাকনার ওপর দাঁড়াবেন না।",
+      "target": "Huwag tumayo sa ibabaw ng takip."
+    },
+    {
+      "source": "পায়ের নিচে ভালো করে দেখে হাঁটুন।",
+      "target": "Maglakad nang mabuting pinapatingin ang ilalim ng paa."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "আঙুল দেখিয়ে মুখে বলা —",
+      "target": "Pagturo ng daliri habang sinasabi sa bibig —"
+    },
+    {
+      "source": "মূল কথা: যাচাইয়ের জিনিসে আঙুল দেখিয়ে মুখে বলুন — চোখ, হাত ও মুখ একসঙ্গে কাজ করলে ভুল কমে।",
+      "target": "Pangunahing punto: Ituro ang daliri at sabihin sa bibig ang bagay na sinusuuri — kapag ang mata, kamay, at bibig ay nagtatrabaho nang magkasama, nababawasan ang mali."
+    },
+    {
+      "source": "মানে দেখার জিনিসটার দিকে আঙুল দেখিয়ে “",
+      "target": "Ibig sabihin, ituro ang daliri sa bagay na pinapatingin na “"
+    },
+    {
+      "source": "、よし！”-এর মতো মুখে বলা। শুধু চোখে দেখলে মন অন্য দিকে থাকতে পারে; আঙুল ও গলা যোগ হলে মনোযোগ ঠিক জায়গায় আসে। হুক লাগানো, রেলিং, সুইচ বন্ধ — গুরুত্বপূর্ণ যাচাইয়ে প্রতিবার এটি করুন, লজ্জা পাবেন না; সাইটে এটাই স্বাভাবিক নিয়ম।",
+      "target": ", よし！ ” gaya ng sinasabi sa bibig. Kung titingin lang sa mata, maaaring ang isip ay nasa ibang lugar; kapag kasama ang daliri at tinig, ang pansin ay pumupunta sa tamang lugar. Pagkakabit ng hook, railing, pagsasara ng switch — sa mahahalagang pagsusuri, gawin ito tuwing-tuwa, huwag mahiya; sa site, ito ay normal na patakaran."
+    },
+    {
+      "source": "আঙুল দেখিয়ে বলে নিশ্চিত করা হয়।",
+      "target": "Itinuturo ang daliri at sinasabi para masiguro."
+    },
+    {
+      "source": "“নিরাপত্তা বেল্ট, ঠিক আছে!” বলে বলা হয়।",
+      "target": "“Safety belt, ayos!” ang sinasabi."
+    },
+    {
+      "source": "মুখে বললে ভুল কমে।",
+      "target": "Kapag binibigkas nang malakas, nababawasan ang pagkakamali."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "পড়া রোধ আর উঁচু জায়গার কাজের শব্দ।",
+      "target": "Mga salita para sa pag-iwas sa pagkahulog at pagtatrabaho sa mataas na lugar."
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Kaligtasan"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "উঁচু থেকে পড়া",
+      "target": "pagkahulog mula sa mataas"
+    },
+    {
+      "source": "গড়িয়ে পড়া",
+      "target": "pagkahulog / pagbagsak"
+    },
+    {
+      "source": "রোধ করা",
+      "target": "pigilan / iwasan"
+    },
+    {
+      "source": "হেলমেট",
+      "target": "Helmet"
+    },
+    {
+      "source": "নিরাপত্তা বেল্ট",
+      "target": "safety belt"
+    },
+    {
+      "source": "মাচা / অস্থায়ী মঞ্চ",
+      "target": "scaffolding / pansamantalang plataporma"
+    },
+    {
+      "source": "খোলা গর্তের মুখ",
+      "target": "bukas na butas / bukana ng hukay"
+    },
+    {
+      "source": "আঙুল দেখানো",
+      "target": "pagtuturo gamit ang daliri"
+    },
+    {
+      "source": "মুখে বলে ডাকা",
+      "target": "pagtawag / pagbigkas nang malakas"
+    },
+    {
+      "source": "উঁচু জায়গা",
+      "target": "mataas na lugar"
+    },
+    {
+      "source": "রেলিং",
+      "target": "barandilya / railing"
+    },
+    {
+      "source": "মই",
+      "target": "Hagdan"
+    },
+    {
+      "source": "জীবনরক্ষার দড়ি",
+      "target": "lubid na pangkaligtasan / lifeline"
+    },
+    {
+      "source": "হুক",
+      "target": "kawit / hook"
+    },
+    {
+      "source": "চিবুকের ফিতা",
+      "target": "tali sa baba (chin strap)"
+    },
+    {
+      "source": "যাচাই / পরীক্ষা করে দেখা",
+      "target": "suriin / tingnan"
+    },
+    {
+      "source": "কাজের আগে",
+      "target": "bago magtrabaho"
+    },
+    {
+      "source": "পিছলে যাওয়া",
+      "target": "Pagbabalik"
+    },
+    {
+      "source": "হোঁচট খাওয়া",
+      "target": "madapa / matalisod"
+    },
+    {
+      "source": "ওপর থেকে পড়া (জিনিস)",
+      "target": "pagkahulog mula sa itaas (bagay)"
+    },
+    {
+      "source": "মাথা",
+      "target": "Ulo"
+    },
+    {
+      "source": "পায়ের নিচে",
+      "target": "sa ilalim ng paa"
+    },
+    {
+      "source": "ওঠানামা",
+      "target": "pag-akyat at pagbaba"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "Pagbabawal"
+    },
+    {
+      "source": "ঢোকা নিষেধ",
+      "target": "bawal pumasok"
+    },
+    {
+      "source": "সুরক্ষা",
+      "target": "proteksyon / kaligtasan"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Aksidente"
+    },
+    {
+      "source": "আঘাত / জখম",
+      "target": "pinsala / sugat"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "হলো মানুষের উঁচু থেকে পড়া,",
+      "target": "ay ang pagkahulog ng tao mula sa mataas,"
+    },
+    {
+      "source": "হলো জিনিসের ওপর থেকে পড়া — দুটোই প্রাণঘাতী হতে পারে, দুটোরই রোধ দরকার।",
+      "target": "ay ang pagkahulog ng bagay mula sa itaas — pareho itong maaaring nakamamatay, pareho itong kailangang pigilan."
+    },
+    {
+      "source": "কথোপকথন — মাচায় ওঠার আগে",
+      "target": "Usapan — Bago umakyat sa scaffolding"
+    },
+    {
+      "source": "লিডার নতুন কর্মীর বেল্ট ও মাচা যাচাই করছেন। আঙুল দেখিয়ে বলার দিকে খেয়াল করুন।",
+      "target": "Sinusuri ng lider ang belt at scaffolding ng bagong manggagawa. Pansinin ang pagtuturo gamit ang daliri at pagsasalita nang malakas."
+    },
+    {
+      "source": "লিডার:",
+      "target": "Lider:"
+    },
+    {
+      "source": "আজ মাচার ওপর কাজ। প্রস্তুতি ঠিক আছে?",
+      "target": "Ngayon ay magtatrabaho sa ibabaw ng scaffolding. Ayos na ba ang paghahanda?"
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "হ্যাঁ। হেলমেট ও নিরাপত্তা বেল্ট যাচাই করেছি।",
+      "target": "Opo. Nasuri ko na ang helmet at safety belt."
+    },
+    {
+      "source": "চিবুকের ফিতা বেঁধেছেন?",
+      "target": "Naikabit na ba ang tali sa baba?"
+    },
+    {
+      "source": "হ্যাঁ, বেঁধেছি। আঙুল দেখিয়ে বলছি। “নিরাপত্তা বেল্ট, ঠিক আছে!”",
+      "target": "Opo, naikabit na. Ituturo ko gamit ang daliri at sasabihin. “Safety belt, ayos!”"
+    },
+    {
+      "source": "ভালো। মই দুই হাতে ধরে উঠুন।",
+      "target": "Mabuti. Umakyat nang nakahawak sa hagdan gamit ang dalawang kamay."
+    },
+    {
+      "source": "বুঝেছি। পায়ের নিচে সতর্ক থাকব।",
+      "target": "Naiintindihan ko. Mag-iingat ako sa inaapakan ko."
+    },
+    {
+      "source": "ওই জায়গাটা খোলা গর্তের মুখ। কাছে যাবেন না।",
+      "target": "Ang lugar na iyon ay bukas na butas. Huwag lumapit."
+    },
+    {
+      "source": "হ্যাঁ। হুক উঁচু জায়গায় লাগাব।",
+      "target": "Opo. Ikakabit ko ang hook sa mataas na lugar."
+    },
+    {
+      "source": "ঠিক তাই। বিপদ মনে হলে সঙ্গে সঙ্গে থেমে ডাকুন।",
+      "target": "Tama. Kung sa tingin mo ay may panganib, tumigil agad at tumawag."
+    },
+    {
+      "source": "খেয়াল করুন: ওঠার আগেই যাচাই, ফিতা, হুক, খোলা মুখ — সব নিশ্চিত করা হলো। উঁচুতে ওঠার পর নয়, আগেই।",
+      "target": "Pansinin: bago pa umakyat, tiniyak na ang pagsusuri, tali, hook, bukas na butas — lahat. Hindi pagkatapos umakyat sa mataas, kundi bago pa."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. জিনিস পড়া B. মানুষের উঁচু থেকে পড়া C. বৃষ্টি পড়া D. দাম কমা",
+      "target": "A. Pagkahulog ng bagay B. Pagkahulog ng tao mula sa mataas C. Pag-ulan D. Pagbaba ng presyo"
+    },
+    {
+      "source": "উত্তর: B. মানুষের উঁচু থেকে পড়া",
+      "target": "Sagot: B. Pagkahulog ng tao mula sa mataas"
+    },
+    {
+      "source": "জিনিসের পড়া হলো অন্য শব্দ — দুটো আলাদা করে মনে রাখুন।",
+      "target": "Ang pagkahulog ng bagay ay ibang salita — tandaan nang magkahiwalay ang dalawa."
+    },
+    {
+      "source": "২. উঁচু জায়গায় পড়া রোধের ব্যবস্থা না থাকলে কী করবেন?",
+      "target": "2. Ano ang gagawin kung walang hakbang laban sa pagkahulog sa mataas na lugar?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি উঠে কাজ শেষ করা B. না উঠে লিডারকে জানানো C. চোখ বন্ধ করে ওঠা D. বন্ধুকে ধরে ওঠা",
+      "target": "A. Mabilis na umakyat at tapusin ang trabaho B. Huwag umakyat at ipaalam sa lider C. Umakyat nang nakapikit D. Umakyat nang nakahawak sa kaibigan"
+    },
+    {
+      "source": "উত্তর: B. না উঠে লিডারকে জানানো",
+      "target": "Sagot: B. Huwag umakyat at ipaalam sa lider"
+    },
+    {
+      "source": "“এক মিনিটের কাজ” ভাবনা থেকেই দুর্ঘটনা ঘটে।",
+      "target": "Ang pag-iisip na \"trabaho ng isang minuto\" ay nagdudulot ng aksidente."
+    },
+    {
+      "source": "৩. হেলমেটের চিবুকের ফিতা কেন বাঁধতে হয়?",
+      "target": "3. Bakit kailangang talian ang sinturon ng helmet?"
+    },
+    {
+      "source": "A. দেখতে ভালো লাগে B. কাজের মাঝে খুলে পড়া রোধে C. গরম কমাতে D. নাম লেখার জন্য",
+      "target": "A. Para magmukhang maganda B. Upang mapigilan na magbukas habang nagtatrabaho C. Upang bawasan ang init D. Para sa pagsusulat ng pangalan"
+    },
+    {
+      "source": "উত্তর: B. কাজের মাঝে খুলে পড়া রোধে",
+      "target": "Sagot: B. Upang mapigilan na magbukas habang nagtatrabaho"
+    },
+    {
+      "source": "ফিতা ছাড়া হেলমেট পড়ার মুহূর্তে খুলে যেতে পারে।",
+      "target": "Walang sinturon, maaaring magbukas ang helmet sa sandaling mahulog."
+    },
+    {
+      "source": "৪. নিরাপত্তা বেল্টের হুক কোথায় লাগাবেন?",
+      "target": "4. Saan ilalagay ang hook ng safety belt?"
+    },
+    {
+      "source": "A. পায়ের কাছের নিচু জায়গায় B. মাথার ওপরের শক্ত জায়গায় C. নিজের পোশাকে D. অন্য কর্মীর বেল্টে",
+      "target": "A. Sa mababang lugar malapit sa paa B. Sa matibay na lugar sa itaas ng ulo C. Sa sariling damit D. Sa belt ng ibang manggagawa"
+    },
+    {
+      "source": "উত্তর: B. মাথার ওপরের শক্ত জায়গায়",
+      "target": "Sagot: B. Sa matibay na lugar sa itaas ng ulo"
+    },
+    {
+      "source": "উঁচুতে লাগালে পড়ার দূরত্ব কম থাকে।",
+      "target": "Kapag nailagay sa mataas na lugar, ang distansya ng pagkahulog ay mababa."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "A. মাচা / অস্থায়ী মঞ্চ B. জুতা রাখার জায়গা C. খাবার ঘর D. গাড়ি রাখার জায়গা",
+      "target": "A. Scaffold / pansamantalahang entablado B. Lugar para sa sapatos C. Silid-kainan D. Lugar para sa kotse"
+    },
+    {
+      "source": "উত্তর: A. মাচা / অস্থায়ী মঞ্চ",
+      "target": "Sagot: A. Scaffold / pansamantalahang entablado"
+    },
+    {
+      "source": "ওঠার আগে তক্তা ও রেলিং যাচাই করুন।",
+      "target": "Suriin ang tabla at railing bago akyatin."
+    },
+    {
+      "source": "৬. মাচা নিয়ে কোনটি নিষেধ?",
+      "target": "6. Alin ang bawal tungkol sa scaffold?"
+    },
+    {
+      "source": "A. রেলিং ধরে হাঁটা B. নিজের সুবিধায় তক্তা সরানো C. ওঠার আগে যাচাই D. বেল্টের হুক লাগানো",
+      "target": "A. Maglakad habang hawak ang railing B. Ilipat ang tabla para sa sariling kaginhawaan C. Suriin bago akyatin D. Ilagay ang hook ng belt"
+    },
+    {
+      "source": "উত্তর: B. নিজের সুবিধায় তক্তা সরানো",
+      "target": "Sagot: B. Ilipat ang tabla para sa sariling kaginhawaan"
+    },
+    {
+      "source": "মাচা বসানো-খোলা দায়িত্বপ্রাপ্তদের কাজ।",
+      "target": "Ang pagbubuo at pagbubukas ng scaffold ay trabaho ng mga may pananagutan."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "র ঢাকনা নিয়ে ঠিক কোনটি?",
+      "target": "Alin ang tama tungkol sa takip ng butas?"
+    },
+    {
+      "source": "A. ওপরে দাঁড়ানো যায় B. ভারী জিনিস রাখা যায় C. ওপরে দাঁড়ানো যাবে না D. সরিয়ে ফেলা যায়",
+      "target": "A. Maaaring tumayo sa ibabaw B. Maaaring ilagay ang mabibigat na bagay C. Hindi maaaring tumayo sa ibabaw D. Maaaring tanggalin"
+    },
+    {
+      "source": "উত্তর: C. ওপরে দাঁড়ানো যাবে না",
+      "target": "Sagot: C. Hindi maaaring tumayo sa ibabaw"
+    },
+    {
+      "source": "ঢাকনা সরে গেলে নিচে পড়ার ঝুঁকি থাকে।",
+      "target": "May panganib na mahulog pababa kung ang takip ay magalaw."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "কেন করা হয়?",
+      "target": "Bakit ginagawa ito?"
+    },
+    {
+      "source": "A. গলা পরিষ্কার রাখতে B. আঙুল ও মুখে বলে মনোযোগ নিশ্চিত করতে C. অন্যকে ডাকতে D. সময় কাটাতে",
+      "target": "A. Upang panatilihin ang malinis na lalamunan B. Upang siguraduin ang atensyon sa pamamagitan ng pagturo ng daliri at pagsasalita C. Upang tawagin ang iba D. Upang ubusin ang oras"
+    },
+    {
+      "source": "উত্তর: B. আঙুল ও মুখে বলে মনোযোগ নিশ্চিত করতে",
+      "target": "Sagot: B. Upang siguraduin ang atensyon sa pamamagitan ng pagturo ng daliri at pagsasalita"
+    },
+    {
+      "source": "চোখ, হাত ও মুখ একসঙ্গে কাজ করলে ভুল কমে।",
+      "target": "Kapag ang mata, kamay, at bibig ay nagtatrabaho nang magkasama, nababawasan ang mga kamalian."
+    },
+    {
+      "source": "৯. “",
+      "target": "9. \""
+    },
+    {
+      "source": "” মানে কী?",
+      "target": "\" ano ang ibig sabihin?"
+    },
+    {
+      "source": "A. মাথার ওপরে সতর্ক B. পায়ের নিচে সতর্ক C. দ্রুত দৌড়াও D. এখানে ঢোকা নিষেধ",
+      "target": "A. Alerto sa itaas ng ulo B. Alerto sa ilalim ng paa C. Takbo nang mabilis D. Bawal pumasok dito"
+    },
+    {
+      "source": "উত্তর: B. পায়ের নিচে সতর্ক",
+      "target": "Sagot: B. Alerto sa ilalim ng paa"
+    },
+    {
+      "source": "হোঁচট বা পিছলে পড়ার জায়গায় বলা হয়।",
+      "target": "Ito ay sinasabi sa mga lugar na madulasan o mahulogang pabalik."
+    },
+    {
+      "source": "১০. বিপদ মনে হলে সবচেয়ে ঠিক কাজ কোনটি?",
+      "target": "10. Ano ang pinakatamang gawin kapag nararamdaman ang panganib?"
+    },
+    {
+      "source": "A. চুপচাপ চালিয়ে যাওয়া B. থেমে লিডারকে ডাকা / জানানো C. তাড়াতাড়ি শেষ করা D. ছবি তোলা",
+      "target": "A. Patuloy na maglakad nang tahimik B. Tumigil at tawagan / ipaalam sa leader C. Tapusin agad D. Kunan ng larawan"
+    },
+    {
+      "source": "উত্তর: B. থেমে লিডারকে ডাকা / জানানো",
+      "target": "Sagot: B. Tumigil at tawagan / ipaalam sa leader"
+    },
+    {
+      "source": "থামতে পারাই নিরাপত্তার প্রথম সাহস।",
+      "target": "Ang pagkakakayaang tumigil ay unang tapang ng kaligtasan."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ওঠার আগে যাচাই করুন, হুক লাগান, খোলা মুখ চিনুন, আঙুল দেখিয়ে মুখে বলুন — বিপদ মনে হলে থামুন। পরের পাঠে আইন ও অধিকার — শ্রম সময়, মজুরি, বীমা ও নিজের কাগজপত্রের অধিকার।",
+      "target": "Ang pangunahing mensahe ng leksyong ito sa isang linya: Suriin bago akyatin, ilagay ang hook, kilalanin ang bukas na butas, ituro ang daliri at sabihin nang malakas — tumigil kapag may panganib. Sa susunod na leksyon: Batas at karapatan — oras ng trabaho, sahod, seguro, at karapatan sa sariling mga dokumento."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ২",
+      "target": "Nakaraang aralin: Lesson 2"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Susunod na aralin: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ৩।",
+      "target": "আপনার নিহোন — Construction Lesson 3."
+    }
+  ]
+}

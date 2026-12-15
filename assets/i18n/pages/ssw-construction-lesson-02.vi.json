@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-construction-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (664 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (431 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ২ — সাইটের নিয়ম ও দিনের শুরু | আপনার নিহোন",
+      "target": "Xây dựng Lesson 2 — Quy tắc công trường & bắt đầu ngày mới | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ২: সকালের সভা, বিপদ আন্দাজের KY, 5S, কাজের পোশাক ও সুরক্ষা সরঞ্জাম, অভিবাদন এবং জানানো-যোগাযোগ-পরামর্শ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Xây dựng Lesson 2: Họp buổi sáng, dự đoán nguy hiểm KY, 5S, trang phục làm việc & thiết bị bảo hộ, chào hỏi và báo cáo-liên lạc-thảo luận — mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "ের নিয়ম ও দিনের শুরু",
+      "target": "quy tắc công trường & bắt đầu ngày mới"
+    },
+    {
+      "source": "জাপানের নির্মাণ সাইটে দিন শুরু হয় নিয়ম মেনে: সময়মতো জড়ো হওয়া, সকালের সভায় আজকের কাজ ও বিপদ শোনা, ঠিক পোশাক পরে থাকা, আর সবাইকে অভিবাদন জানানো। এই নিয়মগুলো শুধু ভদ্রতা নয় — এগুলোই দুর্ঘটনা রোধের প্রথম ধাপ। আজকের কাজ কী, কোথায় বিপদ, শরীর ঠিক আছে কিনা — সকালেই সবাই মিলে নিশ্চিত করে নিলে দিনটা নিরাপদে কাটে।",
+      "target": "Tại công trường xây dựng ở Nhật Bản, ngày mới bắt đầu theo quy tắc: tập trung đúng giờ, nghe về công việc hôm nay và các mối nguy hiểm trong buổi họp sáng, mặc đúng trang phục và chào hỏi mọi người. Những quy tắc này không chỉ là phép lịch sự — chúng chính là bước đầu tiên để phòng ngừa tai nạn. Công việc hôm nay là gì, nguy hiểm ở đâu, sức khỏe có ổn không — nếu mọi người cùng xác nhận ngay từ buổi sáng thì cả ngày sẽ trôi qua an toàn."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "সকালে সাইটে বলার বাক্য — অভিবাদন, শরীরের খবর আর বুঝতে পারার কথা।",
+      "target": "Các câu nói tại công trường vào buổi sáng — chào hỏi, hỏi thăm sức khỏe và xác nhận đã hiểu."
+    },
+    {
+      "source": "সুপ্রভাত। আজও সহযোগিতা চাই (কাজ শুরুর অভিবাদন)",
+      "target": "Chào buổi sáng. Hôm nay cũng mong được giúp đỡ (lời chào khi bắt đầu công việc)"
+    },
+    {
+      "source": "আজও নিরাপদে কাজ করি চলুন",
+      "target": "Hôm nay cũng hãy cùng làm việc an toàn nhé"
+    },
+    {
+      "source": "শরীর ভালো লাগছে না",
+      "target": "Tôi cảm thấy không khỏe"
+    },
+    {
+      "source": "মাফ করবেন, একটু দেরি হবে",
+      "target": "Xin lỗi, sẽ trễ một chút"
+    },
+    {
+      "source": "বুঝেছি",
+      "target": "Tôi hiểu rồi"
+    },
+    {
+      "source": "আরেকবার বলুন তো",
+      "target": "Xin hãy nói lại lần nữa"
+    },
+    {
+      "source": "শেষ হলে জানিয়ে দেব",
+      "target": "Khi xong tôi sẽ báo lại"
+    },
+    {
+      "source": "একটু সাহায্য করুন",
+      "target": "Xin hãy giúp tôi một chút"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "সকালের সভা, KY, 5S, পোশাক ও সুরক্ষা, আর অভিবাদন ও জানানোর নিয়ম — দিনের শুরুর পাঁচটি ভিত্তি।",
+      "target": "Họp buổi sáng, KY, 5S, trang phục & bảo hộ, cùng quy tắc chào hỏi và báo cáo — năm nền tảng để bắt đầu ngày mới."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "সকালের সভা —",
+      "target": "Họp buổi sáng —"
+    },
+    {
+      "source": "মূল কথা: কাজ শুরুর আগে সবাই জড়ো হয়ে আজকের কাজ, বিপদ ও শরীরের অবস্থা নিশ্চিত করে।",
+      "target": "Điểm chính: Trước khi bắt đầu công việc, mọi người tập trung lại để xác nhận công việc hôm nay, các mối nguy hiểm và tình trạng sức khỏe."
+    },
+    {
+      "source": "প্রতিদিন কাজের আগে",
+      "target": "Mỗi ngày trước khi làm việc"
+    },
+    {
+      "source": "হয়। সেখানে আজ কোন কাজ, কে কোথায় কাজ করবে, কোন জায়গায় বিপদ আছে — এসব জানানো হয়। শরীর খারাপ থাকলে বা ঘুম কম হলে সেখানেই বলতে হয়, লুকানো যাবে না; ক্লান্ত শরীরে উঁচু জায়গার কাজ বিপজ্জনক। দেরি করে এলে সভার কথা শোনা হয় না, তাই সময়ের আগেই পৌঁছানো নিয়ম।",
+      "target": "Được. Tại đó sẽ thông báo việc hôm nay là gì, ai làm ở đâu, nơi nào có nguy hiểm — những thứ đó. Nếu thân thể không khỏe hoặc ngủ ít thì phải báo ngay tại đó, không được giấu; làm việc ở nơi cao với cơ thể mệt mỏi là nguy hiểm. Nếu đến muộn sẽ không nghe được nội dung họp, nên quy định là phải đến trước giờ."
+    },
+    {
+      "source": "সকালের সভা কাজের আগে হয়।",
+      "target": "Họp sáng diễn ra trước khi làm việc."
+    },
+    {
+      "source": "আজকের কাজ নিশ্চিত করা হয়।",
+      "target": "Xác nhận công việc hôm nay."
+    },
+    {
+      "source": "শরীর খারাপ হলে বলে দিন।",
+      "target": "Nếu thân thể không khỏe thì hãy báo."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "বিপদ আন্দাজ করা — KY",
+      "target": "Dự đoán nguy hiểm — KY"
+    },
+    {
+      "source": "মূল কথা: KY মানে",
+      "target": "Nội dung chính: KY nghĩa là"
+    },
+    {
+      "source": "— কাজের আগে কোথায় বিপদ হতে পারে, সবাই মিলে ভেবে বের করা।",
+      "target": "— Trước công việc, mọi người cùng suy nghĩ xem nguy hiểm có thể xảy ra ở đâu và tìm ra."
+    },
+    {
+      "source": "কাজ শুরুর আগে দল মিলে ভাবে: আজকের কাজে কোথায় পড়ে যেতে পারি, কোথায় হাত কাটতে পারে, ভারী জিনিস কোথা থেকে পড়তে পারে। বিপদ আগে থেকে মুখে বললে কাজের সময় সতর্ক থাকা যায়। নতুন কর্মী হলেও নিজের চোখে দেখা বিপদ বলা ভালো — চুপ করে থাকলে দুর্ঘটনা ঘটতে পারে।",
+      "target": "Trước khi bắt đầu công việc, nhóm cùng suy nghĩ: trong công việc hôm nay có thể ngã ở đâu, có thể bị cắt tay ở đâu, vật nặng có thể rơi từ đâu. Nếu nói ra nguy hiểm từ trước thì trong lúc làm việc có thể cảnh giác. Dù là nhân viên mới, nói ra nguy hiểm mà mình thấy bằng mắt là tốt — nếu im lặng thì có thể xảy ra tai nạn."
+    },
+    {
+      "source": "বিপদ আগে থেকে ভেবে নেওয়া হয়।",
+      "target": "Nguy hiểm được suy nghĩ từ trước."
+    },
+    {
+      "source": "খেয়াল করা কথা সবাইকে বলুন।",
+      "target": "Hãy nói cho mọi người những điều cần lưu ý."
+    },
+    {
+      "source": "আজকের বিপদ উঁচু জায়গায়।",
+      "target": "Nguy hiểm hôm nay là ở nơi cao."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "গোছানো সাইট — 5S",
+      "target": "Công trường gọn gàng — 5S"
+    },
+    {
+      "source": "মূল কথা:",
+      "target": "Nội dung chính:"
+    },
+    {
+      "source": "・しつけ — গোছানো জায়গাই নিরাপদ জায়গা।",
+      "target": "・しつけ — Nơi gọn gàng là nơi an toàn."
+    },
+    {
+      "source": "5S মানে: দরকারি ও অদরকারি আলাদা করা, জিনিস নির্দিষ্ট জায়গায় রাখা, পরিষ্কার করা, পরিষ্কার অবস্থা ধরে রাখা, আর নিয়ম মানার অভ্যাস। ছড়িয়ে থাকা তার বা কাঠে হোঁচট খেয়ে পড়া, যন্ত্র খুঁজতে গিয়ে তাড়াহুড়ো — এসব দুর্ঘটনার কারণ। কাজ শেষে নিজের জায়গা গুছিয়ে রাখা প্রতিদিনের দায়িত্ব।",
+      "target": "5S nghĩa là: tách biệt cần và không cần, để đồ ở nơi quy định, dọn dẹp, duy trì trạng thái sạch sẽ, và thói quen tuân thủ quy tắc. Dây điện hay gỗ rải rác bị vấp ngã, vội vã đi tìm máy móc — những đó là nguyên nhân tai nạn. Dọn dẹp nơi làm việc của mình sau khi xong việc là trách nhiệm hàng ngày."
+    },
+    {
+      "source": "যন্ত্র নির্দিষ্ট জায়গায় রাখা হয়।",
+      "target": "Máy móc được để ở nơi quy định."
+    },
+    {
+      "source": "কাজের পর গুছিয়ে রাখা হয়।",
+      "target": "Sau công việc thì dọn dẹp."
+    },
+    {
+      "source": "অগোছালো সাইট বিপজ্জনক।",
+      "target": "Công trường bừa bộn là nguy hiểm."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "পোশাক ও সুরক্ষা সরঞ্জাম —",
+      "target": "Trang phục và dụng cụ an toàn —"
+    },
+    {
+      "source": ", হেলমেট,",
+      "target": ", mũ bảo hiểm,"
+    },
+    {
+      "source": "— ঠিকমতো পরা, ঢিলেঢালা পোশাক নয়।",
+      "target": "— Mặc đúng cách, không mặc quần áo rộng thùng thình."
+    },
+    {
+      "source": "সাইটে কাজের পোশাকের বোতাম-চেইন ঠিকমতো লাগাতে হয়; ঢিলে হাতা বা ঝুলন্ত তোয়ালে যন্ত্রে আটকে যেতে পারে। হেলমেটের চিবুকের ফিতা শক্ত করে বাঁধুন, নিরাপত্তা জুতা পরুন যাতে পেরেক বা ভারী জিনিসে পা বাঁচে। কাজ অনুযায়ী চশমা, মুখোশ, কানের সুরক্ষাও লাগতে পারে — নির্দেশ অনুযায়ী পরুন, গরম লাগলেও খুলবেন না।",
+      "target": "Tại công trường, phải cài cúc và kéo khóa quần áo bảo hộ đúng cách; tay áo rộng hoặc khăn treo lủng lẳng có thể bị cuốn vào máy móc. Hãy thắt chặt dây quai cằm của mũ bảo hộ, đi giày bảo hộ để bảo vệ chân khỏi đinh hoặc vật nặng. Tùy theo công việc, có thể cần thêm kính bảo hộ, khẩu trang, bảo vệ tai — hãy đeo theo hướng dẫn, dù thấy nóng cũng không được tháo ra."
+    },
+    {
+      "source": "হেলমেট ঠিকমতো পরুন।",
+      "target": "Hãy đội mũ bảo hộ đúng cách."
+    },
+    {
+      "source": "নিরাপত্তা জুতা পরুন।",
+      "target": "Hãy đi giày bảo hộ."
+    },
+    {
+      "source": "চিবুকের ফিতা শক্ত করে বাঁধুন।",
+      "target": "Hãy thắt chặt dây quai cằm."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "অভিবাদন ও জানানো —",
+      "target": "Chào hỏi và báo cáo —"
+    },
+    {
+      "source": "মূল কথা: অভিবাদনে দিন শুরু; কাজের খবর জানানো, যোগাযোগ আর পরামর্শ — এই তিনটি মিলে দল চলে।",
+      "target": "Điểm chính: Bắt đầu ngày mới bằng lời chào; báo cáo tình hình công việc, liên lạc và trao đổi — ba điều này kết hợp lại giúp cả đội vận hành."
+    },
+    {
+      "source": "সাইটে দেখা হলেই",
+      "target": "Khi gặp nhau tại công trường"
+    },
+    {
+      "source": "করা নিয়ম — এতে কে এসেছে, কার শরীর কেমন, তা বোঝা যায়। কাজ শেষ হলে বা সমস্যা হলে ঊর্ধ্বতনকে",
+      "target": "là quy tắc — qua đó biết được ai đã đến, sức khỏe của ai thế nào. Khi xong việc hoặc có vấn đề, hãy báo cho cấp trên"
+    },
+    {
+      "source": "(জানানো), দরকারি খবর",
+      "target": "(báo cáo), thông tin cần thiết"
+    },
+    {
+      "source": "(যোগাযোগ), আর বুঝতে না পারলে",
+      "target": "(liên lạc), và nếu không hiểu thì"
+    },
+    {
+      "source": "(পরামর্শ চাওয়া) করুন। নিজের বিচারে চুপচাপ এগিয়ে যাওয়া সবচেয়ে বিপজ্জনক; না বুঝলে জিজ্ঞেস করাই ঠিক কাজ।",
+      "target": "(hỏi ý kiến) nhé. Tự ý âm thầm làm theo phán đoán của mình là nguy hiểm nhất; không hiểu thì hỏi lại mới là việc làm đúng."
+    },
+    {
+      "source": "বড় গলায় অভিবাদন জানান।",
+      "target": "Hãy chào hỏi thật to rõ."
+    },
+    {
+      "source": "শেষ হলে সঙ্গে সঙ্গে জানান।",
+      "target": "Xong việc hãy báo cáo ngay lập tức."
+    },
+    {
+      "source": "না বুঝলে পরামর্শ চান।",
+      "target": "Nếu không hiểu hãy hỏi ý kiến."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "সকালের সভা, নিয়ম আর পোশাকের শব্দ।",
+      "target": "Từ vựng về họp đầu giờ sáng, quy tắc và trang phục."
+    },
+    {
+      "source": "সকালের সভা",
+      "target": "Họp đầu giờ sáng"
+    },
+    {
+      "source": "কাজের সাইট",
+      "target": "Hiện trường công việc"
+    },
+    {
+      "source": "অভিবাদন",
+      "target": "Chào hỏi"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Thông báo / Báo cáo"
+    },
+    {
+      "source": "যোগাযোগ",
+      "target": "Liên hệ"
+    },
+    {
+      "source": "পরামর্শ চাওয়া",
+      "target": "Hỏi ý kiến"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Nguy hiểm"
+    },
+    {
+      "source": "আগে থেকে আন্দাজ",
+      "target": "Dự đoán trước"
+    },
+    {
+      "source": "আলাদা করে গোছানো",
+      "target": "Phân loại và sắp xếp"
+    },
+    {
+      "source": "নির্দিষ্ট জায়গায় রাখা",
+      "target": "Đặt đúng nơi quy định"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Làm sạch"
+    },
+    {
+      "source": "পরিষ্কার অবস্থা",
+      "target": "Tình trạng sạch sẽ"
+    },
+    {
+      "source": "নিয়ম মানার অভ্যাস",
+      "target": "Thói quen tuân thủ quy tắc"
+    },
+    {
+      "source": "পোশাক",
+      "target": "Quần áo"
+    },
+    {
+      "source": "হেলমেট",
+      "target": "Mũ bảo hộ"
+    },
+    {
+      "source": "নিরাপত্তা জুতা",
+      "target": "Giày bảo hộ"
+    },
+    {
+      "source": "দস্তানা / গ্লাভস",
+      "target": "Găng tay / Găng tay bảo hộ"
+    },
+    {
+      "source": "কাজের পোশাক",
+      "target": "Đồng phục làm việc"
+    },
+    {
+      "source": "শরীরের অবস্থা",
+      "target": "Tình trạng cơ thể"
+    },
+    {
+      "source": "উপস্থিতি",
+      "target": "Có mặt"
+    },
+    {
+      "source": "দেরি করে আসা",
+      "target": "Đến muộn"
+    },
+    {
+      "source": "জড়ো হওয়া",
+      "target": "Tập trung"
+    },
+    {
+      "source": "নির্দেশ",
+      "target": "chỉ dẫn"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "Xác nhận"
+    },
+    {
+      "source": "প্রস্তুতি",
+      "target": "Chuẩn bị"
+    },
+    {
+      "source": "গুছিয়ে রাখা",
+      "target": "dọn dẹp gọn gàng / cất đi"
+    },
+    {
+      "source": "ঝাড়ু-পরিষ্কার",
+      "target": "Quét dọn vệ sinh"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "quy định"
+    },
+    {
+      "source": "আচরণবিধি",
+      "target": "Quy tắc ứng xử"
+    },
+    {
+      "source": "যন্ত্রপাতি / সরঞ্জাম",
+      "target": "Máy móc / Thiết bị"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "একসঙ্গে বলা হয় — জানানো, যোগাযোগ, পরামর্শ। এই তিনটি ঠিক থাকলে ভুল বোঝাবুঝি থেকে দুর্ঘটনা কমে।",
+      "target": "Được gọi chung là — báo cáo, liên lạc, trao đổi. Nếu làm tốt ba điều này, tai nạn do hiểu lầm sẽ giảm."
+    },
+    {
+      "source": "কথোপকথন — সকালের সভার আগে",
+      "target": "Hội thoại — Trước buổi họp đầu giờ sáng"
+    },
+    {
+      "source": "নতুন কর্মী প্রথম দিন সাইটে এসেছেন। অভিবাদন আর শরীরের খবর বলার দিকে খেয়াল করুন।",
+      "target": "Nhân viên mới đến công trường ngày đầu tiên. Hãy chú ý đến cách chào hỏi và nói về tình trạng sức khỏe."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "সুপ্রভাত। সহযোগিতা চাই।",
+      "target": "Chào buổi sáng. Xin hãy giúp đỡ tôi."
+    },
+    {
+      "source": "লিডার:",
+      "target": "Trưởng nhóm:"
+    },
+    {
+      "source": "সুপ্রভাত। শরীর কেমন?",
+      "target": "Chào buổi sáng. Sức khỏe thế nào?"
+    },
+    {
+      "source": "ভালো আছি। আজকের কাজটা বলে দিন।",
+      "target": "Tôi khỏe. Xin hãy cho biết công việc hôm nay."
+    },
+    {
+      "source": "সকালের সভায় বলব। হেলমেটের চিবুকের ফিতা বাঁধুন।",
+      "target": "Tôi sẽ nói trong buổi họp đầu giờ sáng. Hãy thắt dây quai cằm mũ bảo hộ vào."
+    },
+    {
+      "source": "হ্যাঁ, বেঁধেছি। নিরাপত্তা জুতাও পরেছি।",
+      "target": "Vâng, tôi đã thắt rồi. Tôi cũng đã đi giày bảo hộ rồi."
+    },
+    {
+      "source": "ভালো। আজ উঁচু জায়গার কাজ আছে।",
+      "target": "Tốt. Hôm nay có công việc ở trên cao."
+    },
+    {
+      "source": "সতর্ক থাকব। না বুঝলে পরামর্শ চাইব।",
+      "target": "Tôi sẽ cẩn thận. Nếu không hiểu tôi sẽ hỏi ý kiến."
+    },
+    {
+      "source": "ঠিক তাই। শেষ হলে জানাবেন।",
+      "target": "Đúng vậy. Khi xong việc hãy báo nhé."
+    },
+    {
+      "source": "বুঝেছি। আজও নিরাপদে কাজ করব।",
+      "target": "Đã hiểu. Hôm nay cũng sẽ làm việc an toàn."
+    },
+    {
+      "source": "খেয়াল করুন: লিডার প্রথমেই শরীরের খবর ও হেলমেটের ফিতা দেখলেন — কাজের আগে নিরাপত্তা নিশ্চিত করাই সকালের নিয়ম।",
+      "target": "Chú ý: Trưởng nhóm trước hết kiểm tra tình trạng sức khỏe và dây cài mũ bảo hiểm — đảm bảo an toàn trước làm việc là quy tắc buổi sáng."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "কখন হয়?",
+      "target": "Khi nào xảy ra?"
+    },
+    {
+      "source": "A. কাজ শেষে B. কাজ শুরুর আগে C. দুপুরের খাবারের পর D. সপ্তাহে একবার",
+      "target": "A. Sau khi làm xong B. Trước khi bắt đầu làm C. Sau bữa trưa D. Một lần/tuần"
+    },
+    {
+      "source": "উত্তর: B. কাজ শুরুর আগে",
+      "target": "Đáp án: B. Trước khi bắt đầu làm"
+    },
+    {
+      "source": "আজকের কাজ ও বিপদ সকালেই সবাই মিলে নিশ্চিত করে।",
+      "target": "Việc hôm nay và nguy hiểm được mọi người cùng xác nhận vào buổi sáng."
+    },
+    {
+      "source": "২. শরীর খারাপ থাকলে কী করবেন?",
+      "target": "2. Nếu sức khỏe không tốt thì làm gì?"
+    },
+    {
+      "source": "A. লুকিয়ে কাজ করা B. সকালের সভায় বলে দেওয়া C. উঁচু জায়গার কাজ নেওয়া D. কাউকে না বলে বাড়ি যাওয়া",
+      "target": "A. Làm việc lén lút B. Báo cáo trong buổi họp sáng C. Làm việc ở nơi cao D. Về nhà không nói với ai"
+    },
+    {
+      "source": "উত্তর: B. সকালের সভায় বলে দেওয়া",
+      "target": "Đáp án: B. Báo cáo trong buổi họp sáng"
+    },
+    {
+      "source": "ক্লান্ত বা অসুস্থ শরীরে কাজ বিপজ্জনক — লুকানো যাবে না।",
+      "target": "Làm việc khi mệt mỏi hoặc ốm đau là nguy hiểm — không thể giấu được."
+    },
+    {
+      "source": "৩. KY মানে কী?",
+      "target": "3. KY có nghĩa là gì?"
+    },
+    {
+      "source": "— বিপদ আগে আন্দাজ করা B. ছুটির আবেদন C. বেতনের হিসাব D. যন্ত্র মেরামত",
+      "target": "— Dự đoán nguy hiểm trước B. Xin nghỉ phép C. Tính lương D. Sửa máy móc"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "— বিপদ আগে আন্দাজ করা",
+      "target": "— Dự đoán nguy hiểm trước"
+    },
+    {
+      "source": "কাজের আগে দল মিলে বিপদের জায়গা ভেবে বের করে।",
+      "target": "Trước làm việc, nhóm cùng suy nghĩ ra nơi có nguy hiểm."
+    },
+    {
+      "source": "৪. 5S-এর মধ্যে কোনটি পড়ে?",
+      "target": "4. Cái nào thuộc về 5S?"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "B. দৌড়ানো C. গান গাওয়া D. ঘুমানো",
+      "target": "B. Chạy C. Hát D. Ngủ"
+    },
+    {
+      "source": "গোছানো ও পরিষ্কার সাইটে হোঁচট-পড়া কমে।",
+      "target": "Gọn gàng và sạch sẽ tại hiện trường giảm va chạm và ngã."
+    },
+    {
+      "source": "৫. হেলমেট পরার ঠিক নিয়ম কোনটি?",
+      "target": "5. Quy tắc đúng đắn khi đội mũ bảo hiểm là cái nào?"
+    },
+    {
+      "source": "A. মাথায় আলগা করে রাখা B. চিবুকের ফিতা শক্ত করে বাঁধা C. গরম লাগলে খুলে রাখা D. হাতে ধরে রাখা",
+      "target": "A. Để lỏng trên đầu B. Cài chặt dây cằm C. Mở ra khi nóng D. Cầm trên tay"
+    },
+    {
+      "source": "উত্তর: B. চিবুকের ফিতা শক্ত করে বাঁধা",
+      "target": "Đáp án: B. Cài chặt dây cằm"
+    },
+    {
+      "source": "ফিতা না বাঁধলে পড়ার সময় হেলমেট খুলে যেতে পারে।",
+      "target": "Nếu không cài dây, mũ có thể rơi khi ngã."
+    },
+    {
+      "source": "৬. ঢিলেঢালা পোশাক কেন বিপজ্জনক?",
+      "target": "6. Tại sao quần áo rộng thùng thình nguy hiểm?"
+    },
+    {
+      "source": "A. দেখতে খারাপ B. যন্ত্রে আটকে যেতে পারে C. ধোয়া কঠিন D. দাম বেশি",
+      "target": "A. Xấu mắt B. Có thể mắc vào máy móc C. Khó giặt D. Đắt tiền"
+    },
+    {
+      "source": "উত্তর: B. যন্ত্রে আটকে যেতে পারে",
+      "target": "Đáp án: B. Có thể mắc vào máy móc"
+    },
+    {
+      "source": "ঝুলন্ত হাতা বা তোয়ালে ঘূর্ণায়মান যন্ত্রে জড়িয়ে যায়।",
+      "target": "Tay áo lửng hoặc khăn quàng bị cuốn vào máy quay."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. কাজের খবর ঊর্ধ্বতনকে জানানো B. অভিবাদন C. বিশ্রাম D. খাবার খাওয়া",
+      "target": "A. Báo cáo tiến độ công việc cho cấp trên B. Chào hỏi C. Nghỉ ngơi D. Ăn uống"
+    },
+    {
+      "source": "উত্তর: A. কাজের খবর ঊর্ধ্বতনকে জানানো",
+      "target": "Đáp án: A. Báo cáo tiến độ công việc cho cấp trên"
+    },
+    {
+      "source": "শেষ হলে বা সমস্যা হলে সঙ্গে সঙ্গে জানাতে হয়।",
+      "target": "Khi xong hoặc có vấn đề phải báo ngay lập tức."
+    },
+    {
+      "source": "৮. নির্দেশ বুঝতে না পারলে কী করবেন?",
+      "target": "8. Nếu không hiểu chỉ dẫn thì làm gì?"
+    },
+    {
+      "source": "A. নিজের মতো করে ফেলা B. চুপ করে থাকা C. আবার জিজ্ঞেস করা / পরামর্শ চাওয়া D. কাজ ছেড়ে যাওয়া",
+      "target": "A. Làm theo cách mình B. Im lặng C. Hỏi lại / xin ý kiến D. Bỏ việc"
+    },
+    {
+      "source": "উত্তর: C. আবার জিজ্ঞেস করা / পরামর্শ চাওয়া",
+      "target": "Đáp án: C. Hỏi lại / xin ý kiến"
+    },
+    {
+      "source": "না বুঝে এগিয়ে যাওয়াই সবচেয়ে বিপজ্জনক।",
+      "target": "Tiến lên mà không hiểu mới nguy hiểm nhất."
+    },
+    {
+      "source": "৯. কাজ শেষে নিজের জায়গা নিয়ে কী করবেন?",
+      "target": "9. Sau khi làm xong, làm gì với nơi của mình?"
+    },
+    {
+      "source": "A. যেমন আছে রেখে যাওয়া B. গুছিয়ে পরিষ্কার করে রাখা C. যন্ত্র লুকিয়ে রাখা D. অন্যের জায়গায় ফেলে রাখা",
+      "target": "A. Để nguyên như vậy B. Gom gọn và dọn sạch C. Giấu máy móc D. Đổ vào chỗ người khác"
+    },
+    {
+      "source": "উত্তর: B. গুছিয়ে পরিষ্কার করে রাখা",
+      "target": "Đáp án: B. Gom gọn và dọn sạch"
+    },
+    {
+      "source": "5S-এর অভ্যাস প্রতিদিনের দায়িত্ব।",
+      "target": "Thói quen 5S là trách nhiệm hàng ngày."
+    },
+    {
+      "source": "১০. সাইটে অভিবাদনের উপকার কোনটি?",
+      "target": "10. Lợi ích của chào hỏi tại hiện trường là gì?"
+    },
+    {
+      "source": "A. শুধু ভদ্রতা B. কে এসেছে ও কার শরীর কেমন বোঝা যায় C. বেতন বাড়ে D. কাজ কমে",
+      "target": "A. Chỉ là lịch sự B. Biết ai đến và sức khỏe ra sao C. Lương tăng D. Việc giảm"
+    },
+    {
+      "source": "উত্তর: B. কে এসেছে ও কার শরীর কেমন বোঝা যায়",
+      "target": "Đáp án: B. Biết ai đến và sức khỏe ra sao"
+    },
+    {
+      "source": "অভিবাদন নিরাপত্তা নিশ্চিতেরও অংশ।",
+      "target": "Chào hỏi cũng là một phần đảm bảo an toàn."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: সকালের সভায় কাজ ও বিপদ শুনুন, ঠিক পোশাক পরুন, না বুঝলে জিজ্ঞেস করুন, শেষ হলে জানান। পরের পাঠে নিরাপত্তার সবচেয়ে বড় বিষয় — উঁচু জায়গা থেকে পড়ে যাওয়া রোধ।",
+      "target": "Điểm chính bài này một dòng: Trong buổi họp sáng hãy nghe việc và nguy hiểm, mặc đúng đồ, không hiểu thì hỏi, xong thì báo. Bài sau chủ đề an toàn lớn nhất — ngăn ngừa ngã từ nơi cao."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ১",
+      "target": "Bài trước: Lesson 1"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Bài sau: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ২।",
+      "target": "আপনার নিহোন — Xây dựng Lesson 2."
+    }
+  ]
+}

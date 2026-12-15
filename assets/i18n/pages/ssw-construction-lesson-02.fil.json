@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-construction-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (172 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (640 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (455 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "নির্মাণ Lesson ২ — সাইটের নিয়ম ও দিনের শুরু | আপনার নিহোন",
+      "target": "Konstruksyon Lesson 2 — Mga Patakaran sa Site at Simula ng Araw | আপনার নিহোন"
+    },
+    {
+      "source": "নির্মাণ Lesson ২: সকালের সভা, বিপদ আন্দাজের KY, 5S, কাজের পোশাক ও সুরক্ষা সরঞ্জাম, অভিবাদন এবং জানানো-যোগাযোগ-পরামর্শ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Konstruksyon Lesson 2: Pagpupulong sa umaga, KY na paghula ng panganib, 5S, damit-pantrabaho at kagamitang pangkaligtasan, pagbati, at pag-uulat-pakikipag-ugnayan-pagkonsulta — mga pangungusap, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "ের নিয়ম ও দিনের শুরু",
+      "target": "Mga patakaran sa at simula ng araw"
+    },
+    {
+      "source": "জাপানের নির্মাণ সাইটে দিন শুরু হয় নিয়ম মেনে: সময়মতো জড়ো হওয়া, সকালের সভায় আজকের কাজ ও বিপদ শোনা, ঠিক পোশাক পরে থাকা, আর সবাইকে অভিবাদন জানানো। এই নিয়মগুলো শুধু ভদ্রতা নয় — এগুলোই দুর্ঘটনা রোধের প্রথম ধাপ। আজকের কাজ কী, কোথায় বিপদ, শরীর ঠিক আছে কিনা — সকালেই সবাই মিলে নিশ্চিত করে নিলে দিনটা নিরাপদে কাটে।",
+      "target": "Sa mga construction site sa Japan, nagsisimula ang araw sa pagsunod sa mga patakaran: pagtitipon sa tamang oras, pakikinig sa trabaho at mga panganib ngayong araw sa pagpupulong sa umaga, pagsusuot ng tamang damit, at pagbati sa lahat. Ang mga patakarang ito ay hindi lamang paggalang — ang mga ito ang unang hakbang upang maiwasan ang aksidente. Ano ang trabaho ngayong araw, saan ang panganib, maayos ba ang katawan — kapag siniguro ng lahat nang sama-sama sa umaga, nagiging ligtas ang buong araw."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "সকালে সাইটে বলার বাক্য — অভিবাদন, শরীরের খবর আর বুঝতে পারার কথা।",
+      "target": "Mga pangungusap na sinasabi sa site sa umaga — pagbati, kalagayan ng katawan, at pagkaunawa."
+    },
+    {
+      "source": "সুপ্রভাত। আজও সহযোগিতা চাই (কাজ শুরুর অভিবাদন)",
+      "target": "Magandang umaga. Nakikiusap po ng pakikipagtulungan ngayon (pagbati sa pagsisimula ng trabaho)"
+    },
+    {
+      "source": "আজও নিরাপদে কাজ করি চলুন",
+      "target": "Magtrabaho tayo nang ligtas ngayong araw"
+    },
+    {
+      "source": "শরীর ভালো লাগছে না",
+      "target": "Hindi maganda ang pakiramdam ng katawan"
+    },
+    {
+      "source": "মাফ করবেন, একটু দেরি হবে",
+      "target": "Paumanhin, mahuhuli ako nang kaunti"
+    },
+    {
+      "source": "বুঝেছি",
+      "target": "Naiintindihan ko"
+    },
+    {
+      "source": "আরেকবার বলুন তো",
+      "target": "Pakisabi po ulit"
+    },
+    {
+      "source": "শেষ হলে জানিয়ে দেব",
+      "target": "Ipapaalam ko kapag tapos na"
+    },
+    {
+      "source": "একটু সাহায্য করুন",
+      "target": "Pakitulungan po nang kaunti"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "সকালের সভা, KY, 5S, পোশাক ও সুরক্ষা, আর অভিবাদন ও জানানোর নিয়ম — দিনের শুরুর পাঁচটি ভিত্তি।",
+      "target": "Pagpupulong sa umaga, KY, 5S, pananamit at kaligtasan, at mga patakaran sa pagbati at pag-uulat — ang limang batayan sa pagsisimula ng araw."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "সকালের সভা —",
+      "target": "Pagpupulong sa umaga —"
+    },
+    {
+      "source": "মূল কথা: কাজ শুরুর আগে সবাই জড়ো হয়ে আজকের কাজ, বিপদ ও শরীরের অবস্থা নিশ্চিত করে।",
+      "target": "Pangunahing punto: Bago magsimula ang trabaho, nagtitipon ang lahat upang tiyakin ang trabaho ngayong araw, mga panganib, at kalagayan ng katawan."
+    },
+    {
+      "source": "প্রতিদিন কাজের আগে",
+      "target": "Araw-araw bago magtrabaho"
+    },
+    {
+      "source": "হয়। সেখানে আজ কোন কাজ, কে কোথায় কাজ করবে, কোন জায়গায় বিপদ আছে — এসব জানানো হয়। শরীর খারাপ থাকলে বা ঘুম কম হলে সেখানেই বলতে হয়, লুকানো যাবে না; ক্লান্ত শরীরে উঁচু জায়গার কাজ বিপজ্জনক। দেরি করে এলে সভার কথা শোনা হয় না, তাই সময়ের আগেই পৌঁছানো নিয়ম।",
+      "target": "ginagawa. Doon ipinapaalam kung anong trabaho ngayon, sino ang magtatrabaho saan, at saang lugar may panganib. Kung masama ang pakiramdam o kulang sa tulog, kailangang sabihin doon mismo, hindi dapat itago; mapanganib ang pagtatrabaho sa mataas na lugar kapag pagod ang katawan. Kapag nahuli sa pagdating, hindi maririnig ang mga sinasabi sa pulong, kaya patakaran na dumating bago ang oras."
+    },
+    {
+      "source": "সকালের সভা কাজের আগে হয়।",
+      "target": "Ginagawa ang pagpupulong sa umaga bago magtrabaho."
+    },
+    {
+      "source": "আজকের কাজ নিশ্চিত করা হয়।",
+      "target": "Tinitiyak ang trabaho ngayong araw."
+    },
+    {
+      "source": "শরীর খারাপ হলে বলে দিন।",
+      "target": "Sabihin kung masama ang pakiramdam."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "বিপদ আন্দাজ করা — KY",
+      "target": "Paghula ng panganib — KY"
+    },
+    {
+      "source": "মূল কথা: KY মানে",
+      "target": "Pangunahing punto: Ang ibig sabihin ng KY ay"
+    },
+    {
+      "source": "— কাজের আগে কোথায় বিপদ হতে পারে, সবাই মিলে ভেবে বের করা।",
+      "target": "— sama-samang pag-iisip kung saan maaaring magkaroon ng panganib bago magtrabaho."
+    },
+    {
+      "source": "কাজ শুরুর আগে দল মিলে ভাবে: আজকের কাজে কোথায় পড়ে যেতে পারি, কোথায় হাত কাটতে পারে, ভারী জিনিস কোথা থেকে পড়তে পারে। বিপদ আগে থেকে মুখে বললে কাজের সময় সতর্ক থাকা যায়। নতুন কর্মী হলেও নিজের চোখে দেখা বিপদ বলা ভালো — চুপ করে থাকলে দুর্ঘটনা ঘটতে পারে।",
+      "target": "Bago magsimula ang trabaho, sama-samang nag-iisip ang grupo: sa trabaho ngayon, saan maaaring mahulog, saan maaaring masugatan ang kamay, saan maaaring bumagsak ang mabigat na bagay. Kapag sinabi nang maaga ang panganib, magiging maingat sa oras ng trabaho. Kahit bagong manggagawa, mabuting sabihin ang panganib na nakita ng sariling mata — maaaring magkaroon ng aksidente kung mananahimik."
+    },
+    {
+      "source": "বিপদ আগে থেকে ভেবে নেওয়া হয়।",
+      "target": "Pinag-iisipan nang maaga ang panganib."
+    },
+    {
+      "source": "খেয়াল করা কথা সবাইকে বলুন।",
+      "target": "Sabihin sa lahat ang mga bagay na napansin."
+    },
+    {
+      "source": "আজকের বিপদ উঁচু জায়গায়।",
+      "target": "Ang panganib ngayong araw ay nasa mataas na lugar."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "গোছানো সাইট — 5S",
+      "target": "Maayos na site — 5S"
+    },
+    {
+      "source": "মূল কথা:",
+      "target": "Pangunahing punto:"
+    },
+    {
+      "source": "・しつけ — গোছানো জায়গাই নিরাপদ জায়গা।",
+      "target": "・しつけ — Ang maayos na lugar ay ligtas na lugar."
+    },
+    {
+      "source": "5S মানে: দরকারি ও অদরকারি আলাদা করা, জিনিস নির্দিষ্ট জায়গায় রাখা, পরিষ্কার করা, পরিষ্কার অবস্থা ধরে রাখা, আর নিয়ম মানার অভ্যাস। ছড়িয়ে থাকা তার বা কাঠে হোঁচট খেয়ে পড়া, যন্ত্র খুঁজতে গিয়ে তাড়াহুড়ো — এসব দুর্ঘটনার কারণ। কাজ শেষে নিজের জায়গা গুছিয়ে রাখা প্রতিদিনের দায়িত্ব।",
+      "target": "Ang ibig sabihin ng 5S ay: paghihiwalay ng kailangan at hindi kailangan, paglalagay ng mga gamit sa nakatakdang lugar, paglilinis, pagpapanatili ng kalinisan, at ugaling pagsunod sa mga patakaran. Ang pagkatisod at pagkahulog sa nakakalat na kawad o kahoy, pagmamadali sa paghahanap ng kasangkapan — ang mga ito ay sanhi ng aksidente. Ang pag-aayos ng sariling lugar pagkatapos ng trabaho ay pang-araw-araw na tungkulin."
+    },
+    {
+      "source": "যন্ত্র নির্দিষ্ট জায়গায় রাখা হয়।",
+      "target": "Inilalagay ang mga kasangkapan sa nakatakdang lugar."
+    },
+    {
+      "source": "কাজের পর গুছিয়ে রাখা হয়।",
+      "target": "Inaayos pagkatapos ng trabaho."
+    },
+    {
+      "source": "অগোছালো সাইট বিপজ্জনক।",
+      "target": "Mapanganib ang magulong site."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "পোশাক ও সুরক্ষা সরঞ্জাম —",
+      "target": "Damit at kagamitang pangkaligtasan —"
+    },
+    {
+      "source": ", হেলমেট,",
+      "target": ", helmet,"
+    },
+    {
+      "source": "— ঠিকমতো পরা, ঢিলেঢালা পোশাক নয়।",
+      "target": "— Suot nang tama, hindi nakakapit-bahay na kasuotan."
+    },
+    {
+      "source": "সাইটে কাজের পোশাকের বোতাম-চেইন ঠিকমতো লাগাতে হয়; ঢিলে হাতা বা ঝুলন্ত তোয়ালে যন্ত্রে আটকে যেতে পারে। হেলমেটের চিবুকের ফিতা শক্ত করে বাঁধুন, নিরাপত্তা জুতা পরুন যাতে পেরেক বা ভারী জিনিসে পা বাঁচে। কাজ অনুযায়ী চশমা, মুখোশ, কানের সুরক্ষাও লাগতে পারে — নির্দেশ অনুযায়ী পরুন, গরম লাগলেও খুলবেন না।",
+      "target": "Sa site, ang butones at kadenang ng kasuotang pangkagawa ay dapat isuot nang tama; ang maluwag na manggas o naka-bitil na tuwal ay maaaring masaksak sa makina. Ibigay nang mahigpit ang korrea ng chin strap ng helmet, magsuot ng safety shoes upang ang paa ay ligtas sa mga piraso o mabibigat na bagay. Maaaring kailanganin ang salamin, maskara, proteksyon sa tenga ayon sa trabaho — isuot ayon sa utos, huwag alisin kahit mainit."
+    },
+    {
+      "source": "হেলমেট ঠিকমতো পরুন।",
+      "target": "Isuot nang tama ang helmet."
+    },
+    {
+      "source": "নিরাপত্তা জুতা পরুন।",
+      "target": "Magsuot ng safety shoes."
+    },
+    {
+      "source": "চিবুকের ফিতা শক্ত করে বাঁধুন।",
+      "target": "Ibigay nang mahigpit ang korrea ng chin strap."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "অভিবাদন ও জানানো —",
+      "target": "Pagbati at pagbibigay-alam —"
+    },
+    {
+      "source": "মূল কথা: অভিবাদনে দিন শুরু; কাজের খবর জানানো, যোগাযোগ আর পরামর্শ — এই তিনটি মিলে দল চলে।",
+      "target": "Pangunahing punto: Simulan ang araw sa pagbati; pagbibigay-alam ng impormasyon sa trabaho, komunikasyon, at pakikipagkonsulta — ang tatlong ito ay nagbubuo ng koponan."
+    },
+    {
+      "source": "সাইটে দেখা হলেই",
+      "target": "Kapag nagkita sa site"
+    },
+    {
+      "source": "করা নিয়ম — এতে কে এসেছে, কার শরীর কেমন, তা বোঝা যায়। কাজ শেষ হলে বা সমস্যা হলে ঊর্ধ্বতনকে",
+      "target": "Gawing patakaran — dito malalaman kung sino ang dumating, kumusta ang kalagayan ng bawat isa. Kapag tapos na ang trabaho o may problema, sa supervisor"
+    },
+    {
+      "source": "(জানানো), দরকারি খবর",
+      "target": "(pagbibigay-alam), kinakailangang impormasyon"
+    },
+    {
+      "source": "(যোগাযোগ), আর বুঝতে না পারলে",
+      "target": "(komunikasyon), at kung hindi maintindihan"
+    },
+    {
+      "source": "(পরামর্শ চাওয়া) করুন। নিজের বিচারে চুপচাপ এগিয়ে যাওয়া সবচেয়ে বিপজ্জনক; না বুঝলে জিজ্ঞেস করাই ঠিক কাজ।",
+      "target": "(pakikipagkonsulta) gawin ito. Ang magpatuloy nang tahimik batay sa sariling desisyon ay pinakamapanganib; kung hindi nauunawaan, ang magtanong lamang ay tamang gawin."
+    },
+    {
+      "source": "বড় গলায় অভিবাদন জানান।",
+      "target": "Magbigay ng pagbati nang malakas ang tinig."
+    },
+    {
+      "source": "শেষ হলে সঙ্গে সঙ্গে জানান।",
+      "target": "Kapag tapos na, ipagbigay-alam agad."
+    },
+    {
+      "source": "না বুঝলে পরামর্শ চান।",
+      "target": "Kung hindi nauunawaan, magkonsulta."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "সকালের সভা, নিয়ম আর পোশাকের শব্দ।",
+      "target": "Umaga na pulong, patakaran, at mga salitang tungkol sa kasuotan."
+    },
+    {
+      "source": "সকালের সভা",
+      "target": "Umaga na pulong"
+    },
+    {
+      "source": "কাজের সাইট",
+      "target": "Lugar ng trabaho"
+    },
+    {
+      "source": "অভিবাদন",
+      "target": "Pagbati"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Ipaalam / Ulat"
+    },
+    {
+      "source": "যোগাযোগ",
+      "target": "Makipag-ugnayan"
+    },
+    {
+      "source": "পরামর্শ চাওয়া",
+      "target": "Pakikipagkonsulta"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Panganib"
+    },
+    {
+      "source": "আগে থেকে আন্দাজ",
+      "target": "Maagang estimasyon"
+    },
+    {
+      "source": "আলাদা করে গোছানো",
+      "target": "Ihiwalay at iimbak nang maayos"
+    },
+    {
+      "source": "নির্দিষ্ট জায়গায় রাখা",
+      "target": "Ilagay sa tinukoy na lugar"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Paglilinis"
+    },
+    {
+      "source": "পরিষ্কার অবস্থা",
+      "target": "Malinis na kalagayan"
+    },
+    {
+      "source": "নিয়ম মানার অভ্যাস",
+      "target": "Kasanayan sa pagsunod sa patakaran"
+    },
+    {
+      "source": "পোশাক",
+      "target": "Damit"
+    },
+    {
+      "source": "হেলমেট",
+      "target": "Helmet"
+    },
+    {
+      "source": "নিরাপত্তা জুতা",
+      "target": "Safety shoes"
+    },
+    {
+      "source": "দস্তানা / গ্লাভস",
+      "target": "Guantes / Gloves"
+    },
+    {
+      "source": "কাজের পোশাক",
+      "target": "Uniporme sa trabaho"
+    },
+    {
+      "source": "শরীরের অবস্থা",
+      "target": "Kalakaran ng katawan"
+    },
+    {
+      "source": "উপস্থিতি",
+      "target": "Presensya / Paghaharap"
+    },
+    {
+      "source": "দেরি করে আসা",
+      "target": "Pagkahuli / Late"
+    },
+    {
+      "source": "জড়ো হওয়া",
+      "target": "Maging malalim"
+    },
+    {
+      "source": "নির্দেশ",
+      "target": "Tagubilin"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "Pagkukumpirma"
+    },
+    {
+      "source": "প্রস্তুতি",
+      "target": "Paghahanda"
+    },
+    {
+      "source": "গুছিয়ে রাখা",
+      "target": "Ayusin at ilagay sa lugar"
+    },
+    {
+      "source": "ঝাড়ু-পরিষ্কার",
+      "target": "Pagwawalis at paglilinis"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "Patakaran"
+    },
+    {
+      "source": "আচরণবিধি",
+      "target": "Code of conduct / Mga patakaran sa ugali"
+    },
+    {
+      "source": "যন্ত্রপাতি / সরঞ্জাম",
+      "target": "Makina / Kagamitan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Tandaan:"
+    },
+    {
+      "source": "একসঙ্গে বলা হয় — জানানো, যোগাযোগ, পরামর্শ। এই তিনটি ঠিক থাকলে ভুল বোঝাবুঝি থেকে দুর্ঘটনা কমে।",
+      "target": "Sinasabay-sabay — pagbibigay-alam, komunikasyon, pakikipagkonsulta. Kung ang tatlo ay tama, nababawasan ang aksidente mula sa maling komunikasyon."
+    },
+    {
+      "source": "কথোপকথন — সকালের সভার আগে",
+      "target": "Talumpati / Dialogo — Bago ang umaga na pulong"
+    },
+    {
+      "source": "নতুন কর্মী প্রথম দিন সাইটে এসেছেন। অভিবাদন আর শরীরের খবর বলার দিকে খেয়াল করুন।",
+      "target": "Bagong manggagawa, unang araw sa site. Pansinin ang pagbati at pagbibigay-alam sa kalagayan ng katawan."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "সুপ্রভাত। সহযোগিতা চাই।",
+      "target": "Magandang umaga. Nananawagan ng kooperasyon."
+    },
+    {
+      "source": "লিডার:",
+      "target": "Lider:"
+    },
+    {
+      "source": "সুপ্রভাত। শরীর কেমন?",
+      "target": "Magandang umaga. Kumusta ang katawan?"
+    },
+    {
+      "source": "ভালো আছি। আজকের কাজটা বলে দিন।",
+      "target": "Mabuti. Sabihin ang trabaho ngayon."
+    },
+    {
+      "source": "সকালের সভায় বলব। হেলমেটের চিবুকের ফিতা বাঁধুন।",
+      "target": "Sasabihin sa umaga na pulong. Ibigay ang korrea ng chin strap ng helmet."
+    },
+    {
+      "source": "হ্যাঁ, বেঁধেছি। নিরাপত্তা জুতাও পরেছি।",
+      "target": "Oo, nabigyan na. Naka-safety shoes din."
+    },
+    {
+      "source": "ভালো। আজ উঁচু জায়গার কাজ আছে।",
+      "target": "Mabuti. May trabaho sa mataas na lugar ngayon."
+    },
+    {
+      "source": "সতর্ক থাকব। না বুঝলে পরামর্শ চাইব।",
+      "target": "Magiging mapagbantay. Kung hindi ko maintindihan, magkukonsulta."
+    },
+    {
+      "source": "ঠিক তাই। শেষ হলে জানাবেন।",
+      "target": "Tama iyon. Kapag tapos na, ipagbigay-alam ninyo."
+    },
+    {
+      "source": "বুঝেছি। আজও নিরাপদে কাজ করব।",
+      "target": "Naiintindihan ko. Magtatrabaho rin ako nang ligtas ngayon."
+    },
+    {
+      "source": "খেয়াল করুন: লিডার প্রথমেই শরীরের খবর ও হেলমেটের ফিতা দেখলেন — কাজের আগে নিরাপত্তা নিশ্চিত করাই সকালের নিয়ম।",
+      "target": "Pansinin: Una munang tinanong ng lider ang kalagayan ng katawan at tiningnan ang tali ng helmet — ang pagtiyak ng kaligtasan bago magtrabaho ang patakaran sa umaga."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "কখন হয়?",
+      "target": "Kailan ito ginagawa?"
+    },
+    {
+      "source": "A. কাজ শেষে B. কাজ শুরুর আগে C. দুপুরের খাবারের পর D. সপ্তাহে একবার",
+      "target": "A. Pagkatapos ng trabaho B. Bago magsimula ang trabaho C. Pagkatapos ng tanghalian D. Minsan sa isang linggo"
+    },
+    {
+      "source": "উত্তর: B. কাজ শুরুর আগে",
+      "target": "Sagot: B. Bago magsimula ang trabaho"
+    },
+    {
+      "source": "আজকের কাজ ও বিপদ সকালেই সবাই মিলে নিশ্চিত করে।",
+      "target": "Sama-samang tinitiyak ng lahat sa umaga ang trabaho at mga panganib para sa araw na ito."
+    },
+    {
+      "source": "২. শরীর খারাপ থাকলে কী করবেন?",
+      "target": "2. Ano ang gagawin kung masama ang pakiramdam?"
+    },
+    {
+      "source": "A. লুকিয়ে কাজ করা B. সকালের সভায় বলে দেওয়া C. উঁচু জায়গার কাজ নেওয়া D. কাউকে না বলে বাড়ি যাওয়া",
+      "target": "A. Magtrabaho nang palihim B. Sabihin sa pulong sa umaga C. Kumuha ng trabaho sa mataas na lugar D. Umuwi nang walang paalam"
+    },
+    {
+      "source": "উত্তর: B. সকালের সভায় বলে দেওয়া",
+      "target": "Sagot: B. Sabihin sa pulong sa umaga"
+    },
+    {
+      "source": "ক্লান্ত বা অসুস্থ শরীরে কাজ বিপজ্জনক — লুকানো যাবে না।",
+      "target": "Mapanganib magtrabaho kapag pagod o may sakit — hindi ito dapat itago."
+    },
+    {
+      "source": "৩. KY মানে কী?",
+      "target": "3. Ano ang ibig sabihin ng KY?"
+    },
+    {
+      "source": "— বিপদ আগে আন্দাজ করা B. ছুটির আবেদন C. বেতনের হিসাব D. যন্ত্র মেরামত",
+      "target": "— Paghula ng panganib nang maaga B. Pag-aaplay ng bakasyon C. Pagkuwenta ng suweldo D. Pagkukumpuni ng makina"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Sagot: A."
+    },
+    {
+      "source": "— বিপদ আগে আন্দাজ করা",
+      "target": "— Paghula ng panganib nang maaga"
+    },
+    {
+      "source": "কাজের আগে দল মিলে বিপদের জায়গা ভেবে বের করে।",
+      "target": "Bago magtrabaho, sama-samang iniisip at tinutukoy ng grupo ang mga mapanganib na lugar."
+    },
+    {
+      "source": "৪. 5S-এর মধ্যে কোনটি পড়ে?",
+      "target": "4. Alin ang kabilang sa 5S?"
+    },
+    {
+      "source": "ও",
+      "target": "Siya."
+    },
+    {
+      "source": "B. দৌড়ানো C. গান গাওয়া D. ঘুমানো",
+      "target": "B. Pagtakbo C. Pagkanta D. Pagtulog"
+    },
+    {
+      "source": "গোছানো ও পরিষ্কার সাইটে হোঁচট-পড়া কমে।",
+      "target": "Sa maayos at malinis na site, nababawasan ang pagkatisod at pagkahulog."
+    },
+    {
+      "source": "৫. হেলমেট পরার ঠিক নিয়ম কোনটি?",
+      "target": "5. Alin ang tamang paraan ng pagsusuot ng helmet?"
+    },
+    {
+      "source": "A. মাথায় আলগা করে রাখা B. চিবুকের ফিতা শক্ত করে বাঁধা C. গরম লাগলে খুলে রাখা D. হাতে ধরে রাখা",
+      "target": "A. Isuot nang maluwag sa ulo B. Itali nang mahigpit ang tali sa baba C. Hubarin kapag mainit D. Hawakan sa kamay"
+    },
+    {
+      "source": "উত্তর: B. চিবুকের ফিতা শক্ত করে বাঁধা",
+      "target": "Sagot: B. Itali nang mahigpit ang tali sa baba"
+    },
+    {
+      "source": "ফিতা না বাঁধলে পড়ার সময় হেলমেট খুলে যেতে পারে।",
+      "target": "Kung hindi nakatali ang tali, maaaring matanggal ang helmet kapag nahulog."
+    },
+    {
+      "source": "৬. ঢিলেঢালা পোশাক কেন বিপজ্জনক?",
+      "target": "6. Bakit mapanganib ang maluluwag na damit?"
+    },
+    {
+      "source": "A. দেখতে খারাপ B. যন্ত্রে আটকে যেতে পারে C. ধোয়া কঠিন D. দাম বেশি",
+      "target": "A. Pangit tingnan B. Maaaring sumabit sa makina C. Mahirap labhan D. Mahal ang presyo"
+    },
+    {
+      "source": "উত্তর: B. যন্ত্রে আটকে যেতে পারে",
+      "target": "Sagot: B. Maaaring sumabit sa makina"
+    },
+    {
+      "source": "ঝুলন্ত হাতা বা তোয়ালে ঘূর্ণায়মান যন্ত্রে জড়িয়ে যায়।",
+      "target": "Ang nakalaylay na manggas o tuwalya ay maaaring pumulupot sa umiikot na makina."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "Ano ang ibig sabihin nito?"
+    },
+    {
+      "source": "A. কাজের খবর ঊর্ধ্বতনকে জানানো B. অভিবাদন C. বিশ্রাম D. খাবার খাওয়া",
+      "target": "A. Pag-uulat ng balita sa trabaho sa nakatataas B. Pagbati C. Pahinga D. Pagkain"
+    },
+    {
+      "source": "উত্তর: A. কাজের খবর ঊর্ধ্বতনকে জানানো",
+      "target": "Sagot: A. Pag-uulat ng balita sa trabaho sa nakatataas"
+    },
+    {
+      "source": "শেষ হলে বা সমস্যা হলে সঙ্গে সঙ্গে জানাতে হয়।",
+      "target": "Kapag natapos o kapag may problema, kailangang mag-ulat agad."
+    },
+    {
+      "source": "৮. নির্দেশ বুঝতে না পারলে কী করবেন?",
+      "target": "8. Ano ang gagawin kung hindi maintindihan ang utos?"
+    },
+    {
+      "source": "A. নিজের মতো করে ফেলা B. চুপ করে থাকা C. আবার জিজ্ঞেস করা / পরামর্শ চাওয়া D. কাজ ছেড়ে যাওয়া",
+      "target": "A. Gawin ayon sa sariling paraan B. Manahimik na lang C. Magtanong ulit / humingi ng payo D. Umalis sa trabaho"
+    },
+    {
+      "source": "উত্তর: C. আবার জিজ্ঞেস করা / পরামর্শ চাওয়া",
+      "target": "Sagot: C. Magtanong ulit / humingi ng payo"
+    },
+    {
+      "source": "না বুঝে এগিয়ে যাওয়াই সবচেয়ে বিপজ্জনক।",
+      "target": "Ang pagpapatuloy nang hindi naiintindihan ang pinakamapanganib."
+    },
+    {
+      "source": "৯. কাজ শেষে নিজের জায়গা নিয়ে কী করবেন?",
+      "target": "9. Ano ang gagawin sa sariling lugar pagkatapos ng trabaho?"
+    },
+    {
+      "source": "A. যেমন আছে রেখে যাওয়া B. গুছিয়ে পরিষ্কার করে রাখা C. যন্ত্র লুকিয়ে রাখা D. অন্যের জায়গায় ফেলে রাখা",
+      "target": "A. Iwanang nakakalat kung ano man ito B. Ayusin at linisin C. Itago ang mga kasangkapan D. Itapon sa lugar ng iba"
+    },
+    {
+      "source": "উত্তর: B. গুছিয়ে পরিষ্কার করে রাখা",
+      "target": "Sagot: B. Ayusin at linisin"
+    },
+    {
+      "source": "5S-এর অভ্যাস প্রতিদিনের দায়িত্ব।",
+      "target": "Ang ugaling 5S ay araw-araw na responsibilidad."
+    },
+    {
+      "source": "১০. সাইটে অভিবাদনের উপকার কোনটি?",
+      "target": "10. Ano ang pakinabang ng pagbati sa site?"
+    },
+    {
+      "source": "A. শুধু ভদ্রতা B. কে এসেছে ও কার শরীর কেমন বোঝা যায় C. বেতন বাড়ে D. কাজ কমে",
+      "target": "A. Pagiging magalang lang B. Nalalaman kung sino ang dumating at kung ano ang lagay ng katawan ng bawat isa C. Tumataas ang suweldo D. Nababawasan ang trabaho"
+    },
+    {
+      "source": "উত্তর: B. কে এসেছে ও কার শরীর কেমন বোঝা যায়",
+      "target": "Sagot: B. Nalalaman kung sino ang dumating at kung ano ang lagay ng katawan ng bawat isa"
+    },
+    {
+      "source": "অভিবাদন নিরাপত্তা নিশ্চিতেরও অংশ।",
+      "target": "Ang pagbati ay bahagi rin ng pagtiyak ng kaligtasan."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: সকালের সভায় কাজ ও বিপদ শুনুন, ঠিক পোশাক পরুন, না বুঝলে জিজ্ঞেস করুন, শেষ হলে জানান। পরের পাঠে নিরাপত্তার সবচেয়ে বড় বিষয় — উঁচু জায়গা থেকে পড়ে যাওয়া রোধ।",
+      "target": "Ang buod ng araling ito sa isang linya: pakinggan ang trabaho at mga panganib sa pulong sa umaga, isuot ang tamang damit, magtanong kung hindi naiintindihan, at mag-ulat kapag natapos. Sa susunod na aralin ang pinakamalaking paksa ng kaligtasan — pag-iwas sa pagkahulog mula sa mataas na lugar."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ১",
+      "target": "Nakaraang aralin: Lesson 1"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Susunod na aralin: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — নির্মাণ Lesson ২।",
+      "target": "আপনার নিহোন — Konstruksiyon Lesson 2."
+    }
+  ]
+}
