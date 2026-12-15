@@ -1,29 +1,23 @@
 import { expect, test } from '@playwright/test';
 
-test('library filters and search expose QUARTET on the appropriate level hubs without losing other courses', async ({ page }) => {
-  await page.goto('/n3.html#course');
-  const cards = page.locator('[data-library-grid] .lh-resource-card:visible');
-  const inventory = ['vocabulary', 'kanji', 'grammar', 'matome', 'quartet-grammar', 'quartet-study', 'reading', 'mock'];
-  const titles = ['N3 Vocabulary System', 'N3 Kanji Lab', '১১৩টি Deep Grammar', 'N3 Grammar Matome', 'QUARTET I বাংলা গ্রামার', 'QUARTET I বাংলা স্টাডি সহায়িকা', 'N3 Reading Practice', 'N3 Full Mock Center'];
-  await expect(cards).toHaveCount(8);
-  expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
-  await expect(cards.locator('h3')).toHaveText(titles);
-  await page.locator('[data-library-filter="quartet"]').click();
+test('Kyoto x Tokyo N3 hub filters and search expose QUARTET without losing other courses', async ({ page }) => {
+  // N3 hub replaced by the user-approved Kyoto x Tokyo demo (2026-12-15):
+  // 9 course cards, category filters, demo search, popup detail links.
+  await page.goto('/n3.html');
+  const cards = page.locator('#grid article:not([hidden])');
+  await expect(cards).toHaveCount(9);
+  await page.locator('[data-cat="quartet"]').click();
   await expect(cards).toHaveCount(2);
-  await expect(cards.locator('h3')).toHaveText(titles.slice(4, 6));
-  const search = page.getByRole('searchbox', { name: 'রিসোর্স খুঁজুন' });
-  await search.fill('গ্রামার');
-  await expect(cards).toHaveCount(2);
-  await expect(cards.locator('h3')).toHaveText(titles.slice(4, 6));
-  await search.fill('QUARTET I বাংলা গ্রামার');
+  await page.locator('[data-cat="all"]').click();
+  await expect(cards).toHaveCount(9);
+  if (!(await page.locator('#q').isVisible())) await page.locator('#searchBtn').click();
+  await page.locator('#q').fill('kanji');
   await expect(cards).toHaveCount(1);
-  await expect(cards.locator('h3')).toHaveText([titles[4]]);
-  await search.fill('অজানারিসোর্স');
-  await expect(page.locator('[data-library-empty]')).toBeVisible();
-  await search.fill('');
-  await page.locator('[data-library-filter="all"]').click();
-  await expect(cards).toHaveCount(8);
-  expect(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.track))).toEqual(inventory);
+  await page.locator('#q').fill('অজানারিসোর্স');
+  await expect(cards).toHaveCount(0);
+  await expect(page.locator('#empty')).toBeVisible();
+  await page.locator('#q').fill('');
+  await expect(cards).toHaveCount(9);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/n2.html#course');
   await expect(page.locator('[data-track="quartet-ii"]')).toBeVisible();

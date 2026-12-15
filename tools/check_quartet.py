@@ -62,7 +62,11 @@ for lesson in lessons:
     assert 0 <= quiz['answer_index'] < len(quiz['options'])
     assert len(quiz['options']) == len(set(quiz['options']))
 for name in ['n3.html', 'n3-grammar.html', 'n3-quartet-ebook.html']:
-    assert 'href="/n3-quartet-grammar.html"' in (ROOT / name).read_text(), name
+    # The N3 hub (Kyoto x Tokyo design, 2026-12-15) renders its course cards
+    # from JS, so its Quartet link lives in the page script's route table.
+    hub_js = (ROOT / 'assets/js/n3-home-kyoto.js').read_text() if name == 'n3.html' else ''
+    assert 'href="/n3-quartet-grammar.html"' in (ROOT / name).read_text() or \
+        "'n3-quartet-grammar.html'" in hub_js, name
 
 # The content guard permits additions while rejecting changed or lost lessons.
 base = '<h1>Grammar</h1><p>First lesson</p><p>Second lesson</p>'
@@ -113,7 +117,9 @@ assert set(guide.anchors) <= guide.ids, set(guide.anchors) - guide.ids
 # rules live in n3-quartet-grammar.html, guarded by the first suite above.
 assert guide.classes['expanded-lesson-link'] == 0
 for name in ['n3.html', 'n3-grammar.html', 'n3-quartet-grammar.html']:
-    assert 'href="/n3-quartet-study-guide.html"' in (ROOT / name).read_text(), name
+    hub_js = (ROOT / 'assets/js/n3-home-kyoto.js').read_text() if name == 'n3.html' else ''
+    assert 'href="/n3-quartet-study-guide.html"' in (ROOT / name).read_text() or \
+        "'n3-quartet-study-guide.html'" in hub_js, name
 print('Study guide passed: 6 chapters, expanded Lesson 2, complete reading explanations, writing sentences and dialogue translations, complete furigana and navigation.')
 print('QUARTET passed: 6 chapters, 55 lessons, 110 examples, 55 quizzes, furigana and source preservation.')
 
