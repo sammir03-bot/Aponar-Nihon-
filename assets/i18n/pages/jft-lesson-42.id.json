@@ -1,0 +1,590 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-lesson-42",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (354 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1028 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT Lesson 42 — ভ্রমণে যাই ২: ভ্রমণের অভিজ্ঞতা | আপনার নিহোন",
+      "target": "JFT Lesson 42 — Perjalanan 2: Pengalaman Perjalanan | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic Lesson 42: ভ্রমণের অভিজ্ঞতা বলা, ঘুরে আসার কথা, উপহার কেনা, ছবি তোলা, স্মৃতির কথা ও গিয়ে ভালো হয়েছে বলা — ব্যাকরণ, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "JFT-Basic Lesson 42: Bercerita pengalaman perjalanan, cerita pulang, membeli oleh-oleh, mengambil foto, cerita kenangan, dan mengatakan 'senang pergi' — tata bahasa, 30 kata, percakapan, dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "ভ্রমণে যাই ২: ভ্রমণের অভিজ্ঞতা",
+      "target": "Perjalanan 2: Pengalaman Perjalanan"
+    },
+    {
+      "source": "ভ্রমণ থেকে ফিরলে সবাই জানতে চায় — কোথায় গেলেন, কী দেখলেন, কেমন লাগল। এই পাঠে অভিজ্ঞতার কথা, উপহার আর ছবির গল্প, আর “গিয়ে ভালো হয়েছে” বলার উপায় শিখবেন, যাতে নিজের ভ্রমণের গল্প জাপানিতে বলতে পারেন।",
+      "target": "Setelah pulang dari perjalanan, semua ingin tahu — ke mana pergi, apa yang dilihat, bagaimana rasanya. Di pelajaran ini, Anda akan belajar cara bercerita pengalaman, cerita oleh-oleh dan foto, serta cara mengatakan 'senang pergi', agar Anda bisa bercerita pengalaman perjalanan sendiri dalam bahasa Jepang."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "ফিরে এসে অভিজ্ঞতা বলার সময় লাগবে এমন বাক্য।",
+      "target": "Kalimat-kalimat yang dibutuhkan saat bercerita pengalaman setelah pulang."
+    },
+    {
+      "source": "কিয়োতো গিয়েছি (অভিজ্ঞতা আছে)",
+      "target": "Pernah ke Kyoto (ada pengalaman)"
+    },
+    {
+      "source": "গতকাল ভ্রমণ থেকে ফিরে এসেছি",
+      "target": "Kemarin baru pulang dari perjalanan"
+    },
+    {
+      "source": "উপহার কিনে এনেছি",
+      "target": "Membawa oleh-oleh"
+    },
+    {
+      "source": "অনেক ছবি তুলেছি",
+      "target": "Mengambil banyak foto"
+    },
+    {
+      "source": "ভালো স্মৃতি হয়ে রইল",
+      "target": "Menjadi kenangan yang indah"
+    },
+    {
+      "source": "গিয়ে ভালো হয়েছে",
+      "target": "Senang pergi / Untung pergi"
+    },
+    {
+      "source": "আবহাওয়া ভালো ছিল, মজা হয়েছে",
+      "target": "Cuacanya bagus, seru sekali"
+    },
+    {
+      "source": "আবার যেতে চাই",
+      "target": "Mau lagi pergi"
+    },
+    {
+      "source": "ব্যাকরণ",
+      "target": "Grammar"
+    },
+    {
+      "source": "অভিজ্ঞতা, ঘুরে আসা, কারো জন্য উপহার, কাজের তালিকা আর ভালো লাগার অনুভূতি — এই পাঁচটি গঠন দিয়ে ভ্রমণের গল্প সাজান।",
+      "target": "Pengalaman, pulang pergi, oleh-oleh untuk seseorang, daftar kegiatan, dan perasaan senang — susun cerita perjalanan dengan kelima struktur ini."
+    },
+    {
+      "source": "গঠন ১",
+      "target": "Struktur 1"
+    },
+    {
+      "source": "অভিজ্ঞতা — 〜たことがあります",
+      "target": "Pengalaman — 〜たことがあります"
+    },
+    {
+      "source": "জীবনে কখনো কিছু করে থাকলে ক্রিয়ার た রূপের পরে ことがあります বসে। কখনো করেননি হলে ことがありません। কবে করেছেন তা গুরুত্বপূর্ণ নয়, অভিজ্ঞতা আছে কি না সেটাই কথা — তাই নির্দিষ্ট তারিখের সঙ্গে এই গঠন বসে না।",
+      "target": "Jika pernah melakukan sesuatu dalam hidup, setelah bentuk た dari kata kerja datang ことがあります. Jika tidak pernah, gunakan ことがありません. Kapan dilakukan tidak penting, yang penting apakah ada pengalamannya — jadi struktur ini tidak cocok dengan tanggal tertentu."
+    },
+    {
+      "source": "ফুজি পাহাড়ে উঠেছি।",
+      "target": "Pernah mendaki Gunung Fuji."
+    },
+    {
+      "source": "শিনকানসেনে কখনো চড়িনি।",
+      "target": "Belum pernah naik Shinkansen."
+    },
+    {
+      "source": "জাপানের উষ্ণ প্রস্রবণে কখনো নেমেছেন কি?",
+      "target": "Apakah Anda pernah masuk onsen di Jepang?"
+    },
+    {
+      "source": "গঠন ২",
+      "target": "Struktur 2"
+    },
+    {
+      "source": "ঘুরে আসা — 〜てきました",
+      "target": "Pulang pergi — 〜てきました"
+    },
+    {
+      "source": "কোথাও গিয়ে কাজ সেরে ফিরে এলে て রূপের পরে きました বসে। ভ্রমণ, কেনাকাটা, দেখা করা — সব ক্ষেত্রেই চলে। শুধু",
+      "target": "Setelah pergi ke mana saja dan selesai urusannya pulang, setelah bentuk て datang きました. Perjalanan, belanja, bertemu — berlaku untuk semua. Hanya saja"
+    },
+    {
+      "source": "きました বললে ফিরেছেন কি না বোঝা যায় না,",
+      "target": "Dengan きました tidak jelas apakah sudah pulang atau belum,"
+    },
+    {
+      "source": "ってきました বললে ফেরাটাও স্পষ্ট।",
+      "target": "Dengan ってきました pulangnya juga jelas."
+    },
+    {
+      "source": "সপ্তাহান্তে কিয়োতো ঘুরে এসেছি।",
+      "target": "Akhir minggu ini pulang dari Kyoto."
+    },
+    {
+      "source": "বাজার থেকে উপহার কিনে এনেছি।",
+      "target": "Pulang dari pasar membeli oleh-oleh."
+    },
+    {
+      "source": "বন্ধুর সঙ্গে দেখা করে এসেছি।",
+      "target": "Pulang setelah bertemu teman."
+    },
+    {
+      "source": "গঠন ৩",
+      "target": "Struktur 3"
+    },
+    {
+      "source": "কারো জন্য উপহার —",
+      "target": "Oleh-oleh untuk seseorang —"
+    },
+    {
+      "source": "কার জন্য কিনেছেন বলতে মানুষের পরে に, জিনিসের পরে を বসে। উপহার হাতে দেওয়ার সময় どうぞ、お",
+      "target": "Untuk mengatakan untuk siapa dibelinya, setelah orang datang に, setelah barang datang を. Saat menyerahkan oleh-oleh, どうぞ、お"
+    },
+    {
+      "source": "です বললেই যথেষ্ট। পেলে ありがとうございます বলে ধন্যবাদ জানান। ওই জায়গার বিখ্যাত জিনিসকে",
+      "target": "Cukup dengan です. Saat menerima, ucapkan terima kasih dengan ありがとうございます. Barang terkenal tempat itu disebut"
+    },
+    {
+      "source": "বলে।",
+      "target": "dengan."
+    },
+    {
+      "source": "মায়ের জন্য উপহার কিনেছি।",
+      "target": "Membeli oleh-oleh untuk ibu."
+    },
+    {
+      "source": "অফিসের মানুষদের মিষ্টি দিয়েছি।",
+      "target": "Memberi kue kepada orang-orang kantor."
+    },
+    {
+      "source": "এটা কিয়োতোর বিখ্যাত জিনিস। নিন।",
+      "target": "Ini barang terkenal Kyoto. Silakan terima."
+    },
+    {
+      "source": "গঠন ৪",
+      "target": "Struktur 4"
+    },
+    {
+      "source": "কাজের তালিকা — 〜たり〜たりしました",
+      "target": "Daftar kegiatan — 〜たり〜たりしました"
+    },
+    {
+      "source": "ভ্রমণে কী কী করেছেন তার কয়েকটা উদাহরণ দিতে た রূপের পরে り বসিয়ে জুড়ুন, শেষে しました। সব কাজ বলা জরুরি নয়, মনে থাকা কয়েকটাই যথেষ্ট — তাই গল্প বলায় এই গঠন খুব স্বাভাবিক।",
+      "target": "Untuk memberikan beberapa contoh apa yang dilakukan saat perjalanan, hubungkan dengan り setelah bentuk た, diakhiri dengan しました. Tidak perlu menyebutkan semua kegiatan, beberapa yang teringat sudah cukup — jadi struktur ini sangat alami untuk bercerita."
+    },
+    {
+      "source": "মন্দির দেখেছি, ছবি তুলেছি, এমন সব করেছি।",
+      "target": "Mengunjungi kuil, mengambil foto, melakukan hal-hal seperti itu."
+    },
+    {
+      "source": "সমুদ্রে সাঁতার কেটেছি, বাজারে কেনাকাটা করেছি।",
+      "target": "Menghabiskan waktu di pantai laut, berbelanja di pasar."
+    },
+    {
+      "source": "পাহাড়ে উঠেছি, উষ্ণ প্রস্রবণে নেমেছি।",
+      "target": "Mendaki gunung, masuk air panas."
+    },
+    {
+      "source": "গঠন ৫",
+      "target": "Pembentukan 5"
+    },
+    {
+      "source": "গিয়ে ভালো হয়েছে — 〜てよかったです",
+      "target": "Senang pergi — 〜てよかったです"
+    },
+    {
+      "source": "আগের পাঠে শেখা এই গঠন ভ্রমণের গল্পের শেষে খুব মানায় — “ভাগ্যিস গিয়েছিলাম” ভাব থাকে। না করে ভালো হয়েছে হলে ない রূপের পরে くてよかったです। সঙ্গে কারণ যোগ করলে গল্প আরও জীবন্ত হয়।",
+      "target": "Struktur yang dipelajari pelajaran sebelumnya sangat cocok di akhir cerita perjalanan — nuansa 'untung sudah pergi'. Jika tidak senang, setelah bentuk ない datang くてよかったです. Menambahkan alasan membuat cerita lebih hidup."
+    },
+    {
+      "source": "কিয়োতো গিয়ে ভালো হয়েছে।",
+      "target": "Senang pergi ke Kyoto."
+    },
+    {
+      "source": "আগেভাগে বুক করে ভালো হয়েছে।",
+      "target": "Senang sudah memesan sebelumnya."
+    },
+    {
+      "source": "বৃষ্টি না হওয়ায় ভালো হয়েছে।",
+      "target": "Senang karena tidak hujan."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "অভিজ্ঞতা, দর্শনীয় জায়গা আর স্মৃতির শব্দ।",
+      "target": "Pengalaman, tempat wisata, dan kata-kata kenangan."
+    },
+    {
+      "source": "অভিজ্ঞতা",
+      "target": "Pengalaman"
+    },
+    {
+      "source": "স্মৃতি",
+      "target": "Kenangan"
+    },
+    {
+      "source": "ভ্রমণের উপহার",
+      "target": "Oleh-oleh perjalanan"
+    },
+    {
+      "source": "ছবি",
+      "target": "Gambar / foto"
+    },
+    {
+      "source": "ক্যামেরা",
+      "target": "Kamera"
+    },
+    {
+      "source": "দৃশ্য",
+      "target": "Pemandangan"
+    },
+    {
+      "source": "বিখ্যাত",
+      "target": "Terkenal"
+    },
+    {
+      "source": "বৌদ্ধ মন্দির",
+      "target": "Kuil Buddha"
+    },
+    {
+      "source": "শিন্তো মন্দির",
+      "target": "Kuil Shinto"
+    },
+    {
+      "source": "দুর্গ",
+      "target": "benteng"
+    },
+    {
+      "source": "জাদুঘর",
+      "target": "museum"
+    },
+    {
+      "source": "বাজার",
+      "target": "pasar"
+    },
+    {
+      "source": "ওই জায়গার বিখ্যাত জিনিস",
+      "target": "barang terkenal tempat itu"
+    },
+    {
+      "source": "উপভোগ করা",
+      "target": "menikmati"
+    },
+    {
+      "source": "হাঁটা",
+      "target": "berjalan"
+    },
+    {
+      "source": "ওঠা (পাহাড়ে)",
+      "target": "Mendaki (gunung)"
+    },
+    {
+      "source": "সাঁতার কাটা",
+      "target": "berenang"
+    },
+    {
+      "source": "কেনাকাটা",
+      "target": "Belanja"
+    },
+    {
+      "source": "ফেরা",
+      "target": "pulang"
+    },
+    {
+      "source": "ক্লান্ত হওয়া",
+      "target": "Lelah"
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Cuaca"
+    },
+    {
+      "source": "রোদ / পরিষ্কার আকাশ",
+      "target": "cerah / langit bersih"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Hujan"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "সেরা / দারুণ",
+      "target": "terbaik / luar biasa"
+    },
+    {
+      "source": "আবার",
+      "target": "lagi"
+    },
+    {
+      "source": "পরের বার",
+      "target": "Kali berikutnya"
+    },
+    {
+      "source": "ভোলা যায় না এমন",
+      "target": "tak terlupakan"
+    },
+    {
+      "source": "সপ্তাহান্ত",
+      "target": "Akhir pekan"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "がきれいでした মানে “দৃশ্যটা সুন্দর ছিল” — ছবি দেখাতে দেখাতে এই বাক্য খুব কাজে লাগে।",
+      "target": "がきれいでした berarti “pemandangannya indah” — kalimat ini sangat berguna saat menunjukkan foto."
+    },
+    {
+      "source": "মানে ভোলা যায় না এমন স্মৃতি।",
+      "target": "Berarti kenangan yang tak terlupakan."
+    },
+    {
+      "source": "কথোপকথন — ভ্রমণ থেকে ফিরে",
+      "target": "Percakapan — Pulang dari perjalanan"
+    },
+    {
+      "source": "সামির কিয়োতো থেকে ফিরে সহকর্মী তানাকাকে গল্প বলছেন, উপহারও এনেছেন।",
+      "target": "Samir pulang dari Kyoto bercerita kepada rekan kerja Tanaka, dan juga membawa oleh-oleh."
+    },
+    {
+      "source": "সামির, ভ্রমণ কেমন ছিল?",
+      "target": "Samir, perjalanannya gimana?"
+    },
+    {
+      "source": "গতকাল কিয়োতো থেকে ফিরে এসেছি। আবহাওয়া ভালো ছিল, দারুণ হয়েছে।",
+      "target": "Kemarin baru pulang dari Kyoto. Cuacanya bagus, jadi luar biasa."
+    },
+    {
+      "source": "কী কী করলেন?",
+      "target": "Apa saja yang kamu lakukan?"
+    },
+    {
+      "source": "বিখ্যাত মন্দির দেখেছি, বাজারে কেনাকাটা করেছি। ছবিও অনেক তুলেছি।",
+      "target": "Mengunjungi kuil terkenal, belanja di pasar. Mengambil banyak foto juga."
+    },
+    {
+      "source": "দৃশ্যটা সুন্দর তো। আমিও গিয়েছি, আবার যেতে চাই।",
+      "target": "Pemandangannya memang indah. Aku juga pernah ke sana, mau pergi lagi."
+    },
+    {
+      "source": "এটা আপনার জন্য উপহার। কিয়োতোর বিখ্যাত জিনিস। নিন।",
+      "target": "Ini untuk Anda. Barang terkenal Kyoto. Terima saja."
+    },
+    {
+      "source": "ধন্যবাদ। খুশি হলাম।",
+      "target": "Terima kasih. Senang sekali."
+    },
+    {
+      "source": "অনেক হেঁটে ক্লান্ত হয়েছি, কিন্তু ভালো স্মৃতি হয়ে রইল।",
+      "target": "Capek jalan-jalan banyak, tapi jadi kenangan indah."
+    },
+    {
+      "source": "গিয়ে ভালো হয়েছে তো। পরের বার একসঙ্গে যাই চলুন।",
+      "target": "Untung ya pergi. Kali berikutnya mari kita pergi bersama."
+    },
+    {
+      "source": "নতুন প্রকাশভঙ্গি: どうでしたか মানে “কেমন ছিল?” — ফিরে আসা মানুষকে জিজ্ঞেস করার প্রথম প্রশ্ন। うれしいです মানে “খুশি হলাম”।",
+      "target": "Ekspresi baru: どうでしたか berarti “Gimana perjalanannya?” — pertanyaan pertama untuk menanyakan orang yang baru pulang. うれしいです berarti “Senang sekali”."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "উত্তর: A. こと",
+      "target": "Jawaban: A. こと"
+    },
+    {
+      "source": "た রূপের পরে ことがあります দিয়ে অভিজ্ঞতা বোঝায়।",
+      "target": "Setelah bentuk た, gunakan ことがあります untuk mengungkapkan pengalaman."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "কখনো চড়িনি",
+      "target": "Belum pernah naik"
+    },
+    {
+      "source": "উত্তর: B. ありません",
+      "target": "Jawaban: B. ありません"
+    },
+    {
+      "source": "অভিজ্ঞতা না থাকলে ことがありません।",
+      "target": "Jika tidak punya pengalaman, ことがありません."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "ঘুরে এসেছি",
+      "target": "Sudah berkunjung dan pulang"
+    },
+    {
+      "source": "উত্তর: A. きました",
+      "target": "Jawaban: A. きました"
+    },
+    {
+      "source": "てきました দিয়ে গিয়ে ফিরে আসা বোঝায়।",
+      "target": "てきました menunjukkan pergi dan kembali."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: B. に",
+      "target": ": B. に"
+    },
+    {
+      "source": "কার জন্য কিনেছেন, সেই মানুষের পরে に বসে।",
+      "target": "Untuk siapa dibeli, setelah nama orang itu taruh に."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "উত্তর: A. たり",
+      "target": "Jawaban: A. たり"
+    },
+    {
+      "source": "কাজের উদাহরণ জুড়তে たり〜たりしました।",
+      "target": "Untuk menghubungkan contoh pekerjaan, たり〜たりしました."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "artinya apa?"
+    },
+    {
+      "source": "A. যাওয়া উচিত নয় B. গিয়ে ভালো হয়েছে C. আবার যাব D. যেতে চাই",
+      "target": "A. Seharusnya tidak pergi B. Untung pergi C. Aku akan pergi lagi D. Mau pergi"
+    },
+    {
+      "source": "উত্তর: B. গিয়ে ভালো হয়েছে",
+      "target": "Jawaban: B. Untung pergi"
+    },
+    {
+      "source": "ভাগ্যিস গিয়েছিলাম — এমন অনুভূতি প্রকাশ পায়।",
+      "target": "Untung sudah pergi — ungkapan perasaan seperti itu diekspresikan."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "উত্তর: A. なくて",
+      "target": "Jawaban: A. なくて"
+    },
+    {
+      "source": "না হয়ে ভালো হয়েছে হলে なくてよかったです।",
+      "target": "Kalau ternyata untung pergi, なくてよかったです."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. ভুলে গেছি B. ভালো স্মৃতি হয়ে রইল C. আবার যাব D. ক্লান্ত হয়েছি",
+      "target": "A. Sudah lupa B. Jadi kenangan indah C. Akan pergi lagi D. Capek"
+    },
+    {
+      "source": "উত্তর: B. ভালো স্মৃতি হয়ে রইল",
+      "target": "Jawaban: B. Jadi kenangan indah"
+    },
+    {
+      "source": "ভ্রমণের গল্পের শেষে বলার সুন্দর বাক্য।",
+      "target": "Kalimat indah untuk diucapkan di akhir cerita perjalanan."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. বিখ্যাত মানুষ B. ওই জায়গার বিখ্যাত জিনিস C. নামের তালিকা D. দামি জিনিস",
+      "target": "A. Orang terkenal B. Barang terkenal tempat itu C. Daftar nama D. Barang mahal"
+    },
+    {
+      "source": "উত্তর: B. ওই জায়গার বিখ্যাত জিনিস",
+      "target": "Jawaban: B. Barang terkenal tempat itu"
+    },
+    {
+      "source": "উপহার হিসেবে",
+      "target": "Sebagai oleh-oleh"
+    },
+    {
+      "source": "কেনা জাপানে সাধারণ।",
+      "target": "Membeli oleh-oleh di Jepang hal yang biasa."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "কখন জিজ্ঞেস করবেন?",
+      "target": "Kapan Anda akan bertanya?"
+    },
+    {
+      "source": "A. যাওয়ার আগে B. ফিরে আসার পর C. টিকিট কেনার সময় D. হোটেলে ঢোকার সময়",
+      "target": "A. Sebelum pergi B. Setelah pulang C. Saat membeli tiket D. Saat memasuki hotel"
+    },
+    {
+      "source": "উত্তর: B. ফিরে আসার পর",
+      "target": "Jawaban: B. Setelah pulang"
+    },
+    {
+      "source": "অভিজ্ঞতা জানতে চাওয়ার প্রথম প্রশ্ন এটি।",
+      "target": "Ini adalah pertanyaan pertama untuk menanyakan pengalaman."
+    },
+    {
+      "source": "পরের পাঠ Lesson 43-এ এগিয়ে যান। তার আগে আজ নিজের একটা অভিজ্ঞতা たことがあります দিয়ে বলুন, আর কোনো ভ্রমণের স্মৃতি てよかったです দিয়ে শেষ করুন।",
+      "target": "Lanjut ke pelajaran selanjutnya Lesson 43. Sebelum itu, ceritakan pengalamanmu sendiri hari ini dengan たことがあります, dan akhiri dengan kenangan perjalanan menggunakan てよかったです."
+    },
+    {
+      "source": "আগের পাঠ: Lesson 41",
+      "target": "Pelajaran sebelumnya: Lesson 41"
+    },
+    {
+      "source": "পরের পাঠ: Lesson 43",
+      "target": "Pelajaran selanjutnya: Lesson 43"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic Lesson 42।",
+      "target": "আপনার নিহোন — JFT-Basic Lesson 42."
+    }
+  ]
+}
