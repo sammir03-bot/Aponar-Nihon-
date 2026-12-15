@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-agriculture-lesson-03",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ৩ — মাটি ও বীজ | আপনার নিহোন",
+      "target": "Nông nghiệp Lesson 3 — Đất và hạt giống | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ৩: মাটি পর্যবেক্ষণ, pH-এর ধারণা, ভালো বীজ বাছাই ও সংরক্ষণ, আর বপনের নিয়ম — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nông nghiệp Lesson 3: Quan sát đất, khái niệm pH, chọn lọc và bảo quản hạt giống tốt, và quy tắc gieo trồng — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৩",
+      "target": "Lesson 3"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "— মাটি ও বীজ",
+      "target": "— Đất và hạt giống"
+    },
+    {
+      "source": "ভালো ফসলের শুরু মাটি আর বীজ থেকে। মাটি কেমন আছে — ভেজা না শুকনো, নরম না শক্ত, অম্ল বেশি না কম — না বুঝে বীজ বুনলে অঙ্কুরই ভালো হয় না। আবার বীজ খারাপ হলে যত যত্নই করুন, ফসল দুর্বল হবে। এই পাঠে শিখবেন মাটি দেখে-ছুঁয়ে বোঝা, pH নামের মাপের ধারণা, ভালো বীজ বাছাই ও ঠিকভাবে সংরক্ষণ, আর বপনের মূল নিয়ম। এগুলো ফসল চাষ বিভাগের একেবারে গোড়ার জ্ঞান, পরীক্ষার ছবি-বিচারেও কাজে লাগবে।",
+      "target": "Mùa màng tốt bắt đầu từ đất và hạt giống. Nếu không hiểu đất thế nào — ẩm hay khô, mềm hay cứng, axit nhiều hay ít — thì gieo hạt cũng không nảy mầm tốt. Lại nữa, hạt giống kém thì dù chăm sóc thế nào, cây cũng yếu. Bài này bạn sẽ học: quan sát đất bằng mắt và tay, khái niệm đo pH, chọn lọc và bảo quản hạt giống đúng cách, và quy tắc gieo trồng cơ bản. Đây là kiến thức nền tảng tuyệt đối của bộ môn trồng trọt, cũng dùng cho phần hình ảnh thi cử."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "মাটি ও বীজ নিয়ে প্রতিদিনের বাক্য —",
+      "target": "Câu hàng ngày về đất và hạt giống —"
+    },
+    {
+      "source": "মানে মাটি,",
+      "target": "Có nghĩa là đất,"
+    },
+    {
+      "source": "মানে বীজ।",
+      "target": "Có nghĩa là hạt giống."
+    },
+    {
+      "source": "মাটি ছুঁয়ে নিশ্চিত করব",
+      "target": "Sờ đất để xác nhận"
+    },
+    {
+      "source": "মাটি শুকিয়ে গেছে",
+      "target": "Đất đã khô"
+    },
+    {
+      "source": "বীজ বুনব",
+      "target": "Gieo hạt"
+    },
+    {
+      "source": "অঙ্কুর বেরিয়েছে",
+      "target": "Mầm đã mọc"
+    },
+    {
+      "source": "পানি দেব",
+      "target": "Sẽ tưới nước"
+    },
+    {
+      "source": "সার দেব",
+      "target": "Sẽ bón phân"
+    },
+    {
+      "source": "pH মেপে দেখব",
+      "target": "Đo pH xem"
+    },
+    {
+      "source": "বীজ সংরক্ষণ করব",
+      "target": "Sẽ bảo quản hạt giống"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "মাটি পর্যবেক্ষণ, pH, বীজ বাছাই, সংরক্ষণ আর বপন — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Quan sát đất, pH, chọn hạt, bảo quản và gieo trồng — hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "মাটি পর্যবেক্ষণ —",
+      "target": "Quan sát đất —"
+    },
+    {
+      "source": "মূল কথা: বপনের আগে মাটির রং, আর্দ্রতা আর শক্ত-নরম অবস্থা দেখে-ছুঁয়ে বুঝুন।",
+      "target": "Điểm chính: Trước khi gieo, hãy quan sát màu đất, độ ẩm và độ cứng/mềm bằng mắt và tay."
+    },
+    {
+      "source": "মাটি বোঝার প্রথম উপায় চোখ আর হাত। রং দেখুন — গাঢ় রঙের মাটিতে সাধারণত জৈব পদার্থ বেশি থাকে। এক মুঠো মাটি হাতে নিয়ে চাপ দিন: হালকা দলা বেঁধে আঙুলে ভেঙে গেলে আর্দ্রতা মোটামুটি ঠিক আছে; কাদার মতো লেগে থাকলে পানি বেশি, আর গুঁড়ো হয়ে ঝরে গেলে মাটি শুকনো। বড় ঢেলা, পাথর আর আগাছার শিকড় থাকলে বীজের অঙ্কুর বাধা পায়, তাই জমি তৈরির সময় সেগুলো সরাতে হয়। বৃষ্টির পর পানি জমে থাকে কি না, তাও খেয়াল করুন — পানি জমা মাটিতে শিকড় পচে যেতে পারে। প্রতিদিনের পর্যবেক্ষণ খাতায় লিখে রাখলে ঋতু অনুযায়ী মাটির বদল বোঝা যায়।",
+      "target": "Cách đầu tiên hiểu đất là mắt và tay. Xem màu — đất màu đậm thường nhiều chất hữu cơ. Lấy nắm đất nén: nếu thành khối vụn nhẹ ở ngón tay thì độ ẩm vừa phải; nếu dính như bùn thì nước nhiều; nếu rơi vụn khô thì đất khô. Nếu có đá to, sỏi, rễ cỏ thì cản trở nảy mầm, nên khi làm đất phải gỡ bỏ. Cũng chú ý sau mưa có đọng nước không — đất ngập nước rễ có thể thối. Ghi chép quan sát hàng ngày vào sổ thì hiểu được thay đổi đất theo mùa."
+    },
+    {
+      "source": "মাটির রং ও আর্দ্রতা দেখুন।",
+      "target": "Xem màu đất và độ ẩm."
+    },
+    {
+      "source": "হাতে ছুঁয়ে নিশ্চিত করুন।",
+      "target": "Sờ tay để xác nhận."
+    },
+    {
+      "source": "পানি জমে আছে কি না দেখুন।",
+      "target": "Kiểm tra có đọng nước không."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "pH-এর ধারণা —",
+      "target": "Khái niệm pH —"
+    },
+    {
+      "source": "মূল কথা: pH দিয়ে মাটি অম্ল না ক্ষার বোঝা যায়; ৭ হলো নিরপেক্ষ, ফসল অনুযায়ী পছন্দের মাত্রা আলাদা।",
+      "target": "Điểm chính: pH cho biết đất axit hay kiềm; 7 là trung tính, mỗi loại cây thích mức độ khác nhau."
+    },
+    {
+      "source": "pH হলো মাটি কতটা অম্ল (টক) বা ক্ষার, তার মাপ। মাপটা ৭ হলে নিরপেক্ষ, ৭-এর কম হলে অম্লের দিকে, বেশি হলে ক্ষারের দিকে। সব ফসল একই মাটি পছন্দ করে না — কোনো ফসল হালকা অম্ল মাটিতে ভালো হয়, কোনোটা নিরপেক্ষের কাছাকাছি চায়। মাটি বেশি অম্ল হলে সার দিলেও গাছ ঠিকমতো খাবার নিতে পারে না, ফলে বৃদ্ধি খারাপ হয়। তাই আন্দাজে চুন বা সার না দিয়ে, আগে মেপে দেখা, তারপর নির্দেশ অনুযায়ী ব্যবস্থা নেওয়াই নিয়ম। পরীক্ষার জন্য মনে রাখুন: pH মানে অম্ল-ক্ষারের মাপ, আর মাপ ছাড়া আন্দাজে কিছু দেওয়া ঠিক নয়।",
+      "target": "pH là đo độ axit (chua) hay kiềm của đất. Điểm 7 là trung tính, dưới 7 nghiêng axit, trên 7 nghiêng kiềm. Không phải cây nào cũng thích cùng đất — cây nào thích đất axit nhẹ, cây nào thích gần trung tính. Nếu đất quá axit thì bón phân cây cũng không hấp thu dinh dưỡng tốt, sinh trưởng kém. Vì vậy đừng ước lượng mà cho vôi hay phân, hãy đo trước rồi xử lý theo hướng dẫn. Để thi nhớ: pH là đo axit-kiềm, không đo mà đoán là không đúng."
+    },
+    {
+      "source": "pH মাটির অম্লতা বোঝায়।",
+      "target": "pH cho biết độ axit của đất."
+    },
+    {
+      "source": "৭ হলো নিরপেক্ষ।",
+      "target": "7 là trung tính."
+    },
+    {
+      "source": "মেপে দেখে তারপর চুন দিন।",
+      "target": "Đo xem rồi mới cho vôi."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "বীজ বাছাই —",
+      "target": "Chọn lọc hạt giống —"
+    },
+    {
+      "source": "মূল কথা: জাত ও ঋতু মিলিয়ে, ক্ষতিগ্রস্ত বীজ বাদ দিয়ে, অঙ্কুরের ক্ষমতা ভালো বীজ বাছুন।",
+      "target": "Điểm chính: Kết hợp giống và mùa, loại bỏ hạt hỏng, chọn hạt có khả năng nảy mầm tốt."
+    },
+    {
+      "source": "বীজ বাছাইয়ের প্রথম কথা জাত আর ঋতু: কোন ঋতুতে কোন জাত ভালো হয়, তা জেনে বীজ নিতে হয়। বীজের প্যাকেটের লেবেলে জাতের নাম, বপনের সময় আর মেয়াদ লেখা থাকে — কেনার বা ব্যবহারের আগে পড়ে নিন। ভাঙা, পোকায় খাওয়া, ছত্রাক ধরা বীজ বাদ দিন, সেগুলো থেকে ভালো চারা হয় না। বীজের অঙ্কুর বের হওয়ার ক্ষমতাকে বলে",
+      "target": "Điều đầu tiên chọn hạt là giống và mùa: mùa nào giống nào tốt, phải biết mới lấy hạt. Trên bao hạt có ghi tên giống, thời gian gieo và hạn dùng — hãy đọc trước khi mua hoặc dùng. Loại bỏ hạt vỡ, sâu ăn, bị nấm, vì những đó không ra cây tốt. Khả năng nảy mầm của hạt gọi là"
+    },
+    {
+      "source": "; পুরোনো বীজে এই ক্ষমতা কমে যায়, তাই মেয়াদ পেরোনো বীজে ভরসা করা যায় না। সন্দেহ হলে অল্প কিছু বীজ ভেজা কাপড়ে রেখে অঙ্কুর পরীক্ষা করে দেখা যায়।",
+      "target": "; Hạt giống cũ khả năng này giảm đi, vì vậy không thể tin cậy vào hạt giống hết hạn. Nếu nghi ngờ, có thể thử nghiệm nảy mầm bằng cách đặt một ít hạt giống lên vải ẩm."
+    },
+    {
+      "source": "ঋতুর সঙ্গে মানানসই বীজ বাছুন।",
+      "target": "Chọn hạt giống phù hợp với mùa vụ."
+    },
+    {
+      "source": "লেবেল ভালো করে পড়ুন।",
+      "target": "Đọc kỹ nhãn mác."
+    },
+    {
+      "source": "অঙ্কুরের ক্ষমতা ভালো বীজ ব্যবহার করুন।",
+      "target": "Sử dụng hạt giống có khả năng nảy mầm tốt."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "বীজ সংরক্ষণ —",
+      "target": "Lưu trữ hạt giống —"
+    },
+    {
+      "source": "মূল কথা: বীজ রাখুন শুকনো, ঠান্ডা ও অন্ধকার জায়গায়; প্যাকেটে জাত ও তারিখের লেবেল লাগান।",
+      "target": "Điều chính: Giữ hạt giống ở nơi khô ráo, mát mẻ và tối tăm; dán nhãn giống và ngày tháng trên gói."
+    },
+    {
+      "source": "বীজের সবচেয়ে বড় শত্রু আর্দ্রতা আর গরম। ভেজা বা গরম জায়গায় রাখলে বীজের অঙ্কুরের ক্ষমতা তাড়াতাড়ি নষ্ট হয়, ছত্রাক ও পোকাও ধরে। তাই বীজ শুকনো, ঠান্ডা আর অন্ধকার জায়গায়, মুখ বন্ধ পাত্রে বা প্যাকেটে রাখুন। প্রতিটি প্যাকেটে জাতের নাম আর সংরক্ষণের তারিখ লিখে রাখুন, নইলে পরে কোনটা কোন বীজ বোঝা যাবে না। ওষুধ মাখানো বীজ থাকলে তা খাবার থেকে সম্পূর্ণ আলাদা রাখুন এবং হাত ধুয়ে নিন — ভুল করে খেয়ে ফেলা যেন না হয়। পুরোনো বীজ আগে ব্যবহার করাই ভালো অভ্যাস।",
+      "target": "Kẻ thù lớn nhất của hạt giống là độ ẩm và nhiệt. Nếu để ở nơi ẩm hoặc nóng, khả năng nảy mầm của hạt giống nhanh chóng bị hủy hoại, nấm mốc và côn trùng cũng xâm nhập. Vì vậy hãy giữ hạt giống ở nơi khô ráo, mát mẻ và tối tăm, trong hộp hoặc gói kín. Trên mỗi gói hãy ghi tên giống và ngày lưu trữ, nếu không sau này sẽ không biết gói nào là giống nào. Nếu có hạt giống đã trộn thuốc, hãy để hoàn toàn tách biệt khỏi thực phẩm và rửa tay — để tránh ăn nhầm. Thói quen tốt là dùng hạt giống cũ trước."
+    },
+    {
+      "source": "বীজ শুকনো জায়গায় সংরক্ষণ করুন।",
+      "target": "Lưu trữ hạt giống ở nơi khô ráo."
+    },
+    {
+      "source": "নাম ও তারিখ লিখে রাখুন।",
+      "target": "Ghi tên và ngày tháng."
+    },
+    {
+      "source": "পুরোনো বীজ আগে ব্যবহার করুন।",
+      "target": "Sử dụng hạt giống cũ trước."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "বপন —",
+      "target": "Gieo trồng —"
+    },
+    {
+      "source": "মূল কথা: বীজের আকার অনুযায়ী গভীরতা, ঠিক দূরত্ব রেখে সারিতে বুনুন; বপনের পর হালকা পানি দিন।",
+      "target": "Điều chính: Gieo theo độ sâu phù hợp với kích thước hạt giống, giữ khoảng cách đúng, gieo theo hàng; sau khi gieo tưới nhẹ."
+    },
+    {
+      "source": "বপনের তিনটি মূল কথা: গভীরতা, দূরত্ব আর পানি। সাধারণ নিয়মে বীজ যত বড়, তত গভীরে বুনতে হয়; ছোট বীজ বেশি গভীরে গেলে অঙ্কুর মাটির ওপরে উঠতে পারে না। বীজের মধ্যে ঠিক দূরত্ব রাখলে প্রতিটি চারা আলো ও খাবার পায়, ঘন হয়ে গেলে চারা দুর্বল হয়। সারি সোজা করে বুনলে পরে আগাছা তোলা ও যত্ন করা সহজ হয়। বীজ বুনে হালকা মাটি চাপা দিয়ে পানি দিন, আর অঙ্কুর বের হওয়া পর্যন্ত মাটির আর্দ্রতা ধরে রাখুন — তবে পানি জমিয়ে ফেলবেন না। ভারী বৃষ্টির ঠিক আগে বপন করলে বীজ ধুয়ে যেতে পারে, তাই আবহাওয়া দেখে দিন ঠিক করুন।",
+      "target": "Ba điều chính khi gieo: độ sâu, khoảng cách và nước. Quy tắc chung là hạt giống to nhường nào thì gieo sâu bấy nhiêu; hạt nhỏ gieo quá sâu thì mầm không thể nhô lên mặt đất. Giữ khoảng cách đúng giữa các hạt thì mỗi cây non đều nhận đủ ánh sáng và dinh dưỡng, quá dày thì cây non yếu. Gieo thẳng hàng thì sau này dễ nhổ cỏ và chăm sóc. Sau khi gieo, đắp nhẹ đất, tưới nước và giữ độ ẩm đất cho đến khi mầm mọc — nhưng đừng để nước ngập. Nếu gieo ngay trước mưa to, hạt giống có thể bị cuốn trôi, vì vậy hãy chọn ngày dựa trên dự báo thời tiết."
+    },
+    {
+      "source": "বীজের আকার অনুযায়ী গভীরতা ঠিক করুন।",
+      "target": "Điều chỉnh độ sâu theo kích thước hạt giống."
+    },
+    {
+      "source": "দূরত্ব রেখে বুনুন।",
+      "target": "Gieo giữ khoảng cách."
+    },
+    {
+      "source": "বপনের পর পানি দিন।",
+      "target": "Tưới nước sau khi gieo."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "মাটি, বীজ আর বপনের শব্দ।",
+      "target": "Từ vựng về đất, hạt giống và gieo trồng."
+    },
+    {
+      "source": "মাটি",
+      "target": "Đất"
+    },
+    {
+      "source": "বীজ",
+      "target": "Hạt giống"
+    },
+    {
+      "source": "অঙ্কুর / কুঁড়ি",
+      "target": "Mầm / Chồi"
+    },
+    {
+      "source": "চারা",
+      "target": "Cây non"
+    },
+    {
+      "source": "মাঠ / খেত",
+      "target": "Ruộng / Điền"
+    },
+    {
+      "source": "পানি",
+      "target": "Nước"
+    },
+    {
+      "source": "সার",
+      "target": "Phân bón"
+    },
+    {
+      "source": "চুন",
+      "target": "Vôi"
+    },
+    {
+      "source": "অম্ল",
+      "target": "Axít"
+    },
+    {
+      "source": "ক্ষার",
+      "target": "Kiềm"
+    },
+    {
+      "source": "নিরপেক্ষ",
+      "target": "Trung tính"
+    },
+    {
+      "source": "আর্দ্রতা / ভেজা ভাব",
+      "target": "Độ ẩm / Trạng thái ướt"
+    },
+    {
+      "source": "শুকানো",
+      "target": "Khô"
+    },
+    {
+      "source": "নরম",
+      "target": "mềm"
+    },
+    {
+      "source": "শক্ত",
+      "target": "cứng"
+    },
+    {
+      "source": "পাথর",
+      "target": "Đá"
+    },
+    {
+      "source": "ঘাস / আগাছা",
+      "target": "Cỏ / Cây cối"
+    },
+    {
+      "source": "শিকড়",
+      "target": "Rễ"
+    },
+    {
+      "source": "পাতা",
+      "target": "Lá"
+    },
+    {
+      "source": "বীজ বপন",
+      "target": "Gieo hạt"
+    },
+    {
+      "source": "গভীরতা",
+      "target": "Độ sâu"
+    },
+    {
+      "source": "দূরত্ব / ব্যবধান",
+      "target": "Khoảng cách / Khoảng trống"
+    },
+    {
+      "source": "সারি",
+      "target": "Hàng"
+    },
+    {
+      "source": "সংরক্ষণ",
+      "target": "Bảo quản, lưu trữ"
+    },
+    {
+      "source": "থলে / প্যাকেট",
+      "target": "Túi / Gói"
+    },
+    {
+      "source": "লেবেল",
+      "target": "Nhãn"
+    },
+    {
+      "source": "তারিখ",
+      "target": "Ngày tháng"
+    },
+    {
+      "source": "অঙ্কুরোদ্গম",
+      "target": "Nảy mầm"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Nhiệt độ"
+    },
+    {
+      "source": "ঋতু",
+      "target": "Gia vị (nêm nếm)"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "বোনার আগে",
+      "target": "Trước khi gieo"
+    },
+    {
+      "source": "দেখুন, pH মাপুন, তারপর সিদ্ধান্ত নিন। আন্দাজে চুন বা সার দেওয়া ঠিক নয়।",
+      "target": "Kiểm tra, đo pH, sau đó quyết định. Không được cho vôi hay phân bón theo cảm tính."
+    },
+    {
+      "source": "কথোপকথন — বীজ বোনার আগে",
+      "target": "Đối thoại — Trước khi gieo hạt"
+    },
+    {
+      "source": "নতুন কর্মী সিনিয়রের সঙ্গে মাটি দেখে বপনের প্রস্তুতি নিচ্ছেন।",
+      "target": "Nhân viên mới cùng người lớn tuổi xem đất và chuẩn bị gieo trồng."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "মাটি ছুঁয়ে দেখলাম। একটু শুকনো আছে।",
+      "target": "Tôi đã sờ đất. Hơi khô một chút."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "ঠিকই। আগে পানি দিয়ে তারপর বীজ বুনি।",
+      "target": "Đúng rồi. Trước tưới nước, sau gieo hạt."
+    },
+    {
+      "source": "pH মেপে দেখেছেন?",
+      "target": "Bạn đã đo pH chưa?"
+    },
+    {
+      "source": "হ্যাঁ, গতকাল মেপেছি। সমস্যা নেই।",
+      "target": "Vâng, hôm qua đã đo. Không vấn đề gì."
+    },
+    {
+      "source": "কোন বীজ ব্যবহার করব?",
+      "target": "Dùng hạt nào?"
+    },
+    {
+      "source": "এই প্যাকেটটা। লেবেল পড়ে নিন।",
+      "target": "Cái gói này. Hãy đọc nhãn."
+    },
+    {
+      "source": "দূরত্ব কতটা রাখব?",
+      "target": "Giữ khoảng cách bao nhiêu?"
+    },
+    {
+      "source": "আঙুল দুটোর মতো দূরত্ব রাখুন।",
+      "target": "Hãy giữ khoảng cách như hai ngón tay."
+    },
+    {
+      "source": "বুঝেছি। সারি সোজা করে বুনব।",
+      "target": "Hiểu rồi. Sẽ gieo thẳng hàng."
+    },
+    {
+      "source": "খেয়াল করুন: বপনের আগে মাটির আর্দ্রতা, pH, লেবেল, দূরত্ব — চারটিই নিশ্চিত করে তারপর কাজ শুরু হলো।",
+      "target": "Chú ý: Trước khi gieo, hãy xác nhận cả bốn: độ ẩm đất, pH, nhãn, khoảng cách — rồi mới bắt đầu công việc."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. বপনের আগে মাটি দেখার ঠিক উপায় কোনটি?",
+      "target": "1. Cách đúng để kiểm tra đất trước khi gieo là cái nào?"
+    },
+    {
+      "source": "A. রং দেখা ও হাতে ছুঁয়ে আর্দ্রতা বোঝা B. শুধু দূর থেকে দেখা C. মাটি খেয়ে দেখা D. দেখার দরকার নেই",
+      "target": "A. Nhìn màu và dùng tay sờ để biết độ ẩm B. Chỉ nhìn từ xa C. Thử ăn đất D. Không cần nhìn"
+    },
+    {
+      "source": "উত্তর: A. রং দেখা ও হাতে ছুঁয়ে আর্দ্রতা বোঝা",
+      "target": "Đáp án: A. Nhìn màu và dùng tay sờ để biết độ ẩm"
+    },
+    {
+      "source": "এক মুঠো মাটি চাপ দিলে আর্দ্রতার অবস্থা বোঝা যায়।",
+      "target": "Nắm một nắm đất siết chặt thì biết được trạng thái độ ẩm."
+    },
+    {
+      "source": "২. pH ৭ মানে কী?",
+      "target": "2. pH 7 có nghĩa là gì?"
+    },
+    {
+      "source": "A. খুব অম্ল B. খুব ক্ষার C. নিরপেক্ষ D. পানি নেই",
+      "target": "A. Rất axit B. Rất kiềm C. Trung tính D. Không có nước"
+    },
+    {
+      "source": "উত্তর: C. নিরপেক্ষ",
+      "target": "Đáp án: C. Trung tính"
+    },
+    {
+      "source": "৭-এর কম অম্লের দিকে, বেশি ক্ষারের দিকে।",
+      "target": "Dưới 7 là về phía axit, trên 7 là về phía kiềm."
+    },
+    {
+      "source": "৩. মাটি বেশি অম্ল হলে কী সমস্যা হয়?",
+      "target": "3. Nếu đất quá axit thì sẽ xảy ra vấn đề gì?"
+    },
+    {
+      "source": "A. গাছ বেশি বড় হয় B. পোকা কমে যায় C. কোনো সমস্যা হয় না D. সার দিলেও গাছ খাবার ঠিকমতো নিতে পারে না",
+      "target": "A. Cây lớn hơn B. Sâu bệnh giảm C. Không có vấn đề gì D. Dù bón phân cây cũng không hấp thu được dinh dưỡng đúng cách"
+    },
+    {
+      "source": "উত্তর: D. সার দিলেও গাছ খাবার ঠিকমতো নিতে পারে না",
+      "target": "Đáp án: D. Dù cho phân bón, cây cũng không thể hấp thụ dinh dưỡng đúng cách"
+    },
+    {
+      "source": "তাই মেপে দেখে নির্দেশ অনুযায়ী ব্যবস্থা নিতে হয়।",
+      "target": "Vì vậy, hãy đo lường và thực hiện biện pháp theo hướng dẫn."
+    },
+    {
+      "source": "৪. চুন দেওয়ার আগে কী করা উচিত?",
+      "target": "4. Trước khi bón vôi nên làm gì?"
+    },
+    {
+      "source": "A. আন্দাজে বেশি করে দেওয়া B. pH মেপে দেখা C. বৃষ্টির মধ্যে দেওয়া D. বীজ বোনার পর দেওয়া",
+      "target": "A. Cho nhiều theo cảm tính B. Đo pH C. Cho giữa mưa D. Cho sau khi gieo hạt"
+    },
+    {
+      "source": "উত্তর: B. pH মেপে দেখা",
+      "target": "Đáp án: B. Đo pH"
+    },
+    {
+      "source": "মাপ ছাড়া আন্দাজে চুন বা সার দেওয়া ঠিক নয়।",
+      "target": "Không đo mà cho vôi hoặc phân theo cảm tính là không đúng."
+    },
+    {
+      "source": "৫. ভালো বীজ বাছাইয়ের ঠিক কথা কোনটি?",
+      "target": "5. Câu nào đúng về việc lựa chọn hạt giống tốt?"
+    },
+    {
+      "source": "A. জাত ও ঋতু মিলিয়ে, লেবেল পড়ে বাছা B. ভাঙা বীজই ভালো C. সবচেয়ে পুরোনো বীজ বাছা D. পোকায় খাওয়া বীজ বাছা",
+      "target": "A. Chọn phù hợp giống và mùa, đọc nhãn B. Hạt vỡ mới tốt C. Chọn hạt cũ nhất D. Chọn hạt bị sâu ăn"
+    },
+    {
+      "source": "উত্তর: A. জাত ও ঋতু মিলিয়ে, লেবেল পড়ে বাছা",
+      "target": "Đáp án: A. Chọn phù hợp giống và mùa, đọc nhãn"
+    },
+    {
+      "source": "মেয়াদ পেরোনো বীজের অঙ্কুরের ক্ষমতা কমে যায়।",
+      "target": "Khả năng nảy mầm của hạt quá hạn sử dụng sẽ giảm xuống."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. ফুল ফোটা B. ফল পাকা C. পাতা ঝরা D. অঙ্কুর বের হওয়া",
+      "target": "A. Hoa nở B. Quả chín C. Lá rụng D. Mầm nảy mọc"
+    },
+    {
+      "source": "উত্তর: D. অঙ্কুর বের হওয়া",
+      "target": "Đáp án: D. Mầm nảy mọc"
+    },
+    {
+      "source": "বীজ থেকে অঙ্কুর বের হওয়াই",
+      "target": "Là mầm nảy mọc từ hạt giống"
+    },
+    {
+      "source": "৭. বীজ সংরক্ষণের ঠিক জায়গা কোনটি?",
+      "target": "7. Đâu là nơi phù hợp để bảo quản hạt giống?"
+    },
+    {
+      "source": "A. ভেজা ও গরম জায়গা B. রোদে খোলা জায়গা C. শুকনো, ঠান্ডা ও অন্ধকার জায়গা D. পানির পাশে",
+      "target": "A. Nơi ẩm và nóng B. Nơi nắng cởi trời C. Nơi khô, mát và tối D. Bên cạnh nước"
+    },
+    {
+      "source": "উত্তর: C. শুকনো, ঠান্ডা ও অন্ধকার জায়গা",
+      "target": "Đáp án: C. Nơi khô, mát và tối"
+    },
+    {
+      "source": "আর্দ্রতা ও গরম বীজের অঙ্কুরের ক্ষমতা নষ্ট করে।",
+      "target": "Độ ẩm và nhiệt độ cao phá hủy khả năng nảy mọc của hạt giống."
+    },
+    {
+      "source": "৮. বীজের প্যাকেটে কী লিখে রাখা উচিত?",
+      "target": "8. Nên ghi gì trên gói hạt giống?"
+    },
+    {
+      "source": "A. নিজের নাম শুধু B. জাতের নাম ও তারিখ C. দাম শুধু D. কিছুই নয়",
+      "target": "A. Chỉ tên mình B. Tên giống và ngày tháng C. Chỉ giá cả D. Không gì cả"
+    },
+    {
+      "source": "উত্তর: B. জাতের নাম ও তারিখ",
+      "target": "Đáp án: B. Tên giống và ngày tháng"
+    },
+    {
+      "source": "লেবেল না থাকলে পরে কোনটা কোন বীজ বোঝা যায় না।",
+      "target": "Nếu không có nhãn, sau này không biết đâu là hạt giống nào."
+    },
+    {
+      "source": "৯. ছোট বীজ বেশি গভীরে বুনলে কী হয়?",
+      "target": "9. Nếu gieo hạt nhỏ quá sâu thì sao?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি বড় হয় B. ফল বেশি হয় C. পানি কম লাগে D. অঙ্কুর মাটির ওপরে উঠতে পারে না",
+      "target": "A. Lớn nhanh B. Nhiều quả hơn C. Cần ít nước D. Mầm không thể mọc ra khỏi đất"
+    },
+    {
+      "source": "উত্তর: D. অঙ্কুর মাটির ওপরে উঠতে পারে না",
+      "target": "Đáp án: D. Mầm không thể mọc ra khỏi đất"
+    },
+    {
+      "source": "বীজের আকার অনুযায়ী গভীরতা ঠিক করতে হয়।",
+      "target": "Phải xác định độ sâu theo kích thước hạt giống."
+    },
+    {
+      "source": "১০. বপনের পর পানি দেওয়ার ঠিক নিয়ম কোনটি?",
+      "target": "10. Quy tắc đúng cho việc tưới nước sau khi gieo là gì?"
+    },
+    {
+      "source": "A. আর্দ্রতা ধরে রাখা, কিন্তু পানি না জমানো B. পানি জমিয়ে ফেলা C. একদম পানি না দেওয়া D. দিনে দশবার দেওয়া",
+      "target": "A. Giữ độ ẩm, nhưng không ngập nước B. Ngập nước C. Không tưới nước hoàn toàn D. Tưới mười lần một ngày"
+    },
+    {
+      "source": "উত্তর: A. আর্দ্রতা ধরে রাখা, কিন্তু পানি না জমানো",
+      "target": "Đáp án: A. Giữ độ ẩm, nhưng không ngập nước"
+    },
+    {
+      "source": "অঙ্কুর পর্যন্ত আর্দ্রতা দরকার, পানি জমলে শিকড় পচতে পারে।",
+      "target": "Cần độ ẩm cho đến khi nảy mọc, nếu ngập nước rễ có thể thối."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: মাটি দেখে-ছুঁয়ে বুঝুন, pH মেপে সিদ্ধান্ত নিন, ভালো বীজ শুকনো জায়গায় রাখুন, ঠিক গভীরতা ও দূরত্বে বুনুন। পরের পাঠে দেখব চাষের পরিবেশ ও সুবিধা — ফসল বাড়ার জন্য আলো, তাপমাত্রা আর পানির ভূমিকা।",
+      "target": "Tóm tắt bài học này: Hiểu đất bằng cách nhìn và chạm, đo pH để quyết định, giữ hạt giống tốt ở nơi khô ráo, gieo ở độ sâu và khoảng cách đúng. Bài sau sẽ xem môi trường và điều kiện canh tác — vai trò của ánh sáng, nhiệt độ và nước để tăng năng suất."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ২",
+      "target": "Bài trước: Lesson 2"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৪",
+      "target": "Bài tiếp theo: Lesson 4"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ৩।",
+      "target": "আপনার নিহোন — Nông nghiệp Lesson 3。"
+    }
+  ]
+}

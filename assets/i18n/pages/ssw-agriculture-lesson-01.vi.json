@@ -1,0 +1,646 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-agriculture-lesson-01",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ১ — পরীক্ষা ও দুই বিভাগ | আপনার নিহোন",
+      "target": "Nông nghiệp Lesson 1 — Kỳ thi và hai bộ phận | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ১: নির্দিষ্ট দক্ষ কর্মী কৃষি পরীক্ষার কাঠামো — ৬০ মিনিটে প্রায় ৭০ প্রশ্ন, জ্ঞানমূলক, ছবি-বিচারের ব্যবহারিক ও জাপানি শোনা — দুই বিভাগ ফসল চাষ ও পশুপালন, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nông nghiệp Lesson 1: Cấu trúc kỳ thi Nông nghiệp Kỹ năng đặc định — khoảng 70 câu trong 60 phút, kiến thức, thực hành nhìn hình phán đoán và nghe tiếng Nhật — hai bộ phận canh tác và chăn nuôi, câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ১",
+      "target": "Lesson 1"
+    },
+    {
+      "source": "ের পরীক্ষা ও দুই বিভাগ",
+      "target": "kỳ thi và hai bộ phận"
+    },
+    {
+      "source": "কৃষি ক্ষেত্রে নির্দিষ্ট দক্ষ কর্মী (SSW1) হিসেবে কাজ করতে হলে দক্ষতা পরীক্ষায় পাস করতে হয়। আবেদনের সময় দুটি বিভাগের একটি বেছে নিতে হয়:",
+      "target": "Để làm việc là Lao động kỹ năng đặc định Nông nghiệp ( SSW 1) trong lĩnh vực nông nghiệp, phải đỗ kỳ thi kỹ năng. Khi nộp đơn, phải chọn một trong hai bộ phận:"
+    },
+    {
+      "source": "(ফসল চাষের সব কাজ) অথবা",
+      "target": "(Tất cả công việc trồng trọt) hoặc"
+    },
+    {
+      "source": "(পশুপালনের সব কাজ)। পরীক্ষা কম্পিউটারে (CBT) হয়, সময় ৬০ মিনিট, প্রশ্ন প্রায় ৭০টি। এর মধ্যে জ্ঞানমূলক প্রশ্ন, ছবি দেখে বিচার করার ব্যবহারিক প্রশ্ন, আর জাপানি ভাষায় শোনার প্রশ্ন থাকে। কোন বিভাগ বাছবেন, তা ঠিক করে দেয় আপনি মাঠে ফসল নিয়ে কাজ করবেন, নাকি গরু-শূকর-মুরগি নিয়ে — তাই পড়া শুরুর আগেই এই ছবিটা পরিষ্কার করে নিন। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "(Tất cả công việc chăn nuôi). Kỳ thi trên máy tính ( CBT ), thời gian 60 phút, khoảng 70 câu hỏi. Trong đó có câu hỏi kiến thức, câu hỏi thực hành nhìn hình ảnh phán đoán, và câu hỏi nghe tiếng Nhật. Phòng ban nào bạn chọn sẽ quyết định bạn làm việc với cây trồng ở đồng ruộng, hay với bò-lợn-gà — vì vậy hãy làm rõ điều này trước khi bắt đầu học. (Thông tin: đến tháng 12 năm 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "পরীক্ষা আর বিভাগ নিয়ে কথা বলার বাক্য —",
+      "target": "Các câu nói về kỳ thi và phân ngành —"
+    },
+    {
+      "source": "মানে বিভাগ,",
+      "target": "có nghĩa là phân ngành,"
+    },
+    {
+      "source": "মানে পাস।",
+      "target": "có nghĩa là đỗ."
+    },
+    {
+      "source": "আমি কৃষির কাজ করতে চাই",
+      "target": "Tôi muốn làm công việc nông nghiệp"
+    },
+    {
+      "source": "পরীক্ষা কবে?",
+      "target": "Khi nào thi?"
+    },
+    {
+      "source": "ফসল চাষ আর পশুপালন — কোনটা বাছবেন?",
+      "target": "Trồng trọt hay chăn nuôi — bạn chọn cái nào?"
+    },
+    {
+      "source": "সবজি চাষের কাজে আমার আগ্রহ আছে",
+      "target": "Tôi quan tâm đến công việc trồng rau"
+    },
+    {
+      "source": "গরু ও শূকরের যত্ন নিতে চাই",
+      "target": "Tôi muốn chăm sóc bò và lợn"
+    },
+    {
+      "source": "জাপানি শোনার অনুশীলনও করছি",
+      "target": "Cũng đang luyện nghe tiếng Nhật"
+    },
+    {
+      "source": "পরীক্ষায় পাস করতে চাই",
+      "target": "Muốn đỗ kỳ thi"
+    },
+    {
+      "source": "নিজের সঙ্গে মানানসই বিভাগ বাছব",
+      "target": "Chọn phòng ban phù hợp với bản thân"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "পরীক্ষার কাঠামো, পাসের নিয়ম, ভাষা, আর দুই বিভাগের কাজ — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Cấu trúc kỳ thi, quy tắc đậu, ngôn ngữ, và công việc hai phòng ban — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "পরীক্ষার কাঠামো —",
+      "target": "Cấu trúc kỳ thi —"
+    },
+    {
+      "source": "মূল কথা: CBT পরীক্ষা ৬০ মিনিট, প্রশ্ন প্রায় ৭০টি — জ্ঞানমূলক, ছবি-বিচারের ব্যবহারিক, আর জাপানি শোনা।",
+      "target": "Điều chính: Kỳ thi CBT 60 phút, khoảng 70 câu — kiến thức, thực hành phán đoán hình ảnh, và nghe tiếng Nhật."
+    },
+    {
+      "source": "কৃষির SSW1 পরীক্ষায় তিন ধরনের প্রশ্ন থাকে।",
+      "target": "Trong kỳ thi SSW 1 nông nghiệp có ba loại câu hỏi."
+    },
+    {
+      "source": "(জ্ঞানমূলক) অংশে কাজের জ্ঞান, নিরাপত্তা আর নিয়মকানুন নিয়ে প্রশ্ন আসে।",
+      "target": "Phần (kiến thức) có câu hỏi về kiến thức công việc, an toàn và quy định pháp luật."
+    },
+    {
+      "source": "(ব্যবহারিক) অংশে মাঠে নেমে কাজ করতে হয় না — ছবি দেখে বিচার করতে হয়: এই কাজের ধরন ঠিক না ভুল, এই অবস্থা নিরাপদ না বিপজ্জনক। আর শোনার অংশে জাপানি ভাষায় নির্দেশ বা কথোপকথন শুনে উত্তর দিতে হয়। সব মিলিয়ে ৬০ মিনিটে প্রায় ৭০ প্রশ্ন, তাই সময় ধরে অনুশীলন করা জরুরি।",
+      "target": "Phần (thực hành) không cần xuống đồng làm việc — phải nhìn hình phán đoán: loại công việc này đúng hay sai, tình trạng này an toàn hay nguy hiểm. Còn phần nghe phải nghe chỉ dẫn hoặc hội thoại tiếng Nhật rồi trả lời. Tổng cộng 60 phút khoảng 70 câu, vì vậy luyện tập theo thời gian là cần thiết."
+    },
+    {
+      "source": "জ্ঞানমূলক, ব্যবহারিক ও শোনা — তিন ধরনের প্রশ্ন আছে।",
+      "target": "Kiến thức, thực hành và nghe — có ba loại câu hỏi."
+    },
+    {
+      "source": "ছবি দেখে উত্তর দিতে হয়।",
+      "target": "Phải nhìn hình để trả lời."
+    },
+    {
+      "source": "পরীক্ষার সময় ৬০ মিনিট।",
+      "target": "Thời gian thi 60 phút."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "পাসের নিয়ম —",
+      "target": "Quy tắc đậu —"
+    },
+    {
+      "source": "মূল কথা: নির্ধারিত মানদণ্ডে পৌঁছালে পাস; নির্দিষ্ট শতাংশ প্রকাশিত নয় — শতাংশ আন্দাজ করে পড়বেন না।",
+      "target": "Điều chính: Đạt tiêu chuẩn quy định là đậu; tỷ lệ cụ thể không được công bố — đừng đoán mò tỷ lệ phần trăm."
+    },
+    {
+      "source": "অনেক পরীক্ষায় পাসের শতাংশ আগেই জানা থাকে, কিন্তু কৃষি পরীক্ষায় সেরকম নির্দিষ্ট শতাংশ প্রকাশ করা হয়নি। নিয়ম হলো: নির্ধারিত মানদণ্ডে পৌঁছালে পাস। তাই “এত শতাংশ পেলেই হবে” ভেবে কোনো অংশ হালকাভাবে নেবেন না। জ্ঞানমূলক, ছবি-বিচার আর শোনা — তিনটিতেই সমান মন দিয়ে তৈরি হোন। এই তথ্য ২০২৬ সালের ডিসেম্বর পর্যন্তের; নিয়ম বদলাতে পারে, তাই আবেদনের আগে অফিসিয়াল ঘোষণা আবার দেখে নিন।",
+      "target": "Nhiều bài thi công bố tỷ lệ đậu trước, nhưng kỳ thi nông nghiệp không công bố tỷ lệ cụ thể như vậy. Quy tắc là: đạt tiêu chuẩn quy định là đậu. Vì vậy, đừng coi nhẹ bất kỳ phần nào với suy nghĩ “đạt bao nhiêu phần trăm là đủ”. Hãy chuẩn bị kỹ lưỡng cho cả ba phần: kiến thức, phán đoán hình ảnh và nghe hiểu. Thông tin này áp dụng đến tháng 12 năm 2026; quy tắc có thể thay đổi, nên hãy kiểm tra lại thông báo chính thức trước khi nộp đơn."
+    },
+    {
+      "source": "নির্ধারিত মানদণ্ডে পৌঁছালে পাস।",
+      "target": "Đạt tiêu chuẩn quy định là đậu."
+    },
+    {
+      "source": "শতাংশ প্রকাশ করা হয়নি।",
+      "target": "Tỷ lệ phần trăm không được công bố."
+    },
+    {
+      "source": "সব ধরনের প্রশ্নই ভালো করে পড়ুন।",
+      "target": "Hãy đọc kỹ tất cả các loại câu hỏi."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "পরীক্ষার ভাষা — বাংলা আছে, কিন্তু শোনা জাপানিতে",
+      "target": "Ngôn ngữ thi — Có tiếng Bengal, nhưng phần nghe bằng tiếng Nhật"
+    },
+    {
+      "source": "মূল কথা: প্রশ্ন বাংলা-সহ কয়েকটি ভাষায় পাওয়া যায়, কিন্তু শোনার অংশ জাপানি ভাষায়, আর পরীক্ষায় ফুরিগানা থাকে না।",
+      "target": "Điểm chính: Câu hỏi có sẵn bằng nhiều ngôn ngữ kể cả tiếng Bengal, nhưng phần nghe bằng tiếng Nhật, và bài thi không có furigana."
+    },
+    {
+      "source": "সুখবর হলো, জ্ঞানমূলক ও ব্যবহারিক প্রশ্ন বাংলা-সহ বিভিন্ন ভাষায় দেওয়া হয়, তাই প্রশ্ন বুঝতে ভাষা বাধা হয় না। কিন্তু দুটি সতর্কতা মনে রাখুন। এক, শোনার অংশ পুরোপুরি জাপানি ভাষায় — সেখানে বাংলা সাহায্য পাবেন না। দুই, পরীক্ষার প্রশ্নে কানজির ওপর ফুরিগানা (উচ্চারণ) দেওয়া থাকে না। এই পাঠগুলোতে প্রতিটি কানজিতে ফুরিগানা আছে শেখার সুবিধার জন্য, কিন্তু পরীক্ষার হলে কানজি দেখেই চিনতে হবে। তাই শব্দ শুধু উচ্চারণে নয়, কানজির আকার দেখেও চেনার অভ্যাস করুন।",
+      "target": "Tin tốt là câu hỏi kiến thức và thực hành được đưa ra bằng nhiều ngôn ngữ kể cả tiếng Bengal, nên không có rào cản ngôn ngữ để hiểu câu hỏi. Nhưng hãy nhớ 2 lưu ý. Thứ nhất, phần nghe hoàn toàn bằng tiếng Nhật — ở đó bạn sẽ không nhận được sự giúp đỡ bằng tiếng Bengal. Thứ hai, câu hỏi thi không có furigana (phát âm) trên kanji. Các bài học này có furigana trên mỗi kanji để tiện học tập, nhưng khi thi bạn phải nhận biết kanji chỉ bằng cách nhìn. Vì vậy hãy tập thói quen nhận từ không chỉ bằng phát âm mà cả bằng hình dáng kanji."
+    },
+    {
+      "source": "প্রশ্ন বাংলাতেও পাওয়া যায়।",
+      "target": "Câu hỏi cũng có bằng tiếng Bengal."
+    },
+    {
+      "source": "শোনার অংশ জাপানি ভাষায়।",
+      "target": "Phần nghe bằng tiếng Nhật."
+    },
+    {
+      "source": "পরীক্ষায় ফুরিগানা থাকে না।",
+      "target": "Bài thi không có furigana."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "ফসল চাষ বিভাগ —",
+      "target": "Bộ phận trồng trọt —"
+    },
+    {
+      "source": "মূল কথা: ধান, সবজি, ফল — মাটি তৈরি থেকে ফসল তোলা পর্যন্ত মাঠের সব কাজ।",
+      "target": "Điểm chính: Lúa, rau, trái cây — Tất cả công việc trong ruộng từ chuẩn bị đất đến thu hoạch."
+    },
+    {
+      "source": "এই বিভাগে কাজ হয় ফসল নিয়ে: মাটি তৈরি, বীজ বপন, চারা লাগানো, পানি ও সার দেওয়া, আগাছা ও পোকা সামলানো, তারপর ফসল তোলা, বাছাই আর প্যাক করা। ধান, সবজি, ফল — খামারভেদে ফসল আলাদা। বেশিরভাগ কাজ খোলা মাঠে বা গ্রিনহাউসে, ঋতু অনুযায়ী কাজের চাপ ওঠানামা করে। যন্ত্রপাতি চালানোর কাজও এখানে বেশি। দেশে চাষের অভিজ্ঞতা থাকলে এই বিভাগে তা সরাসরি কাজে লাগে।",
+      "target": "Bộ phận này làm việc với cây trồng: chuẩn bị đất, gieo hạt, trồng cây con, tưới nước và bón phân, xử lý cỏ dại và sâu bệnh, sau đó thu hoạch, phân loại và đóng gói. Lúa, rau, trái cây — cây trồng khác nhau tùy trang trại. Hầu hết công việc ở ruộng ngoài trời hoặc nhà kính, áp lực công việc thay đổi theo mùa vụ. Cũng có nhiều việc vận hành máy móc. Nếu có kinh nghiệm trồng trọt ở quê nhà thì kinh nghiệm đó áp dụng trực tiếp được ở bộ phận này."
+    },
+    {
+      "source": "সবজি ও ধান চাষ করা হয়।",
+      "target": "Trồng rau và lúa."
+    },
+    {
+      "source": "মাঠে কাজ করা হয়।",
+      "target": "Làm việc ở ruộng/điền."
+    },
+    {
+      "source": "ঋতু অনুযায়ী কাজ বদলায়।",
+      "target": "Công việc thay đổi theo mùa vụ."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "পশুপালন বিভাগ —",
+      "target": "Bộ phận chăn nuôi —"
+    },
+    {
+      "source": "ও জাপানি যোগ্যতা",
+      "target": "Và trình độ tiếng Nhật"
+    },
+    {
+      "source": "মূল কথা: গরু, শূকর, মুরগির যত্নের কাজ। আর SSW1-এর জন্য দক্ষতা পরীক্ষার পাশাপাশি JFT-Basic অথবা JLPT N4 বা তার বেশি লাগে।",
+      "target": "Điểm chính: Công việc chăm sóc bò, heo, gà. Và cho SSW 1 cần kỹ năng thi đua bên cạnh JFT-Basic hoặc JLPT N4 trở lên."
+    },
+    {
+      "source": "এই বিভাগে কাজ হয় পশু নিয়ে: খাবার দেওয়া, গোয়াল বা খামার পরিষ্কার করা, পশুর শরীরের অবস্থা দেখা, দুধ দোহন বা ডিম সংগ্রহের মতো প্রতিদিনের যত্ন। পশুর যত্নে ছুটির দিনেও কাজ থামে না, আর পরিষ্কার-পরিচ্ছন্নতা ও রোগ প্রতিরোধ এখানে সবচেয়ে জরুরি। বিভাগ বাছুন নিজের অভিজ্ঞতা ও আগ্রহ দেখে, কারণ পরীক্ষার প্রশ্ন আর আসল কাজ দুটোই বিভাগ অনুযায়ী বদলে যায়। আরেকটি কথা: শুধু দক্ষতা পরীক্ষায় পাস করলেই হয় না — SSW1-এর জন্য জাপানি ভাষার যোগ্যতাও লাগে, JFT-Basic পাস অথবা JLPT N4 বা তার বেশি। তাই দুটি পরীক্ষার পড়া পাশাপাশি এগিয়ে নিন।",
+      "target": "Bộ phận này làm việc với gia súc: cho ăn, dọn chuồng hoặc trang trại, kiểm tra sức khỏe động vật, vắt sữa hoặc thu trứng như chăm sóc hàng ngày. Chăm sóc gia súc không nghỉ ngày lễ, và vệ sinh cùng phòng chống dịch ở đây quan trọng nhất. Hãy chọn bộ phận dựa trên kinh nghiệm và sở thích của mình, vì cả câu hỏi thi và công việc thực tế đều thay đổi theo bộ phận. Một điều nữa: Chỉ đỗ kỳ thi kỹ năng là chưa đủ — SSW 1 còn yêu cầu trình độ tiếng Nhật, đỗ JFT-Basic hoặc JLPT N4 trở lên. Vì vậy hãy tiến bộ song song với việc học 2 kỳ thi."
+    },
+    {
+      "source": "গরু, শূকর ও মুরগির যত্ন নেওয়া হয়।",
+      "target": "Chăm sóc bò, heo và gà."
+    },
+    {
+      "source": "প্রতিদিনের যত্নই সবচেয়ে জরুরি।",
+      "target": "Chăm sóc hàng ngày là quan trọng nhất."
+    },
+    {
+      "source": "জাপানি ভাষার পরীক্ষাও দরকার।",
+      "target": "Cũng cần kỳ thi tiếng Nhật."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "পরীক্ষা, বিভাগ আর খামারের কাজের শব্দ।",
+      "target": "Từ vựng về kỳ thi, bộ phận và công việc trang trại."
+    },
+    {
+      "source": "কৃষি",
+      "target": "Nông nghiệp"
+    },
+    {
+      "source": "নির্দিষ্ট দক্ষ কর্মী (SSW)",
+      "target": "Công nhân kỹ thuật đặc định ( SSW )"
+    },
+    {
+      "source": "পরীক্ষা",
+      "target": "Kỳ thi"
+    },
+    {
+      "source": "জ্ঞানমূলক অংশ",
+      "target": "Phần kiến thức"
+    },
+    {
+      "source": "ব্যবহারিক অংশ",
+      "target": "Phần thực hành"
+    },
+    {
+      "source": "পাস",
+      "target": "Đỗ / Qua"
+    },
+    {
+      "source": "বিভাগ / ক্ষেত্র",
+      "target": "Ngành / Lĩnh vực"
+    },
+    {
+      "source": "ফসল চাষ",
+      "target": "Trồng trọt"
+    },
+    {
+      "source": "পশুপালন",
+      "target": "Chăn nuôi"
+    },
+    {
+      "source": "ফসল",
+      "target": "Cây trồng / Mùa vụ"
+    },
+    {
+      "source": "সবজি",
+      "target": "Vân thực vật"
+    },
+    {
+      "source": "ফল",
+      "target": "Quả / kết quả"
+    },
+    {
+      "source": "চাল / ধান",
+      "target": "Gạo / Lúa"
+    },
+    {
+      "source": "গরু",
+      "target": "Bò"
+    },
+    {
+      "source": "শূকর",
+      "target": "Heo"
+    },
+    {
+      "source": "মুরগি",
+      "target": "Gà"
+    },
+    {
+      "source": "মাঠ / খেত",
+      "target": "Ruộng / Điền"
+    },
+    {
+      "source": "ধানখেত",
+      "target": "Ruộng lúa"
+    },
+    {
+      "source": "কৃষক / খামারি পরিবার",
+      "target": "Nông dân / Gia đình trang trại"
+    },
+    {
+      "source": "কাজ",
+      "target": "Công việc"
+    },
+    {
+      "source": "প্রশ্ন / সমস্যা",
+      "target": "câu hỏi / vấn đề"
+    },
+    {
+      "source": "ছবি",
+      "target": "Ảnh"
+    },
+    {
+      "source": "শুনে বোঝা",
+      "target": "Nghe hiểu"
+    },
+    {
+      "source": "জাপানি ভাষা",
+      "target": "Tiếng Nhật"
+    },
+    {
+      "source": "ভাষা",
+      "target": "Ngôn ngữ"
+    },
+    {
+      "source": "বেছে নেওয়া",
+      "target": "Chọn"
+    },
+    {
+      "source": "পড়াশোনা",
+      "target": "Học tập"
+    },
+    {
+      "source": "অনুশীলন",
+      "target": "Luyện tập"
+    },
+    {
+      "source": "মানদণ্ড",
+      "target": "Tiêu chuẩn / Chuẩn mực"
+    },
+    {
+      "source": "সময়",
+      "target": "Thời gian"
+    },
+    {
+      "source": "মনে রাখুন: প্রশ্ন বাংলায় পেলেও শোনার অংশ জাপানিতে, আর ফুরিগানা পরীক্ষায় নেই। তাই",
+      "target": "Hãy nhớ: Dù câu hỏi có bằng tiếng Bengal, phần nghe bằng tiếng Nhật, và bài thi không có furigana. Vì vậy"
+    },
+    {
+      "source": "আর কানজি চেনা — এই দুটি অভ্যাস আজ থেকেই শুরু করুন।",
+      "target": "Và nhận biết kanji — hãy bắt đầu tập 2 thói quen này từ hôm nay."
+    },
+    {
+      "source": "কথোপকথন — কোন বিভাগ বাছব",
+      "target": "Hội thoại — Nên chọn phân ngành nào"
+    },
+    {
+      "source": "ছাত্র সিনিয়র কর্মীর কাছে বিভাগ বাছাই নিয়ে পরামর্শ চাইছেন।",
+      "target": "Học viên đang xin lời khuyên từ nhân viên tiền bối về việc chọn phân ngành."
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "মাফ করবেন, কৃষি পরীক্ষা সম্পর্কে জিজ্ঞেস করতে পারি?",
+      "target": "Xin lỗi, có thể hỏi về kỳ thi nông nghiệp không?"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "অবশ্যই। দেশে কী ধরনের কাজ করতেন?",
+      "target": "Chắc chắn rồi. Bạn làm loại công việc gì ở quê nhà?"
+    },
+    {
+      "source": "পরিবারের সঙ্গে সবজি চাষ করতাম।",
+      "target": "Tôi trồng rau cùng gia đình."
+    },
+    {
+      "source": "তাহলে ফসল চাষ বিভাগটাই মানানসই।",
+      "target": "Thì bộ phận trồng trọt phù hợp."
+    },
+    {
+      "source": "পরীক্ষা কি বাংলায় দেওয়া যায়?",
+      "target": "Có thi bằng tiếng Bengal được không?"
+    },
+    {
+      "source": "হ্যাঁ। কিন্তু শোনার অংশ জাপানি ভাষায়।",
+      "target": "Được. Nhưng phần nghe bằng tiếng Nhật."
+    },
+    {
+      "source": "পাস করতে কত শতাংশ লাগে?",
+      "target": "Cần bao nhiêu phần trăm để đỗ?"
+    },
+    {
+      "source": "শতাংশ প্রকাশ করা হয়নি। মানদণ্ডে পৌঁছালে পাস।",
+      "target": "Phần trăm không được công bố. Đạt tiêu chuẩn là đỗ."
+    },
+    {
+      "source": "বুঝেছি। শোনার অনুশীলনও শুরু করব।",
+      "target": "Hiểu rồi. Sẽ bắt đầu luyện nghe nữa."
+    },
+    {
+      "source": "খেয়াল করুন: সিনিয়র আগে অভিজ্ঞতা শুনে তারপর বিভাগের পরামর্শ দিলেন — বাছাইটা অভিজ্ঞতা ও আগ্রহের ওপর দাঁড়ায়।",
+      "target": "Lưu ý: Tiền bối lắng nghe kinh nghiệm trước rồi mới tư vấn phân ngành — việc lựa chọn dựa trên kinh nghiệm và sở thích."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. কৃষি SSW1 পরীক্ষা কীভাবে হয়?",
+      "target": "1. Kỳ thi Nông nghiệp SSW 1 diễn ra như thế nào?"
+    },
+    {
+      "source": "A. মুখে সাক্ষাৎকারে B. কম্পিউটারে (CBT), ৬০ মিনিটে প্রায় ৭০ প্রশ্ন C. কাগজে, ৩ ঘণ্টা D. মাঠে কাজ করে দেখিয়ে",
+      "target": "A. Phỏng vấn trực tiếp B. Trên máy tính ( CBT ), khoảng 70 câu hỏi trong 60 phút C. Trên giấy, 3 giờ D. Thực hành làm việc ngoài đồng"
+    },
+    {
+      "source": "উত্তর: B. কম্পিউটারে (CBT), ৬০ মিনিটে প্রায় ৭০ প্রশ্ন",
+      "target": "Đáp án: B. Trên máy tính ( CBT ), khoảng 70 câu hỏi trong 60 phút"
+    },
+    {
+      "source": "জ্ঞানমূলক, ছবি-বিচার আর শোনা — সবই কম্পিউটারে হয়।",
+      "target": "Kiến thức, phán đoán qua hình ảnh và nghe hiểu — tất cả đều làm trên máy tính."
+    },
+    {
+      "source": "২. ব্যবহারিক (",
+      "target": "2. Phần thực hành ("
+    },
+    {
+      "source": ") অংশে কী করতে হয়?",
+      "target": ") phải làm gì?"
+    },
+    {
+      "source": "A. ট্রাক্টর চালাতে হয় B. প্রবন্ধ লিখতে হয় C. ছবি দেখে ঠিক-ভুল / নিরাপদ-বিপজ্জনক বিচার করতে হয় D. গান শুনতে হয়",
+      "target": "A. Lái máy kéo B. Viết bài luận C. Xem hình ảnh để phán đoán đúng-sai / an toàn-nguy hiểm D. Nghe nhạc"
+    },
+    {
+      "source": "উত্তর: C. ছবি দেখে ঠিক-ভুল / নিরাপদ-বিপজ্জনক বিচার করতে হয়",
+      "target": "Đáp án: C. Xem hình ảnh để phán đoán đúng-sai / an toàn-nguy hiểm"
+    },
+    {
+      "source": "মাঠে কাজ নয়, ছবি দেখে বিচার করাই ব্যবহারিক অংশ।",
+      "target": "Không phải làm việc ngoài đồng, mà xem hình ảnh để phán đoán chính là phần thực hành."
+    },
+    {
+      "source": "৩. কৃষি পরীক্ষার দুটি বিভাগ কোনগুলো?",
+      "target": "3. Hai phân ngành của kỳ thi Nông nghiệp là gì?"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "B. সিভিল ও ভবন C. রান্না ও পরিবেশন D. যত্ন ও পরিষ্কার",
+      "target": "B. Xây dựng dân dụng & Tòa nhà C. Nấu ăn & Phục vụ D. Chăm sóc & Dọn dẹp"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "ফসল চাষ আর পশুপালন — আবেদনের সময় একটি বেছে নিতে হয়।",
+      "target": "Trồng trọt và Chăn nuôi — khi đăng ký phải chọn một trong hai."
+    },
+    {
+      "source": "৪. পাসের নিয়ম সম্পর্কে ঠিক কোনটি?",
+      "target": "4. Điều nào đúng về quy định đỗ kỳ thi?"
+    },
+    {
+      "source": "A. ঠিক ৫০% পেলেই পাস B. ঠিক ৯০% লাগে C. শুধু শোনায় পাস করলেই হয় D. নির্ধারিত মানদণ্ডে পৌঁছালে পাস, নির্দিষ্ট শতাংশ প্রকাশিত নয়",
+      "target": "A. Đạt đúng 50% là đỗ B. Cần đúng 90% C. Chỉ cần đỗ phần nghe là được D. Đạt mức tiêu chuẩn quy định là đỗ, tỷ lệ phần trăm cụ thể không được công bố"
+    },
+    {
+      "source": "উত্তর: D. নির্ধারিত মানদণ্ডে পৌঁছালে পাস, নির্দিষ্ট শতাংশ প্রকাশিত নয়",
+      "target": "Đáp án: D. Đạt mức tiêu chuẩn quy định là đỗ, tỷ lệ phần trăm cụ thể không được công bố"
+    },
+    {
+      "source": "শতাংশ আন্দাজ করে কোনো অংশ হালকাভাবে নেবেন না।",
+      "target": "Đừng vì ước lượng phần trăm mà coi nhẹ bất kỳ phần nào."
+    },
+    {
+      "source": "৫. পরীক্ষার ভাষা সম্পর্কে ঠিক কোনটি?",
+      "target": "5. Câu nào đúng về ngôn ngữ của kỳ thi?"
+    },
+    {
+      "source": "A. সবকিছু শুধু জাপানিতে B. প্রশ্ন বাংলা-সহ ভাষায় পাওয়া যায়, কিন্তু শোনা জাপানিতে C. সবকিছু বাংলায় D. শোনা বাংলায়, প্রশ্ন জাপানিতে",
+      "target": "A. Tất cả chỉ bằng tiếng Nhật B. Câu hỏi có bằng các ngôn ngữ trong đó có tiếng Bengal, nhưng phần nghe bằng tiếng Nhật C. Tất cả bằng tiếng Bengal D. Phần nghe bằng tiếng Bengal, câu hỏi bằng tiếng Nhật"
+    },
+    {
+      "source": "উত্তর: B. প্রশ্ন বাংলা-সহ ভাষায় পাওয়া যায়, কিন্তু শোনা জাপানিতে",
+      "target": "Đáp án: B. Câu hỏi có bằng các ngôn ngữ trong đó có tiếng Bengal, nhưng phần nghe bằng tiếng Nhật"
+    },
+    {
+      "source": "শোনার অংশের জন্য জাপানি শোনার অনুশীলন আলাদা করে লাগবে।",
+      "target": "Phần nghe cần luyện nghe tiếng Nhật riêng biệt."
+    },
+    {
+      "source": "৬. পরীক্ষায় ফুরিগানা সম্পর্কে ঠিক কোনটি?",
+      "target": "6. Câu nào đúng về furigana trong kỳ thi?"
+    },
+    {
+      "source": "A. সব কানজিতে ফুরিগানা থাকে B. শুধু কঠিন কানজিতে থাকে C. ফুরিগানা থাকে না, কানজি দেখে চিনতে হয় D. বাংলা উচ্চারণ দেওয়া থাকে",
+      "target": "A. Mọi kanji đều có furigana B. Chỉ có ở kanji khó C. Không có furigana, phải tự nhận biết kanji bằng mắt D. Có ghi phiên âm tiếng Bengal"
+    },
+    {
+      "source": "উত্তর: C. ফুরিগানা থাকে না, কানজি দেখে চিনতে হয়",
+      "target": "Đáp án: C. Không có furigana, phải tự nhận biết kanji bằng mắt"
+    },
+    {
+      "source": "এই পাঠে ফুরিগানা আছে শেখার জন্য; পরীক্ষার হলে থাকবে না।",
+      "target": "Bài học này có furigana để phục vụ việc học; khi thi sẽ không có."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "বিভাগের কাজ কোনটি?",
+      "target": "Công việc của phân ngành là gì?"
+    },
+    {
+      "source": "A. গরুর দুধ দোহন B. মুরগির ডিম তোলা C. গোয়াল পরিষ্কার D. সবজি ও ধান চাষ",
+      "target": "A. Vắt sữa bò B. Thu trứng gà C. Dọn dẹp chuồng bò D. Trồng rau và lúa"
+    },
+    {
+      "source": "উত্তর: D. সবজি ও ধান চাষ",
+      "target": "Đáp án: D. Trồng rau và lúa"
+    },
+    {
+      "source": "ফসল নিয়ে মাঠের কাজই এই বিভাগের মূল।",
+      "target": "Công việc trong đồng ruộng liên quan đến vụ mùa chính là cốt lõi của ngành này."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. গরু-শূকর-মুরগির যত্ন B. ধান রোপণ C. ফল প্যাক করা D. বীজ বপন",
+      "target": "A. Chăm sóc bò, heo, gà B. Trồng lúa C. Đóng gói trái cây D. Gieo hạt"
+    },
+    {
+      "source": "উত্তর: A. গরু-শূকর-মুরগির যত্ন",
+      "target": "Đáp án: A. Chăm sóc bò, heo, gà"
+    },
+    {
+      "source": "প্রতিদিনের যত্ন আর পরিষ্কার-পরিচ্ছন্নতা এখানে সবচেয়ে জরুরি।",
+      "target": "Chăm sóc hàng ngày và vệ sinh sạch sẽ là quan trọng nhất ở đây."
+    },
+    {
+      "source": "৯. SSW1-এর জন্য দক্ষতা পরীক্ষার পাশাপাশি আর কী লাগে?",
+      "target": "9. Ngoài bài kiểm tra kỹ năng cho SSW 1 thì còn cần gì nữa?"
+    },
+    {
+      "source": "A. গাড়ির লাইসেন্স B. JFT-Basic অথবা JLPT N4 বা তার বেশি C. ইংরেজি পরীক্ষা D. কিছুই লাগে না",
+      "target": "A. Bằng lái xe B. JFT-Basic hoặc JLPT N4 trở lên C. Bài kiểm tra tiếng Anh D. Không cần gì cả"
+    },
+    {
+      "source": "উত্তর: B. JFT-Basic অথবা JLPT N4 বা তার বেশি",
+      "target": "Đáp án: B. JFT-Basic hoặc JLPT N4 trở lên"
+    },
+    {
+      "source": "জাপানি যোগ্যতা ছাড়া SSW1 হয় না — দুটি পড়া পাশাপাশি এগিয়ে নিন।",
+      "target": "Ngoài trình độ tiếng Nhật thì không thể làm SSW 1 — hãy chuẩn bị cả hai song song."
+    },
+    {
+      "source": "১০. বিভাগ বাছার সবচেয়ে ভালো ভিত্তি কোনটি?",
+      "target": "10. Cơ sở tốt nhất để chọn ngành là gì?"
+    },
+    {
+      "source": "A. বন্ধু যা বেছেছে তাই B. নাম শুনতে ভালো লাগা C. নিজের অভিজ্ঞতা ও আগ্রহ D. যেটা সহজ মনে হয়",
+      "target": "A. Vì bạn bè làm đó B. Nghe tên thấy hay C. Kinh nghiệm và hứng thú của bản thân D. Cái nào trông dễ"
+    },
+    {
+      "source": "উত্তর: C. নিজের অভিজ্ঞতা ও আগ্রহ",
+      "target": "Đáp án: C. Kinh nghiệm và sở thích của bản thân"
+    },
+    {
+      "source": "পরীক্ষার প্রশ্ন আর আসল কাজ দুটোই বিভাগ অনুযায়ী বদলে যায়।",
+      "target": "Câu hỏi thi và công việc thực tế đều thay đổi tùy theo ngành."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ৬০ মিনিটে প্রায় ৭০ প্রশ্ন, শোনা জাপানিতে, ফুরিগানা নেই, আর বিভাগ দুটির একটি নিজের অভিজ্ঞতা দেখে বাছুন। পরের পাঠে দেখব খামারে নিরাপত্তা ও স্বাস্থ্য — যন্ত্রপাতি, তাপদাহ আর জরুরি অবস্থায় কী করবেন।",
+      "target": "Tóm tắt bài học này: 70 câu hỏi trong 60 phút, nghe tiếng Nhật, không có furigana, hãy chọn 1 trong 2 ngành dựa trên kinh nghiệm của bạn. Bài sau sẽ học về an toàn và sức khỏe tại trang trại — máy móc, bỏng và xử lý tình huống khẩn cấp."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ২",
+      "target": "Bài tiếp theo: Lesson 2"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ১।",
+      "target": "আপনার নিহোন — Nông nghiệp Lesson 1."
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-agriculture-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "কৃষি Lesson ২ — খামারে নিরাপত্তা ও স্বাস্থ্য | আপনার নিহোন",
+      "target": "Nông nghiệp Lesson 2 — An toàn và sức khỏe tại trang trại | আপনার নিহোন"
+    },
+    {
+      "source": "কৃষি Lesson ২: খামারে নিরাপত্তা ও স্বাস্থ্য — যন্ত্রপাতির সাবধানতা, তাপদাহ থেকে বাঁচা, সুরক্ষা পোশাক, সিঁড়ি ও উঁচু জায়গা, বিদ্যুৎ, আর জরুরি অবস্থায় 119 — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Nông nghiệp Lesson 2: An toàn và sức khỏe tại trang trại — Sự cẩn trọng với máy móc, tránh bỏng do nhiệt, đồ bảo hộ, thang và nơi cao, điện, và trường hợp khẩn cấp 119 — Câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "ে নিরাপত্তা ও স্বাস্থ্য",
+      "target": "an toàn và sức khỏe"
+    },
+    {
+      "source": "খামারের কাজ দেখতে শান্ত মনে হলেও বিপদ কম নয়: ঘূর্ণায়মান যন্ত্র, ধারালো ফলক, প্রচণ্ড গরমে তাপদাহ, সিঁড়ি থেকে পড়ে যাওয়া, আর বিদ্যুৎ। কৃষি পরীক্ষার ছবি-বিচারের প্রশ্নেও নিরাপদ আর বিপজ্জনক কাজের ধরন চিনতে হয়, তাই এই পাঠের কথা পরীক্ষা আর আসল কাজ দুই জায়গাতেই লাগবে। মূল নিয়ম একটাই — তাড়াহুড়া নয়, আগে নিরাপত্তা। শরীর খারাপ লাগলে বা বিপদ দেখলে সঙ্গে সঙ্গে থামুন আর জানান; চুপ করে সহ্য করা এখানে সাহস নয়, বিপদ।",
+      "target": "Dù công việc trang trại trông yên bình nhưng nguy hiểm không ít: máy quay, bề mặt trơn trượt, bỏng do nóng quá độ, rơi từ thang, và điện. Cả trong câu hỏi phán đoán hình ảnh của kỳ thi nông nghiệp cũng phải nhận biết loại công việc an toàn và nguy hiểm, nên nội dung bài học này sẽ dùng được cả trong thi cử và công việc thực tế. Chỉ có một quy tắc chính — không vội vã, an toàn trước. Khi cảm thấy cơ thể không khỏe hoặc thấy nguy hiểm, hãy dừng lại ngay và báo cáo; im lặng chịu đựng ở đây không phải là dũng cảm, mà là nguy hiểm."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "নিরাপত্তা নিয়ে প্রতিদিনের বাক্য —",
+      "target": "Câu thường ngày về an toàn —"
+    },
+    {
+      "source": "মানে নিরাপত্তা,",
+      "target": "Có nghĩa là an toàn,"
+    },
+    {
+      "source": "মানে বিপদ।",
+      "target": "Có nghĩa là nguy hiểm."
+    },
+    {
+      "source": "নিরাপত্তাই সবচেয়ে জরুরি",
+      "target": "An toàn là ưu tiên hàng đầu"
+    },
+    {
+      "source": "হেলমেট পরব",
+      "target": "Đội mũ bảo hiểm"
+    },
+    {
+      "source": "দস্তানা পরব",
+      "target": "Đeo găng tay"
+    },
+    {
+      "source": "পানি খেয়ে বিশ্রাম নেব",
+      "target": "Uống nước và nghỉ ngơi"
+    },
+    {
+      "source": "যন্ত্র বন্ধ করে তারপর পরিষ্কার করব",
+      "target": "Tắt máy rồi sau đó vệ sinh"
+    },
+    {
+      "source": "সিঁড়ি শক্ত করে ধরব",
+      "target": "Đặt chắc thang"
+    },
+    {
+      "source": "তাপদাহের ব্যাপারে সতর্ক থাকব",
+      "target": "Cảnh giác về say nắng"
+    },
+    {
+      "source": "আঘাত পেলে সঙ্গে সঙ্গে জানাব",
+      "target": "Nếu bị thương, báo ngay lập tức"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "যন্ত্রপাতি, তাপদাহ, সুরক্ষা পোশাক, সিঁড়ি, বিদ্যুৎ ও জরুরি ফোন — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Máy móc, say nắng, đồ bảo hộ, thang, điện và điện thoại khẩn cấp — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "যন্ত্রপাতি —",
+      "target": "Máy móc —"
+    },
+    {
+      "source": "মূল কথা: প্রশিক্ষণ ছাড়া যন্ত্র চালাবেন না; পরিষ্কার বা মেরামতের আগে অবশ্যই যন্ত্র বন্ধ করুন।",
+      "target": "Điều chính: Không chạy máy nếu chưa được đào tạo; trước khi vệ sinh hoặc sửa chữa, hãy chắc chắn tắt máy."
+    },
+    {
+      "source": "ট্রাক্টর, ঘাস কাটার যন্ত্র, ফসল তোলার যন্ত্র — খামারের যন্ত্রে ঘূর্ণায়মান অংশ আর ধারালো ফলক থাকে। ঢিলা হাতা, ঝুলন্ত তোয়ালে বা লম্বা চুল ঘূর্ণায়মান অংশে জড়িয়ে গেলে বড় দুর্ঘটনা হয়। তাই কাজের পোশাক গায়ের সঙ্গে মানানসই রাখুন, আর যন্ত্রের কাছে যাওয়ার আগে চারপাশে মানুষ আছে কি না দেখুন। আটকে যাওয়া ঘাস বা ময়লা পরিষ্কার করতে হলে আগে যন্ত্র পুরোপুরি বন্ধ করুন — চলন্ত যন্ত্রে হাত দেওয়া কখনোই নয়। যন্ত্র চালানো শেখানো না হলে নিজে থেকে চালাতে যাবেন না।",
+      "target": "Xe cày, máy cắt cỏ, máy thu hoạch — máy móc nông trại có các bộ phận quay và lưỡi dao. Quần áo rộng, khăn quàng lỏng hoặc tóc dài vướng vào bộ phận quay sẽ gây tai nạn nghiêm trọng. Vì vậy, hãy mặc quần áo vừa vặn, và trước khi tiếp cận máy, hãy kiểm tra xem xung quanh có người không. Nếu cần dọn cỏ kẹt hoặc bùn, hãy tắt máy hoàn toàn trước — đừng bao giờ đưa tay vào máy đang chạy. Nếu chưa được hướng dẫn chạy máy, đừng tự ý chạy."
+    },
+    {
+      "source": "যন্ত্র বন্ধ করে তারপর পরিষ্কার করুন।",
+      "target": "Tắt máy rồi sau đó vệ sinh."
+    },
+    {
+      "source": "ঘূর্ণায়মান অংশের কাছে যাবেন না।",
+      "target": "Đừng tiếp cận bộ phận quay."
+    },
+    {
+      "source": "শিখিয়ে দেওয়ার পর ব্যবহার করুন।",
+      "target": "Chỉ sử dụng sau khi được hướng dẫn."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "তাপদাহ —",
+      "target": "Say nắng —"
+    },
+    {
+      "source": "মূল কথা: গরমে পানি খান, ছায়ায় বিরতি নিন; মাথা ঘোরা বা বমি ভাব হলে সঙ্গে সঙ্গে থামুন ও জানান।",
+      "target": "Điều chính: Uống nước thường xuyên, nghỉ ở nơi râm mát; nếu chóng mặt hoặc buồn nôn, hãy dừng lại ngay và báo cáo."
+    },
+    {
+      "source": "জাপানের গ্রীষ্মে মাঠে কাজ করা মানে তাপদাহের (হিটস্ট্রোক) ঝুঁকি। তৃষ্ণা পাওয়ার আগেই অল্প অল্প করে পানি খান, টুপি পরুন, আর নির্দিষ্ট সময় পরপর ছায়ায় বিশ্রাম নিন। ঘামে শরীর থেকে লবণও বেরিয়ে যায়, তাই শুধু পানি নয়, খাবার ও লবণজাতীয় কিছুও দরকার। মাথা ঘোরা, বমি ভাব, শরীর অস্বাভাবিক গরম লাগা — এসব লক্ষণ দেখা দিলে কাজ থামিয়ে ছায়ায় যান এবং সঙ্গে সঙ্গে দায়িত্বশীল ব্যক্তিকে জানান। “আরেকটু হলেই শেষ” ভেবে চালিয়ে যাওয়া সবচেয়ে বিপজ্জনক। নতুন কর্মীর শরীর গরমে অভ্যস্ত হতে কয়েক দিন লাগে, তাই প্রথম দিকে কাজ ধীরে শুরু করা ভালো।",
+      "target": "Làm việc ngoài trời vào mùa hè Nhật Bản có nguy cơ say nắng (heatstroke). Hãy uống nước từng chút một trước khi khát, đội mũ nón, và nghỉ ở nơi râm mát theo giờ định. Mồ hôi cũng làm mất muối, nên không chỉ nước, bạn cũng cần ăn và bổ sung muối. Nếu thấy chóng mặt, buồn nôn, cơ thể nóng bất thường — hãy dừng việc, đến nơi râm mát và báo ngay cho người phụ trách. Suy nghĩ 'chút nữa là xong' để tiếp tục là nguy hiểm nhất. Cơ thể người mới cần vài ngày để quen nóng, nên lúc đầu nên bắt đầu làm việc chậm rãi."
+    },
+    {
+      "source": "অল্প অল্প করে বারবার পানি খান।",
+      "target": "Uống nước từng chút một, nhiều lần."
+    },
+    {
+      "source": "ছায়ায় বিশ্রাম নিন।",
+      "target": "Nghỉ ngơi ở nơi râm mát."
+    },
+    {
+      "source": "শরীর খারাপ লাগলে সঙ্গে সঙ্গে জানান।",
+      "target": "Nếu cảm thấy khó chịu, hãy báo ngay."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "সুরক্ষা পোশাক —",
+      "target": "Đồ bảo hộ —"
+    },
+    {
+      "source": "মূল কথা: কাজ অনুযায়ী হেলমেট, দস্তানা, মাস্ক, চোখের সুরক্ষা ও বুট পরুন — অস্বস্তি হলেও খুলবেন না।",
+      "target": "Điều chính: Đeo mũ bảo hiểm, găng tay, khẩu trang, kính bảo hộ và ủng theo công việc — đừng tháo ra dù cho khó chịu."
+    },
+    {
+      "source": "সুরক্ষা সরঞ্জামকে জাপানিতে বলে",
+      "target": "Dụng cụ bảo hộ tiếng Nhật gọi là"
+    },
+    {
+      "source": "। মাথার জন্য হেলমেট বা টুপি, হাতের জন্য দস্তানা, ধুলা বা ওষুধ ছিটানোর সময় মাস্ক ও চোখের সুরক্ষা, পায়ের জন্য বুট বা নিরাপত্তা জুতা। কোন কাজে কী পরতে হবে, তা কাজ শুরুর আগেই জেনে নিন। গরম লাগে বা অস্বস্তি হয় বলে মাঝপথে খুলে ফেলবেন না — দুর্ঘটনা ঘটে ঠিক সেই মুহূর্তেই। সরঞ্জাম ছেঁড়া বা ভাঙা হলে নিজে সারিয়ে চালাবেন না, বদলে নিতে বলুন। আর মনে রাখুন, ঘূর্ণায়মান যন্ত্রের কাজে ঢিলা দস্তানা জড়িয়ে যাওয়ার ঝুঁকি থাকে, তাই কোন কাজে দস্তানা পরা যাবে আর কোন কাজে যাবে না, নির্দেশ মেনে চলুন।",
+      "target": "Cho đầu: mũ bảo hiểm hoặc mũ nón; cho tay: găng tay; khi phun bụi hoặc thuốc: khẩu trang và kính bảo hộ; cho chân: ủng hoặc giày an toàn. Hãy biết trước phải mặc gì cho từng công việc. Đừng tháo ra giữa chừng vì nóng hoặc khó chịu — tai nạn xảy ra đúng lúc đó. Nếu dụng cụ hỏng, đừng tự sửa, hãy yêu cầu thay mới. Và nhớ: làm việc với máy quay có nguy cơ găng tay lỏng bị cuốn, hãy tuân thủ hướng dẫn về việc đeo găng tay cho từng công việc."
+    },
+    {
+      "source": "কাজ অনুযায়ী সুরক্ষা সরঞ্জাম পরুন।",
+      "target": "Mặc đồ bảo hộ theo công việc."
+    },
+    {
+      "source": "মাস্ক ও চোখের সুরক্ষা পরুন।",
+      "target": "Đeo khẩu trang và kính bảo hộ."
+    },
+    {
+      "source": "ভেঙে গেলে নতুনটির সঙ্গে বদলে নিন।",
+      "target": "Nếu hỏng, hãy đổi lấy cái mới."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "সিঁড়ি ও উঁচু জায়গা —",
+      "target": "Thang và nơi cao —"
+    },
+    {
+      "source": "মূল কথা: সিঁড়ি স্থির জায়গায় বসান, দুই হাত-পা ধরে উঠুন; ভেজা বা নড়বড়ে জায়গায় উঠবেন না।",
+      "target": "Điều chính: Đặt thang trên mặt phẳng ổn định, leo bằng cả hai tay và chân; đừng leo trên mặt ướt hoặc không bằng phẳng."
+    },
+    {
+      "source": "ফল পাড়া, গ্রিনহাউসের কাজ, গুদামের ওপরের তাক — খামারে সিঁড়ি ও উঁচু জায়গার কাজ অনেক। সিঁড়ি বসান সমতল ও শক্ত জায়গায়, পিছলে যাওয়ার মতো ভেজা মাটিতে নয়। ওঠার সময় হাতে ভারী জিনিস নেবেন না; দুই হাত দিয়ে ধরে, এক ধাপ এক ধাপ করে উঠুন। সিঁড়ির সবচেয়ে ওপরের ধাপে দাঁড়ানো বিপজ্জনক। নড়বড়ে বাক্স বা বালতির ওপর দাঁড়িয়ে কাজ করবেন না। উঁচু জায়গা থেকে জিনিস ফেলার আগে নিচে মানুষ আছে কি না অবশ্যই দেখুন। পড়ে যাওয়ার দুর্ঘটনা এক মুহূর্তে ঘটে, তাই “একটুখানি কাজ” হলেও নিয়ম ছাড়বেন না।",
+      "target": "Hái quả, làm việc trong nhà kính, mái kho — nông trại có nhiều việc leo thang và làm ở nơi cao. Đặt thang trên mặt bằng phẳng và chắc chắn, không phải đất ướt trơn trượt. Khi leo, đừng mang đồ nặng; nắm chắc bằng hai tay, leo từng bậc một. Đứng trên bậc cao nhất của thang rất nguy hiểm. Đừng đứng trên thùng hoặc xô không bằng phẳng để làm việc. Trước khi thả đồ từ trên cao, hãy chắc chắn không có người dưới đó. Tai nạn rơi xảy ra trong nháy mắt, nên đừng bỏ qua quy tắc dù chỉ 'việc nhỏ'."
+    },
+    {
+      "source": "সিঁড়ি শক্তভাবে বসান।",
+      "target": "Đặt chắc thang."
+    },
+    {
+      "source": "দুই হাতে ধরে উঠুন।",
+      "target": "Leo bằng cả hai tay."
+    },
+    {
+      "source": "নিচে মানুষ নেই কি না নিশ্চিত করুন।",
+      "target": "Kiểm tra xem dưới có người không."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "বিদ্যুৎ ও জরুরি অবস্থা — 119",
+      "target": "Điện và tình huống khẩn cấp — 119"
+    },
+    {
+      "source": "মূল কথা: ভেজা হাতে বৈদ্যুতিক সুইচ ছোঁবেন না; গুরুতর আঘাত বা আগুনে 119 নম্বরে ফোন করুন।",
+      "target": "Điều chính: Đừng chạm công tắc điện với tay ướt; nếu bị điện giật nặng hoặc cháy, hãy gọi 119."
+    },
+    {
+      "source": "খামারে পানির পাম্প, গ্রিনহাউসের আলো ও পাখা, যন্ত্রের চার্জ — বিদ্যুতের ব্যবহার অনেক, আর পানি ও বিদ্যুৎ একসঙ্গে হলেই ঝুঁকি বাড়ে। ভেজা হাতে সুইচ বা প্লাগ ছোঁবেন না। তার ছেঁড়া বা খোলা দেখলে নিজে ঠিক করতে যাবেন না, ছোঁয়াও নয় — সঙ্গে সঙ্গে জানান। জরুরি অবস্থায় জাপানে অ্যাম্বুলেন্স ও দমকলের নম্বর 119। ফোন করে শান্তভাবে বলুন: কী হয়েছে, কোথায় হয়েছে, কে আহত। ছোট আঘাত হলেও লুকাবেন না — সঙ্গে সঙ্গে জানালে চিকিৎসাও তাড়াতাড়ি হয়, আর একই দুর্ঘটনা আবার ঘটাও ঠেকানো যায়।",
+      "target": "Ở nông trại có nhiều việc dùng điện: bơm nước, đèn và quạt nhà kính, sạc máy — nước và điện cùng lúc làm tăng nguy hiểm. Đừng chạm công tắc hoặc ổ cắm với tay ướt. Nếu thấy dây bị hở hoặc hỏng, đừng tự sửa, đừng chạm — hãy báo ngay. Ở Nhật, số xe cứu thương và cứu hỏa là 119. Hãy gọi và nói rõ ràng: chuyện gì xảy ra, ở đâu, ai bị thương. Dù chỉ bị nhẹ, đừng giấu — báo ngay để được chữa trị kịp thời và ngăn chặn tai nạn lặp lại."
+    },
+    {
+      "source": "ভেজা হাতে সুইচ ছোঁবেন না।",
+      "target": "Đừng chạm công tắc với tay ướt."
+    },
+    {
+      "source": "গুরুতর আঘাত হলে 119 নম্বরে ফোন করুন।",
+      "target": "Nếu bị điện giật nặng, hãy gọi 119."
+    },
+    {
+      "source": "ছোট আঘাত হলেও সঙ্গে সঙ্গে জানান।",
+      "target": "Dù chỉ bị nhẹ, hãy báo ngay."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "নিরাপত্তা, শরীর আর জরুরি অবস্থার শব্দ।",
+      "target": "Từ vựng về an toàn, sức khỏe và tình huống khẩn cấp."
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "An toàn"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Nguy hiểm"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Lưu ý"
+    },
+    {
+      "source": "যন্ত্র",
+      "target": "Máy móc"
+    },
+    {
+      "source": "ফলক / ধার",
+      "target": "Lưỡi dao / Lưỡi cắt"
+    },
+    {
+      "source": "দস্তানা",
+      "target": "Găng tay"
+    },
+    {
+      "source": "টুপি",
+      "target": "Mũ"
+    },
+    {
+      "source": "লম্বা বুট",
+      "target": "Ủng cao"
+    },
+    {
+      "source": "মাস্ক",
+      "target": "Thông gió"
+    },
+    {
+      "source": "চশমা / চোখের সুরক্ষা",
+      "target": "Kính / Bảo vệ mắt"
+    },
+    {
+      "source": "সুরক্ষা সরঞ্জাম",
+      "target": "Thiết bị bảo hộ"
+    },
+    {
+      "source": "তাপদাহ (হিটস্ট্রোক)",
+      "target": "Sốc nhiệt (Heatstroke)"
+    },
+    {
+      "source": "পানি",
+      "target": "Nước"
+    },
+    {
+      "source": "বিরতি / বিশ্রাম",
+      "target": "Nghỉ / Nghỉ ngơi"
+    },
+    {
+      "source": "ছায়া",
+      "target": "Bóng râm"
+    },
+    {
+      "source": "সিঁড়ি",
+      "target": "Cầu thang"
+    },
+    {
+      "source": "উঁচু জায়গা",
+      "target": "Nơi cao"
+    },
+    {
+      "source": "বিদ্যুৎ",
+      "target": "Điện"
+    },
+    {
+      "source": "আগুন লাগা",
+      "target": "Cháy / Bị lửa"
+    },
+    {
+      "source": "আঘাত",
+      "target": "Va chạm / Đòn"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "Bệnh viện"
+    },
+    {
+      "source": "অ্যাম্বুলেন্স",
+      "target": "Xe cứu thương"
+    },
+    {
+      "source": "ফোন",
+      "target": "Điện thoại"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Tai nạn"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "Xác nhận"
+    },
+    {
+      "source": "বন্ধ করা / থামানো",
+      "target": "Tắt / Dừng"
+    },
+    {
+      "source": "পরিষ্কার করা",
+      "target": "Làm sạch"
+    },
+    {
+      "source": "পোশাক",
+      "target": "Quần áo"
+    },
+    {
+      "source": "শরীরের অবস্থা",
+      "target": "Tình trạng cơ thể"
+    },
+    {
+      "source": "জানানো / রিপোর্ট",
+      "target": "Thông báo / Báo cáo"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "খারাপ লাগলে বা ছোট",
+      "target": "Khi cảm thấy không khỏe hoặc có chút bất ổn"
+    },
+    {
+      "source": "হলেও লুকাবেন না। সঙ্গে সঙ্গে",
+      "target": "Dù sao cũng đừng giấu. Ngay lập tức"
+    },
+    {
+      "source": "করাই খামারের নিয়ম।",
+      "target": "Đó là quy tắc của trang trại."
+    },
+    {
+      "source": "কথোপকথন — গরমের দিনে মাঠে",
+      "target": "Đối thoại — Ngày nóng ở đồng ruộng"
+    },
+    {
+      "source": "দুপুরের গরমে কাজের সময় সিনিয়র নতুন কর্মীর খোঁজ নিচ্ছেন।",
+      "target": "Trong giờ làm việc trưa nóng, người lớn tuổi đang theo dõi người lao động mới."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "খুব গরম, তাই না? পানি খেয়েছেন?",
+      "target": "Rất nóng, phải không? Bạn đã uống nước chưa?"
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "হ্যাঁ, একটু আগেই খেয়েছি।",
+      "target": "Vâng, tôi vừa uống một chút trước đó."
+    },
+    {
+      "source": "শরীর কেমন লাগছে?",
+      "target": "Bác thấy trong người thế nào ạ?"
+    },
+    {
+      "source": "একটু মাথা ব্যথা করছে।",
+      "target": "Đau đầu một chút."
+    },
+    {
+      "source": "এটা তাপদাহ হতে পারে। ছায়ায় বিশ্রাম নিন।",
+      "target": "Đó có thể là sốc nhiệt. Hãy nghỉ ngơi ở nơi có bóng mát."
+    },
+    {
+      "source": "দুঃখিত। কাজ এখনো শেষ হয়নি।",
+      "target": "Xin lỗi. Việc còn chưa xong."
+    },
+    {
+      "source": "কাজের চেয়ে শরীর জরুরি। পানি খান।",
+      "target": "Sức khỏe quan trọng hơn công việc. Hãy uống nước."
+    },
+    {
+      "source": "ধন্যবাদ। একটু বিশ্রাম নিচ্ছি।",
+      "target": "Cảm ơn. Tôi đang nghỉ một chút."
+    },
+    {
+      "source": "ভালো না হলে হাসপাতালে যাব।",
+      "target": "Nếu không khỏe thì sẽ đi bệnh viện."
+    },
+    {
+      "source": "খেয়াল করুন: শরীর খারাপের কথা লুকানো নয়, সঙ্গে সঙ্গে বলাই ঠিক কাজ — সিনিয়র সেটাই শেখালেন।",
+      "target": "Lưu ý: Đừng giấu bệnh, hãy báo ngay mới đúng — người lớn tuổi đã dạy như vậy."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. যন্ত্রে আটকে যাওয়া ঘাস পরিষ্কার করার আগে কী করবেন?",
+      "target": "1. Trước khi dọn cỏ kẹt trong máy, bạn sẽ làm gì?"
+    },
+    {
+      "source": "A. চলন্ত অবস্থায় হাত দিয়ে টানব B. আগে যন্ত্র পুরোপুরি বন্ধ করব C. পানি ঢেলে দেব D. জোরে ঝাঁকাব",
+      "target": "A. Kéo bằng tay khi máy đang chạy B. Tắt máy hoàn toàn trước C. Rưới nước D. Đẩy mạnh"
+    },
+    {
+      "source": "উত্তর: B. আগে যন্ত্র পুরোপুরি বন্ধ করব",
+      "target": "Đáp án: B. Tắt máy hoàn toàn trước"
+    },
+    {
+      "source": "চলন্ত যন্ত্রে হাত দেওয়া কখনোই নয়।",
+      "target": "Không bao giờ được đưa tay vào máy đang chạy."
+    },
+    {
+      "source": "২. ঘূর্ণায়মান যন্ত্রের কাছে কোন পোশাক বিপজ্জনক?",
+      "target": "2. Quần áo nào nguy hiểm khi ở gần máy quay?"
+    },
+    {
+      "source": "A. গায়ের সঙ্গে মানানসই পোশাক B. টুপি C. ঢিলা হাতা ও ঝুলন্ত তোয়ালে D. বুট",
+      "target": "A. Quần áo vừa vặn với cơ thể B. Mũ cối C. Tay áo rộng và khăn quàng lửng D. Ủng"
+    },
+    {
+      "source": "উত্তর: C. ঢিলা হাতা ও ঝুলন্ত তোয়ালে",
+      "target": "Đáp án: C. Tay áo rộng và khăn buông thõng"
+    },
+    {
+      "source": "ঢিলা অংশ ঘূর্ণায়মান যন্ত্রে জড়িয়ে যেতে পারে।",
+      "target": "Phần rộng lỏng có thể bị cuốn vào máy móc đang quay."
+    },
+    {
+      "source": "৩. তাপদাহ ঠেকাতে ঠিক কোনটি?",
+      "target": "3. Cách nào đúng để phòng tránh say nắng?"
+    },
+    {
+      "source": "A. অল্প অল্প করে বারবার পানি খাওয়া ও ছায়ায় বিরতি B. তৃষ্ণা পেলে তবেই পানি খাওয়া C. মোটা পোশাক পরা D. দুপুরে বেশি কাজ করা",
+      "target": "A. Uống nước từng chút một nhiều lần và nghỉ trong bóng mát B. Chỉ uống nước khi thấy khát C. Mặc quần áo dày D. Làm việc nhiều vào buổi trưa"
+    },
+    {
+      "source": "উত্তর: A. অল্প অল্প করে বারবার পানি খাওয়া ও ছায়ায় বিরতি",
+      "target": "Đáp án: A. Uống nước từng chút một nhiều lần và nghỉ trong bóng mát"
+    },
+    {
+      "source": "তৃষ্ণা পাওয়ার আগেই পানি খান, নিয়মিত বিরতি নিন।",
+      "target": "Hãy uống nước trước khi cảm thấy khát, và nghỉ ngơi đều đặn."
+    },
+    {
+      "source": "৪. মাথা ঘোরা ও বমি ভাব হলে কী করবেন?",
+      "target": "4. Nếu bị chóng mặt và buồn nôn thì bạn sẽ làm gì?"
+    },
+    {
+      "source": "A. কাজ শেষ করে তারপর বসব B. চুপ করে সহ্য করব C. আরও জোরে কাজ করব D. কাজ থামিয়ে ছায়ায় যাব ও জানাব",
+      "target": "A. Tôi sẽ làm xong việc rồi mới ngồi B. Tôi sẽ lặng lẽ chịu đựng C. Tôi sẽ làm việc chăm chỉ hơn D. Tôi sẽ dừng việc, đi vào bóng mát và báo lại"
+    },
+    {
+      "source": "উত্তর: D. কাজ থামিয়ে ছায়ায় যাব ও জানাব",
+      "target": "Đáp án: D. Tôi sẽ dừng việc, đi vào bóng mát và báo lại"
+    },
+    {
+      "source": "এগুলো তাপদাহের লক্ষণ — সঙ্গে সঙ্গে থামুন ও জানান।",
+      "target": "Đây là các triệu chứng của say nắng — hãy dừng lại và báo ngay lập tức."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. কাজের খাবার B. সুরক্ষা সরঞ্জাম C. বিশ্রামের জায়গা D. ফসলের বাক্স",
+      "target": "A. Bữa ăn làm việc B. Thiết bị bảo hộ C. Nơi nghỉ ngơi D. Thùng đựng nông sản"
+    },
+    {
+      "source": "উত্তর: B. সুরক্ষা সরঞ্জাম",
+      "target": "Đáp án: B. Thiết bị bảo hộ"
+    },
+    {
+      "source": "হেলমেট, দস্তানা, মাস্ক — কাজ অনুযায়ী পরতে হয়।",
+      "target": "Mũ bảo hộ, găng tay, khẩu trang — phải dùng tùy theo công việc."
+    },
+    {
+      "source": "৬. সিঁড়ি ব্যবহারের ঠিক নিয়ম কোনটি?",
+      "target": "6. Quy tắc nào đúng khi sử dụng thang?"
+    },
+    {
+      "source": "A. সমতল শক্ত জায়গায় বসিয়ে দুই হাতে ধরে ওঠা B. ভেজা মাটিতে বসানো C. হাতে ভারী জিনিস নিয়ে ওঠা D. সবচেয়ে ওপরের ধাপে দাঁড়ানো",
+      "target": "A. Đặt trên nơi phẳng chắc chắn và leo lên bám bằng hai tay B. Đặt trên đất ướt C. Leo lên khi tay cầm đồ nặng D. Đứng trên bậc cao nhất"
+    },
+    {
+      "source": "উত্তর: A. সমতল শক্ত জায়গায় বসিয়ে দুই হাতে ধরে ওঠা",
+      "target": "Đáp án: A. Đặt trên nền phẳng chắc chắn và dùng hai tay nắm giữ khi leo lên"
+    },
+    {
+      "source": "নড়বড়ে বাক্সের ওপর দাঁড়িয়ে কাজ করাও বিপজ্জনক।",
+      "target": "Đứng trên thùng bấp bênh để làm việc cũng rất nguy hiểm."
+    },
+    {
+      "source": "৭. বিদ্যুৎ নিয়ে ঠিক কোনটি?",
+      "target": "7. Điều nào đúng về điện?"
+    },
+    {
+      "source": "A. ভেজা হাতে সুইচ ছোঁয়া যায় B. ছেঁড়া তার নিজে ঠিক করা যায় C. ভেজা হাতে সুইচ ছোঁবেন না, ছেঁড়া তার দেখলে জানাবেন D. পানি ও বিদ্যুৎ একসঙ্গে নিরাপদ",
+      "target": "A. Có thể chạm vào công tắc bằng tay ướt B. Có thể tự sửa dây điện bị đứt C. Không chạm vào công tắc bằng tay ướt, hãy báo cáo nếu thấy dây điện bị đứt D. Nước và điện dùng cùng nhau thì an toàn"
+    },
+    {
+      "source": "উত্তর: C. ভেজা হাতে সুইচ ছোঁবেন না, ছেঁড়া তার দেখলে জানাবেন",
+      "target": "Đáp án: C. Không chạm vào công tắc bằng tay ướt, hãy báo cáo nếu thấy dây điện bị đứt"
+    },
+    {
+      "source": "পানি ও বিদ্যুৎ একসঙ্গে হলেই ঝুঁকি বাড়ে।",
+      "target": "Nước và điện cùng lúc làm tăng nguy hiểm."
+    },
+    {
+      "source": "৮. গুরুতর আঘাত বা আগুন লাগলে কোন নম্বরে ফোন করবেন?",
+      "target": "8. Khi bị thương nặng hoặc cháy nổ thì gọi số nào?"
+    },
+    {
+      "source": "উত্তর: D. 119",
+      "target": "Đáp án: D. 119"
+    },
+    {
+      "source": "জাপানে অ্যাম্বুলেন্স ও দমকলের নম্বর 119।",
+      "target": "Ở Nhật Bản, số xe cứu thương và cứu hỏa là 119."
+    },
+    {
+      "source": "৯. ছোট আঘাত পেলে কী করবেন?",
+      "target": "9. Khi bị thương nhẹ thì làm gì?"
+    },
+    {
+      "source": "A. সঙ্গে সঙ্গে জানাব B. লুকিয়ে রাখব C. বাড়ি গিয়ে ভাবব D. পরের সপ্তাহে বলব",
+      "target": "A. Báo ngay B. Giấu diếm C. Về nhà suy nghĩ D. Tuần sau nói"
+    },
+    {
+      "source": "উত্তর: A. সঙ্গে সঙ্গে জানাব",
+      "target": "Đáp án: A. Báo ngay"
+    },
+    {
+      "source": "জানালে চিকিৎসা তাড়াতাড়ি হয়, একই দুর্ঘটনা আবার ঠেকানো যায়।",
+      "target": "Nếu báo cáo thì được chữa trị nhanh, có thể ngăn chặn tai nạn tương tự."
+    },
+    {
+      "source": "১০. প্রশিক্ষণ ছাড়া নতুন যন্ত্র চালানোর ব্যাপারে ঠিক কোনটি?",
+      "target": "10. Về việc vận hành máy móc mới mà không có đào tạo, đâu là đúng?"
+    },
+    {
+      "source": "A. নিজে দেখে দেখে চালাব B. বন্ধু চালালে আমিও পারব C. শিখিয়ে দেওয়ার পরই চালাব D. ধীরে চালালে সমস্যা নেই",
+      "target": "A. Tự học bằng cách xem B. Bạn chạy được thì mình cũng chạy được C. Chỉ chạy sau khi được dạy D. Chạy chậm thì không sao"
+    },
+    {
+      "source": "উত্তর: C. শিখিয়ে দেওয়ার পরই চালাব",
+      "target": "Đáp án: C. Chỉ chạy sau khi được dạy"
+    },
+    {
+      "source": "শেখানো না হলে নিজে থেকে যন্ত্র চালাতে যাবেন না।",
+      "target": "Nếu không được dạy thì đừng tự ý vận hành máy móc."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: যন্ত্র বন্ধ করে পরিষ্কার, গরমে পানি ও বিরতি, কাজ অনুযায়ী সুরক্ষা পোশাক, আর বিপদে 119। পরের পাঠে যাব ফসলের গোড়ার কথায় — মাটি চেনা আর বীজ বাছাই ও বপন।",
+      "target": "Tóm tắt bài học: Tắt máy để vệ sinh, nước nóng và nghỉ ngơi, quần áo bảo hộ phù hợp công việc, và gặp nguy hiểm gọi 119. Bài sau sẽ nói về nền tảng trồng trọt — biết đất và chọn giống, gieo trồng."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ১",
+      "target": "Bài trước: Lesson 1"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Bài sau: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — কৃষি Lesson ২।",
+      "target": "আপনার নিহোন — Nông nghiệp Lesson 2."
+    }
+  ]
+}

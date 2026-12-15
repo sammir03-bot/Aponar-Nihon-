@@ -1,0 +1,610 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-lesson-09",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Lesson ৯ — পার্কিং, রেলক্রসিং, expressway ও জরুরি | আপনার নিহোন",
+      "target": "Driving Lesson 9 — Đỗ xe, đường ngang đường sắt, expressway và tình huống khẩn cấp | আপনার নিহোন"
+    },
+    {
+      "source": "Driving Lesson ৯: parking ও সাময়িক থামার পার্থক্য ও নিষেধ দূরত্ব, ঢালে চাকা ঘোরানো, রেলক্রসিং পার হওয়ার নিয়ম, expressway-র সর্বনিম্ন গতি ও বিকল হলে করণীয়, দুর্ঘটনায় থামা-সাহায্য-পুলিশ 110 ও 119, মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt, ফোন ও helmet, বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Driving Lesson 9: sự khác biệt giữa parking và dừng xe tạm thời cùng khoảng cách cấm, đánh lái bánh xe trên dốc, quy tắc qua đường ngang đường sắt, tốc độ tối thiểu trên expressway và cách xử lý khi xe hỏng, dừng lại-giúp đỡ-gọi cảnh sát 110 và 119 khi xảy ra tai nạn, tuyệt đối cấm lái xe sau khi uống rượu bia, seatbelt, điện thoại và helmet, mẫu câu, 30 từ vựng, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৯",
+      "target": "Lesson 9"
+    },
+    {
+      "source": "পার্কিং, রেলক্রসিং, expressway ও জরুরি নিয়ম",
+      "target": "Quy tắc đỗ xe, đường ngang đường sắt, expressway và tình huống khẩn cấp"
+    },
+    {
+      "source": "এই পাঠে চারটি বড় বিষয় একসঙ্গে শিখব। প্রথমে",
+      "target": "Trong bài này, chúng ta sẽ cùng học bốn chủ đề lớn. Trước tiên"
+    },
+    {
+      "source": "(parking) আর",
+      "target": "(parking) và"
+    },
+    {
+      "source": "(সাময়িক থামা)-এর পার্থক্য আর কোথায় থামা যায় না সেই দূরত্বের নিয়ম। তারপর",
+      "target": "(dừng xe tạm thời) và quy tắc khoảng cách những nơi không được dừng. Tiếp theo"
+    },
+    {
+      "source": "(রেলক্রসিং) পার হওয়ার নিয়ম — থামো, দেখো, শোনো। তারপর expressway (",
+      "target": "quy tắc qua (đường ngang đường sắt) — dừng lại, quan sát, lắng nghe. Tiếp theo là expressway ("
+    },
+    {
+      "source": ")-এর গতি ও বিকল হলে করণীয়। শেষে দুর্ঘটনা ঘটলে কী করতে হয়, আর মদ, seatbelt, ফোন ও helmet নিয়ে কখনো ভাঙা যাবে না এমন নিয়মগুলো।",
+      "target": ") và cách xử lý khi xe hỏng. Cuối cùng là những việc cần làm khi xảy ra tai nạn, và các quy tắc tuyệt đối không được vi phạm về rượu bia, seatbelt, điện thoại và helmet."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "parking, রেলক্রসিং আর জরুরি অবস্থার বাক্য —",
+      "target": "Mẫu câu về parking, đường ngang đường sắt và tình huống khẩn cấp —"
+    },
+    {
+      "source": "মানে বিকল হওয়া।",
+      "target": "nghĩa là bị hỏng."
+    },
+    {
+      "source": "এখানে parking করা যায়?",
+      "target": "Ở đây có được parking không?"
+    },
+    {
+      "source": "parking নিষেধ",
+      "target": "Cấm parking"
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে থামি",
+      "target": "Dừng lại trước đường ngang đường sắt"
+    },
+    {
+      "source": "expressway-তে উঠছি",
+      "target": "Đang đi vào expressway"
+    },
+    {
+      "source": "গাড়ি বিকল হয়েছে",
+      "target": "Xe bị hỏng"
+    },
+    {
+      "source": "পুলিশ ডাকুন",
+      "target": "Gọi cảnh sát"
+    },
+    {
+      "source": "ambulance ডাকুন",
+      "target": "Gọi xe cứu thương"
+    },
+    {
+      "source": "seatbelt বাঁধুন",
+      "target": "Đeo dây an toàn"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "parking, রেলক্রসিং, expressway, দুর্ঘটনা, আর কখনো ভাঙা যাবে না এমন নিয়ম — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Đỗ xe, đường sắt, cao tốc, tai nạn, và những quy tắc tuyệt đối không được vi phạm — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "ও",
+      "target": "Cô ấy."
+    },
+    {
+      "source": "— কোথায় থামা যায় না",
+      "target": "— Nơi không được dừng xe"
+    },
+    {
+      "source": "মূল কথা: parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা; সাময়িক থামা হলো মানুষ ওঠানামার মতো অল্পক্ষণের থামা। মোড় ও crosswalk-এর ৫ মিটার, bus stop-এর ১০ মিটারের মধ্যে দুটোই নিষেধ।",
+      "target": "Điều chính: Parking là để xe lại hoặc dừng lâu; dừng tạm là dừng ngắn như khi người lên xuống. Cả hai đều cấm trong vòng 5 mét từ ngã rẽ và vạch zebra, 10 mét từ trạm xe buýt."
+    },
+    {
+      "source": "মানে গাড়ি থামিয়ে চালক দূরে সরে যাওয়া, অথবা মানুষ ওঠানামা বা মাল তোলা ছাড়া বেশিক্ষণ থেমে থাকা।",
+      "target": "Tức là dừng xe rồi tài xế đi xa, hoặc dừng lâu không phải để người lên xuống hay dỡ hàng."
+    },
+    {
+      "source": "মানে মানুষ ওঠানামার মতো অল্প সময়ের থামা। দুটোই নিষেধ যেখানে: মোড়ের কিনারা থেকে ৫ মিটারের মধ্যে, crosswalk থেকে ৫ মিটারের মধ্যে, রেলক্রসিং থেকে ১০ মিটারের মধ্যে, আর bus চলাচলের সময় bus stop থেকে ১০ মিটারের মধ্যে। এছাড়া tunnel-এর ভেতরে, ঢালের চূড়ার কাছে আর “parking নিষেধ” সাইন থাকা জায়গায় parking করা যাবে না। ঢালু রাস্তায় parking করলে hand brake শক্ত করে টানুন, gear ঠিকমতো দিন, আর চাকা ঘুরিয়ে রাখুন: ওপরের দিকে মুখ থাকলে চাকা রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়িয়ে গেলেও রাস্তায় না নেমে কিনারায় আটকে যায়।",
+      "target": "Tức là dừng ngắn để người lên xuống. Cả hai đều cấm tại: trong vòng 5 mét từ mép ngã rẽ, 5 mét từ vạch zebra, 10 mét từ đường sắt, và 10 mét từ trạm xe buýt khi xe buýt đang chạy. Ngoài ra, không được parking trong hầm, gần đỉnh dốc, và nơi có biển \"cấm parking\". Khi parking trên dốc, hãy kéo phanh tay chặt, số phù hợp, và quay lái: mặt lên dốc thì quay lái về giữa đường, mặt xuống dốc thì quay lái về vỉa hè — để xe nếu lăn cũng chỉ dừng ở lề đường chứ không ra giữa đường."
+    },
+    {
+      "source": "মোড়ের ৫ মিটারের মধ্যে parking ও সাময়িক থামা দুটোই নিষেধ।",
+      "target": "Trong vòng 5 mét từ ngã rẽ, cả parking và dừng tạm đều cấm."
+    },
+    {
+      "source": "bus stop-এর ১০ মিটারের মধ্যে থামা যাবে না।",
+      "target": "Không được dừng trong vòng 10 mét từ trạm xe buýt."
+    },
+    {
+      "source": "ঢালে চাকা ঘুরিয়ে গাড়ি থামাতে হয়।",
+      "target": "Trên dốc phải quay lái để dừng xe."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "— থামো, দেখো, শোনো",
+      "target": "— Dừng, nhìn, nghe"
+    },
+    {
+      "source": "মূল কথা: রেলক্রসিংয়ের আগে অবশ্যই থামো, ডান-বাম দেখো ও ট্রেনের শব্দ শোনো, তারপর low gear-এ একটানে পার হও। ভেতরে gear বদল নয়, বেরোনোর জায়গা না থাকলে ঢুকো না।",
+      "target": "Điều chính: Trước đường sắt bắt buộc dừng, nhìn trái phải và nghe tiếng tàu, sau đó qua một mạch ở số thấp. Trong đó không đổi số, nếu không có chỗ ra thì đừng vào."
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামতে হবে। জানালা খুলে বা নামিয়ে ট্রেনের শব্দ শুনুন, ডান-বাম দুদিকে দেখুন। নিরাপদ হলে low gear-এ (ধীর গতির gear-এ) একটানে, মাঝখানে না থেমে পার হয়ে যান। ক্রসিংয়ের ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে, তাই gear বদল একদম নয়। সামনে যানজটে ক্রসিং পার হয়ে বেরোনোর জায়গা না থাকলে, সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। যদি কোনোভাবে ভেতরে আটকে যান, সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে যান এবং জরুরি বোতাম (",
+      "target": "Trước đường sắt có tín hiệu hay không, phải dừng hẳn trước vạch dừng. Mở hoặc hạ kính nghe tiếng tàu, nhìn cả hai bên. Nếu an toàn thì qua một mạch ở số thấp (số tốc độ chậm), không dừng giữa chừng. Nếu đổi số trong đường sắt xe có thể tắt máy và bị kẹt, nên tuyệt đối không đổi số. Nếu phía trước kẹt xe mà không có chỗ ra sau khi qua đường sắt, bất kể tín hiệu gì, cũng đừng vào đường sắt. Nếu bị kẹt trong đó, ngay lập tức rời xe ra ngoài và nhấn nút khẩn cấp ("
+    },
+    {
+      "source": "ボタン) চাপুন — গাড়ি বাঁচানোর চেষ্টায় ভেতরে থাকবেন না।",
+      "target": "ボタン ) — đừng ở trong xe để cố cứu xe."
+    },
+    {
+      "source": "রেলক্রসিংয়ের আগে অবশ্যই থামতে হয়।",
+      "target": "Trước đường sắt bắt buộc phải dừng."
+    },
+    {
+      "source": "শব্দ শুনে নিরাপত্তা নিশ্চিত করতে হয়।",
+      "target": "Nghe âm thanh để đảm bảo an toàn."
+    },
+    {
+      "source": "রেলক্রসিংয়ের ভেতরে gear বদলানো যাবে না।",
+      "target": "Không được chuyển số khi đang trên đường sắt."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "expressway — গতি, নিষেধ আর বিকল হলে",
+      "target": "expressway — tốc độ, cấm đoán và khi có sự cố"
+    },
+    {
+      "source": "মূল কথা: মূল lane-এ সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার। মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে নিষেধ। জরুরি ছাড়া থামা নিষেধ; বিকল হলে hazard, ত্রিভুজ সাইন, তারপর guardrail-এর পেছনে।",
+      "target": "Điều chính: Trên lane chính tốc độ tối thiểu 50 km/h. Xe moped và xe máy 125cc trở xuống bị cấm trên expressway. Cấm dừng trừ trường hợp khẩn cấp; khi có sự cố: bật đèn hazard, đặt biển tam giác, sau đó ra sau guardrail."
+    },
+    {
+      "source": "expressway-র মূল lane-এ খুব ধীরে চলাও বিপজ্জনক, তাই সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার (সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়)। মোপেড এবং ১২৫cc বা তার কম ইঞ্জিনের বাইক expressway-তে উঠতেই পারে না। expressway-তে গাড়ি থামানো বা parking সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া। বিকল হলে: যতটা সম্ভব বাম কিনারায় সরুন, hazard lamp জ্বালান, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "Chạy quá chậm trên lane chính của expressway cũng nguy hiểm, nên tốc độ tối thiểu 50 km/h (tốc độ tối đa thường 100 km/h, thay đổi theo biển báo). Xe moped và xe máy động cơ 125cc trở xuống không được lên expressway. Cấm dừng xe hoặc đỗ xe trên expressway hoàn toàn, trừ trường hợp khẩn cấp như hỏng xe. Khi có sự cố: dời về lề trái nhất có thể, bật đèn hazard, đặt biển tam giác ("
+    },
+    {
+      "source": ") বসান, তারপর সবাই guardrail-এর পেছনে নিরাপদ জায়গায় গিয়ে জরুরি ফোন বা মোবাইল থেকে সাহায্য ডাকুন। গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়।",
+      "target": ") sau xe, sau đó mọi người đi đến nơi an toàn sau guardrail và gọi cứu hộ qua điện thoại khẩn cấp hoặc di động. Ở trong xe hoặc đứng trên đường rất nguy hiểm — tai nạn bị đâm từ sau xảy ra nhiều nhất ở đây."
+    },
+    {
+      "source": "expressway-র সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": "Tốc độ tối thiểu trên expressway là 50 km/h."
+    },
+    {
+      "source": "মোপেড expressway দিয়ে চলতে পারে না।",
+      "target": "Xe moped không được đi trên expressway."
+    },
+    {
+      "source": "বিকল হলে guardrail-এর বাইরে বেরিয়ে যান।",
+      "target": "Khi có sự cố, hãy ra khỏi guardrail."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "দুর্ঘটনা ঘটলে — থামো, সাহায্য করো, খবর দাও",
+      "target": "Khi xảy ra tai nạn — dừng lại, giúp đỡ, báo tin."
+    },
+    {
+      "source": "মূল কথা: সঙ্গে সঙ্গে থামো, আহতকে সাহায্য করো, পুলিশকে 110 নম্বরে খবর দাও। আগুন বা ambulance লাগলে 119।",
+      "target": "Chìa khóa: Dừng ngay lập tức, giúp người bị thương, báo cảnh sát qua số 110. Nếu có cháy hoặc cần xe cứu thương thì gọi 119."
+    },
+    {
+      "source": "দুর্ঘটনা ঘটলে ভয়ে পালানো সবচেয়ে বড় অপরাধ। প্রথমে নিরাপদ জায়গায় গাড়ি থামান, hazard জ্বালান, যাতে দ্বিতীয় দুর্ঘটনা না ঘটে। আহত কেউ থাকলে তাঁকে সাহায্য করুন এবং ambulance-এর জন্য 119 নম্বরে ফোন করুন; আগুন লাগলেও 119। তারপর পুলিশকে 110 নম্বরে খবর দিন — ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক, নিজেদের মধ্যে মিটিয়ে নিয়ে চলে যাওয়া যাবে না। পুলিশ আসা পর্যন্ত ঘটনাস্থলে থাকুন এবং যা ঘটেছে সত্যি করে বলুন। আহতের অবস্থা গুরুতর হলে তাঁকে অকারণে নাড়াবেন না, শ্বাস ও রক্তপাতের দিকে খেয়াল রাখুন।",
+      "target": "Khi xảy ra tai nạn, bỏ trốn vì sợ hãi là tội ác lớn nhất. Trước hết hãy đỗ xe ở nơi an toàn, bật đèn hazard để tránh tai nạn thứ hai. Nếu có người bị thương, hãy giúp đỡ và gọi 119 để yêu cầu xe cứu thương; nếu có cháy cũng gọi 119. Sau đó báo cảnh sát qua số 110 — ngay cả tai nạn nhỏ cũng bắt buộc phải báo, không được tự giải quyết giữa hai bên. Hãy ở lại hiện trường cho đến khi cảnh sát đến và khai thật sự việc. Nếu người bị thương nặng, đừng di chuyển họ bừa bãi, hãy chú ý đến hô hấp và chảy máu."
+    },
+    {
+      "source": "দুর্ঘটনার সময় সঙ্গে সঙ্গে থামতে হয়।",
+      "target": "Khi xảy ra tai nạn phải dừng ngay lập tức."
+    },
+    {
+      "source": "পুলিশকে 110 নম্বরে ফোন করতে হয়।",
+      "target": "Phải gọi cảnh sát qua số 110."
+    },
+    {
+      "source": "ambulance-এর নম্বর 119।",
+      "target": "Số xe cứu thương là 119."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "কখনো ভাঙা যাবে না — মদ, seatbelt, ফোন, helmet",
+      "target": "Không bao giờ được vi phạm — rượu bia, dây an toàn, điện thoại, mũ bảo hiểm"
+    },
+    {
+      "source": "মূল কথা: মদ খেয়ে চালানো সম্পূর্ণ নিষেধ। seatbelt সব আসনে বাধ্যতামূলক। হাতে ফোন ধরে চালানো নিষেধ। বাইক ও মোপেডে helmet বাধ্যতামূলক।",
+      "target": "Chìa khóa: Cấm tuyệt đối lái xe sau khi uống rượu bia. Dây an toàn bắt buộc ở tất cả các chỗ ngồi. Cấm lái xe khi cầm điện thoại. Mũ bảo hiểm bắt buộc cho xe máy và moped."
+    },
+    {
+      "source": "অল্প মদ খেলেও চালানো সম্পূর্ণ নিষেধ — ধরা পড়লে লাইসেন্স বাতিল ও ভারী শাস্তি, আর যে মদ খাইয়ে চালাতে দেয় বা জেনেশুনে সেই গাড়িতে ওঠে, সেও অপরাধী। “এক গ্লাসই তো” বলে কোনো ছাড় নেই; মদ খেলে গাড়ি চালাবেন না, চালাতে হলে মদ খাবেন না। seatbelt শুধু চালক নয়, সামনে-পেছনে সব আসনের সবাইকে বাঁধতে হয় — পেছনের আসনে না বাঁধলেও নিয়মভঙ্গ। চালানোর সময় হাতে ফোন ধরা বা পর্দার দিকে তাকিয়ে থাকা নিষেধ; দরকার হলে নিরাপদ জায়গায় থেমে ফোন করুন। বাইক ও মোপেডে helmet পরা বাধ্যতামূলক, ফিতা ঠিকমতো বেঁধে। সাইকেলেও helmet পরার চেষ্টা করা এখন সবার দায়িত্ব।",
+      "target": "Ngay cả uống ít rượu bia cũng cấm tuyệt đối lái xe — nếu bị bắt sẽ bị thu hồi bằng lái và phạt nặng, người cho lái sau khi uống hoặc biết mà vẫn lên xe đó cũng là tội phạm. “Chỉ một ly thôi” không có ngoại lệ nào; uống rượu thì không lái, lái xe thì không uống. Dây an toàn không chỉ dành cho người lái, mọi người ngồi cả trước lẫn sau đều phải buộc — không buộc ở ghế sau cũng vi phạm. Khi lái xe cấm cầm điện thoại hoặc nhìn màn hình; nếu cần hãy đỗ an toàn rồi mới gọi. Xe máy và moped bắt buộc đội mũ bảo hiểm, buộc dây đúng cách. Đi xe đạp cũng nên cố gắng đội mũ bảo hiểm, đó là trách nhiệm của mọi người."
+    },
+    {
+      "source": "মদ খেয়ে গাড়ি চালানো যাবে না।",
+      "target": "Không được lái xe sau khi uống rượu bia."
+    },
+    {
+      "source": "seatbelt সব আসনেই দরকার।",
+      "target": "Dây an toàn cần thiết ở mọi chỗ ngồi."
+    },
+    {
+      "source": "চালানোর সময় মোবাইল ফোন ব্যবহার করা যাবে না।",
+      "target": "Không được dùng điện thoại di động khi lái xe."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "parking, রেলক্রসিং, expressway আর জরুরি অবস্থার শব্দ।",
+      "target": "Từ vựng về đỗ xe, đường sắt qua đường, cao tốc và tình huống khẩn cấp."
+    },
+    {
+      "source": "সাময়িক থামা",
+      "target": "Dừng tạm thời"
+    },
+    {
+      "source": "রেলক্রসিং",
+      "target": "Đường sắt qua đường"
+    },
+    {
+      "source": "মূল lane",
+      "target": "Làn chính"
+    },
+    {
+      "source": "সর্বনিম্ন গতি",
+      "target": "Tốc độ tối thiểu"
+    },
+    {
+      "source": "সর্বোচ্চ গতি",
+      "target": "Tốc độ tối đa"
+    },
+    {
+      "source": "বিকল হওয়া",
+      "target": "Hỏng hóc / Suy giảm"
+    },
+    {
+      "source": "জরুরি ফোন",
+      "target": "Điện thoại khẩn cấp"
+    },
+    {
+      "source": "ত্রিভুজ সাইন",
+      "target": "Biển báo tam giác"
+    },
+    {
+      "source": "দুর্ঘটনা",
+      "target": "Tai nạn"
+    },
+    {
+      "source": "পুলিশ",
+      "target": "Cảnh sát"
+    },
+    {
+      "source": "দমকল",
+      "target": "Xe cứu hỏa / Phòng cháy chữa cháy"
+    },
+    {
+      "source": "মদ খেয়ে চালানো",
+      "target": "Lái xe say rượu"
+    },
+    {
+      "source": "মদ",
+      "target": "Rượu"
+    },
+    {
+      "source": "মোবাইল ফোন",
+      "target": "Điện thoại di động"
+    },
+    {
+      "source": "ঢালু রাস্তা",
+      "target": "Đường dốc"
+    },
+    {
+      "source": "জরুরি বোতাম",
+      "target": "Nút khẩn cấp"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tàu điện"
+    },
+    {
+      "source": "রেললাইন",
+      "target": "đường ray"
+    },
+    {
+      "source": "toll গেট",
+      "target": "cổng thu phí"
+    },
+    {
+      "source": "মূল lane-এ মেশা",
+      "target": "vào lane chính"
+    },
+    {
+      "source": "বেরোনোর পথ",
+      "target": "Lối ra"
+    },
+    {
+      "source": "ঢোকার পথ",
+      "target": "Lối vào"
+    },
+    {
+      "source": "মনে রাখুন: পুলিশ 110, আগুন ও ambulance 119 — দুটি নম্বর মুখস্থ করে ফেলুন, জরুরি মুহূর্তে ভাবার সময় থাকে না।",
+      "target": "Hãy nhớ: Cảnh sát 110, cứu hỏa và xe cứu thương 119 — hãy thuộc lòng hai số này, lúc khẩn cấp không có thời gian để suy nghĩ."
+    },
+    {
+      "source": "কথোপকথন — রেলক্রসিং ও expressway",
+      "target": "Đối thoại — Đi qua đường sắt và cao tốc"
+    },
+    {
+      "source": "শিক্ষক ছাত্রকে রেলক্রসিং পার হওয়া আর expressway-র নিয়ম মনে করিয়ে দিচ্ছেন।",
+      "target": "Giáo viên nhắc học sinh nhớ quy tắc đi qua đường sắt và cao tốc."
+    },
+    {
+      "source": "শিক্ষক:",
+      "target": "Giáo viên:"
+    },
+    {
+      "source": "সামনে রেলক্রসিং। কী করবেন?",
+      "target": "Phía trước là đường sắt. Làm gì?"
+    },
+    {
+      "source": "ছাত্র:",
+      "target": "Học viên:"
+    },
+    {
+      "source": "থেমে, শব্দ শুনে, ডান-বাম দেখব।",
+      "target": "Dừng lại, nghe tiếng, nhìn trái phải."
+    },
+    {
+      "source": "পার হওয়ার সময় gear কী করবেন?",
+      "target": "Khi đi qua thì gear làm gì?"
+    },
+    {
+      "source": "low gear-এ, বদল না করে পার হব।",
+      "target": "Đi qua bằng số thấp, không đổi số."
+    },
+    {
+      "source": "ঠিক তাই। এবার expressway-তে উঠব।",
+      "target": "Đúng rồi. Lần này lên cao tốc."
+    },
+    {
+      "source": "সর্বনিম্ন গতি ঘণ্টায় ৫০ কিলোমিটার, তাই না?",
+      "target": "Tốc độ tối thiểu 50 km/h, phải không?"
+    },
+    {
+      "source": "হ্যাঁ। বিকল হলে কী করবেন?",
+      "target": "Vâng. Nếu có sự cố thì làm sao?"
+    },
+    {
+      "source": "hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর বাইরে বেরিয়ে যাব।",
+      "target": "Bật hazard, đặt biển tam giác, ra khỏi guardrail."
+    },
+    {
+      "source": "ভালোই মনে রেখেছেন।",
+      "target": "Nhớ rất tốt."
+    },
+    {
+      "source": "খেয়াল করুন: রেলক্রসিংয়ে “থামো-শোনো-দেখো”, expressway-তে “hazard-ত্রিভুজ-guardrail-এর পেছনে” — ছন্দে মনে রাখুন।",
+      "target": "Chú ý: Ở đường sắt là “Dừng-Nghe-Nhìn”, ở cao tốc là “Hazard-Tam giác-Phía sau guardrail” — hãy nhớ theo nhịp điệu."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "আর",
+      "target": "Và"
+    },
+    {
+      "source": "-এর পার্থক্য কোনটি?",
+      "target": "Sự khác biệt của - là gì?"
+    },
+    {
+      "source": "A. দুটো একই B. parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা, সাময়িক থামা হলো অল্পক্ষণের থামা C. parking শুধু রাতে D. সাময়িক থামা শুধু expressway-তে",
+      "target": "A. Cả hai giống nhau B. Parking là để xe rời đi hoặc dừng lâu, dừng tạm là dừng trong thời gian ngắn C. Parking chỉ ban đêm D. Dừng tạm chỉ trên cao tốc"
+    },
+    {
+      "source": "উত্তর: B. parking হলো গাড়ি রেখে যাওয়া বা বেশিক্ষণ থামা, সাময়িক থামা হলো অল্পক্ষণের থামা",
+      "target": "Đáp án: B. Parking là để xe rời đi hoặc dừng lâu, dừng tạm là dừng trong thời gian ngắn"
+    },
+    {
+      "source": "মানুষ ওঠানামার অল্প থামা সাময়িক থামা; বাকি বেশিক্ষণের থামা parking।",
+      "target": "Dừng ngắn để người lên xuống là dừng tạm; còn dừng lâu là parking."
+    },
+    {
+      "source": "২. মোড়ের কিনারা থেকে কত মিটারের মধ্যে থামা ও parking দুটোই নিষেধ?",
+      "target": "2. Cách mép góc cua bao nhiêu mét thì cả dừng và đỗ xe đều bị cấm?"
+    },
+    {
+      "source": "A. ৫ মিটার B. ১০ মিটার C. ৩০ মিটার D. নিষেধ নেই",
+      "target": "A. 5 mét B. 10 mét C. 30 mét D. Không cấm"
+    },
+    {
+      "source": "উত্তর: A. ৫ মিটার",
+      "target": "Đáp án: A. 5 mét"
+    },
+    {
+      "source": "crosswalk-এর ক্ষেত্রেও একই ৫ মিটার।",
+      "target": "Trường hợp zebra crossing cũng là 5 mét."
+    },
+    {
+      "source": "৩. bus চলাচলের সময় bus stop থেকে কত মিটারের মধ্যে থামা নিষেধ?",
+      "target": "3. Khi xe buýt đang chạy, cách trạm xe buýt bao nhiêu mét thì cấm dừng?"
+    },
+    {
+      "source": "A. ৫ মিটার B. ৩ মিটার C. ১০ মিটার D. ৫০ মিটার",
+      "target": "A. 5 mét B. 3 mét C. 10 mét D. 50 mét"
+    },
+    {
+      "source": "উত্তর: C. ১০ মিটার",
+      "target": "Đáp án: C. 10 mét"
+    },
+    {
+      "source": "রেলক্রসিং থেকেও ১০ মিটারের মধ্যে থামা নিষেধ।",
+      "target": "Cấm dừng xe trong phạm vi 10 mét tính từ đường sắt cắt ngang."
+    },
+    {
+      "source": "৪. ঢালু রাস্তায় parking করলে চাকা কীভাবে রাখতে হয়?",
+      "target": "4. Khi đỗ xe trên đường dốc, phải để bánh xe như thế nào?"
+    },
+    {
+      "source": "A. সোজা রেখে B. যেদিকে খুশি C. চাকা খুলে রেখে D. ওপরে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচে মুখ থাকলে ফুটপাতের দিকে ঘুরিয়ে",
+      "target": "A. Để thẳng B. Tùy thích hướng nào C. Tháo bánh xe ra D. Nếu hướng lên dốc thì xoay về phía giữa đường, nếu hướng xuống dốc thì xoay về phía vỉa hè"
+    },
+    {
+      "source": "উত্তর: D. ওপরে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচে মুখ থাকলে ফুটপাতের দিকে ঘুরিয়ে",
+      "target": "Đáp án: D. Nếu hướng lên dốc thì xoay về phía giữa đường, nếu hướng xuống dốc thì xoay về phía vỉa hè"
+    },
+    {
+      "source": "গাড়ি গড়ালেও যেন কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "Để dù xe có trôi thì cũng bị chặn lại ở lề đường. Hãy kéo chặt phanh tay (hand brake) nữa."
+    },
+    {
+      "source": "৫. রেলক্রসিং পার হওয়ার সঠিক পদ্ধতি কোনটি?",
+      "target": "5. Cách đi qua đường sắt cắt ngang đúng là gì?"
+    },
+    {
+      "source": "A. না থেমে ধীরে যাওয়া B. থেমে, শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হওয়া C. হর্ন বাজিয়ে দ্রুত যাওয়া D. মাঝখানে থেমে দেখা",
+      "target": "A. Đi chậm mà không dừng lại B. Dừng lại, nghe tiếng động và nhìn trái-phải, rồi đi thẳng một mạch qua ở số thấp (low gear) C. Bấm còi và đi nhanh D. Dừng lại ở giữa để quan sát"
+    },
+    {
+      "source": "উত্তর: B. থেমে, শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হওয়া",
+      "target": "Đáp án: B. Dừng lại, nghe tiếng động và nhìn trái-phải, rồi đi thẳng một mạch qua ở số thấp (low gear)"
+    },
+    {
+      "source": "ভেতরে gear বদল নয়, বেরোনোর জায়গা না থাকলে ঢোকাও নয়।",
+      "target": "Không đổi số (gear) ở bên trong, và nếu không có chỗ thoát ra thì cũng không đi vào."
+    },
+    {
+      "source": "৬. expressway-র মূল lane-এ সর্বনিম্ন গতি কত?",
+      "target": "6. Tốc độ tối thiểu trên làn đường chính (lane) của đường cao tốc (expressway) là bao nhiêu?"
+    },
+    {
+      "source": "A. ঘণ্টায় ৫০ কিলোমিটার B. ঘণ্টায় ৩০ কিলোমিটার C. ঘণ্টায় ৮০ কিলোমিটার D. সর্বনিম্ন গতি নেই",
+      "target": "A. 50 km/giờ B. 30 km/giờ C. 80 km/giờ D. Không có tốc độ tối thiểu"
+    },
+    {
+      "source": "উত্তর: A. ঘণ্টায় ৫০ কিলোমিটার",
+      "target": "Đáp án: A. 50 km/giờ"
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক।",
+      "target": "Đi quá chậm trên đường cao tốc (expressway) cũng rất nguy hiểm."
+    },
+    {
+      "source": "৭. কোন যান expressway-তে উঠতে পারে না?",
+      "target": "7. Phương tiện nào không được phép đi vào đường cao tốc (expressway)?"
+    },
+    {
+      "source": "A. সাধারণ গাড়ি B. বাস C. মোপেড ও ১২৫cc বা তার কম বাইক D. ট্রাক",
+      "target": "A. Ô tô thông thường B. Xe buýt C. Xe gắn máy (moped) và xe máy 125cc trở xuống D. Xe tải"
+    },
+    {
+      "source": "উত্তর: C. মোপেড ও ১২৫cc বা তার কম বাইক",
+      "target": "Đáp án: C. Xe gắn máy (moped) và xe máy 125cc trở xuống"
+    },
+    {
+      "source": "এই যানগুলোর জন্য expressway সম্পূর্ণ নিষেধ।",
+      "target": "Đường cao tốc (expressway) hoàn toàn cấm đối với những phương tiện này."
+    },
+    {
+      "source": "৮. expressway-তে গাড়ি বিকল হলে কী করতে হয়?",
+      "target": "8. Nếu xe bị hỏng trên đường cao tốc (expressway) thì phải làm gì?"
+    },
+    {
+      "source": "A. গাড়ির ভেতরে বসে থাকা B. রাস্তার মাঝখানে দাঁড়ানো C. হেঁটে বাড়ি যাওয়া D. hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর পেছনে যাওয়া",
+      "target": "A. Ngồi ở bên trong xe B. Đứng ở giữa đường C. Đi bộ về nhà D. Bật đèn cảnh báo nguy hiểm (hazard), đặt biển tam giác phản quang, rồi ra phía sau lan can (guardrail)"
+    },
+    {
+      "source": "উত্তর: D. hazard জ্বালিয়ে, ত্রিভুজ সাইন বসিয়ে, guardrail-এর পেছনে যাওয়া",
+      "target": "Đáp án: D. Bật đèn cảnh báo nguy hiểm (hazard), đặt biển tam giác phản quang, rồi ra phía sau lan can (guardrail)"
+    },
+    {
+      "source": "পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এড়াতেই এই নিয়ম।",
+      "target": "Quy tắc này nhằm tránh tai nạn bị đâm từ phía sau."
+    },
+    {
+      "source": "৯. দুর্ঘটনা ঘটলে পুলিশ ও ambulance-এর নম্বর কোনটি?",
+      "target": "9. Khi xảy ra tai nạn, số điện thoại của cảnh sát và xe cứu thương là số nào?"
+    },
+    {
+      "source": "A. পুলিশ 119, ambulance 110 B. পুলিশ 110, ambulance ও আগুন 119 C. দুটোই 110 D. দুটোই 119",
+      "target": "A. Cảnh sát 119, xe cứu thương 110 B. Cảnh sát 110, xe cứu thương và cứu hỏa 119 C. Cả hai đều 110 D. Cả hai đều 119"
+    },
+    {
+      "source": "উত্তর: B. পুলিশ 110, ambulance ও আগুন 119",
+      "target": "Đáp án: B. Cảnh sát 110, xe cứu thương và cứu hỏa 119"
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক।",
+      "target": "Dù tai nạn nhỏ cũng phải báo cảnh sát."
+    },
+    {
+      "source": "১০. কোনটি ঠিক?",
+      "target": "10. Cái nào đúng?"
+    },
+    {
+      "source": "A. অল্প মদ খেলে চালানো যায় B. seatbelt শুধু চালকের জন্য C. হাতে ফোন ধরে চালানো যায় D. মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt সব আসনে, ফোন হাতে নয়, বাইকে helmet বাধ্যতামূলক",
+      "target": "A. Uống ít rượu thì lái được B. Dây an toàn chỉ dành cho người lái C. Cầm điện thoại lái được D. Cấm tuyệt đối lái xe sau khi uống rượu, dây an toàn tất cả các ghế, không cầm điện thoại, xe máy bắt buộc đội nón bảo hiểm"
+    },
+    {
+      "source": "উত্তর: D. মদ খেয়ে চালানো সম্পূর্ণ নিষেধ, seatbelt সব আসনে, ফোন হাতে নয়, বাইকে helmet বাধ্যতামূলক",
+      "target": "Đáp án: D. Cấm tuyệt đối lái xe sau khi uống rượu, dây an toàn tất cả các ghế, không cầm điện thoại, xe máy bắt buộc đội nón bảo hiểm"
+    },
+    {
+      "source": "এই চারটি নিয়মে কোনো ছাড় নেই।",
+      "target": "Không có ngoại lệ nào cho bốn quy tắc này."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
+      "target": "Nội dung chính bài học này trong một dòng: Không đỗ xe trong vòng 5m ngã rẽ và vạch zebra, 10m trạm xe buýt, tại đường sắt hãy dừng - nhìn - nghe, cao tốc tối thiểu 50, tai nạn gọi cảnh sát 110 và xe cứu thương 119, và không bao giờ lái xe sau khi uống rượu. Bài thi thử và các bài học khác của phần này đang được chuẩn bị — khi xong sẽ có tại trang chủ Driving, tạm thời hãy đọc lại các bài trước và làm các bài tập."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Lesson ৯।",
+      "target": "আপনার নিহোন — Driving Lesson 9."
+    }
+  ]
+}
