@@ -112,3 +112,43 @@ body[data-page="n5"] .app-dock :is(a,button):focus-visible { outline-color:#9ed0
   body[data-page="n5"] :is(.lh-resource-card,.library-art,.lh-button,.lh-quick-link,.lh-progress-mini span) { transition:none; }
   body[data-page="n5"] :is(.lh-resource-card,.lh-button,.lh-quick-link):hover { transform:none; }
 }
+
+/* Reference-aligned night option, sharing the N3 preference key.
+   Day remains the fallback when no preference has been saved. */
+body[data-page="n5"][data-tone="night"] {
+  --lh-bg:#080e1c;--lh-text:#f4f6ff;--lh-muted:#b9c7d8;
+  --lh-line:#34425a;--lh-panel:#111e35;--lh-panel-strong:#111e35;
+  --lh-accent:#77ecd5;--lh-accent-2:#77ecd5;--lh-accent-rgb:119,236,213;
+  background:#080e1c;color:#f4f6ff;color-scheme:dark;
+}
+body[data-page="n5"][data-tone="night"] .lh-topbar {background:#0d1729;border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .lh-brand-copy strong,
+body[data-page="n5"][data-tone="night"] .lh-section-head h2,
+body[data-page="n5"][data-tone="night"] .lh-resource-card h3,
+body[data-page="n5"][data-tone="night"] .lh-stat-copy strong {color:#f4f6ff}
+body[data-page="n5"][data-tone="night"] :is(.lh-brand-copy small,.lh-stat-copy span,.lh-section-head p,.lh-resource-card p,.library-result-count,.lh-quick-link small,.lh-roadmap-card p,.lh-plan-head p,.lh-coach-card p,.lh-footer,.lh-footer a) {color:#b9c7d8}
+body[data-page="n5"][data-tone="night"] :is(.lh-icon-button,.lh-stat i,.lh-quick-link i,.lh-roadmap-card::before) {color:#77ecd5;background:#1b3045;border-color:#34425a}
+body[data-page="n5"][data-tone="night"] :is(.lh-stats,.library-toolbar,.lh-resource-card,.lh-quick-link,.lh-roadmap-card,.lh-plan,.lh-coach-card) {background:#111e35;color:#f4f6ff;border-color:#34425a;box-shadow:none}
+body[data-page="n5"][data-tone="night"] .lh-stat {border-color:#34425a}
+body[data-page="n5"][data-tone="night"] :is(.lh-card-kicker,.lh-card-action,.lh-card-action i,.lh-section-link,.lh-section .lh-eyebrow) {color:#77ecd5}
+body[data-page="n5"][data-tone="night"] .lh-card-action {border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .lh-card-tags span {background:#1b3045;color:#c6d7e7;border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .library-search {background:#0d1729;border-color:#34425a;color:#77ecd5}
+body[data-page="n5"][data-tone="night"] .library-search input {color:#f4f6ff}
+body[data-page="n5"][data-tone="night"] .library-search input::placeholder {color:#b9c7d8}
+body[data-page="n5"][data-tone="night"] .library-filter {border-color:#34425a;color:#d8e3ef}
+body[data-page="n5"][data-tone="night"] .library-filter[aria-pressed="true"] {color:#082436;background:#77ecd5;border-color:#77ecd5}
+body[data-page="n5"][data-tone="night"] .library-empty {color:#b9c7d8;background:#111e35;border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .lh-check {color:#d8e3ef;background:#0d1729;border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .lh-check:has(input:checked) {color:#f4f6ff;background:#183b40;border-color:#478c81}
+body[data-page="n5"][data-tone="night"] :is(.lh-check input:checked+.lh-check-box,.lh-coach-icon,.lh-coach-card .lh-button.primary) {background:#77ecd5;color:#082436}
+body[data-page="n5"][data-tone="night"] .lh-hero {background:radial-gradient(circle at 83% 24%,#e8aab1 0 4rem,transparent 4.08rem),repeating-radial-gradient(circle at 83% 24%,transparent 0 5rem,#e8aab124 5.05rem 5.16rem,transparent 5.2rem 6.9rem),linear-gradient(125deg,#111e35,#153a40 60%,#49475a);border-color:#34425a}
+body[data-page="n5"][data-tone="night"] .lh-hero .lh-button.primary {background:#77ecd5;color:#082436;border-color:#77ecd5}
+body[data-page="n5"][data-tone="night"] :is(button,a,input):focus-visible,body[data-page="n5"][data-tone="night"] .library-search:focus-within {outline-color:#77ecd5}
+body[data-page="n5"] .n5-tone-toggle[hidden] {display:none!important}
+@media(max-width:600px) {
+  body[data-page="n5"] .lh-top-actions {gap:3px}
+  body[data-page="n5"] .lh-top-actions .lh-icon-button {width:44px;height:44px;flex:0 0 44px}
+  body[data-page="n5"] .lh-brand-copy small {letter-spacing:.02em}
+  body[data-page="n5"][data-tone="night"] .lh-hero {background:radial-gradient(circle at 95% 4%,#e8aab144 0 3rem,transparent 3.1rem),linear-gradient(135deg,#111e35,#153a40)}
+}
