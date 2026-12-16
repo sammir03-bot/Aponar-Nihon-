@@ -1,3 +1,4 @@
+/* SSW AVIATION + DRIVING MOCK (2026-12-16): cache v72 -> v73. */
 /* JFT LESSONS 46-54 (2026-12-15): cache names bumped v64 -> v65 — JFT-Basic
    Elementary 2 final batch, 54 lessons complete (14 languages). */
 /* N3 HOME KYOTO (2026-12-15): cache names bumped v63 -> v64 — N3 hub
@@ -44,8 +45,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v72";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v72";
+const STATIC_CACHE = "aponar-nihon-static-v73";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v73";
 
 const STATIC_ASSETS = [
   "/",
