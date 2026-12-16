@@ -3,7 +3,7 @@
   "targetLanguage": "fil",
   "page": "jft-lesson-54",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (527 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (445 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (135 strings), Groq openai/gpt-oss-120b (53 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -216,7 +216,7 @@
     },
     {
       "source": "সাক্ষাৎকার",
-      "target": "Interbyu"
+      "target": "Panayam"
     },
     {
       "source": "আত্মপরিচয়",
@@ -236,7 +236,7 @@
     },
     {
       "source": "ভবিষ্যৎ",
-      "target": "Hinaharap"
+      "target": "hinaharap"
     },
     {
       "source": "লক্ষ্য",
@@ -252,7 +252,7 @@
     },
     {
       "source": "স্বপ্ন",
-      "target": "Pangarap"
+      "target": "panaginip"
     },
     {
       "source": "পরিকল্পনা",
@@ -272,7 +272,7 @@
     },
     {
       "source": "স্কুল",
-      "target": "paaralan"
+      "target": "Paaralan"
     },
     {
       "source": "ছাত্র",
@@ -288,11 +288,11 @@
     },
     {
       "source": "শখ",
-      "target": "Libangan (しゅみ - shumi)"
+      "target": "libangan"
     },
     {
       "source": "পছন্দ",
-      "target": "Gusto (すき - suki)"
+      "target": "gusto"
     },
     {
       "source": "দক্ষ / ভালো পারেন",
@@ -320,11 +320,11 @@
     },
     {
       "source": "আত্মবিশ্বাস",
-      "target": "Tiwala sa sarili"
+      "target": "Kumpiyansa sa sarili"
     },
     {
       "source": "নার্ভাস হওয়া",
-      "target": "Kinakabahan"
+      "target": "kabahan"
     },
     {
       "source": "হাসিমুখ",
@@ -563,8 +563,32 @@
       "target": "Isang tapat na pangungusap na masasabi sa dulo ng interview."
     },
     {
-      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। Mock section এখনো তৈরি হচ্ছে, তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না; তৈরি হলে JFT হোম থেকেই পাবেন।",
-      "target": "Sa leksyong ito, natapos na ang 54 leksyon ng JFT. Ang totoo, hindi ka maaaring maging handa sa eksamen sa pagbasa lamang minsan — ngayon, muling basahin ang mga nakaraang leksyon, pagsasanayin nang salita at pangungusap nang bibig, at mag-practice ng mock test nang may time limit. Ang Mock section ay kasalukuyang ginagawa pa, kaya walang linke na ibinibigay dito; kapag tapos na, makukuha mo ito sa home ng JFT."
+      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। এবার",
+      "target": "Sa leksyong ito, natapos na ang 54 leksyon ng JFT. Ang totoo, hindi ka mahahanda para sa eksamen sa pagbabasa lamang minsan — ngayon, muling basahin ang mga nakaraang leksyon, mag-praktis ng pagbigkas ng mga salita at pangungusap, at mag-mock practice nang may oras. Ngayon"
+    },
+    {
+      "source": "মক টেস্টে",
+      "target": "Sa mock test"
+    },
+    {
+      "source": "নিজেকে যাচাই করুন, সঙ্গে",
+      "target": "Suriin ang iyong sarili, kasama"
+    },
+    {
+      "source": "শব্দভান্ডার",
+      "target": "Bokabularyo"
+    },
+    {
+      "source": "ও",
+      "target": "Siya."
+    },
+    {
+      "source": "কাঞ্জি",
+      "target": "Kansi"
+    },
+    {
+      "source": "অংশ দুটোও দেখে নিন।",
+      "target": "Tingnan ang parehong bahagi."
     },
     {
       "source": "আগের পাঠ: Lesson 53",

@@ -3,7 +3,7 @@
   "targetLanguage": "ml",
   "page": "jft-lesson-54",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (330 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (585 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (390 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (462 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (234 strings), Groq openai/gpt-oss-120b (19 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (2 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -216,7 +216,7 @@
     },
     {
       "source": "সাক্ষাৎকার",
-      "target": "സാക്ഷാത്കാരം"
+      "target": "അഭിമുഖം"
     },
     {
       "source": "আত্মপরিচয়",
@@ -252,7 +252,7 @@
     },
     {
       "source": "স্বপ্ন",
-      "target": "സ്വപ്നം"
+      "target": "ഒരു സ്വപ്നം"
     },
     {
       "source": "পরিকল্পনা",
@@ -288,11 +288,11 @@
     },
     {
       "source": "শখ",
-      "target": "ഷോഖ്"
+      "target": "ഹോബി"
     },
     {
       "source": "পছন্দ",
-      "target": "താൽപ്പര്യം"
+      "target": "ഇഷ്ടം / പ്രിയപ്പെട്ടത്"
     },
     {
       "source": "দক্ষ / ভালো পারেন",
@@ -324,7 +324,7 @@
     },
     {
       "source": "নার্ভাস হওয়া",
-      "target": "നാഡിയായിക്കുക"
+      "target": "പരിഭ്രമിക്കുക"
     },
     {
       "source": "হাসিমুখ",
@@ -563,8 +563,32 @@
       "target": "അഭിമുഖത്തിന്റെ അവസാനം പറയാൻ പറ്റിയ ആത്മാർത്ഥമായ വാക്യം."
     },
     {
-      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। Mock section এখনো তৈরি হচ্ছে, তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না; তৈরি হলে JFT হোম থেকেই পাবেন।",
-      "target": "ഈ പാഠത്തോടെ JFT -ന്റെ 54 പാഠങ്ങൾ പൂർത്തിയായി. സത്യം പറഞ്ഞാൽ, ഒരിക്കൽ വായിച്ചതുകൊണ്ട് മാത്രം പരീക്ഷയ്ക്ക് തയ്യാറാകാൻ കഴിയില്ല — ഇനി പഴയ പാഠങ്ങൾ ആവർത്തിക്കുക, വാക്കുകളും വാക്യങ്ങളും ഉറക്കെ പറഞ്ഞു പരിശീലിക്കുക, കൂടാതെ സമയം നിശ്ചയിച്ച് mock പരിശീലനം നടത്തുക. Mock section ഇപ്പോഴും തയ്യാറാകുന്നതേയുള്ളൂ, അതിനാൽ ഇവിടെ വ്യാജ ലിങ്കുകളൊന്നും നൽകുന്നില്ല; തയ്യാറാകുമ്പോൾ JFT ഹോമിൽ നിന്ന് തന്നെ ലഭിക്കും."
+      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। এবার",
+      "target": "ഈ പാഠത്തോടെ JFT -ന്റെ 54 പാഠങ്ങൾ അവസാനിച്ചു. സത്യം പറയുമ്പോൾ, ഒരിക്കൽ വായിച്ചാൽ മതി പരീക്ഷയ്ക്ക് തയ്യാറാകാൻ കഴിയില്ല — ഇപ്പോൾ മുൻപത്തെ പാഠങ്ങൾ പുനരാവർത്തനം ചെയ്യുക, പദങ്ങളും വാക്യങ്ങളും മുഖംവഴി പറഞ്ഞ് അനുശീലിക്കുക, സമയം നിശ്ചയിച്ച് mock അനുശീലനം ചെയ്യുക. ഇപ്പോൾ"
+    },
+    {
+      "source": "মক টেস্টে",
+      "target": "മോക്ക് ടെസ്റ്റിൽ"
+    },
+    {
+      "source": "নিজেকে যাচাই করুন, সঙ্গে",
+      "target": "സ്വയം പരിശോധിക്കുക, കൂടാതെ"
+    },
+    {
+      "source": "শব্দভান্ডার",
+      "target": "പദസമ്പത്ത്"
+    },
+    {
+      "source": "ও",
+      "target": "ഉം"
+    },
+    {
+      "source": "কাঞ্জি",
+      "target": "കാഞ്ചി"
+    },
+    {
+      "source": "অংশ দুটোও দেখে নিন।",
+      "target": "രണ്ട് വിഭാഗങ്ങളും നോക്കി വയ്ക്കുക।"
     },
     {
       "source": "আগের পাঠ: Lesson 53",

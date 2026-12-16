@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (972 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (193 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -459,36 +459,32 @@
       "target": "Các bài kiểm tra âm thanh, candy và mock"
     },
     {
-      "source": "পাঠের পাশাপাশি আলাদা অনুশীলনী অংশও তৈরি হচ্ছে। এখন প্রতিটি পাঠের ভেতরেই শব্দ ও ছোট অনুশীলনী আছে।",
-      "target": "Ngoài các bài học, các phần thực hành khác cũng được tạo ra. Giờ đây, mỗi bài học đều có những từ ngữ và những bài tập nhỏ."
-    },
-    {
-      "source": "তৈরি হচ্ছে",
-      "target": "Được rồi."
+      "source": "পাঠ শেষ হলে এই তিনটি অংশে নিজেকে যাচাই করুন: বাছাই করা শব্দ, দরকারি কাঞ্জি, আর পরীক্ষার ধাঁচে মক টেস্ট।",
+      "target": "Sau khi kết thúc bài học, hãy tự kiểm tra mình ở ba phần này: từ vựng đã chọn, kanji cần thiết, và mock test theo cấu trúc kỳ thi."
     },
     {
       "source": "শব্দভান্ডার",
       "target": "Từ vựng"
     },
     {
-      "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
-      "target": "Danh sách các từ được sắp xếp theo chủ đề, bao gồm cả cách phát âm."
+      "source": "৫৪ পাঠের শব্দ থেকে সবচেয়ে দরকারি ১৮০টি, বিষয় অনুযায়ী সাজানো, উচ্চারণসহ।",
+      "target": "180 từ quan trọng nhất từ 54 bài học, sắp xếp theo chủ đề, kèm phát âm."
     },
     {
       "source": "কাঞ্জি",
       "target": "Kanji"
     },
     {
-      "source": "JFT-Basic-এর জন্য দরকারি কাঞ্জি শব্দ পড়া ও অর্থের অনুশীলনী।",
-      "target": "Những bài học cần thiết cho JFT-Basic là đọc từ và thực hành tiền bạc."
+      "source": "সবচেয়ে দরকারি ১২০টি কাঞ্জি শব্দ পড়া ও অর্থ, সঙ্গে ১০টি অনুশীলনী প্রশ্ন।",
+      "target": "Cách đọc và nghĩa của 120 từ kanji quan trọng nhất, kèm 10 câu hỏi luyện tập."
     },
     {
       "source": "মক টেস্ট",
       "target": "Bài thi thử"
     },
     {
-      "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
-      "target": "Đây là một bài kiểm tra thực tế với 4 phần, khoảng 50 câu hỏi, 60 phút."
+      "source": "পরীক্ষার ধাঁচে ৩ অংশে ৩৬টি প্রশ্ন — নিজের তৈরি প্রশ্নে, উত্তর ও ব্যাখ্যাসহ। শোনার অংশ অডিও ছাড়া এখানে নেই।",
+      "target": "36 câu hỏi theo cấu trúc kỳ thi trong 3 phần — câu hỏi tự tạo, có đáp án và giải thích. Phần nghe không có ở đây do thiếu audio."
     },
     {
       "source": "Lesson 1 শুরু করুন",

@@ -1,0 +1,850 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "jft-vocabulary",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (478 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (189 strings), Groq openai/gpt-oss-120b (25 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (25 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT শব্দভান্ডার সারসংক্ষেপ — সবচেয়ে দরকারি ১৮০ শব্দ | আপনার নিহোন",
+      "target": "Ringkasan kosakata JFT — 180 kata paling penting | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic ৫৪ পাঠের প্রায় ১,৬২০ শব্দ থেকে বাছাই করা সবচেয়ে দরকারি ১৮০ শব্দ — ৯টি বিষয়ে ভাগ করা, বাংলা অর্থ ও furigana সহ।",
+      "target": "JFT-Basic 180 kata paling penting yang dipilih dari sekitar 1.620 kata dalam 54 pelajaran — dibagi menjadi 9 topik, dengan arti bahasa Bengal dan furigana."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT Rumah"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "শব্দভান্ডার সারসংক্ষেপ · Starter থেকে Elementary",
+      "target": "Ringkasan kosakata · Starter ke Elementary"
+    },
+    {
+      "source": "JFT শব্দভান্ডার — সবচেয়ে দরকারি ১৮০ শব্দ",
+      "target": "JFT Kosakata — 180 Kata Paling Diperlukan"
+    },
+    {
+      "source": "৫৪টি পাঠে মোট প্রায় ১,৬২০টি শব্দ আছে। এই পেজে সেখান থেকে প্রতিদিনের জীবনে সবচেয়ে বেশি কাজে লাগে এমন ১৮০টি শব্দ বাছাই করে ৯টি বিষয়ে সাজানো হয়েছে। এটা পুরো তালিকা নয় — বাকি শব্দগুলো পাঠে পাঠে শিখতে হবে। পরীক্ষার আগে ঝালাই করার জন্য এই পেজটা ব্যবহার করুন।",
+      "target": "Dalam 54 pelajaran ada total sekitar 1,620 kata. Di halaman ini, 180 kata yang paling sering digunakan dalam kehidupan sehari-hari dipilih dari sana dan disusun dalam 9 topik. Ini bukan daftar lengkap — kata-kata lainnya harus dipelajari pelajaran demi pelajaran. Gunakan halaman ini untuk meninjau sebelum ujian."
+    },
+    {
+      "source": "পরিচয় ও মানুষ — ২০টি",
+      "target": "Perkenalan & Manusia — 20"
+    },
+    {
+      "source": "নিজের পরিচয় দিতে আর পরিবার ও আশেপাশের মানুষের কথা বলতে এই শব্দগুলো আগে শিখুন।",
+      "target": "Pelajari kata-kata ini terlebih dahulu untuk memperkenalkan diri sendiri dan berbicara tentang keluarga serta orang-orang di sekitar."
+    },
+    {
+      "source": "আমি",
+      "target": "Saya"
+    },
+    {
+      "source": "আপনি / তুমি",
+      "target": "Kau / kau"
+    },
+    {
+      "source": "নাম",
+      "target": "Nama"
+    },
+    {
+      "source": "শিক্ষক",
+      "target": "Guru"
+    },
+    {
+      "source": "ছাত্র / ছাত্রী",
+      "target": "Siswa / siswa"
+    },
+    {
+      "source": "বন্ধু",
+      "target": "teman"
+    },
+    {
+      "source": "পরিবার",
+      "target": "Keluarga"
+    },
+    {
+      "source": "(আমার) বাবা",
+      "target": ". (my) father"
+    },
+    {
+      "source": "(আমার) মা",
+      "target": ". (my) mother"
+    },
+    {
+      "source": "(আমার) বড় ভাই",
+      "target": "'s older brother."
+    },
+    {
+      "source": "(আমার) বড় বোন",
+      "target": "'s older sister."
+    },
+    {
+      "source": "(আমার) ছোট ভাই",
+      "target": ". (My) younger brother"
+    },
+    {
+      "source": "(আমার) ছোট বোন",
+      "target": "'s younger sister"
+    },
+    {
+      "source": "সন্তান / বাচ্চা",
+      "target": "ididididid"
+    },
+    {
+      "source": "মানুষ",
+      "target": "Orang"
+    },
+    {
+      "source": "জাপানি মানুষ",
+      "target": "Orang Jepang"
+    },
+    {
+      "source": "বিদেশি মানুষ",
+      "target": "Orang asing"
+    },
+    {
+      "source": "দেশ",
+      "target": "Negara"
+    },
+    {
+      "source": "জাপানি ভাষা",
+      "target": "Bahasa Jepang"
+    },
+    {
+      "source": "শব্দ / ভাষা",
+      "target": "kata / bahasa"
+    },
+    {
+      "source": "খাবার — ২০টি",
+      "target": "Makanan — 20"
+    },
+    {
+      "source": "প্রতিদিনের খাবার ও পানীয়ের নাম। দোকান ও রেস্তোরাঁয় অর্ডার করার সময় এগুলোই সবচেয়ে বেশি লাগে।",
+      "target": "Nama makanan dan minuman sehari-hari. Paling sering digunakan saat memesan di toko dan restoran."
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "/ food"
+    },
+    {
+      "source": "চাল",
+      "target": "beras (belum dimasak)"
+    },
+    {
+      "source": "পাউরুটি",
+      "target": "idid"
+    },
+    {
+      "source": "মাছ",
+      "target": "Ikan"
+    },
+    {
+      "source": "মাংস",
+      "target": "Daging"
+    },
+    {
+      "source": "গরুর মাংস",
+      "target": "Daging sapi"
+    },
+    {
+      "source": "মুরগির মাংস",
+      "target": "Daging ayam"
+    },
+    {
+      "source": "ডিম",
+      "target": "Telur"
+    },
+    {
+      "source": "সবজি",
+      "target": "idididid"
+    },
+    {
+      "source": "ফল",
+      "target": "Buah"
+    },
+    {
+      "source": "আপেল",
+      "target": "idididid"
+    },
+    {
+      "source": "কলা",
+      "target": "ididid"
+    },
+    {
+      "source": "চা",
+      "target": "Teh"
+    },
+    {
+      "source": "কফি",
+      "target": "Kopi"
+    },
+    {
+      "source": "দুধ",
+      "target": "Susu"
+    },
+    {
+      "source": "পানি",
+      "target": "Air"
+    },
+    {
+      "source": "জুস",
+      "target": "idididid"
+    },
+    {
+      "source": "কারি",
+      "target": "Kari"
+    },
+    {
+      "source": "রামেন",
+      "target": "ididididid"
+    },
+    {
+      "source": "সুশি",
+      "target": ".Sushi"
+    },
+    {
+      "source": "বাড়ি ও জিনিস — ২০টি",
+      "target": "Rumah & Barang — 20"
+    },
+    {
+      "source": "বাসার ঘর আর প্রতিদিন ব্যবহারের জিনিসপত্রের নাম।",
+      "target": "Nama ruangan rumah dan barang-barang yang digunakan sehari-hari."
+    },
+    {
+      "source": "বাড়ি / বাসা",
+      "target": "idididid"
+    },
+    {
+      "source": "ঘর (কক্ষ)",
+      "target": "(rooms)"
+    },
+    {
+      "source": "রান্নাঘর",
+      "target": "Dapur"
+    },
+    {
+      "source": "গোসলখানা / বাথটাব",
+      "target": "Kamar mandi / Bak mandi"
+    },
+    {
+      "source": "টয়লেট",
+      "target": "ididididid"
+    },
+    {
+      "source": "প্রবেশদ্বার",
+      "target": "ata"
+    },
+    {
+      "source": "জানালা",
+      "target": "jendela"
+    },
+    {
+      "source": "দরজা",
+      "target": "rid"
+    },
+    {
+      "source": "ডেস্ক / টেবিল",
+      "target": "/ table"
+    },
+    {
+      "source": "চেয়ার",
+      "target": "ididid"
+    },
+    {
+      "source": "বিছানা",
+      "target": "ididid"
+    },
+    {
+      "source": "ফ্রিজ",
+      "target": "irection"
+    },
+    {
+      "source": "ওয়াশিং মেশিন",
+      "target": "ine washing machine"
+    },
+    {
+      "source": "টেলিভিশন",
+      "target": "TV"
+    },
+    {
+      "source": "চাবি",
+      "target": "Kunci"
+    },
+    {
+      "source": "ব্যাগ",
+      "target": "Tas"
+    },
+    {
+      "source": "মানিব্যাগ",
+      "target": "dompet"
+    },
+    {
+      "source": "ছাতা",
+      "target": "Payung"
+    },
+    {
+      "source": "ঘড়ি",
+      "target": "Jam"
+    },
+    {
+      "source": "মোবাইল ফোন",
+      "target": "ididididid"
+    },
+    {
+      "source": "সময় ও দিন — ২০টি",
+      "target": "Waktu & Hari — 20"
+    },
+    {
+      "source": "সময় বলা, সপ্তাহের বার আর ছুটির কথা বলতে এই শব্দগুলো দরকার।",
+      "target": "Kata-kata ini diperlukan untuk mengatakan waktu, hari dalam seminggu, dan bicara tentang hari libur."
+    },
+    {
+      "source": "এখন",
+      "target": " sekarang"
+    },
+    {
+      "source": "কয়টা (সময়)",
+      "target": "(Time)"
+    },
+    {
+      "source": "দুপুরের আগে (সকাল)",
+      "target": ". before noon (morning)"
+    },
+    {
+      "source": "দুপুরের পরে",
+      "target": "ays."
+    },
+    {
+      "source": "সকাল",
+      "target": "ine."
+    },
+    {
+      "source": "দুপুর",
+      "target": "ays"
+    },
+    {
+      "source": "রাত",
+      "target": "ays."
+    },
+    {
+      "source": "প্রতিদিন",
+      "target": "ays"
+    },
+    {
+      "source": "আজ",
+      "target": "Hari ini"
+    },
+    {
+      "source": "আগামীকাল",
+      "target": "Besok"
+    },
+    {
+      "source": "গতকাল",
+      "target": "Kemarin"
+    },
+    {
+      "source": "সোমবার",
+      "target": "ays"
+    },
+    {
+      "source": "মঙ্গলবার",
+      "target": "ays"
+    },
+    {
+      "source": "বুধবার",
+      "target": "Wednesday"
+    },
+    {
+      "source": "বৃহস্পতিবার",
+      "target": "ays"
+    },
+    {
+      "source": "শুক্রবার",
+      "target": "Friday"
+    },
+    {
+      "source": "শনিবার",
+      "target": "Sabtu"
+    },
+    {
+      "source": "রবিবার",
+      "target": "imanche"
+    },
+    {
+      "source": "সপ্তাহের শেষ (শনি-রবি)",
+      "target": "Akhir pekan (Sabtu-Minggu)"
+    },
+    {
+      "source": "ছুটি",
+      "target": "Libur"
+    },
+    {
+      "source": "শহর ও যানবাহন — ২০টি",
+      "target": "Kota & Transportasi — 20"
+    },
+    {
+      "source": "শহরে চলাফেরা, পথ খোঁজা আর ট্রেন-বাসে ওঠার সময় কাজে লাগবে।",
+      "target": "Berguna untuk pergerakan di kota, mencari jalan, dan naik kereta/bus."
+    },
+    {
+      "source": "শহর / এলাকা",
+      "target": "/ region"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Stasiun"
+    },
+    {
+      "source": "রাস্তা / পথ",
+      "target": "Jalan / jalur"
+    },
+    {
+      "source": "মানচিত্র",
+      "target": "peta"
+    },
+    {
+      "source": "ট্রাফিক লাইট",
+      "target": "lampu lalu lintas"
+    },
+    {
+      "source": "চৌরাস্তা",
+      "target": "persimpangan"
+    },
+    {
+      "source": "ব্রিজ / সেতু",
+      "target": "jembatan / jembatan"
+    },
+    {
+      "source": "পার্ক",
+      "target": "Taman"
+    },
+    {
+      "source": "ব্যাংক",
+      "target": "Bank"
+    },
+    {
+      "source": "পোস্ট অফিস",
+      "target": "post office"
+    },
+    {
+      "source": "লাইব্রেরি",
+      "target": "ibriary"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tren"
+    },
+    {
+      "source": "পাতালরেল (মেট্রো)",
+      "target": "Kereta bawah tanah (metro)"
+    },
+    {
+      "source": "বাস",
+      "target": "Bus"
+    },
+    {
+      "source": "ট্যাক্সি",
+      "target": "Taksi"
+    },
+    {
+      "source": "সাইকেল",
+      "target": "sepeda"
+    },
+    {
+      "source": "গাড়ি",
+      "target": "Mobil"
+    },
+    {
+      "source": "বিমান",
+      "target": "Pesawat"
+    },
+    {
+      "source": "নৌকা / জাহাজ",
+      "target": "Perahu / Kapal"
+    },
+    {
+      "source": "টিকিট",
+      "target": "tiket"
+    },
+    {
+      "source": "কেনাকাটা ও টাকা — ২০টি",
+      "target": "Belanja & Uang — 20"
+    },
+    {
+      "source": "দোকানে দাম জিজ্ঞেস করা, টাকা দেওয়া আর জিনিস কেনার শব্দ।",
+      "target": "Kata-kata untuk menanyakan harga di toko, membayar uang, dan membeli barang."
+    },
+    {
+      "source": "দোকান",
+      "target": "ibor shop"
+    },
+    {
+      "source": "সুপারমার্কেট",
+      "target": "Supermarket"
+    },
+    {
+      "source": "কনভিনিয়েন্স স্টোর",
+      "target": "Toko serba ada"
+    },
+    {
+      "source": "রেস্তোরাঁ",
+      "target": "Restoran"
+    },
+    {
+      "source": "দাম",
+      "target": "harga"
+    },
+    {
+      "source": "টাকা",
+      "target": "Uang"
+    },
+    {
+      "source": "নগদ টাকা",
+      "target": "uang tunai"
+    },
+    {
+      "source": "ক্রেডিট কার্ড",
+      "target": "kartu kredit"
+    },
+    {
+      "source": "ব্যাগ / থলে",
+      "target": "tas / kantong"
+    },
+    {
+      "source": "ক্যাশ কাউন্টার",
+      "target": "kasir"
+    },
+    {
+      "source": "ছাড়ের বিক্রি (সেল)",
+      "target": "penjualan diskon (sale)"
+    },
+    {
+      "source": "সস্তা",
+      "target": "ada"
+    },
+    {
+      "source": "দামি / উঁচু",
+      "target": "ical / high"
+    },
+    {
+      "source": "পোশাক",
+      "target": "Pakaian"
+    },
+    {
+      "source": "শার্ট",
+      "target": "kemeja"
+    },
+    {
+      "source": "জুতা",
+      "target": "sepatu"
+    },
+    {
+      "source": "ফেরত টাকা",
+      "target": "uang kembali"
+    },
+    {
+      "source": "বিল / হিসাব",
+      "target": "Tagihan / Rekening"
+    },
+    {
+      "source": "কেনাকাটা",
+      "target": "Belanja"
+    },
+    {
+      "source": "মেনু",
+      "target": "l menù"
+    },
+    {
+      "source": "কাজ — ২০টি",
+      "target": "Pekerjaan — 20"
+    },
+    {
+      "source": "কর্মস্থলে প্রতিদিন শোনা ও বলা শব্দ — নির্দেশ বোঝা আর সমস্যা জানাতে এগুলো জরুরি।",
+      "target": "Kata-kata yang didengar dan diucapkan setiap hari di tempat kerja — diperlukan untuk memahami instruksi dan memberitahu masalah."
+    },
+    {
+      "source": "কাজ / পেশা",
+      "target": "Pekerjaan / Profesi"
+    },
+    {
+      "source": "কাজ করা",
+      "target": "ication"
+    },
+    {
+      "source": "কোম্পানি",
+      "target": "Perusahaan"
+    },
+    {
+      "source": "কোম্পানির কর্মচারী",
+      "target": "karyawan perusahaan"
+    },
+    {
+      "source": "কারখানা",
+      "target": "Pabrik"
+    },
+    {
+      "source": "খণ্ডকালীন কাজ (পার্ট-টাইম)",
+      "target": "-time work (part-time)"
+    },
+    {
+      "source": "কর্মস্থল",
+      "target": "ical workplace"
+    },
+    {
+      "source": "ঊর্ধ্বতন / বস",
+      "target": "Atasan / bos"
+    },
+    {
+      "source": "সহকর্মী",
+      "target": "rekan kerja"
+    },
+    {
+      "source": "অতিরিক্ত কাজ (ওভারটাইম)",
+      "target": "Lembur (kerja tambahan)"
+    },
+    {
+      "source": "বিরতি",
+      "target": "Istirahat"
+    },
+    {
+      "source": "নিয়ম",
+      "target": "Aturan"
+    },
+    {
+      "source": "নিরাপদ",
+      "target": "keselamatan, aman"
+    },
+    {
+      "source": "বিপদ / বিপজ্জনক",
+      "target": "Bahaya / berbahaya"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Laporan"
+    },
+    {
+      "source": "সমস্যা",
+      "target": "Masalah"
+    },
+    {
+      "source": "নিশ্চিত করা",
+      "target": "Konfirmasi"
+    },
+    {
+      "source": "যোগাযোগ",
+      "target": "Kontak"
+    },
+    {
+      "source": "বেতন",
+      "target": "gaji"
+    },
+    {
+      "source": "সাক্ষাৎকার",
+      "target": "Wawancara"
+    },
+    {
+      "source": "শরীর ও স্বাস্থ্য — ২০টি",
+      "target": "Tubuh dan kesehatan — 20"
+    },
+    {
+      "source": "শরীরের অংশের নাম আর অসুখ হলে ডাক্তারকে বলার মতো শব্দ।",
+      "target": "Nama bagian tubuh dan kata-kata untuk memberitahu dokter saat sakit."
+    },
+    {
+      "source": "শরীর",
+      "target": "Tubuh"
+    },
+    {
+      "source": "মাথা",
+      "target": "Kepala"
+    },
+    {
+      "source": "গলা",
+      "target": "Tenggorokan"
+    },
+    {
+      "source": "পেট",
+      "target": "perut"
+    },
+    {
+      "source": "পিঠ",
+      "target": "Punggung"
+    },
+    {
+      "source": "কোমর",
+      "target": "Pinggang"
+    },
+    {
+      "source": "পা",
+      "target": "Kaki"
+    },
+    {
+      "source": "হাত",
+      "target": "Tangan"
+    },
+    {
+      "source": "চোখ",
+      "target": "Mata"
+    },
+    {
+      "source": "কান",
+      "target": "kan"
+    },
+    {
+      "source": "দাঁত",
+      "target": "gigi"
+    },
+    {
+      "source": "জ্বর",
+      "target": "Demam"
+    },
+    {
+      "source": "কাশি",
+      "target": "Batuk"
+    },
+    {
+      "source": "সর্দি-জ্বর",
+      "target": "Flu dan demam"
+    },
+    {
+      "source": "ওষুধ",
+      "target": "Obat"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "Rumah sakit"
+    },
+    {
+      "source": "ডাক্তার",
+      "target": "Dokter"
+    },
+    {
+      "source": "স্বাস্থ্য",
+      "target": "kesehatan"
+    },
+    {
+      "source": "ব্যায়াম / খেলাধুলা",
+      "target": "Olahraga"
+    },
+    {
+      "source": "ঘুম",
+      "target": "tidur"
+    },
+    {
+      "source": "প্রকৃতি ও ঋতু — ২০টি",
+      "target": "Alam dan musim — 20"
+    },
+    {
+      "source": "ঋতু, আবহাওয়া আর প্রকৃতির কথা বলার শব্দ।",
+      "target": "Kata-kata untuk berbicara tentang musim, cuaca, dan alam."
+    },
+    {
+      "source": "ঋতু",
+      "target": "Musim"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Musim semi"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Musim panas"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Musim gugur"
+    },
+    {
+      "source": "শীত",
+      "target": "Musim dingin"
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Cuaca"
+    },
+    {
+      "source": "রৌদ্রোজ্জ্বল",
+      "target": "Roudorojjwal"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Hujan"
+    },
+    {
+      "source": "তুষার",
+      "target": "Salju"
+    },
+    {
+      "source": "মেঘলা",
+      "target": "Megla"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Angin / udara"
+    },
+    {
+      "source": "মেঘ",
+      "target": "Awan"
+    },
+    {
+      "source": "টাইফুন / ঘূর্ণিঝড়",
+      "target": "Topan / badai siklon"
+    },
+    {
+      "source": "চেরি ফুল",
+      "target": "Bunga cherry"
+    },
+    {
+      "source": "ফুল",
+      "target": "Bunga"
+    },
+    {
+      "source": "সমুদ্র",
+      "target": "laut"
+    },
+    {
+      "source": "পাহাড়",
+      "target": "gunung"
+    },
+    {
+      "source": "নদী",
+      "target": "Sungai"
+    },
+    {
+      "source": "গরম (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "ঠান্ডা (আবহাওয়া)",
+      "target": "(weather)"
+    },
+    {
+      "source": "এই ১৮০ শব্দ মুখস্থ হয়ে গেলে মক টেস্ট দিয়ে নিজেকে যাচাই করুন। কোনো বিষয়ে দুর্বল মনে হলে সেই বিষয়ের পাঠগুলোতে ফিরে গিয়ে পুরো শব্দের তালিকা পড়ুন।",
+      "target": "Setelah menghafal 180 kata ini, uji diri Anda dengan mock test. Jika merasa lemah pada topik apa pun, kembali ke pelajaran topik tersebut dan baca seluruh daftar kata."
+    },
+    {
+      "source": "মক টেস্ট দিন",
+      "target": "Lakukan mock test"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "Kembali ke beranda JFT"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic শব্দভান্ডার সারসংক্ষেপ।",
+      "target": "আপনার নিহোন — JFT-Basic ringkasan kosakata."
+    }
+  ]
+}

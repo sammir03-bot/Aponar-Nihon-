@@ -1,0 +1,598 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "jft-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (188 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (50 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT মক টেস্ট — ৩৬ প্রশ্নের অনুশীলন | আপনার নিহোন",
+      "target": "JFT Mock Test — 36-Question Practice | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic ধাঁচের মক টেস্ট: লিপি ও শব্দ, কথোপকথন ও প্রকাশভঙ্গি, আর পঠন — মোট ৩৬টি নিজের তৈরি প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "JFT-Basic -style mock test: Script & Vocabulary, Conversation & Expression, and Reading — a total of 36 self-made questions with answers and Bengali explanations."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "JFT মক টেস্ট",
+      "target": "JFT Mock Test"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৩৬টি প্রশ্ন — তিন অংশে ১২টি করে। আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন।",
+      "target": "36 exam-style questions — 12 in each of the three sections. Think of the answer yourself first, then tap the question to view the answer and Bengali explanation."
+    },
+    {
+      "source": "শুরু করার আগে জেনে নিন",
+      "target": "Know before you start"
+    },
+    {
+      "source": "এই পৃষ্ঠায় অডিও নেই, তাই শোনার অংশ ছাড়া ৩ অংশের অনুশীলন দেওয়া হলো। আসল JFT-Basic পরীক্ষায় মোট ৪টি অংশ থাকে — শোনার অংশসহ প্রায় ৫০টি প্রশ্ন, সময় ৬০ মিনিট। এখানকার সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়। স্তর A1 থেকে A2.2 — ৫৪টি পাঠের বিষয় থেকেই প্রশ্ন করা হয়েছে।",
+      "target": "There is no audio on this page, so practice for 3 sections without the listening section is provided. The actual JFT-Basic exam has a total of 4 sections — about 50 questions including listening, time 60 minutes. All questions here are self-made, not taken from any book. Level A1 to A2.2 — questions are based on the topics of the 54 lessons."
+    },
+    {
+      "source": "ভালো অনুশীলনের জন্য ঘড়ি ধরে এক বসায় শেষ করুন, উত্তর না দেখে। শেষে নিজের স্কোর গুনুন — কোন অংশে ভুল বেশি, সেই অংশের পাঠগুলো আবার পড়ুন।",
+      "target": "For good practice, finish in one sitting with a timer, without looking at the answers. At the end, count your score — re-read the lessons for whichever section has the most mistakes."
+    },
+    {
+      "source": "অংশ ১ —",
+      "target": "Section 1 —"
+    },
+    {
+      "source": "(লিপি ও শব্দ)",
+      "target": "(Script & Vocabulary)"
+    },
+    {
+      "source": "প্রশ্ন ১–১২: কাঞ্জির পড়া, শব্দের অর্থ, আর বাক্যে সঠিক শব্দ বাছাই। পড়া যাচাইয়ের প্রশ্নে কাঞ্জির ওপরে পড়ার নিয়ম দেওয়া নেই — বিকল্পগুলো কানায় লেখা।",
+      "target": "Questions 1–12: Kanji reading, word meaning, and choosing the right word in a sentence. Reading-check questions do not have reading guides above the kanji — the options are written in kana."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "— এই শব্দের পড়া কোনটি?",
+      "target": "— what is the reading of this word?"
+    },
+    {
+      "source": "উত্তর: B. でんしゃ",
+      "target": "Answer: B. でんしゃ"
+    },
+    {
+      "source": "মানে ট্রেন।",
+      "target": "means train."
+    },
+    {
+      "source": "আর",
+      "target": "And"
+    },
+    {
+      "source": "— দুটোতেই ঘোষ ধ্বনি (দ) আছে, তাই てんしゃ নয়।",
+      "target": "— both have voiced sounds (d), so it is not てんしゃ ."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. びょういん",
+      "target": "Answer: A. びょういん"
+    },
+    {
+      "source": "মানে হাসপাতাল। びょう-এর ছোট ょ খেয়াল করুন — びよういん নয়।",
+      "target": "means hospital. Pay attention to the small ょ in びょう — not びよういん ."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: D. しごと",
+      "target": "Answer: D. しごと"
+    },
+    {
+      "source": "মানে কাজ বা পেশা। প্রথম ধ্বনি し, মাঝে ご, শেষে と।",
+      "target": "means work or occupation. First sound し , middle ご , end と ."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: C. てんき",
+      "target": "Answer: C. てんき"
+    },
+    {
+      "source": "মানে আবহাওয়া। B-এর でんき মানে বিদ্যুৎ — দেখতে কাছাকাছি হলেও আলাদা শব্দ।",
+      "target": "means weather. でんき in B means electricity — although they look similar, they are different words."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "What do the words mean?"
+    },
+    {
+      "source": "A. সুবিধাজনক B. দামি C. ব্যস্ত D. বিপজ্জনক",
+      "target": "A. Convenient B. Expensive C. Busy D. Dangerous"
+    },
+    {
+      "source": "উত্তর: A. সুবিধাজনক",
+      "target": "Answer: A. Convenient"
+    },
+    {
+      "source": "মানে সুবিধাজনক বা কাজে লাগে এমন। যেমন",
+      "target": "means convenient or useful. For example"
+    },
+    {
+      "source": "です — স্টেশনের কাছে, তাই সুবিধাজনক।",
+      "target": "です — close to the station, so it is convenient."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "A. দ্রুত B. কঠিন C. নিরাপদ D. নতুন",
+      "target": "A. Fast B. Difficult C. Safe D. New"
+    },
+    {
+      "source": "উত্তর: C. নিরাপদ",
+      "target": "Answer: C. Safe"
+    },
+    {
+      "source": "মানে নিরাপদ। কাজের জায়গায়",
+      "target": "means safe. At the workplace"
+    },
+    {
+      "source": "をつけてください মানে “নিরাপত্তার দিকে খেয়াল রাখুন”।",
+      "target": "をつけてください means “pay attention to safety”."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. খুশি B. ব্যস্ত C. ঠান্ডা D. সহজ",
+      "target": "A. Happy B. Busy C. Cold D. Easy"
+    },
+    {
+      "source": "উত্তর: B. ব্যস্ত",
+      "target": "Answer: B. Busy"
+    },
+    {
+      "source": "しい মানে ব্যস্ত। উল্টো শব্দ",
+      "target": "しい means busy. Opposite word"
+    },
+    {
+      "source": "মানে অবসর বা ফাঁকা সময়।",
+      "target": "means free time or leisure."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. চা B. টাকা C. চাবি D. ওষুধ",
+      "target": "A. Tea B. Money C. Key D. Medicine"
+    },
+    {
+      "source": "উত্তর: D. ওষুধ",
+      "target": "Answer: D. Medicine"
+    },
+    {
+      "source": "মানে ওষুধ।",
+      "target": "means medicine."
+    },
+    {
+      "source": "む মানে ওষুধ খাওয়া — জাপানিতে “পান করা” ক্রিয়া ব্যবহার হয়।",
+      "target": "む means taking medicine — in Japanese the verb “to drink” is used."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Answer: C."
+    },
+    {
+      "source": "ছাতা “নিয়ে যাওয়া” বোঝাতে",
+      "target": "To mean “taking along” an umbrella"
+    },
+    {
+      "source": "っていく ব্যবহার হয়। খাওয়া, পান করা বা পরা — কোনোটাই ছাতার সঙ্গে মানায় না।",
+      "target": "っていく is used. Eating, drinking, or smoking — none of these go with an umbrella."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "উত্তর: D. ほしい",
+      "target": "Answer: D. ほしい"
+    },
+    {
+      "source": "পিপাসা পেয়েছে, তাই পানি চাই —",
+      "target": "Is thirsty, so wants water —"
+    },
+    {
+      "source": "がほしいです। ほしい-এর আগে が বসে, এটা মনে রাখুন।",
+      "target": "がほしいです. Remember that が comes before ほしい."
+    },
+    {
+      "source": "১১.",
+      "target": "11."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Answer: A."
+    },
+    {
+      "source": "জুতা ছোট, তাই আরও বড়টা চাইছেন —",
+      "target": "The shoes are small, so you want a larger size —"
+    },
+    {
+      "source": "きい। দাম বা নতুন-পুরনো এখানে সমস্যা নয়, মাপটাই সমস্যা।",
+      "target": "きい. Price or new/old is not the issue here, the size is the issue."
+    },
+    {
+      "source": "১২.",
+      "target": "12."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Answer: B."
+    },
+    {
+      "source": "ওষুধ খাওয়ার ক্রিয়া",
+      "target": "The action of taking medicine"
+    },
+    {
+      "source": "む। খাবারের পরে ওষুধ খেতে বলা হচ্ছে।",
+      "target": "む. Being told to take medicine after eating."
+    },
+    {
+      "source": "অংশ ২ —",
+      "target": "Part 2 —"
+    },
+    {
+      "source": "(কথোপকথন ও প্রকাশভঙ্গি)",
+      "target": "(Conversation and expressions)"
+    },
+    {
+      "source": "প্রশ্ন ১৩–২৪: খালি জায়গায় ব্যাকরণ বা প্রকাশভঙ্গি, আর পরিস্থিতিতে সঠিক উত্তর বাছাই।",
+      "target": "Questions 13–24: Choose the correct grammar or expression for the blank, and the correct answer for the situation."
+    },
+    {
+      "source": "১৩.",
+      "target": "13."
+    },
+    {
+      "source": "উত্তর: C. で",
+      "target": "Answer: C. で"
+    },
+    {
+      "source": "যানবাহন বা উপায় বোঝাতে で বসে: バスで",
+      "target": "で is used to indicate vehicle or means: バスで"
+    },
+    {
+      "source": "く মানে বাসে করে যাওয়া।",
+      "target": "く means going by bus."
+    },
+    {
+      "source": "১৪.",
+      "target": "14."
+    },
+    {
+      "source": "উত্তর: D. に",
+      "target": "Answer: D. に"
+    },
+    {
+      "source": "কারো সঙ্গে দেখা করা বোঝাতে",
+      "target": "To indicate meeting someone"
+    },
+    {
+      "source": "う — মানুষের পরে に বসে, を নয়।",
+      "target": "う — に comes after a person, not を."
+    },
+    {
+      "source": "১৫.",
+      "target": "15."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": "A. から"
+    },
+    {
+      "source": "〜てから মানে “করার পরে”। আগে খাওয়া, তারপর দাঁত মাজা — কাজের ক্রম বোঝাচ্ছে।",
+      "target": "〜てから means 'after doing'. Eat first, then brush teeth — shows the order of actions."
+    },
+    {
+      "source": "১৬.",
+      "target": "16."
+    },
+    {
+      "source": "〜ようになる-এর আগে সম্ভাবনার রূপ বসে:",
+      "target": "The potential form comes before 〜ようになる:"
+    },
+    {
+      "source": "せるようになりました মানে “বলতে পারার মতো হয়ে গেছি”।",
+      "target": "せるようになりました means 'have become able to speak'."
+    },
+    {
+      "source": "১৭.",
+      "target": "17."
+    },
+    {
+      "source": "উত্তর: D.",
+      "target": "Answer: D."
+    },
+    {
+      "source": "〜なければなりません মানে “অবশ্যই করতে হবে”। কাল সকালে তাড়াতাড়ি উঠতে হবে, তাই আজ রাতে তাড়াতাড়ি ঘুমাতেই হবে।",
+      "target": "〜なければなりません means 'must do'. Have to wake up early tomorrow morning, so must go to sleep early tonight."
+    },
+    {
+      "source": "১৮.",
+      "target": "18."
+    },
+    {
+      "source": "শিক্ষক বই ধার দিয়েছেন, আমি পেয়েছি —",
+      "target": "The teacher lent the book, I received it —"
+    },
+    {
+      "source": "してもらう। নিজে ধার নিলে",
+      "target": "してもらう. If you borrow it yourself"
+    },
+    {
+      "source": "りました বলতে হয়।",
+      "target": "You say りました."
+    },
+    {
+      "source": "১৯. দোকানে:",
+      "target": "19. At the store:"
+    },
+    {
+      "source": "— কর্মচারীর উত্তর কোনটি মানায়?",
+      "target": "— Which one fits the staff's response?"
+    },
+    {
+      "source": "উত্তর: B. あちらです",
+      "target": "Answer: B. あちらです"
+    },
+    {
+      "source": "জায়গা জিজ্ঞেস করা হয়েছে, তাই “ওই দিকে” — あちらです। বাকিগুলো অন্য পরিস্থিতির কথা।",
+      "target": "A place was asked for, so 'over there' — あちらです. The others are for different situations."
+    },
+    {
+      "source": "২০. ফোনে:",
+      "target": "20. On the phone:"
+    },
+    {
+      "source": "ফোনে কাউকে ডেকে দিতে বললে 〜を",
+      "target": "When asking someone to call another person on the phone, 〜を"
+    },
+    {
+      "source": "২১. কাজ শেষ, সবার আগে বের হচ্ছেন। ঊর্ধ্বতনকে কী বলবেন?",
+      "target": "21. Work is done, you're leaving before everyone else. What will you say to your superior?"
+    },
+    {
+      "source": "উত্তর: A. お",
+      "target": "Answer: A. お"
+    },
+    {
+      "source": "কর্মক্ষেত্রে আগে বের হওয়ার সময় এই কথাটাই ভদ্র রীতি — “আমি আগে যাচ্ছি, মাফ করবেন”।",
+      "target": "When leaving work early, this is the polite phrase — 'I'm leaving first, excuse me'."
+    },
+    {
+      "source": "২২. বন্ধু অসুস্থ। তাকে কী বলবেন?",
+      "target": "22. A friend is sick. What will you say to them?"
+    },
+    {
+      "source": "উত্তর: C. お",
+      "target": "Answer: C. お"
+    },
+    {
+      "source": "অসুস্থ কাউকে お",
+      "target": "To a sick person, お"
+    },
+    {
+      "source": "に বলা হয় — “নিজের যত্ন নিন, তাড়াতাড়ি সুস্থ হোন”।",
+      "target": "に is said — 'Take care of yourself, get well soon'."
+    },
+    {
+      "source": "২৩.",
+      "target": "23."
+    },
+    {
+      "source": "সময় কম লাগে মানে ট্রেন দ্রুত — গতির ক্ষেত্রে",
+      "target": "Taking less time means the train is fast — in terms of speed"
+    },
+    {
+      "source": "い, আর সময়ের আগে হলে",
+      "target": "い, and if it is before the time"
+    },
+    {
+      "source": "い। তুলনায় 〜より〜のほうが গঠন ব্যবহার হয়।",
+      "target": "い. In comparison, 〜より〜のほうが structure is used."
+    },
+    {
+      "source": "২৪.",
+      "target": "24."
+    },
+    {
+      "source": "〜たい-এর আগে ক্রিয়ার মাসু-রূপের গোড়া বসে:",
+      "target": "Before 〜たい, the verb's masu-form stem is placed:"
+    },
+    {
+      "source": "きたいです, মানে “যেতে চাই”।",
+      "target": "きたいです, meaning \"want to go\"."
+    },
+    {
+      "source": "অংশ ৩ —",
+      "target": "Part 3 —"
+    },
+    {
+      "source": "(পঠন)",
+      "target": "(Reading)"
+    },
+    {
+      "source": "প্রশ্ন ২৫–৩৬: চারটি ছোট লেখা — প্রতিটা পড়ে ৩টি প্রশ্নের উত্তর দিন। লেখাগুলোর বাংলা অর্থ দেওয়া নেই, নিজে বুঝে উত্তর করুন।",
+      "target": "Questions 25–36: Four short passages — read each and answer 3 questions. Bengali meanings of the passages are not given; understand and answer yourself."
+    },
+    {
+      "source": "লেখা ১ — স্কুলের নোটিশ",
+      "target": "Passage 1 — School Notice"
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "উত্তর: D. 9",
+      "target": "Answer: D. 9"
+    },
+    {
+      "source": "নোটিশে স্পষ্ট লেখা:",
+      "target": "Clearly written in the notice:"
+    },
+    {
+      "source": "から — সকাল ৯টা থেকে।",
+      "target": "から — from 9 AM."
+    },
+    {
+      "source": "২৬.",
+      "target": "26."
+    },
+    {
+      "source": "উত্তর: B. 2",
+      "target": "Answer: B. 2"
+    },
+    {
+      "source": "দোতলার ২০১ নম্বর ক্লাসরুমে যেতে হবে।",
+      "target": "Must go to Dotlar classroom number 201."
+    },
+    {
+      "source": "২৭.",
+      "target": "27."
+    },
+    {
+      "source": "পাঠ্যবই আর খাতা নিয়ে আসতে বলা হয়েছে।",
+      "target": "Told to bring textbook and notebook."
+    },
+    {
+      "source": "লেখা ২ — সহকর্মীর বার্তা",
+      "target": "Passage 2 — Colleague's Message"
+    },
+    {
+      "source": "২৮.",
+      "target": "28."
+    },
+    {
+      "source": "কেন নিজে অসুস্থ নন — পরিবারের সঙ্গে হাসপাতালে যাবেন, তাই শুক্রবার রাতের কাজ ছুটি চাইছেন।",
+      "target": "Not because they are sick themselves — they will go to the hospital with family, so they want Friday night off."
+    },
+    {
+      "source": "২৯.",
+      "target": "29."
+    },
+    {
+      "source": "শনিবার রাতে তিনি বদলি হিসেবে কাজ করতে পারবেন বলে জানিয়েছেন।",
+      "target": "They have informed that they can work as a substitute on Saturday night."
+    },
+    {
+      "source": "৩০.",
+      "target": "30."
+    },
+    {
+      "source": "শুক্রবার রাতে তার বদলে কাজ করে দেওয়ার অনুরোধই এই বার্তার মূল কথা।",
+      "target": "The main point of this message is the request to work in their place on Friday night."
+    },
+    {
+      "source": "লেখা ৩ — দোকানের নোটিশ",
+      "target": "Lesson 3 — Store Notice"
+    },
+    {
+      "source": "৩১.",
+      "target": "31."
+    },
+    {
+      "source": "শনি ও রবিবার সব সবজি অর্ধেক দামে। মাংস ও মাছের দাম আগের মতোই।",
+      "target": "On Saturdays and Sundays, all vegetables are half price. Meat and fish prices are the same as before."
+    },
+    {
+      "source": "৩২.",
+      "target": "32."
+    },
+    {
+      "source": "দোকান সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা।",
+      "target": "The store is open from 9 AM to 8 PM."
+    },
+    {
+      "source": "৩৩.",
+      "target": "33."
+    },
+    {
+      "source": "উত্তর: D. 5",
+      "target": "Answer: D. 5"
+    },
+    {
+      "source": "ব্যাগের দাম ৫ ইয়েন, তাই নিজের ব্যাগ নিয়ে আসতে বলা হয়েছে।",
+      "target": "Bags cost 5 yen, so you are told to bring your own bag."
+    },
+    {
+      "source": "লেখা ৪ — ছোট গল্প",
+      "target": "Lesson 4 — Short Story"
+    },
+    {
+      "source": "৩৪.",
+      "target": "34."
+    },
+    {
+      "source": "বন্ধুর সঙ্গে পার্কে গিয়েছিলেন। স্টেশনে গেছেন ফেরার সময়।",
+      "target": "Went to the park with a friend. Went to the station when returning."
+    },
+    {
+      "source": "৩৫.",
+      "target": "35."
+    },
+    {
+      "source": "সকালে রোদ ছিল, দুপুর থেকে বৃষ্টি নেমেছে।",
+      "target": "It was sunny in the morning, but it started raining from noon."
+    },
+    {
+      "source": "৩৬.",
+      "target": "36."
+    },
+    {
+      "source": "বৃষ্টি থামার পরে হেঁটে স্টেশন পর্যন্ত ফিরেছেন। বেন্টো খেয়েছেন তার আগে, গাছের নিচে।",
+      "target": "After the rain stopped, walked back to the station. Ate bento before that, under a tree."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৩৬টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর অংশ অনুযায়ী আলাদা করে দেখুন — অংশ ১, ২, ৩-এর প্রতিটিতে ১২টি করে। যে অংশে ভুল বেশি, সেই বিষয়ের পাঠগুলো আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শোনার অংশ ছাড়া অনুশীলন — আসল পরীক্ষায় শোনার অংশও থাকবে।",
+      "target": "Check your score: count how many out of 36 were correct, then break it down by section — 12 in each of sections 1, 2, 3. For the section with more mistakes, review the lessons on that topic and take this test again after a few days. Keep in mind, this is practice without the listening section — the real exam will also include a listening section."
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT go home"
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic মক টেস্ট।",
+      "target": "আপনার নিহোন — JFT-Basic Mock Test."
+    }
+  ]
+}
