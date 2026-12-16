@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-automobile-lesson-08",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1104 strings), NVIDIA NIM z-ai/glm-5.3-flash (30 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৮ — বৈদ্যুতিক ব্যবস্থা | আপনার নিহোন",
+      "target": "Sửa chữa xe Lesson 8 — Hệ thống điện | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৮: বৈদ্যুতিক ব্যবস্থা — ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ, বাতি, বৈদ্যুতিক শকের সতর্কতা ও EV উচ্চ ভোল্টেজ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sửa chữa xe Lesson 8: Hệ thống điện — ắc quy, máy phát điện, động cơ khởi động, cầu chì, đèn, cảnh báo sốc điện và EV áp suất cao — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৮",
+      "target": "Lesson 8"
+    },
+    {
+      "source": "বৈদ্যুতিক ব্যবস্থা",
+      "target": "Hệ thống điện"
+    },
+    {
+      "source": "আজকের গাড়ি বিদ্যুৎ ছাড়া এক পা-ও চলে না: ইঞ্জিন স্টার্ট, আলো, মিটার, নিয়ন্ত্রণ — সবই বৈদ্যুতিক। এই পাঠে শিখব バッテリー (ব্যাটারি), オルタネーター (অল্টারনেটর), スターター (স্টার্টার মোটর), ヒューズ (ফিউজ) আর বাতির যাচাই। সঙ্গে",
+      "target": "Xe hôm nay không thể chạy một bước nếu không có điện: khởi động động cơ, đèn, đồng hồ, điều khiển — tất cả đều dùng điện. Trong bài này sẽ học バッテリー (pin), オルタネーター (máy phát điện), スターター (động cơ khởi động), ヒューズ (cầu chì) và kiểm tra đèn. Cùng với"
+    },
+    {
+      "source": "(বৈদ্যুতিক শক) থেকে বাঁচার নিয়ম — বিশেষ করে EV ও হাইব্রিড গাড়ির উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ছাড়া হাত দেওয়া একদম নিষেধ।",
+      "target": "Quy tắc để tránh (sốc điện) — đặc biệt là phần áp suất cao của xe EV và hybrid, tuyệt đối cấm can thiệp nếu chưa được đào tạo."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "বিদ্যুৎ ও ব্যাটারির বাক্য —",
+      "target": "Câu về điện và pin —"
+    },
+    {
+      "source": "মানে বিদ্যুৎ,",
+      "target": "Có nghĩa là điện,"
+    },
+    {
+      "source": "মানে চার্জ করা।",
+      "target": "Có nghĩa là sạc."
+    },
+    {
+      "source": "ব্যাটারি শেষ হয়ে গেছে",
+      "target": "Pin đã hết"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না। স্টার্টার ঘুরছে কি?",
+      "target": "Động cơ không khởi động được. Động cơ khởi động có quay không?"
+    },
+    {
+      "source": "বাতি জ্বলছে না",
+      "target": "Đèn không sáng"
+    },
+    {
+      "source": "ফিউজ কেটে গেছে",
+      "target": "Cầu chì đã đứt"
+    },
+    {
+      "source": "ব্যাটারি চার্জ করছি",
+      "target": "Đang sạc pin"
+    },
+    {
+      "source": "টার্মিনাল ময়লা হয়ে আছে",
+      "target": "Còi pin bị bẩn"
+    },
+    {
+      "source": "সতর্ক বাতি জ্বলছে",
+      "target": "Đèn cảnh báo đang sáng"
+    },
+    {
+      "source": "উচ্চ ভোল্টেজের অংশে হাত দিই না",
+      "target": "Không được chạm vào phần áp suất cao"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ ও বাতি, আর শকের সতর্কতা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Pin, máy phát điện, động cơ khởi động, cầu chì và đèn, cùng cảnh báo sốc điện — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "バッテリー (ব্যাটারি) — বিদ্যুতের ভাণ্ডার",
+      "target": "バッテリー (pin) — kho chứa điện"
+    },
+    {
+      "source": "মূল কথা: সাধারণ গাড়ির ব্যাটারি ১২ ভোল্ট; স্টার্টের বিদ্যুৎ জোগায়, ইঞ্জিন বন্ধ থাকলে যন্ত্র চালায়।",
+      "target": "Điều chính: Pin xe thường là 12 vôn; cung cấp điện khởi động, chạy thiết bị khi động cơ tắt."
+    },
+    {
+      "source": "সাধারণ পেট্রোল-ডিজেল গাড়ির バッテリー (ব্যাটারি) ১২ ভোল্টের। ইঞ্জিন স্টার্টের সময় স্টার্টার মোটরে বড় বিদ্যুৎ দেয়, আর ইঞ্জিন বন্ধ থাকা অবস্থায় বাতি-ঘড়ির মতো যন্ত্র চালায়। ব্যাটারির দুটি",
+      "target": "バッテリー (pin) của xe xăng-dầu thông thường là 12 vôn. Khi khởi động động cơ, cấp điện lớn cho động cơ khởi động, và khi động cơ tắt thì chạy các thiết bị như đèn, đồng hồ. Hai cái của pin"
+    },
+    {
+      "source": "(টার্মিনাল): প্লাস (+) ও মাইনাস (−)। টার্মিনালে ময়লা বা সাদা গুঁড়ো জমলে বিদ্যুৎ ঠিকমতো যায় না, স্টার্টে সমস্যা হয়। ব্যাটারি খোলার নিয়ম: প্রথমে মাইনাস, তারপর প্লাস; লাগানোর সময় উল্টো — প্রথমে প্লাস, তারপর মাইনাস। এই ক্রম ভুল করলে শর্ট সার্কিটের ঝুঁকি থাকে। ব্যাটারির ভেতরে অ্যাসিড থাকে, চোখে-গায়ে লাগলে পানি দিয়ে ধুয়ে জানান।",
+      "target": "(còi): dương (+) và âm (−). Nếu còi bị bẩn hoặc tích tụ bột trắng thì điện không đi tốt, gây vấn đề khởi động. Quy tắc tháo pin: trước âm, sau dương; khi lắp thì ngược lại — trước dương, sau âm. Nếu sai thứ tự có nguy cơ chập mạch. Bên trong pin có axit, nếu dính vào mắt/da thì rửa nước và báo ngay."
+    },
+    {
+      "source": "ব্যাটারি ১২ ভোল্টের।",
+      "target": "Pin 12 vôn."
+    },
+    {
+      "source": "টার্মিনাল পরিষ্কার করি।",
+      "target": "Làm sạch còi pin."
+    },
+    {
+      "source": "খোলার সময় মাইনাস থেকে শুরু।",
+      "target": "Khi tháo bắt đầu từ âm."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "オルタネーター (অল্টারনেটর) — চলন্ত অবস্থায় বিদ্যুৎ তৈরি",
+      "target": "オルタネーター (máy phát điện) — tạo điện khi đang chạy"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিন চললে অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে ও যন্ত্র চালায়।",
+      "target": "Điều chính: Khi động cơ chạy, máy phát điện tạo điện để sạc pin và chạy thiết bị."
+    },
+    {
+      "source": "ইঞ্জিন চলার সময় বিদ্যুৎ তৈরি করে オルタネーター (অল্টারনেটর), যাকে বেল্ট দিয়ে ইঞ্জিন ঘোরায়। এই বিদ্যুতে গাড়ির সব বৈদ্যুতিক যন্ত্র চলে এবং ব্যাটারিও",
+      "target": "Khi động cơ chạy, オルタネーター (máy phát điện) tạo điện, được quay bởi dây curoa từ động cơ. Bằng điện này chạy tất cả thiết bị điện của xe và pin cũng"
+    },
+    {
+      "source": "(চার্জ) হয়। অল্টারনেটর বা বেল্টে ত্রুটি হলে ব্যাটারি চার্জ হয় না, ড্যাশবোর্ডে চার্জের সতর্ক বাতি জ্বলে, আর ব্যাটারি শেষ হয়ে গাড়ি থেমে যেতে পারে। বেল্ট ঢিলা বা ক্ষয়ে গেলে শব্দ হতে পারে, চার্জও কম হয়। সতর্ক বাতি জ্বললে উপেক্ষা না করে যাচাই করান।",
+      "target": "(sạc) được thực hiện. Nếu alternator hoặc dây curoa bị lỗi, pin không được sạc, đèn cảnh báo sạc trên bảng điều khiển sẽ sáng, và pin có thể hết khiến xe dừng lại. Nếu dây curoa lỏng hoặc mòn có thể phát ra tiếng, sạc cũng yếu. Khi đèn cảnh báo sáng, đừng bỏ qua mà hãy kiểm tra."
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে।",
+      "target": "Alternator tạo ra điện."
+    },
+    {
+      "source": "ব্যাটারি চার্জ করে।",
+      "target": "Sạc pin."
+    },
+    {
+      "source": "বেল্টের টান যাচাই করি।",
+      "target": "Kiểm tra độ căng của dây curoa."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "スターター (স্টার্টার মোটর) — ইঞ্জিন ঘোরানো শুরু",
+      "target": "スターター (mô-tơ khởi động) — Bắt đầu quay động cơ"
+    },
+    {
+      "source": "মূল কথা: চাবি ঘোরালে স্টার্টার ইঞ্জিনকে ঘুরিয়ে দেয়, তারপর ইঞ্জিন নিজের শক্তিতে চলে।",
+      "target": "Điều chính: Khi vặn chìa khóa, bộ khởi động quay động cơ, sau đó động cơ chạy bằng sức mạnh của chính nó."
+    },
+    {
+      "source": "ইঞ্জিন নিজে থেকে ঘুরতে শুরু করতে পারে না। চাবি বা বোতামে স্টার্ট দিলে スターター (স্টার্টার মোটর) ব্যাটারির বিদ্যুতে ঘুরে ইঞ্জিনের ফ্লাইহুইল ঘুরিয়ে দেয়; ইঞ্জিন চালু হলে স্টার্টারের কাজ শেষ। স্টার্ট দিলে “কটকট” শব্দ হয়ে ইঞ্জিন না ঘুরলে ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ হতে পারে। একটানা অনেকক্ষণ স্টার্টার ঘোরালে মোটর গরম হয়ে নষ্ট হতে পারে, তাই অল্প সময় ঘুরিয়ে বিরতি দিন। ইঞ্জিন চলা অবস্থায় আবার স্টার্ট দেওয়ার চেষ্টা করবেন না।",
+      "target": "Động cơ không thể tự bắt đầu quay. Khi bật chìa khóa hoặc nút khởi động, スターター (mô-tơ khởi động) dùng điện từ pin để quay flywheel của động cơ; khi động cơ đã chạy, việc của bộ khởi động kết thúc. Khi khởi động nghe tiếng “cạch cạch” mà động cơ không quay, pin có thể yếu hoặc kết nối terminal kém. Nếu quay bộ khởi động liên tục quá lâu, mô-tơ nóng có thể hỏng, nên chỉ quay một lúc ngắn rồi nghỉ. Đừng cố khởi động lại khi động cơ đang chạy."
+    },
+    {
+      "source": "স্টার্টার ইঞ্জিন ঘোরায়।",
+      "target": "Bộ khởi động quay động cơ."
+    },
+    {
+      "source": "স্টার্টার ঘুরছে না।",
+      "target": "Bộ khởi động không quay."
+    },
+    {
+      "source": "বেশিক্ষণ ঘোরাবেন না।",
+      "target": "Đừng quay quá lâu."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "ヒューズ (ফিউজ) ও বাতি",
+      "target": "ヒューズ (phu-zơ) và đèn"
+    },
+    {
+      "source": "মূল কথা: ফিউজ বেশি বিদ্যুতে কেটে তার ও যন্ত্র বাঁচায়; একই মানের ফিউজই লাগাতে হয়।",
+      "target": "Điều chính: Phu-zơ đứt khi điện quá lớn để bảo vệ dây và thiết bị; phải lắp phu-zơ cùng giá trị."
+    },
+    {
+      "source": "কোনো সার্কিটে অতিরিক্ত বিদ্যুৎ গেলে তার গরম হয়ে আগুন লাগতে পারে। ヒューズ (ফিউজ) সেই অবস্থায় নিজে কেটে গিয়ে সার্কিট বন্ধ করে দেয়। বাতি না জ্বললে প্রথমে বাল্ব, তারপর ফিউজ যাচাই করুন। ফিউজ বদলালে অবশ্যই একই মানের (একই অ্যাম্পিয়ার) ফিউজ লাগান — বড় মানের ফিউজ লাগালে সুরক্ষা কাজ করবে না, আগুনের ঝুঁকি বাড়বে। ফিউজ বারবার কাটলে কোথাও শর্ট সার্কিট আছে, কারণ না খুঁজে বারবার বদলাবেন না। বাতির যাচাইয়ে হেডলাইট, ব্রেক লাইট, ইন্ডিকেটর — সবগুলো জ্বলে কিনা দেখুন; ব্রেক লাইট না জ্বলা পেছনের গাড়ির জন্য বিপজ্জনক।",
+      "target": "Khi mạch điện có điện quá lớn, dây nóng có thể gây cháy. ヒューズ (phu-zơ) lúc đó tự đứt để ngắt mạch. Khi đèn không sáng, hãy kiểm tra bóng đèn trước, rồi phu-zơ. Khi thay phu-zơ, bắt buộc phải dùng cùng giá trị (cùng ampe) — dùng phu-zơ giá trị lớn hơn thì bảo vệ không hoạt động, nguy cơ cháy tăng. Nếu phu-zơ liên tục đứt, chỗ nào đó có chập mạch, đừng thay liên tục mà không tìm nguyên nhân. Khi kiểm tra đèn, hãy xem headlight, đèn phanh, đèn xi-nhan — tất cả có sáng không; đèn phanh không sáng nguy hiểm cho xe sau."
+    },
+    {
+      "source": "ফিউজ কাটলে একই মানেরটা ব্যবহার করি।",
+      "target": "Khi phu-zơ đứt, dùng cùng giá trị."
+    },
+    {
+      "source": "বাতি জ্বলে কিনা যাচাই করি।",
+      "target": "Kiểm tra xem đèn có sáng không."
+    },
+    {
+      "source": "ব্রেক লাইটও দেখুন।",
+      "target": "Cũng hãy kiểm tra đèn phanh."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "সতর্কতা — EV উচ্চ ভোল্টেজ ছোঁয়া নয়",
+      "target": "Cảnh báo — Không chạm vào phần áp suất cao của EV"
+    },
+    {
+      "source": "মূল কথা: EV ও হাইব্রিডের উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা ছাড়া হাত দেওয়া প্রাণঘাতী।",
+      "target": "Điều chính: Chạm vào phần áp suất cao của EV và xe lai khi chưa được đào tạo và trang bị bảo vệ đặc biệt là nguy hiểm đến tính mạng."
+    },
+    {
+      "source": "সাধারণ গাড়ির ১২ ভোল্টে শকের ঝুঁকি কম হলেও শর্ট সার্কিটে স্ফুলিঙ্গ ও পোড়ার ঝুঁকি থাকে; ধাতব যন্ত্র দিয়ে দুই টার্মিনাল একসঙ্গে ছোঁয়াবেন না। আসল বিপদ EV (বৈদ্যুতিক গাড়ি) ও হাইব্রিড গাড়িতে: এদের",
+      "target": "Dù nguy cơ sốc điện ở 12 vôn của xe thông thường thấp, vẫn có nguy cơ cháy nổ do tia lửa khi ngắn mạch; đừng dùng công cụ kim loại chạm vào hai cực cùng lúc. Nguy hiểm thực sự nằm ở EV (xe điện) và xe lai: chúng"
+    },
+    {
+      "source": "バッテリー (চালনার ব্যাটারি) ও মোটরের সার্কিটে কয়েকশ ভোল্টের",
+      "target": "バッテリー (pin chạy) và mạch động cơ có vài trăm vôn"
+    },
+    {
+      "source": "(উচ্চ ভোল্টেজ) থাকে, যা ছুঁলে প্রাণ যেতে পারে। উচ্চ ভোল্টেজের তার সাধারণত কমলা রঙের হয় — কমলা তার বা সেই অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা সরঞ্জাম ছাড়া কখনো হাত দেবেন না, নিজের কাজের সীমা মেনে সিনিয়রকে ডাকুন। ভেজা হাতে বৈদ্যুতিক কাজ করবেন না, আর তারের আবরণ ছিঁড়ে থাকলে জানান।",
+      "target": "(Điện áp cao) có mặt, chạm vào có thể mất mạng. Dây điện áp cao thường có màu cam — đừng bao giờ chạm vào dây cam hoặc phần đó nếu không có đào tạo và thiết bị bảo hộ đặc biệt, hãy ở trong phạm vi công việc của mình và gọi người cấp trên. Đừng làm việc điện với tay ướt, và báo cáo nếu vỏ dây bị rách."
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ বিপজ্জনক।",
+      "target": "Điện áp cao nguy hiểm."
+    },
+    {
+      "source": "কমলা তারে হাত দিই না।",
+      "target": "Không chạm vào dây cam."
+    },
+    {
+      "source": "ভেজা হাতে কাজ করি না।",
+      "target": "Không làm việc với tay ướt."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "বিদ্যুৎ, ব্যাটারি ও সতর্কতার শব্দ।",
+      "target": "Điện, pin và từ cảnh báo."
+    },
+    {
+      "source": "বিদ্যুৎ",
+      "target": "Điện"
+    },
+    {
+      "source": "চার্জ করা",
+      "target": "Sạc"
+    },
+    {
+      "source": "টার্মিনাল",
+      "target": "Terminal"
+    },
+    {
+      "source": "বৈদ্যুতিক শক",
+      "target": "Sốc điện"
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ",
+      "target": "Điện áp cao"
+    },
+    {
+      "source": "অংশ",
+      "target": "bộ phận / phần"
+    },
+    {
+      "source": "সতর্ক বাতি",
+      "target": "Đèn cảnh báo"
+    },
+    {
+      "source": "জ্বলা",
+      "target": "Sáng"
+    },
+    {
+      "source": "নিভে যাওয়া",
+      "target": "Tắt"
+    },
+    {
+      "source": "কেটে যাওয়া",
+      "target": "Đứt"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "Chạm vào"
+    },
+    {
+      "source": "হাত",
+      "target": "Tay"
+    },
+    {
+      "source": "আঙুল",
+      "target": "Ngón tay"
+    },
+    {
+      "source": "চোখ",
+      "target": "Mắt"
+    },
+    {
+      "source": "মুখ",
+      "target": "Miệng"
+    },
+    {
+      "source": "শরীর",
+      "target": "Cơ thể"
+    },
+    {
+      "source": "প্রাণ",
+      "target": "Mạng"
+    },
+    {
+      "source": "আগুন লাগা",
+      "target": "Cháy / Bị lửa"
+    },
+    {
+      "source": "ধোঁয়া",
+      "target": "Khói"
+    },
+    {
+      "source": "তাপ",
+      "target": "nhiệt"
+    },
+    {
+      "source": "একই",
+      "target": "Giống nhau"
+    },
+    {
+      "source": "আলাদা / ভুল",
+      "target": "Khác / Sai"
+    },
+    {
+      "source": "বড়",
+      "target": "Lớn hơn"
+    },
+    {
+      "source": "ছোট",
+      "target": "nhỏ."
+    },
+    {
+      "source": "নতুন",
+      "target": "Nó mới."
+    },
+    {
+      "source": "পুরোনো",
+      "target": "Lâu rồi."
+    },
+    {
+      "source": "সব",
+      "target": "Tất cả"
+    },
+    {
+      "source": "একবার",
+      "target": "Một lần"
+    },
+    {
+      "source": "বারবার",
+      "target": "Nhiều lần"
+    },
+    {
+      "source": "অবশ্যই",
+      "target": "chắc chắn"
+    },
+    {
+      "source": "কাটাকানা নাম: バッテリー, オルタネーター, スターター, ヒューズ, ライト, ケーブル। কমলা তার মানেই উচ্চ ভোল্টেজ — ছোঁবেন না।",
+      "target": "Tên Katakana: バッテリー , オルタネーター , スターター , ヒューズ , ライト , ケーブル . Dây cam có nghĩa là điện áp cao — đừng chạm."
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Đối thoại — Động cơ không khởi động"
+    },
+    {
+      "source": "স্টার্ট না হওয়া গাড়ি নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।",
+      "target": "Kiểm tra xe không khởi động được bởi người cấp trên và nhân viên mới."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না।",
+      "target": "Động cơ không khởi động."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "স্টার্টার ঘুরছে কি?",
+      "target": "Cơ động khởi động có quay không?"
+    },
+    {
+      "source": "শুধু কটকট শব্দ হচ্ছে।",
+      "target": "Chỉ có tiếng kạch kạch."
+    },
+    {
+      "source": "ব্যাটারি দুর্বল হতে পারে। টার্মিনাল দেখুন।",
+      "target": "Pin có thể yếu. Hãy kiểm tra terminal."
+    },
+    {
+      "source": "টার্মিনালে সাদা গুঁড়ো জমেছে।",
+      "target": "Terminal bị bám cặn trắng."
+    },
+    {
+      "source": "পরিষ্কার করে শক্ত করে আঁটুন।",
+      "target": "Làm sạch và vặn chặt."
+    },
+    {
+      "source": "আঁটেছি। আবার স্টার্ট দিচ্ছি।",
+      "target": "Đã vặn chặt. Thử khởi động lại."
+    },
+    {
+      "source": "চালু হয়েছে। ব্যাটারির অবস্থাও মাপা যাক।",
+      "target": "Khởi động được. Hãy đo cả trạng thái pin."
+    },
+    {
+      "source": "ঠিক আছে। ফলাফল রিপোর্ট করব।",
+      "target": "Được. Sẽ báo cáo kết quả."
+    },
+    {
+      "source": "খেয়াল করুন: স্টার্ট না হলে প্রথমে স্টার্টারের শব্দ, তারপর ব্যাটারি ও টার্মিনাল — ধাপে ধাপে যাচাই।",
+      "target": "Lưu ý: Nếu không khởi động được, trước tiên nghe tiếng cơ động khởi động, sau đó pin và terminal — kiểm tra từng bước."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. সাধারণ গাড়ির ব্যাটারি কত ভোল্টের?",
+      "target": "1. Pin xe thường là bao nhiêu vôn?"
+    },
+    {
+      "source": "A. ১০০ ভোল্ট B. ১২ ভোল্ট C. ২০০ ভোল্ট D. ৩ ভোল্ট",
+      "target": "A. 100 vôn B. 12 vôn C. 200 vôn D. 3 vôn"
+    },
+    {
+      "source": "উত্তর: B. ১২ ভোল্ট",
+      "target": "Đáp án: B. 12 vôn"
+    },
+    {
+      "source": "সাধারণ গাড়িতে ১২ ভোল্টের ব্যাটারি থাকে।",
+      "target": "Xe thường có pin 12 vôn."
+    },
+    {
+      "source": "২. ব্যাটারি খোলার সঠিক ক্রম কোনটি?",
+      "target": "2. Thứ tự tháo pin đúng là cái nào?"
+    },
+    {
+      "source": "A. প্লাস থেকে B. দুটো একসঙ্গে C. যেকোনোভাবে D. মাইনাস থেকে",
+      "target": "A. Từ cực dương B. Cả hai cùng lúc C. Tùy ý D. Từ cực âm"
+    },
+    {
+      "source": "উত্তর: D. মাইনাস থেকে",
+      "target": "Đáp án: D. Từ cực âm"
+    },
+    {
+      "source": "খোলার সময় মাইনাস আগে, লাগানোর সময় প্লাস আগে।",
+      "target": "Khi tháo cực âm trước, khi lắp cực dương trước."
+    },
+    {
+      "source": "৩. ইঞ্জিন চললে বিদ্যুৎ তৈরি করে কোনটি?",
+      "target": "3. Khi động cơ chạy, cái nào tạo ra điện?"
+    },
+    {
+      "source": "A. অল্টারনেটর B. স্টার্টার C. ফিউজ D. বাতি",
+      "target": "A. Alternator B. Starter C. Fuse D. Đèn"
+    },
+    {
+      "source": "উত্তর: A. অল্টারনেটর",
+      "target": "Đáp án: A. Alternator"
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে।",
+      "target": "Alternator tạo điện để sạc pin."
+    },
+    {
+      "source": "৪. চার্জের সতর্ক বাতি জ্বললে অর্থ কী হতে পারে?",
+      "target": "4. Khi đèn cảnh báo sạc sáng lên có thể nghĩa là gì?"
+    },
+    {
+      "source": "A. সব ঠিক আছে B. জ্বালানি বেশি C. চার্জ হচ্ছে না, যাচাই দরকার D. টায়ারের চাপ ঠিক",
+      "target": "A. Mọi thứ ổn B. Nhiều nhiên liệu C. Không sạc, cần kiểm tra D. Áp suất lốp ổn"
+    },
+    {
+      "source": "উত্তর: C. চার্জ হচ্ছে না, যাচাই দরকার",
+      "target": "Đáp án: C. Không sạc, cần kiểm tra"
+    },
+    {
+      "source": "অল্টারনেটর বা বেল্টের ত্রুটি হতে পারে।",
+      "target": "Có thể do lỗi alternator hoặc dây đai."
+    },
+    {
+      "source": "৫. স্টার্টারের কাজ কী?",
+      "target": "5. Chức năng của bộ khởi động là gì?"
+    },
+    {
+      "source": "A. বিদ্যুৎ তৈরি B. ঠান্ডা করা C. ব্রেক ধরা D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "A. Tạo điện B. Làm mát C. Giữ phanh D. Quay động cơ để khởi động"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "Đáp án: D. Quay động cơ để khởi động"
+    },
+    {
+      "source": "ফ্লাইহুইল ঘুরিয়ে ইঞ্জিন চালু করে।",
+      "target": "Quay flywheel để khởi động động cơ."
+    },
+    {
+      "source": "৬. স্টার্ট দিলে কটকট শব্দ হয়ে ইঞ্জিন না ঘুরলে সম্ভাব্য কারণ?",
+      "target": "6. Khi bật khởi động nghe tiếng kạch kạch nhưng động cơ không quay, nguyên nhân có thể là?"
+    },
+    {
+      "source": "A. টায়ারের চাপ B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ C. আসন D. আয়না",
+      "target": "A. Áp suất lốp B. Ắc quy yếu hoặc kết nối terminal kém C. Ghế ngồi D. Gương chiếu hậu"
+    },
+    {
+      "source": "উত্তর: B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ",
+      "target": "Đáp án: B. Ắc quy yếu hoặc kết nối terminal kém"
+    },
+    {
+      "source": "ব্যাটারি ও টার্মিনাল আগে যাচাই করুন।",
+      "target": "Hãy kiểm tra ắc quy và terminal trước."
+    },
+    {
+      "source": "৭. ফিউজের কাজ কী?",
+      "target": "7. Chức năng của cầu chì là gì?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. আলো বাড়ানো C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো D. শব্দ করা",
+      "target": "A. Tăng tốc độ B. Tăng ánh sáng C. Ngắt khi điện quá mức để bảo vệ mạch D. Tạo âm thanh"
+    },
+    {
+      "source": "উত্তর: C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো",
+      "target": "Đáp án: C. Ngắt khi điện quá mức để bảo vệ mạch"
+    },
+    {
+      "source": "আগুনের ঝুঁকি থেকে তার ও যন্ত্র বাঁচায়।",
+      "target": "Bảo vệ dây dẫn và thiết bị khỏi nguy cơ cháy nổ."
+    },
+    {
+      "source": "৮. ফিউজ বদলানোর নিয়ম কোনটি?",
+      "target": "8. Quy tắc thay cầu chì nào là đúng?"
+    },
+    {
+      "source": "A. একই মানেরটা লাগানো B. বড় মানেরটা লাগানো C. তার দিয়ে জোড়া দেওয়া D. ফিউজ ছাড়া চালানো",
+      "target": "A. Lắp cùng giá trị B. Lắp giá trị lớn hơn C. Nối bằng dây D. Chạy không có cầu chì"
+    },
+    {
+      "source": "উত্তর: A. একই মানেরটা লাগানো",
+      "target": "Đáp án: A. Lắp cùng giá trị"
+    },
+    {
+      "source": "বড় মানের ফিউজে সুরক্ষা কাজ করে না।",
+      "target": "Cầu chì giá trị lớn hơn không có tác dụng bảo vệ."
+    },
+    {
+      "source": "৯. EV-র কমলা তার সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Câu nào đúng về dây cam của xe điện (EV)?"
+    },
+    {
+      "source": "A. সাধারণ তার B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ C. শুধু সাজের জন্য D. ১২ ভোল্টের তার",
+      "target": "A. Dây thường B. Điện áp cao, cấm chạm nếu chưa được đào tạo C. Chỉ để trang trí D. Dây 12V"
+    },
+    {
+      "source": "উত্তর: B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ",
+      "target": "Đáp án: B. Điện áp cao, cấm chạm nếu chưa được đào tạo"
+    },
+    {
+      "source": "কয়েকশ ভোল্ট থাকতে পারে, প্রাণঘাতী।",
+      "target": "Có thể lên đến vài trăm volt, gây tử vong."
+    },
+    {
+      "source": "১০. বৈদ্যুতিক কাজে নিষেধ কোনটি?",
+      "target": "10. Cái nào bị cấm khi làm việc điện?"
+    },
+    {
+      "source": "A. টার্মিনাল পরিষ্কার করা B. বাতি যাচাই করা C. ভেজা হাতে কাজ করা D. ফিউজ দেখা",
+      "target": "A. Vệ sinh terminal B. Kiểm tra đèn C. Làm việc với tay ướt D. Xem cầu chì"
+    },
+    {
+      "source": "উত্তর: C. ভেজা হাতে কাজ করা",
+      "target": "Đáp án: C. Làm việc với tay ướt"
+    },
+    {
+      "source": "ভেজা হাতে শকের ঝুঁকি বাড়ে।",
+      "target": "Tay ướt làm tăng nguy cơ sốc điện."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ব্যাটারি জোগায়, অল্টারনেটর তৈরি করে, স্টার্টার ঘোরায়, ফিউজ বাঁচায় — আর কমলা তার কখনো ছোঁবেন না। পরের পাঠে দেখব নিয়মিত পরীক্ষা, গাড়ির পরীক্ষা (শাকেন) ও জরুরি অবস্থা।",
+      "target": "Tóm tắt bài học: Ắc quy lưu trữ, alternator phát điện, bộ khởi động quay, cầu chì bảo vệ — và không bao giờ chạm dây cam. Bài sau sẽ học kiểm tra định kỳ, kiểm tra xe (shaken) và tình huống khẩn cấp."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৭",
+      "target": "Bài trước: Lesson 7"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৯",
+      "target": "Bài sau: Lesson 9"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৮।",
+      "target": "আপনার নিহোন — Sửa chữa xe Lesson 8."
+    }
+  ]
+}

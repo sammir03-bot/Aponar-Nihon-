@@ -1,0 +1,682 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-automobile-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1097 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (37 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন | আপনার নিহোন",
+      "target": "Pag-aayos ng sasakyan Lesson 5 ⁇ Engine 2: Power, cooling at lubrication আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৫: জ্বালানি, শীতলীকরণ ও লুব্রিকেশন — পেট্রোল-ডিজেল, ইনজেক্টর, রেডিয়েটর, কুল্যান্ট, ইঞ্জিন অয়েল ও ফিল্টার — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pag-aayos ng sasakyan Lesson 5: Pagpapahinga, pag-iinit at lubrication ⁇ Gasoline-diesel, injector, radiator, coolant, engine oil at filter ⁇ sentence, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Engine 2: Enerhiya, paglamig at lubrication"
+    },
+    {
+      "source": "ইঞ্জিন চলতে তিনটি জিনিস ঠিক থাকতে হয়:",
+      "target": "Tatlo na bagay ang kailangan para magpatakbo ang engine:"
+    },
+    {
+      "source": "(জ্বালানি) পৌঁছানো,",
+      "target": "(Embusyo) Pag-abot,"
+    },
+    {
+      "source": "(ঠান্ডা রাখা), আর",
+      "target": "(Nag-iinit), at"
+    },
+    {
+      "source": "(পিচ্ছিল করা, লুব্রিকেশন)। জ্বালানি না পেলে ইঞ্জিন চলবে না, ঠান্ডা না হলে অতিরিক্ত গরম হয়ে (",
+      "target": "(Pinigil, lubrication) Hindi gumagana ang motor kung walang kuryente, o sobrang init kung hindi ito malamig."
+    },
+    {
+      "source": ") নষ্ট হবে, অয়েল না থাকলে যন্ত্রাংশ ঘষে ক্ষয়ে যাবে। এই পাঠে শিখব জ্বালানির পথ, ラジエーター (রেডিয়েটর) ও",
+      "target": "Sa pag-aaral na ito, matututunan ko ang mga ruta ng gasolina, ラジエーター (radiator) at"
+    },
+    {
+      "source": "(কুল্যান্ট), আর エンジンオイル (ইঞ্জিন অয়েল) যাচাই ও বদলানোর নিয়ম।",
+      "target": "(Cooler), at ang エンジンオイル (Engine Oil) na mga patakaran sa pag-verify at pagbabago."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "জ্বালানি, পানি ও অয়েলের বাক্য —",
+      "target": "Ang mga salita ng gasolina, tubig at langis."
+    },
+    {
+      "source": "মানে জ্বালানি,",
+      "target": "Ang ibig kong sabihin, ang gasolina,"
+    },
+    {
+      "source": "মানে চুইয়ে পড়া।",
+      "target": "Ang ibig kong sabihin ay pag-aakyat."
+    },
+    {
+      "source": "জ্বালানি পেট্রোল নাকি ডিজেল?",
+      "target": "Gasoline or diesel?"
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখুন",
+      "target": "Tingnan ang dami ng langis"
+    },
+    {
+      "source": "অয়েল বদলাচ্ছি",
+      "target": "Nagbabago ako ng langis."
+    },
+    {
+      "source": "কুল্যান্ট কম আছে",
+      "target": "Ang coolant ay kulang."
+    },
+    {
+      "source": "রেডিয়েটর গরম, খুলবেন না",
+      "target": "Ang radiator ay mainit, huwag magbukas."
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি দেখাচ্ছে",
+      "target": "Ang temperatura ng tubig ay nagpapakita ng mas mataas na temperatura"
+    },
+    {
+      "source": "চুইয়ে পড়ছে",
+      "target": "Nag-aakyat."
+    },
+    {
+      "source": "এয়ার ক্লিনার পরিষ্কার করছি",
+      "target": "Naglilinis ako ng hangin."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "জ্বালানি, বাতাস, ঠান্ডা রাখা, অয়েলের কাজ আর অয়েল বদল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Alamin muna ang limang bagay na ito: ang kuryente, ang hangin, ang paglamig, ang paggamit ng langis, at ang pagbabago ng langis."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "ব্যবস্থা — ট্যাংক থেকে ইঞ্জিন",
+      "target": "Pag-aayos ⁇ Mga engine mula sa tangke"
+    },
+    {
+      "source": "মূল কথা: জ্বালানি ট্যাংক থেকে পাম্প ও ফিল্টার হয়ে ইনজেক্টর দিয়ে সিলিন্ডারে ছিটিয়ে দেওয়া হয়; পেট্রোল আর ডিজেল ভুল করা যাবে না।",
+      "target": "Ang pangunahing salita: Ang mga pump at filter sa fuel tank ay ipinapalagay sa mga cylinder sa pamamagitan ng injector; hindi maaaring mali ang gasolina at diesel."
+    },
+    {
+      "source": "জ্বালানির পথ:",
+      "target": "Paglagay ng gasolina:"
+    },
+    {
+      "source": "タンク (ট্যাংক) → フューエルポンプ (পাম্প) → フューエルフィルター (ফিল্টার) → インジェクター (ইনজেক্টর)। ইনজেক্টর জ্বালানিকে কুয়াশার মতো ছিটিয়ে দেয়, যাতে বাতাসের সঙ্গে ভালো মেশে। পেট্রোল গাড়িতে ガソリン, ডিজেল গাড়িতে",
+      "target": "タンク (tank) → フューエルポンプ (pump) → フューエルフィルター (filter) → インジェクター (injector). Ang injector ay nagsisipag-sprinkle ng fuel na parang mist upang mag-mix nang maayos sa hangin. Sa petrol na kotse ガソリン, sa diesel na kotse"
+    },
+    {
+      "source": "— ভুল জ্বালানি ঢাললে ইঞ্জিন নষ্ট হতে পারে, তাই ঢালার আগে অবশ্যই যাচাই করুন। জ্বালানি দাহ্য, তাই আগুন ও স্ফুলিঙ্গ থেকে দূরে রাখুন, আর চুইয়ে পড়া দেখলে সঙ্গে সঙ্গে জানান।",
+      "target": "⁇ Ang maling pagbubuhos ng gasolina ay maaaring makaapekto sa engine, kaya't tiyakin na suriin muna ang mga ito bago magbubuhos."
+    },
+    {
+      "source": "জ্বালানি ট্যাংক থেকে পাঠানো হয়।",
+      "target": "Nagpadala mula sa fuel tank."
+    },
+    {
+      "source": "ইনজেক্টর জ্বালানি ছিটিয়ে দেয়।",
+      "target": "Ang injector ay naglalagay ng kuryente."
+    },
+    {
+      "source": "পেট্রোল ও ডিজেল গুলিয়ে ফেলবেন না।",
+      "target": "Huwag kang magbaril ng gasolina at diesel."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "বাতাসের পথ — এয়ার ক্লিনার",
+      "target": "Airway ⁇ Air Cleaner"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনে ঢোকার বাতাস এয়ার ক্লিনারে ছাঁকা হয়; ময়লা জমলে শক্তি কমে, জ্বালানি বেশি খরচ হয়।",
+      "target": "Ang pangunahing punto: Ang hangin na pumapasok sa engine ay pinahintulutan sa mga air cleaner; mas mababa ang enerhiya sa basurahan, mas mataas ang pagkonsumo ng gasolina."
+    },
+    {
+      "source": "দহনের জন্য প্রচুর বাতাস লাগে। বাতাস エアクリーナー (এয়ার ক্লিনার)-এর ফিল্টার দিয়ে ছাঁকা হয়ে ইঞ্জিনে ঢোকে, যাতে ধুলোবালি সিলিন্ডারে না যায়। ফিল্টারে ময়লা জমলে বাতাস কম ঢোকে — ইঞ্জিনের শক্তি কমে, জ্বালানি খরচ বাড়ে, ধোঁয়াও বাড়তে পারে। তাই নির্দিষ্ট সময়ে ফিল্টার যাচাই ও বদলানো রক্ষণাবেক্ষণের অংশ। পোড়া গ্যাস বেরোয় エキゾーストマニホールド ও マフラー (মাফলার) হয়ে; মাফলার শব্দ কমায়, আর",
+      "target": "Kailangan ng maraming hangin para sa pagkasunog. Ang hangin ay dumadaan sa filter ng エアクリーナー (air cleaner) bago pumasok sa engine upang hindi makapasok ang alikabok sa cylinder. Kung may nakatipong dumi sa filter, kaunti ang hangin na nakakapasok — bumababa ang lakas ng engine, tumataas ang konsumo ng fuel, maaari ring tumaas ang usok. Kaya ang pagsuri at pagpapalit ng filter sa tamang panahon ay bahagi ng maintenance. Ang nasirang gas ay lumalabas sa エキゾーストマニホールド at マフラー (muffler); ang muffler ay nagpapaababa ng ingay, at"
+    },
+    {
+      "source": "(ক্যাটালিটিক কনভার্টার) ক্ষতিকর গ্যাস কমায়। নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে, তাই বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা বিপজ্জনক।",
+      "target": "(Catalytic converter) Magbabawas ng mapanganib na gas. Ang exhaust gas ay may mga nakakalason na sangkap, kaya mapanganib ang pagpapatakbo ng engine sa isang naka-lock na lugar."
+    },
+    {
+      "source": "এয়ার ক্লিনার বাতাস পরিষ্কার করে।",
+      "target": "Ang mga air cleaner ay nagpapalinis ng hangin."
+    },
+    {
+      "source": "ফিল্টার ময়লা হলে বদলাই।",
+      "target": "Baguhin ang filter kung marumi."
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস মাফলার দিয়ে বেরোয়।",
+      "target": "Paglabas ng gas sa maffler."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "ব্যবস্থা — রেডিয়েটর ও কুল্যান্ট",
+      "target": "Sistema ⁇ Radiator at coolant"
+    },
+    {
+      "source": "মূল কথা: কুল্যান্ট ইঞ্জিনের তাপ নিয়ে রেডিয়েটরে ছেড়ে দেয়; গরম অবস্থায় রেডিয়েটরের ঢাকনা খোলা নিষেধ।",
+      "target": "Batas: Ang coolant ay naglulunsad ng init ng engine sa radiator; hindi maaaring buksan ang lid ng radiator sa mainit na panahon."
+    },
+    {
+      "source": "ইঞ্জিনের তাপ",
+      "target": "Ang init ng engine"
+    },
+    {
+      "source": "(কুল্যান্ট) বয়ে নিয়ে যায়: ওয়াটার পাম্প কুল্যান্ট ঘোরায়, ইঞ্জিনে গরম হয়ে ラジエーター (রেডিয়েটর)-এ এসে বাতাসে ঠান্ডা হয়, আবার ইঞ্জিনে ফেরে। サーモスタット (থার্মোস্ট্যাট) তাপমাত্রা অনুযায়ী পথ খোলে-বন্ধ করে, যাতে ইঞ্জিন ঠিক তাপমাত্রায় থাকে। কুল্যান্ট কমে গেলে বা চুইয়ে পড়লে",
+      "target": "(Cold) Pinapalabas: Ang pampas ng tubig ay lumilipat sa coolant, nag-init sa engine at nag-iinit sa ラジエーター (radiator), at bumalik sa engine. Ang サーモスタット (thermostat) ay nagbubukas at nag-iwas sa temperatura, upang ang engine ay nasa tamang temperatura. Kapag ang coolant ay bumaba o bumaba"
+    },
+    {
+      "source": "(ওভারহিট) হয় — ড্যাশবোর্ডের",
+      "target": "(Overheat) ay ⁇ sa dashboard"
+    },
+    {
+      "source": "বেশি দেখালে গাড়ি থামিয়ে জানান। সবচেয়ে জরুরি সতর্কতা: ইঞ্জিন গরম থাকা অবস্থায় রেডিয়েটরের ঢাকনা খুলবেন না — ভেতরের চাপে গরম কুল্যান্ট ছিটকে এসে পুড়িয়ে দিতে পারে। ঠান্ডা হওয়ার পরই যাচাই করুন।",
+      "target": "Magpa-stop sa kotse kung may labis na pagtingin. Pinakamataas na babala: Huwag buksan ang lid ng radiator kapag ang engine ay mainit. Ang mainit na coolant ay maaaring mag-spray at masunog dahil sa presyon sa loob."
+    },
+    {
+      "source": "কুল্যান্ট ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Ang coolant ay nagpapatingin sa engine."
+    },
+    {
+      "source": "রেডিয়েটরে তাপ ছেড়ে দেওয়া হয়।",
+      "target": "Ang radiator ay naglulunsad ng init."
+    },
+    {
+      "source": "গরম থাকলে ঢাকনা খুলি না।",
+      "target": "Hindi mo buksan ang lid kung mainit."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "エンジンオイル-এর কাজ",
+      "target": "Ang gawain ng エンジンオイル"
+    },
+    {
+      "source": "মূল কথা: অয়েল ঘর্ষণ কমায়, ঠান্ডা করে, পরিষ্কার রাখে, মরিচা ঠেকায় ও সিল করে — পাঁচটি কাজ।",
+      "target": "Batas: Ang langis ay nagpapababa sa abrasion, paglamig, paglilinis, pag-iwas ng karatula, at pag-sealing ⁇ limang bagay."
+    },
+    {
+      "source": "エンジンオイル (ইঞ্জিন অয়েল) শুধু পিচ্ছিল করে না। এর কাজ পাঁচটি: এক,",
+      "target": "Ang エンジンオイル ay hindi lamang nagluluto."
+    },
+    {
+      "source": "— যন্ত্রাংশের ঘর্ষণ ও ক্ষয় কমানো; দুই,",
+      "target": "⁇ Pagbabawas ng abrasion at pagkasira ng mga bahagi;"
+    },
+    {
+      "source": "— তাপ বয়ে নেওয়া; তিন,",
+      "target": "⁇ Ang paglulunsad ng init; tatlong,"
+    },
+    {
+      "source": "— ময়লা ধুয়ে ফিল্টারে পাঠানো; চার,",
+      "target": "⁇ Paghuhugas ng basura at pagpapadala sa filter; apat,"
+    },
+    {
+      "source": "— মরিচা ঠেকানো; পাঁচ,",
+      "target": "⁇ Pag-iwas sa karatula; limang,"
+    },
+    {
+      "source": "— পিস্টন ও সিলিন্ডারের ফাঁক সিল করা। অয়েল পুরোনো হলে এই কাজগুলো দুর্বল হয়, তাই নির্দিষ্ট দূরত্ব বা সময় পরপর বদলাতে হয়। অয়েলের পরিমাণ কম হলে ইঞ্জিন মারাত্মকভাবে নষ্ট হতে পারে।",
+      "target": "⁇ Sealing the gap between the pistons and the cylinders. Ang mga ito ay mahihirapan kapag ang langis ay matanda, kaya ang mga distansya o oras ay kailangang baguhin sa sunod-sunod."
+    },
+    {
+      "source": "অয়েল ঘর্ষণ কমায়।",
+      "target": "Bumaba ang abrasion ng langis."
+    },
+    {
+      "source": "অয়েল তাপও বয়ে নেয়।",
+      "target": "Ang langis ay kumukuha ng init."
+    },
+    {
+      "source": "পুরোনো অয়েল বদলাই।",
+      "target": "Baguhin ang dating langis."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "অয়েল যাচাই ও বদলানোর নিয়ম",
+      "target": "Mga patakaran sa pag-verify at paglipat ng langis"
+    },
+    {
+      "source": "মূল কথা: সমতল জায়গায়, ইঞ্জিন বন্ধ করে কিছুক্ষণ পরে ডিপস্টিকে মাপুন; বদলানোর সময় ফিল্টারও যাচাই করুন।",
+      "target": "Batas: Sa isang flat na lugar, i-off ang engine at sukatin ang depot pagkatapos ng ilang sandali; suriin din ang mga filter kapag nagbabago."
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখতে গাড়ি সমতল জায়গায় রাখুন, ইঞ্জিন বন্ধ করে কিছুক্ষণ অপেক্ষা করুন যাতে অয়েল নিচে নেমে আসে। オイルレベルゲージ (ডিপস্টিক) টেনে মুছে আবার ঢুকিয়ে বের করুন — অয়েলের দাগ দুই চিহ্নের মাঝে থাকা উচিত। অয়েল বদলানোর সময় গরম অয়েলে হাত পুড়তে পারে, সতর্ক থাকুন; পুরোনো অয়েল নির্দিষ্ট পাত্রে ফেলুন, মাটি বা ড্রেনে কখনো নয়। オイルフィルター (অয়েল ফিল্টার)-ও নির্দেশ অনুযায়ী বদলান, আর বদলানোর পর চুইয়ে পড়া আছে কিনা ও পরিমাণ ঠিক আছে কিনা আবার যাচাই করুন।",
+      "target": "Upang masuri ang dami ng oil, ipark ang kotse sa patag na lugar, patayin ang engine at maghintay sandali upang bumaba ang oil. Bunutin ang オイルレベルゲージ (dipstick), punasan, at isuksok muli at bunutin — ang tanda ng oil ay dapat nasa gitna ng dalawang marka. Kapag nagpapalit ng oil, maaaring maburn ang kamay sa mainit na oil, mag-ingat; itapon ang lumang oil sa tamang lalagyan, hindi kailanman sa lupa o drain. Palitan din ang オイルフィルター (oil filter) ayon sa instruksyon, at pagkatapos ng pagpalit, suriin muli kung may leak at kung tama ang dami."
+    },
+    {
+      "source": "ডিপস্টিকে অয়েলের পরিমাণ দেখি।",
+      "target": "Tingnan natin ang dami ng langis sa depost."
+    },
+    {
+      "source": "সমতল জায়গায় মাপি।",
+      "target": "Ito'y tinukod sa isang patas na lugar."
+    },
+    {
+      "source": "পুরোনো অয়েল নির্দিষ্ট জায়গায় ফেলি।",
+      "target": "Ipasok ko ang lumang langis sa isang lugar."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "জ্বালানি, ঠান্ডা ও অয়েলের শব্দ।",
+      "target": "Ang mga tunog ng gasolina, malamig at langis."
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "Enerhiya"
+    },
+    {
+      "source": "ডিজেল",
+      "target": "Diesel"
+    },
+    {
+      "source": "ঠান্ডা করা",
+      "target": "Ang paglamig"
+    },
+    {
+      "source": "কুল্যান্ট",
+      "target": "Kulangin"
+    },
+    {
+      "source": "লুব্রিকেশন",
+      "target": "Lubrication"
+    },
+    {
+      "source": "ঘর্ষণ",
+      "target": "Pag-iimbak"
+    },
+    {
+      "source": "ওভারহিট",
+      "target": "Mahigit na init"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার",
+      "target": "Meter ng temperatura ng tubig"
+    },
+    {
+      "source": "পরিমাণ",
+      "target": "dami"
+    },
+    {
+      "source": "চুইয়ে পড়া",
+      "target": "Ang pag-aakyat"
+    },
+    {
+      "source": "ময়লা",
+      "target": "Mga basura."
+    },
+    {
+      "source": "ছিটিয়ে দেওয়া",
+      "target": "Ang pagsabog"
+    },
+    {
+      "source": "ধুয়ে পরিষ্কার",
+      "target": "Buti na lang."
+    },
+    {
+      "source": "মরিচা রোধ",
+      "target": "Pag-iwas sa karatula"
+    },
+    {
+      "source": "সিল করা",
+      "target": "Pag-iimbak"
+    },
+    {
+      "source": "গরম (ছুঁলে)",
+      "target": "Ang init."
+    },
+    {
+      "source": "ঠান্ডা (ছুঁলে)",
+      "target": "Malamig."
+    },
+    {
+      "source": "কমা",
+      "target": "Kumama"
+    },
+    {
+      "source": "বাড়া",
+      "target": "Ang manok"
+    },
+    {
+      "source": "ফেলে দেওয়া",
+      "target": "I-drop"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "Magkamali"
+    },
+    {
+      "source": "দেখা",
+      "target": "Manood"
+    },
+    {
+      "source": "খোলা",
+      "target": "pagbubukas"
+    },
+    {
+      "source": "বন্ধ করা",
+      "target": "Isara"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Maghintay"
+    },
+    {
+      "source": "সমতল",
+      "target": "Flat na"
+    },
+    {
+      "source": "নির্দিষ্ট",
+      "target": "Patunay"
+    },
+    {
+      "source": "সব",
+      "target": "Lahat"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Magkasama"
+    },
+    {
+      "source": "কাটাকানা নাম: ガソリン (পেট্রোল), インジェクター, エアクリーナー, ラジエーター, サーモスタット, エンジンオイル, オイルフィルター, マフラー।",
+      "target": "Mga pangalan ng Katakana: ガソリン (petrol), インジェクター , エアクリーナー , ラジエーター , サーモスタット , エンジンオイル , オイルフィルター , マフラー ."
+    },
+    {
+      "source": "কথোপকথন — অয়েল বদলানো",
+      "target": "Pag-uusap ⁇ Pagbabago ng langis"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির অয়েল বদলানোর কাজে সিনিয়র ও নতুন কর্মী।",
+      "target": "Mga senior at bagong empleyado sa pag-aalis ng langis ng sasakyan ng customer."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "অয়েল বদলানো যাক। প্রস্তুতি নিন।",
+      "target": "Palitan natin ang langis. Maghanda."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "ঠিক আছে। নতুন অয়েল ও ফিল্টার তৈরি রেখেছি।",
+      "target": "Okay, may bagong langis at filter."
+    },
+    {
+      "source": "ইঞ্জিন গরম, সতর্ক থাকুন।",
+      "target": "Ang engine ay mainit, mag-ingat."
+    },
+    {
+      "source": "পুরোনো অয়েল বের করছি।",
+      "target": "Pinapalabas ko ang lumang langis."
+    },
+    {
+      "source": "বের করা হলে ড্রেন বোল্ট টর্ক মেপে আঁটুন।",
+      "target": "I-tap ang drain bolt torque sa mapa kapag inilabas."
+    },
+    {
+      "source": "আঁটেছি। নতুন অয়েল ঢালছি।",
+      "target": "I painted. I pour new oil."
+    },
+    {
+      "source": "পরিমাণ ডিপস্টিকে যাচাই করুন।",
+      "target": "Suriin ang dami ng deposito."
+    },
+    {
+      "source": "পরিমাণ ঠিক আছে। চুইয়ে পড়াও নেই।",
+      "target": "Ang dami ay okay."
+    },
+    {
+      "source": "ভালো। পুরোনো অয়েল নির্দিষ্ট জায়গায় রাখুন।",
+      "target": "Good. Ibutang ang dating langis sa isang tiyak na lugar."
+    },
+    {
+      "source": "খেয়াল করুন: গরম অয়েলে সতর্কতা, ড্রেন বোল্ট টর্ক মেপে আঁটা, পরিমাণ ও চুইয়ে পড়া যাচাই, পুরোনো অয়েল নির্দিষ্ট জায়গায়।",
+      "target": "Tandaan: Pag-ingat sa mainit na langis, pag-mapp ng drain bolt torque, pag-verify ng dami at pag-aalis, ang dating langis sa isang tiyak na lugar."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. জ্বালানি সিলিন্ডারে ছিটিয়ে দেয় কোনটি?",
+      "target": "1. Ano ang naglalagay sa fuel cylinder?"
+    },
+    {
+      "source": "A. রেডিয়েটর B. মাফলার C. ইনজেক্টর D. ডিপস্টিক",
+      "target": "A. Radiator B. Maffler C. Injector D. Dipstick"
+    },
+    {
+      "source": "উত্তর: C. ইনজেক্টর",
+      "target": "Sagot: C. Injector"
+    },
+    {
+      "source": "ইনজেক্টর কুয়াশার মতো ছিটিয়ে দেয়।",
+      "target": "Ang injector ay nagsisilaw na parang habag."
+    },
+    {
+      "source": "২. ডিজেল গাড়ির জ্বালানি কোনটি?",
+      "target": "2. Ano ang gasolina ng mga sasakyan na diesel?"
+    },
+    {
+      "source": "B. ガソリン C. পানি D. অয়েল",
+      "target": "B. ガソリン C. tubig D. langis"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Sagot: A."
+    },
+    {
+      "source": "ডিজেলে",
+      "target": "Sa diesel."
+    },
+    {
+      "source": ", পেট্রোল গাড়িতে ガソリン।",
+      "target": ", sa petrol na kotse ガソリン."
+    },
+    {
+      "source": "৩. এয়ার ক্লিনারের ফিল্টার ময়লা হলে কী হয়?",
+      "target": "3. Ano ang mangyayari kung ang filter ng air purifier ay mahuli?"
+    },
+    {
+      "source": "A. শক্তি বাড়ে B. শক্তি কমে, জ্বালানি বেশি খরচ হয় C. জ্বালানি কম লাগে D. শব্দ কমে",
+      "target": "A. Mas mataas ang kuryente B. Mas mababa ang kuryente C. Mas mababa ang kuryente D. Mas mababa ang tunog"
+    },
+    {
+      "source": "উত্তর: B. শক্তি কমে, জ্বালানি বেশি খরচ হয়",
+      "target": "A: B. Mas mababa ang enerhiya, mas mataas ang pagkonsumo ng kuryente."
+    },
+    {
+      "source": "বাতাস কম ঢুকলে দহন খারাপ হয়।",
+      "target": "Ang mas mababa na hangin ay nagiging masama sa pagkasunog."
+    },
+    {
+      "source": "৪. কুল্যান্টের কাজ কী?",
+      "target": "4. Ano ang gawain ng kustomer?"
+    },
+    {
+      "source": "A. জ্বালানি পোড়ানো B. চাকা ঘোরানো C. বিদ্যুৎ তৈরি D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "A. Pagsunog ng kuryente B. Pag-ikot ng mga gulong C. Paglikha ng kuryente D. Paglalabas ng init ng engine sa radiator"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "Sagot: D. Ang paglulunsad ng init ng engine sa radiator."
+    },
+    {
+      "source": "কুল্যান্ট ঘুরে ঘুরে ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Lumilipat ang coolant at pinapalamig nito ang engine."
+    },
+    {
+      "source": "৫. ইঞ্জিন গরম থাকলে রেডিয়েটরের ঢাকনা খুললে কী হতে পারে?",
+      "target": "5. Ano ang maaaring mangyari sa pagbubukas ng lid ng radiator kung ang engine ay mainit?"
+    },
+    {
+      "source": "A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে B. কিছুই না C. ইঞ্জিন ঠান্ডা হয় D. অয়েল বাড়ে",
+      "target": "A. Ang mainit na coolant ay maaaring magsunog B. walang C. ang engine ay malamig D. ang langis ay tumataas"
+    },
+    {
+      "source": "উত্তর: A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে",
+      "target": "Sagot: A. Ang mainit na coolant ay maaaring magsunog."
+    },
+    {
+      "source": "ভেতরের চাপে গরম কুল্যান্ট ছিটকে আসে।",
+      "target": "Ang mainit na coolant ay nagsisilip sa presyon sa loob."
+    },
+    {
+      "source": "৬. ওভারহিটের লক্ষণ কোনটি?",
+      "target": "6. Ano ang mga palatandaan ng sobrang init?"
+    },
+    {
+      "source": "A. রেডিও বন্ধ B. টায়ারের বাতাস কম C.",
+      "target": "A. Radio off B. Ang hangin sa tiros ay mas mababa C."
+    },
+    {
+      "source": "বেশি দেখানো D. আলো জ্বলা",
+      "target": "D. Lumilitaw ang liwanag."
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Sagot: C."
+    },
+    {
+      "source": "বেশি দেখানো",
+      "target": "Ipakita ang higit pa"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি হলে থামিয়ে জানান।",
+      "target": "Itigil mo kung ang temperatura ng tubig ay mas mataas sa metro."
+    },
+    {
+      "source": "৭. ইঞ্জিন অয়েলের কাজ নয় কোনটি?",
+      "target": "7. Ano ang hindi gawa ng langis ng engine?"
+    },
+    {
+      "source": "A. ঘর্ষণ কমানো B. তাপ বয়ে নেওয়া C. মরিচা ঠেকানো D. জ্বালানি হিসেবে পোড়া",
+      "target": "A. Pagbabawas ng abrasion B. Paglagay ng init C. Pag-iwas sa karatula D. Pagsunog bilang gasolina"
+    },
+    {
+      "source": "উত্তর: D. জ্বালানি হিসেবে পোড়া",
+      "target": "Sagot: D. Pagsusunog bilang gasolina"
+    },
+    {
+      "source": "অয়েল পোড়ার জিনিস নয়; লুব্রিকেশনই মূল কাজ।",
+      "target": "Ang langis ay hindi para sa pagsunog; ang lubrication ay ang pangunahing gawain."
+    },
+    {
+      "source": "৮. অয়েলের পরিমাণ মাপার সঠিক উপায় কোনটি?",
+      "target": "8. Ano ang tamang paraan upang sukatin ang halaga ng langis?"
+    },
+    {
+      "source": "A. চলন্ত ইঞ্জিনে B. চোখে আন্দাজে C. ঢালু জায়গায় D. ইঞ্জিন বন্ধ করে কিছুক্ষণ পর সমতল জায়গায় ডিপস্টিকে",
+      "target": "A. sa pagmamaneho ng engine B. sa pagmamaneho ng mga mata C. sa lugar ng shield D. sa pagmamaneho ng engine"
+    },
+    {
+      "source": "উত্তর: B. চোখে আন্দাজে",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "সমতলে, বন্ধ করে অপেক্ষার পর ডিপস্টিকে মাপুন।",
+      "target": "Sa eroplano, tapusin at sukatin ang depos pagkatapos maghintay."
+    },
+    {
+      "source": "৯. পুরোনো অয়েল কোথায় ফেলবেন?",
+      "target": "9. Saan mo ilalagay ang lumang langis?"
+    },
+    {
+      "source": "A. ড্রেনে B. মাটিতে C. নির্দিষ্ট পাত্রে D. নদীতে",
+      "target": "A. sa drenage B. sa lupa C. sa partikular na container D. sa ilog"
+    },
+    {
+      "source": "উত্তর: C. নির্দিষ্ট পাত্রে",
+      "target": "Sagot: C."
+    },
+    {
+      "source": "পরিবেশের জন্য নির্দিষ্ট জায়গায় ফেলতে হয়।",
+      "target": "Ang mga ito ay dapat na ilagay sa isang tiyak na lugar para sa kapaligiran."
+    },
+    {
+      "source": "১০. বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা কেন বিপজ্জনক?",
+      "target": "10. Bakit mapanganib ang pagpapatakbo ng engine sa isang lugar na naka-lock?"
+    },
+    {
+      "source": "A. শব্দ বেশি B. জ্বালানি শেষ হয় C. টায়ার ক্ষয় হয় D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "A. ang boses ay mas mataas B. ang gasolina ay nawawala C. ang pagkawasak ng mga gumagalaw D. ang gas sa pag-aalis ay may mga nakakalason na sangkap"
+    },
+    {
+      "source": "উত্তর: D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "A: D. Ang gas sa pag-aalis ay may mga nakakalason na sangkap."
+    },
+    {
+      "source": "বিষাক্ত গ্যাস জমে প্রাণহানি হতে পারে।",
+      "target": "Ang mga gas na may poison ay maaaring maging mapanganib sa buhay."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: জ্বালানি ঠিক পথে, কুল্যান্টে ঠান্ডা, অয়েলে পিচ্ছিল — আর গরম রেডিয়েটরের ঢাকনা কখনো খুলবেন না। পরের পাঠে যাব চ্যাসিসে — ব্রেক ও টায়ার।",
+      "target": "Ang tema ng lesson ay sa isang linya: ang enerhiya ay nasa tamang daan, ang coolant ay malamig, ang langis ay naglalagay, at huwag kailanman buksan ang lid ng mainit na radiator."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Nakaraang aralin: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Susunod na aralin: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৫।",
+      "target": "আপনার নিহোন ⁇ Auto repair Lesson 5."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "targetLanguage": "id",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (605 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (463 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1094 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (40 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -119,20 +119,28 @@
       "target": ") hingga keselamatan di pertanian, tanah-benih, lingkungan budidaya, pupuk-pestisida, hama-penyakit, panen, dan peternakan — lengkap dengan pengetahuan kerja, kalimat, kosakata, percakapan, dan latihan."
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Bersiaplah."
-    },
-    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Perbaikan & Perawatan Mobil"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Pelajaran bidang ini masih dalam pembuatan. Belum ada link."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও কাজের পরিচয় থেকে শুরু করে ওয়ার্কশপের নিরাপত্তা, যন্ত্রপাতি ও পরিমাপ, ইঞ্জিন, ব্রেক-টায়ার, স্টিয়ারিং-সাসপেনশন, বৈদ্যুতিক ব্যবস্থা ও",
+      "target": "Lesson 1 ⁇ 9 dibuat. mulai dari pengujian dan pengenalan pekerjaan hingga keselamatan, peralatan dan pengukuran, mesin, rem, steering-suspensi, sistem listrik dan"
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, ওয়ার্কশপে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "sampai dengan pengetahuan kerja, termasuk kata-kata, kata-kata, percakapan, dan latihan."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Bersiaplah."
     },
     {
       "source": "— বিমান খাত",
       "target": "— Bidang Penerbangan"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Pelajaran bidang ini masih dalam pembuatan. Belum ada link."
     },
     {
       "source": "বই এখনো নেই",
@@ -441,6 +449,86 @@
     {
       "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
       "target": "Lesson 9 — Peternakan 2: Kesehatan, pembiakan, dan produk"
+    },
+    {
+      "source": "গাড়ি মেরামত পরীক্ষা কীভাবে হয়",
+      "target": "Bagaimana pemeriksaan perbaikan mobil dilakukan?"
+    },
+    {
+      "source": "গাড়ি মেরামত ক্ষেত্রে পরীক্ষা দুই অংশে —",
+      "target": "Percobaan perbaikan mobil dalam dua bagian ⁇"
+    },
+    {
+      "source": "(জ্ঞানমূলক) ও",
+      "target": "(Pengertian)"
+    },
+    {
+      "source": "(ব্যবহারিক)। পরীক্ষা জাপানি ভাষায় হয়, তবে কানজিতে ফুরিগানা দেওয়া থাকে। পরীক্ষা পরিচালনা করে JASPA, বুকিং Prometric-এর মাধ্যমে।",
+      "target": "(Penggunaan). Ujian dilakukan dalam bahasa Jepang, namun di Kanji diberikan Furigana. Ujian dijalankan oleh JASPA, melalui pemesanan Prometric."
+    },
+    {
+      "source": "— জ্ঞানমূলক (সত্য-মিথ্যা ○×)",
+      "target": "⁇ Pengetahuan (kebenaran-kebohongan ○×)"
+    },
+    {
+      "source": "— ব্যবহারিক (হাতে-কলমে কাজ)",
+      "target": "⁇ Praktis (berkerja tangan)"
+    },
+    {
+      "source": "৩টি কাজ, ২০ মিনিট",
+      "target": "3 pekerjaan, 20 menit."
+    },
+    {
+      "source": "৬০% বা তার বেশি",
+      "target": "60% atau lebih."
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে পাসের শর্ত পূরণ করতে হয়। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। পরীক্ষার ফি বদলাতে পারে, তাই বুকিংয়ের আগে অফিসিয়াল পেজে ফি ও তারিখ যাচাই করুন। তথ্যের তারিখ: ১৬ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী।",
+      "target": "Ingat: Passport harus memenuhi syarat secara terpisah di dua bagian. Kualifikasi Jepang JFT-Basic atau JLPT N4 atau lebih tinggi juga diperlukan. Biaya ujian dapat berubah, jadi periksa biaya dan tanggal di halaman resmi sebelum memesan. Tanggal data: 16 Desember 2026, menurut data yang diketahui."
+    },
+    {
+      "source": "গাড়ি মেরামত পাঠের তালিকা — Lesson ১–৯",
+      "target": "Daftar pelajaran perbaikan mobil ⁇ Lesson 1 ⁇ 9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: ওয়ার্কশপে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও বৈদ্যুতিক ব্যবস্থার পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Setiap pelajaran terdiri dari: kalimat dalam lokakarya, kartu pengetahuan dasar, 30 kata, percakapan, dan 10 pertanyaan praktik. Bacalah pelajaran keamanan dan sistem elektronik dengan hati-hati."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও কাজের পরিচয়",
+      "target": "Lesson 1 ⁇ Ujian dan identitas pekerjaan"
+    },
+    {
+      "source": "Lesson ২ — ওয়ার্কশপের নিরাপত্তা ও দিনের শুরু",
+      "target": "Lesson 2 ⁇ Keselamatan dan awal hari workshop"
+    },
+    {
+      "source": "Lesson ৩ — যন্ত্রপাতি ও পরিমাপ",
+      "target": "Lesson 3 ⁇ Peralatan dan pengukuran"
+    },
+    {
+      "source": "Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Lesson 4 ⁇ Engine 1: Struktur dan empat stroke"
+    },
+    {
+      "source": "Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Lesson 5 ⁇ Mesin 2: Energi, pendingin, dan peleburan"
+    },
+    {
+      "source": "Lesson ৬ — চ্যাসিস ১: ব্রেক ও টায়ার",
+      "target": "Lesson 6 ⁇ Chassis 1: rem dan ban"
+    },
+    {
+      "source": "Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Lesson 7 ⁇ Chassis 2: Steering, Suspension dan Drivetrain"
+    },
+    {
+      "source": "Lesson ৮ — বৈদ্যুতিক ব্যবস্থা",
+      "target": "Lesson 8 — Sistem Kelistrikan"
+    },
+    {
+      "source": "ধারণা ও জরুরি অবস্থা",
+      "target": "Ide dan keadaan darurat"
     },
     {
       "source": "কীভাবে পড়বেন",

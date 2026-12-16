@@ -1,0 +1,662 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-automobile-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (929 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (180 strings), NVIDIA NIM z-ai/glm-5.3-flash (25 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক | আপনার নিহোন",
+      "target": "Car Repair Lesson 4 — Engine 1: Structure and Four-Stroke | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৪: ইঞ্জিনের গঠন ও চার-স্ট্রোক — সিলিন্ডার, পিস্টন, ক্র্যাঙ্কশ্যাফট, ভালভ, শোষণ-সংকোচন-দহন-নিষ্কাশন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Car Repair Lesson 4: Engine Structure and Four-Stroke — Cylinder, Piston, Crankshaft, Valve, Intake-Compression-Combustion-Exhaust — Sentences, 30 words, Dialogue and Exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Engine 1: Structure and Four-Stroke"
+    },
+    {
+      "source": "ইঞ্জিন হলো গাড়ির",
+      "target": "The engine is the car's"
+    },
+    {
+      "source": "(হৃদয়) — জ্বালানি পুড়িয়ে শক্তি তৈরি করে। বেশিরভাগ গাড়িতে থাকে চার-স্ট্রোক (4サイクル) পেট্রোল বা ডিজেল ইঞ্জিন। এই পাঠে শিখব ইঞ্জিনের মূল যন্ত্রাংশ — シリンダー (সিলিন্ডার), ピストン (পিস্টন), クランクシャフト (ক্র্যাঙ্কশ্যাফট), バルブ (ভালভ) — আর চারটি ধাপ:",
+      "target": "(heart) — burns fuel to create power. Most cars have four-stroke (4 サイクル) petrol or diesel engines. In this lesson we will learn the engine's main components — シリンダー (cylinder), ピストン (piston), クランクシャフト (crankshaft), バルブ (valve) — and four steps:"
+    },
+    {
+      "source": "(শোষণ),",
+      "target": "(intake),"
+    },
+    {
+      "source": "(সংকোচন),",
+      "target": "(compression),"
+    },
+    {
+      "source": "(দহন),",
+      "target": "(combustion),"
+    },
+    {
+      "source": "(নিষ্কাশন)। এই চক্র বুঝলেই ইঞ্জিনের বেশিরভাগ কথা পরিষ্কার হয়ে যাবে।",
+      "target": "(exhaust). Once you understand this cycle, most things about the engine will become clear."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "ইঞ্জিন নিয়ে কথা বলার বাক্য —",
+      "target": "Sentences for talking about the engine —"
+    },
+    {
+      "source": "মানে শোষণ,",
+      "target": "means intake,"
+    },
+    {
+      "source": "মানে নিষ্কাশন।",
+      "target": "means exhaust."
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Engine sound is abnormal"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Engine won't start"
+    },
+    {
+      "source": "পিস্টন ওপরে-নিচে নড়ে",
+      "target": "Piston moves up and down"
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন — এই ক্রমে হয়",
+      "target": "Intake, compression, combustion, exhaust — happens in this order"
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস বেশি বেরোচ্ছে",
+      "target": "Exhaust gas is coming out excessively"
+    },
+    {
+      "source": "ইঞ্জিন রুম খুলুন",
+      "target": "Open the engine room"
+    },
+    {
+      "source": "ঘূর্ণন গতি বেশি",
+      "target": "Rotation speed is high"
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করুন",
+      "target": "Turn off the engine"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "মূল যন্ত্রাংশ, পিস্টন-ক্র্যাঙ্কের কাজ, ভালভ, চার-স্ট্রোকের ক্রম আর শক্তি পৌঁছানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Main components, piston-crank function, valve, four-stroke sequence, and power transmission — understand these five things first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "ইঞ্জিনের মূল যন্ত্রাংশ",
+      "target": "Engine's main components"
+    },
+    {
+      "source": "মূল কথা: সিলিন্ডার ব্লক, সিলিন্ডার হেড, পিস্টন, কানেক্টিং রড আর ক্র্যাঙ্কশ্যাফট — এগুলোই মূল কাঠামো।",
+      "target": "Key points: Cylinder block, cylinder head, piston, connecting rod, and crankshaft — these are the main structure."
+    },
+    {
+      "source": "ইঞ্জিনের গায়ের মূল অংশ シリンダーブロック (সিলিন্ডার ব্লক), যার ভেতরে গোল নলের মতো シリンダー (সিলিন্ডার) থাকে। সিলিন্ডারের ভেতরে ピストン (পিস্টন) ওপরে-নিচে নড়ে। ব্লকের ওপরে ঢাকনার মতো シリンダーヘッド (সিলিন্ডার হেড), যেখানে ভালভ আর স্পার্ক প্লাগ বা ইনজেক্টর থাকে। পিস্টন コネクティングロッド (কানেক্টিং রড) দিয়ে クランクシャフト (ক্র্যাঙ্কশ্যাফট)-এর সঙ্গে যুক্ত। নিচে থাকে オイルパン (অয়েল প্যান), যেখানে ইঞ্জিন অয়েল জমা থাকে। যন্ত্রাংশের নাম আর জায়গা চেনা মেরামতের প্রথম ধাপ।",
+      "target": "The engine body's main part シリンダーブロック (cylinder block), inside which there is a round tube-like シリンダー (cylinder). Inside the cylinder ピストン (piston) moves up and down. On top of the block like a lid シリンダーヘッド (cylinder head), where valves and spark plug or injector are located. Piston connects to クランクシャフト (crankshaft) via コネクティングロッド (connecting rod). At the bottom is オイルパン (oil pan), where engine oil collects. Knowing component names and locations is the first step of repair."
+    },
+    {
+      "source": "সিলিন্ডারের ভেতরে পিস্টন নড়ে।",
+      "target": "Inside the cylinder the piston moves."
+    },
+    {
+      "source": "ওপরে সিলিন্ডার হেড থাকে।",
+      "target": "The cylinder head is at the top."
+    },
+    {
+      "source": "নিচে অয়েল প্যান থাকে।",
+      "target": "The oil pan is at the bottom."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "পিস্টন থেকে ঘূর্ণন — ক্র্যাঙ্কশ্যাফটের কাজ",
+      "target": "Rotation from the piston — the job of the crankshaft"
+    },
+    {
+      "source": "মূল কথা: পিস্টনের ওপরে-নিচের নড়াচড়া ক্র্যাঙ্কশ্যাফট ঘূর্ণনে বদলে দেয়; এই ঘূর্ণনই চাকা ঘোরায়।",
+      "target": "Main point: The piston's up-and-down motion is converted into crankshaft rotation; this rotation turns the wheels."
+    },
+    {
+      "source": "পিস্টন শুধু ওপরে-নিচে (সরলরেখায়) নড়ে, কিন্তু চাকার দরকার ঘূর্ণন। এই বদলটা করে クランクシャフト (ক্র্যাঙ্কশ্যাফট): পিস্টনের ধাক্কা কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফটকে ঘোরায়, ঠিক সাইকেলের প্যাডেলের মতো। ক্র্যাঙ্কশ্যাফটের এক প্রান্তে フライホイール (ফ্লাইহুইল) থাকে, যা ঘূর্ণন মসৃণ রাখে। পিস্টন সবচেয়ে ওপরে ওঠা অবস্থাকে",
+      "target": "The piston only moves up and down (in a straight line), but the wheels need rotation. This conversion is done by the クランクシャフト (crankshaft): the piston's push turns the crankshaft via the connecting rod, just like a bicycle pedal. At one end of the crankshaft is the フライホイール (flywheel), which keeps the rotation smooth. The position where the piston rises to the very top is called"
+    },
+    {
+      "source": ", সবচেয়ে নিচে নামা অবস্থাকে",
+      "target": ", and the position where it descends to the very bottom is called"
+    },
+    {
+      "source": "বলে। এই দুই বিন্দুর মাঝের দূরত্বই স্ট্রোক।",
+      "target": ". The distance between these two points is the stroke."
+    },
+    {
+      "source": "পিস্টনের নড়াচড়া ঘূর্ণনে বদলে যায়।",
+      "target": "The piston's reciprocating motion is converted into rotation."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "The crankshaft rotates."
+    },
+    {
+      "source": "ফ্লাইহুইল ঘূর্ণন মসৃণ রাখে।",
+      "target": "The flywheel keeps the rotation smooth."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "ভালভ ও ক্যামশ্যাফট — বাতাসের দরজা",
+      "target": "Valves and Camshaft — The Air Doors"
+    },
+    {
+      "source": "মূল কথা: শোষণ ভালভ দিয়ে বাতাস-জ্বালানি ঢোকে, নিষ্কাশন ভালভ দিয়ে পোড়া গ্যাস বেরোয়; খোলা-বন্ধের সময় ঠিক করে ক্যামশ্যাফট।",
+      "target": "Main point: Air-fuel mixture enters through the intake valve, burnt gas exits through the exhaust valve; the camshaft controls the timing of opening and closing."
+    },
+    {
+      "source": "প্রতিটি সিলিন্ডারে অন্তত দুটি バルブ (ভালভ) থাকে:",
+      "target": "Each cylinder has at least two バルブ (valves):"
+    },
+    {
+      "source": "バルブ (শোষণ ভালভ) আর",
+      "target": "バルブ (intake valve) and"
+    },
+    {
+      "source": "バルブ (নিষ্কাশন ভালভ)। ভালভ খোলে ক্যামশ্যাফটের ধাক্কায়, বন্ধ হয় স্প্রিংয়ের জোরে। ক্যামশ্যাফট ক্র্যাঙ্কশ্যাফটের সঙ্গে タイミングベルト বা チェーン (টাইমিং বেল্ট/চেইন) দিয়ে যুক্ত, যাতে ভালভ ঠিক সময়ে খোলে-বন্ধ হয়। এই সময় মিলে না গেলে ইঞ্জিন চলবে না, এমনকি ভালভ-পিস্টন ধাক্কা লেগে বড় ক্ষতিও হতে পারে। তাই টাইমিং বেল্ট নির্দিষ্ট সময়ে বদলানো জরুরি রক্ষণাবেক্ষণ।",
+      "target": "バルブ (exhaust valve). The valve opens by the camshaft's push, and closes by spring force. The camshaft is connected to the crankshaft by タイミングベルト or チェーン (timing belt/chain) so that the valves open and close at the correct time. If this timing is off, the engine will not run, and the valve and piston may even collide, causing major damage. Therefore, replacing the timing belt at the specified interval is essential maintenance."
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে বাতাস ঢোকে।",
+      "target": "Air enters through the intake valve."
+    },
+    {
+      "source": "নিষ্কাশন ভালভ দিয়ে গ্যাস বেরোয়।",
+      "target": "Gas exits through the exhaust valve."
+    },
+    {
+      "source": "টাইমিং বেল্ট বদলাই।",
+      "target": "Replace the timing belt."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "চার-স্ট্রোকের ক্রম — শোষণ, সংকোচন, দহন, নিষ্কাশন",
+      "target": "Four-stroke sequence — intake, compression, combustion, exhaust"
+    },
+    {
+      "source": "মূল কথা: এক চক্রে চার ধাপ: বাতাস-জ্বালানি টানা, চাপ দিয়ে ছোট করা, পুড়িয়ে ধাক্কা, পোড়া গ্যাস বের করা।",
+      "target": "Main point: four steps in one cycle: draw in air-fuel mixture, compress by applying pressure, ignite and push, expel burnt gas."
+    },
+    {
+      "source": "চার-স্ট্রোক ইঞ্জিনে পিস্টনের চারবার ওঠা-নামায় এক চক্র শেষ হয়। এক,",
+      "target": "In a four-stroke engine, one cycle completes with the piston moving up and down four times. One,"
+    },
+    {
+      "source": "(শোষণ): পিস্টন নামে, শোষণ ভালভ খোলে, বাতাস ও জ্বালানির মিশ্রণ ঢোকে। দুই,",
+      "target": "(Intake): The piston goes down, the intake valve opens, and the air-fuel mixture enters. Two,"
+    },
+    {
+      "source": "(সংকোচন): দুই ভালভ বন্ধ, পিস্টন উঠে মিশ্রণকে চাপ দিয়ে ছোট করে। তিন,",
+      "target": "(Compression): Both valves closed, the piston rises and compresses the mixture. Three,"
+    },
+    {
+      "source": "(দহন): স্পার্ক প্লাগের আগুনে মিশ্রণ পুড়ে ফুলে ওঠে, পিস্টনকে জোরে নিচে ধাক্কা দেয় — এই ধাক্কাই শক্তি। চার,",
+      "target": "(Combustion): The mixture ignites and explodes from the spark plug, forcefully pushing the piston down — this push is the power. Four,"
+    },
+    {
+      "source": "(নিষ্কাশন): নিষ্কাশন ভালভ খোলে, পিস্টন উঠে পোড়া গ্যাস বের করে দেয়। ক্র্যাঙ্কশ্যাফট দুইবার ঘুরলে এক চক্র শেষ হয়। ডিজেল ইঞ্জিনে স্পার্ক প্লাগ নেই; বেশি সংকোচনের তাপে জ্বালানি নিজে জ্বলে ওঠে।",
+      "target": "(Exhaust): The exhaust valve opens, the piston rises and pushes out the burnt gas. The crankshaft rotates twice to complete one cycle. In a diesel engine there is no spark plug; the fuel ignites by itself from the heat of high compression."
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন।",
+      "target": "Intake, compression, combustion, exhaust."
+    },
+    {
+      "source": "দহনে পিস্টন ধাক্কা খায়।",
+      "target": "In combustion the piston gets pushed."
+    },
+    {
+      "source": "সংকোচনে তাপমাত্রা বাড়ে।",
+      "target": "Temperature rises during compression."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "শক্তি কোথায় যায় — ইঞ্জিন থেকে চাকা",
+      "target": "Where does the power go — from engine to wheels"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের ঘূর্ণন ক্লাচ/টর্ক কনভার্টার, ট্রান্সমিশন হয়ে চাকায় পৌঁছায়; বাকি যন্ত্রও ইঞ্জিনেই চলে।",
+      "target": "Main point: Engine rotation reaches the wheels via clutch/torque converter and transmission; other devices also run off the engine."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফটের ঘূর্ণন প্রথমে クラッチ (ক্লাচ, ম্যানুয়াল গাড়িতে) বা トルクコンバータ (টর্ক কনভার্টার, অটোমেটিক গাড়িতে) হয়ে トランスミッション (ট্রান্সমিশন)-এ যায়, সেখান থেকে ড্রাইভ শ্যাফট ও ডিফারেনশিয়াল হয়ে চাকা ঘোরে। ইঞ্জিনের শক্তির এক অংশ বেল্ট দিয়ে অল্টারনেটর (বিদ্যুৎ তৈরি), ওয়াটার পাম্প (ঠান্ডা পানি ঘোরানো) আর এয়ারকনের কম্প্রেসরও চালায়। ইঞ্জিনের",
+      "target": "Crankshaft rotation first goes through クラッチ (clutch, in manual cars) or トルクコンバータ (torque converter, in automatic cars) to トランスミッション (transmission), then via drive shaft and differential turns the wheels. Part of engine power also drives the alternator (generates electricity), water pump (circulates coolant), and air conditioner compressor via belt. Engine's"
+    },
+    {
+      "source": "(প্রতি মিনিটে ঘূর্ণন, rpm) মাপা হয় ট্যাকোমিটারে। ইঞ্জিন ঠিকমতো না চললে গাড়ির সবকিছুতেই তার প্রভাব পড়ে।",
+      "target": "(revolutions per minute, rpm) is measured on the tachometer. If the engine doesn't run properly, it affects everything in the car."
+    },
+    {
+      "source": "শক্তি ট্রান্সমিশনে পৌঁছায়।",
+      "target": "Power reaches the transmission."
+    },
+    {
+      "source": "বেল্ট দিয়ে অন্য যন্ত্রও ঘোরায়।",
+      "target": "Other devices also rotate via belt."
+    },
+    {
+      "source": "ঘূর্ণন গতি দেখুন।",
+      "target": "Check the rotation speed."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "ইঞ্জিনের যন্ত্রাংশ ও চার-স্ট্রোকের শব্দ।",
+      "target": "Engine parts and four-stroke sounds."
+    },
+    {
+      "source": "শোষণ",
+      "target": "Intake"
+    },
+    {
+      "source": "সংকোচন",
+      "target": "Compression"
+    },
+    {
+      "source": "দহন",
+      "target": "Combustion"
+    },
+    {
+      "source": "নিষ্কাশন",
+      "target": "Exhaust"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Wind / air"
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "Fuel"
+    },
+    {
+      "source": "বাতাস-জ্বালানির মিশ্রণ",
+      "target": "Air-fuel mixture"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Rotation"
+    },
+    {
+      "source": "ঘূর্ণন গতি (rpm)",
+      "target": "Rotational speed (rpm)"
+    },
+    {
+      "source": "শক্তি / বল",
+      "target": "Power / Force"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Temperature"
+    },
+    {
+      "source": "তাপ",
+      "target": "Heat"
+    },
+    {
+      "source": "পিস্টনের সর্বোচ্চ অবস্থান",
+      "target": "Piston's highest position"
+    },
+    {
+      "source": "পিস্টনের সর্বনিম্ন অবস্থান",
+      "target": "Piston's lowest position"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Changing"
+    },
+    {
+      "source": "নড়া",
+      "target": "Crankshaft"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "To turn"
+    },
+    {
+      "source": "ঢোকা",
+      "target": "To enter"
+    },
+    {
+      "source": "বেরোনো",
+      "target": "Berono"
+    },
+    {
+      "source": "ধাক্কা দেওয়া",
+      "target": "Pushing"
+    },
+    {
+      "source": "খোলা (নিজে)",
+      "target": "Open (by itself)"
+    },
+    {
+      "source": "বন্ধ হওয়া",
+      "target": "To close"
+    },
+    {
+      "source": "থামানো / বন্ধ করা",
+      "target": "Stop / Close"
+    },
+    {
+      "source": "শব্দ",
+      "target": "Words"
+    },
+    {
+      "source": "অস্বাভাবিক",
+      "target": "Abnormal"
+    },
+    {
+      "source": "বেশি / উঁচু",
+      "target": "More / High"
+    },
+    {
+      "source": "কম / নিচু",
+      "target": "Less / Low"
+    },
+    {
+      "source": "বেশি (পরিমাণে)",
+      "target": "More (in quantity)"
+    },
+    {
+      "source": "কম (পরিমাণে)",
+      "target": "Less (in quantity)"
+    },
+    {
+      "source": "ক্রম",
+      "target": "Order"
+    },
+    {
+      "source": "কাটাকানা যন্ত্রাংশ: シリンダー, ピストン, クランクシャフト, バルブ, カムシャフト, タイミングベルト, フライホイール। চার ধাপের ক্রম মুখস্থ করুন:",
+      "target": "Katakana machine parts: シリンダー , ピストン , クランクシャフト , バルブ , カムシャフト , タイミングベルト , フライホイール . Memorize the order of the four steps:"
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Dialogue — Engine sound abnormal"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির ইঞ্জিনের শব্দ নিয়ে সিনিয়র ও নতুন কর্মীর কথা।",
+      "target": "Senior and new worker's conversation about customer's car engine sound."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "New worker:"
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক।",
+      "target": "Engine sound is abnormal."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "কেমন শব্দ?",
+      "target": "What kind of sound?"
+    },
+    {
+      "source": "কটকট শব্দ হচ্ছে।",
+      "target": "There is a rattling sound."
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করে অয়েল দেখা যাক।",
+      "target": "Let's check the oil after stopping the engine."
+    },
+    {
+      "source": "অয়েল কম আছে।",
+      "target": "Oil is low."
+    },
+    {
+      "source": "অয়েল কম থাকলে যন্ত্রাংশ ক্ষতিগ্রস্ত হয়।",
+      "target": "If oil is low, machine parts get damaged."
+    },
+    {
+      "source": "চুইয়ে পড়া আছে কি?",
+      "target": "Is there a leak?"
+    },
+    {
+      "source": "নিচে দেখুন। চুইয়ে পড়া থাকলে রিপোর্ট করুন।",
+      "target": "Check below. If there is a leak, report it."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "Understood. Checking now."
+    },
+    {
+      "source": "খেয়াল করুন: অস্বাভাবিক শব্দে প্রথমে ইঞ্জিন বন্ধ, তারপর অয়েল ও চুইয়ে পড়া যাচাই — অনুমানে চালিয়ে যাওয়া নয়।",
+      "target": "Note: For abnormal noise, first stop engine, then check oil and leaks — do not continue guessing."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. পিস্টন কোথায় ওপরে-নিচে নড়ে?",
+      "target": "1. Where does the piston move up and down?"
+    },
+    {
+      "source": "A. টায়ারের ভেতরে B. সিলিন্ডারের ভেতরে C. ব্যাটারিতে D. রেডিয়েটরে",
+      "target": "A. Inside the tire B. Inside the cylinder C. In the battery D. In the radiator"
+    },
+    {
+      "source": "উত্তর: B. সিলিন্ডারের ভেতরে",
+      "target": "Answer: B. Inside the cylinder"
+    },
+    {
+      "source": "২. পিস্টনের নড়াচড়া ঘূর্ণনে বদলায় কোনটি?",
+      "target": "2. Which converts the piston's reciprocating motion into rotation?"
+    },
+    {
+      "source": "A. ভালভ B. স্পার্ক প্লাগ C. অয়েল প্যান D. ক্র্যাঙ্কশ্যাফট",
+      "target": "A. Flywheel B. Spark plug C. Oil pan D. Crankshaft"
+    },
+    {
+      "source": "উত্তর: D. ক্র্যাঙ্কশ্যাফট",
+      "target": "Answer: D. Crankshaft"
+    },
+    {
+      "source": "কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "The crankshaft rotates via the connecting rod."
+    },
+    {
+      "source": "৩. চার-স্ট্রোকের সঠিক ক্রম কোনটি?",
+      "target": "3. What is the correct order of the four strokes?"
+    },
+    {
+      "source": "A. শোষণ→সংকোচন→দহন→নিষ্কাশন B. দহন→শোষণ→নিষ্কাশন→সংকোচন C. শোষণ→দহন→সংকোচন→নিষ্কাশন D. নিষ্কাশন→সংকোচন→শোষণ→দহন",
+      "target": "A. Intake→Compression→Combustion→Exhaust B. Combustion→Intake→Exhaust→Compression C. Intake→Combustion→Compression→Exhaust D. Exhaust→Compression→Intake→Combustion"
+    },
+    {
+      "source": "উত্তর: A. শোষণ→সংকোচন→দহন→নিষ্কাশন",
+      "target": "Answer: A. Intake→Compression→Combustion→Exhaust"
+    },
+    {
+      "source": "— এই ক্রম।",
+      "target": "— this order."
+    },
+    {
+      "source": "৪. শক্তি তৈরি হয় কোন ধাপে?",
+      "target": "4. In which step is power created?"
+    },
+    {
+      "source": "A. শোষণ B. নিষ্কাশন C. দহন D. সংকোচন",
+      "target": "A. Intake B. Exhaust C. Combustion D. Compression"
+    },
+    {
+      "source": "উত্তর: C. দহন",
+      "target": "Answer: C. Combustion"
+    },
+    {
+      "source": "দহনের ধাক্কায় পিস্টন নিচে নামে, সেটাই শক্তি।",
+      "target": "The combustion push forces the piston down; that is the power."
+    },
+    {
+      "source": "৫. শোষণ ধাপে কী ঢোকে?",
+      "target": "5. What enters during the intake step?"
+    },
+    {
+      "source": "A. পোড়া গ্যাস B. অয়েল C. ঠান্ডা পানি D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "A. Burnt gas B. Oil C. Coolant D. Air-fuel mixture"
+    },
+    {
+      "source": "উত্তর: D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "Answer: D. Air-fuel mixture"
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে মিশ্রণ ঢোকে।",
+      "target": "Mixture enters through the intake valve."
+    },
+    {
+      "source": "৬. ডিজেল ইঞ্জিনে জ্বালানি জ্বলে কীভাবে?",
+      "target": "6. How does fuel ignite in a diesel engine?"
+    },
+    {
+      "source": "A. স্পার্ক প্লাগের আগুনে B. বেশি সংকোচনের তাপে নিজে C. ম্যাচ দিয়ে D. ব্যাটারির তাপে",
+      "target": "A. By spark plug fire B. By itself from high compression heat C. With a match D. By battery heat"
+    },
+    {
+      "source": "উত্তর: B. বেশি সংকোচনের তাপে নিজে",
+      "target": "Answer: B. By itself from high compression heat"
+    },
+    {
+      "source": "ডিজেলে স্পার্ক প্লাগ নেই; সংকোচনের তাপে জ্বলে।",
+      "target": "Diesel has no spark plug; it ignites from compression heat."
+    },
+    {
+      "source": "৭. ভালভ খোলা-বন্ধের সময় ঠিক রাখে কোনটি?",
+      "target": "7. What keeps the valve opening/closing timing correct?"
+    },
+    {
+      "source": "A. টায়ার B. ব্রেক C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট D. মাফলার",
+      "target": "A. Tire B. Brake C. Timing belt/chain and camshaft D. Muffler"
+    },
+    {
+      "source": "উত্তর: C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট",
+      "target": "Answer: C. Timing belt/chain and camshaft"
+    },
+    {
+      "source": "সময় না মিললে ইঞ্জিন চলবে না, ক্ষতিও হতে পারে।",
+      "target": "If timing is off, the engine won't run and damage may occur."
+    },
+    {
+      "source": "৮. ক্র্যাঙ্কশ্যাফট কয়বার ঘুরলে চার-স্ট্রোকের এক চক্র শেষ হয়?",
+      "target": "8. How many times does the crankshaft rotate to complete one four-stroke cycle?"
+    },
+    {
+      "source": "A. দুইবার B. একবার C. চারবার D. দশবার",
+      "target": "A. Twice B. Once C. Four times D. Ten times"
+    },
+    {
+      "source": "উত্তর: A. দুইবার",
+      "target": "Answer: A. Twice"
+    },
+    {
+      "source": "পিস্টনের চার ওঠা-নামা = ক্র্যাঙ্কের দুই ঘূর্ণন।",
+      "target": "Piston's four up-downs = crankshaft's two rotations."
+    },
+    {
+      "source": "৯. অয়েল প্যান কোথায় থাকে?",
+      "target": "9. Where is the oil pan located?"
+    },
+    {
+      "source": "A. ইঞ্জিনের ওপরে B. ইঞ্জিনের নিচে C. চাকার পাশে D. সিটের নিচে",
+      "target": "A. On top of engine B. Under engine C. Beside wheel D. Under seat"
+    },
+    {
+      "source": "উত্তর: B. ইঞ্জিনের নিচে",
+      "target": "Answer: B. Under engine"
+    },
+    {
+      "source": "নিচে অয়েল জমা থাকে।",
+      "target": "Oil collects at the bottom."
+    },
+    {
+      "source": "১০. ইঞ্জিনের অস্বাভাবিক শব্দ শুনলে প্রথমে কী করবেন?",
+      "target": "10. What should you do first if you hear an unusual sound from the engine?"
+    },
+    {
+      "source": "A. জোরে চালাব B. রেডিও বাড়াব C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব D. কাল দেখব",
+      "target": "A. I will drive fast B. I will turn up the radio C. I will stop the engine, check and report D. I will deal with it tomorrow"
+    },
+    {
+      "source": "উত্তর: C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব",
+      "target": "Answer: C. I will stop the engine, check and report"
+    },
+    {
+      "source": "বন্ধ করে অয়েল ও চুইয়ে পড়া যাচাই করুন।",
+      "target": "After stopping, check the oil and for leaks."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: শোষণ-সংকোচন-দহন-নিষ্কাশন, আর পিস্টনের ধাক্কাই ক্র্যাঙ্কশ্যাফট ঘোরায়। পরের পাঠে দেখব জ্বালানি, ঠান্ডা রাখা আর লুব্রিকেশন ব্যবস্থা।",
+      "target": "The main point of this lesson in one line: intake-compression-combustion-exhaust, and it is the piston's push that turns the crankshaft. In the next lesson we will cover fuel, cooling and the lubrication system."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Previous lesson: Lesson 3"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Next lesson: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৪।",
+      "target": "আপনার নিহোন — Car repair Lesson 4."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr" data-language-preset="bn" data-source-language="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>গাড়ি মেরামত Lesson ৮ — বৈদ্যুতিক ব্যবস্থা | আপনার নিহোন</title>
+  <meta name="description" content="গাড়ি মেরামত Lesson ৮: বৈদ্যুতিক ব্যবস্থা — ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ, বাতি, বৈদ্যুতিক শকের সতর্কতা ও EV উচ্চ ভোল্টেজ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।">
+  <link rel="canonical" href="https://app.aponar-nihon.workers.dev/ssw-automobile-lesson-08">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/jft.css?v=20261214-1">
+  <script id="legacy-origin-redirect">
+  (function(){
+    var h=location.hostname;
+    if(h!=="sammir03-bot.github.io"&&h!=="aponar-nihon.eu.cc")return;
+    var p=location.pathname||"/";
+    if(h==="sammir03-bot.github.io"){
+      var bases=["/Aponar-Nihon-","/Aponar-Nihon"];
+      for(var i=0;i<bases.length;i++){
+        var base=bases[i];
+        if(p===base||p===base+"/"){p="/";break;}
+        if(p.indexOf(base+"/")===0){p=p.slice(base.length)||"/";break;}
+      }
+    }
+    if(p==="/index.html")p="/";else if(p.endsWith("/index.html"))p=p.slice(0,-10);else if(p.endsWith(".html"))p=p.slice(0,-5);
+    location.replace("https://app.aponar-nihon.workers.dev"+p+location.search+location.hash);
+  })();
+  </script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+<nav class="site-nav"><div class="nav-wrap">
+  <a class="brand" href="/"><img src="aponar-nihon(1).png" alt="আপনার নিহোন"><span>SSW Skill</span></a>
+  <div class="nav-actions"><a class="nav-link" href="/ssw-skill.html">SSW Skill হোম</a><a class="nav-link" href="/">হোম</a></div>
+</div></nav>
+
+
+<header class="hero">
+  <div class="eyebrow"><span class="jp"><ruby>自動車整備<rt>じどうしゃせいび</rt></ruby></span> Lesson ৮</div>
+  <h1>বৈদ্যুতিক ব্যবস্থা</h1>
+  <p>আজকের গাড়ি বিদ্যুৎ ছাড়া এক পা-ও চলে না: ইঞ্জিন স্টার্ট, আলো, মিটার, নিয়ন্ত্রণ — সবই বৈদ্যুতিক। এই পাঠে শিখব バッテリー (ব্যাটারি), オルタネーター (অল্টারনেটর), スターター (স্টার্টার মোটর), ヒューズ (ফিউজ) আর বাতির যাচাই। সঙ্গে <span class="jp"><ruby>感電<rt>かんでん</rt></ruby></span> (বৈদ্যুতিক শক) থেকে বাঁচার নিয়ম — বিশেষ করে EV ও হাইব্রিড গাড়ির উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ছাড়া হাত দেওয়া একদম নিষেধ।</p>
+</header>
+
+<main id="main">
+  <section class="section" id="expressions">
+    <h2>আগে এই বাক্যগুলো শিখুন</h2>
+    <p class="sub">বিদ্যুৎ ও ব্যাটারির বাক্য — <span class="jp"><ruby>電気<rt>でんき</rt></ruby></span> মানে বিদ্যুৎ, <span class="jp"><ruby>充電<rt>じゅうでん</rt></ruby></span> মানে চার্জ করা।</p>
+    <div class="vocab">
+      <div class="word"><div class="w jp">バッテリーが<ruby>上<rt>あ</rt></ruby>がっています</div><div class="m">ব্যাটারি শেষ হয়ে গেছে</div></div>
+      <div class="word"><div class="w jp">エンジンがかかりません。セルは<ruby>回<rt>まわ</rt></ruby>りますか</div><div class="m">ইঞ্জিন স্টার্ট হচ্ছে না। স্টার্টার ঘুরছে কি?</div></div>
+      <div class="word"><div class="w jp">ライトが<ruby>点<rt>つ</rt></ruby>きません</div><div class="m">বাতি জ্বলছে না</div></div>
+      <div class="word"><div class="w jp">ヒューズが<ruby>切<rt>き</rt></ruby>れています</div><div class="m">ফিউজ কেটে গেছে</div></div>
+      <div class="word"><div class="w jp">バッテリーを<ruby>充電<rt>じゅうでん</rt></ruby>します</div><div class="m">ব্যাটারি চার্জ করছি</div></div>
+      <div class="word"><div class="w jp"><ruby>端子<rt>たんし</rt></ruby>が<ruby>汚<rt>よご</rt></ruby>れています</div><div class="m">টার্মিনাল ময়লা হয়ে আছে</div></div>
+      <div class="word"><div class="w jp"><ruby>警告灯<rt>けいこくとう</rt></ruby>が<ruby>点<rt>つ</rt></ruby>いています</div><div class="m">সতর্ক বাতি জ্বলছে</div></div>
+      <div class="word"><div class="w jp"><ruby>高電圧<rt>こうでんあつ</rt></ruby>の<ruby>部分<rt>ぶぶん</rt></ruby>には<ruby>触<rt>さわ</rt></ruby>りません</div><div class="m">উচ্চ ভোল্টেজের অংশে হাত দিই না</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="grammar">
+    <h2>জ্ঞান — মূল কথা</h2>
+    <p class="sub">ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ ও বাতি, আর শকের সতর্কতা — এই পাঁচটি কথা আগে বুঝুন।</p>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ১</span>
+      <h3>バッテリー (ব্যাটারি) — বিদ্যুতের ভাণ্ডার</h3>
+      <p class="pattern">মূল কথা: সাধারণ গাড়ির ব্যাটারি ১২ ভোল্ট; স্টার্টের বিদ্যুৎ জোগায়, ইঞ্জিন বন্ধ থাকলে যন্ত্র চালায়।</p>
+      <p>সাধারণ পেট্রোল-ডিজেল গাড়ির バッテリー (ব্যাটারি) ১২ ভোল্টের। ইঞ্জিন স্টার্টের সময় স্টার্টার মোটরে বড় বিদ্যুৎ দেয়, আর ইঞ্জিন বন্ধ থাকা অবস্থায় বাতি-ঘড়ির মতো যন্ত্র চালায়। ব্যাটারির দুটি <span class="jp"><ruby>端子<rt>たんし</rt></ruby></span> (টার্মিনাল): প্লাস (+) ও মাইনাস (−)। টার্মিনালে ময়লা বা সাদা গুঁড়ো জমলে বিদ্যুৎ ঠিকমতো যায় না, স্টার্টে সমস্যা হয়। ব্যাটারি খোলার নিয়ম: প্রথমে মাইনাস, তারপর প্লাস; লাগানোর সময় উল্টো — প্রথমে প্লাস, তারপর মাইনাস। এই ক্রম ভুল করলে শর্ট সার্কিটের ঝুঁকি থাকে। ব্যাটারির ভেতরে অ্যাসিড থাকে, চোখে-গায়ে লাগলে পানি দিয়ে ধুয়ে জানান।</p>
+      <div class="ex"><span class="jp">バッテリーは12ボルトです。</span><span class="tr">ব্যাটারি ১২ ভোল্টের।</span></div>
+      <div class="ex"><span class="jp"><ruby>端子<rt>たんし</rt></ruby>をきれいにします。</span><span class="tr">টার্মিনাল পরিষ্কার করি।</span></div>
+      <div class="ex"><span class="jp">はずすときはマイナスからです。</span><span class="tr">খোলার সময় মাইনাস থেকে শুরু।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ২</span>
+      <h3>オルタネーター (অল্টারনেটর) — চলন্ত অবস্থায় বিদ্যুৎ তৈরি</h3>
+      <p class="pattern">মূল কথা: ইঞ্জিন চললে অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে ও যন্ত্র চালায়।</p>
+      <p>ইঞ্জিন চলার সময় বিদ্যুৎ তৈরি করে オルタネーター (অল্টারনেটর), যাকে বেল্ট দিয়ে ইঞ্জিন ঘোরায়। এই বিদ্যুতে গাড়ির সব বৈদ্যুতিক যন্ত্র চলে এবং ব্যাটারিও <span class="jp"><ruby>充電<rt>じゅうでん</rt></ruby></span> (চার্জ) হয়। অল্টারনেটর বা বেল্টে ত্রুটি হলে ব্যাটারি চার্জ হয় না, ড্যাশবোর্ডে চার্জের সতর্ক বাতি জ্বলে, আর ব্যাটারি শেষ হয়ে গাড়ি থেমে যেতে পারে। বেল্ট ঢিলা বা ক্ষয়ে গেলে শব্দ হতে পারে, চার্জও কম হয়। সতর্ক বাতি জ্বললে উপেক্ষা না করে যাচাই করান।</p>
+      <div class="ex"><span class="jp">オルタネーターが<ruby>電気<rt>でんき</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。</span><span class="tr">অল্টারনেটর বিদ্যুৎ তৈরি করে।</span></div>
+      <div class="ex"><span class="jp">バッテリーを<ruby>充電<rt>じゅうでん</rt></ruby>します。</span><span class="tr">ব্যাটারি চার্জ করে।</span></div>
+      <div class="ex"><span class="jp">ベルトの<ruby>張<rt>は</rt></ruby>りを<ruby>確認<rt>かくにん</rt></ruby>します。</span><span class="tr">বেল্টের টান যাচাই করি।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৩</span>
+      <h3>スターター (স্টার্টার মোটর) — ইঞ্জিন ঘোরানো শুরু</h3>
+      <p class="pattern">মূল কথা: চাবি ঘোরালে স্টার্টার ইঞ্জিনকে ঘুরিয়ে দেয়, তারপর ইঞ্জিন নিজের শক্তিতে চলে।</p>
+      <p>ইঞ্জিন নিজে থেকে ঘুরতে শুরু করতে পারে না। চাবি বা বোতামে স্টার্ট দিলে スターター (স্টার্টার মোটর) ব্যাটারির বিদ্যুতে ঘুরে ইঞ্জিনের ফ্লাইহুইল ঘুরিয়ে দেয়; ইঞ্জিন চালু হলে স্টার্টারের কাজ শেষ। স্টার্ট দিলে “কটকট” শব্দ হয়ে ইঞ্জিন না ঘুরলে ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ হতে পারে। একটানা অনেকক্ষণ স্টার্টার ঘোরালে মোটর গরম হয়ে নষ্ট হতে পারে, তাই অল্প সময় ঘুরিয়ে বিরতি দিন। ইঞ্জিন চলা অবস্থায় আবার স্টার্ট দেওয়ার চেষ্টা করবেন না।</p>
+      <div class="ex"><span class="jp">スターターがエンジンを<ruby>回<rt>まわ</rt></ruby>します。</span><span class="tr">স্টার্টার ইঞ্জিন ঘোরায়।</span></div>
+      <div class="ex"><span class="jp">セルが<ruby>回<rt>まわ</rt></ruby>りません。</span><span class="tr">স্টার্টার ঘুরছে না।</span></div>
+      <div class="ex"><span class="jp"><ruby>長<rt>なが</rt></ruby>く<ruby>回<rt>まわ</rt></ruby>しすぎないでください。</span><span class="tr">বেশিক্ষণ ঘোরাবেন না।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৪</span>
+      <h3>ヒューズ (ফিউজ) ও বাতি</h3>
+      <p class="pattern">মূল কথা: ফিউজ বেশি বিদ্যুতে কেটে তার ও যন্ত্র বাঁচায়; একই মানের ফিউজই লাগাতে হয়।</p>
+      <p>কোনো সার্কিটে অতিরিক্ত বিদ্যুৎ গেলে তার গরম হয়ে আগুন লাগতে পারে। ヒューズ (ফিউজ) সেই অবস্থায় নিজে কেটে গিয়ে সার্কিট বন্ধ করে দেয়। বাতি না জ্বললে প্রথমে বাল্ব, তারপর ফিউজ যাচাই করুন। ফিউজ বদলালে অবশ্যই একই মানের (একই অ্যাম্পিয়ার) ফিউজ লাগান — বড় মানের ফিউজ লাগালে সুরক্ষা কাজ করবে না, আগুনের ঝুঁকি বাড়বে। ফিউজ বারবার কাটলে কোথাও শর্ট সার্কিট আছে, কারণ না খুঁজে বারবার বদলাবেন না। বাতির যাচাইয়ে হেডলাইট, ব্রেক লাইট, ইন্ডিকেটর — সবগুলো জ্বলে কিনা দেখুন; ব্রেক লাইট না জ্বলা পেছনের গাড়ির জন্য বিপজ্জনক।</p>
+      <div class="ex"><span class="jp">ヒューズが<ruby>切<rt>き</rt></ruby>れたら、<ruby>同<rt>おな</rt></ruby>じ<ruby>値<rt>あたい</rt></ruby>のものを<ruby>使<rt>つか</rt></ruby>います。</span><span class="tr">ফিউজ কাটলে একই মানেরটা ব্যবহার করি।</span></div>
+      <div class="ex"><span class="jp">ライトが<ruby>点<rt>つ</rt></ruby>くか<ruby>確認<rt>かくにん</rt></ruby>します。</span><span class="tr">বাতি জ্বলে কিনা যাচাই করি।</span></div>
+      <div class="ex"><span class="jp">ブレーキランプも<ruby>見<rt>み</rt></ruby>てください。</span><span class="tr">ব্রেক লাইটও দেখুন।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৫</span>
+      <h3><span class="jp"><ruby>感電<rt>かんでん</rt></ruby></span> সতর্কতা — EV উচ্চ ভোল্টেজ ছোঁয়া নয়</h3>
+      <p class="pattern">মূল কথা: EV ও হাইব্রিডের উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা ছাড়া হাত দেওয়া প্রাণঘাতী।</p>
+      <p>সাধারণ গাড়ির ১২ ভোল্টে শকের ঝুঁকি কম হলেও শর্ট সার্কিটে স্ফুলিঙ্গ ও পোড়ার ঝুঁকি থাকে; ধাতব যন্ত্র দিয়ে দুই টার্মিনাল একসঙ্গে ছোঁয়াবেন না। আসল বিপদ EV (বৈদ্যুতিক গাড়ি) ও হাইব্রিড গাড়িতে: এদের<ruby>駆動用<rt>くどうよう</rt></ruby>バッテリー (চালনার ব্যাটারি) ও মোটরের সার্কিটে কয়েকশ ভোল্টের <span class="jp"><ruby>高電圧<rt>こうでんあつ</rt></ruby></span> (উচ্চ ভোল্টেজ) থাকে, যা ছুঁলে প্রাণ যেতে পারে। উচ্চ ভোল্টেজের তার সাধারণত কমলা রঙের হয় — কমলা তার বা সেই অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা সরঞ্জাম ছাড়া কখনো হাত দেবেন না, নিজের কাজের সীমা মেনে সিনিয়রকে ডাকুন। ভেজা হাতে বৈদ্যুতিক কাজ করবেন না, আর তারের আবরণ ছিঁড়ে থাকলে জানান।</p>
+      <div class="ex"><span class="jp"><ruby>高電圧<rt>こうでんあつ</rt></ruby>は<ruby>危険<rt>きけん</rt></ruby>です。</span><span class="tr">উচ্চ ভোল্টেজ বিপজ্জনক।</span></div>
+      <div class="ex"><span class="jp">オレンジのケーブルに<ruby>触<rt>さわ</rt></ruby>りません。</span><span class="tr">কমলা তারে হাত দিই না।</span></div>
+      <div class="ex"><span class="jp">ぬれた<ruby>手<rt>て</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>しません。</span><span class="tr">ভেজা হাতে কাজ করি না।</span></div>
+    </article>
+
+  </section>
+
+  <section class="section" id="vocab">
+    <h2>শব্দ — ৩০টি</h2>
+    <p class="sub">বিদ্যুৎ, ব্যাটারি ও সতর্কতার শব্দ।</p>
+    <div class="vocab">
+      <div class="word"><div class="w jp"><ruby>電気<rt>でんき</rt></ruby></div><div class="m">বিদ্যুৎ</div></div>
+      <div class="word"><div class="w jp"><ruby>充電<rt>じゅうでん</rt></ruby></div><div class="m">চার্জ করা</div></div>
+      <div class="word"><div class="w jp"><ruby>端子<rt>たんし</rt></ruby></div><div class="m">টার্মিনাল</div></div>
+      <div class="word"><div class="w jp"><ruby>感電<rt>かんでん</rt></ruby></div><div class="m">বৈদ্যুতিক শক</div></div>
+      <div class="word"><div class="w jp"><ruby>高電圧<rt>こうでんあつ</rt></ruby></div><div class="m">উচ্চ ভোল্টেজ</div></div>
+      <div class="word"><div class="w jp"><ruby>部分<rt>ぶぶん</rt></ruby></div><div class="m">অংশ</div></div>
+      <div class="word"><div class="w jp"><ruby>警告灯<rt>けいこくとう</rt></ruby></div><div class="m">সতর্ক বাতি</div></div>
+      <div class="word"><div class="w jp"><ruby>点<rt>つ</rt></ruby>く</div><div class="m">জ্বলা</div></div>
+      <div class="word"><div class="w jp"><ruby>消<rt>き</rt></ruby>える</div><div class="m">নিভে যাওয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>切<rt>き</rt></ruby>れる</div><div class="m">কেটে যাওয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>触<rt>さわ</rt></ruby>る</div><div class="m">ছোঁয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>手<rt>て</rt></ruby></div><div class="m">হাত</div></div>
+      <div class="word"><div class="w jp"><ruby>指<rt>ゆび</rt></ruby></div><div class="m">আঙুল</div></div>
+      <div class="word"><div class="w jp"><ruby>目<rt>め</rt></ruby></div><div class="m">চোখ</div></div>
+      <div class="word"><div class="w jp"><ruby>顔<rt>かお</rt></ruby></div><div class="m">মুখ</div></div>
+      <div class="word"><div class="w jp"><ruby>体<rt>からだ</rt></ruby></div><div class="m">শরীর</div></div>
+      <div class="word"><div class="w jp"><ruby>命<rt>いのち</rt></ruby></div><div class="m">প্রাণ</div></div>
+      <div class="word"><div class="w jp"><ruby>火事<rt>かじ</rt></ruby></div><div class="m">আগুন লাগা</div></div>
+      <div class="word"><div class="w jp"><ruby>煙<rt>けむり</rt></ruby></div><div class="m">ধোঁয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>熱<rt>ねつ</rt></ruby></div><div class="m">তাপ</div></div>
+      <div class="word"><div class="w jp"><ruby>同<rt>おな</rt></ruby>じ</div><div class="m">একই</div></div>
+      <div class="word"><div class="w jp"><ruby>違<rt>ちが</rt></ruby>う</div><div class="m">আলাদা / ভুল</div></div>
+      <div class="word"><div class="w jp"><ruby>大<rt>おお</rt></ruby>きい</div><div class="m">বড়</div></div>
+      <div class="word"><div class="w jp"><ruby>小<rt>ちい</rt></ruby>さい</div><div class="m">ছোট</div></div>
+      <div class="word"><div class="w jp"><ruby>新<rt>あたら</rt></ruby>しい</div><div class="m">নতুন</div></div>
+      <div class="word"><div class="w jp"><ruby>古<rt>ふる</rt></ruby>い</div><div class="m">পুরোনো</div></div>
+      <div class="word"><div class="w jp"><ruby>全部<rt>ぜんぶ</rt></ruby></div><div class="m">সব</div></div>
+      <div class="word"><div class="w jp"><ruby>一回<rt>いっかい</rt></ruby></div><div class="m">একবার</div></div>
+      <div class="word"><div class="w jp"><ruby>何回<rt>なんかい</rt></ruby>も</div><div class="m">বারবার</div></div>
+      <div class="word"><div class="w jp"><ruby>必<rt>かなら</rt></ruby>ず</div><div class="m">অবশ্যই</div></div>
+    </div>
+    <p class="small">কাটাকানা নাম: バッテリー, オルタネーター, スターター, ヒューズ, ライト, ケーブル। কমলা তার মানেই উচ্চ ভোল্টেজ — ছোঁবেন না।</p>
+  </section>
+
+  <section class="section" id="dialogue">
+    <h2>কথোপকথন — ইঞ্জিন স্টার্ট হচ্ছে না</h2>
+    <p class="sub">স্টার্ট না হওয়া গাড়ি নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।</p>
+    <div class="dialogue">
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">エンジンがかかりません。</span><span class="tr">ইঞ্জিন স্টার্ট হচ্ছে না।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">セルは<ruby>回<rt>まわ</rt></ruby>りますか。</span><span class="tr">স্টার্টার ঘুরছে কি?</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">カタカタと<ruby>音<rt>おと</rt></ruby>だけします。</span><span class="tr">শুধু কটকট শব্দ হচ্ছে।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">バッテリーが<ruby>弱<rt>よわ</rt></ruby>いかもしれません。<ruby>端子<rt>たんし</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。</span><span class="tr">ব্যাটারি দুর্বল হতে পারে। টার্মিনাল দেখুন।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp"><ruby>端子<rt>たんし</rt></ruby>に<ruby>白<rt>しろ</rt></ruby>い<ruby>粉<rt>こな</rt></ruby>がついています。</span><span class="tr">টার্মিনালে সাদা গুঁড়ো জমেছে।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">きれいにして、しっかり<ruby>締<rt>し</rt></ruby>めてください。</span><span class="tr">পরিষ্কার করে শক্ত করে আঁটুন।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp"><ruby>締<rt>し</rt></ruby>めました。もう<ruby>一回<rt>いっかい</rt></ruby>かけます。</span><span class="tr">আঁটেছি। আবার স্টার্ট দিচ্ছি।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">かかりましたね。バッテリーの<ruby>状態<rt>じょうたい</rt></ruby>も<ruby>測<rt>はか</rt></ruby>りましょう。</span><span class="tr">চালু হয়েছে। ব্যাটারির অবস্থাও মাপা যাক।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">はい。<ruby>結果<rt>けっか</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>します。</span><span class="tr">ঠিক আছে। ফলাফল রিপোর্ট করব।</span></div>
+    </div>
+    <p class="small">খেয়াল করুন: স্টার্ট না হলে প্রথমে স্টার্টারের শব্দ, তারপর ব্যাটারি ও টার্মিনাল — ধাপে ধাপে যাচাই।</p>
+  </section>
+
+  <section class="section" id="quiz">
+    <h2>অনুশীলনী — ১০টি প্রশ্ন</h2>
+    <p class="sub">আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।</p>
+
+    <details><summary>১. সাধারণ গাড়ির ব্যাটারি কত ভোল্টের? <span class="opts">A. ১০০ ভোল্ট　B. ১২ ভোল্ট　C. ২০০ ভোল্ট　D. ৩ ভোল্ট</span></summary>
+      <p><span class="ans">উত্তর: B. ১২ ভোল্ট</span></p><p>সাধারণ গাড়িতে ১২ ভোল্টের ব্যাটারি থাকে।</p></details>
+    <details><summary>২. ব্যাটারি খোলার সঠিক ক্রম কোনটি? <span class="opts">A. প্লাস থেকে　B. দুটো একসঙ্গে　C. যেকোনোভাবে　D. মাইনাস থেকে</span></summary>
+      <p><span class="ans">উত্তর: D. মাইনাস থেকে</span></p><p>খোলার সময় মাইনাস আগে, লাগানোর সময় প্লাস আগে।</p></details>
+    <details><summary>৩. ইঞ্জিন চললে বিদ্যুৎ তৈরি করে কোনটি? <span class="opts">A. অল্টারনেটর　B. স্টার্টার　C. ফিউজ　D. বাতি</span></summary>
+      <p><span class="ans">উত্তর: A. অল্টারনেটর</span></p><p>অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে।</p></details>
+    <details><summary>৪. চার্জের সতর্ক বাতি জ্বললে অর্থ কী হতে পারে? <span class="opts">A. সব ঠিক আছে　B. জ্বালানি বেশি　C. চার্জ হচ্ছে না, যাচাই দরকার　D. টায়ারের চাপ ঠিক</span></summary>
+      <p><span class="ans">উত্তর: C. চার্জ হচ্ছে না, যাচাই দরকার</span></p><p>অল্টারনেটর বা বেল্টের ত্রুটি হতে পারে।</p></details>
+    <details><summary>৫. স্টার্টারের কাজ কী? <span class="opts">A. বিদ্যুৎ তৈরি　B. ঠান্ডা করা　C. ব্রেক ধরা　D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা</span></summary>
+      <p><span class="ans">উত্তর: D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা</span></p><p>ফ্লাইহুইল ঘুরিয়ে ইঞ্জিন চালু করে।</p></details>
+    <details><summary>৬. স্টার্ট দিলে কটকট শব্দ হয়ে ইঞ্জিন না ঘুরলে সম্ভাব্য কারণ? <span class="opts">A. টায়ারের চাপ　B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ　C. আসন　D. আয়না</span></summary>
+      <p><span class="ans">উত্তর: B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ</span></p><p>ব্যাটারি ও টার্মিনাল আগে যাচাই করুন।</p></details>
+    <details><summary>৭. ফিউজের কাজ কী? <span class="opts">A. গতি বাড়ানো　B. আলো বাড়ানো　C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো　D. শব্দ করা</span></summary>
+      <p><span class="ans">উত্তর: C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো</span></p><p>আগুনের ঝুঁকি থেকে তার ও যন্ত্র বাঁচায়।</p></details>
+    <details><summary>৮. ফিউজ বদলানোর নিয়ম কোনটি? <span class="opts">A. একই মানেরটা লাগানো　B. বড় মানেরটা লাগানো　C. তার দিয়ে জোড়া দেওয়া　D. ফিউজ ছাড়া চালানো</span></summary>
+      <p><span class="ans">উত্তর: A. একই মানেরটা লাগানো</span></p><p>বড় মানের ফিউজে সুরক্ষা কাজ করে না।</p></details>
+    <details><summary>৯. EV-র কমলা তার সম্পর্কে ঠিক কোনটি? <span class="opts">A. সাধারণ তার　B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ　C. শুধু সাজের জন্য　D. ১২ ভোল্টের তার</span></summary>
+      <p><span class="ans">উত্তর: B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ</span></p><p>কয়েকশ ভোল্ট থাকতে পারে, প্রাণঘাতী।</p></details>
+    <details><summary>১০. বৈদ্যুতিক কাজে নিষেধ কোনটি? <span class="opts">A. টার্মিনাল পরিষ্কার করা　B. বাতি যাচাই করা　C. ভেজা হাতে কাজ করা　D. ফিউজ দেখা</span></summary>
+      <p><span class="ans">উত্তর: C. ভেজা হাতে কাজ করা</span></p><p>ভেজা হাতে শকের ঝুঁকি বাড়ে।</p></details>
+  </section>
+
+  <section class="section">
+    <div class="notice">এই পাঠের মূল কথা এক লাইনে: ব্যাটারি জোগায়, অল্টারনেটর তৈরি করে, স্টার্টার ঘোরায়, ফিউজ বাঁচায় — আর কমলা তার কখনো ছোঁবেন না। পরের পাঠে দেখব নিয়মিত পরীক্ষা, গাড়ির পরীক্ষা (শাকেন) ও জরুরি অবস্থা।</div>
+    <a class="btn" href="/ssw-automobile-lesson-07.html">আগের পাঠ: Lesson ৭</a>
+    <a class="btn" href="/ssw-automobile-lesson-09.html">পরের পাঠ: Lesson ৯</a>
+  </section>
+</main>
+<footer>আপনার নিহোন — গাড়ি মেরামত Lesson ৮।</footer>
+</body>
+</html>

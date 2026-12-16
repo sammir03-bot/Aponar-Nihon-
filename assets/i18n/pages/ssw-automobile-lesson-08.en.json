@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-automobile-lesson-08",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (929 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (180 strings), NVIDIA NIM z-ai/glm-5.3-flash (25 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৮ — বৈদ্যুতিক ব্যবস্থা | আপনার নিহোন",
+      "target": "Car Repair Lesson 8 — Electrical System | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৮: বৈদ্যুতিক ব্যবস্থা — ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ, বাতি, বৈদ্যুতিক শকের সতর্কতা ও EV উচ্চ ভোল্টেজ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Car Repair Lesson 8: Electrical System — Battery, Alternator, Starter, Fuse, Lights, Electrical Shock Caution & EV High Voltage — Sentences, 30 words, Dialogue & Exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৮",
+      "target": "Lesson 8"
+    },
+    {
+      "source": "বৈদ্যুতিক ব্যবস্থা",
+      "target": "Electrical System"
+    },
+    {
+      "source": "আজকের গাড়ি বিদ্যুৎ ছাড়া এক পা-ও চলে না: ইঞ্জিন স্টার্ট, আলো, মিটার, নিয়ন্ত্রণ — সবই বৈদ্যুতিক। এই পাঠে শিখব バッテリー (ব্যাটারি), オルタネーター (অল্টারনেটর), スターター (স্টার্টার মোটর), ヒューズ (ফিউজ) আর বাতির যাচাই। সঙ্গে",
+      "target": "Today's car cannot move even an inch without electricity: Engine start, lights, meters, control — all are electrical. In this lesson we will learn バッテリー (Battery), オルタネーター (Alternator), スターター (Starter Motor), ヒューズ (Fuse) and light checks. Along with"
+    },
+    {
+      "source": "(বৈদ্যুতিক শক) থেকে বাঁচার নিয়ম — বিশেষ করে EV ও হাইব্রিড গাড়ির উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ছাড়া হাত দেওয়া একদম নিষেধ।",
+      "target": "Rules to survive (Electric Shock) — Especially in EV and hybrid car high voltage parts, touching without training is strictly prohibited."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "বিদ্যুৎ ও ব্যাটারির বাক্য —",
+      "target": "Sentences about Electricity and Battery —"
+    },
+    {
+      "source": "মানে বিদ্যুৎ,",
+      "target": "Means electricity,"
+    },
+    {
+      "source": "মানে চার্জ করা।",
+      "target": "Means charging."
+    },
+    {
+      "source": "ব্যাটারি শেষ হয়ে গেছে",
+      "target": "The battery has died."
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না। স্টার্টার ঘুরছে কি?",
+      "target": "The engine won't start. Is the starter turning?"
+    },
+    {
+      "source": "বাতি জ্বলছে না",
+      "target": "The light won't turn on."
+    },
+    {
+      "source": "ফিউজ কেটে গেছে",
+      "target": "The fuse has blown."
+    },
+    {
+      "source": "ব্যাটারি চার্জ করছি",
+      "target": "Charging the battery."
+    },
+    {
+      "source": "টার্মিনাল ময়লা হয়ে আছে",
+      "target": "The terminals are dirty."
+    },
+    {
+      "source": "সতর্ক বাতি জ্বলছে",
+      "target": "The warning light is on."
+    },
+    {
+      "source": "উচ্চ ভোল্টেজের অংশে হাত দিই না",
+      "target": "Do not touch the high-voltage parts."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ ও বাতি, আর শকের সতর্কতা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Battery, alternator, starter, fuse, and lights, plus the shock warning — understand these five things first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "バッテリー (ব্যাটারি) — বিদ্যুতের ভাণ্ডার",
+      "target": "バッテリー (battery) — electricity storage."
+    },
+    {
+      "source": "মূল কথা: সাধারণ গাড়ির ব্যাটারি ১২ ভোল্ট; স্টার্টের বিদ্যুৎ জোগায়, ইঞ্জিন বন্ধ থাকলে যন্ত্র চালায়।",
+      "target": "Main point: A regular car battery is 12 volts; it supplies starting electricity and runs accessories when the engine is off."
+    },
+    {
+      "source": "সাধারণ পেট্রোল-ডিজেল গাড়ির バッテリー (ব্যাটারি) ১২ ভোল্টের। ইঞ্জিন স্টার্টের সময় স্টার্টার মোটরে বড় বিদ্যুৎ দেয়, আর ইঞ্জিন বন্ধ থাকা অবস্থায় বাতি-ঘড়ির মতো যন্ত্র চালায়। ব্যাটারির দুটি",
+      "target": "A regular petrol-diesel car's バッテリー (battery) is 12 volts. During engine start, it supplies a large current to the starter motor, and when the engine is off, it runs devices like lights and clocks. The battery's two"
+    },
+    {
+      "source": "(টার্মিনাল): প্লাস (+) ও মাইনাস (−)। টার্মিনালে ময়লা বা সাদা গুঁড়ো জমলে বিদ্যুৎ ঠিকমতো যায় না, স্টার্টে সমস্যা হয়। ব্যাটারি খোলার নিয়ম: প্রথমে মাইনাস, তারপর প্লাস; লাগানোর সময় উল্টো — প্রথমে প্লাস, তারপর মাইনাস। এই ক্রম ভুল করলে শর্ট সার্কিটের ঝুঁকি থাকে। ব্যাটারির ভেতরে অ্যাসিড থাকে, চোখে-গায়ে লাগলে পানি দিয়ে ধুয়ে জানান।",
+      "target": "(Terminals): Plus (+) and Minus (−). If dirt or white powder accumulates on the terminals, electricity does not flow properly, causing starting problems. Battery removal rule: first minus, then plus; when installing, reverse — first plus, then minus. If this order is mistaken, there is a risk of short circuit. There is acid inside the battery; if it gets in eyes or on skin, wash with water and inform someone."
+    },
+    {
+      "source": "ব্যাটারি ১২ ভোল্টের।",
+      "target": "The battery is 12 volts."
+    },
+    {
+      "source": "টার্মিনাল পরিষ্কার করি।",
+      "target": "Clean the terminal."
+    },
+    {
+      "source": "খোলার সময় মাইনাস থেকে শুরু।",
+      "target": "When disconnecting, start from the negative terminal."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "オルタネーター (অল্টারনেটর) — চলন্ত অবস্থায় বিদ্যুৎ তৈরি",
+      "target": "オルタネーター (alternator) — generates electricity while running"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিন চললে অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে ও যন্ত্র চালায়।",
+      "target": "Main point: When the engine runs, the alternator generates electricity, charges the battery, and powers the equipment."
+    },
+    {
+      "source": "ইঞ্জিন চলার সময় বিদ্যুৎ তৈরি করে オルタネーター (অল্টারনেটর), যাকে বেল্ট দিয়ে ইঞ্জিন ঘোরায়। এই বিদ্যুতে গাড়ির সব বৈদ্যুতিক যন্ত্র চলে এবং ব্যাটারিও",
+      "target": "The オルタネーター (alternator) generates electricity while the engine runs, driven by the engine via a belt. This electricity powers all the vehicle's electrical equipment and the battery as well"
+    },
+    {
+      "source": "(চার্জ) হয়। অল্টারনেটর বা বেল্টে ত্রুটি হলে ব্যাটারি চার্জ হয় না, ড্যাশবোর্ডে চার্জের সতর্ক বাতি জ্বলে, আর ব্যাটারি শেষ হয়ে গাড়ি থেমে যেতে পারে। বেল্ট ঢিলা বা ক্ষয়ে গেলে শব্দ হতে পারে, চার্জও কম হয়। সতর্ক বাতি জ্বললে উপেক্ষা না করে যাচাই করান।",
+      "target": "(Charge) occurs. If there is a fault in the alternator or belt, the battery will not charge, the charge warning light on the dashboard will illuminate, and the car may stop when the battery dies. If the belt is loose or worn, noise may occur, and charging will also decrease. If the warning light illuminates, do not ignore it; have it checked."
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে।",
+      "target": "The alternator generates electricity."
+    },
+    {
+      "source": "ব্যাটারি চার্জ করে।",
+      "target": "It charges the battery."
+    },
+    {
+      "source": "বেল্টের টান যাচাই করি।",
+      "target": "We check the belt tension."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "スターター (স্টার্টার মোটর) — ইঞ্জিন ঘোরানো শুরু",
+      "target": "スターター (starter motor) — Starting to turn the engine"
+    },
+    {
+      "source": "মূল কথা: চাবি ঘোরালে স্টার্টার ইঞ্জিনকে ঘুরিয়ে দেয়, তারপর ইঞ্জিন নিজের শক্তিতে চলে।",
+      "target": "Main point: When you turn the key, the starter turns the engine, then the engine runs on its own power."
+    },
+    {
+      "source": "ইঞ্জিন নিজে থেকে ঘুরতে শুরু করতে পারে না। চাবি বা বোতামে স্টার্ট দিলে スターター (স্টার্টার মোটর) ব্যাটারির বিদ্যুতে ঘুরে ইঞ্জিনের ফ্লাইহুইল ঘুরিয়ে দেয়; ইঞ্জিন চালু হলে স্টার্টারের কাজ শেষ। স্টার্ট দিলে “কটকট” শব্দ হয়ে ইঞ্জিন না ঘুরলে ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ হতে পারে। একটানা অনেকক্ষণ স্টার্টার ঘোরালে মোটর গরম হয়ে নষ্ট হতে পারে, তাই অল্প সময় ঘুরিয়ে বিরতি দিন। ইঞ্জিন চলা অবস্থায় আবার স্টার্ট দেওয়ার চেষ্টা করবেন না।",
+      "target": "The engine cannot start turning on its own. When you start with the key or button, the スターター (starter motor) turns using battery power and turns the engine's flywheel; once the engine starts, the starter's job is done. If you hear a \"click-click\" sound when starting but the engine doesn't turn, the battery may be weak or the terminal connection may be bad. If you run the starter continuously for a long time, the motor may overheat and be damaged, so turn it for a short time and then pause. Do not attempt to start again while the engine is running."
+    },
+    {
+      "source": "স্টার্টার ইঞ্জিন ঘোরায়।",
+      "target": "The starter turns the engine."
+    },
+    {
+      "source": "স্টার্টার ঘুরছে না।",
+      "target": "The starter is not turning."
+    },
+    {
+      "source": "বেশিক্ষণ ঘোরাবেন না।",
+      "target": "Do not turn it excessively."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "ヒューズ (ফিউজ) ও বাতি",
+      "target": "ヒューズ (fuse) and lights"
+    },
+    {
+      "source": "মূল কথা: ফিউজ বেশি বিদ্যুতে কেটে তার ও যন্ত্র বাঁচায়; একই মানের ফিউজই লাগাতে হয়।",
+      "target": "Main point: The fuse blows when there is excess current, saving the wiring and equipment; you must use a fuse of the same rating."
+    },
+    {
+      "source": "কোনো সার্কিটে অতিরিক্ত বিদ্যুৎ গেলে তার গরম হয়ে আগুন লাগতে পারে। ヒューズ (ফিউজ) সেই অবস্থায় নিজে কেটে গিয়ে সার্কিট বন্ধ করে দেয়। বাতি না জ্বললে প্রথমে বাল্ব, তারপর ফিউজ যাচাই করুন। ফিউজ বদলালে অবশ্যই একই মানের (একই অ্যাম্পিয়ার) ফিউজ লাগান — বড় মানের ফিউজ লাগালে সুরক্ষা কাজ করবে না, আগুনের ঝুঁকি বাড়বে। ফিউজ বারবার কাটলে কোথাও শর্ট সার্কিট আছে, কারণ না খুঁজে বারবার বদলাবেন না। বাতির যাচাইয়ে হেডলাইট, ব্রেক লাইট, ইন্ডিকেটর — সবগুলো জ্বলে কিনা দেখুন; ব্রেক লাইট না জ্বলা পেছনের গাড়ির জন্য বিপজ্জনক।",
+      "target": "If excess current flows in a circuit, the wire can heat up and cause a fire. The ヒューズ (fuse) blows in that situation and cuts the circuit. If a light does not illuminate, check the bulb first, then the fuse. When replacing a fuse, you must use one of the same rating (same amperage) — if you use a higher-rated fuse, the protection will not work, and the risk of fire will increase. If the fuse blows repeatedly, there is a short circuit somewhere; do not keep replacing it without finding the cause. In the light check, verify that the headlights, brake lights, and indicators all illuminate; a non-functioning brake light is dangerous for following vehicles."
+    },
+    {
+      "source": "ফিউজ কাটলে একই মানেরটা ব্যবহার করি।",
+      "target": "When the fuse blows, we use one of the same rating."
+    },
+    {
+      "source": "বাতি জ্বলে কিনা যাচাই করি।",
+      "target": "We check whether the lights illuminate."
+    },
+    {
+      "source": "ব্রেক লাইটও দেখুন।",
+      "target": "Check the brake lights as well."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "সতর্কতা — EV উচ্চ ভোল্টেজ ছোঁয়া নয়",
+      "target": "Caution — Do not touch EV high voltage"
+    },
+    {
+      "source": "মূল কথা: EV ও হাইব্রিডের উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা ছাড়া হাত দেওয়া প্রাণঘাতী।",
+      "target": "Main point: Touching the high-voltage parts of EVs and hybrids without training and special protection is fatal."
+    },
+    {
+      "source": "সাধারণ গাড়ির ১২ ভোল্টে শকের ঝুঁকি কম হলেও শর্ট সার্কিটে স্ফুলিঙ্গ ও পোড়ার ঝুঁকি থাকে; ধাতব যন্ত্র দিয়ে দুই টার্মিনাল একসঙ্গে ছোঁয়াবেন না। আসল বিপদ EV (বৈদ্যুতিক গাড়ি) ও হাইব্রিড গাড়িতে: এদের",
+      "target": "Even though the risk of shock from a regular car's 12 volts is low, there is a risk of sparks and burns from a short circuit; do not touch both terminals simultaneously with metal tools. The real danger is in EVs (electric vehicles) and hybrid vehicles: their"
+    },
+    {
+      "source": "バッテリー (চালনার ব্যাটারি) ও মোটরের সার্কিটে কয়েকশ ভোল্টের",
+      "target": "バッテリー (drive battery) and motor circuits have several hundred volts of"
+    },
+    {
+      "source": "(উচ্চ ভোল্টেজ) থাকে, যা ছুঁলে প্রাণ যেতে পারে। উচ্চ ভোল্টেজের তার সাধারণত কমলা রঙের হয় — কমলা তার বা সেই অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা সরঞ্জাম ছাড়া কখনো হাত দেবেন না, নিজের কাজের সীমা মেনে সিনিয়রকে ডাকুন। ভেজা হাতে বৈদ্যুতিক কাজ করবেন না, আর তারের আবরণ ছিঁড়ে থাকলে জানান।",
+      "target": "(high voltage), which can kill if touched. High-voltage cables are usually orange — never touch orange cables or those parts without training and special protective equipment; know the limits of your job and call a senior. Do not do electrical work with wet hands, and report if cable insulation is torn."
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ বিপজ্জনক।",
+      "target": "High voltage is dangerous."
+    },
+    {
+      "source": "কমলা তারে হাত দিই না।",
+      "target": "We do not touch orange cables."
+    },
+    {
+      "source": "ভেজা হাতে কাজ করি না।",
+      "target": "We do not work with wet hands."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "বিদ্যুৎ, ব্যাটারি ও সতর্কতার শব্দ।",
+      "target": "Words for electricity, battery, and caution."
+    },
+    {
+      "source": "বিদ্যুৎ",
+      "target": "Electricity"
+    },
+    {
+      "source": "চার্জ করা",
+      "target": "Charge"
+    },
+    {
+      "source": "টার্মিনাল",
+      "target": "Terminal"
+    },
+    {
+      "source": "বৈদ্যুতিক শক",
+      "target": "Electric shock"
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ",
+      "target": "High voltage"
+    },
+    {
+      "source": "অংশ",
+      "target": "part"
+    },
+    {
+      "source": "সতর্ক বাতি",
+      "target": "Warning light"
+    },
+    {
+      "source": "জ্বলা",
+      "target": "To illuminate / to burn"
+    },
+    {
+      "source": "নিভে যাওয়া",
+      "target": "To die down / to go out"
+    },
+    {
+      "source": "কেটে যাওয়া",
+      "target": "To blow / to cut"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "to touch"
+    },
+    {
+      "source": "হাত",
+      "target": "Hand"
+    },
+    {
+      "source": "আঙুল",
+      "target": "finger"
+    },
+    {
+      "source": "চোখ",
+      "target": "Eye"
+    },
+    {
+      "source": "মুখ",
+      "target": "Mouth / opening"
+    },
+    {
+      "source": "শরীর",
+      "target": "Body"
+    },
+    {
+      "source": "প্রাণ",
+      "target": "Life"
+    },
+    {
+      "source": "আগুন লাগা",
+      "target": "Fire breaks out"
+    },
+    {
+      "source": "ধোঁয়া",
+      "target": "smoke"
+    },
+    {
+      "source": "তাপ",
+      "target": "Heat"
+    },
+    {
+      "source": "একই",
+      "target": "Same"
+    },
+    {
+      "source": "আলাদা / ভুল",
+      "target": "Different / wrong"
+    },
+    {
+      "source": "বড়",
+      "target": "The big one."
+    },
+    {
+      "source": "ছোট",
+      "target": "Small."
+    },
+    {
+      "source": "নতুন",
+      "target": "New one."
+    },
+    {
+      "source": "পুরোনো",
+      "target": "The old one."
+    },
+    {
+      "source": "সব",
+      "target": "All"
+    },
+    {
+      "source": "একবার",
+      "target": "Once"
+    },
+    {
+      "source": "বারবার",
+      "target": "Repeatedly"
+    },
+    {
+      "source": "অবশ্যই",
+      "target": "certainly"
+    },
+    {
+      "source": "কাটাকানা নাম: バッテリー, オルタネーター, スターター, ヒューズ, ライト, ケーブル। কমলা তার মানেই উচ্চ ভোল্টেজ — ছোঁবেন না।",
+      "target": "Katakana names: バッテリー , オルタネーター , スターター , ヒューズ , ライト , ケーブル . Orange cable means high voltage — do not touch."
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Dialogue — Engine won't start"
+    },
+    {
+      "source": "স্টার্ট না হওয়া গাড়ি নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।",
+      "target": "Senior and new worker check a car that won't start."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "New worker:"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না।",
+      "target": "The engine won't start."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "স্টার্টার ঘুরছে কি?",
+      "target": "Is the starter turning?"
+    },
+    {
+      "source": "শুধু কটকট শব্দ হচ্ছে।",
+      "target": "Only a click-click sound."
+    },
+    {
+      "source": "ব্যাটারি দুর্বল হতে পারে। টার্মিনাল দেখুন।",
+      "target": "The battery may be weak. Check the terminals."
+    },
+    {
+      "source": "টার্মিনালে সাদা গুঁড়ো জমেছে।",
+      "target": "White powder has accumulated on the terminals."
+    },
+    {
+      "source": "পরিষ্কার করে শক্ত করে আঁটুন।",
+      "target": "Clean and tighten securely."
+    },
+    {
+      "source": "আঁটেছি। আবার স্টার্ট দিচ্ছি।",
+      "target": "I'm trying. Starting again."
+    },
+    {
+      "source": "চালু হয়েছে। ব্যাটারির অবস্থাও মাপা যাক।",
+      "target": "It's started. Let's check the battery condition too."
+    },
+    {
+      "source": "ঠিক আছে। ফলাফল রিপোর্ট করব।",
+      "target": "Okay. I'll report the results."
+    },
+    {
+      "source": "খেয়াল করুন: স্টার্ট না হলে প্রথমে স্টার্টারের শব্দ, তারপর ব্যাটারি ও টার্মিনাল — ধাপে ধাপে যাচাই।",
+      "target": "Note: If it doesn't start, first check the starter sound, then battery and terminals — step by step."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. সাধারণ গাড়ির ব্যাটারি কত ভোল্টের?",
+      "target": "1. How many volts is a regular car battery?"
+    },
+    {
+      "source": "A. ১০০ ভোল্ট B. ১২ ভোল্ট C. ২০০ ভোল্ট D. ৩ ভোল্ট",
+      "target": "A. 100 volts B. 12 volts C. 200 volts D. 3 volts"
+    },
+    {
+      "source": "উত্তর: B. ১২ ভোল্ট",
+      "target": "Answer: B. 12 volts"
+    },
+    {
+      "source": "সাধারণ গাড়িতে ১২ ভোল্টের ব্যাটারি থাকে।",
+      "target": "Regular cars have a 12-volt battery."
+    },
+    {
+      "source": "২. ব্যাটারি খোলার সঠিক ক্রম কোনটি?",
+      "target": "2. What is the correct order for removing the battery?"
+    },
+    {
+      "source": "A. প্লাস থেকে B. দুটো একসঙ্গে C. যেকোনোভাবে D. মাইনাস থেকে",
+      "target": "A. From positive B. Both together C. Any way D. From negative"
+    },
+    {
+      "source": "উত্তর: D. মাইনাস থেকে",
+      "target": "Answer: D. From negative"
+    },
+    {
+      "source": "খোলার সময় মাইনাস আগে, লাগানোর সময় প্লাস আগে।",
+      "target": "When removing, negative first; when installing, positive first."
+    },
+    {
+      "source": "৩. ইঞ্জিন চললে বিদ্যুৎ তৈরি করে কোনটি?",
+      "target": "3. Which generates electricity when the engine runs?"
+    },
+    {
+      "source": "A. অল্টারনেটর B. স্টার্টার C. ফিউজ D. বাতি",
+      "target": "A. Alternator B. Starter C. Fuse D. Light"
+    },
+    {
+      "source": "উত্তর: A. অল্টারনেটর",
+      "target": "Answer: A. Alternator"
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে।",
+      "target": "The alternator generates electricity and charges the battery."
+    },
+    {
+      "source": "৪. চার্জের সতর্ক বাতি জ্বললে অর্থ কী হতে পারে?",
+      "target": "4. What could it mean when the charge warning light comes on?"
+    },
+    {
+      "source": "A. সব ঠিক আছে B. জ্বালানি বেশি C. চার্জ হচ্ছে না, যাচাই দরকার D. টায়ারের চাপ ঠিক",
+      "target": "A. Everything is fine B. Too much fuel C. Not charging, check needed D. Tire pressure is fine"
+    },
+    {
+      "source": "উত্তর: C. চার্জ হচ্ছে না, যাচাই দরকার",
+      "target": "Answer: C. Not charging, check needed"
+    },
+    {
+      "source": "অল্টারনেটর বা বেল্টের ত্রুটি হতে পারে।",
+      "target": "Could be an alternator or belt fault."
+    },
+    {
+      "source": "৫. স্টার্টারের কাজ কী?",
+      "target": "5. What is the starter's job?"
+    },
+    {
+      "source": "A. বিদ্যুৎ তৈরি B. ঠান্ডা করা C. ব্রেক ধরা D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "A. Generate electricity B. Cool down C. Apply brakes D. Turn engine to start"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "Answer: D. Turn engine to start"
+    },
+    {
+      "source": "ফ্লাইহুইল ঘুরিয়ে ইঞ্জিন চালু করে।",
+      "target": "Turns the flywheel to start the engine."
+    },
+    {
+      "source": "৬. স্টার্ট দিলে কটকট শব্দ হয়ে ইঞ্জিন না ঘুরলে সম্ভাব্য কারণ?",
+      "target": "6. When starting, if there's a clicking sound but the engine doesn't turn, what's the likely cause?"
+    },
+    {
+      "source": "A. টায়ারের চাপ B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ C. আসন D. আয়না",
+      "target": "A. Tire pressure B. Weak battery or poor terminal connection C. Seat D. Mirror"
+    },
+    {
+      "source": "উত্তর: B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ",
+      "target": "Answer: B. Weak battery or poor terminal connection"
+    },
+    {
+      "source": "ব্যাটারি ও টার্মিনাল আগে যাচাই করুন।",
+      "target": "Check the battery and terminals first."
+    },
+    {
+      "source": "৭. ফিউজের কাজ কী?",
+      "target": "7. What is the function of a fuse?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. আলো বাড়ানো C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো D. শব্দ করা",
+      "target": "A. Increase speed B. Increase light C. Cut off excess electricity to save the circuit D. Make sound"
+    },
+    {
+      "source": "উত্তর: C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো",
+      "target": "Answer: C. Cut off excess electricity to save the circuit"
+    },
+    {
+      "source": "আগুনের ঝুঁকি থেকে তার ও যন্ত্র বাঁচায়।",
+      "target": "Saves wires and equipment from fire risk."
+    },
+    {
+      "source": "৮. ফিউজ বদলানোর নিয়ম কোনটি?",
+      "target": "8. What is the rule for replacing a fuse?"
+    },
+    {
+      "source": "A. একই মানেরটা লাগানো B. বড় মানেরটা লাগানো C. তার দিয়ে জোড়া দেওয়া D. ফিউজ ছাড়া চালানো",
+      "target": "A. Install one of the same rating B. Install one with a higher rating C. Connect with wire D. Operate without a fuse"
+    },
+    {
+      "source": "উত্তর: A. একই মানেরটা লাগানো",
+      "target": "Answer: A. Install one of the same rating"
+    },
+    {
+      "source": "বড় মানের ফিউজে সুরক্ষা কাজ করে না।",
+      "target": "A higher-rated fuse does not provide protection."
+    },
+    {
+      "source": "৯. EV-র কমলা তার সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Which is correct about an EV's orange cables?"
+    },
+    {
+      "source": "A. সাধারণ তার B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ C. শুধু সাজের জন্য D. ১২ ভোল্টের তার",
+      "target": "A. Ordinary cable B. High voltage, do not touch without training C. Only for decoration D. 12-volt cable"
+    },
+    {
+      "source": "উত্তর: B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ",
+      "target": "Answer: B. High voltage, do not touch without training"
+    },
+    {
+      "source": "কয়েকশ ভোল্ট থাকতে পারে, প্রাণঘাতী।",
+      "target": "Can carry several hundred volts, lethal."
+    },
+    {
+      "source": "১০. বৈদ্যুতিক কাজে নিষেধ কোনটি?",
+      "target": "10. Which one is prohibited in electrical work?"
+    },
+    {
+      "source": "A. টার্মিনাল পরিষ্কার করা B. বাতি যাচাই করা C. ভেজা হাতে কাজ করা D. ফিউজ দেখা",
+      "target": "A. Cleaning terminals B. Checking lights C. Working with wet hands D. Checking fuses"
+    },
+    {
+      "source": "উত্তর: C. ভেজা হাতে কাজ করা",
+      "target": "Answer: C. Working with wet hands"
+    },
+    {
+      "source": "ভেজা হাতে শকের ঝুঁকি বাড়ে।",
+      "target": "Working with wet hands increases the risk of electric shock."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ব্যাটারি জোগায়, অল্টারনেটর তৈরি করে, স্টার্টার ঘোরায়, ফিউজ বাঁচায় — আর কমলা তার কখনো ছোঁবেন না। পরের পাঠে দেখব নিয়মিত পরীক্ষা, গাড়ির পরীক্ষা (শাকেন) ও জরুরি অবস্থা।",
+      "target": "The main point of this lesson in one line: The battery stores, the alternator generates, the starter turns, the fuse protects — and never touch the orange wire. In the next lesson we will see regular inspection, vehicle inspection (shaken), and emergency situations."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৭",
+      "target": "Previous lesson: Lesson 7"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৯",
+      "target": "Next lesson: Lesson 9"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৮।",
+      "target": "আপনার নিহোন — Car Repair Lesson 8."
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-automobile-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (929 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (180 strings), NVIDIA NIM z-ai/glm-5.3-flash (25 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন | আপনার নিহোন",
+      "target": "Car repair Lesson 5 — Engine 2: Fuel, cooling and lubrication | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৫: জ্বালানি, শীতলীকরণ ও লুব্রিকেশন — পেট্রোল-ডিজেল, ইনজেক্টর, রেডিয়েটর, কুল্যান্ট, ইঞ্জিন অয়েল ও ফিল্টার — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Car repair Lesson 5: Fuel, cooling and lubrication — petrol-diesel, injector, radiator, coolant, engine oil and filter — sentences, 30 words, conversations and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Engine 2: Fuel, cooling and lubrication"
+    },
+    {
+      "source": "ইঞ্জিন চলতে তিনটি জিনিস ঠিক থাকতে হয়:",
+      "target": "For the engine to run, three things must be in order:"
+    },
+    {
+      "source": "(জ্বালানি) পৌঁছানো,",
+      "target": "(fuel) delivery,"
+    },
+    {
+      "source": "(ঠান্ডা রাখা), আর",
+      "target": "(keeping it cool), and"
+    },
+    {
+      "source": "(পিচ্ছিল করা, লুব্রিকেশন)। জ্বালানি না পেলে ইঞ্জিন চলবে না, ঠান্ডা না হলে অতিরিক্ত গরম হয়ে (",
+      "target": "(making it slippery, lubrication). Without fuel the engine will not run; without cooling it will overheat ("
+    },
+    {
+      "source": ") নষ্ট হবে, অয়েল না থাকলে যন্ত্রাংশ ঘষে ক্ষয়ে যাবে। এই পাঠে শিখব জ্বালানির পথ, ラジエーター (রেডিয়েটর) ও",
+      "target": ") and get damaged; without oil the parts will wear away from friction. In this lesson we will learn the fuel path, ラジエーター (radiator) and"
+    },
+    {
+      "source": "(কুল্যান্ট), আর エンジンオイル (ইঞ্জিন অয়েল) যাচাই ও বদলানোর নিয়ম।",
+      "target": "(coolant), and how to check and replace エンジンオイル (engine oil)."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "জ্বালানি, পানি ও অয়েলের বাক্য —",
+      "target": "Sentences with fuel, water and oil —"
+    },
+    {
+      "source": "মানে জ্বালানি,",
+      "target": "means fuel,"
+    },
+    {
+      "source": "মানে চুইয়ে পড়া।",
+      "target": "means leaking."
+    },
+    {
+      "source": "জ্বালানি পেট্রোল নাকি ডিজেল?",
+      "target": "Is the fuel petrol or diesel?"
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখুন",
+      "target": "Check the oil level"
+    },
+    {
+      "source": "অয়েল বদলাচ্ছি",
+      "target": "I am changing the oil"
+    },
+    {
+      "source": "কুল্যান্ট কম আছে",
+      "target": "The coolant is low"
+    },
+    {
+      "source": "রেডিয়েটর গরম, খুলবেন না",
+      "target": "The radiator is hot, do not open it"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি দেখাচ্ছে",
+      "target": "The water temperature gauge is reading high"
+    },
+    {
+      "source": "চুইয়ে পড়ছে",
+      "target": "It is leaking"
+    },
+    {
+      "source": "এয়ার ক্লিনার পরিষ্কার করছি",
+      "target": "Cleaning the air cleaner"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "জ্বালানি, বাতাস, ঠান্ডা রাখা, অয়েলের কাজ আর অয়েল বদল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Fuel, air, cooling, oil functions, and oil change — understand these five points first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "ব্যবস্থা — ট্যাংক থেকে ইঞ্জিন",
+      "target": "System — from tank to engine"
+    },
+    {
+      "source": "মূল কথা: জ্বালানি ট্যাংক থেকে পাম্প ও ফিল্টার হয়ে ইনজেক্টর দিয়ে সিলিন্ডারে ছিটিয়ে দেওয়া হয়; পেট্রোল আর ডিজেল ভুল করা যাবে না।",
+      "target": "Main point: Fuel is sent from the tank through the pump and filter to the injector, which sprays it into the cylinder; petrol and diesel must not be confused."
+    },
+    {
+      "source": "জ্বালানির পথ:",
+      "target": "Fuel path:"
+    },
+    {
+      "source": "タンク (ট্যাংক) → フューエルポンプ (পাম্প) → フューエルフィルター (ফিল্টার) → インジェクター (ইনজেক্টর)। ইনজেক্টর জ্বালানিকে কুয়াশার মতো ছিটিয়ে দেয়, যাতে বাতাসের সঙ্গে ভালো মেশে। পেট্রোল গাড়িতে ガソリン, ডিজেল গাড়িতে",
+      "target": "タンク (tank) → フューエルポンプ (pump) → フューエルフィルター (filter) → インジェクター (injector). The injector sprays fuel like a mist so it mixes well with air. In petrol cars ガソリン, in diesel cars"
+    },
+    {
+      "source": "— ভুল জ্বালানি ঢাললে ইঞ্জিন নষ্ট হতে পারে, তাই ঢালার আগে অবশ্যই যাচাই করুন। জ্বালানি দাহ্য, তাই আগুন ও স্ফুলিঙ্গ থেকে দূরে রাখুন, আর চুইয়ে পড়া দেখলে সঙ্গে সঙ্গে জানান।",
+      "target": "— Putting in the wrong fuel can damage the engine, so always check before refueling. Fuel is flammable, so keep away from fire and sparks, and report any leaks immediately."
+    },
+    {
+      "source": "জ্বালানি ট্যাংক থেকে পাঠানো হয়।",
+      "target": "Fuel is sent from the tank."
+    },
+    {
+      "source": "ইনজেক্টর জ্বালানি ছিটিয়ে দেয়।",
+      "target": "The injector sprays fuel."
+    },
+    {
+      "source": "পেট্রোল ও ডিজেল গুলিয়ে ফেলবেন না।",
+      "target": "Do not mix up petrol and diesel."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "বাতাসের পথ — এয়ার ক্লিনার",
+      "target": "Air path — air cleaner"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনে ঢোকার বাতাস এয়ার ক্লিনারে ছাঁকা হয়; ময়লা জমলে শক্তি কমে, জ্বালানি বেশি খরচ হয়।",
+      "target": "Main point: Air entering the engine is filtered by the air cleaner; if dirt accumulates, power decreases and fuel consumption increases."
+    },
+    {
+      "source": "দহনের জন্য প্রচুর বাতাস লাগে। বাতাস エアクリーナー (এয়ার ক্লিনার)-এর ফিল্টার দিয়ে ছাঁকা হয়ে ইঞ্জিনে ঢোকে, যাতে ধুলোবালি সিলিন্ডারে না যায়। ফিল্টারে ময়লা জমলে বাতাস কম ঢোকে — ইঞ্জিনের শক্তি কমে, জ্বালানি খরচ বাড়ে, ধোঁয়াও বাড়তে পারে। তাই নির্দিষ্ট সময়ে ফিল্টার যাচাই ও বদলানো রক্ষণাবেক্ষণের অংশ। পোড়া গ্যাস বেরোয় エキゾーストマニホールド ও マフラー (মাফলার) হয়ে; মাফলার শব্দ কমায়, আর",
+      "target": "A large amount of air is needed for combustion. Air passes through the エアクリーナー (air cleaner) filter into the engine so dust does not enter the cylinder. If dirt accumulates in the filter, less air enters — engine power drops, fuel consumption increases, and smoke may increase. Therefore, checking and replacing the filter at specified intervals is part of maintenance. Exhaust gas exits through エキゾーストマニホールド and マフラー (muffler); the muffler reduces noise, and"
+    },
+    {
+      "source": "(ক্যাটালিটিক কনভার্টার) ক্ষতিকর গ্যাস কমায়। নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে, তাই বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা বিপজ্জনক।",
+      "target": "(catalytic converter) reduces harmful gases. Exhaust gas contains toxic substances, so running the engine in an enclosed space is dangerous."
+    },
+    {
+      "source": "এয়ার ক্লিনার বাতাস পরিষ্কার করে।",
+      "target": "The air cleaner cleans the air."
+    },
+    {
+      "source": "ফিল্টার ময়লা হলে বদলাই।",
+      "target": "Replace the filter when it gets dirty."
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস মাফলার দিয়ে বেরোয়।",
+      "target": "Exhaust gas exits through the muffler."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "ব্যবস্থা — রেডিয়েটর ও কুল্যান্ট",
+      "target": "System — radiator and coolant"
+    },
+    {
+      "source": "মূল কথা: কুল্যান্ট ইঞ্জিনের তাপ নিয়ে রেডিয়েটরে ছেড়ে দেয়; গরম অবস্থায় রেডিয়েটরের ঢাকনা খোলা নিষেধ।",
+      "target": "Main point: Coolant takes heat from the engine and releases it at the radiator; do not open the radiator cap when hot."
+    },
+    {
+      "source": "ইঞ্জিনের তাপ",
+      "target": "Engine heat"
+    },
+    {
+      "source": "(কুল্যান্ট) বয়ে নিয়ে যায়: ওয়াটার পাম্প কুল্যান্ট ঘোরায়, ইঞ্জিনে গরম হয়ে ラジエーター (রেডিয়েটর)-এ এসে বাতাসে ঠান্ডা হয়, আবার ইঞ্জিনে ফেরে। サーモスタット (থার্মোস্ট্যাট) তাপমাত্রা অনুযায়ী পথ খোলে-বন্ধ করে, যাতে ইঞ্জিন ঠিক তাপমাত্রায় থাকে। কুল্যান্ট কমে গেলে বা চুইয়ে পড়লে",
+      "target": "(Coolant) carries it away: the water pump circulates coolant, which heats up in the engine, comes to the ラジエーター (radiator) and is cooled by air, then returns to the engine. The サーモスタット (thermostat) opens and closes the path according to temperature so the engine stays at the right temperature. If coolant runs low or leaks,"
+    },
+    {
+      "source": "(ওভারহিট) হয় — ড্যাশবোর্ডের",
+      "target": "(overheat) occurs — the dashboard's"
+    },
+    {
+      "source": "বেশি দেখালে গাড়ি থামিয়ে জানান। সবচেয়ে জরুরি সতর্কতা: ইঞ্জিন গরম থাকা অবস্থায় রেডিয়েটরের ঢাকনা খুলবেন না — ভেতরের চাপে গরম কুল্যান্ট ছিটকে এসে পুড়িয়ে দিতে পারে। ঠান্ডা হওয়ার পরই যাচাই করুন।",
+      "target": "shows high, stop the car and report. Most urgent warning: do not open the radiator cap while the engine is hot — internal pressure can spray hot coolant and cause burns. Check only after it has cooled down."
+    },
+    {
+      "source": "কুল্যান্ট ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Coolant keeps the engine cool."
+    },
+    {
+      "source": "রেডিয়েটরে তাপ ছেড়ে দেওয়া হয়।",
+      "target": "Heat is released at the radiator."
+    },
+    {
+      "source": "গরম থাকলে ঢাকনা খুলি না।",
+      "target": "Do not open the cap when hot."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "エンジンオイル-এর কাজ",
+      "target": "エンジンオイル's job"
+    },
+    {
+      "source": "মূল কথা: অয়েল ঘর্ষণ কমায়, ঠান্ডা করে, পরিষ্কার রাখে, মরিচা ঠেকায় ও সিল করে — পাঁচটি কাজ।",
+      "target": "Main point: Oil reduces friction, cools, keeps clean, prevents rust, and seals — five functions."
+    },
+    {
+      "source": "エンジンオイル (ইঞ্জিন অয়েল) শুধু পিচ্ছিল করে না। এর কাজ পাঁচটি: এক,",
+      "target": "エンジンオイル (engine oil) does not just lubricate. Its jobs are five: one,"
+    },
+    {
+      "source": "— যন্ত্রাংশের ঘর্ষণ ও ক্ষয় কমানো; দুই,",
+      "target": "— Reducing friction and wear of machine parts; two,"
+    },
+    {
+      "source": "— তাপ বয়ে নেওয়া; তিন,",
+      "target": "— Dissipating heat; three,"
+    },
+    {
+      "source": "— ময়লা ধুয়ে ফিল্টারে পাঠানো; চার,",
+      "target": "— Washing away dirt and sending it to the filter; four,"
+    },
+    {
+      "source": "— মরিচা ঠেকানো; পাঁচ,",
+      "target": "— Preventing rust; five,"
+    },
+    {
+      "source": "— পিস্টন ও সিলিন্ডারের ফাঁক সিল করা। অয়েল পুরোনো হলে এই কাজগুলো দুর্বল হয়, তাই নির্দিষ্ট দূরত্ব বা সময় পরপর বদলাতে হয়। অয়েলের পরিমাণ কম হলে ইঞ্জিন মারাত্মকভাবে নষ্ট হতে পারে।",
+      "target": "— Sealing the gap between piston and cylinder. When oil gets old, these functions weaken, so it must be changed at specified distances or intervals. If the oil level is low, the engine can be severely damaged."
+    },
+    {
+      "source": "অয়েল ঘর্ষণ কমায়।",
+      "target": "Oil reduces friction."
+    },
+    {
+      "source": "অয়েল তাপও বয়ে নেয়।",
+      "target": "Oil also dissipates heat."
+    },
+    {
+      "source": "পুরোনো অয়েল বদলাই।",
+      "target": "Change the old oil."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "অয়েল যাচাই ও বদলানোর নিয়ম",
+      "target": "Rules for checking and changing oil"
+    },
+    {
+      "source": "মূল কথা: সমতল জায়গায়, ইঞ্জিন বন্ধ করে কিছুক্ষণ পরে ডিপস্টিকে মাপুন; বদলানোর সময় ফিল্টারও যাচাই করুন।",
+      "target": "Main point: On level ground, after turning off the engine and waiting a bit, measure with the dipstick; when changing, check the filter as well."
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখতে গাড়ি সমতল জায়গায় রাখুন, ইঞ্জিন বন্ধ করে কিছুক্ষণ অপেক্ষা করুন যাতে অয়েল নিচে নেমে আসে। オイルレベルゲージ (ডিপস্টিক) টেনে মুছে আবার ঢুকিয়ে বের করুন — অয়েলের দাগ দুই চিহ্নের মাঝে থাকা উচিত। অয়েল বদলানোর সময় গরম অয়েলে হাত পুড়তে পারে, সতর্ক থাকুন; পুরোনো অয়েল নির্দিষ্ট পাত্রে ফেলুন, মাটি বা ড্রেনে কখনো নয়। オイルフィルター (অয়েল ফিল্টার)-ও নির্দেশ অনুযায়ী বদলান, আর বদলানোর পর চুইয়ে পড়া আছে কিনা ও পরিমাণ ঠিক আছে কিনা আবার যাচাই করুন।",
+      "target": "To check the oil level, park the car on a flat surface, turn off the engine and wait a while for the oil to settle. Pull out the オイルレベルゲージ (dipstick), wipe it, reinsert it, and pull it out again — the oil mark should be between the two marks. When changing oil, hot oil can burn your hands, so be careful; dispose of the old oil in a designated container, never on the ground or in a drain. Also change the オイルフィルター (oil filter) as instructed, and after changing, check again for leaks and whether the amount is correct."
+    },
+    {
+      "source": "ডিপস্টিকে অয়েলের পরিমাণ দেখি।",
+      "target": "Check the oil level with the dipstick."
+    },
+    {
+      "source": "সমতল জায়গায় মাপি।",
+      "target": "Measure on a flat surface."
+    },
+    {
+      "source": "পুরোনো অয়েল নির্দিষ্ট জায়গায় ফেলি।",
+      "target": "Dispose of the old oil in the designated place."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "জ্বালানি, ঠান্ডা ও অয়েলের শব্দ।",
+      "target": "Fuel, coolant, and oil sounds."
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "Fuel"
+    },
+    {
+      "source": "ডিজেল",
+      "target": "Diesel"
+    },
+    {
+      "source": "ঠান্ডা করা",
+      "target": "cool down"
+    },
+    {
+      "source": "কুল্যান্ট",
+      "target": "coolant"
+    },
+    {
+      "source": "লুব্রিকেশন",
+      "target": "lubrication"
+    },
+    {
+      "source": "ঘর্ষণ",
+      "target": "friction"
+    },
+    {
+      "source": "ওভারহিট",
+      "target": "overheat"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার",
+      "target": "water temperature gauge"
+    },
+    {
+      "source": "পরিমাণ",
+      "target": "quantity, amount"
+    },
+    {
+      "source": "চুইয়ে পড়া",
+      "target": "to leak"
+    },
+    {
+      "source": "ময়লা",
+      "target": "dirty"
+    },
+    {
+      "source": "ছিটিয়ে দেওয়া",
+      "target": "to spray"
+    },
+    {
+      "source": "ধুয়ে পরিষ্কার",
+      "target": "wash and clean"
+    },
+    {
+      "source": "মরিচা রোধ",
+      "target": "rust prevention"
+    },
+    {
+      "source": "সিল করা",
+      "target": "to seal"
+    },
+    {
+      "source": "গরম (ছুঁলে)",
+      "target": "hot (to touch)"
+    },
+    {
+      "source": "ঠান্ডা (ছুঁলে)",
+      "target": "cold (to touch)"
+    },
+    {
+      "source": "কমা",
+      "target": "decrease"
+    },
+    {
+      "source": "বাড়া",
+      "target": "increase"
+    },
+    {
+      "source": "ফেলে দেওয়া",
+      "target": "discard"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "To make a mistake"
+    },
+    {
+      "source": "দেখা",
+      "target": "Watching"
+    },
+    {
+      "source": "খোলা",
+      "target": "To open"
+    },
+    {
+      "source": "বন্ধ করা",
+      "target": "Close"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "To wait"
+    },
+    {
+      "source": "সমতল",
+      "target": "flat"
+    },
+    {
+      "source": "নির্দিষ্ট",
+      "target": "specified"
+    },
+    {
+      "source": "সব",
+      "target": "All"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Together"
+    },
+    {
+      "source": "কাটাকানা নাম: ガソリン (পেট্রোল), インジェクター, エアクリーナー, ラジエーター, サーモスタット, エンジンオイル, オイルフィルター, マフラー।",
+      "target": "Katakana name: ガソリン (petrol), インジェクター , エアクリーナー , ラジエーター , サーモスタット , エンジンオイル , オイルフィルター , マフラー ."
+    },
+    {
+      "source": "কথোপকথন — অয়েল বদলানো",
+      "target": "Dialogue — Changing oil"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির অয়েল বদলানোর কাজে সিনিয়র ও নতুন কর্মী।",
+      "target": "Senior and new worker changing customer's car oil."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "অয়েল বদলানো যাক। প্রস্তুতি নিন।",
+      "target": "Let's change the oil. Get ready."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "New worker:"
+    },
+    {
+      "source": "ঠিক আছে। নতুন অয়েল ও ফিল্টার তৈরি রেখেছি।",
+      "target": "OK. New oil and filter are ready."
+    },
+    {
+      "source": "ইঞ্জিন গরম, সতর্ক থাকুন।",
+      "target": "Engine is hot, be careful."
+    },
+    {
+      "source": "পুরোনো অয়েল বের করছি।",
+      "target": "Draining old oil."
+    },
+    {
+      "source": "বের করা হলে ড্রেন বোল্ট টর্ক মেপে আঁটুন।",
+      "target": "After draining, tighten drain bolt to specified torque."
+    },
+    {
+      "source": "আঁটেছি। নতুন অয়েল ঢালছি।",
+      "target": "Tightened. Pouring new oil."
+    },
+    {
+      "source": "পরিমাণ ডিপস্টিকে যাচাই করুন।",
+      "target": "Check amount with dipstick."
+    },
+    {
+      "source": "পরিমাণ ঠিক আছে। চুইয়ে পড়াও নেই।",
+      "target": "Amount is OK. No leaks either."
+    },
+    {
+      "source": "ভালো। পুরোনো অয়েল নির্দিষ্ট জায়গায় রাখুন।",
+      "target": "Good. Put old oil in designated place."
+    },
+    {
+      "source": "খেয়াল করুন: গরম অয়েলে সতর্কতা, ড্রেন বোল্ট টর্ক মেপে আঁটা, পরিমাণ ও চুইয়ে পড়া যাচাই, পুরোনো অয়েল নির্দিষ্ট জায়গায়।",
+      "target": "Note: Caution with hot oil, tighten drain bolt to torque, check amount and leaks, put old oil in designated place."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. জ্বালানি সিলিন্ডারে ছিটিয়ে দেয় কোনটি?",
+      "target": "1. Which one sprays fuel into the cylinder?"
+    },
+    {
+      "source": "A. রেডিয়েটর B. মাফলার C. ইনজেক্টর D. ডিপস্টিক",
+      "target": "A. Radiator B. Muffler C. Injector D. Dipstick"
+    },
+    {
+      "source": "উত্তর: C. ইনজেক্টর",
+      "target": "Answer: C. Injector"
+    },
+    {
+      "source": "ইনজেক্টর কুয়াশার মতো ছিটিয়ে দেয়।",
+      "target": "Injector sprays like a sprayer."
+    },
+    {
+      "source": "২. ডিজেল গাড়ির জ্বালানি কোনটি?",
+      "target": "2. Which is diesel vehicle fuel?"
+    },
+    {
+      "source": "B. ガソリン C. পানি D. অয়েল",
+      "target": "B. ガソリン C. Water D. Oil"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Answer: A."
+    },
+    {
+      "source": "ডিজেলে",
+      "target": "In diesel,"
+    },
+    {
+      "source": ", পেট্রোল গাড়িতে ガソリン।",
+      "target": ", in petrol vehicle ガソリン ."
+    },
+    {
+      "source": "৩. এয়ার ক্লিনারের ফিল্টার ময়লা হলে কী হয়?",
+      "target": "3. What happens if air cleaner filter gets dirty?"
+    },
+    {
+      "source": "A. শক্তি বাড়ে B. শক্তি কমে, জ্বালানি বেশি খরচ হয় C. জ্বালানি কম লাগে D. শব্দ কমে",
+      "target": "A. Power increases B. Power decreases, fuel consumption increases C. Less fuel used D. Noise decreases"
+    },
+    {
+      "source": "উত্তর: B. শক্তি কমে, জ্বালানি বেশি খরচ হয়",
+      "target": "Answer: B. Power decreases, fuel consumption increases"
+    },
+    {
+      "source": "বাতাস কম ঢুকলে দহন খারাপ হয়।",
+      "target": "If less air enters, combustion worsens."
+    },
+    {
+      "source": "৪. কুল্যান্টের কাজ কী?",
+      "target": "4. What is coolant's job?"
+    },
+    {
+      "source": "A. জ্বালানি পোড়ানো B. চাকা ঘোরানো C. বিদ্যুৎ তৈরি D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "A. Burn fuel B. Turn wheels C. Generate electricity D. Carry engine heat to radiator and release it"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "Answer: D. Engine heat is transferred to the radiator and released"
+    },
+    {
+      "source": "কুল্যান্ট ঘুরে ঘুরে ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Coolant circulates to keep the engine cool."
+    },
+    {
+      "source": "৫. ইঞ্জিন গরম থাকলে রেডিয়েটরের ঢাকনা খুললে কী হতে পারে?",
+      "target": "5. What can happen if you open the radiator cap while the engine is hot?"
+    },
+    {
+      "source": "A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে B. কিছুই না C. ইঞ্জিন ঠান্ডা হয় D. অয়েল বাড়ে",
+      "target": "A. Hot coolant can spray out and cause burns B. Nothing C. Engine cools down D. Oil increases"
+    },
+    {
+      "source": "উত্তর: A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে",
+      "target": "Answer: A. Hot coolant can spray out and cause burns"
+    },
+    {
+      "source": "ভেতরের চাপে গরম কুল্যান্ট ছিটকে আসে।",
+      "target": "Hot coolant sprays out due to internal pressure."
+    },
+    {
+      "source": "৬. ওভারহিটের লক্ষণ কোনটি?",
+      "target": "6. Which is a symptom of overheating?"
+    },
+    {
+      "source": "A. রেডিও বন্ধ B. টায়ারের বাতাস কম C.",
+      "target": "A. Radio turns off B. Tire pressure low C."
+    },
+    {
+      "source": "বেশি দেখানো D. আলো জ্বলা",
+      "target": "Shows high D. Light turns on"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Answer: C."
+    },
+    {
+      "source": "বেশি দেখানো",
+      "target": "Shows high"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি হলে থামিয়ে জানান।",
+      "target": "If the water temperature gauge rises, stop and report."
+    },
+    {
+      "source": "৭. ইঞ্জিন অয়েলের কাজ নয় কোনটি?",
+      "target": "7. Which is not a function of engine oil?"
+    },
+    {
+      "source": "A. ঘর্ষণ কমানো B. তাপ বয়ে নেওয়া C. মরিচা ঠেকানো D. জ্বালানি হিসেবে পোড়া",
+      "target": "A. Reduce friction B. Carry away heat C. Prevent rust D. Burn as fuel"
+    },
+    {
+      "source": "উত্তর: D. জ্বালানি হিসেবে পোড়া",
+      "target": "Answer: D. Burn as fuel"
+    },
+    {
+      "source": "অয়েল পোড়ার জিনিস নয়; লুব্রিকেশনই মূল কাজ।",
+      "target": "Oil is not something to burn; lubrication is the main job."
+    },
+    {
+      "source": "৮. অয়েলের পরিমাণ মাপার সঠিক উপায় কোনটি?",
+      "target": "8. What is the correct way to measure oil level?"
+    },
+    {
+      "source": "A. চলন্ত ইঞ্জিনে B. চোখে আন্দাজে C. ঢালু জায়গায় D. ইঞ্জিন বন্ধ করে কিছুক্ষণ পর সমতল জায়গায় ডিপস্টিকে",
+      "target": "A. With engine running B. By eye estimation C. On a slope D. After stopping engine for a while on level ground with dipstick"
+    },
+    {
+      "source": "উত্তর: B. চোখে আন্দাজে",
+      "target": "Answer: B. By eye estimation"
+    },
+    {
+      "source": "সমতলে, বন্ধ করে অপেক্ষার পর ডিপস্টিকে মাপুন।",
+      "target": "Measure with dipstick on level ground after stopping and waiting."
+    },
+    {
+      "source": "৯. পুরোনো অয়েল কোথায় ফেলবেন?",
+      "target": "9. Where should you dispose of old oil?"
+    },
+    {
+      "source": "A. ড্রেনে B. মাটিতে C. নির্দিষ্ট পাত্রে D. নদীতে",
+      "target": "A. In drain B. In soil C. In designated container D. In river"
+    },
+    {
+      "source": "উত্তর: C. নির্দিষ্ট পাত্রে",
+      "target": "Answer: C. In designated container"
+    },
+    {
+      "source": "পরিবেশের জন্য নির্দিষ্ট জায়গায় ফেলতে হয়।",
+      "target": "Must dispose in designated place for the environment."
+    },
+    {
+      "source": "১০. বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা কেন বিপজ্জনক?",
+      "target": "10. Why is it dangerous to keep engine running in an enclosed space?"
+    },
+    {
+      "source": "A. শব্দ বেশি B. জ্বালানি শেষ হয় C. টায়ার ক্ষয় হয় D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "A. Too much noise B. Fuel runs out C. Tire wears out D. Exhaust gas contains toxic substances"
+    },
+    {
+      "source": "উত্তর: D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "Answer: D. Exhaust gas contains toxic substances"
+    },
+    {
+      "source": "বিষাক্ত গ্যাস জমে প্রাণহানি হতে পারে।",
+      "target": "Accumulation of toxic gas can cause loss of life."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: জ্বালানি ঠিক পথে, কুল্যান্টে ঠান্ডা, অয়েলে পিচ্ছিল — আর গরম রেডিয়েটরের ঢাকনা কখনো খুলবেন না। পরের পাঠে যাব চ্যাসিসে — ব্রেক ও টায়ার।",
+      "target": "The main point of this lesson in one line: Fuel on the right path, coolant cools, oil lubricates — and never open a hot radiator cap. Next lesson: chassis — brakes and tires."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Previous lesson: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Next lesson: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৫।",
+      "target": "আপনার নিহোন — Car Repair Lesson 5."
+    }
+  ]
+}

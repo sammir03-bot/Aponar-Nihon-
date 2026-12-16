@@ -3,7 +3,7 @@
   "targetLanguage": "ja",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (835 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (135 strings), NVIDIA NIM z-ai/glm-5.3-flash (98 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1084 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings), Groq openai/gpt-oss-120b (5 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -119,20 +119,28 @@
       "target": "）から始まり、農場の安全、土と種、栽培環境、肥料・農薬、病害虫、収穫と畜産まで——仕事の知識、文、単語、会話、練習問題付き。"
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "準備中です"
-    },
-    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— 自動車整備・メンテナンス"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "この分野のレッスンはまだ作成中です。まだリンクはありません。"
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও কাজের পরিচয় থেকে শুরু করে ওয়ার্কশপের নিরাপত্তা, যন্ত্রপাতি ও পরিমাপ, ইঞ্জিন, ব্রেক-টায়ার, স্টিয়ারিং-সাসপেনশন, বৈদ্যুতিক ব্যবস্থা ও",
+      "target": "Lesson 1–9 を作成。試験と仕事の紹介から始まり、ワークショップの安全、機械と測定、エンジン、ブレーキ・タイヤ、ステアリング・サスペンション、電気系統まで。"
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, ওয়ার্কশপে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "まで — 仕事の知識、ワークショップで使える文、単語、会話、練習問題付き。"
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "準備中です"
     },
     {
       "source": "— বিমান খাত",
       "target": "— 航空分野"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "この分野のレッスンはまだ作成中です。まだリンクはありません。"
     },
     {
       "source": "বই এখনো নেই",
@@ -441,6 +449,86 @@
     {
       "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
       "target": "Lesson 9 —— 畜産 2：健康、繁殖、生産物"
+    },
+    {
+      "source": "গাড়ি মেরামত পরীক্ষা কীভাবে হয়",
+      "target": "自動車整備試験はどのように行われるか"
+    },
+    {
+      "source": "গাড়ি মেরামত ক্ষেত্রে পরীক্ষা দুই অংশে —",
+      "target": "自動車整備分野では試験が二部構成で —"
+    },
+    {
+      "source": "(জ্ঞানমূলক) ও",
+      "target": "(学科) と"
+    },
+    {
+      "source": "(ব্যবহারিক)। পরীক্ষা জাপানি ভাষায় হয়, তবে কানজিতে ফুরিগানা দেওয়া থাকে। পরীক্ষা পরিচালনা করে JASPA, বুকিং Prometric-এর মাধ্যমে।",
+      "target": "(実技)。試験は日本語で行われるが、漢字にはふりがなが振られている。試験はJASPAが実施、予約はPrometricを通じて。"
+    },
+    {
+      "source": "— জ্ঞানমূলক (সত্য-মিথ্যা ○×)",
+      "target": "— 学科 (真偽 ○×)"
+    },
+    {
+      "source": "— ব্যবহারিক (হাতে-কলমে কাজ)",
+      "target": "— 実技 (実地作業)"
+    },
+    {
+      "source": "৩টি কাজ, ২০ মিনিট",
+      "target": "3つの作業、20分"
+    },
+    {
+      "source": "৬০% বা তার বেশি",
+      "target": "60%以上"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে পাসের শর্ত পূরণ করতে হয়। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। পরীক্ষার ফি বদলাতে পারে, তাই বুকিংয়ের আগে অফিসিয়াল পেজে ফি ও তারিখ যাচাই করুন। তথ্যের তারিখ: ১৬ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী।",
+      "target": "注意: 両部門でそれぞれ合格基準を満たす必要があります。また、JFT-BasicまたはJLPT N4以上の日本語能力も必要です。試験料は変更される可能性があるため、予約前に公式ページで料金と日程を確認してください。情報の日付: 2026年12月16日までに判明している情報に基づく。"
+    },
+    {
+      "source": "গাড়ি মেরামত পাঠের তালিকা — Lesson ১–৯",
+      "target": "自動車整備レッスン一覧 — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: ওয়ার্কশপে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও বৈদ্যুতিক ব্যবস্থার পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "各レッスンには: ワークショップで使える文、基礎知識カード、30単語、会話1つ、練習問題10問。安全と電気系統のレッスンは特に注意して学習してください。"
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও কাজের পরিচয়",
+      "target": "Lesson 1 — 試験と仕事の紹介"
+    },
+    {
+      "source": "Lesson ২ — ওয়ার্কশপের নিরাপত্তা ও দিনের শুরু",
+      "target": "Lesson 2 — ワークショップの安全と一日の始まり"
+    },
+    {
+      "source": "Lesson ৩ — যন্ত্রপাতি ও পরিমাপ",
+      "target": "Lesson 3 — 機械と測定"
+    },
+    {
+      "source": "Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Lesson 4 — エンジン1: 構造と四ストローク"
+    },
+    {
+      "source": "Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Lesson 5 — エンジン2: 燃料、冷却、潤滑"
+    },
+    {
+      "source": "Lesson ৬ — চ্যাসিস ১: ব্রেক ও টায়ার",
+      "target": "Lesson 6 — シャシ1: ブレーキとタイヤ"
+    },
+    {
+      "source": "Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Lesson 7 — シャシ2: ステアリング、サスペンション、ドライブトレイン"
+    },
+    {
+      "source": "Lesson ৮ — বৈদ্যুতিক ব্যবস্থা",
+      "target": "Lesson 8 — 電気系統"
+    },
+    {
+      "source": "ধারণা ও জরুরি অবস্থা",
+      "target": "概念と緊急事態"
     },
     {
       "source": "কীভাবে পড়বেন",

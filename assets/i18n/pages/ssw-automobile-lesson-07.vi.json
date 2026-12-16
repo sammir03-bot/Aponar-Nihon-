@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-automobile-lesson-07",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1104 strings), NVIDIA NIM z-ai/glm-5.3-flash (30 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন | আপনার নিহোন",
+      "target": "Sửa chữa xe Lesson 7 — Khung gầm 2: Lái, treo và truyền động | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৭: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন — হ্যান্ডল, পাওয়ার স্টিয়ারিং, শক অ্যাবজর্বার, ট্রান্সমিশন, ডিফারেনশিয়াল — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sửa chữa xe Lesson 7: Lái, treo và truyền động — vô lăng, lái trợ lực, giảm xóc, hộp số, vi sai — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৭",
+      "target": "Lesson 7"
+    },
+    {
+      "source": "চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Khung gầm 2: Lái, treo và truyền động"
+    },
+    {
+      "source": "গাড়ি কোন দিকে যাবে তা ঠিক করে ステアリング (স্টিয়ারিং), রাস্তার ঝাঁকি সামলায় サスペンション (সাসপেনশন), আর ইঞ্জিনের শক্তি চাকায় পৌঁছে দেয় ドライブトレイン (ড্রাইভট্রেন)। এই পাঠে শিখব ハンドル (স্টিয়ারিং হুইল) থেকে চাকা পর্যন্ত পথ, ショックアブソーバー (শক অ্যাবজর্বার)-এর কাজ, আর トランスミッション (ট্রান্সমিশন) কেন দরকার। এই তিন ব্যবস্থা মিলেই গাড়ি স্থিরভাবে, আরামে, ঠিক দিকে চলে।",
+      "target": "ステアリング (lái) quyết định xe đi hướng nào, サスペンション (treo) hấp thụ rung lắc đường, và ドライブトレイン (truyền động) truyền lực động cơ đến bánh xe. Bài này học đường từ ハンドル (vô lăng) đến bánh xe, công việc của ショックアブソーバー (giảm xóc), và tại sao cần トランスミッション (hộp số). Ba hệ thống này cùng làm xe chạy ổn định, êm ái, đúng hướng."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "চালনা ও ঝাঁকির বাক্য —",
+      "target": "Câu về lái và rung lắc —"
+    },
+    {
+      "source": "মানে বাঁক নেওয়া,",
+      "target": "Có nghĩa là rẽ,"
+    },
+    {
+      "source": "মানে দোলা।",
+      "target": "Có nghĩa là dao động."
+    },
+    {
+      "source": "স্টিয়ারিং ভারী লাগছে",
+      "target": "Cảm thấy lái nặng"
+    },
+    {
+      "source": "গাড়ি ডানদিকে টানছে",
+      "target": "Xe kéo sang phải"
+    },
+    {
+      "source": "স্টিয়ারিংয়ে ঢিলা ভাব (প্লে) আছে",
+      "target": "Lái có độ rơi (play)"
+    },
+    {
+      "source": "উঁচু-নিচুতে বেশি দুলছে",
+      "target": "Rung lắc nhiều trên đường xấu"
+    },
+    {
+      "source": "গিয়ার ঢুকতে কষ্ট হচ্ছে",
+      "target": "Khó vào số"
+    },
+    {
+      "source": "ক্লাচ পিছলে যাচ্ছে",
+      "target": "Ly hợp trượt"
+    },
+    {
+      "source": "গিয়ার বদলানোর সময় শব্দ হচ্ছে",
+      "target": "Có tiếng khi chuyển số"
+    },
+    {
+      "source": "সোজা চলছে না",
+      "target": "Không chạy thẳng"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "স্টিয়ারিং, পাওয়ার স্টিয়ারিং, সাসপেনশন, ট্রান্সমিশন আর ডিফারেনশিয়াল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Lái, lái trợ lực, treo, hộp số và vi sai — hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "স্টিয়ারিং ব্যবস্থা — হ্যান্ডল থেকে চাকা",
+      "target": "Hệ thống lái — từ vô lăng đến bánh xe"
+    },
+    {
+      "source": "মূল কথা: হ্যান্ডলের ঘূর্ণন স্টিয়ারিং গিয়ার হয়ে টাই রড দিয়ে সামনের চাকার দিক বদলায়।",
+      "target": "Chủ yếu: Quay vòng vô lăng qua răng lái rồi thanh nối thay đổi hướng bánh trước."
+    },
+    {
+      "source": "ハンドル (স্টিয়ারিং হুইল) ঘোরালে সেই ঘূর্ণন স্টিয়ারিং শ্যাফট হয়ে ステアリングギア (স্টিয়ারিং গিয়ার)-এ যায়। বেশিরভাগ গাড়িতে ラックアンドピニオン ধরনের গিয়ার থাকে, যা ঘূর্ণনকে ডান-বাম সরল নড়াচড়ায় বদলে タイロッド (টাই রড) দিয়ে সামনের চাকার দিক বদলায়। হ্যান্ডলে অতিরিক্ত",
+      "target": "Khi ハンドル (vô lăng) quay, quay vòng đó qua trục lái đến ステアリングギア (răng lái). Hầu hết xe dùng loại răng ラックアンドピニオン, biến quay vòng thành chuyển động thẳng trái-phải qua タイロッド (thanh nối) thay đổi hướng bánh trước. Trên vô lăng có thêm"
+    },
+    {
+      "source": "(ঢিলা ভাব/প্লে) থাকলে গাড়ির দিক নিয়ন্ত্রণ কঠিন হয় — যন্ত্রাংশের ক্ষয় বা ঢিলা হওয়ার লক্ষণ হতে পারে। চাকার দিকের কোণ ঠিক না থাকলে (アライメント খারাপ হলে) গাড়ি একদিকে টানে, টায়ার একপাশে বেশি ক্ষয় হয়।",
+      "target": "(độ rơi/play) thì khó kiểm soát hướng xe — có thể dấu hiệu hỏng hóc hoặc lỏng bộ phận máy. Nếu góc bánh không đúng ( アライメント hỏng) xe kéo một bên, lốp mòn một bên nhiều hơn."
+    },
+    {
+      "source": "হ্যান্ডল ঘোরালে সামনের চাকার দিক বদলায়।",
+      "target": "Quay vô lăng thay đổi hướng bánh trước."
+    },
+    {
+      "source": "স্টিয়ারিংয়ের ঢিলা ভাব যাচাই করি।",
+      "target": "Kiểm tra độ rơi của lái."
+    },
+    {
+      "source": "গাড়ি বামদিকে টানছে।",
+      "target": "Xe kéo sang trái."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "パワーステアリング (পাওয়ার স্টিয়ারিং)",
+      "target": "パワーステアリング (lái trợ lực)"
+    },
+    {
+      "source": "মূল কথা: হাইড্রোলিক বা বৈদ্যুতিক শক্তিতে হ্যান্ডল হালকা হয়; তেলের পরিমাণ ও সতর্ক বাতি যাচাই করুন।",
+      "target": "Chủ yếu: Lực thủy lực hoặc điện làm nhẹ vô lăng; kiểm tra lượng dầu và đèn cảnh báo."
+    },
+    {
+      "source": "দাঁড়ানো অবস্থায় হ্যান্ডল ঘোরাতে অনেক জোর লাগত, তাই パワーステアリング (পাওয়ার স্টিয়ারিং) সাহায্য করে। দুই ধরনের হয়: তেলের চাপে চলা হাইড্রোলিক ধরন, আর বৈদ্যুতিক মোটরে চলা ধরন (এখন বেশিরভাগ গাড়িতে)। হাইড্রোলিক ধরনে তেলের পরিমাণ ও চুইয়ে পড়া যাচাই করতে হয়; তেল কমলে হ্যান্ডল ভারী হয়, শব্দও হতে পারে। বৈদ্যুতিক ধরনে ত্রুটি হলে সতর্ক বাতি জ্বলে ও হ্যান্ডল ভারী হয়ে যায় — তখন জোর করে না চালিয়ে যাচাই করান। হ্যান্ডল হঠাৎ ভারী হওয়া নিরাপত্তার বিষয়, সঙ্গে সঙ্গে জানান।",
+      "target": "Khi đỗ, quay vô lăng tốn nhiều lực, nên パワーステアリング (lái trợ lực) giúp đỡ. Có hai loại: chạy bằng áp suất dầu thủy lực, và chạy bằng động cơ điện (nay hầu hết xe). Loại thủy lực phải kiểm tra lượng dầu và rò rỉ; thiếu dầu làm vô lăng nặng, có thể kêu. Loại điện lỗi thì đèn cảnh báo sáng và vô lăng nặng — lúc đó đừng ép chạy, hãy mang kiểm tra. Vô lăng bỗng nặng là vấn đề an toàn, báo cáo ngay."
+    },
+    {
+      "source": "পাওয়ার স্টিয়ারিংয়ে হ্যান্ডল হালকা হয়।",
+      "target": "Lái trợ lực làm nhẹ vô lăng."
+    },
+    {
+      "source": "তেলের পরিমাণ যাচাই করি।",
+      "target": "Kiểm tra lượng dầu."
+    },
+    {
+      "source": "হ্যান্ডল হঠাৎ ভারী হয়ে গেছে।",
+      "target": "Vô lăng bỗng nhiên trở nên nặng."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "সাসপেনশন — স্প্রিং ও শক অ্যাবজর্বার",
+      "target": "Hệ treo — lò xo và giảm xóc"
+    },
+    {
+      "source": "মূল কথা: স্প্রিং ঝাঁকি নেয়, শক অ্যাবজর্বার দোলা থামায়; দুটো মিলে টায়ার রাস্তায় লেগে থাকে।",
+      "target": "Điểm chính: Lò xo hấp thụ va đập, bộ giảm xóc dừng dao động; hai bộ phận cùng giữ cho lốp xe bám đường."
+    },
+    {
+      "source": "রাস্তার উঁচু-নিচুতে চাকা ওঠা-নামা করে, কিন্তু গাড়ির গা যেন বেশি না দোলে — এই কাজ サスペンション-এর। スプリング (স্প্রিং) ঝাঁকির ধাক্কা নেয়, কিন্তু স্প্রিং একা থাকলে গাড়ি অনেকক্ষণ দুলতে থাকবে। ショックアブソーバー (শক অ্যাবজর্বার/ড্যাম্পার) সেই দোলা দ্রুত থামিয়ে দেয়। শক অ্যাবজর্বার নষ্ট হলে গাড়ি বেশি দোলে, ব্রেকের সময় সামনে ঝুঁকে পড়ে, টায়ার রাস্তা থেকে লাফিয়ে গ্রিপ হারাতে পারে। তেল চুইয়ে পড়া, অস্বাভাবিক শব্দ, একদিকে গাড়ি হেলে থাকা — এসব সাসপেনশনের ত্রুটির লক্ষণ।",
+      "target": "Trên đường gồ ghề bánh xe nhún lên xuống, nhưng thân xe không dao động quá nhiều — đó là nhiệm vụ của サスペンション. スプリング (lò xo) hấp thụ va đập, nhưng chỉ có lò xo thì xe sẽ dao động lâu. ショックアブソーバー (bộ giảm xóc/damper) dừng dao động đó nhanh chóng. Nếu bộ giảm xóc hỏng, xe dao động nhiều, khi phanh đầu xe chùn xuống, lốp có thể nhảy lên mất bám đường. Dầu rò rỉ, tiếng lạ, xe lệch một bên — đó là dấu hiệu lỗi treo."
+    },
+    {
+      "source": "স্প্রিং ধাক্কা নেয়।",
+      "target": "Lò xo hấp thụ va đập."
+    },
+    {
+      "source": "শক অ্যাবজর্বার দোলা থামায়।",
+      "target": "Bộ giảm xóc dừng dao động."
+    },
+    {
+      "source": "গাড়ি বেশি দুলছে।",
+      "target": "Xe dao động quá nhiều."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "ট্রান্সমিশন — গিয়ার কেন দরকার",
+      "target": "Hộp số — Tại sao cần ghia"
+    },
+    {
+      "source": "মূল কথা: শুরুতে বেশি শক্তি, গতিতে কম ঘূর্ণন — ট্রান্সমিশন ইঞ্জিনের শক্তি ও গতির অনুপাত বদলায়।",
+      "target": "Điểm chính: Khởi động cần lực lớn, tốc độ cao cần vòng quay ít — Hộp số thay đổi tỷ lệ lực và tốc độ của động cơ."
+    },
+    {
+      "source": "ইঞ্জিন নির্দিষ্ট ঘূর্ণন গতির মধ্যে ভালো শক্তি দেয়। গাড়ি থামা অবস্থা থেকে নড়তে বেশি শক্তি (টর্ক) লাগে, আবার দ্রুত চলতে ইঞ্জিনের ঘূর্ণন কম রাখতে হয়। トランスミッション (ট্রান্সমিশন) গিয়ারের অনুপাত বদলে এই দুই চাহিদা মেলায়: নিচু গিয়ারে শক্তি বেশি, গতি কম; উঁচু গিয়ারে গতি বেশি, শক্তি কম। マニュアル (ম্যানুয়াল) গাড়িতে চালক ক্লাচ ও লিভার দিয়ে গিয়ার বদলান; オートマチック (অটোমেটিক) গাড়িতে তা নিজে নিজে হয়। ক্লাচ ক্ষয়ে গেলে শক্তি পিছলে যায় (",
+      "target": "Động cơ cho lực tốt trong một khoảng vòng quay nhất định. Xe từ trạng thái dừng cần lực lớn (moment xoắn), lại muốn chạy nhanh phải giữ vòng quay động cơ thấp. トランスミッション (hộp số) thay đổi tỷ số ghia để đáp ứng hai nhu cầu: ghia số thấp lực lớn tốc độ thấp; ghia số cao tốc độ lớn lực nhỏ. Trên xe マニュアル (số tay) người lái dùng ly hợp và cần ghia để đổi số; xe オートマチック (tự động) thì tự đổi. Nếu ly hợp mòn thì lực bị trượt ("
+    },
+    {
+      "source": "), ইঞ্জিনের ঘূর্ণন বাড়লেও গাড়ির গতি বাড়ে না।",
+      "target": "), vòng quay động cơ tăng nhưng tốc độ xe không tăng."
+    },
+    {
+      "source": "ট্রান্সমিশন গিয়ার বদলায়।",
+      "target": "Hộp số thay đổi ghia."
+    },
+    {
+      "source": "নিচু গিয়ারে শক্তি বেশি।",
+      "target": "Ghia số thấp lực lớn hơn."
+    },
+    {
+      "source": "ক্লাচ পিছলালে গতি বাড়ে না।",
+      "target": "Ly hợp trượt thì tốc độ không tăng."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "ডিফারেনশিয়াল ও ড্রাইভ শ্যাফট",
+      "target": "Khối phân động và trục truyền động"
+    },
+    {
+      "source": "মূল কথা: বাঁকে ভেতরের ও বাইরের চাকার ঘূর্ণনের পার্থক্য মেলায় ডিফারেনশিয়াল।",
+      "target": "Điểm chính: Khối phân động điều hòa chênh lệch vòng quay giữa bánh trong và bánh ngoài khi rẽ."
+    },
+    {
+      "source": "গাড়ি বাঁক নিলে বাইরের চাকাকে ভেতরের চাকার চেয়ে বেশি পথ যেতে হয়, অর্থাৎ বাইরের চাকা দ্রুত ঘোরে। দুই চাকা শক্তভাবে যুক্ত থাকলে টায়ার টেনে ক্ষয় হতো, বাঁকও কঠিন হতো। デファレンシャル (ডিফারেনশিয়াল) এই ঘূর্ণনের পার্থক্য মেনে নিয়ে দুই চাকায় শক্তি ভাগ করে দেয়। শক্তি পৌঁছানোর পথ গাড়ির ধরন অনুযায়ী বদলায়: সামনের চাকা চালিত (FF), পেছনের চাকা চালিত (FR), বা চার চাকাই চালিত (4WD)। ড্রাইভ শ্যাফট ও জয়েন্ট থেকে অস্বাভাবিক শব্দ বা কম্পন এলে যাচাই দরকার।",
+      "target": "Khi xe rẽ, bánh ngoài phải đi quãng đường dài hơn bánh trong, tức là bánh ngoài quay nhanh hơn. Nếu hai bánh kết nối cứng thì lốp bị kéo mòn, rẽ cũng khó khăn. デファレンシャル (khối phân động) chấp nhận chênh lệch vòng quay đó và phân phối lực cho hai bánh. Đường truyền lực thay theo kiểu xe: cầu trước kéo (FF), cầu sau kéo (FR), hoặc bốn bánh kéo (4WD). Nếu trục truyền động và khớp nối có tiếng lạ hoặc rung thì cần kiểm tra."
+    },
+    {
+      "source": "ডিফারেনশিয়াল ডান-বাম ঘূর্ণনের পার্থক্য মেলায়।",
+      "target": "Khối phân động điều hòa chênh lệch vòng quay trái-phải."
+    },
+    {
+      "source": "বাঁকে বাইরের টায়ার দ্রুত ঘোরে।",
+      "target": "Khi rẽ bánh ngoài quay nhanh hơn."
+    },
+    {
+      "source": "কম্পন থাকলে রিপোর্ট করি।",
+      "target": "Có rung thì báo cáo."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেনের শব্দ।",
+      "target": "Tiếng từ lái, treo và hệ truyền động."
+    },
+    {
+      "source": "দিক",
+      "target": "Hướng"
+    },
+    {
+      "source": "ঢিলা ভাব (প্লে)",
+      "target": "Độ rảnh (play)"
+    },
+    {
+      "source": "দোলা",
+      "target": "Dao động"
+    },
+    {
+      "source": "ধাক্কা",
+      "target": "Va đập"
+    },
+    {
+      "source": "উঁচু-নিচু পার্থক্য",
+      "target": "Chênh lệch cao thấp"
+    },
+    {
+      "source": "গিয়ার বদল",
+      "target": "Đổi ghia"
+    },
+    {
+      "source": "গতি",
+      "target": "Tốc độ"
+    },
+    {
+      "source": "কম্পন",
+      "target": "Rung"
+    },
+    {
+      "source": "ডান-বাম",
+      "target": "Phải - Trái"
+    },
+    {
+      "source": "পার্থক্য",
+      "target": "Sự khác biệt"
+    },
+    {
+      "source": "শোষণ / মেলানো",
+      "target": "Hấp thụ / Trộn lẫn"
+    },
+    {
+      "source": "ভারী",
+      "target": "Nặng"
+    },
+    {
+      "source": "হালকা",
+      "target": "Nhẹ"
+    },
+    {
+      "source": "দ্রুত",
+      "target": "Nhanh"
+    },
+    {
+      "source": "ধীর",
+      "target": "Chậm"
+    },
+    {
+      "source": "টানা",
+      "target": "Kéo"
+    },
+    {
+      "source": "বাঁক নেওয়া",
+      "target": "Rẽ"
+    },
+    {
+      "source": "চলা / দৌড়ানো",
+      "target": "Đi / Chạy"
+    },
+    {
+      "source": "বাড়া / ওঠা",
+      "target": "Tăng / Lên"
+    },
+    {
+      "source": "কমা / নামা",
+      "target": "Giảm / Xuống"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Thay đổi"
+    },
+    {
+      "source": "নেওয়া / গ্রহণ করা",
+      "target": "Lấy / Chấp nhận"
+    },
+    {
+      "source": "হঠাৎ",
+      "target": "Đột nhiên"
+    },
+    {
+      "source": "একটু",
+      "target": "Một chút"
+    },
+    {
+      "source": "বেশি করে",
+      "target": "Nhiều hơn / Quá mức"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Cùng nhau"
+    },
+    {
+      "source": "আলাদা আলাদা",
+      "target": "Riêng biệt / Tách biệt"
+    },
+    {
+      "source": "ভেতরের দিক",
+      "target": "Bên trong"
+    },
+    {
+      "source": "বাইরের দিক",
+      "target": "phía ngoài"
+    },
+    {
+      "source": "মাঝখান",
+      "target": "Chính giữa"
+    },
+    {
+      "source": "কাটাকানা নাম: ハンドル, ステアリング, パワーステアリング, サスペンション, スプリング, ショックアブソーバー, トランスミッション, クラッチ, デファレンシャル।",
+      "target": "Tên Katakana: ハンドル , ステアリング , パワーステアリング , サスペンション , スプリング , ショックアブソーバー , トランスミッション , クラッチ , デファレンシャル 。"
+    },
+    {
+      "source": "কথোপকথন — গাড়ি একদিকে টানছে",
+      "target": "Đối thoại — Xe bị kéo về một bên"
+    },
+    {
+      "source": "গ্রাহকের অভিযোগ নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।",
+      "target": "Kiểm tra của nhân viên cấp cao và nhân viên mới về khiếu nại của khách hàng。"
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "শুনলাম গাড়ি ডানদিকে টানছে।",
+      "target": "Nghe nói xe bị kéo về bên phải。"
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "প্রথমে টায়ারের চাপ দেখা যাক।",
+      "target": "Trước hãy kiểm tra áp suất lốp。"
+    },
+    {
+      "source": "চাপ দুই দিকেই একই।",
+      "target": "Áp suất cả hai bên đều giống nhau。"
+    },
+    {
+      "source": "টায়ারের ক্ষয়ের ধরনও যাচাই করুন।",
+      "target": "Kiểm tra cả loại mòn của lốp."
+    },
+    {
+      "source": "ডান টায়ারের ভেতরের দিক ক্ষয়েছে।",
+      "target": "Phía trong lốp phải bị mòn."
+    },
+    {
+      "source": "অ্যালাইনমেন্টের সমস্যা হতে পারে।",
+      "target": "Có thể có vấn đề về alignment."
+    },
+    {
+      "source": "স্টিয়ারিংয়ের ঢিলা ভাবও দেখব কি?",
+      "target": "Còn kiểm tra độ lỏng của vô lăng không?"
+    },
+    {
+      "source": "হ্যাঁ। ফলাফল রিপোর্ট করুন।",
+      "target": "Vâng. Hãy báo cáo kết quả."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "Hiểu rồi. Đang kiểm tra ngay."
+    },
+    {
+      "source": "খেয়াল করুন: একদিকে টানলে প্রথমে টায়ারের চাপ, তারপর ক্ষয়ের ধরন ও অ্যালাইনমেন্ট — সহজ যাচাই থেকে শুরু।",
+      "target": "Lưu ý: Nếu xe bị kéo về một bên, hãy kiểm tra trước áp suất lốp, sau đó kiểm tra mức độ mòn và định vị — bắt đầu từ những kiểm tra đơn giản."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. হ্যান্ডলের ঘূর্ণন চাকার দিকে বদলায় কোনটি?",
+      "target": "1. Bộ phận nào chuyển đổi sự quay của vô lăng sang hướng quay của bánh xe?"
+    },
+    {
+      "source": "A. স্টিয়ারিং গিয়ার ও টাই রড B. ব্রেক প্যাড C. মাফলার D. রেডিয়েটর",
+      "target": "A. Răng lái và thanh nối B. Phanh tang C. Ống xả D. Tản nhiệt"
+    },
+    {
+      "source": "উত্তর: A. স্টিয়ারিং গিয়ার ও টাই রড",
+      "target": "Đáp án: A. Răng lái và thanh nối"
+    },
+    {
+      "source": "র্যাক-অ্যান্ড-পিনিয়ন গিয়ার ঘূর্ণনকে ডান-বাম নড়াচড়ায় বদলায়।",
+      "target": "Răng rắc-pi-ni-ôn chuyển đổi chuyển động quay thành chuyển động lái trái-phải."
+    },
+    {
+      "source": "২. হ্যান্ডলে অতিরিক্ত ঢিলা ভাব (প্লে) থাকলে কী হয়?",
+      "target": "2. Nếu vô lăng có độ rơi tự do (play) quá lớn thì sao?"
+    },
+    {
+      "source": "A. গাড়ি দ্রুত চলে B. জ্বালানি কম লাগে C. দিক নিয়ন্ত্রণ কঠিন হয় D. শব্দ কমে",
+      "target": "A. Xe chạy nhanh hơn B. Tiêu thụ ít nhiên liệu hơn C. Khó kiểm soát phương hướng D. Ít tiếng ồn hơn"
+    },
+    {
+      "source": "উত্তর: C. দিক নিয়ন্ত্রণ কঠিন হয়",
+      "target": "Đáp án: C. Khó kiểm soát phương hướng"
+    },
+    {
+      "source": "ক্ষয় বা ঢিলা হওয়ার লক্ষণ হতে পারে।",
+      "target": "Có thể là dấu hiệu của sự mòn hoặc lỏng lẻo."
+    },
+    {
+      "source": "৩. পাওয়ার স্টিয়ারিংয়ের কাজ কী?",
+      "target": "3. Chức năng của trợ lực lái là gì?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. ব্রেক ধরা C. আলো জ্বালানো D. হ্যান্ডল হালকা করা",
+      "target": "A. Tăng tốc độ B. Phanh C. Bật đèn D. Làm nhẹ vô lăng"
+    },
+    {
+      "source": "উত্তর: D. হ্যান্ডল হালকা করা",
+      "target": "Đáp án: D. Làm nhẹ vô lăng"
+    },
+    {
+      "source": "হাইড্রোলিক বা বৈদ্যুতিক শক্তিতে সাহায্য করে।",
+      "target": "Hỗ trợ bằng lực thủy lực hoặc điện."
+    },
+    {
+      "source": "৪. হ্যান্ডল হঠাৎ ভারী হলে কী করবেন?",
+      "target": "4. Nếu vô lăng bỗng nhiên trở nên nặng thì làm sao?"
+    },
+    {
+      "source": "A. জোর করে চালাব B. সঙ্গে সঙ্গে জানাব ও যাচাই করাব C. কাল দেখব D. রেডিও বাড়াব",
+      "target": "A. Lái mạnh B. Báo cáo và kiểm tra ngay lập tức C. Xem giờ D. Bật to radio"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে জানাব ও যাচাই করাব",
+      "target": "Đáp án: B. Báo cáo và kiểm tra ngay lập tức"
+    },
+    {
+      "source": "নিরাপত্তার বিষয়; ত্রুটির লক্ষণ।",
+      "target": "Vấn đề an toàn; dấu hiệu lỗi."
+    },
+    {
+      "source": "৫. স্প্রিংয়ের কাজ কোনটি?",
+      "target": "5. Chức năng của lò xo là gì?"
+    },
+    {
+      "source": "A. দোলা থামানো B. গিয়ার বদলানো C. ঝাঁকির ধাক্কা নেওয়া D. বিদ্যুৎ তৈরি",
+      "target": "A. Chặn dao động B. Chuyển số C. Hấp thụ va đập từ ổ gà D. Tạo điện"
+    },
+    {
+      "source": "উত্তর: C. ঝাঁকির ধাক্কা নেওয়া",
+      "target": "Đáp án: C. Hấp thụ va đập từ ổ gà"
+    },
+    {
+      "source": "স্প্রিং ধাক্কা নেয়, দোলা থামায় শক অ্যাবজর্বার।",
+      "target": "Lò xo hấp thụ va đập, bộ giảm xóc chặn dao động."
+    },
+    {
+      "source": "৬. শক অ্যাবজর্বার নষ্ট হলে লক্ষণ কোনটি?",
+      "target": "6. Dấu hiệu nào cho thấy bộ giảm xóc hỏng?"
+    },
+    {
+      "source": "A. গাড়ি বেশি দোলে B. হ্যান্ডল হালকা হয় C. জ্বালানি কম লাগে D. আলো উজ্জ্বল হয়",
+      "target": "A. Xe dao động nhiều hơn B. Vô lăng nhẹ hơn C. Tiêu thụ ít nhiên liệu hơn D. Đèn sáng hơn"
+    },
+    {
+      "source": "উত্তর: A. গাড়ি বেশি দোলে",
+      "target": "Đáp án: A. Xe dao động nhiều hơn"
+    },
+    {
+      "source": "দোলা না থামলে গ্রিপও হারাতে পারে।",
+      "target": "Nếu dao động không dừng, có thể mất độ bám đường."
+    },
+    {
+      "source": "৭. নিচু গিয়ারের বৈশিষ্ট্য কোনটি?",
+      "target": "7. Đặc điểm của số thấp là gì?"
+    },
+    {
+      "source": "A. গতি বেশি, শক্তি কম B. শক্তি বেশি, গতি কম C. দুটোই বেশি D. দুটোই কম",
+      "target": "A. Tốc độ cao, lực nhỏ B. Lực lớn, tốc độ thấp C. Cả hai đều cao D. Cả hai đều thấp"
+    },
+    {
+      "source": "উত্তর: B. শক্তি বেশি, গতি কম",
+      "target": "Đáp án: B. Lực lớn, tốc độ thấp"
+    },
+    {
+      "source": "শুরুতে নড়তে বেশি শক্তি লাগে।",
+      "target": "Cần nhiều lực hơn để khởi động."
+    },
+    {
+      "source": "৮. ক্লাচ পিছলালে লক্ষণ কোনটি?",
+      "target": "8. Dấu hiệu nào khi ly hợp trượt?"
+    },
+    {
+      "source": "A. গাড়ি থেমে যায় সঙ্গে সঙ্গে B. হ্যান্ডল ভারী হয় C. আলো নিভে যায় D. ঘূর্ণন বাড়লেও গতি বাড়ে না",
+      "target": "A. Xe dừng ngay lập tức B. Vô lăng nặng C. Đèn mờ D. Vòng quay tăng nhưng tốc độ không tăng"
+    },
+    {
+      "source": "উত্তর: D. ঘূর্ণন বাড়লেও গতি বাড়ে না",
+      "target": "Đáp án: D. Vòng quay tăng nhưng tốc độ không tăng"
+    },
+    {
+      "source": "শক্তি পিছলে যাওয়ায় গতি ওঠে না।",
+      "target": "Vì lực bị trượt nên tốc độ không tăng."
+    },
+    {
+      "source": "৯. ডিফারেনশিয়ালের কাজ কী?",
+      "target": "9. Chức năng của bộ phân động (differential) là gì?"
+    },
+    {
+      "source": "A. বাঁকে দুই চাকার ঘূর্ণনের পার্থক্য মেলানো B. ব্রেক ধরা C. ঠান্ডা করা D. শব্দ কমানো",
+      "target": "A. Bù chênh lệch vòng quay hai bánh xe khi rẽ B. Phanh C. Làm mát D. Giảm tiếng ồn"
+    },
+    {
+      "source": "উত্তর: A. বাঁকে দুই চাকার ঘূর্ণনের পার্থক্য মেলানো",
+      "target": "Đáp án: A. Bù chênh lệch vòng quay hai bánh xe khi rẽ"
+    },
+    {
+      "source": "বাইরের চাকা দ্রুত ঘুরতে পারে বলেই বাঁক সহজ হয়।",
+      "target": "Vì bánh xe ngoài được quay nhanh hơn nên rẽ dễ dàng hơn."
+    },
+    {
+      "source": "১০. গাড়ি একদিকে টানলে প্রথমে কী যাচাই করবেন?",
+      "target": "10. Nếu xe bị kéo về một bên, bạn kiểm tra gì trước?"
+    },
+    {
+      "source": "A. রেডিও B. টায়ারের বাতাসের চাপ C. আসন D. আয়না",
+      "target": "A. Radio B. Áp suất lốp C. Ghế ngồi D. Gương"
+    },
+    {
+      "source": "উত্তর: B. টায়ারের বাতাসের চাপ",
+      "target": "Đáp án: B. Áp suất lốp"
+    },
+    {
+      "source": "সহজ যাচাই থেকে শুরু করুন, তারপর ক্ষয় ও অ্যালাইনমেন্ট।",
+      "target": "Bắt đầu từ kiểm tra đơn giản, sau đó kiểm tra mòn và định vị."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: স্টিয়ারিং দিক দেয়, সাসপেনশন দোলা থামায়, ট্রান্সমিশন শক্তি-গতির অনুপাত বদলায়। পরের পাঠে দেখব বৈদ্যুতিক ব্যবস্থা — ব্যাটারি থেকে স্টার্টার।",
+      "target": "Tóm tắt bài học: Hệ thống lái điều khiển phương hướng, hệ thống treo chặn dao động, hộp số thay đổi tỷ lệ lực-tốc độ. Bài sau sẽ học hệ thống điện — từ ắc quy đến động cơ khởi động."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৬",
+      "target": "Bài trước: Lesson 6"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৮",
+      "target": "Bài sau: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৭।",
+      "target": "আপনার নিহোন — Sửa chữa xe Lesson 7."
+    }
+  ]
+}

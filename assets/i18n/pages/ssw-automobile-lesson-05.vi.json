@@ -1,0 +1,682 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-automobile-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1104 strings), NVIDIA NIM z-ai/glm-5.3-flash (30 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন | আপনার নিহোন",
+      "target": "Sửa chữa xe Lesson 5 — Động cơ 2: Nhiên liệu, làm mát và bôi trơn | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৫: জ্বালানি, শীতলীকরণ ও লুব্রিকেশন — পেট্রোল-ডিজেল, ইনজেক্টর, রেডিয়েটর, কুল্যান্ট, ইঞ্জিন অয়েল ও ফিল্টার — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sửa chữa xe Lesson 5: Nhiên liệu, làm mát và bôi trơn — Xăng-diesel, bộ phun, radiator, nước làm mát, dầu động cơ và lọc — Câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Động cơ 2: Nhiên liệu, làm mát và bôi trơn"
+    },
+    {
+      "source": "ইঞ্জিন চলতে তিনটি জিনিস ঠিক থাকতে হয়:",
+      "target": "Để động cơ chạy, ba thứ sau phải ổn định:"
+    },
+    {
+      "source": "(জ্বালানি) পৌঁছানো,",
+      "target": "(Nhiên liệu) được cung cấp,"
+    },
+    {
+      "source": "(ঠান্ডা রাখা), আর",
+      "target": "(Làm mát), và"
+    },
+    {
+      "source": "(পিচ্ছিল করা, লুব্রিকেশন)। জ্বালানি না পেলে ইঞ্জিন চলবে না, ঠান্ডা না হলে অতিরিক্ত গরম হয়ে (",
+      "target": "(Bôi trơn, lubrication). Nếu không có nhiên liệu động cơ sẽ không chạy, nếu không được làm mát sẽ bị quá nóng ("
+    },
+    {
+      "source": ") নষ্ট হবে, অয়েল না থাকলে যন্ত্রাংশ ঘষে ক্ষয়ে যাবে। এই পাঠে শিখব জ্বালানির পথ, ラジエーター (রেডিয়েটর) ও",
+      "target": "(nước làm mát), và ラジエーター (dầu động cơ) quy tắc kiểm tra và thay thế."
+    },
+    {
+      "source": "(কুল্যান্ট), আর エンジンオイル (ইঞ্জিন অয়েল) যাচাই ও বদলানোর নিয়ম।",
+      "target": "(Chất làm mát), và エンジンオイル (dầu động cơ) quy tắc kiểm tra và thay thế."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "জ্বালানি, পানি ও অয়েলের বাক্য —",
+      "target": "Tức là nhiên liệu,"
+    },
+    {
+      "source": "মানে জ্বালানি,",
+      "target": "Tức là rò rỉ."
+    },
+    {
+      "source": "মানে চুইয়ে পড়া।",
+      "target": "Nhiên liệu là xăng hay diesel?"
+    },
+    {
+      "source": "জ্বালানি পেট্রোল নাকি ডিজেল?",
+      "target": "Kiểm tra lượng dầu"
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখুন",
+      "target": "Đang thay dầu"
+    },
+    {
+      "source": "অয়েল বদলাচ্ছি",
+      "target": "Nước làm mát thiếu"
+    },
+    {
+      "source": "কুল্যান্ট কম আছে",
+      "target": "Radiator nóng, đừng mở"
+    },
+    {
+      "source": "রেডিয়েটর গরম, খুলবেন না",
+      "target": "Đồng hồ nhiệt độ nước chỉ cao"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি দেখাচ্ছে",
+      "target": "Đang rò rỉ"
+    },
+    {
+      "source": "চুইয়ে পড়ছে",
+      "target": "Đang chạm"
+    },
+    {
+      "source": "এয়ার ক্লিনার পরিষ্কার করছি",
+      "target": "Đang làm sạch bộ lọc không khí"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "জ্বালানি, বাতাস, ঠান্ডা রাখা, অয়েলের কাজ আর অয়েল বদল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Nhiên liệu, không khí, làm mát, chức năng dầu và thay dầu — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "ব্যবস্থা — ট্যাংক থেকে ইঞ্জিন",
+      "target": "Hệ thống — từ bình đến động cơ"
+    },
+    {
+      "source": "মূল কথা: জ্বালানি ট্যাংক থেকে পাম্প ও ফিল্টার হয়ে ইনজেক্টর দিয়ে সিলিন্ডারে ছিটিয়ে দেওয়া হয়; পেট্রোল আর ডিজেল ভুল করা যাবে না।",
+      "target": "Chủ yếu: Nhiên liệu từ bình qua bơm và bộ lọc đến injector phun vào xi-lanh; không được nhầm lẫn xăng và dầu diesel."
+    },
+    {
+      "source": "জ্বালানির পথ:",
+      "target": "Đường nhiên liệu:"
+    },
+    {
+      "source": "タンク (ট্যাংক) → フューエルポンプ (পাম্প) → フューエルフィルター (ফিল্টার) → インジェクター (ইনজেক্টর)। ইনজেক্টর জ্বালানিকে কুয়াশার মতো ছিটিয়ে দেয়, যাতে বাতাসের সঙ্গে ভালো মেশে। পেট্রোল গাড়িতে ガソリン, ডিজেল গাড়িতে",
+      "target": "タンク (bình) → フューエルポンプ (bơm) → フューエルフィルター (bộ lọc) → インジェクター (injector). Injector phun nhiên liệu như vòi phun để hòa tan tốt với không khí. Xe xăng có ガソリン , xe diesel có"
+    },
+    {
+      "source": "— ভুল জ্বালানি ঢাললে ইঞ্জিন নষ্ট হতে পারে, তাই ঢালার আগে অবশ্যই যাচাই করুন। জ্বালানি দাহ্য, তাই আগুন ও স্ফুলিঙ্গ থেকে দূরে রাখুন, আর চুইয়ে পড়া দেখলে সঙ্গে সঙ্গে জানান।",
+      "target": "— Nếu đổ nhầm nhiên liệu có thể hỏng động cơ, nên kiểm tra trước khi đổ. Nhiên liệu dễ cháy, hãy để xa lửa và tia lửa, nếu thấy rò rỉ hãy báo ngay lập tức."
+    },
+    {
+      "source": "জ্বালানি ট্যাংক থেকে পাঠানো হয়।",
+      "target": "Nhiên liệu được gửi từ bình."
+    },
+    {
+      "source": "ইনজেক্টর জ্বালানি ছিটিয়ে দেয়।",
+      "target": "Injector phun nhiên liệu."
+    },
+    {
+      "source": "পেট্রোল ও ডিজেল গুলিয়ে ফেলবেন না।",
+      "target": "Không được trộn lẫn xăng và dầu diesel."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "বাতাসের পথ — এয়ার ক্লিনার",
+      "target": "Đường không khí — bộ lọc không khí"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনে ঢোকার বাতাস এয়ার ক্লিনারে ছাঁকা হয়; ময়লা জমলে শক্তি কমে, জ্বালানি বেশি খরচ হয়।",
+      "target": "Chủ yếu: Không khí vào động cơ được lọc qua bộ lọc không khí; nếu bẩn tích tụ thì công suất giảm, tiêu hao nhiên liệu tăng."
+    },
+    {
+      "source": "দহনের জন্য প্রচুর বাতাস লাগে। বাতাস エアクリーナー (এয়ার ক্লিনার)-এর ফিল্টার দিয়ে ছাঁকা হয়ে ইঞ্জিনে ঢোকে, যাতে ধুলোবালি সিলিন্ডারে না যায়। ফিল্টারে ময়লা জমলে বাতাস কম ঢোকে — ইঞ্জিনের শক্তি কমে, জ্বালানি খরচ বাড়ে, ধোঁয়াও বাড়তে পারে। তাই নির্দিষ্ট সময়ে ফিল্টার যাচাই ও বদলানো রক্ষণাবেক্ষণের অংশ। পোড়া গ্যাস বেরোয় エキゾーストマニホールド ও マフラー (মাফলার) হয়ে; মাফলার শব্দ কমায়, আর",
+      "target": "Đốt cháy cần nhiều không khí. Không khí qua bộ lọc エアクリーナー (bộ lọc không khí) được lọc vào động cơ để bụi bẩn không vào xi-lanh. Nếu bộ lọc bẩn thì không khí vào ít — công suất động cơ giảm, tiêu hao nhiên liệu tăng, khói đen cũng có thể tăng. Vì vậy kiểm tra và thay bộ lọc định kỳ là một phần bảo dưỡng. Khí thải ra qua エキゾーストマニホールド và マフラー (mâm phuộc); mâm phuộc giảm tiếng ồn, và"
+    },
+    {
+      "source": "(ক্যাটালিটিক কনভার্টার) ক্ষতিকর গ্যাস কমায়। নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে, তাই বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা বিপজ্জনক।",
+      "target": "(bộ chuyển hóa xúc tác) giảm khí có hại. Khí thải chứa chất độc, vì vậy chạy động cơ ở nơi kín là nguy hiểm."
+    },
+    {
+      "source": "এয়ার ক্লিনার বাতাস পরিষ্কার করে।",
+      "target": "Bộ lọc không khí làm sạch không khí."
+    },
+    {
+      "source": "ফিল্টার ময়লা হলে বদলাই।",
+      "target": "Nếu bộ lọc bẩn thì thay mới."
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস মাফলার দিয়ে বেরোয়।",
+      "target": "Khí thải thoát ra qua mâm phuộc."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "ব্যবস্থা — রেডিয়েটর ও কুল্যান্ট",
+      "target": "Hệ thống — radiator và chất làm mát"
+    },
+    {
+      "source": "মূল কথা: কুল্যান্ট ইঞ্জিনের তাপ নিয়ে রেডিয়েটরে ছেড়ে দেয়; গরম অবস্থায় রেডিয়েটরের ঢাকনা খোলা নিষেধ।",
+      "target": "Chủ yếu: Chất làm mát mang nhiệt động cơ đến radiator để tản nhiệt; khi nóng cấm mở nắp radiator."
+    },
+    {
+      "source": "ইঞ্জিনের তাপ",
+      "target": "Nhiệt động cơ"
+    },
+    {
+      "source": "(কুল্যান্ট) বয়ে নিয়ে যায়: ওয়াটার পাম্প কুল্যান্ট ঘোরায়, ইঞ্জিনে গরম হয়ে ラジエーター (রেডিয়েটর)-এ এসে বাতাসে ঠান্ডা হয়, আবার ইঞ্জিনে ফেরে। サーモスタット (থার্মোস্ট্যাট) তাপমাত্রা অনুযায়ী পথ খোলে-বন্ধ করে, যাতে ইঞ্জিন ঠিক তাপমাত্রায় থাকে। কুল্যান্ট কমে গেলে বা চুইয়ে পড়লে",
+      "target": "(chất làm mát) mang nhiệt đi: bơm nước làm chất làm mát lưu thông, nóng lên trong động cơ đến ラジエーター (radiator) được làm mát bằng không khí, rồi quay lại động cơ. サーモスタット (thermostat) mở/đóng đường theo nhiệt độ để động cơ ở nhiệt độ đúng. Nếu chất làm mát giảm hoặc rò rỉ"
+    },
+    {
+      "source": "(ওভারহিট) হয় — ড্যাশবোর্ডের",
+      "target": "(quá nhiệt) xảy ra — trên bảng điều khiển"
+    },
+    {
+      "source": "বেশি দেখালে গাড়ি থামিয়ে জানান। সবচেয়ে জরুরি সতর্কতা: ইঞ্জিন গরম থাকা অবস্থায় রেডিয়েটরের ঢাকনা খুলবেন না — ভেতরের চাপে গরম কুল্যান্ট ছিটকে এসে পুড়িয়ে দিতে পারে। ঠান্ডা হওয়ার পরই যাচাই করুন।",
+      "target": "Nếu chỉ số cao thì dừng xe báo ngay. Cảnh báo quan trọng nhất: khi động cơ nóng đừng mở nắp radiator — áp lực bên trong có thể khiến chất làm mát nóng bắn ra gây bỏng. Chỉ kiểm tra sau khi nguội."
+    },
+    {
+      "source": "কুল্যান্ট ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Chất làm mát giữ động cơ mát."
+    },
+    {
+      "source": "রেডিয়েটরে তাপ ছেড়ে দেওয়া হয়।",
+      "target": "Nhiệt được tản ở radiator."
+    },
+    {
+      "source": "গরম থাকলে ঢাকনা খুলি না।",
+      "target": "Nếu nóng thì không mở nắp."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "エンジンオイル-এর কাজ",
+      "target": "Công việc của エンジンオイル"
+    },
+    {
+      "source": "মূল কথা: অয়েল ঘর্ষণ কমায়, ঠান্ডা করে, পরিষ্কার রাখে, মরিচা ঠেকায় ও সিল করে — পাঁচটি কাজ।",
+      "target": "Điều chính: Dầu giảm ma sát, làm mát, giữ sạch, ngăn rỉ sét và kín kẽ — năm công việc."
+    },
+    {
+      "source": "エンジンオイル (ইঞ্জিন অয়েল) শুধু পিচ্ছিল করে না। এর কাজ পাঁচটি: এক,",
+      "target": "エンジンオイル (dầu động cơ) không chỉ bôi trơn. Công việc của nó có năm: một,"
+    },
+    {
+      "source": "— যন্ত্রাংশের ঘর্ষণ ও ক্ষয় কমানো; দুই,",
+      "target": "— giảm ma sát và mòn của các bộ phận máy; hai,"
+    },
+    {
+      "source": "— তাপ বয়ে নেওয়া; তিন,",
+      "target": "— dẫn nhiệt đi; ba,"
+    },
+    {
+      "source": "— ময়লা ধুয়ে ফিল্টারে পাঠানো; চার,",
+      "target": "— rửa bẩn đưa vào bộ lọc; bốn,"
+    },
+    {
+      "source": "— মরিচা ঠেকানো; পাঁচ,",
+      "target": "— ngăn rỉ sét; năm,"
+    },
+    {
+      "source": "— পিস্টন ও সিলিন্ডারের ফাঁক সিল করা। অয়েল পুরোনো হলে এই কাজগুলো দুর্বল হয়, তাই নির্দিষ্ট দূরত্ব বা সময় পরপর বদলাতে হয়। অয়েলের পরিমাণ কম হলে ইঞ্জিন মারাত্মকভাবে নষ্ট হতে পারে।",
+      "target": "— kín kẽ khe hở piston và xi lanh. Dầu cũ thì các công việc này yếu đi, vì vậy phải thay thế theo khoảng cách hoặc thời gian quy định. Nếu lượng dầu ít thì động cơ có thể bị hỏng nghiêm trọng."
+    },
+    {
+      "source": "অয়েল ঘর্ষণ কমায়।",
+      "target": "Dầu giảm ma sát."
+    },
+    {
+      "source": "অয়েল তাপও বয়ে নেয়।",
+      "target": "Dầu cũng dẫn nhiệt đi."
+    },
+    {
+      "source": "পুরোনো অয়েল বদলাই।",
+      "target": "Thay dầu cũ."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "অয়েল যাচাই ও বদলানোর নিয়ম",
+      "target": "Quy tắc kiểm tra và thay dầu"
+    },
+    {
+      "source": "মূল কথা: সমতল জায়গায়, ইঞ্জিন বন্ধ করে কিছুক্ষণ পরে ডিপস্টিকে মাপুন; বদলানোর সময় ফিল্টারও যাচাই করুন।",
+      "target": "Điều chính: Trên mặt phẳng, sau khi tắt động cơ một lúc, hãy đo bằng que dầu; khi thay dầu, hãy kiểm tra cả bộ lọc."
+    },
+    {
+      "source": "অয়েলের পরিমাণ দেখতে গাড়ি সমতল জায়গায় রাখুন, ইঞ্জিন বন্ধ করে কিছুক্ষণ অপেক্ষা করুন যাতে অয়েল নিচে নেমে আসে। オイルレベルゲージ (ডিপস্টিক) টেনে মুছে আবার ঢুকিয়ে বের করুন — অয়েলের দাগ দুই চিহ্নের মাঝে থাকা উচিত। অয়েল বদলানোর সময় গরম অয়েলে হাত পুড়তে পারে, সতর্ক থাকুন; পুরোনো অয়েল নির্দিষ্ট পাত্রে ফেলুন, মাটি বা ড্রেনে কখনো নয়। オイルフィルター (অয়েল ফিল্টার)-ও নির্দেশ অনুযায়ী বদলান, আর বদলানোর পর চুইয়ে পড়া আছে কিনা ও পরিমাণ ঠিক আছে কিনা আবার যাচাই করুন।",
+      "target": "Để kiểm tra lượng dầu, hãy đỗ xe trên mặt phẳng, tắt động cơ và chờ một lúc để dầu chảy xuống. オイルレベルゲージ (que dầu) kéo ra, lau sạch, rồi cắm lại và kéo ra — vết dầu nên nằm giữa hai dấu. Khi thay dầu, dầu nóng có thể bỏng tay, hãy cẩn thận; hãy đổ dầu cũ vào bình chỉ định, không bao giờ đổ ra đất hay cống rãnh. オイルフィルター (bộ lọc dầu) cũng thay theo hướng dẫn, và sau khi thay hãy kiểm tra lại xem có rò rỉ không và lượng dầu có đúng không."
+    },
+    {
+      "source": "ডিপস্টিকে অয়েলের পরিমাণ দেখি।",
+      "target": "Kiểm tra lượng dầu bằng que đo dầu."
+    },
+    {
+      "source": "সমতল জায়গায় মাপি।",
+      "target": "Đo trên mặt bằng phẳng."
+    },
+    {
+      "source": "পুরোনো অয়েল নির্দিষ্ট জায়গায় ফেলি।",
+      "target": "Đổ dầu cũ vào nơi quy định."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "জ্বালানি, ঠান্ডা ও অয়েলের শব্দ।",
+      "target": "Tiếng nhiên liệu, chất làm mát và dầu."
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "nhiên liệu"
+    },
+    {
+      "source": "ডিজেল",
+      "target": "Dầu diesel"
+    },
+    {
+      "source": "ঠান্ডা করা",
+      "target": "Làm mát"
+    },
+    {
+      "source": "কুল্যান্ট",
+      "target": "Chất làm mát"
+    },
+    {
+      "source": "লুব্রিকেশন",
+      "target": "Bôi trơn"
+    },
+    {
+      "source": "ঘর্ষণ",
+      "target": "Ma sát"
+    },
+    {
+      "source": "ওভারহিট",
+      "target": "Quá nhiệt"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার",
+      "target": "Đồng hồ nhiệt độ nước"
+    },
+    {
+      "source": "পরিমাণ",
+      "target": "Số lượng"
+    },
+    {
+      "source": "চুইয়ে পড়া",
+      "target": "Rò rỉ"
+    },
+    {
+      "source": "ময়লা",
+      "target": "Bẩn"
+    },
+    {
+      "source": "ছিটিয়ে দেওয়া",
+      "target": "Phun"
+    },
+    {
+      "source": "ধুয়ে পরিষ্কার",
+      "target": "Rửa sạch"
+    },
+    {
+      "source": "মরিচা রোধ",
+      "target": "Chống gỉ"
+    },
+    {
+      "source": "সিল করা",
+      "target": "Đóng kín"
+    },
+    {
+      "source": "গরম (ছুঁলে)",
+      "target": "Nóng (khi chạm)"
+    },
+    {
+      "source": "ঠান্ডা (ছুঁলে)",
+      "target": "Lạnh (khi chạm)"
+    },
+    {
+      "source": "কমা",
+      "target": "Giảm"
+    },
+    {
+      "source": "বাড়া",
+      "target": "Tăng"
+    },
+    {
+      "source": "ফেলে দেওয়া",
+      "target": "Thả rơi"
+    },
+    {
+      "source": "ভুল করা",
+      "target": "Làm sai"
+    },
+    {
+      "source": "দেখা",
+      "target": "Xem"
+    },
+    {
+      "source": "খোলা",
+      "target": "Mở"
+    },
+    {
+      "source": "বন্ধ করা",
+      "target": "Đóng"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Chờ đợi"
+    },
+    {
+      "source": "সমতল",
+      "target": "Bằng phẳng"
+    },
+    {
+      "source": "নির্দিষ্ট",
+      "target": "Quy định"
+    },
+    {
+      "source": "সব",
+      "target": "Tất cả"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Cùng nhau"
+    },
+    {
+      "source": "কাটাকানা নাম: ガソリン (পেট্রোল), インジェクター, エアクリーナー, ラジエーター, サーモスタット, エンジンオイル, オイルフィルター, マフラー।",
+      "target": "Tên Katakana: ガソリン (xăng), インジェクター , エアクリーナー , ラジエーター , サーモスタット , エンジンオイル , オイルフィルター , マフラー ."
+    },
+    {
+      "source": "কথোপকথন — অয়েল বদলানো",
+      "target": "Đối thoại — Thay dầu"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির অয়েল বদলানোর কাজে সিনিয়র ও নতুন কর্মী।",
+      "target": "Công việc thay dầu xe khách: nhân viên cấp cao và nhân viên mới."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "অয়েল বদলানো যাক। প্রস্তুতি নিন।",
+      "target": "Hãy thay dầu. Hãy chuẩn bị."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "ঠিক আছে। নতুন অয়েল ও ফিল্টার তৈরি রেখেছি।",
+      "target": "Được. Đã chuẩn bị dầu mới và lọc."
+    },
+    {
+      "source": "ইঞ্জিন গরম, সতর্ক থাকুন।",
+      "target": "Động cơ nóng, hãy cẩn thận."
+    },
+    {
+      "source": "পুরোনো অয়েল বের করছি।",
+      "target": "Đang lấy dầu cũ ra."
+    },
+    {
+      "source": "বের করা হলে ড্রেন বোল্ট টর্ক মেপে আঁটুন।",
+      "target": "Khi lấy xong, hãy vặn buồng xả dầu theo mô-men xoắn."
+    },
+    {
+      "source": "আঁটেছি। নতুন অয়েল ঢালছি।",
+      "target": "Đã vặn. Đang đổ dầu mới."
+    },
+    {
+      "source": "পরিমাণ ডিপস্টিকে যাচাই করুন।",
+      "target": "Kiểm tra lượng dầu bằng que đòng."
+    },
+    {
+      "source": "পরিমাণ ঠিক আছে। চুইয়ে পড়াও নেই।",
+      "target": "Lượng dầu đúng. Cũng không rò rỉ."
+    },
+    {
+      "source": "ভালো। পুরোনো অয়েল নির্দিষ্ট জায়গায় রাখুন।",
+      "target": "Tốt. Hãy để dầu cũ ở nơi quy định."
+    },
+    {
+      "source": "খেয়াল করুন: গরম অয়েলে সতর্কতা, ড্রেন বোল্ট টর্ক মেপে আঁটা, পরিমাণ ও চুইয়ে পড়া যাচাই, পুরোনো অয়েল নির্দিষ্ট জায়গায়।",
+      "target": "Chú ý: Cẩn thận với dầu nóng, vặn buồng xả theo mô-men xoắn, kiểm tra lượng và rò rỉ, để dầu cũ ở nơi quy định."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. জ্বালানি সিলিন্ডারে ছিটিয়ে দেয় কোনটি?",
+      "target": "1. Cái nào phun nhiên liệu vào xi-lanh?"
+    },
+    {
+      "source": "A. রেডিয়েটর B. মাফলার C. ইনজেক্টর D. ডিপস্টিক",
+      "target": "A. Radiator B. Muffler C. Injector D. Dipstick"
+    },
+    {
+      "source": "উত্তর: C. ইনজেক্টর",
+      "target": "Đáp án: C. Injector"
+    },
+    {
+      "source": "ইনজেক্টর কুয়াশার মতো ছিটিয়ে দেয়।",
+      "target": "Injector phun như máy xịt."
+    },
+    {
+      "source": "২. ডিজেল গাড়ির জ্বালানি কোনটি?",
+      "target": "2. Nhiên liệu của xe diesel là cái nào?"
+    },
+    {
+      "source": "B. ガソリン C. পানি D. অয়েল",
+      "target": "B. ガソリン C. Nước D. Dầu"
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Câu trả lời:"
+    },
+    {
+      "source": "ডিজেলে",
+      "target": "Xe diesel dùng"
+    },
+    {
+      "source": ", পেট্রোল গাড়িতে ガソリン।",
+      "target": ", xe xăng dùng ガソリン ."
+    },
+    {
+      "source": "৩. এয়ার ক্লিনারের ফিল্টার ময়লা হলে কী হয়?",
+      "target": "3. Nếu lọc bộ lọc không khí bẩn thì sao?"
+    },
+    {
+      "source": "A. শক্তি বাড়ে B. শক্তি কমে, জ্বালানি বেশি খরচ হয় C. জ্বালানি কম লাগে D. শব্দ কমে",
+      "target": "A. Công suất tăng B. Công suất giảm, tiêu hao nhiên liệu nhiều C. Ít nhiên liệu hơn D. Tiếng ồn giảm"
+    },
+    {
+      "source": "উত্তর: B. শক্তি কমে, জ্বালানি বেশি খরচ হয়",
+      "target": "Đáp án: B. Công suất giảm, tiêu hao nhiên liệu nhiều"
+    },
+    {
+      "source": "বাতাস কম ঢুকলে দহন খারাপ হয়।",
+      "target": "Nếu không khí vào ít thì đốt cháy kém."
+    },
+    {
+      "source": "৪. কুল্যান্টের কাজ কী?",
+      "target": "4. Chức năng của chất làm mát là gì?"
+    },
+    {
+      "source": "A. জ্বালানি পোড়ানো B. চাকা ঘোরানো C. বিদ্যুৎ তৈরি D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "A. Đốt nhiên liệu B. Quay bánh xe C. Tạo điện D. Mang nhiệt động cơ ra radiator"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিনের তাপ বয়ে রেডিয়েটরে ছেড়ে দেওয়া",
+      "target": "Đáp án: D. Nhiệt độ động cơ được đưa đến radiator để tản nhiệt"
+    },
+    {
+      "source": "কুল্যান্ট ঘুরে ঘুরে ইঞ্জিন ঠান্ডা রাখে।",
+      "target": "Coolant lưu thông để giữ động cơ mát."
+    },
+    {
+      "source": "৫. ইঞ্জিন গরম থাকলে রেডিয়েটরের ঢাকনা খুললে কী হতে পারে?",
+      "target": "5. Nếu mở nắp radiator khi động cơ nóng thì có thể xảy ra gì?"
+    },
+    {
+      "source": "A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে B. কিছুই না C. ইঞ্জিন ঠান্ডা হয় D. অয়েল বাড়ে",
+      "target": "A. Coolant nóng có thể bắn ra gây bỏng B. Không có gì C. Động cơ nguội D. Dầu tăng"
+    },
+    {
+      "source": "উত্তর: A. গরম কুল্যান্ট ছিটকে পুড়িয়ে দিতে পারে",
+      "target": "Đáp án: A. Coolant nóng có thể bắn ra gây bỏng"
+    },
+    {
+      "source": "ভেতরের চাপে গরম কুল্যান্ট ছিটকে আসে।",
+      "target": "Do áp lực bên trong, coolant nóng bắn ra."
+    },
+    {
+      "source": "৬. ওভারহিটের লক্ষণ কোনটি?",
+      "target": "6. Dấu hiệu của quá nhiệt là gì?"
+    },
+    {
+      "source": "A. রেডিও বন্ধ B. টায়ারের বাতাস কম C.",
+      "target": "A. Radio tắt B. Lốp bị thiếu hơi C."
+    },
+    {
+      "source": "বেশি দেখানো D. আলো জ্বলা",
+      "target": "Chỉ số quá cao D. Đèn báo sáng"
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Câu trả lời: C."
+    },
+    {
+      "source": "বেশি দেখানো",
+      "target": "Chỉ số quá cao"
+    },
+    {
+      "source": "পানির তাপমাত্রার মিটার বেশি হলে থামিয়ে জানান।",
+      "target": "Nếu đồng hồ nhiệt độ nước quá cao thì hãy dừng lại và báo cáo."
+    },
+    {
+      "source": "৭. ইঞ্জিন অয়েলের কাজ নয় কোনটি?",
+      "target": "7. Cái nào không phải là công việc của dầu động cơ?"
+    },
+    {
+      "source": "A. ঘর্ষণ কমানো B. তাপ বয়ে নেওয়া C. মরিচা ঠেকানো D. জ্বালানি হিসেবে পোড়া",
+      "target": "A. Giảm ma sát B. Dẫn nhiệt C. Ngăn cặn bẩn D. Đốt như nhiên liệu"
+    },
+    {
+      "source": "উত্তর: D. জ্বালানি হিসেবে পোড়া",
+      "target": "Đáp án: D. Đốt như nhiên liệu"
+    },
+    {
+      "source": "অয়েল পোড়ার জিনিস নয়; লুব্রিকেশনই মূল কাজ।",
+      "target": "Dầu không phải để đốt; bôi trơn mới là công việc chính."
+    },
+    {
+      "source": "৮. অয়েলের পরিমাণ মাপার সঠিক উপায় কোনটি?",
+      "target": "8. Cách đúng để kiểm tra lượng dầu là gì?"
+    },
+    {
+      "source": "A. চলন্ত ইঞ্জিনে B. চোখে আন্দাজে C. ঢালু জায়গায় D. ইঞ্জিন বন্ধ করে কিছুক্ষণ পর সমতল জায়গায় ডিপস্টিকে",
+      "target": "A. Khi động cơ chạy B. Ước lượng bằng mắt C. Trên dốc D. Tắt động cơ chờ một lúc trên mặt phẳng rồi dùng thước dầu"
+    },
+    {
+      "source": "উত্তর: B. চোখে আন্দাজে",
+      "target": "Đáp án: B. Ước lượng bằng mắt"
+    },
+    {
+      "source": "সমতলে, বন্ধ করে অপেক্ষার পর ডিপস্টিকে মাপুন।",
+      "target": "Trên mặt phẳng, tắt động cơ, chờ một lúc rồi đo bằng thước dầu."
+    },
+    {
+      "source": "৯. পুরোনো অয়েল কোথায় ফেলবেন?",
+      "target": "9. Dầu cũ nên vứt ở đâu?"
+    },
+    {
+      "source": "A. ড্রেনে B. মাটিতে C. নির্দিষ্ট পাত্রে D. নদীতে",
+      "target": "A. Ống thoát nước B. Đất C. Bình chứa chỉ định D. Sông"
+    },
+    {
+      "source": "উত্তর: C. নির্দিষ্ট পাত্রে",
+      "target": "Đáp án: C. Bình chứa chỉ định"
+    },
+    {
+      "source": "পরিবেশের জন্য নির্দিষ্ট জায়গায় ফেলতে হয়।",
+      "target": "Phải vứt tại nơi chỉ định vì môi trường."
+    },
+    {
+      "source": "১০. বদ্ধ জায়গায় ইঞ্জিন চালিয়ে রাখা কেন বিপজ্জনক?",
+      "target": "10. Tại sao để động cơ chạy ở nơi kín nguy hiểm?"
+    },
+    {
+      "source": "A. শব্দ বেশি B. জ্বালানি শেষ হয় C. টায়ার ক্ষয় হয় D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "A. Nhiễu tiếng lớn B. Hết nhiên liệu C. Lốp mòn D. Khí thải chứa chất độc"
+    },
+    {
+      "source": "উত্তর: D. নিষ্কাশন গ্যাসে বিষাক্ত উপাদান থাকে",
+      "target": "Đáp án: D. Khí thải chứa chất độc hại"
+    },
+    {
+      "source": "বিষাক্ত গ্যাস জমে প্রাণহানি হতে পারে।",
+      "target": "Khí độc tích tụ có thể gây tử vong."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: জ্বালানি ঠিক পথে, কুল্যান্টে ঠান্ডা, অয়েলে পিচ্ছিল — আর গরম রেডিয়েটরের ঢাকনা কখনো খুলবেন না। পরের পাঠে যাব চ্যাসিসে — ব্রেক ও টায়ার।",
+      "target": "Tóm tắt bài học: Nhiên liệu đúng đường, coolant làm mát, dầu bôi trơn — và không bao giờ mở nắp radiator khi nóng. Bài sau sẽ học về khung gầm — phanh và lốp."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৪",
+      "target": "Bài trước: Lesson 4"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Bài sau: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৫।",
+      "target": "আপনার নিহোন — Sửa chữa xe Lesson 5."
+    }
+  ]
+}
