@@ -1,0 +1,50 @@
+/* N4/N5 Kyoto home (2026-12-16): small overrides on top of
+   n3-home-kyoto.css, which carries the shared Kyoto x Tokyo design.
+   Also loaded on /n3 for the language-pill fix below. */
+
+/* Floating language pill: compact flag chip on Kyoto hubs so it stops
+   covering course cards / bookmark buttons while scrolling. It sits
+   above the bottom dock, clear of the right-hand card column actions. */
+body[data-hub="n3"] .aponar-language-floating,
+body[data-hub="n4"] .aponar-language-floating,
+body[data-hub="n5"] .aponar-language-floating {
+  bottom: max(92px, calc(env(safe-area-inset-bottom) + 92px));
+  right: max(10px, env(safe-area-inset-right));
+  z-index: 60;
+}
+html[dir="rtl"] body[data-hub="n3"] .aponar-language-floating,
+html[dir="rtl"] body[data-hub="n4"] .aponar-language-floating,
+html[dir="rtl"] body[data-hub="n5"] .aponar-language-floating {
+  right: auto;
+  left: max(10px, env(safe-area-inset-left));
+}
+body[data-hub="n3"] .aponar-language-floating .aponar-language-button,
+body[data-hub="n4"] .aponar-language-floating .aponar-language-button,
+body[data-hub="n5"] .aponar-language-floating .aponar-language-button {
+  min-width: 0;
+  width: auto;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  opacity: .96;
+}
+body[data-hub="n3"] .aponar-language-floating .aponar-language-globe,
+body[data-hub="n4"] .aponar-language-floating .aponar-language-globe,
+body[data-hub="n5"] .aponar-language-floating .aponar-language-globe {
+  display: none;
+}
+
+/* Footer destination links (preserved from the previous N4/N5 hubs). */
+.kyoto-foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.kyoto-foot-links a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 6px 2px;
+}

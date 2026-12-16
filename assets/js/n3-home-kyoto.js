@@ -36,7 +36,7 @@ sample.forEach((a,i)=>{a[1]=t('sampleM'+i);a[3]=t('sampleT'+i);
  a[4]=loc('n3-quartet-grammar','n3-quartet-grammar.html','#quartet1-ch1-0'+(i+1)+'/lesson')});
 const links=[
  [loc('grammar-vs','grammar-vs.html'),'Grammar VS'],
- [loc('jlpt-quiz','jlpt-quiz.html','?level=n3&category=reading&part=1'),'N3 Reading Quiz'],
+ [loc('n3/reading','n3-reading.html'),'N3 Reading Quiz'],
  [loc('jlpt-quiz','jlpt-quiz.html','?level=n3'),'Daily N3 Challenge'],
  [loc('n4','n4.html'),'N4 Foundation'],
  [loc('tutor-section','tutor-section.html','?level=N3&mode=learn&depth=deep&fresh=1&prompt='+encodeURIComponent(t('tutorPrompt'))),'N3 Deep Tutor']];
