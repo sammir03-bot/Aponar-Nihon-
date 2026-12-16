@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 320" preserveAspectRatio="xMaxYMid slice">
+  <title>Fuji across the lake</title>
+  <style>
+    svg{--zenith:#524795;--dusk:#ef92ac;--haze:#ffd4a8;--snow:#fff0de;--peak:#5258a1;--slope:#8681c6;--shore:#403b80;--ink:#1c1b49;--water:#393475;--sun:#fff4c7;--light:#ffa899;--bloom:#ffb8cf}
+    svg:has(#jade:target){--zenith:#15636e;--dusk:#ffbe84;--haze:#ffe1a0;--peak:#306379;--slope:#6d9ca0;--shore:#235463;--ink:#073339;--water:#145469;--light:#ffd087;--bloom:#ffcf7b}
+    svg:has(#night:target){--zenith:#111e46;--dusk:#28689a;--haze:#9ee3ec;--snow:#cbfaff;--peak:#203762;--slope:#497dae;--shore:#112c51;--ink:#08132c;--water:#102347;--light:#81d7fb;--sun:#e1faff;--bloom:#719ad9}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--zenith)"/><stop offset=".55" stop-color="var(--dusk)"/><stop offset="1" stop-color="var(--haze)"/></linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="var(--light)"/><stop offset=".2" stop-color="var(--slope)"/><stop offset="1" stop-color="var(--water)"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="var(--sun)" stop-opacity=".8"/><stop offset="1" stop-color="var(--light)" stop-opacity="0"/></radialGradient>
+    <path id="pine" d="m0 0 5 13-2-1 5 9-4-2 6 10-5-2 7 10-10-2v6h-4v-6l-10 2 7-10-5 2 6-10-4 2 5-9-2 1Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 20) scale(.6)"/><use xlink:href="#pine" transform="translate(9 9) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(18 17) scale(.75)"/><use xlink:href="#pine" x="25"/>
+      <use xlink:href="#pine" transform="translate(36 12) scale(.9)"/><use xlink:href="#pine" transform="translate(44 16) scale(.7)"/>
+    </g>
+    <g id="flower" fill="var(--bloom)">
+      <path id="petal" d="M0 0Q-8-4-5-11l3-3 2 3 2-3Q11-8 0 0"/>
+      <use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/>
+      <use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/>
+      <circle r="3" fill="#fffcdb"/>
+    </g>
+    <g id="twig">
+      <use xlink:href="#flower" transform="translate(22 1) scale(.76)"/><use xlink:href="#flower" x="4" y="7"/>
+      <use xlink:href="#flower" transform="translate(18 15) scale(.5)"/><use xlink:href="#flower" transform="translate(-12 16) scale(.52)"/>
+    </g>
+  </defs>
+  <g id="jade"/><g id="night"/>
+  <path fill="url(#sky)" d="M0 0h800v222H0z"/>
+  <circle cx="556" cy="108" r="180" fill="url(#glow)"/>
+  <g fill="var(--sun)">
+    <circle cx="556" cy="108" r="60"/>
+    <g fill="none" stroke="var(--sun)"><circle cx="556" cy="108" r="68" opacity=".55"/><circle cx="556" cy="108" r="84" opacity=".25"/></g>
+    <path d="m325 34 1 5 5 1-5 1-1 5-1-5-5-1 5-1Zm310 24 1 4 4 1-4 1-1 4-1-4-4-1 4-1ZM454 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+    <circle cx="280" cy="72" r="1.8"/><circle cx="353" cy="25" r="1.4"/><circle cx="503" cy="26" r="1.4"/><circle cx="233" cy="38" r="2"/><circle cx="388" cy="60" r="1.4"/>
+  </g>
+  <g fill="var(--snow)" opacity=".59">
+    <path d="M235 116h34q9-9 23-6 13-12 30-2 18-4 27 7h20v2H235Zm360-27h25q13-10 24-7 16-19 40-4 17-2 26 10h42v2H595Zm-63 45h61q14-10 39-6 10-9 27-7 14-2 25 13h69v3H532Z"/>
+    <path d="M243 121h80v2h-80zm372-27h61v2h-61zm-131 47h121v2H484z"/>
+  </g>
+  <g fill="var(--ink)">
+    <path id="bird" d="M0 0q9-1 14 5 6-9 17-9-11 4-16 13Q10 3 0 0" transform="translate(349 81) rotate(-7) scale(.7)"/>
+    <path d="M380 52q7 0 10 4 4-6 13-7-7 3-12 10-5-5-11-7M328 64q4 0 7 2 3-4 8-4l-8 7Z"/>
+  </g>
+  <path fill="var(--slope)" d="M135 203Q350 177 434 85l14-2 10 2 13-2q87 90 236 118v18H135"/>
+  <path fill="var(--peak)" d="m433 86 24 1-6 11 4 8-17 10 3 12-18 10-21 28-38 18 32-9 19-2 37-24-12 14 29-12 14 6 33 4 62 40H178q143-24 255-115"/>
+  <path fill="var(--snow)" d="M364 138q39-21 70-53l14-2 10 2 13-2 34 32 34 24-32-13-24-16 10 14-17-8-11-13-4 12-9 8 4-18-19 18-21 11 19-27-19 13-18 6-16 10 16-15Z"/>
+  <path fill="var(--snow)" opacity=".49" d="m408 143-48 27 35-24 17-8Zm72-16 36 23-21-8Zm-26 6-14 15 5-11Zm44-2 52 24-23-6Z"/>
+  <path fill="var(--shore)" opacity=".65" d="M0 107 87 135l63-4 102 27 45 2 57 25 60 1 25 8 50-7 25-9 36 3 69-17 60 5 91-30 30-9v93H0Z"/>
+  <path fill="var(--shore)" d="m0 160 166-5 31 13 42-2 50 17 46 5 49 19 66-3 52 7 95-13 22-9 86-15 95-18v65H0Z"/>
+  <path fill="url(#lake)" d="M0 211h800v109H0z"/>
+  <path fill="var(--sun)" opacity=".75" d="m499 213 111 1-95 3 60 2-35 3 62 1-78 3 54 2-11 2-36 1 22 2-25 2 62 1-50 3 24 2-36 3 48 2-13 2-19 2 36 1-43 2 31 3-19 2-9 5 33 2-47 1 35 3-17 3 26 2-28 3 16 1-15 1 30 4-48-2 19-6-17-3 27-3-18-3 6-5-16-1 24-4-42-2 34-4-18-4 24-3-53-2 37-2-8-5-28-1 33-3-35-3 35-2-25-2 18-5-57-1Z"/>
+  <path fill="none" stroke="var(--snow)" stroke-linecap="round" opacity=".58" d="M305 220h101m38 1h31m-108 15h81m72-4h20m-134 17h51m-16 16h84m-37 13h10m8 19h84m-7-39h30m-20 14h75m-52-39h94m-74 12h36m78-24h13m-89 62h10m-99 28h39"/>
+  <g fill="var(--ink)">
+    <path d="M0 160q210 28 302 54l45 6 56 15H0ZM800 180l-49 19-55 15-37 5 141 4Z"/>
+    <use xlink:href="#grove" transform="translate(255 170) scale(1.2)"/><use xlink:href="#grove" transform="translate(308 194) scale(.8)"/>
+    <use xlink:href="#grove" transform="translate(734 165) scale(1.3)"/><use xlink:href="#grove" transform="translate(702 192) scale(.6)"/>
+    <path d="M800 231q-51 6-69 23l-38 11-8 8-40 12-31 3 7 6-55 11-46 15h280Z"/>
+    <use xlink:href="#grove" transform="translate(746 203) scale(1.6)"/><use xlink:href="#grove" transform="translate(715 241) scale(.75)"/>
+    <path d="M0 320v-85l267 26 82-2 52 20 59 8 36 22 41 11Z"/>
+    <use xlink:href="#grove" transform="translate(334 219) scale(1.6)"/><use xlink:href="#grove" transform="translate(401 261) scale(.8)"/>
+  </g>
+  <!-- A vermilion gate, with copper fittings and stone footings. -->
+  <g transform="translate(671 140) rotate(-3)" fill="#c43c30">
+    <path d="m-42 8-6 121h13l4-121Zm73 0 4 121h13L42 8Z"/>
+    <path d="m-42 10-5 112h4l5-112Zm73 0 5 112h4L35 10Z" fill="#ff9260"/>
+    <path d="M-59 33H59v8H-59Zm-6-29Q0 16 65 4l-6 12H-59ZM-5 13H5v24H-5Z"/>
+    <path fill="#f89553" d="M-59 33H59v2H-59ZM-61 9Q0 17 61 9l-2 3H-59Z"/>
+    <path fill="var(--ink)" d="M-71-5Q0 9 71-5L66 7Q0 17-66 7ZM-49 106h15v23h-15zm83 0h15v23H34zM-8 15H8v16H-8Z"/>
+    <path fill="#ffcb79" d="M-6 17H6v12H-6Z"/><path fill="var(--ink)" d="M-4 18H4v10H-4Z"/>
+    <path d="M-37 42Q0 61 37 42" fill="none" stroke="#7d4236" stroke-width="2"/>
+    <path fill="#fff1cd" d="m-21 49-3 5 3 4-2 4 5-4-3-4 3-4Zm20 3-3 5 3 4-2 4 5-4-3-4 3-4Zm20-2-3 5 3 4-2 4 5-4-3-4 3-4Z"/>
+  </g>
+  <g fill="var(--ink)">
+    <path d="M800 0v31l-38 7-24 29-32 13 25-16 16-23-42-4-31 9-16-4 17-1 31-12 29-2-39-25 21-2 43 20Z"/>
+    <path d="m800 51-36 28-5 23-18 13 14-17 3-21 42-42Z"/>
+  </g>
+  <use xlink:href="#twig" x="727" y="13"/><use xlink:href="#twig" x="683" y="39"/>
+  <use xlink:href="#twig" x="743" y="61"/><use xlink:href="#twig" x="778" y="40"/>
+  <use xlink:href="#twig" x="782" y="9"/><use xlink:href="#twig" transform="translate(749 107) scale(.65)"/>
+  <use xlink:href="#twig" transform="translate(639 29) scale(.53)"/>
+  <path fill="var(--bloom)" d="M621 55q-11-2-12 8 12-1 12-8m56 43q-13 2-12-9 11 2 12 9M777 130q9 7 10-5-6-2-10 5M585 170q6-5 11 3-7 4-11-3m-239 6q10 4 12-7-7-2-12 7M496 239q12-4 12 5-9 4-12-5"/>
+</svg>

@@ -285,7 +285,17 @@
       session.user.user_metadata?.name || t('teacher');
     const photoUrl = profile.avatar_url || fallbackPhoto;
 
-    const identity = element('div', '', { className: 'sensei-teacher-identity' });
+    const icon = key => {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      const use = document.createElementNS(svg.namespaceURI, 'use');
+      use.setAttribute('href', '/assets/images/profile-icons.svg#' + key);
+      svg.setAttribute('class', 'pi');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.append(use);
+      return svg;
+    };
+    const banner = element('div', '', { className: 'landscape' });
+    const identity = element('div', '', { className: 'identity' });
     const avatar = element('div', '', { className: 'sensei-teacher-avatar' });
     const initials = name.trim().split(/\s+/).slice(0, 2).map(word => Array.from(word)[0]).join('').toUpperCase();
     avatar.textContent = initials;
@@ -294,33 +304,59 @@
       photo.onerror = () => photo.remove();
       avatar.append(photo);
     }
-    const title = element('div');
+    const title = element('div', '', { className: 'identity-copy' });
     const verification = translatedElement('span', 'unverified');
     verification.className = 'sensei-teacher-verification';
-    title.append(translatedElement('p', 'teacherProfile'), element('h1', name), verification);
-    identity.append(avatar, title);
+    const role = element('div', '', { className: 'eyebrow' });
+    role.append(icon('cap'), translatedElement('span', 'teacherProfile'));
+    const hub = element('a', 'Sensei Hub', { className: 'hub-link', href: hubUrl });
+    hub.append(icon('arrow'));
+    const identityText = element('div', '', { className: 'identity-text' });
+    identityText.append(role, element('h1', name, { dir: 'auto' }));
+    title.append(identityText, verification);
+    identity.append(avatar, title, hub);
+    banner.append(identity);
 
     const details = element('dl', '', { className: 'sensei-teacher-details' });
+    details.hidden = true;
     const institution = element('dd', '—');
     const experience = element('dd', '—');
     details.append(translatedElement('dt', 'institution'), institution, translatedElement('dt', 'experience'), experience);
 
-    // The Phase 1 Hub has no quiz, class, enrollment or session records.
-    const stats = element('ul', '', { className: 'sensei-teacher-stats' });
+    // Read counts only. The teacher can open and edit their profile independently
+    // of the Hub, including when an older deployment lacks an activity table.
+    const stats = element('ul', '', { className: 'stats sensei-teacher-stats' });
     stats.setAttribute('role', 'list');
     stats.setAttribute('aria-label', 'Sensei Hub');
-    for (const key of ['quizzes', 'classes', 'students', 'sessions']) {
-      const item = element('li');
-      item.append(element('strong', '0'), translatedElement('span', key));
+    const countOptions = { count: 'exact', head: true };
+    async function addMetric(key, symbol, query) {
+      const item = element('li', '', { className: 'stat' });
+      const value = element('strong', '—');
+      const label = element('span', i18n.t(key));
+      label.dataset.i18n = key;
+      item.append(icon(symbol), value, label);
       stats.append(item);
+      try {
+        const { count, error } = await query();
+        if (!error && Number.isInteger(count)) value.textContent = String(count);
+      } catch { /* An unavailable count stays unknown. */ }
     }
-    hero.replaceChildren(identity, details, stats);
+    const owned = table => window.AN.sb.from(table).select('id', countOptions).eq('teacher_id', owner);
+    addMetric('sensei.quizzes', 'quiz', () => owned('quizzes'));
+    addMetric('sensei.homework', 'book', () => owned('sensei_assignments'));
+    addMetric('sensei.submissions', 'chart', () => window.AN.sb.from('sensei_attempts')
+      .select('id,sensei_sessions!inner(quizzes!inner(teacher_id))', countOptions)
+      .eq('sensei_sessions.quizzes.teacher_id', owner));
+    addMetric('sensei.sessions', 'screen', () => window.AN.sb.from('sensei_sessions')
+      .select('id,quizzes!inner(teacher_id)', countOptions).eq('quizzes.teacher_id', owner));
+    hero.replaceChildren(banner, stats, details);
     hero.hidden = false;
     editor.hidden = false;
 
     function showDetails(data) {
       institution.textContent = data?.institution || '—';
       experience.textContent = data?.teaching_experience || '—';
+      details.hidden = !data?.institution && !data?.teaching_experience;
       const state = data?.verification_status || 'unverified';
       const localized = ['verified', 'unverified'].includes(state);
       verification.textContent = localized ? t(state) : state;
@@ -339,7 +375,11 @@
       const status = element('p');
       status.setAttribute('role', 'status');
       form.append(save, status);
-      editor.replaceChildren(translatedElement('h2', 'teacherProfile'), form);
+      const heading = element('div', '', { className: 'card-head' });
+      const mark = element('span', '', { className: 'card-icon' });
+      mark.append(icon('user'));
+      heading.append(mark, translatedElement('h2', 'teacherProfile'));
+      editor.replaceChildren(heading, form);
 
       let hasRow = Boolean(data);
       form.onsubmit = async event => {
