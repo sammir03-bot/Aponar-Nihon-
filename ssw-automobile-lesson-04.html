@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr" data-language-preset="bn" data-source-language="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>গাড়ি মেরামত Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক | আপনার নিহোন</title>
+  <meta name="description" content="গাড়ি মেরামত Lesson ৪: ইঞ্জিনের গঠন ও চার-স্ট্রোক — সিলিন্ডার, পিস্টন, ক্র্যাঙ্কশ্যাফট, ভালভ, শোষণ-সংকোচন-দহন-নিষ্কাশন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।">
+  <link rel="canonical" href="https://app.aponar-nihon.workers.dev/ssw-automobile-lesson-04">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/jft.css?v=20261214-1">
+  <script id="legacy-origin-redirect">
+  (function(){
+    var h=location.hostname;
+    if(h!=="sammir03-bot.github.io"&&h!=="aponar-nihon.eu.cc")return;
+    var p=location.pathname||"/";
+    if(h==="sammir03-bot.github.io"){
+      var bases=["/Aponar-Nihon-","/Aponar-Nihon"];
+      for(var i=0;i<bases.length;i++){
+        var base=bases[i];
+        if(p===base||p===base+"/"){p="/";break;}
+        if(p.indexOf(base+"/")===0){p=p.slice(base.length)||"/";break;}
+      }
+    }
+    if(p==="/index.html")p="/";else if(p.endsWith("/index.html"))p=p.slice(0,-10);else if(p.endsWith(".html"))p=p.slice(0,-5);
+    location.replace("https://app.aponar-nihon.workers.dev"+p+location.search+location.hash);
+  })();
+  </script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+<nav class="site-nav"><div class="nav-wrap">
+  <a class="brand" href="/"><img src="aponar-nihon(1).png" alt="আপনার নিহোন"><span>SSW Skill</span></a>
+  <div class="nav-actions"><a class="nav-link" href="/ssw-skill.html">SSW Skill হোম</a><a class="nav-link" href="/">হোম</a></div>
+</div></nav>
+
+
+<header class="hero">
+  <div class="eyebrow"><span class="jp"><ruby>自動車整備<rt>じどうしゃせいび</rt></ruby></span> Lesson ৪</div>
+  <h1>ইঞ্জিন ১: গঠন ও চার-স্ট্রোক</h1>
+  <p>ইঞ্জিন হলো গাড়ির <span class="jp"><ruby>心臓<rt>しんぞう</rt></ruby></span> (হৃদয়) — জ্বালানি পুড়িয়ে শক্তি তৈরি করে। বেশিরভাগ গাড়িতে থাকে চার-স্ট্রোক (4サイクル) পেট্রোল বা ডিজেল ইঞ্জিন। এই পাঠে শিখব ইঞ্জিনের মূল যন্ত্রাংশ — シリンダー (সিলিন্ডার), ピストン (পিস্টন), クランクシャフト (ক্র্যাঙ্কশ্যাফট), バルブ (ভালভ) — আর চারটি ধাপ: <span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby></span> (শোষণ), <span class="jp"><ruby>圧縮<rt>あっしゅく</rt></ruby></span> (সংকোচন), <span class="jp"><ruby>燃焼<rt>ねんしょう</rt></ruby></span> (দহন), <span class="jp"><ruby>排気<rt>はいき</rt></ruby></span> (নিষ্কাশন)। এই চক্র বুঝলেই ইঞ্জিনের বেশিরভাগ কথা পরিষ্কার হয়ে যাবে।</p>
+</header>
+
+<main id="main">
+  <section class="section" id="expressions">
+    <h2>আগে এই বাক্যগুলো শিখুন</h2>
+    <p class="sub">ইঞ্জিন নিয়ে কথা বলার বাক্য — <span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby></span> মানে শোষণ, <span class="jp"><ruby>排気<rt>はいき</rt></ruby></span> মানে নিষ্কাশন।</p>
+    <div class="vocab">
+      <div class="word"><div class="w jp">エンジンの<ruby>音<rt>おと</rt></ruby>が<ruby>変<rt>へん</rt></ruby>です</div><div class="m">ইঞ্জিনের শব্দ অস্বাভাবিক</div></div>
+      <div class="word"><div class="w jp">エンジンがかかりません</div><div class="m">ইঞ্জিন স্টার্ট হচ্ছে না</div></div>
+      <div class="word"><div class="w jp">ピストンが<ruby>上下<rt>じょうげ</rt></ruby>に<ruby>動<rt>うご</rt></ruby>きます</div><div class="m">পিস্টন ওপরে-নিচে নড়ে</div></div>
+      <div class="word"><div class="w jp"><ruby>吸気<rt>きゅうき</rt></ruby>、<ruby>圧縮<rt>あっしゅく</rt></ruby>、<ruby>燃焼<rt>ねんしょう</rt></ruby>、<ruby>排気<rt>はいき</rt></ruby>の<ruby>順<rt>じゅん</rt></ruby>です</div><div class="m">শোষণ, সংকোচন, দহন, নিষ্কাশন — এই ক্রমে হয়</div></div>
+      <div class="word"><div class="w jp"><ruby>排気<rt>はいき</rt></ruby>ガスが<ruby>多<rt>おお</rt></ruby>いです</div><div class="m">নিষ্কাশন গ্যাস বেশি বেরোচ্ছে</div></div>
+      <div class="word"><div class="w jp">エンジンルームを<ruby>開<rt>あ</rt></ruby>けてください</div><div class="m">ইঞ্জিন রুম খুলুন</div></div>
+      <div class="word"><div class="w jp"><ruby>回転数<rt>かいてんすう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いです</div><div class="m">ঘূর্ণন গতি বেশি</div></div>
+      <div class="word"><div class="w jp">エンジンを<ruby>止<rt>と</rt></ruby>めてください</div><div class="m">ইঞ্জিন বন্ধ করুন</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="grammar">
+    <h2>জ্ঞান — মূল কথা</h2>
+    <p class="sub">মূল যন্ত্রাংশ, পিস্টন-ক্র্যাঙ্কের কাজ, ভালভ, চার-স্ট্রোকের ক্রম আর শক্তি পৌঁছানো — এই পাঁচটি কথা আগে বুঝুন।</p>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ১</span>
+      <h3>ইঞ্জিনের মূল যন্ত্রাংশ</h3>
+      <p class="pattern">মূল কথা: সিলিন্ডার ব্লক, সিলিন্ডার হেড, পিস্টন, কানেক্টিং রড আর ক্র্যাঙ্কশ্যাফট — এগুলোই মূল কাঠামো।</p>
+      <p>ইঞ্জিনের গায়ের মূল অংশ シリンダーブロック (সিলিন্ডার ব্লক), যার ভেতরে গোল নলের মতো シリンダー (সিলিন্ডার) থাকে। সিলিন্ডারের ভেতরে ピストン (পিস্টন) ওপরে-নিচে নড়ে। ব্লকের ওপরে ঢাকনার মতো シリンダーヘッド (সিলিন্ডার হেড), যেখানে ভালভ আর স্পার্ক প্লাগ বা ইনজেক্টর থাকে। পিস্টন コネクティングロッド (কানেক্টিং রড) দিয়ে クランクシャフト (ক্র্যাঙ্কশ্যাফট)-এর সঙ্গে যুক্ত। নিচে থাকে オイルパン (অয়েল প্যান), যেখানে ইঞ্জিন অয়েল জমা থাকে। যন্ত্রাংশের নাম আর জায়গা চেনা মেরামতের প্রথম ধাপ।</p>
+      <div class="ex"><span class="jp">シリンダーの<ruby>中<rt>なか</rt></ruby>をピストンが<ruby>動<rt>うご</rt></ruby>きます。</span><span class="tr">সিলিন্ডারের ভেতরে পিস্টন নড়ে।</span></div>
+      <div class="ex"><span class="jp"><ruby>上<rt>うえ</rt></ruby>にシリンダーヘッドがあります。</span><span class="tr">ওপরে সিলিন্ডার হেড থাকে।</span></div>
+      <div class="ex"><span class="jp"><ruby>下<rt>した</rt></ruby>にオイルパンがあります。</span><span class="tr">নিচে অয়েল প্যান থাকে।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ২</span>
+      <h3>পিস্টন থেকে ঘূর্ণন — ক্র্যাঙ্কশ্যাফটের কাজ</h3>
+      <p class="pattern">মূল কথা: পিস্টনের ওপরে-নিচের নড়াচড়া ক্র্যাঙ্কশ্যাফট ঘূর্ণনে বদলে দেয়; এই ঘূর্ণনই চাকা ঘোরায়।</p>
+      <p>পিস্টন শুধু ওপরে-নিচে (সরলরেখায়) নড়ে, কিন্তু চাকার দরকার ঘূর্ণন। এই বদলটা করে クランクシャフト (ক্র্যাঙ্কশ্যাফট): পিস্টনের ধাক্কা কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফটকে ঘোরায়, ঠিক সাইকেলের প্যাডেলের মতো। ক্র্যাঙ্কশ্যাফটের এক প্রান্তে フライホイール (ফ্লাইহুইল) থাকে, যা ঘূর্ণন মসৃণ রাখে। পিস্টন সবচেয়ে ওপরে ওঠা অবস্থাকে <span class="jp"><ruby>上死点<rt>じょうしてん</rt></ruby></span>, সবচেয়ে নিচে নামা অবস্থাকে <span class="jp"><ruby>下死点<rt>かしてん</rt></ruby></span> বলে। এই দুই বিন্দুর মাঝের দূরত্বই স্ট্রোক।</p>
+      <div class="ex"><span class="jp">ピストンの<ruby>動<rt>うご</rt></ruby>きが<ruby>回転<rt>かいてん</rt></ruby>に<ruby>変<rt>か</rt></ruby>わります。</span><span class="tr">পিস্টনের নড়াচড়া ঘূর্ণনে বদলে যায়।</span></div>
+      <div class="ex"><span class="jp">クランクシャフトが<ruby>回<rt>まわ</rt></ruby>ります。</span><span class="tr">ক্র্যাঙ্কশ্যাফট ঘোরে।</span></div>
+      <div class="ex"><span class="jp">フライホイールが<ruby>回転<rt>かいてん</rt></ruby>をなめらかにします。</span><span class="tr">ফ্লাইহুইল ঘূর্ণন মসৃণ রাখে।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৩</span>
+      <h3>ভালভ ও ক্যামশ্যাফট — বাতাসের দরজা</h3>
+      <p class="pattern">মূল কথা: শোষণ ভালভ দিয়ে বাতাস-জ্বালানি ঢোকে, নিষ্কাশন ভালভ দিয়ে পোড়া গ্যাস বেরোয়; খোলা-বন্ধের সময় ঠিক করে ক্যামশ্যাফট।</p>
+      <p>প্রতিটি সিলিন্ডারে অন্তত দুটি バルブ (ভালভ) থাকে: <span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby></span>バルブ (শোষণ ভালভ) আর <span class="jp"><ruby>排気<rt>はいき</rt></ruby></span>バルブ (নিষ্কাশন ভালভ)। ভালভ খোলে ক্যামশ্যাফটের ধাক্কায়, বন্ধ হয় স্প্রিংয়ের জোরে। ক্যামশ্যাফট ক্র্যাঙ্কশ্যাফটের সঙ্গে タイミングベルト বা チェーン (টাইমিং বেল্ট/চেইন) দিয়ে যুক্ত, যাতে ভালভ ঠিক সময়ে খোলে-বন্ধ হয়। এই সময় মিলে না গেলে ইঞ্জিন চলবে না, এমনকি ভালভ-পিস্টন ধাক্কা লেগে বড় ক্ষতিও হতে পারে। তাই টাইমিং বেল্ট নির্দিষ্ট সময়ে বদলানো জরুরি রক্ষণাবেক্ষণ।</p>
+      <div class="ex"><span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby>バルブから<ruby>空気<rt>くうき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ります。</span><span class="tr">শোষণ ভালভ দিয়ে বাতাস ঢোকে।</span></div>
+      <div class="ex"><span class="jp"><ruby>排気<rt>はいき</rt></ruby>バルブからガスが<ruby>出<rt>で</rt></ruby>ます。</span><span class="tr">নিষ্কাশন ভালভ দিয়ে গ্যাস বেরোয়।</span></div>
+      <div class="ex"><span class="jp">タイミングベルトを<ruby>交換<rt>こうかん</rt></ruby>します。</span><span class="tr">টাইমিং বেল্ট বদলাই।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৪</span>
+      <h3>চার-স্ট্রোকের ক্রম — শোষণ, সংকোচন, দহন, নিষ্কাশন</h3>
+      <p class="pattern">মূল কথা: এক চক্রে চার ধাপ: বাতাস-জ্বালানি টানা, চাপ দিয়ে ছোট করা, পুড়িয়ে ধাক্কা, পোড়া গ্যাস বের করা।</p>
+      <p>চার-স্ট্রোক ইঞ্জিনে পিস্টনের চারবার ওঠা-নামায় এক চক্র শেষ হয়। এক, <span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby></span> (শোষণ): পিস্টন নামে, শোষণ ভালভ খোলে, বাতাস ও জ্বালানির মিশ্রণ ঢোকে। দুই, <span class="jp"><ruby>圧縮<rt>あっしゅく</rt></ruby></span> (সংকোচন): দুই ভালভ বন্ধ, পিস্টন উঠে মিশ্রণকে চাপ দিয়ে ছোট করে। তিন, <span class="jp"><ruby>燃焼<rt>ねんしょう</rt></ruby></span> (দহন): স্পার্ক প্লাগের আগুনে মিশ্রণ পুড়ে ফুলে ওঠে, পিস্টনকে জোরে নিচে ধাক্কা দেয় — এই ধাক্কাই শক্তি। চার, <span class="jp"><ruby>排気<rt>はいき</rt></ruby></span> (নিষ্কাশন): নিষ্কাশন ভালভ খোলে, পিস্টন উঠে পোড়া গ্যাস বের করে দেয়। ক্র্যাঙ্কশ্যাফট দুইবার ঘুরলে এক চক্র শেষ হয়। ডিজেল ইঞ্জিনে স্পার্ক প্লাগ নেই; বেশি সংকোচনের তাপে জ্বালানি নিজে জ্বলে ওঠে।</p>
+      <div class="ex"><span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby>、<ruby>圧縮<rt>あっしゅく</rt></ruby>、<ruby>燃焼<rt>ねんしょう</rt></ruby>、<ruby>排気<rt>はいき</rt></ruby>です。</span><span class="tr">শোষণ, সংকোচন, দহন, নিষ্কাশন।</span></div>
+      <div class="ex"><span class="jp"><ruby>燃焼<rt>ねんしょう</rt></ruby>でピストンが<ruby>押<rt>お</rt></ruby>されます。</span><span class="tr">দহনে পিস্টন ধাক্কা খায়।</span></div>
+      <div class="ex"><span class="jp"><ruby>圧縮<rt>あっしゅく</rt></ruby>で<ruby>温度<rt>おんど</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。</span><span class="tr">সংকোচনে তাপমাত্রা বাড়ে।</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">জ্ঞান ৫</span>
+      <h3>শক্তি কোথায় যায় — ইঞ্জিন থেকে চাকা</h3>
+      <p class="pattern">মূল কথা: ইঞ্জিনের ঘূর্ণন ক্লাচ/টর্ক কনভার্টার, ট্রান্সমিশন হয়ে চাকায় পৌঁছায়; বাকি যন্ত্রও ইঞ্জিনেই চলে।</p>
+      <p>ক্র্যাঙ্কশ্যাফটের ঘূর্ণন প্রথমে クラッチ (ক্লাচ, ম্যানুয়াল গাড়িতে) বা トルクコンバータ (টর্ক কনভার্টার, অটোমেটিক গাড়িতে) হয়ে トランスミッション (ট্রান্সমিশন)-এ যায়, সেখান থেকে ড্রাইভ শ্যাফট ও ডিফারেনশিয়াল হয়ে চাকা ঘোরে। ইঞ্জিনের শক্তির এক অংশ বেল্ট দিয়ে অল্টারনেটর (বিদ্যুৎ তৈরি), ওয়াটার পাম্প (ঠান্ডা পানি ঘোরানো) আর এয়ারকনের কম্প্রেসরও চালায়। ইঞ্জিনের <span class="jp"><ruby>回転数<rt>かいてんすう</rt></ruby></span> (প্রতি মিনিটে ঘূর্ণন, rpm) মাপা হয় ট্যাকোমিটারে। ইঞ্জিন ঠিকমতো না চললে গাড়ির সবকিছুতেই তার প্রভাব পড়ে।</p>
+      <div class="ex"><span class="jp"><ruby>力<rt>ちから</rt></ruby>はトランスミッションへ<ruby>伝<rt>つた</rt></ruby>わります。</span><span class="tr">শক্তি ট্রান্সমিশনে পৌঁছায়।</span></div>
+      <div class="ex"><span class="jp">ベルトで<ruby>他<rt>ほか</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>も<ruby>回<rt>まわ</rt></ruby>します。</span><span class="tr">বেল্ট দিয়ে অন্য যন্ত্রও ঘোরায়।</span></div>
+      <div class="ex"><span class="jp"><ruby>回転数<rt>かいてんすう</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。</span><span class="tr">ঘূর্ণন গতি দেখুন।</span></div>
+    </article>
+
+  </section>
+
+  <section class="section" id="vocab">
+    <h2>শব্দ — ৩০টি</h2>
+    <p class="sub">ইঞ্জিনের যন্ত্রাংশ ও চার-স্ট্রোকের শব্দ।</p>
+    <div class="vocab">
+      <div class="word"><div class="w jp"><ruby>吸気<rt>きゅうき</rt></ruby></div><div class="m">শোষণ</div></div>
+      <div class="word"><div class="w jp"><ruby>圧縮<rt>あっしゅく</rt></ruby></div><div class="m">সংকোচন</div></div>
+      <div class="word"><div class="w jp"><ruby>燃焼<rt>ねんしょう</rt></ruby></div><div class="m">দহন</div></div>
+      <div class="word"><div class="w jp"><ruby>排気<rt>はいき</rt></ruby></div><div class="m">নিষ্কাশন</div></div>
+      <div class="word"><div class="w jp"><ruby>空気<rt>くうき</rt></ruby></div><div class="m">বাতাস</div></div>
+      <div class="word"><div class="w jp"><ruby>燃料<rt>ねんりょう</rt></ruby></div><div class="m">জ্বালানি</div></div>
+      <div class="word"><div class="w jp"><ruby>混合気<rt>こんごうき</rt></ruby></div><div class="m">বাতাস-জ্বালানির মিশ্রণ</div></div>
+      <div class="word"><div class="w jp"><ruby>回転<rt>かいてん</rt></ruby></div><div class="m">ঘূর্ণন</div></div>
+      <div class="word"><div class="w jp"><ruby>回転数<rt>かいてんすう</rt></ruby></div><div class="m">ঘূর্ণন গতি (rpm)</div></div>
+      <div class="word"><div class="w jp"><ruby>力<rt>ちから</rt></ruby></div><div class="m">শক্তি / বল</div></div>
+      <div class="word"><div class="w jp"><ruby>温度<rt>おんど</rt></ruby></div><div class="m">তাপমাত্রা</div></div>
+      <div class="word"><div class="w jp"><ruby>熱<rt>ねつ</rt></ruby></div><div class="m">তাপ</div></div>
+      <div class="word"><div class="w jp"><ruby>上死点<rt>じょうしてん</rt></ruby></div><div class="m">পিস্টনের সর্বোচ্চ অবস্থান</div></div>
+      <div class="word"><div class="w jp"><ruby>下死点<rt>かしてん</rt></ruby></div><div class="m">পিস্টনের সর্বনিম্ন অবস্থান</div></div>
+      <div class="word"><div class="w jp"><ruby>交換<rt>こうかん</rt></ruby></div><div class="m">বদলানো</div></div>
+      <div class="word"><div class="w jp"><ruby>動<rt>うご</rt></ruby>く</div><div class="m">নড়া</div></div>
+      <div class="word"><div class="w jp"><ruby>回<rt>まわ</rt></ruby>る</div><div class="m">ঘোরা</div></div>
+      <div class="word"><div class="w jp"><ruby>入<rt>はい</rt></ruby>る</div><div class="m">ঢোকা</div></div>
+      <div class="word"><div class="w jp"><ruby>出<rt>で</rt></ruby>る</div><div class="m">বেরোনো</div></div>
+      <div class="word"><div class="w jp"><ruby>押<rt>お</rt></ruby>す</div><div class="m">ধাক্কা দেওয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>開<rt>あ</rt></ruby>く</div><div class="m">খোলা (নিজে)</div></div>
+      <div class="word"><div class="w jp"><ruby>閉<rt>し</rt></ruby>まる</div><div class="m">বন্ধ হওয়া</div></div>
+      <div class="word"><div class="w jp"><ruby>止<rt>と</rt></ruby>める</div><div class="m">থামানো / বন্ধ করা</div></div>
+      <div class="word"><div class="w jp"><ruby>音<rt>おと</rt></ruby></div><div class="m">শব্দ</div></div>
+      <div class="word"><div class="w jp"><ruby>変<rt>へん</rt></ruby></div><div class="m">অস্বাভাবিক</div></div>
+      <div class="word"><div class="w jp"><ruby>高<rt>たか</rt></ruby>い</div><div class="m">বেশি / উঁচু</div></div>
+      <div class="word"><div class="w jp"><ruby>低<rt>ひく</rt></ruby>い</div><div class="m">কম / নিচু</div></div>
+      <div class="word"><div class="w jp"><ruby>多<rt>おお</rt></ruby>い</div><div class="m">বেশি (পরিমাণে)</div></div>
+      <div class="word"><div class="w jp"><ruby>少<rt>すく</rt></ruby>ない</div><div class="m">কম (পরিমাণে)</div></div>
+      <div class="word"><div class="w jp"><ruby>順番<rt>じゅんばん</rt></ruby></div><div class="m">ক্রম</div></div>
+    </div>
+    <p class="small">কাটাকানা যন্ত্রাংশ: シリンダー, ピストン, クランクシャフト, バルブ, カムシャフト, タイミングベルト, フライホイール। চার ধাপের ক্রম মুখস্থ করুন: <span class="jp"><ruby>吸気<rt>きゅうき</rt></ruby>→<ruby>圧縮<rt>あっしゅく</rt></ruby>→<ruby>燃焼<rt>ねんしょう</rt></ruby>→<ruby>排気<rt>はいき</rt></ruby></span>।</p>
+  </section>
+
+  <section class="section" id="dialogue">
+    <h2>কথোপকথন — ইঞ্জিনের শব্দ অস্বাভাবিক</h2>
+    <p class="sub">গ্রাহকের গাড়ির ইঞ্জিনের শব্দ নিয়ে সিনিয়র ও নতুন কর্মীর কথা।</p>
+    <div class="dialogue">
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">エンジンの<ruby>音<rt>おと</rt></ruby>が<ruby>変<rt>へん</rt></ruby>です。</span><span class="tr">ইঞ্জিনের শব্দ অস্বাভাবিক।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">どんな<ruby>音<rt>おと</rt></ruby>ですか。</span><span class="tr">কেমন শব্দ?</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">カタカタと<ruby>音<rt>おと</rt></ruby>がします。</span><span class="tr">কটকট শব্দ হচ্ছে।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">エンジンを<ruby>止<rt>と</rt></ruby>めて、オイルを<ruby>見<rt>み</rt></ruby>ましょう。</span><span class="tr">ইঞ্জিন বন্ধ করে অয়েল দেখা যাক।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">オイルが<ruby>少<rt>すく</rt></ruby>ないです。</span><span class="tr">অয়েল কম আছে।</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp">オイルが<ruby>少<rt>すく</rt></ruby>ないと、<ruby>部品<rt>ぶひん</rt></ruby>が<ruby>傷<rt>いた</rt></ruby>みます。</span><span class="tr">অয়েল কম থাকলে যন্ত্রাংশ ক্ষতিগ্রস্ত হয়।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp"><ruby>漏<rt>も</rt></ruby>れはありますか。</span><span class="tr">চুইয়ে পড়া আছে কি?</span></div>
+      <div class="line"><span class="who">সিনিয়র:</span><span class="jp"><ruby>下<rt>した</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。<ruby>漏<rt>も</rt></ruby>れがあれば<ruby>報告<rt>ほうこく</rt></ruby>を。</span><span class="tr">নিচে দেখুন। চুইয়ে পড়া থাকলে রিপোর্ট করুন।</span></div>
+      <div class="line"><span class="who">নতুন কর্মী:</span><span class="jp">わかりました。すぐ<ruby>確認<rt>かくにん</rt></ruby>します。</span><span class="tr">বুঝেছি। এখনই যাচাই করছি।</span></div>
+    </div>
+    <p class="small">খেয়াল করুন: অস্বাভাবিক শব্দে প্রথমে ইঞ্জিন বন্ধ, তারপর অয়েল ও চুইয়ে পড়া যাচাই — অনুমানে চালিয়ে যাওয়া নয়।</p>
+  </section>
+
+  <section class="section" id="quiz">
+    <h2>অনুশীলনী — ১০টি প্রশ্ন</h2>
+    <p class="sub">আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।</p>
+
+    <details><summary>১. পিস্টন কোথায় ওপরে-নিচে নড়ে? <span class="opts">A. টায়ারের ভেতরে　B. সিলিন্ডারের ভেতরে　C. ব্যাটারিতে　D. রেডিয়েটরে</span></summary>
+      <p><span class="ans">উত্তর: B. সিলিন্ডারের ভেতরে</span></p><p>সিলিন্ডারের ভেতরে পিস্টন নড়ে।</p></details>
+    <details><summary>২. পিস্টনের নড়াচড়া ঘূর্ণনে বদলায় কোনটি? <span class="opts">A. ভালভ　B. স্পার্ক প্লাগ　C. অয়েল প্যান　D. ক্র্যাঙ্কশ্যাফট</span></summary>
+      <p><span class="ans">উত্তর: D. ক্র্যাঙ্কশ্যাফট</span></p><p>কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফট ঘোরে।</p></details>
+    <details><summary>৩. চার-স্ট্রোকের সঠিক ক্রম কোনটি? <span class="opts">A. শোষণ→সংকোচন→দহন→নিষ্কাশন　B. দহন→শোষণ→নিষ্কাশন→সংকোচন　C. শোষণ→দহন→সংকোচন→নিষ্কাশন　D. নিষ্কাশন→সংকোচন→শোষণ→দহন</span></summary>
+      <p><span class="ans">উত্তর: A. শোষণ→সংকোচন→দহন→নিষ্কাশন</span></p><p><ruby>吸気<rt>きゅうき</rt></ruby>→<ruby>圧縮<rt>あっしゅく</rt></ruby>→<ruby>燃焼<rt>ねんしょう</rt></ruby>→<ruby>排気<rt>はいき</rt></ruby> — এই ক্রম।</p></details>
+    <details><summary>৪. শক্তি তৈরি হয় কোন ধাপে? <span class="opts">A. শোষণ　B. নিষ্কাশন　C. দহন　D. সংকোচন</span></summary>
+      <p><span class="ans">উত্তর: C. দহন</span></p><p>দহনের ধাক্কায় পিস্টন নিচে নামে, সেটাই শক্তি।</p></details>
+    <details><summary>৫. শোষণ ধাপে কী ঢোকে? <span class="opts">A. পোড়া গ্যাস　B. অয়েল　C. ঠান্ডা পানি　D. বাতাস ও জ্বালানির মিশ্রণ</span></summary>
+      <p><span class="ans">উত্তর: D. বাতাস ও জ্বালানির মিশ্রণ</span></p><p>শোষণ ভালভ দিয়ে মিশ্রণ ঢোকে।</p></details>
+    <details><summary>৬. ডিজেল ইঞ্জিনে জ্বালানি জ্বলে কীভাবে? <span class="opts">A. স্পার্ক প্লাগের আগুনে　B. বেশি সংকোচনের তাপে নিজে　C. ম্যাচ দিয়ে　D. ব্যাটারির তাপে</span></summary>
+      <p><span class="ans">উত্তর: B. বেশি সংকোচনের তাপে নিজে</span></p><p>ডিজেলে স্পার্ক প্লাগ নেই; সংকোচনের তাপে জ্বলে।</p></details>
+    <details><summary>৭. ভালভ খোলা-বন্ধের সময় ঠিক রাখে কোনটি? <span class="opts">A. টায়ার　B. ব্রেক　C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট　D. মাফলার</span></summary>
+      <p><span class="ans">উত্তর: C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট</span></p><p>সময় না মিললে ইঞ্জিন চলবে না, ক্ষতিও হতে পারে।</p></details>
+    <details><summary>৮. ক্র্যাঙ্কশ্যাফট কয়বার ঘুরলে চার-স্ট্রোকের এক চক্র শেষ হয়? <span class="opts">A. দুইবার　B. একবার　C. চারবার　D. দশবার</span></summary>
+      <p><span class="ans">উত্তর: A. দুইবার</span></p><p>পিস্টনের চার ওঠা-নামা = ক্র্যাঙ্কের দুই ঘূর্ণন।</p></details>
+    <details><summary>৯. অয়েল প্যান কোথায় থাকে? <span class="opts">A. ইঞ্জিনের ওপরে　B. ইঞ্জিনের নিচে　C. চাকার পাশে　D. সিটের নিচে</span></summary>
+      <p><span class="ans">উত্তর: B. ইঞ্জিনের নিচে</span></p><p>নিচে অয়েল জমা থাকে।</p></details>
+    <details><summary>১০. ইঞ্জিনের অস্বাভাবিক শব্দ শুনলে প্রথমে কী করবেন? <span class="opts">A. জোরে চালাব　B. রেডিও বাড়াব　C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব　D. কাল দেখব</span></summary>
+      <p><span class="ans">উত্তর: C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব</span></p><p>বন্ধ করে অয়েল ও চুইয়ে পড়া যাচাই করুন।</p></details>
+  </section>
+
+  <section class="section">
+    <div class="notice">এই পাঠের মূল কথা এক লাইনে: শোষণ-সংকোচন-দহন-নিষ্কাশন, আর পিস্টনের ধাক্কাই ক্র্যাঙ্কশ্যাফট ঘোরায়। পরের পাঠে দেখব জ্বালানি, ঠান্ডা রাখা আর লুব্রিকেশন ব্যবস্থা।</div>
+    <a class="btn" href="/ssw-automobile-lesson-03.html">আগের পাঠ: Lesson ৩</a>
+    <a class="btn" href="/ssw-automobile-lesson-05.html">পরের পাঠ: Lesson ৫</a>
+  </section>
+</main>
+<footer>আপনার নিহোন — গাড়ি মেরামত Lesson ৪।</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
   "targetLanguage": "fil",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (824 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (223 strings), NVIDIA NIM z-ai/glm-5.3-flash (21 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1097 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (37 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -119,20 +119,28 @@
       "target": ") ay nagsimula sa kaligtasan ng bukid, lupa-buto, kapaligiran ng pagtatanim, abono-pestisidyo, sakit-insekto, ani at pag-aalaga ng hayop — kaalaman sa trabaho, pangungusap, salita, talumpati at pagsasanay kasama."
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Nag-aayos."
-    },
-    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Pag-aayos at Papanatili ng Sasakyan"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Ang aralin sa larangang ito ay ginagawa pa. Walang link pa."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও কাজের পরিচয় থেকে শুরু করে ওয়ার্কশপের নিরাপত্তা, যন্ত্রপাতি ও পরিমাপ, ইঞ্জিন, ব্রেক-টায়ার, স্টিয়ারিং-সাসপেনশন, বৈদ্যুতিক ব্যবস্থা ও",
+      "target": "Ang Lesson 1 ⁇ 9 ay binuo. Mula sa pagsusulit at pagkilala sa trabaho hanggang sa seguridad sa workshop, kagamitan at pagsukat, engine, brake-tire, steering-suspension, electrical system at"
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, ওয়ার্কশপে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "Hanggang sa pag-aaral, kasama ang mga salita, salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Nag-aayos."
     },
     {
       "source": "— বিমান খাত",
       "target": "— Larangan ng Abyasyon"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Ang aralin sa larangang ito ay ginagawa pa. Walang link pa."
     },
     {
       "source": "বই এখনো নেই",
@@ -441,6 +449,86 @@
     {
       "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
       "target": "Lesson 9 — Pag-aalaga ng Hayop 2: Kalusugan, Pagpaparami at Produkto"
+    },
+    {
+      "source": "গাড়ি মেরামত পরীক্ষা কীভাবে হয়",
+      "target": "Paano ang mga pagsubok sa pag-aayos ng sasakyan"
+    },
+    {
+      "source": "গাড়ি মেরামত ক্ষেত্রে পরীক্ষা দুই অংশে —",
+      "target": "Ang pagsubok sa pag-aayos ng sasakyan ay dalawang bahagi ⁇"
+    },
+    {
+      "source": "(জ্ঞানমূলক) ও",
+      "target": "(Kahintulot) At"
+    },
+    {
+      "source": "(ব্যবহারিক)। পরীক্ষা জাপানি ভাষায় হয়, তবে কানজিতে ফুরিগানা দেওয়া থাকে। পরীক্ষা পরিচালনা করে JASPA, বুকিং Prometric-এর মাধ্যমে।",
+      "target": "(Praktikal). Ang pagsusulit ay sa wikang Hapon, ngunit may furigana sa kanji. Pinangangasiwa ng JASPA ang pagsusulit, booking sa pamamagitan ng Prometric."
+    },
+    {
+      "source": "— জ্ঞানমূলক (সত্য-মিথ্যা ○×)",
+      "target": "⁇ Pang-unawa (katotohanan at kasinungalingan ○×)"
+    },
+    {
+      "source": "— ব্যবহারিক (হাতে-কলমে কাজ)",
+      "target": "⁇ Praktikal (mga gawa sa kamay)"
+    },
+    {
+      "source": "৩টি কাজ, ২০ মিনিট",
+      "target": "3 gawain, 20 minuto"
+    },
+    {
+      "source": "৬০% বা তার বেশি",
+      "target": "60% o higit pa"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে পাসের শর্ত পূরণ করতে হয়। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। পরীক্ষার ফি বদলাতে পারে, তাই বুকিংয়ের আগে অফিসিয়াল পেজে ফি ও তারিখ যাচাই করুন। তথ্যের তারিখ: ১৬ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী।",
+      "target": "Tandaan: Kailangang matugunan ang kondisyon ng pag-pass sa bawat bahagi nang hiwalay. Kasama na rin ang JFT-Basic o JLPT N4 o mas mataas na kakayahan sa Hapon. Maaaring magbago ang bayad sa pagsusulit, kaya suriin ang opisyal na pahina para sa bayad at petsa bago mag-booking. Petsa ng impormasyon: Ayon sa alam na impormasyon hanggang Disyembre 16, 2026."
+    },
+    {
+      "source": "গাড়ি মেরামত পাঠের তালিকা — Lesson ১–৯",
+      "target": "Listahan ng mga aral sa pag-aayos ng kotse ⁇ Lesson 1 ⁇ 9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: ওয়ার্কশপে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও বৈদ্যুতিক ব্যবস্থার পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Ang bawat leksiyon ay may mga salita sa workshop, mga keyword card, 30 salita, isang pag-uusap, at 10 mga praktikal na katanungan."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও কাজের পরিচয়",
+      "target": "Lesson 1 ⁇ Mga pagsubok at pagkakakilanlan sa trabaho"
+    },
+    {
+      "source": "Lesson ২ — ওয়ার্কশপের নিরাপত্তা ও দিনের শুরু",
+      "target": "Lesson 2 ⁇ Safety at Start of Day ng Workshop"
+    },
+    {
+      "source": "Lesson ৩ — যন্ত্রপাতি ও পরিমাপ",
+      "target": "Lesson 3 ⁇ Mga kagamitan at pagsukat"
+    },
+    {
+      "source": "Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Lesson 4 ⁇ Engine 1: istraktura at apat-stroke"
+    },
+    {
+      "source": "Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Lesson 5 ⁇ Engine 2: Pagbusog, paglamig at lubrication"
+    },
+    {
+      "source": "Lesson ৬ — চ্যাসিস ১: ব্রেক ও টায়ার",
+      "target": "Lesson 6 ⁇ Chassis 1: Brake at Tire"
+    },
+    {
+      "source": "Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Lesson 7 ⁇ Chassis 2: Steering, Suspension at Drivetrain"
+    },
+    {
+      "source": "Lesson ৮ — বৈদ্যুতিক ব্যবস্থা",
+      "target": "Lesson 8 ⁇ Sistema ng kuryente"
+    },
+    {
+      "source": "ধারণা ও জরুরি অবস্থা",
+      "target": "Mga ideya at emergency"
     },
     {
       "source": "কীভাবে পড়বেন",

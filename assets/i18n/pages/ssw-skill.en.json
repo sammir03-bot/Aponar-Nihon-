@@ -3,7 +3,7 @@
   "targetLanguage": "en",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (788 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (235 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (929 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (180 strings), NVIDIA NIM z-ai/glm-5.3-flash (25 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -119,20 +119,28 @@
       "target": ") to farm safety, soil and seeds, cultivation environment, fertilizers and pesticides, diseases and pests, harvesting and livestock farming — with work knowledge, sentences, vocabulary, conversations and exercises."
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "I'm getting ready."
-    },
-    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Automobile Repair & Maintenance"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Lessons for this sector are still being created. No links yet."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও কাজের পরিচয় থেকে শুরু করে ওয়ার্কশপের নিরাপত্তা, যন্ত্রপাতি ও পরিমাপ, ইঞ্জিন, ব্রেক-টায়ার, স্টিয়ারিং-সাসপেনশন, বৈদ্যুতিক ব্যবস্থা ও",
+      "target": "Lesson 1–9 ready. Starting from an introduction to the exam and work, to workshop safety, tools and measurement, engine, brakes-tires, steering-suspension, electrical system and"
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, ওয়ার্কশপে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "up to — with work knowledge, useful workshop sentences, vocabulary, conversations, and exercises."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "I'm getting ready."
     },
     {
       "source": "— বিমান খাত",
       "target": "— Aviation"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Lessons for this sector are still being created. No links yet."
     },
     {
       "source": "বই এখনো নেই",
@@ -441,6 +449,86 @@
     {
       "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
       "target": "Lesson 9 — Livestock Farming 2: Health, Breeding and Products"
+    },
+    {
+      "source": "গাড়ি মেরামত পরীক্ষা কীভাবে হয়",
+      "target": "How the automobile repair exam works"
+    },
+    {
+      "source": "গাড়ি মেরামত ক্ষেত্রে পরীক্ষা দুই অংশে —",
+      "target": "In the automobile repair field, the exam has two parts —"
+    },
+    {
+      "source": "(জ্ঞানমূলক) ও",
+      "target": "(Knowledge) and"
+    },
+    {
+      "source": "(ব্যবহারিক)। পরীক্ষা জাপানি ভাষায় হয়, তবে কানজিতে ফুরিগানা দেওয়া থাকে। পরীক্ষা পরিচালনা করে JASPA, বুকিং Prometric-এর মাধ্যমে।",
+      "target": "(Practical). The exam is conducted in Japanese, though furigana is provided for kanji. JASPA administers the exam, with booking through Prometric."
+    },
+    {
+      "source": "— জ্ঞানমূলক (সত্য-মিথ্যা ○×)",
+      "target": "— Knowledge (True-False ○×)"
+    },
+    {
+      "source": "— ব্যবহারিক (হাতে-কলমে কাজ)",
+      "target": "— Practical (Hands-on work)"
+    },
+    {
+      "source": "৩টি কাজ, ২০ মিনিট",
+      "target": "3 tasks, 20 minutes"
+    },
+    {
+      "source": "৬০% বা তার বেশি",
+      "target": "60% or higher"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে পাসের শর্ত পূরণ করতে হয়। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। পরীক্ষার ফি বদলাতে পারে, তাই বুকিংয়ের আগে অফিসিয়াল পেজে ফি ও তারিখ যাচাই করুন। তথ্যের তারিখ: ১৬ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী।",
+      "target": "Remember: You must meet the passing requirement separately in both parts. You also need JFT-Basic or JLPT N4 or higher Japanese qualification. Exam fees may change, so check the fee and dates on the official page before booking. Information date: As of information known up to 16 December 2026."
+    },
+    {
+      "source": "গাড়ি মেরামত পাঠের তালিকা — Lesson ১–৯",
+      "target": "Automobile Repair Lesson List — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: ওয়ার্কশপে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও বৈদ্যুতিক ব্যবস্থার পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Each lesson includes: useful workshop sentences, core knowledge cards, 30 vocabulary words, a conversation, and 10 practice questions. Study the safety and electrical system lessons with special attention."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও কাজের পরিচয়",
+      "target": "Lesson 1 — Introduction to the Exam and Work"
+    },
+    {
+      "source": "Lesson ২ — ওয়ার্কশপের নিরাপত্তা ও দিনের শুরু",
+      "target": "Lesson 2 — Workshop Safety and Starting the Day"
+    },
+    {
+      "source": "Lesson ৩ — যন্ত্রপাতি ও পরিমাপ",
+      "target": "Lesson 3 — Tools and Measurement"
+    },
+    {
+      "source": "Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Lesson 4 — Engine 1: Structure and Four-Stroke"
+    },
+    {
+      "source": "Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Lesson 5 — Engine 2: Fuel, Cooling, and Lubrication"
+    },
+    {
+      "source": "Lesson ৬ — চ্যাসিস ১: ব্রেক ও টায়ার",
+      "target": "Lesson 6 — Chassis 1: Brakes and Tires"
+    },
+    {
+      "source": "Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Lesson 7 — Chassis 2: Steering, Suspension, and Drivetrain"
+    },
+    {
+      "source": "Lesson ৮ — বৈদ্যুতিক ব্যবস্থা",
+      "target": "Lesson 8 — Electrical System"
+    },
+    {
+      "source": "ধারণা ও জরুরি অবস্থা",
+      "target": "Concepts and Emergencies"
     },
     {
       "source": "কীভাবে পড়বেন",

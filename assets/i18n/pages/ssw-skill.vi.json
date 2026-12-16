@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "ssw-skill",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (240 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (952 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (66 strings), NVIDIA NIM z-ai/glm-5.3-flash (50 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1104 strings), NVIDIA NIM z-ai/glm-5.3-flash (30 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -119,20 +119,28 @@
       "target": ") đến an toàn trang trại, đất-giống, môi trường canh tác, phân-thuốc trừ sâu, bệnh-sâu, thu hoạch và chăn nuôi — kèm kiến thức công việc, câu, từ, hội thoại và bài tập."
     },
     {
-      "source": "তৈরি হচ্ছে",
-      "target": "Được rồi."
-    },
-    {
       "source": "— গাড়ি মেরামত ও রক্ষণাবেক্ষণ",
       "target": "— Sửa chữa và bảo dưỡng ô tô"
     },
     {
-      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Bài học của ngành này vẫn đang được xây dựng. Hiện chưa có liên kết."
+      "source": "Lesson ১–৯ তৈরি। পরীক্ষা ও কাজের পরিচয় থেকে শুরু করে ওয়ার্কশপের নিরাপত্তা, যন্ত্রপাতি ও পরিমাপ, ইঞ্জিন, ব্রেক-টায়ার, স্টিয়ারিং-সাসপেনশন, বৈদ্যুতিক ব্যবস্থা ও",
+      "target": "Lesson 1–9 được tạo. Từ giới thiệu về kỳ thi và công việc đến an toàn xưởng, máy móc và đo lường, động cơ, phanh-lốp, lái-hệ thống treo, hệ thống điện và"
+    },
+    {
+      "source": "পর্যন্ত — কাজের জ্ঞান, ওয়ার্কশপে লাগার মতো বাক্য, শব্দ, কথোপকথন ও অনুশীলনীসহ।",
+      "target": "đến — kiến thức công việc, câu, từ, hội thoại và bài tập cần thiết trong xưởng."
+    },
+    {
+      "source": "তৈরি হচ্ছে",
+      "target": "Được rồi."
     },
     {
       "source": "— বিমান খাত",
       "target": "— Ngành hàng không"
+    },
+    {
+      "source": "এই ক্ষেত্রের পাঠ এখনো তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
+      "target": "Bài học của ngành này vẫn đang được xây dựng. Hiện chưa có liên kết."
     },
     {
       "source": "বই এখনো নেই",
@@ -441,6 +449,86 @@
     {
       "source": "Lesson ৯ — পশুপালন ২: স্বাস্থ্য, প্রজনন ও পণ্য",
       "target": "Lesson 9 — Chăn nuôi 2: Sức khỏe, sinh sản và sản phẩm"
+    },
+    {
+      "source": "গাড়ি মেরামত পরীক্ষা কীভাবে হয়",
+      "target": "Kỳ thi sửa chữa xe diễn ra như thế nào"
+    },
+    {
+      "source": "গাড়ি মেরামত ক্ষেত্রে পরীক্ষা দুই অংশে —",
+      "target": "Trong lĩnh vực sửa chữa xe, kỳ thi có hai phần —"
+    },
+    {
+      "source": "(জ্ঞানমূলক) ও",
+      "target": "(Kiến thức) và"
+    },
+    {
+      "source": "(ব্যবহারিক)। পরীক্ষা জাপানি ভাষায় হয়, তবে কানজিতে ফুরিগানা দেওয়া থাকে। পরীক্ষা পরিচালনা করে JASPA, বুকিং Prometric-এর মাধ্যমে।",
+      "target": "(Thực hành). Kỳ thi diễn ra bằng tiếng Nhật, tuy nhiên kanji có furigana. Kỳ thi do JASPA tổ chức, đặt lịch qua Prometric."
+    },
+    {
+      "source": "— জ্ঞানমূলক (সত্য-মিথ্যা ○×)",
+      "target": "— Kiến thức (Đúng-Sai ○×)"
+    },
+    {
+      "source": "— ব্যবহারিক (হাতে-কলমে কাজ)",
+      "target": "— Thực hành (Làm việc tay chân)"
+    },
+    {
+      "source": "৩টি কাজ, ২০ মিনিট",
+      "target": "3 công việc, 20 phút"
+    },
+    {
+      "source": "৬০% বা তার বেশি",
+      "target": "60% trở lên"
+    },
+    {
+      "source": "মনে রাখুন: দুটো অংশেই আলাদা করে পাসের শর্ত পূরণ করতে হয়। সঙ্গে JFT-Basic অথবা JLPT N4 বা তার উপরের জাপানি যোগ্যতাও লাগে। পরীক্ষার ফি বদলাতে পারে, তাই বুকিংয়ের আগে অফিসিয়াল পেজে ফি ও তারিখ যাচাই করুন। তথ্যের তারিখ: ১৬ ডিসেম্বর ২০২৬ পর্যন্ত জানা তথ্য অনুযায়ী।",
+      "target": "Lưu ý: Cần đáp ứng điều kiện đỗ riêng biệt cho cả hai phần. Cùng với đó cần JFT-Basic hoặc trình độ tiếng Nhật JLPT N4 trở lên. Phí thi có thể thay đổi, vì vậy hãy kiểm tra phí và ngày thi trên trang chính thức trước khi đặt lịch. Ngày thông tin: Theo thông tin biết đến ngày 16 tháng 12 năm 2026."
+    },
+    {
+      "source": "গাড়ি মেরামত পাঠের তালিকা — Lesson ১–৯",
+      "target": "Danh sách bài học sửa chữa xe — Lesson 1–9"
+    },
+    {
+      "source": "প্রতিটি পাঠে আছে: ওয়ার্কশপে লাগার মতো বাক্য, মূল জ্ঞানের কার্ড, ৩০টি শব্দ, একটি কথোপকথন ও ১০টি অনুশীলনী প্রশ্ন। নিরাপত্তা ও বৈদ্যুতিক ব্যবস্থার পাঠ বিশেষ মনোযোগ দিয়ে পড়ুন।",
+      "target": "Mỗi bài có: Câu cần thiết trong xưởng, thẻ kiến thức cơ bản, 30 từ vựng, một hội thoại và 10 câu hỏi bài tập. Hãy đọc kỹ bài an toàn và hệ thống điện."
+    },
+    {
+      "source": "Lesson ১ — পরীক্ষা ও কাজের পরিচয়",
+      "target": "Lesson 1 — Giới thiệu kỳ thi và công việc"
+    },
+    {
+      "source": "Lesson ২ — ওয়ার্কশপের নিরাপত্তা ও দিনের শুরু",
+      "target": "Lesson 2 — An toàn xưởng và bắt đầu ngày"
+    },
+    {
+      "source": "Lesson ৩ — যন্ত্রপাতি ও পরিমাপ",
+      "target": "Lesson 3 — Máy móc và đo lường"
+    },
+    {
+      "source": "Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Lesson 4 — Động cơ 1: Cấu tạo và bốn thì"
+    },
+    {
+      "source": "Lesson ৫ — ইঞ্জিন ২: জ্বালানি, ঠান্ডা ও লুব্রিকেশন",
+      "target": "Lesson 5 — Động cơ 2: Nhiên liệu, làm mát và bôi trơn"
+    },
+    {
+      "source": "Lesson ৬ — চ্যাসিস ১: ব্রেক ও টায়ার",
+      "target": "Lesson 6 — Khung gầm 1: Phanh và lốp"
+    },
+    {
+      "source": "Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Lesson 7 — Khung gầm 2: Lái, hệ thống treo và truyền động"
+    },
+    {
+      "source": "Lesson ৮ — বৈদ্যুতিক ব্যবস্থা",
+      "target": "Lesson 8 — Hệ thống điện"
+    },
+    {
+      "source": "ধারণা ও জরুরি অবস্থা",
+      "target": "Khái niệm và tình huống khẩn cấp"
     },
     {
       "source": "কীভাবে পড়বেন",
