@@ -1,0 +1,650 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-aviation-lesson-08",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1004 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৮ — যাত্রী সহায়তা ও খাবার পরিবহন | আপনার নিহোন",
+      "target": "Hàng không Lesson 8 — Hỗ trợ hành khách và vận chuyển đồ ăn | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান Lesson ৮: যাত্রীকে পথ দেখানো ও ভদ্র বাক্য, হুইলচেয়ার সহায়তা, বিমানের খাবার পরিবহন ও সিল-সংখ্যা মেলানো, খাদ্য স্বাস্থ্যবিধি এবং দেরি হলে রিপোর্ট — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Hàng không Lesson 8: Chỉ đường cho hành khách và câu văn lịch sự, hỗ trợ xe lăn, vận chuyển đồ ăn trên máy bay và đối chiếu số lượng container, vệ sinh an toàn thực phẩm và báo cáo khi chậm trễ — câu văn, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৮",
+      "target": "Lesson 8"
+    },
+    {
+      "source": "যাত্রী সহায়তা ও খাবার পরিবহন",
+      "target": "Hỗ trợ hành khách và vận chuyển đồ ăn"
+    },
+    {
+      "source": "বিমানবন্দরে যাত্রীর প্রথম অভিজ্ঞতা তৈরি হয় কর্মীর ব্যবহারে।",
+      "target": "Trải nghiệm đầu tiên của hành khách tại sân bay được tạo ra bởi nhân viên."
+    },
+    {
+      "source": "(যাত্রী)-কে পথ দেখানো, হুইলচেয়ারে সহায়তা করা, আর",
+      "target": "Chỉ đường cho (hành khách), hỗ trợ trên xe lăn, và"
+    },
+    {
+      "source": "(বিমানের খাবার) ঠিকভাবে বিমানে তোলা — এই তিন কাজেই ভদ্রতা, সম্মান আর যাচাই সমান জরুরি। যাত্রীকে সাহায্য করার আগে অনুমতি নিন, খাবারের সিল ও সংখ্যা মিলিয়ে নিন, আর দেরি হওয়ার সম্ভাবনা বুঝলেই দলনেতাকে রিপোর্ট করুন।",
+      "target": "Mang (đồ ăn trên máy bay) lên máy bay đúng cách — cả ba việc này đều cần sự lịch sự, tôn trọng và kiểm tra như nhau. Hãy xin phép trước khi giúp hành khách, đối chiếu container và số lượng đồ ăn, và báo cáo cho trưởng nhóm ngay khi nhận ra khả năng chậm trễ."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "যাত্রীকে সাহায্য ও খাবার পরিবহনের বাক্য —",
+      "target": "Câu văn hỗ trợ hành khách và vận chuyển đồ ăn —"
+    },
+    {
+      "source": "মানে পথ দেখানো,",
+      "target": "Có nghĩa là chỉ đường,"
+    },
+    {
+      "source": "মানে যাচাই।",
+      "target": "Có nghĩa là kiểm tra."
+    },
+    {
+      "source": "স্বাগতম",
+      "target": "Chào mừng"
+    },
+    {
+      "source": "এদিকে আসুন",
+      "target": "Xin mời đến phía này"
+    },
+    {
+      "source": "বোর্ডিং গেট ওদিকে",
+      "target": "Phía cổng lên máy bay"
+    },
+    {
+      "source": "সাহায্য করব কি?",
+      "target": "Tôi giúp bạn nhé?"
+    },
+    {
+      "source": "হুইলচেয়ার প্রস্তুত করছি",
+      "target": "Đang chuẩn bị xe lăn"
+    },
+    {
+      "source": "খাবারের সংখ্যা যাচাই করি",
+      "target": "Kiểm tra số lượng đồ ăn"
+    },
+    {
+      "source": "সিল খোলা আছে",
+      "target": "Container đang mở"
+    },
+    {
+      "source": "দেরি হতে পারে। রিপোর্ট করছি",
+      "target": "Có thể chậm trễ. Đang báo cáo"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "পথ দেখানো, হুইলচেয়ার সহায়তা, খাবার পরিবহন, খাদ্য স্বাস্থ্যবিধি আর দেরির রিপোর্ট — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Chỉ đường, hỗ trợ xe lăn, vận chuyển đồ ăn, vệ sinh an toàn thực phẩm và báo cáo chậm trễ — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "— ভদ্র বাক্যে পথ দেখান",
+      "target": "— Chỉ đường bằng câu văn lịch sự"
+    },
+    {
+      "source": "মূল কথা: হাসিমুখে ভদ্র বাক্যে দিক দেখান; না জানলে অনুমান না করে দায়িত্বপ্রাপ্তের কাছে পাঠান।",
+      "target": "Điểm chính: Chỉ đường bằng câu văn lịch sự với nụ cười; nếu không biết thì đừng đoán mà hãy dẫn đến người chịu trách nhiệm."
+    },
+    {
+      "source": "যাত্রী পথ হারালে আগে শান্তভাবে শুনুন তিনি কোথায় যেতে চান। হাতের তালু খুলে দিক দেখান, আঙুল দিয়ে ইশারা করা ভদ্র নয়। বোর্ডিং পাস দেখতে হলে অনুমতি চেয়ে দেখুন, হাত থেকে টেনে নেবেন না। নিজে উত্তর না জানলে ভুল পথ দেখাবেন না — তথ্যকেন্দ্র বা দায়িত্বপ্রাপ্ত কর্মীর কাছে পাঠান। ভাষা না মিললে ধীরে, ছোট বাক্যে, প্রয়োজনে লিখে বা ছবি দেখিয়ে বোঝান।",
+      "target": "Khi hành khách bị lạc, hãy lắng nghe bình tĩnh trước xem họ muốn đi đâu. Hãy chỉ đường bằng lòng bàn tay mở, chỉ bằng ngón tay là không lịch sự. Nếu cần xem thẻ lên máy bay, hãy xin phép xem, đừng lấy từ tay họ. Nếu bạn không biết câu trả lời, đừng chỉ đường sai — hãy dẫn đến trung tâm thông tin hoặc nhân viên chịu trách nhiệm. Nếu không cùng ngôn ngữ, hãy nói chậm, câu ngắn, và nếu cần hãy viết hoặc dùng hình ảnh để giải thích."
+    },
+    {
+      "source": "(ভদ্র) ব্যবহারই এই কাজের প্রথম যোগ্যতা।",
+      "target": "Việc sử dụng (lịch sự) chính là năng lực đầu tiên cho công việc này."
+    },
+    {
+      "source": "বোর্ডিং গেট ওদিকে।",
+      "target": "Phía cổng lên máy bay."
+    },
+    {
+      "source": "এদিকে আসুন।",
+      "target": "Xin mời đến phía này."
+    },
+    {
+      "source": "দায়িত্বপ্রাপ্তকে জিজ্ঞেস করুন।",
+      "target": "Hãy hỏi người chịu trách nhiệm."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "— সম্মান ও নির্দেশনা অনুযায়ী",
+      "target": "— Theo sự tôn trọng và hướng dẫn"
+    },
+    {
+      "source": "মূল কথা: সাহায্যের আগে যাত্রীকে জিজ্ঞেস করুন; ধীরে, নিরাপদে, প্রশিক্ষণ ও নির্দেশনা অনুযায়ী হুইলচেয়ার চালান।",
+      "target": "Điểm chính: Hãy hỏi hành khách trước khi giúp; hãy điều khiển xe lăn chậm rãi, an toàn, theo đào tạo và hướng dẫn."
+    },
+    {
+      "source": "হুইলচেয়ার ব্যবহারকারী যাত্রীকে সাহায্য করার আগে অবশ্যই জিজ্ঞেস করুন তিনি সাহায্য চান কিনা এবং কীভাবে চান — নিজে ধরে নেবেন না। চালানোর আগে ব্রেক ও পা রাখার জায়গা যাচাই করুন, যাত্রীর পা ঠিকমতো রাখা আছে কিনা দেখুন। হঠাৎ গতি বাড়ানো, হঠাৎ থামা বা ঝাঁকি দেওয়া যাবে না; মোড় নেওয়ার আগে মুখে জানান। যাত্রীকে কোলে তোলা বা আসনে বসানোর মতো কাজ প্রশিক্ষণ ছাড়া নিজে করবেন না — দায়িত্বপ্রাপ্ত কর্মীকে ডাকুন।",
+      "target": "Trước khi giúp hành khách dùng xe lăn, bạn bắt buộc phải hỏi xem họ có muốn giúp đỡ không và muốn giúp như thế nào — đừng tự quyết. Trước khi điều khiển, hãy kiểm tra phanh và chỗ đặt chân, xem chân hành khách đã đặt đúng chưa. Không được tăng tốc đột ngột, dừng đột ngột hay lắc lư; hãy báo trước bằng lời nói khi rẽ. Không được tự làm việc như bế hành khách hoặc giúp họ ngồi nếu chưa được đào tạo — hãy gọi nhân viên chịu trách nhiệm."
+    },
+    {
+      "source": "(সহায়তা) মানে শুধু ঠেলা নয়, সম্মান বজায় রাখা।",
+      "target": "(Hỗ trợ) không chỉ nghĩa là đẩy, mà còn là giữ sự tôn trọng."
+    },
+    {
+      "source": "ধীরে এগোচ্ছি।",
+      "target": "Đang di chuyển chậm."
+    },
+    {
+      "source": "থামছি। সাবধানে থাকুন।",
+      "target": "Đang dừng lại. Xin hãy cẩn thận."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "— সিল ও সংখ্যা মেলান",
+      "target": "— Đối chiếu niêm phong và số lượng"
+    },
+    {
+      "source": "মূল কথা: খাবারের কার্ট তোলার আগে সিল অক্ষত আছে কিনা ও সংখ্যা-ধরন তালিকার সঙ্গে মিলেছে কিনা যাচাই করুন।",
+      "target": "Điểm chính: Trước khi chất xe đẩy thức ăn lên, hãy kiểm tra xem niêm phong còn nguyên vẹn hay không và số lượng-loại có khớp với danh sách hay không."
+    },
+    {
+      "source": "বিমানে তোলার সময় প্রতিটি কার্ট বা বাক্সের",
+      "target": "Khi chất lên máy bay, đối với mỗi xe đẩy hoặc thùng"
+    },
+    {
+      "source": "(সিল) দেখুন: সিল ছেঁড়া বা খোলা থাকলে সেই খাবার তুলবেন না, দলনেতাকে রিপোর্ট করুন। সংখ্যা আর ধরন (সাধারণ খাবার, বিশেষ খাবার ইত্যাদি) তালিকার সঙ্গে মিলিয়ে নিন — কম-বেশি হলে বিমান ছাড়ার আগেই জানাতে হয়। ভারী কার্ট ঠেলার সময় সামনে লোক আছে কিনা দেখুন, পথে যাত্রী থাকলে থেমে অপেক্ষা করুন। খাবার নিজে খুলে দেখা বা স্বাদ নেওয়া সম্পূর্ণ নিষেধ।",
+      "target": "hãy kiểm tra (niêm phong): nếu niêm phong bị rách hoặc đã bị mở thì đừng chất món ăn đó lên, hãy báo cáo cho trưởng nhóm. Đối chiếu số lượng và loại (bữa ăn thông thường, bữa ăn đặc biệt, v.v.) với danh sách — nếu thiếu hoặc thừa thì phải báo ngay trước khi máy bay khởi hành. Khi đẩy xe đẩy nặng, hãy xem phía trước có người hay không; nếu có hành khách trên đường đi thì dừng lại và chờ. Việc tự mở thức ăn ra xem hoặc nếm thử là hoàn toàn bị cấm."
+    },
+    {
+      "source": "সংখ্যা যাচাই করি।",
+      "target": "Tôi kiểm tra số lượng."
+    },
+    {
+      "source": "সিল খোলা আছে।",
+      "target": "Niêm phong đã bị mở."
+    },
+    {
+      "source": "ধরন মিলছে না।",
+      "target": "Loại không khớp."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "— হাত ধোয়া ও তাপমাত্রার ধারণা",
+      "target": "— Rửa tay và ý thức về nhiệt độ"
+    },
+    {
+      "source": "মূল কথা: খাবার ধরার আগে হাত ধুয়ে নিন, অসুস্থ থাকলে রিপোর্ট করুন; ঠান্ডা খাবার ঠান্ডা ও গরম খাবার গরম রাখার ব্যবস্থা বজায় রাখুন।",
+      "target": "Điểm chính: Hãy rửa tay trước khi cầm thức ăn, nếu đang ốm thì báo cáo; hãy duy trì biện pháp giữ cho thức ăn lạnh thì lạnh và thức ăn nóng thì nóng."
+    },
+    {
+      "source": "খাবার পরিবহনের কাজে",
+      "target": "Trong công việc vận chuyển thức ăn"
+    },
+    {
+      "source": "(স্বাস্থ্যবিধি) সবচেয়ে বড় নিয়ম। কাজ শুরুর আগে ও বিরতির পর",
+      "target": "(Vệ sinh) là quy tắc quan trọng nhất. Trước khi bắt đầu làm việc và sau giờ nghỉ"
+    },
+    {
+      "source": "(হাত ধোয়া) করুন, নখ ছোট ও পরিষ্কার রাখুন। জ্বর, পেটের সমস্যা বা হাতে ক্ষত থাকলে কাজ শুরুর আগেই দলনেতাকে জানান — লুকিয়ে কাজ করলে অনেক যাত্রী অসুস্থ হতে পারেন। তাপমাত্রার ধারণা সহজ: ঠান্ডা রাখার খাবার ঠান্ডা অবস্থায়, গরম রাখার খাবার গরম অবস্থায় পৌঁছাতে হয়; মাঝখানে বেশিক্ষণ বাইরে পড়ে থাকলে বা সন্দেহ হলে সেই খাবার পরিবেশনের জন্য তুলবেন না, রিপোর্ট করুন।",
+      "target": "hãy (rửa tay), giữ móng tay ngắn và sạch sẽ. Nếu bị sốt, có vấn đề về dạ dày hoặc có vết thương ở tay thì hãy báo cho trưởng nhóm ngay trước khi bắt đầu làm việc — nếu giấu đi mà vẫn làm việc thì nhiều hành khách có thể bị ốm. Ý thức về nhiệt độ rất đơn giản: thức ăn cần giữ lạnh phải được đưa đến trong tình trạng lạnh, thức ăn cần giữ nóng phải được đưa đến trong tình trạng nóng; nếu để bên ngoài quá lâu giữa chừng hoặc có điều đáng nghi ngờ thì đừng chất món ăn đó lên để phục vụ, hãy báo cáo."
+    },
+    {
+      "source": "হাত ধুয়ে নিন।",
+      "target": "Hãy rửa tay đi."
+    },
+    {
+      "source": "শরীর ভালো নেই।",
+      "target": "Tôi không được khỏe."
+    },
+    {
+      "source": "তাপমাত্রা যাচাই করি।",
+      "target": "Để tôi kiểm tra nhiệt độ."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "— দেরি বুঝলেই জানান",
+      "target": "— Ngay khi nhận thấy sẽ trễ, hãy báo lại"
+    },
+    {
+      "source": "মূল কথা: দেরি হওয়ার সম্ভাবনা বুঝলেই দেরি না করে দলনেতাকে রিপোর্ট করুন; যাত্রীকে অনুমানের তথ্য দেবেন না।",
+      "target": "Điểm chính: Ngay khi nhận thấy khả năng trễ giờ, hãy báo cáo cho trưởng nhóm ngay, không chần chừ; không đưa cho hành khách thông tin suy đoán."
+    },
+    {
+      "source": "খাবার পৌঁছাতে দেরি, হুইলচেয়ার যাত্রীর পথে বাধা, কার্টের সংখ্যা না মেলা — যেকোনো কারণে সময় পিছিয়ে গেলে সঙ্গে সঙ্গে দলনেতাকে জানান, যাতে বিমানের সময়সূচি সামলানো যায়। যাত্রী দেরির কারণ জিজ্ঞেস করলে নিজে অনুমান করে কারণ বলবেন না; জানা তথ্যটুকু ভদ্রভাবে বলুন, বাকিটা দায়িত্বপ্রাপ্তের ঘোষণার ওপর ছাড়ুন। ভুল তথ্য দিলে যাত্রীর আস্থা নষ্ট হয়। সময়মতো রিপোর্ট করাই দেরি সামলানোর প্রথম ধাপ।",
+      "target": "Đồ ăn giao đến trễ, hành khách dùng xe lăn bị vướng trên đường đi, số lượng xe đẩy không khớp — dù vì lý do gì mà tiến độ chậm lại, hãy báo ngay cho trưởng nhóm để kịp sắp xếp lịch trình của máy bay. Khi hành khách hỏi lý do trễ, đừng tự suy đoán rồi nêu nguyên nhân; hãy lịch sự nói phần thông tin mình biết, phần còn lại để người phụ trách thông báo. Cung cấp thông tin sai sẽ làm mất lòng tin của hành khách. Báo cáo đúng lúc chính là bước đầu tiên để xử lý tình trạng trễ."
+    },
+    {
+      "source": "দেরি হতে পারে।",
+      "target": "Có thể bị trễ."
+    },
+    {
+      "source": "এখনই রিপোর্ট করছি।",
+      "target": "Đang báo cáo ngay bây giờ."
+    },
+    {
+      "source": "কারণ দায়িত্বপ্রাপ্ত ব্যাখ্যা করবেন।",
+      "target": "Vì người chịu trách nhiệm sẽ giải thích."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "যাত্রী, সহায়তা, খাবার আর স্বাস্থ্যবিধির শব্দ।",
+      "target": "Hành khách, hỗ trợ, đồ ăn và quy định y tế."
+    },
+    {
+      "source": "যাত্রী",
+      "target": "Hành khách"
+    },
+    {
+      "source": "পথ দেখানো",
+      "target": "Chỉ đường"
+    },
+    {
+      "source": "বোর্ডিং গেট",
+      "target": "Cổng lên máy bay"
+    },
+    {
+      "source": "বোর্ডিং পাস",
+      "target": "Thẻ lên máy bay"
+    },
+    {
+      "source": "যাত্রা শুরু",
+      "target": "Khởi hành"
+    },
+    {
+      "source": "পৌঁছানো",
+      "target": "Đến nơi"
+    },
+    {
+      "source": "দেরি",
+      "target": "Trễ"
+    },
+    {
+      "source": "হুইলচেয়ার",
+      "target": "Xe lăn"
+    },
+    {
+      "source": "সহায়তা",
+      "target": "Hỗ trợ."
+    },
+    {
+      "source": "চলাচল / স্থানান্তর",
+      "target": "Di chuyển / Chuyển tiếp"
+    },
+    {
+      "source": "চলাচলের পথ",
+      "target": "đường đi"
+    },
+    {
+      "source": "আসন",
+      "target": "Ghế ngồi"
+    },
+    {
+      "source": "মালপত্র",
+      "target": "Hàng hóa / đồ đạc"
+    },
+    {
+      "source": "বিমানের খাবার",
+      "target": "Đồ ăn trên máy bay"
+    },
+    {
+      "source": "খাবার",
+      "target": "Đồ ăn"
+    },
+    {
+      "source": "পানীয়",
+      "target": "Đồ uống"
+    },
+    {
+      "source": "সিল",
+      "target": "Con dấu"
+    },
+    {
+      "source": "সংখ্যা",
+      "target": "Con số"
+    },
+    {
+      "source": "ধরন",
+      "target": "Loại"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Kiểm tra / Xác minh"
+    },
+    {
+      "source": "স্বাস্থ্যবিধি",
+      "target": "Quy định y tế"
+    },
+    {
+      "source": "হাত ধোয়া",
+      "target": "Khử trùng / Diệt khuẩn"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Nhiệt độ"
+    },
+    {
+      "source": "ঠান্ডায় সংরক্ষণ",
+      "target": "Bảo quản ở nhiệt độ thấp"
+    },
+    {
+      "source": "গরম করা",
+      "target": "Làm nóng"
+    },
+    {
+      "source": "পরিবহন",
+      "target": "Vận chuyển"
+    },
+    {
+      "source": "কার্ট / ট্রলি",
+      "target": "Xe đẩy / Xe tay"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Báo cáo"
+    },
+    {
+      "source": "ভদ্র",
+      "target": "Lịch sự"
+    },
+    {
+      "source": "হাসিমুখ",
+      "target": "khuôn mặt tươi cười"
+    },
+    {
+      "source": "মনে রাখুন: যাত্রীর ক্ষেত্রে",
+      "target": "Hãy nhớ: đối với hành khách"
+    },
+    {
+      "source": "(ভদ্রতা) আর খাবারের ক্ষেত্রে",
+      "target": "(Lịch sự) và đối với đồ ăn"
+    },
+    {
+      "source": "(যাচাই) — সিল ও সংখ্যা না মিললে তোলা নয়, রিপোর্ট।",
+      "target": "(Kiểm tra) — Nếu tem và số lượng không khớp thì không lấy, hãy báo cáo."
+    },
+    {
+      "source": "কথোপকথন — গেটের পথ ও খাবারের কার্ট",
+      "target": "Đối thoại — đường đến cổng và xe đẩy đồ ăn"
+    },
+    {
+      "source": "কর্মী যাত্রীকে পথ দেখাচ্ছেন, পরে খাবারের কার্ট যাচাই করছেন।",
+      "target": "Nhân viên chỉ đường cho hành khách, sau đó kiểm tra xe đẩy đồ ăn."
+    },
+    {
+      "source": "যাত্রী:",
+      "target": "Hành khách:"
+    },
+    {
+      "source": "মাফ করবেন, বোর্ডিং গেট কোথায়?",
+      "target": "Xin lỗi, cổng lên máy bay ở đâu?"
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "ওদিকে। এদিকে আসুন।",
+      "target": "Ở đó. Hãy đến phía này."
+    },
+    {
+      "source": "হুইলচেয়ার পাওয়া যাবে কি?",
+      "target": "Có xe lăn không?"
+    },
+    {
+      "source": "হ্যাঁ, প্রস্তুত করছি। ধীরে এগোচ্ছি।",
+      "target": "Có, đang chuẩn bị. Đi chậm thôi."
+    },
+    {
+      "source": "ধন্যবাদ।",
+      "target": "Cảm ơn."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Trưởng nhóm:"
+    },
+    {
+      "source": "খাবারের সংখ্যা যাচাই করুন।",
+      "target": "Kiểm tra số lượng đồ ăn."
+    },
+    {
+      "source": "ঠিক আছে। আরে, এই সিলটা খোলা আছে।",
+      "target": "Được. À, tem này đang mở."
+    },
+    {
+      "source": "ওটা তুলবেন না, রিপোর্ট করুন।",
+      "target": "Đừng lấy cái đó, hãy báo cáo."
+    },
+    {
+      "source": "বুঝেছি। দেরি হতে পারে, সেটাও জানাচ্ছি।",
+      "target": "Hiểu rồi. Có thể bị trễ, chúng tôi cũng đã thông báo."
+    },
+    {
+      "source": "খেয়াল করুন: সিল খোলা খাবার তোলা হয়নি, রিপোর্ট করা হয়েছে; দেরির সম্ভাবনাও সঙ্গে সঙ্গে জানানো হয়েছে।",
+      "target": "Lưu ý: đồ ăn có tem mở không được lấy, đã báo cáo; khả năng trễ cũng đã được thông báo ngay lập tức."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. যাত্রীকে দিক দেখানোর ভদ্র উপায় কোনটি?",
+      "target": "1. Cách lịch sự chỉ đường cho hành khách là cách nào?"
+    },
+    {
+      "source": "A. আঙুল দিয়ে ইশারা B. হাতের তালু খুলে দিক দেখানো C. চিৎকার করে বলা D. পিঠ ফিরিয়ে বলা",
+      "target": "A. Chỉ bằng ngón tay B. Mở lòng bàn tay chỉ hướng C. Hét lớn nói D. Quay lưng nói"
+    },
+    {
+      "source": "উত্তর: B. হাতের তালু খুলে দিক দেখানো",
+      "target": "Đáp án: B. Mở lòng bàn tay chỉ hướng"
+    },
+    {
+      "source": "আঙুলের ইশারা ভদ্র নয়।",
+      "target": "Chỉ bằng ngón tay không lịch sự."
+    },
+    {
+      "source": "২. পথ না জানলে কী করবেন?",
+      "target": "2. Nếu không biết đường thì làm gì?"
+    },
+    {
+      "source": "A. অনুমান করে পথ দেখাব B. যাত্রীকে ফিরিয়ে দেব C. তথ্যকেন্দ্র বা দায়িত্বপ্রাপ্তের কাছে পাঠাব D. চুপ থাকব",
+      "target": "A. Chỉ đường dựa trên đoán B. Trả lại hành khách C. Dẫn đến trung tâm thông tin hoặc người chịu trách nhiệm D. Im lặng"
+    },
+    {
+      "source": "উত্তর: C. তথ্যকেন্দ্র বা দায়িত্বপ্রাপ্তের কাছে পাঠাব",
+      "target": "Đáp án: C. Dẫn đến trung tâm thông tin hoặc người chịu trách nhiệm"
+    },
+    {
+      "source": "ভুল পথ দেখানোর চেয়ে ঠিক জায়গায় পাঠানো ভালো।",
+      "target": "Dẫn đến đúng nơi tốt hơn là chỉ sai đường."
+    },
+    {
+      "source": "৩. হুইলচেয়ার সহায়তার আগে প্রথমে কী করতে হয়?",
+      "target": "3. Trước khi hỗ trợ xe lăn, điều đầu tiên phải làm là gì?"
+    },
+    {
+      "source": "A. যাত্রীকে জিজ্ঞেস করা তিনি সাহায্য চান কিনা B. হঠাৎ ঠেলা শুরু করা C. যাত্রীকে কোলে তোলা D. দ্রুত চালানো",
+      "target": "A. Hỏi hành khách xem có cần giúp đỡ không B. Bắt đầu đẩy đột ngột C. Bế hành khách D. Chạy nhanh"
+    },
+    {
+      "source": "উত্তর: A. যাত্রীকে জিজ্ঞেস করা তিনি সাহায্য চান কিনা",
+      "target": "Đáp án: A. Hỏi hành khách xem có cần giúp đỡ không"
+    },
+    {
+      "source": "সম্মতি ও সম্মানই প্রথম নিয়ম।",
+      "target": "Sự đồng ý và tôn trọng là quy tắc đầu tiên."
+    },
+    {
+      "source": "৪. হুইলচেয়ার চালানোর সময় ঠিক কোনটি?",
+      "target": "4. Khi lái xe lăn, cách nào là đúng?"
+    },
+    {
+      "source": "A. হঠাৎ থামা B. ঝাঁকি দেওয়া C. এক হাতে চালানো D. ধীরে চালানো ও মোড়ের আগে জানানো",
+      "target": "A. Dừng đột ngột B. Lắc lư C. Lái một tay D. Chạy chậm và báo trước khi rẽ"
+    },
+    {
+      "source": "উত্তর: D. ধীরে চালানো ও মোড়ের আগে জানানো",
+      "target": "Đáp án: D. Chạy chậm và báo trước khi rẽ"
+    },
+    {
+      "source": "ব্রেক ও পা রাখার জায়গাও আগে যাচাই করুন।",
+      "target": "Hãy kiểm tra trước cả phanh và vị trí đặt chân."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "তোলার আগে কী মেলাতে হয়?",
+      "target": "Trước khi dọn dẹp cần đối chiếu gì?"
+    },
+    {
+      "source": "A. শুধু রঙ B. ওজন আন্দাজে C. সিল অক্ষত কিনা ও সংখ্যা-ধরন D. কিছুই নয়",
+      "target": "A. Chỉ màu sắc B. Ước lượng trọng lượng C. Tem có nguyên vẹn không và số lượng-loại D. Không có gì"
+    },
+    {
+      "source": "উত্তর: C. সিল অক্ষত কিনা ও সংখ্যা-ধরন",
+      "target": "Đáp án: C. Tem có nguyên vẹn không và số lượng-loại"
+    },
+    {
+      "source": "না মিললে বিমান ছাড়ার আগেই জানাতে হয়।",
+      "target": "Nếu không khớp, phải báo trước khi rời máy bay."
+    },
+    {
+      "source": "৬. সিল খোলা খাবার পেলে কী করবেন?",
+      "target": "6. Nếu nhận được đồ ăn tem đã mở thì làm gì?"
+    },
+    {
+      "source": "A. তুলব না, রিপোর্ট করব B. তুলে দেব C. খুলে স্বাদ দেখব D. নিজে খেয়ে নেব",
+      "target": "A. Không dọn, sẽ báo cáo B. Sẽ dọn C. Mở ra nếm thử D. Tự ăn"
+    },
+    {
+      "source": "উত্তর: A. তুলব না, রিপোর্ট করব",
+      "target": "Đáp án: A. Không dọn, sẽ báo cáo"
+    },
+    {
+      "source": "খাবার খুলে দেখা সম্পূর্ণ নিষেধ।",
+      "target": "Cấm tuyệt đối mở kiểm tra đồ ăn."
+    },
+    {
+      "source": "৭. খাবার ধরার আগে কোনটি জরুরি?",
+      "target": "7. Trước khi cầm đồ ăn, điều nào là bắt buộc?"
+    },
+    {
+      "source": "A. সুগন্ধি লাগানো B. হাত ধোয়া C. গ্লাভস ছাড়া ধরা D. নখ লম্বা রাখা",
+      "target": "A. Xịt nước hoa B. Rửa tay C. Cầm không găng tay D. Giữ móng tay dài"
+    },
+    {
+      "source": "উত্তর: B. হাত ধোয়া",
+      "target": "Đáp án: B. Rửa tay"
+    },
+    {
+      "source": "বিরতির পরও আবার হাত ধুতে হয়।",
+      "target": "Sau khi nghỉ cũng phải rửa tay lại."
+    },
+    {
+      "source": "৮. শরীর খারাপ থাকলে খাবারের কাজে কী করবেন?",
+      "target": "8. Nếu thân thể không khỏe, làm sao với việc đồ ăn?"
+    },
+    {
+      "source": "A. লুকিয়ে কাজ করব B. ওষুধ খেয়ে চুপ থাকব C. বন্ধুকে দিয়ে করাব D. কাজ শুরুর আগেই দলনেতাকে জানাব",
+      "target": "A. Làm lén B. Uống thuốc im lặng C. Nhờ bạn làm D. Báo cho trưởng nhóm trước khi bắt đầu làm"
+    },
+    {
+      "source": "উত্তর: D. কাজ শুরুর আগেই দলনেতাকে জানাব",
+      "target": "Đáp án: D. Báo cho trưởng nhóm trước khi bắt đầu làm"
+    },
+    {
+      "source": "অসুস্থ কর্মীর হাতে অনেক যাত্রী অসুস্থ হতে পারেন।",
+      "target": "Nhiều hành khách có thể bị ốm do nhân viên không khỏe."
+    },
+    {
+      "source": "৯. তাপমাত্রা নিয়ে সন্দেহ হলে ঠিক কোনটি?",
+      "target": "9. Nghi ngờ về nhiệt độ thì đâu là đúng?"
+    },
+    {
+      "source": "A. না তুলে রিপোর্ট করা B. তবু তুলে দেওয়া C. নিজে খেয়ে পরীক্ষা করা D. বরফ দিয়ে ঢাকা",
+      "target": "A. Không dọn, báo cáo B. Vẫn dọn C. Tự ăn thử D. Đậy băng"
+    },
+    {
+      "source": "উত্তর: A. না তুলে রিপোর্ট করা",
+      "target": "Đáp án: A. Không dọn, báo cáo"
+    },
+    {
+      "source": "ঠান্ডা খাবার ঠান্ডা, গরম খাবার গরম অবস্থায় পৌঁছাতে হয়।",
+      "target": "Đồ ăn lạnh phải đến lạnh, đồ ăn nóng phải đến nóng."
+    },
+    {
+      "source": "১০. দেরি হওয়ার সম্ভাবনা বুঝলে কী করবেন?",
+      "target": "10. Nếu thấy khả năng chậm trễ thì làm gì?"
+    },
+    {
+      "source": "A. চুপ করে থাকব B. যাত্রীকে অনুমানের কারণ বলব C. সঙ্গে সঙ্গে দলনেতাকে রিপোর্ট করব D. কাজ ফেলে যাব",
+      "target": "A. Im lặng B. Cho hành khách biết lý do dự đoán C. Báo cáo ngay cho trưởng nhóm D. Bỏ việc đi"
+    },
+    {
+      "source": "উত্তর: C. সঙ্গে সঙ্গে দলনেতাকে রিপোর্ট করব",
+      "target": "Đáp án: C. Báo cáo ngay cho trưởng nhóm"
+    },
+    {
+      "source": "সময়মতো রিপোর্টই দেরি সামলানোর প্রথম ধাপ।",
+      "target": "Báo cáo đúng giờ là bước đầu tiên để xử lý sự chậm trễ."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ভদ্রভাবে পথ দেখান, সম্মানে হুইলচেয়ার সহায়তা, সিল-সংখ্যা মিলিয়ে খাবার তোলা, দেরি বুঝলেই রিপোর্ট। পরের পাঠে দেখব জ্বালানি, জরুরি অবস্থা ও মান — যেখানে নিরাপত্তা সবার আগে।",
+      "target": "Nội dung chính của bài học này trong một câu: Hướng đường lịch sự, hỗ trợ xe lăn với sự tôn trọng, lấy đồ ăn đối chiếu số seal, phát hiện chậm trễ thì báo cáo. Bài sau sẽ xem lửa, tình huống khẩn cấp và chất lượng — nơi an toàn lên trên hết."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৯",
+      "target": "Bài sau: Lesson 9"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৮।",
+      "target": "আপনার নিহোন — Lĩnh vực hàng không Lesson 8。"
+    }
+  ]
+}

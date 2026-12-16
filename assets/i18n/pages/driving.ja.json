@@ -3,7 +3,7 @@
   "targetLanguage": "ja",
   "page": "driving",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (696 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (530 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (177 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -203,12 +203,24 @@
       "target": "Lesson 9 — 駐車、踏切、高速道路、緊急時"
     },
     {
-      "source": "আরও যা তৈরি হচ্ছে",
-      "target": "現在制作中のもの"
+      "source": "আরও অনুশীলন",
+      "target": "さらに練習"
     },
     {
-      "source": "নিচের বিষয়গুলো এখনো তৈরি হচ্ছে — তৈরি না হওয়া পাঠে কোনো ভুয়া লিংক দেওয়া হয়নি। তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
-      "target": "以下のトピックはまだ制作中です — 未完成のレッスンには空のリンクはありません。完成したらこのページからリンクできます。"
+      "source": "Mock টেস্ট তৈরি — নিচে লিংক দেওয়া আছে। আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে, সেটিতে কোনো ভুয়া লিংক দেওয়া হয়নি; তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
+      "target": "Mock 試験 — 50問の○×問題"
+    },
+    {
+      "source": "Mock পরীক্ষা — ৫০টি ঠিক-ভুল প্রশ্ন",
+      "target": "Mock 試験 — 50問の○×問題"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে ○× (সত্য/মিথ্যা) অনুশীলন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — পাঁচ ভাগে ১০টি করে মোট ৫০টি, উত্তর ও বাংলা ব্যাখ্যাসহ। আসল পরীক্ষার হিসাব (৯০ শতাংশে পাস) মাথায় রেখে নিজের স্কোর যাচাই করুন।",
+      "target": "試験形式の○×（真/偽）練習：標識、信号と速度、曲がり角と優先権、歩行者と自転車、駐車、踏切、expresswayと緊急 — 5パート各10問で計50問、解答とベンガル語解説付き。本試験の基準（90%以上で合格）を念頭に、自分のスコアを確認してください。"
+    },
+    {
+      "source": "Mock টেস্ট শুরু করুন",
+      "target": "9つのレッスンの後、標識ごと・状況ごとにさらに深い練習レッスンを作成中です。とりあえずMockテストの50問で深い練習をしてください。このカードにはまだリンクはありません。"
     },
     {
       "source": "তৈরি হচ্ছে",
@@ -219,16 +231,8 @@
       "target": "さらに深く — 標識とルールの詳細練習"
     },
     {
-      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "9つのレッスンの後、標識ごと・状況ごとのさらに深い練習レッスンを作成中です。まだリンクはありません。"
-    },
-    {
-      "source": "Mock পরীক্ষা — সময় ধরে পূর্ণ অনুশীলন",
-      "target": "Mock試験 — 時間制限付きの本番形式練習"
-    },
-    {
-      "source": "আসল পরীক্ষার হিসাব ধরে (প্রশ্নসংখ্যা, সময়, ৯০ শতাংশে পাস) mock অনুশীলন তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "本番試験の基準（問題数、時間、90%合格）に合わせたmock練習を作成中です。まだリンクはありません。"
+      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। আপাতত Mock টেস্টের ৫০টি প্রশ্ন দিয়েই গভীর অনুশীলন করুন। এই কার্ডে এখনো কোনো লিংক নেই।",
+      "target": "9つのレッスンの後、標識ごと、状況ごとにさらに深い練習レッスンを作成中です。ひとまずMockテストの50問で深い練習をしてください。このカードにはまだリンクはありません。"
     },
     {
       "source": "কীভাবে পড়বেন",

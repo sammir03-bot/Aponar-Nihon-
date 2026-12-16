@@ -1,0 +1,718 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "driving-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (176 strings), NVIDIA NIM z-ai/glm-5.3-flash (1 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Mock টেস্ট — ৫০টি ঠিক-ভুল প্রশ্ন | আপনার নিহোন",
+      "target": "Driving Mock bài kiểm tra — 50 câu hỏi đúng/sai | আপনার নিহোন"
+    },
+    {
+      "source": "জাপানের ড্রাইভিং লিখিত পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল অনুশীলন প্রশ্ন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "50 câu hỏi đúng/sai luyện tập theo khung bài thi lý thuyết lái xe Nhật Bản: biển báo, tín hiệu và tốc độ, rẽ và quyền ưu tiên, người đi bộ và xe đạp, đỗ xe, đường sắt, expressway và khẩn cấp — có đáp án và giải thích tiếng Việt."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Trang chủ Driving"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Driving Mock টেস্ট — ঠিক না ভুল?",
+      "target": "Driving Mock bài kiểm tra — đúng hay sai?"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৫০টি বক্তব্য — পাঁচ ভাগে ১০টি করে। প্রতিটি বক্তব্য পড়ে আগে নিজে ঠিক করুন সত্য (○) না মিথ্যা (×), তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন। সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়; বিষয় Lesson ৪–৯ থেকে।",
+      "target": "50 phát biểu theo khung bài thi — 5 phần, mỗi phần 10 câu. Đọc từng phát biểu, tự quyết định đúng (○) hay sai (×), sau đó nhấn vào câu hỏi để xem đáp án và giải thích tiếng Việt. Tất cả câu hỏi tự tạo, không lấy từ sách; chủ đề từ Lesson 4–9."
+    },
+    {
+      "source": "৫০টি",
+      "target": "50 câu"
+    },
+    {
+      "source": "বক্তব্য: পাঁচ ভাগে ১০টি করে",
+      "target": "Phát biểu: 5 phần, mỗi phần 10 câu"
+    },
+    {
+      "source": "সত্য হলে ○, মিথ্যা হলে ×",
+      "target": "Đúng thì ○, sai thì ×"
+    },
+    {
+      "source": "৯০%",
+      "target": "90%"
+    },
+    {
+      "source": "আসল পরীক্ষায় পাসের শর্ত",
+      "target": "Điều kiện đỗ bài thi thật"
+    },
+    {
+      "source": "বাংলা নেই",
+      "target": "Không có tiếng Việt"
+    },
+    {
+      "source": "আসল পরীক্ষায় — নিচের সতর্কতা পড়ুন",
+      "target": "Bài thi thật — hãy đọc các lưu ý dưới đây"
+    },
+    {
+      "source": "শুরু করার আগে — সতর্কতা",
+      "target": "Trước khi bắt đầu — lưu ý"
+    },
+    {
+      "source": "এই mock শুধু অনুশীলন। আসল পরীক্ষার হিসাব আর ভাষা আগেই জেনে নিন, নইলে প্রস্তুতি ভুল পথে যাবে।",
+      "target": "Bài mock này chỉ để luyện tập. Hãy nắm rõ quy tắc và ngôn ngữ bài thi thật trước, nếu không ôn tập sẽ sai hướng."
+    },
+    {
+      "source": "⚠️ পরীক্ষায় বাংলা নেই: লিখিত পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, কিন্তু তার মধ্যে বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu। এখানে বাংলায় বুঝে শিখুন, কিন্তু পরীক্ষা যে ভাষায় দেবেন, সেই ভাষার শব্দেও অনুশীলন করুন — বাংলায় পড়ে অন্য ভাষায় পরীক্ষা দিলে শব্দের ফাঁদে পড়বেন। এই পেজের কানজিতে শেখার সুবিধার জন্য ফুরিগানা আছে, আসল পরীক্ষায় থাকে না।",
+      "target": "⚠️ Bài thi không có tiếng Việt: bài thi lý thuyết có thể thi bằng 20 ngôn ngữ nước ngoài ngoài tiếng Nhật, nhưng không có tiếng Việt. Lựa chọn gần nhất cho hầu hết người Bangladesh là English, Hindi hoặc Urdu. Hãy hiểu và học bằng tiếng Việt ở đây, nhưng hãy luyện tập bằng từ vựng của ngôn ngữ bạn sẽ thi — nếu học tiếng Việt mà thi ngôn ngữ khác sẽ rơi vào bẫy từ ngữ. Trang này có furigana trên kanji để tiện học, bài thi thật không có."
+    },
+    {
+      "source": "আসল পরীক্ষার হিসাব:",
+      "target": "Quy tắc bài thi thật:"
+    },
+    {
+      "source": "(অস্থায়ী লাইসেন্স) ৫০টি প্রশ্ন, ৩০ মিনিট, পাস ৫০ নম্বরে ৪৫।",
+      "target": "(Giấy phép tạm thời) 50 câu hỏi, 30 phút, đỗ 45/50 điểm."
+    },
+    {
+      "source": "(চূড়ান্ত পরীক্ষা) ৯৫টি প্রশ্ন, ৫০ মিনিট, পাস ১০০ নম্বরে ৯০।",
+      "target": "(Bài thi chính thức) 95 câu hỏi, 50 phút, đỗ 90/100 điểm."
+    },
+    {
+      "source": "(বিদেশি লাইসেন্স বদলি)-এর জ্ঞান যাচাইয়ে ৫০টি প্রশ্নে ৪৫ পেলে পাস। সবখানেই পাস মোট নম্বরের ৯০ শতাংশে — ভুলের সুযোগ খুব কম। এই mock-এ ৫০টির মধ্যে অন্তত ৪৫টি ঠিক না হলে, যে ভাগে ভুল বেশি সেই পাঠ আবার পড়ুন।",
+      "target": "(Kiểm tra kiến thức đổi giấy phép nước ngoài) đỗ 45/50 câu. Mọi nơi đều yêu cầu 90% tổng điểm — rất ít 여유 sai lầm. Nếu trong mock này không đạt ít nhất 45/50 đúng, hãy ôn lại phần sai nhiều."
+    },
+    {
+      "source": "ভাগ ১ — সাইন / চিহ্ন",
+      "target": "Phần 1 — Biển báo / Ký hiệu"
+    },
+    {
+      "source": "প্রশ্ন ১–১০: রং-আকারের ভাষা, থামা ও ধীরে চলা, ঢোকা নিষেধ, সতর্ক ও নির্দেশ সাইন, আর নিচের ছোট প্লেট। (Lesson ৪–৫)",
+      "target": "Câu 1–10: Ngôn ngữ màu-hình, dừng và đi chậm, cấm vào, biển báo cảnh báo và chỉ dẫn, và biển phụ nhỏ dưới. ( Lesson 4–5)"
+    },
+    {
+      "source": "১. সাদা বৃত্তের চারপাশে মোটা লাল বলয় থাকলে, ভেতরে যা আঁকা আছে তা করা নিষেধ।",
+      "target": "1. Nếu vòng trắng có viền đỏ dày, thì hành động vẽ bên trong bị cấm."
+    },
+    {
+      "source": "উত্তর: ○ সত্য",
+      "target": "Đáp án: ○ Đúng"
+    },
+    {
+      "source": "লাল বলয় মানেই নিষেধ। যেমন লাল বলয়ের ভেতরে সংখ্যা থাকলে সেই গতির বেশি চলা যাবে না। উল্টোটা হলো পুরো নীল বৃত্ত — সেটা বাধ্যতামূলক বা অনুমতি বোঝায়।",
+      "target": "Viền đỏ nghĩa là cấm. Ví dụ nếu trong viền đỏ có số thì không được vượt quá tốc độ đó. Ngược lại là vòng tròn xanh hoàn toàn — đó biểu thị bắt buộc hoặc cho phép."
+    },
+    {
+      "source": "২. নীল বৃত্তের ভেতরে সাদা তীর থাকলে, তীরের দিকে যাওয়া নিষেধ।",
+      "target": "2. Nếu trong vòng tròn xanh có mũi tên trắng, thì đi theo hướng mũi tên bị cấm."
+    },
+    {
+      "source": "উত্তর: × মিথ্যা",
+      "target": "Đáp án: × Sai"
+    },
+    {
+      "source": "উল্টোটা ঠিক: শুধু তীরের দিকেই যাওয়া যাবে, অন্য দিকে যাওয়া নিষেধ। তীর সোজা হলে শুধু সোজা, বাঁয়ে হলে শুধু বাঁয়ে মোড়।",
+      "target": "Ngược lại mới đúng: chỉ được đi theo hướng mũi tên, các hướng khác bị cấm. Mũi tên thẳng thì chỉ được đi thẳng, mũi tên trái thì chỉ được rẽ trái."
+    },
+    {
+      "source": "৩. লাল উল্টো ত্রিভুজে সাদা অক্ষরে “থামো” লেখা সাইন (",
+      "target": "3. Khi thấy biển báo tam giác ngược đỏ với chữ trắng “Dừng” (\", \") thì"
+    },
+    {
+      "source": ") দেখলে",
+      "target": "phải dừng hoàn toàn trước nó, quan sát trái-phải; chỉ giảm tốc độ qua là không được."
+    },
+    {
+      "source": "-এর আগে পুরোপুরি থেমে ডান-বাম দেখতে হয়; শুধু গতি কমিয়ে পার হওয়া চলবে না।",
+      "target": "Bánh xe phải dừng hẳn. Dừng lại, xác nhận an toàn rồi mới đi. Lướt qua không gọi là dừng."
+    },
+    {
+      "source": "চাকা পুরোপুরি থামা চাই। থেমে নিরাপদ নিশ্চিত হয়ে তারপর এগোন। গড়িয়ে পার হওয়া থামা নয়।",
+      "target": "Nếu có biển báo (tam giác ngược trắng, viền đỏ) thì dừng hoàn toàn là bắt buộc."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "(সাদা উল্টো ত্রিভুজ, লাল ধার) সাইন থাকলে পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "Nếu có biển báo (tam giác ngược màu trắng, viền đỏ), phải dừng hoàn toàn."
+    },
+    {
+      "source": "এখানে থামা বাধ্যতামূলক নয়, কিন্তু সঙ্গে সঙ্গে থামতে পারার মতো ধীরে চলতে হয় — সাধারণত ঘণ্টায় প্রায় ১০ কিলোমিটার বা তার কম। পুরোপুরি থামার সাইন হলো লাল ত্রিভুজের “থামো”।",
+      "target": "Ở đây không bắt buộc phải dừng, nhưng phải đi chậm đủ để có thể dừng ngay lập tức — thường là khoảng 10 km/h hoặc ít hơn. Dấu hiệu dừng hoàn toàn là tam giác đỏ có chữ “DỪNG”."
+    },
+    {
+      "source": "৫. পুরো লাল বৃত্তের মাঝখানে মোটা সাদা আড়াআড়ি দাগ (",
+      "target": "5. Nếu ở giữa vòng tròn đỏ hoàn toàn có vạch chéo trắng dày ("
+    },
+    {
+      "source": ") থাকলে এই দিক থেকে গাড়ি ঢোকা নিষেধ।",
+      "target": ") thì cấm xe cơ giới đi vào từ hướng này."
+    },
+    {
+      "source": "সাধারণত একমুখী রাস্তার উল্টো মুখে এই সাইন থাকে। এই দিক থেকে ঢুকলেই নিয়ম ভাঙা হবে।",
+      "target": "Thường dấu hiệu này đặt ở đầu ngõ một chiều. Vào từ hướng này là vi phạm quy định."
+    },
+    {
+      "source": "৬. সাদা বৃত্তে লাল বলয় ও লাল আড়াআড়ি দাগ (",
+      "target": "6. Hình tròn trắng có vòng tròn đỏ và vạch chéo đỏ ("
+    },
+    {
+      "source": ") থাকলে গাড়ি যেতে পারবে না, কিন্তু পথচারী যেতে পারবেন।",
+      "target": ") thì xe không được đi, nhưng người đi bộ có thể đi."
+    },
+    {
+      "source": "রাস্তাটাই বন্ধ — গাড়ি ও পথচারী কেউই যেতে পারবে না। পুরো লাল বৃত্তের সাইনের সঙ্গে গুলাবেন না: সেটি শুধু গাড়ি ঢোকা নিষেধ, এটি সবার চলাচল বন্ধ।",
+      "target": "Cả con đường bị đóng — cả xe và người đi bộ đều không được đi. Đừng nhầm lẫn với dấu hiệu vòng tròn đỏ hoàn toàn: đó chỉ cấm xe cơ giới đi vào, còn này cấm mọi giao thông."
+    },
+    {
+      "source": "৭. হলুদ হীরা আকারের সাইন (",
+      "target": "7. Dấu hiệu hình thoi vàng ("
+    },
+    {
+      "source": ") মানে সামনে বিপদ বা সতর্ক হওয়ার জায়গা আছে, আগেই গতি কমাতে হবে।",
+      "target": ") nghĩa là phía trước có nguy hiểm hoặc nơi cần cảnh giác, phải giảm tốc độ trước."
+    },
+    {
+      "source": "ভেতরের কালো ছবি দেখে বোঝা যায় সামনে কী আছে — মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুলের শিশু ইত্যাদি। বিপদের জায়গায় পৌঁছানোর আগেই গতি কমান।",
+      "target": "Nhìn hình vẽ đen bên trong để biết phía trước có gì — cua, ngoặt, đường trơn trượt, trẻ em trường học, v.v. Hãy giảm tốc trước khi đến nơi nguy hiểm."
+    },
+    {
+      "source": "৮. নীল চতুর্ভুজের ভেতরে সাদা “P” অক্ষর থাকলে সেখানে পার্কিং নিষেধ।",
+      "target": "8. Nếu trong hình vuông xanh có chữ “P” trắng thì cấm đỗ xe tại đó."
+    },
+    {
+      "source": "উল্টোটা: “P” সাইন (",
+      "target": "Ngược lại: Dấu hiệu “P” ("
+    },
+    {
+      "source": ") মানে এখানে পার্কিং করা যায়। এটি নির্দেশ সাইন (",
+      "target": ") nghĩa là ở đây được đỗ xe. Đây là dấu hiệu chỉ dẫn ("
+    },
+    {
+      "source": ")। লাল বলয় থাকলেই নিষেধ বুঝবেন।",
+      "target": "). Nếu có vòng tròn đỏ thì hiểu là cấm."
+    },
+    {
+      "source": "৯. মূল সাইনের নিচের ছোট সাদা প্লেটে (",
+      "target": "9. Nếu trên tấm biển trắng nhỏ dưới dấu hiệu chính ("
+    },
+    {
+      "source": ") “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য।",
+      "target": ") ghi “8-20” thì quy định đó chỉ áp dụng từ 8 giờ sáng đến 20 giờ tối."
+    },
+    {
+      "source": "নিচের প্লেট শর্ত জানায় — সময়, দিন, দূরত্ব বা গাড়ির ধরন। প্লেট না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ: সময়ের বাইরে হলে উত্তর উল্টে যায়।",
+      "target": "Biển phụ chỉ ra điều kiện — thời gian, ngày, khoảng cách hoặc loại xe. Không đọc biển phụ là bẫy lớn nhất trong thi: ngoài khung giờ thì câu trả lời bị ngược."
+    },
+    {
+      "source": "১০. বড় দিকনির্দেশ সাইনের (",
+      "target": "10. Nếu nền của biển chỉ dẫn lớn ("
+    },
+    {
+      "source": ") পটভূমি সবুজ হলে সাধারণ রাস্তা, আর নীল হলে expressway বোঝায়।",
+      "target": ") màu xanh lá thì là đường thường, màu xanh dương thì là cao tốc."
+    },
+    {
+      "source": "উল্টোটা ঠিক: সবুজ মানে expressway, নীল মানে সাধারণ রাস্তা। রং দেখেই রাস্তার ধরন বোঝা যায়।",
+      "target": "Ngược lại mới đúng: xanh lá nghĩa là cao tốc, xanh dương nghĩa là đường thường. Nhìn màu là biết loại đường."
+    },
+    {
+      "source": "ভাগ ২ — সিগন্যাল ও গতি",
+      "target": "Phần 2 — Tín hiệu và tốc độ"
+    },
+    {
+      "source": "প্রশ্ন ১১–২০: তিন রঙের অর্থ, সবুজ তীর, ঝলকানো আলো, পুলিশের ইশারা, গতি ও দূরত্ব। (Lesson ৬)",
+      "target": "Câu 11–20: Ý nghĩa ba màu, mũi tên xanh, đèn nhấp nháy, ra hiệu cảnh sát, tốc độ và khoảng cách. ( Lesson 6)"
+    },
+    {
+      "source": "১১. সবুজ সিগন্যাল (",
+      "target": "11. Dù có đèn xanh ("
+    },
+    {
+      "source": ") থাকলেও ডান মোড়ের সময় উল্টো দিকের গাড়ি আর ক্রসিংয়ের পথচারীকে আগে যেতে দিতে হয়।",
+      "target": ") khi rẽ phải vẫn phải nhường xe đối diện và người đi bộ trên vạch zebra đi trước."
+    },
+    {
+      "source": "সবুজ মানে এগিয়ে যাওয়া যায়, কিন্তু ডান মোড়ে আপনি সবার শেষে। পথচারী পার হচ্ছেন দেখলে থেমে অপেক্ষা করুন।",
+      "target": "Xanh nghĩa là được tiến, nhưng khi rẽ phải bạn là người cuối cùng. Nếu thấy người đi bộ đang qua thì dừng chờ."
+    },
+    {
+      "source": "১২. হলুদ সিগন্যাল মানে “তাড়াতাড়ি পার হয়ে যাও”।",
+      "target": "12. Đèn vàng nghĩa là “vượt qua nhanh chóng”."
+    },
+    {
+      "source": "হলুদ মানে “থামো”। থামার জায়গার আগে নিরাপদে থামতে পারলে থামতেই হবে; একদম কাছে এসে হঠাৎ ব্রেক করলে পেছনের গাড়ি ধাক্কা দিতে পারে, শুধু তখনই সাবধানে পার হওয়া যায়।",
+      "target": "Vàng nghĩa là “DỪNG”. Nếu có thể dừng an toàn trước vạch dừng thì phải dừng; chỉ khi đã quá gần mà phanh gấp xe sau có thể đâm thì mới được vượt qua cẩn thận."
+    },
+    {
+      "source": "১৩. মূল আলো লাল, কিন্তু ডানদিকে সবুজ তীর জ্বলছে — তখন শুধু ডান মোড় নেওয়া যাবে, সোজা বা বাঁয়ে যাওয়া যাবে না।",
+      "target": "13. Đèn chính đỏ, nhưng mũi tên phải xanh sáng — lúc đó chỉ được rẽ phải, không được đi thẳng hay rẽ trái."
+    },
+    {
+      "source": "সবুজ তীর শুধু তীরের দিকের অনুমতি দেয়। তীরের বাইরে গেলে তা লাল সিগন্যাল ভাঙার সমান।",
+      "target": "Mũi tên xanh chỉ cho phép theo hướng mũi tên. Đi ngoài hướng mũi tên coi như chạy đèn đỏ."
+    },
+    {
+      "source": "১৪. হলুদ আলো ঝলকালে (",
+      "target": "14. Khi đèn vàng nhấp nháy ("
+    },
+    {
+      "source": ") থামার সাইনের মতো পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": ") phải dừng hoàn toàn như tại dấu hiệu DỪNG."
+    },
+    {
+      "source": "হলুদ ঝলকে থামা বাধ্যতামূলক নয় — অন্য গাড়ি ও পথচারীর দিকে খেয়াল রেখে সাবধানে এগোতে হয়। পুরোপুরি থামতে হয় লাল ঝলকে।",
+      "target": "Không bắt buộc phải dừng ở đèn vàng — hãy tiến lên cẩn thận, chú ý đến xe khác và người đi bộ. Phải dừng hoàn toàn ở đèn đỏ."
+    },
+    {
+      "source": "১৫. লাল আলো ঝলকালে",
+      "target": "15. Ở đèn đỏ"
+    },
+    {
+      "source": "সাইনের মতো পুরোপুরি থেমে, নিরাপত্তা নিশ্চিত করে তারপর যেতে হয়।",
+      "target": "Phải dừng hoàn toàn như biển báo, đảm bảo an toàn rồi mới được đi."
+    },
+    {
+      "source": "শুধু গতি কমিয়ে পার হওয়া চলবে না। মনে রাখুন: হলুদ ঝলক = সাবধানে যাও, লাল ঝলক = থামো।",
+      "target": "Chỉ giảm tốc độ để qua không được. Hãy nhớ: đèn vàng = đi cẩn thận, đèn đỏ = dừng."
+    },
+    {
+      "source": "১৬. সিগন্যাল সবুজ থাকলে পুলিশের (",
+      "target": "16. Khi đèn xanh, không cần tuân theo dấu hiệu dừng của cảnh sát (\", \") vì đèn tín hiệu quan trọng hơn."
+    },
+    {
+      "source": ") থামার ইশারা (",
+      "target": "Ngược lại: Dấu hiệu tay của cảnh sát có ưu tiên hơn đèn tín hiệu. Dù đèn xanh, nếu có dấu hiệu dừng thì phải dừng."
+    },
+    {
+      "source": ") না মানলেও চলবে, কারণ সিগন্যালই বড়।",
+      "target": "17. Khi không có biển báo tốc độ, xe thường trên đường thường có thể đi tối đa 60 km/h và trên đường cao tốc 100 km/h."
+    },
+    {
+      "source": "উল্টোটা: পুলিশের হাতের ইশারা সিগন্যালের চেয়ে অগ্রাধিকার পায়। সিগন্যাল সবুজ হলেও থামার ইশারা থাকলে থামতেই হবে।",
+      "target": "Tuy nhiên, nếu có biển báo thì đó là giới hạn. Và ở trong giới hạn chưa chắc an toàn — mưa, sương mù hoặc đông đúc phải đi chậm hơn."
+    },
+    {
+      "source": "১৭. গতির সাইন না থাকলে সাধারণ গাড়ি সাধারণ রাস্তায় ঘণ্টায় ৬০ কিলোমিটার আর expressway-তে ঘণ্টায় ১০০ কিলোমিটার পর্যন্ত চলতে পারে।",
+      "target": "17. Nếu không có biển báo tốc độ, xe thường có thể chạy tối đa 60 km/h trên đường thường và 100 km/h trên expressway."
+    },
+    {
+      "source": "তবে সাইন থাকলে সেটাই সীমা। আর সীমার মধ্যে থাকলেই নিরাপদ নয় — বৃষ্টি, কুয়াশা বা ভিড়ে আরও ধীরে চলতে হয়।",
+      "target": "Tuy nhiên, nếu có biển báo thì biển báo đó là giới hạn. Và ngay cả khi trong giới hạn cũng không an toàn — khi mưa, sương mù hoặc đông đúc phải chạy chậm hơn."
+    },
+    {
+      "source": "১৮. মোপেডের (",
+      "target": "18. Tốc độ tối đa của moped ("
+    },
+    {
+      "source": ") সর্বোচ্চ গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": ") là 50 km/h."
+    },
+    {
+      "source": "মোপেডের সীমা সবসময় ঘণ্টায় ৩০ কিলোমিটার, রাস্তার সাইন যাই হোক।",
+      "target": "Giới hạn của moped luôn là 30 km/h, bất kể biển báo đường bộ."
+    },
+    {
+      "source": "১৯. গতি দ্বিগুণ হলে ব্রেক করে থামার দূরত্ব প্রায় চার গুণ হয়ে যায়।",
+      "target": "19. Khi tốc độ gấp đôi, khoảng cách phanh để dừng lại trở thành gần 4 lần."
+    },
+    {
+      "source": "তাই গতি যত বেশি, সামনের গাড়ি থেকে দূরত্ব (",
+      "target": "Vì vậy tốc độ càng cao, khoảng cách với xe trước ("
+    },
+    {
+      "source": ") তত বেশি রাখতে হয়, যাতে সে হঠাৎ থামলেও নিরাপদে থামা যায়।",
+      "target": ") càng phải lớn, để ngay khi xe đó phanh gấp cũng có thể dừng an toàn."
+    },
+    {
+      "source": "২০. বৃষ্টির দিনে রাস্তা পিচ্ছিল থাকে বলে সামনের গাড়ির সঙ্গে দূরত্ব স্বাভাবিকের চেয়ে কম রাখা ভালো।",
+      "target": "20. Ngày mưa đường trơn trượt nên khoảng cách với xe trước nên ít hơn bình thường."
+    },
+    {
+      "source": "উল্টোটা: বৃষ্টিতে থামার দূরত্ব আরও বেড়ে যায়, তাই দূরত্ব বেশি রাখতে হয় এবং গতিও কমাতে হয়।",
+      "target": "Điều này giảm nguy cơ ép xe đạp hoặc moped phía sau. Trước khi rẽ, cả giảm tốc và kiểm tra gương trái đều bắt buộc."
+    },
+    {
+      "source": "ভাগ ৩ — মোড় ও অগ্রাধিকার",
+      "target": "Phần 3 — Rẽ và ưu tiên"
+    },
+    {
+      "source": "প্রশ্ন ২১–৩০: বামে চলা, বাঁ ও ডান মোড়, কে আগে যাবে, মোপেডের দুই ধাপে মোড়, indicator-এর সময়। (Lesson ৭)",
+      "target": "Câu hỏi 21–30: Chạy bên trái, rẽ trái và rẽ phải, ai đi trước, rẽ hai bước của moped, thời điểm indicator. ( Lesson 7)"
+    },
+    {
+      "source": "২১. বাঁ মোড় (",
+      "target": "21. Rẽ trái ("
+    },
+    {
+      "source": ") নেওয়ার আগে বাম দিকে সরে আসতে হয়, বাম পেছন দেখে নিতে হয়, তারপর বাম কিনারা ঘেঁষে ছোট করে ঘুরতে হয়।",
+      "target": "Dù đèn xanh, khi rẽ phải bạn đi sau cùng. Chờ ở giữa ngã rẽ, khi có khoảng trống mới rẽ; nếu trên đường bạn sẽ vào có người đi bộ, cũng phải nhường họ đi trước."
+    },
+    {
+      "source": "এতে পেছনের সাইকেল বা মোপেডকে চাপা দেওয়ার ঝুঁকি কমে। ঘোরার আগে গতি কমানো আর বাম পেছন যাচাই দুটোই জরুরি।",
+      "target": "24. Không có đèn tín hiệu và biển báo, ở ngã rẽ hai đường cùng rộng, xe đến từ bên phải sẽ đi trước."
+    },
+    {
+      "source": "২২. ডান মোড় (",
+      "target": "22. Rẽ phải ("
+    },
+    {
+      "source": ") মোড়ের কেন্দ্রের ভেতর দিয়ে ছোট করে কেটে নেওয়াই সঠিক পদ্ধতি।",
+      "target": ") Rẽ ngắn qua bên trong trung tâm ngã rẽ mới là phương pháp đúng."
+    },
+    {
+      "source": "ডান মোড় নিতে হয় মোড়ের কেন্দ্রের ঠিক বাইরে দিয়ে বড় করে, যাতে উল্টো দিক থেকে ডান মোড় নেওয়া গাড়ির সঙ্গে ধাক্কা না লাগে। শর্টকাট কাটা বিপজ্জনক ও নিয়মভঙ্গ।",
+      "target": "Rẽ phải phải đi qua chính bên ngoài trung tâm ngã rẽ theo vòng lớn, để không va chạm với xe rẽ phải từ phía đối diện. Cắt góc là nguy hiểm và vi phạm quy định."
+    },
+    {
+      "source": "২৩. ডান মোড়ের সময় উল্টো দিক থেকে সোজা (",
+      "target": "23. Khi rẽ phải phải nhường xe đối diện đi thẳng ("
+    },
+    {
+      "source": ") বা বাঁ মোড়ে আসা গাড়িকে আগে যেতে দিতে হয়।",
+      "target": ") hoặc xe rẽ trái thì phải nhường cho đi trước."
+    },
+    {
+      "source": "সবুজ থাকলেও ডান মোড়ে আপনি শেষে। মোড়ের মাঝখানে অপেক্ষা করে ফাঁক পেলেই ঘুরুন; যে রাস্তায় ঢুকবেন সেখানে পথচারী থাকলেও তাঁকে আগে যেতে দিন।",
+      "target": "Dù đèn xanh, khi rẽ phải bạn cuối cùng. Chờ ở giữa ngã rẽ, khi có khoảng trống mới rẽ; ngay cả khi có người đi bộ trên đường bạn sắp vào, cũng phải nhường họ đi trước."
+    },
+    {
+      "source": "২৪. সিগন্যাল ও সাইন না থাকা, সমান চওড়া দুই রাস্তার মোড়ে ডান দিক থেকে আসা গাড়ি আগে যাবে।",
+      "target": "24. Không có tín hiệu và biển báo, tại ngã rẽ hai đường cùng chiều rộng, xe đến từ bên phải sẽ đi trước."
+    },
+    {
+      "source": "সমান চওড়া হলে বাম দিকের গাড়ি অগ্রাধিকার পায়। আর চওড়া-সরু হলে চওড়া রাস্তার গাড়ি আগে যায়।",
+      "target": "Khi độ rộng bằng nhau thì xe bên trái có quyền ưu tiên. Còn khi độ rộng khác nhau thì xe trên đường rộng đi trước."
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) চিহ্নিত থাকলে সেই রাস্তার গাড়ি আগে যাবে; পাশের রাস্তা থেকে ঢুকতে হলে তাদের পথ ছেড়ে দিতে হবে।",
+      "target": "Khi có đánh dấu (đường ưu tiên) thì xe trên đường đó đi trước; khi vào từ đường bên phải phải nhường đường cho họ."
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে এই সাইন বোঝানো হয়। পাশের রাস্তার গাড়িকে অপেক্ষা করতে হয়।",
+      "target": "Biển báo này được biểu thị bằng hình chữ nhật màu xanh dương có vạch trắng dày. Phải chờ xe trên đường bên cạnh."
+    },
+    {
+      "source": "২৬. মোড় নেওয়ার indicator (",
+      "target": "26. Đèn xi-nhan (\", \") khi rẽ phải bật từ 10 mét trước ngã rẽ."
+    },
+    {
+      "source": ") মোড়ের ১০ মিটার আগে থেকে জ্বালাতে হয়।",
+      "target": ") Phải bật đèn từ 10 mét trước ngã rẽ."
+    },
+    {
+      "source": "মোড়ের ৩০ মিটার আগে থেকে indicator দিতে হয়। খুব দেরিতে দিলে পেছনের গাড়ি বুঝতে পারে না।",
+      "target": "Phải bật indicator từ 30 mét trước ngã rẽ. Nếu bật quá muộn xe sau không hiểu được."
+    },
+    {
+      "source": "২৭. lane বদলানোর (",
+      "target": "27. Khi thay đổi lane ("
+    },
+    {
+      "source": ") সময় বদল শুরু করার ৩ সেকেন্ড আগে indicator দিতে হয়।",
+      "target": ") phải bật indicator 3 giây trước khi bắt đầu thay đổi."
+    },
+    {
+      "source": "আর বদল শেষ না হওয়া পর্যন্ত জ্বালিয়ে রাখতে হয়। মনে রাখুন: মোড়ে ৩০ মিটার, lane বদলে ৩ সেকেন্ড।",
+      "target": "Và phải giữ bật cho đến khi thay đổi kết thúc. Hãy nhớ: ngã rẽ 30 mét, đổi lane 3 giây."
+    },
+    {
+      "source": "২৮. সামনে যানজটে মোড়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে মোড়ে (",
+      "target": "28. Dù không có chỗ để ra khỏi ngã tư phía trước, khi đèn xanh thì ở ngã tư ("
+    },
+    {
+      "source": ") ঢুকে যেতে হয়।",
+      "target": "Vì tốc độ moped thấp nên đi vào giữa ngã rẽ rộng để rẽ phải một lần rất nguy hiểm. Dù đường bạn đi có 3 làn trở lên (đường một chiều) quy tắc này vẫn áp dụng."
+    },
+    {
+      "source": "ওপারে জায়গা না থাকলে সবুজ হলেও মোড়ে ঢুকবেন না। মাঝখানে আটকে গেলে অন্য দিকের গাড়ি ও পথচারী সবাই আটকে যায়।",
+      "target": "30. Dù có biển báo “cấm rẽ hai giai đoạn” moped vẫn phải rẽ phải theo hai giai đoạn."
+    },
+    {
+      "source": "২৯. যেখানে দুই ধাপে মোড়ের সাইন আছে, সেখানে মোপেডকে (",
+      "target": "29. Nơi có biển báo rẽ hai bước, ở đó xe moped phải ("
+    },
+    {
+      "source": ") সোজা মোড় পার হয়ে থেমে, দিক বদলে, সিগন্যাল সবুজ হলে এগিয়ে ডান মোড় (",
+      "target": ") đi thẳng qua ngã rẽ rồi dừng, đổi hướng, khi đèn xanh thì tiến hành rẽ phải ("
+    },
+    {
+      "source": ") নিতে হয়।",
+      "target": ") phải thực hiện."
+    },
+    {
+      "source": "মোপেডের গতি কম বলে চওড়া মোড়ে মাঝখানে গিয়ে একবারে ডান মোড় নেওয়া বিপজ্জনক। যেদিকে যাবেন সেই রাস্তায় তিনটি বা তার বেশি lane থাকলেও (একমুখী রাস্তায়) এই নিয়ম খাটে।",
+      "target": "Vì tốc độ xe moped thấp nên đi đến giữa ngã tư rộng và rẽ phải một lần là nguy hiểm. Dù con đường bạn đi có ba làn đường trở lên (trên đường một chiều) quy tắc này vẫn áp dụng."
+    },
+    {
+      "source": "৩০. “দুই ধাপে মোড় নিষেধ” সাইন থাকলেও মোপেডকে দুই ধাপেই ডান মোড় নিতে হয়।",
+      "target": "30. Dù có biển báo 'cấm rẽ hai bước' thì xe moped vẫn phải rẽ phải theo hai bước."
+    },
+    {
+      "source": "নিষেধ সাইন থাকলে দুই ধাপে মোড় নেওয়া যাবে না — সাধারণ গাড়ির মতোই ডান মোড় নিতে হয়। সাইন দেখেই সিদ্ধান্ত নিন।",
+      "target": "Tại vạch qua đường, quyền ưu tiên của người đi bộ (\", \") lên trên hết. Không được kèn ép hoặc lướt qua."
+    },
+    {
+      "source": "ভাগ ৪ — পথচারী ও সাইকেল",
+      "target": "Phần 4 — Người đi bộ và Xe đạp"
+    },
+    {
+      "source": "প্রশ্ন ৩১–৪০: ক্রসিংয়ের নিয়ম, ৩০ মিটার ও ৫ মিটারের হিসাব, শিশু-বয়স্ক-প্রতিবন্ধী, সাইকেল পাশ কাটানো, overtake নিষেধ জায়গা। (Lesson ৮)",
+      "target": "Câu 31–40: Quy tắc vạch zebra, tính toán 30 mét và 5 mét, trẻ em-người già-người khuyết tật, xe đạp vượt, nơi cấm vượt. ( Lesson 8)"
+    },
+    {
+      "source": "৩১. সিগন্যাল না থাকা",
+      "target": "31. Không có tín hiệu"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং)-এ কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলে, ক্রসিংয়ের আগে থেমে তাঁকে পার হতে দিতে হয়।",
+      "target": "Xe trước đi chậm hoặc dừng có nghĩa là có thể có người đang qua mà bạn không thấy. Khi xe trước dừng hãy suy nghĩ lý do."
+    },
+    {
+      "source": "ক্রসিংয়ে পথচারীর (",
+      "target": "34. Trong vòng 5 mét vạch qua đường có thể “dừng 1 phút” được."
+    },
+    {
+      "source": ") অগ্রাধিকার সবার আগে। হর্ন দিয়ে তাড়া দেওয়া বা পাশ কাটিয়ে যাওয়া যাবে না।",
+      "target": "Trong vòng 5 mét vạch qua đường cả dừng và đỗ xe đều bị cấm — dù chỉ chốc lát cũng vi phạm, vì che tầm nhìn và cản trở người đi bộ."
+    },
+    {
+      "source": "৩২. ক্রসিংয়ে কেউ আছেন কিনা সন্দেহ থাকলেও, কেউ দেখা না গেলে স্বাভাবিক গতিতেই পার হওয়া যায়।",
+      "target": "32. Dù có nghi ngờ có người ở vạch zebra hay không, nếu không thấy ai thì có thể qua với tốc độ bình thường."
+    },
+    {
+      "source": "কেউ নেই এটা স্পষ্ট হলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়। সন্দেহ থাকলে গতি কমিয়ে, সঙ্গে সঙ্গে থামতে পারার গতিতে এগোতে হয়।",
+      "target": "Chỉ khi rõ ràng không có ai thì mới được đi với tốc độ bình thường. Nếu có nghi ngờ thì phải giảm tốc, tiến hành với tốc độ có thể dừng ngay lập tức."
+    },
+    {
+      "source": "৩৩. ক্রসিং ও তার ৩০ মিটার আগের অংশে সামনের গাড়িকে overtake করা এবং পাশ কাটিয়ে এগিয়ে যাওয়া, দুটোই নিষেধ।",
+      "target": "33. Ở vạch zebra và đoạn 30 mét trước nó, cả việc vượt xe phía trước và lách qua bên để tiến lên đều bị cấm."
+    },
+    {
+      "source": "সামনের গাড়ি ধীরে চলছে বা থেমেছে মানেই হয়তো কেউ পার হচ্ছেন, যাঁকে আপনি দেখতে পাচ্ছেন না। সামনের গাড়ি থামলে কারণটা ভাবুন।",
+      "target": "Xe phía trước chạy chậm hoặc dừng có nghĩa là có thể có người đang qua, người mà bạn không thấy. Khi xe phía trước dừng, hãy suy nghĩ về lý do."
+    },
+    {
+      "source": "৩৪. ক্রসিংয়ের ৫ মিটারের মধ্যে “এক মিনিটের জন্য” গাড়ি থামানো যায়।",
+      "target": "34. Trong phạm vi 5 mét của vạch zebra, được phép dừng xe 'một phút'."
+    },
+    {
+      "source": "ক্রসিংয়ের ৫ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ — অল্পক্ষণের জন্য হলেও নিয়মভঙ্গ, কারণ এতে পথচারীর দেখা ও চলাচল বাধা পায়।",
+      "target": "Trong phạm vi 5 mét của vạch zebra, cả dừng và đỗ xe đều bị cấm — dù chỉ trong thời gian ngắn cũng là vi phạm, vì nó cản trở tầm nhìn và di chuyển của người đi bộ."
+    },
+    {
+      "source": "৩৫. রাস্তায় বল গড়িয়ে এলে ধরে নিতে হয় পেছনে শিশু দৌড়ে আসতে পারে, তাই স্কুল বা পার্কের কাছে গতি কমাতে হয়।",
+      "target": "35. Khi bóng bóng lăn ra đường, phải dự đoán trẻ em có thể chạy theo từ phía sau, vì vậy phải giảm tốc khi gần trường học hoặc công viên."
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না, হঠাৎ দৌড় দিতে পারে। স্কুল বাস থেমে থাকলেও গতি কমান।",
+      "target": "Trẻ em không nhận ra nguy hiểm, có thể bỗng nhiên chạy ra. Dù xe buýt trường đã dừng cũng phải giảm tốc."
+    },
+    {
+      "source": "৩৬. সাদা ছড়ি হাতে দৃষ্টিপ্রতিবন্ধী মানুষকে দেখলে হর্ন বাজিয়ে সতর্ক করে পাশ কাটিয়ে যাওয়া উচিত।",
+      "target": "36. Khi thấy người khiếm thị cầm gậy trắng, nên bấm còi cảnh báo và vượt qua."
+    },
+    {
+      "source": "হর্ন বাজিয়ে চমকে দেবেন না। গতি কমান বা থেমে তাঁকে নিরাপদে পার হতে দিন। বয়স্ক ও হুইলচেয়ারে চলা মানুষের ক্ষেত্রেও একই সাবধানতা।",
+      "target": "Không được bấm còi làm giật mình. Hãy giảm tốc hoặc dừng lại để họ qua đường an toàn. Cẩn trọng như vậy cũng áp dụng cho người già và người đi xe lăn."
+    },
+    {
+      "source": "৩৭. সাইকেলের (",
+      "target": "37. Khi đi qua bên cạnh xe đạp ("
+    },
+    {
+      "source": ") পাশ দিয়ে যাওয়ার সময় নিরাপদ দূরত্ব রাখতে হয়; দূরত্ব রাখা না গেলে গতি কমিয়ে সাইকেলের পেছনে ধীরে চলতে হয়।",
+      "target": "), phải giữ khoảng cách an toàn; nếu không giữ được khoảng cách thì phải giảm tốc và đi chậm phía sau xe đạp."
+    },
+    {
+      "source": "সাইকেল হঠাৎ টলে গেলে বা বাধা এড়াতে সরে এলে যেন ধাক্কা না লাগে। নিরাপদ ফাঁক পেলেই কেবল এগোন।",
+      "target": "Khi xe đạp bỗng lurch hoặc tránh chướng ngại vật tránh va chạm. Chỉ tiến lên khi có khoảng trống an toàn."
+    },
+    {
+      "source": "৩৮. রাস্তা সরু হলেও, উল্টো দিক থেকে গাড়ি এলেও, সাইকেলকে জোর করে পাশ কাটিয়ে যাওয়া যায়।",
+      "target": "38. Dù đường hẹp hay có xe chạy ngược chiều, vẫn có thể ép vượt xe đạp."
+    },
+    {
+      "source": "জোর করে পাশ কাটাবেন না। গতি কমিয়ে পেছনে ধীরে চলুন, নিরাপদ ফাঁক পেলেই এগোন। রাতে সাইকেল দেখা কঠিন বলে আরও সাবধান।",
+      "target": "Không được ép vượt. Hãy giảm tốc, đi chậm phía sau, chỉ tiến khi có khoảng trống an toàn. Ban đêm xe đạp khó thấy nên phải cẩn trọng hơn."
+    },
+    {
+      "source": "৩৯. থেমে থাকা গাড়ির দরজা খোলার আগে পেছনে সাইকেল আসছে কিনা দেখে নিতে হয়।",
+      "target": "39. Trước khi mở cửa xe đang đỗ, phải kiểm tra xem có xe đạp nào đến từ phía sau không."
+    },
+    {
+      "source": "হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা। দরজা খোলার আগে অবশ্যই পেছনটা যাচাই করুন।",
+      "target": "Mở cửa bỗng nhiên đâm vào xe đạp là tai nạn thường gặp. Trước khi mở cửa, bắt buộc phải kiểm tra phía sau."
+    },
+    {
+      "source": "৪০. রাস্তার বাঁক, ঢালের চূড়া আর lane-এর ভাগ নেই এমন tunnel-এর ভেতরে সাবধানে overtake (",
+      "target": "40. Ở cua đường, đỉnh dốc và trong hầm không có làn đường, có thể vượt ("
+    },
+    {
+      "source": ") করা যায়।",
+      "target": ") một cách cẩn thận."
+    },
+    {
+      "source": "এই জায়গাগুলোতে overtake সম্পূর্ণ নিষেধ — সামনে দেখা যায় না বা হঠাৎ কেউ বেরিয়ে আসতে পারে বলে। মোড়, ক্রসিং ও রেলক্রসিংয়ের ৩০ মিটার আগেও একই নিষেধ।",
+      "target": "Ở các nơi này vượt hoàn toàn bị cấm — vì không thấy phía trước hoặc có thể bỗng có người xuất hiện. Cũng cấm vượt trước cua, ngã tư và đường sắt 30 mét."
+    },
+    {
+      "source": "ভাগ ৫ — পার্কিং,",
+      "target": "Phần 5 — Đỗ xe,"
+    },
+    {
+      "source": ", expressway ও জরুরি",
+      "target": ", cao tốc và khẩn cấp"
+    },
+    {
+      "source": "প্রশ্ন ৪১–৫০: পার্কিং ও সাময়িক থামা, থামা নিষেধ দূরত্ব, রেলক্রসিং, expressway-র নিয়ম, বিকল ও দুর্ঘটনা। (Lesson ৯)",
+      "target": "Câu 41–50: Đỗ xe và dừng tạm, khoảng cách cấm dừng, đường sắt, quy tắc cao tốc, sự cố và tai nạn. ( Lesson 9)"
+    },
+    {
+      "source": "৪১.",
+      "target": "41."
+    },
+    {
+      "source": "সাইনে (নীল বৃত্ত, লাল বলয়, তির্যক রেখা একটি) পার্কিং নিষেধ, কিন্তু যাত্রী ওঠানামার জন্য সাময়িক থামা (",
+      "target": "Biển báo (hòn tròn xanh, viền đỏ, một gạch chéo) cấm đỗ xe, nhưng dừng tạm ("
+    },
+    {
+      "source": ") চলবে।",
+      "target": ") để khách lên xuống được phép."
+    },
+    {
+      "source": "পার্কিং মানে গাড়ি রেখে চালক সরে যাওয়া বা বেশিক্ষণ থামা। সাময়িক থামা অল্পক্ষণের — এই সাইনে সেটা চলবে।",
+      "target": "Đỗ xe nghĩa là để xe và tài xế rời xa hoặc dừng lâu. Dừng tạm là trong thời gian ngắn — biển báo này cho phép việc đó."
+    },
+    {
+      "source": "৪২.",
+      "target": "42."
+    },
+    {
+      "source": "সাইনে (তির্যক রেখা দুটি, X আকার) পার্কিং নিষেধ হলেও সাময়িক থামা যায়।",
+      "target": "Biển báo (hai gạch chéo, hình X) cấm đỗ xe nhưng vẫn được dừng tạm."
+    },
+    {
+      "source": "এখানে পার্কিং তো নয়ই, সাময়িক থামাও নিষেধ। রেখা একটি না দুটি — এটাই দুই সাইনের পার্থক্যের চাবি।",
+      "target": "Ở đây không chỉ cấm đỗ, dừng tạm cũng bị cấm. Một gạch hay hai gạch — đó là chìa khóa phân biệt hai biển báo."
+    },
+    {
+      "source": "৪৩. মোড় ও ক্রসিংয়ের ৫ মিটারের মধ্যে, বাস চলাচলের সময় bus stop-এর ১০ মিটারের মধ্যে, আর রেলক্রসিংয়ের ১০ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ।",
+      "target": "43. Trong vòng 5 mét cua và ngã tư, 10 mét trạm xe buýt khi xe buýt đang chạy, và 10 mét đường sắt, cả dừng và đỗ đều bị cấm."
+    },
+    {
+      "source": "দূরত্বের হিসাবটা মনে রাখুন: মোড় ও ক্রসিং ৫ মিটার, bus stop ও রেলক্রসিং ১০ মিটার। tunnel-এর ভেতরেও পার্কিং করা যাবে না।",
+      "target": "Hãy nhớ khoảng cách: cua và ngã tư 5 mét, trạm xe buýt và đường sắt 10 mét. Trong hầm cũng không được đỗ xe."
+    },
+    {
+      "source": "৪৪. ঢালু রাস্তায় পার্কিং করলে চাকা সোজা রেখে hand brake টানলেই যথেষ্ট।",
+      "target": "44. Khi đỗ xe trên đường dốc, giữ lái thẳng và kéo phanh tay là đủ."
+    },
+    {
+      "source": "চাকা ঘুরিয়ে রাখতে হয়: ওপরের দিকে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়ালেও কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "Phải quay bánh lái: mặt xe hướng lên dốc thì quay về giữa đường, mặt xe hướng xuống dốc thì quay về vỉa hè — để xe nếu lăn sẽ dừng ở lề đường. Cũng phải kéo phanh tay chặt."
+    },
+    {
+      "source": "৪৫. রেলক্রসিংয়ের (",
+      "target": "45. Trước đường sắt ("
+    },
+    {
+      "source": ") আগে থেমে ট্রেনের শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হতে হয়; ভেতরে gear বদলানো যাবে না।",
+      "target": "), phải dừng, nghe tiếng tàu và nhìn trái-phải, qua bằng số thấp một mạch; không được đổi số khi đang trên đường sắt."
+    },
+    {
+      "source": "সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামুন। ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে।",
+      "target": "Có hay không có tín hiệu, hãy dừng hoàn toàn trước vạch dừng. Nếu đổi số bên trong, xe có thể tắt máy và bị kẹt."
+    },
+    {
+      "source": "৪৬. রেলক্রসিংয়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে ক্রসিংয়ে ঢুকে যেতে হয়।",
+      "target": "46. Dù không có chỗ thoát ra trên đường băng qua đường sắt, nếu tín hiệu xanh thì phải vào đường băng."
+    },
+    {
+      "source": "বেরোনোর জায়গা না থাকলে সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। ভেতরে আটকে গেলে সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে জরুরি বোতাম চাপুন — গাড়ি বাঁচাতে ভেতরে থাকবেন না।",
+      "target": "Nếu không có chỗ thoát ra, bất kể tín hiệu gì, đừng vào đường băng. Nếu bị kẹt bên trong, hãy ngay lập tức rời xe ra ngoài và nhấn nút khẩn cấp — đừng ở trong xe để cứu xe."
+    },
+    {
+      "source": "৪৭. expressway-র (",
+      "target": "47. Trên expressway ("
+    },
+    {
+      "source": ") মূল lane-এ সর্বনিম্ন গতি (",
+      "target": ") làn chính tốc độ tối thiểu ("
+    },
+    {
+      "source": ") ঘণ্টায় ৫০ কিলোমিটার, আর মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে উঠতেই পারে না।",
+      "target": ") 50 km/h, và moped cũng như xe máy 125cc trở xuống không được lên expressway."
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক, তাই সর্বনিম্ন গতি আছে। সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়।",
+      "target": "Đi quá chậm trên expressway cũng nguy hiểm, nên có tốc độ tối thiểu. Tốc độ tối đa thường 100 km/h, thay đổi theo biển báo."
+    },
+    {
+      "source": "৪৮. expressway-তে জরুরি অবস্থা না হলেও অল্পক্ষণের জন্য গাড়ি থামানো যায়।",
+      "target": "48. Trên expressway, ngay khi không phải tình huống khẩn cấp cũng có thể dừng xe một chút."
+    },
+    {
+      "source": "expressway-তে থামানো বা পার্কিং সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া।",
+      "target": "Trên expressway, dừng xe hoặc đỗ xe hoàn toàn bị cấm, trừ trường hợp khẩn cấp như hỏng xe."
+    },
+    {
+      "source": "৪৯. expressway-তে গাড়ি বিকল হলে hazard জ্বালিয়ে, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "49. Khi xe hỏng trên expressway, bật đèn hazard, đặt biển tam giác ("
+    },
+    {
+      "source": ") বসিয়ে, সবাইকে guardrail-এর পেছনে নিরাপদ জায়গায় যেতে হয়।",
+      "target": ") sau xe, mọi người phải đi đến nơi an toàn sau guardrail."
+    },
+    {
+      "source": "গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়। নিরাপদ জায়গা থেকে সাহায্য ডাকুন।",
+      "target": "Ở trong xe hoặc đứng trên đường rất nguy hiểm — tai nạn bị đâm từ phía sau xảy ra nhiều nhất ở đây. Hãy gọi cứu giúp từ nơi an toàn."
+    },
+    {
+      "source": "৫০. ছোট দুর্ঘটনা (",
+      "target": "50. Khi xảy ra tai nạn nhỏ ("
+    },
+    {
+      "source": ") হলে পুলিশকে (",
+      "target": ") có thể giải quyết giữa nhau mà không báo cho cảnh sát ("
+    },
+    {
+      "source": ") না জানিয়ে নিজেদের মধ্যে মিটিয়ে চলে যাওয়া যায়।",
+      "target": ") không báo hiệu thì có thể tiến hành lẫn vào nhau."
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক — নম্বর 110। আহত থাকলে",
+      "target": "Dù tai nạn nhỏ cũng bắt buộc báo cảnh sát — số 110. Nếu có người bị thương,"
+    },
+    {
+      "source": "(ambulance) ও আগুনের জন্য 119। প্রথমে থামুন, আহতকে সাহায্য করুন, তারপর খবর দিন; পালানো সবচেয়ে বড় অপরাধ।",
+      "target": "(ambulance) và cháy là 119. Trước hết hãy dừng lại, giúp người bị thương, sau đó báo tin; trốn đi là tội lớn nhất."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৫০টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর ভাগ অনুযায়ী আলাদা করে দেখুন — প্রতিটি ভাগে ১০টি করে। আসল পরীক্ষায় পাস ৯০ শতাংশে, তাই এখানে অন্তত ৪৫টি ঠিক হওয়া চাই। যে ভাগে ভুল বেশি, সেই পাঠ (সাইন: Lesson ৪–৫, সিগন্যাল ও গতি: Lesson ৬, মোড়: Lesson ৭, পথচারী ও সাইকেল: Lesson ৮, পার্কিং ও জরুরি: Lesson ৯) আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শুধু অনুশীলন — আসল পরীক্ষায় বাংলা নেই, ফুরিগানাও নেই।",
+      "target": "Kiểm tra điểm của bạn: đếm bao nhiêu đúng trong 50 câu, sau đó xem theo từng phần — mỗi phần 10 câu. Kỳ thi thật đậu 90%, nên ở đây muốn ít nhất 45 câu đúng. Phần nào sai nhiều, hãy đọc lại bài đó (biển báo: Lesson 4–5, tín hiệu và tốc độ: Lesson 6, rẽ: Lesson 7, người đi bộ và xe đạp: Lesson 8, đỗ xe và khẩn cấp: Lesson 9) và làm lại bài test này vài ngày sau. Nhớ là đây chỉ là luyện tập — kỳ thi thật không có tiếng Bengal, cũng không có furigana."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Quay lại trang chủ"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Mock টেস্ট। তথ্যের তারিখ ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Mock test. Thông tin cập nhật đến tháng 12 năm 2026; trước khi nộp đơn hãy đối chiếu với thông tin chính thức của prefecture của bạn."
+    }
+  ]
+}

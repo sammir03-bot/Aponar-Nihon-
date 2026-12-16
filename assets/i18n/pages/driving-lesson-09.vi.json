@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "driving-lesson-09",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (176 strings), NVIDIA NIM z-ai/glm-5.3-flash (1 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -595,8 +595,12 @@
       "target": "Không có ngoại lệ nào cho bốn quy tắc này."
     },
     {
-      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
-      "target": "Nội dung chính bài học này trong một dòng: Không đỗ xe trong vòng 5m ngã rẽ và vạch zebra, 10m trạm xe buýt, tại đường sắt hãy dừng - nhìn - nghe, cao tốc tối thiểu 50, tai nạn gọi cảnh sát 110 và xe cứu thương 119, và không bao giờ lái xe sau khi uống rượu. Bài thi thử và các bài học khác của phần này đang được chuẩn bị — khi xong sẽ có tại trang chủ Driving, tạm thời hãy đọc lại các bài trước và làm các bài tập."
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। পরের ধাপ: এই সেকশনের Mock টেস্ট তৈরি — পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল (○×) প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ। ৯টি পাঠ শেষ হলে সময় ধরে mock দিয়ে নিজের স্কোর যাচাই করুন; আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে।",
+      "target": "Tóm tắt bài học này một dòng: Không đỗ trong 5m rẽ và crosswalk, 10m trạm bus, ở đường băng qua đường sắt hãy dừng-nhìn-nghe, expressway tối thiểu 50, tai nạn báo cảnh sát 110 và ambulance 119, và không bao giờ lái say. Bước tiếp theo: tạo test Mock cho section này — 50 câu đúng/sai (○×) theo cấu trúc kỳ thi, có đáp án và giải thích tiếng Bengal. Sau 9 bài học hãy làm mock có giới hạn thời gian để kiểm tra điểm; bài học luyện tập sâu hơn đang được tạo."
+    },
+    {
+      "source": "পরের ধাপ: Mock টেস্ট দিন",
+      "target": "Bước tiếp theo: Làm test Mock"
     },
     {
       "source": "Driving হোমে ফিরুন",

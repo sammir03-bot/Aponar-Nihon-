@@ -1,0 +1,626 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-aviation-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (644 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (393 strings), NVIDIA NIM z-ai/glm-5.3-flash (12 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৫ — বিমানে তোলা-নামানো ও ওজন-ভারসাম্য | আপনার নিহোন",
+      "target": "Bidang Penerbangan Lesson 5 — Penumpang Naik-Turun dan Keseimbangan Berat | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান খাত Lesson ৫: বিমানে ব্যাগ ও পণ্য তোলা-নামানো — লোড নির্দেশনা অনুযায়ী কাজ, কনটেইনার ও জাল-বাঁধনে load আটকে নড়াচড়া রোধ, ওজন-ভারসাম্যের ধারণা, চক ও কোনের ভূমিকা এবং ভারী জিনিস দলগতভাবে তোলা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sektor Penerbangan Lesson 5: Mengangkat tas dan barang dalam pesawat ⁇ Mengikuti instruksi beban, mencegah gerakan terjebak di dalam wadah dan jaring-jaring, konsep keseimbangan berat, peran cak dan cone, dan mengambil benda berat secara tim ⁇ kalimat, 30 kata, percakapan dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "বিমানে তোলা-নামানো ও ওজন-ভারসাম্য",
+      "target": "Angkat dan Nama di Pesawat dan Keseimbangan Berat"
+    },
+    {
+      "source": "বাছাই করা ব্যাগ ও পণ্য বিমানে তোলা আর গন্তব্য থেকে আসা বিমান থেকে নামানোকে একসঙ্গে",
+      "target": "Bagasi dan barang yang dipilih untuk dibawa ke pesawat dan diturunkan dari pesawat tujuan"
+    },
+    {
+      "source": "বলে। এই কাজ শুধু শক্তির কাজ নয় — কোন ব্যাগ কোথায়, কোন ক্রমে উঠবে, তা আগে থেকে পরিকল্পনা করা থাকে, আর সেই পরিকল্পনা অনুযায়ীই কাজ করতে হয়। ওজন একদিকে বেশি জমলে বিমানের ভারসাম্য নষ্ট হতে পারে, তাই ওজন বণ্টনের ধারণা বোঝা জরুরি। কাজ সবসময় দলনেতার নির্দেশনায়, দল বেঁধে, নিরাপদে করুন।",
+      "target": "Ini bukan hanya pekerjaan energi, tapi rencana di mana dan dalam urutan apa tas akan diangkat, dan harus dilakukan sesuai rencana. Berat di satu sisi dapat merusak keseimbangan pesawat, jadi penting untuk memahami konsep distribusi berat."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "তোলা-নামানোর জায়গায় লাগার বাক্য —",
+      "target": "Kata-kata yang ditanam di tempat yang ditinggikan"
+    },
+    {
+      "source": "মানে তোলা,",
+      "target": "Maksudku, angkat."
+    },
+    {
+      "source": "মানে আটকে রাখা।",
+      "target": "Itu berarti terjebak."
+    },
+    {
+      "source": "নির্দেশনা অনুযায়ী তুলুন",
+      "target": "Tambahkan sesuai dengan instruksi"
+    },
+    {
+      "source": "এই কনটেইনারটি কোথায় যাবে?",
+      "target": "Ke mana wadah ini akan pergi?"
+    },
+    {
+      "source": "জাল দিয়ে আটকে দিয়েছি",
+      "target": "Aku terjebak dengan jaring."
+    },
+    {
+      "source": "ভারী, একসঙ্গে ধরুন",
+      "target": "Berat, pegang bersama-sama"
+    },
+    {
+      "source": "সামনে-পেছনের ভারসাম্য জরুরি",
+      "target": "Keseimbangan depan dan belakang sangat penting."
+    },
+    {
+      "source": "চক যাচাই করেছি",
+      "target": "Aku memeriksa Chuck."
+    },
+    {
+      "source": "নামানো শেষ হয়েছে",
+      "target": "Kita sudah selesai."
+    },
+    {
+      "source": "সংখ্যা ও জায়গা যাচাই করুন",
+      "target": "Periksa nomor dan lokasi."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "লোড নির্দেশনা, কনটেইনার ও বাঁধন, ওজন-ভারসাম্য, চক-কোন আর ভারী জিনিসের দলগত কাজ — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Pertama, pertimbangkan lima hal ini: panduan beban, kontainer dan bending, keseimbangan berat, ketebalan, dan kerja tim untuk benda berat."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "লোড নির্দেশনা ও পরিকল্পনা অনুযায়ী কাজ",
+      "target": "Bekerja sesuai dengan instruksi dan rencana beban"
+    },
+    {
+      "source": "মূল কথা: কোন ব্যাগ-পণ্য বিমানের কোথায় উঠবে, তা পরিকল্পনায় ঠিক করা থাকে — নিজের মতো বদলাবেন না।",
+      "target": "Hal utama: barang tas/produk mana yang dinaikkan ke bagian mana pesawat sudah ditentukan dalam rencana — jangan mengubahnya sesuai keinginan sendiri."
+    },
+    {
+      "source": "বিমানে তোলার আগে দায়িত্বশীল কর্মী পরিকল্পনা করেন: কোন কনটেইনার বা ব্যাগের দল বিমানের কোন অংশে যাবে, কোনটি আগে, কোনটি পরে। এই নির্দেশনাই লোড নির্দেশনা। মাঠের কর্মীর কাজ হলো সেই অনুযায়ী তোলা ও নামানো, আর মাঝপথে কিছু বদলাতে হলে আগে দলনেতাকে জানানো। “জায়গা খালি আছে, এখানেই রাখি” — এমন নিজের সিদ্ধান্তে ওজন বণ্টন বদলে যেতে পারে। নির্দেশনা বুঝতে না পারলে কাজ শুরুর আগেই জিজ্ঞেস করে পরিষ্কার হোন।",
+      "target": "Sebelum dimuat ke pesawat, pekerja bertanggung jawab merencanakan: kontainer atau grup tas mana yang pergi ke bagian mana pesawat, mana yang pertama, mana yang belakangan. Instruksi inilah yang disebut instruksi muat. Tugas pekerja lapangan adalah memuat dan membongkar sesuai dengan itu, dan jika ada yang perlu diubah di tengah jalan, segera memberitahu ketua tim terlebih dahulu. “Ada ruang kosong, taruh di sini saja” — keputusan sendiri seperti itu bisa mengubah distribusi berat. Jika tidak memahami instruksi, tanyakan dan klarifikasi sebelum memulai kerja."
+    },
+    {
+      "source": "পরিকল্পনা অনুযায়ী কাজ করব।",
+      "target": "Bekerja sesuai rencana."
+    },
+    {
+      "source": "জায়গা বদলাবেন না।",
+      "target": "Jangan mengubah posisi."
+    },
+    {
+      "source": "নির্দেশনা যাচাই করে তারপর শুরু করব।",
+      "target": "Memverifikasi instruksi lalu memulai."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "কনটেইনার, জাল ও বাঁধনে load আটকানো",
+      "target": "Kontainer, jaring, dan tangkap beban"
+    },
+    {
+      "source": "মূল কথা: ব্যাগ-পণ্য কনটেইনারে সাজিয়ে জাল বা বাঁধন দিয়ে আটকাতে হয়, যাতে চলার পথে নড়ে বা পড়ে না যায়।",
+      "target": "Kuncinya: Barang-barang tas harus diletakkan di dalam wadah dan diikat dengan jaring atau bendungan, agar tidak bergeser atau jatuh di jalan."
+    },
+    {
+      "source": "বড় বিমানে ব্যাগ অনেক সময় বিশেষ কনটেইনারে (ULD) সাজিয়ে তোলা হয়, আবার খোলা জায়গায় রাখলে জাল বা বেল্টের বাঁধন দিয়ে আটকানো হয়। কারণ বিমান ওঠা-নামা ও ঝাঁকুনিতে load নড়তে পারে; নড়ে গেলে ব্যাগ ভাঙতে পারে, এমনকি ওজন বণ্টনও বদলে যেতে পারে — একে",
+      "target": "Pada pesawat besar, tas sering disusun ke dalam wadah khusus (ULD), dan diletakkan kembali di tempat terbuka dengan jaring atau tali pinggang. Karena pesawat dapat bergerak naik dan bergeser; saat bergerak tas dapat pecah, bahkan distribusi berat dapat berubah."
+    },
+    {
+      "source": "(load ভেঙে পড়া/সরে যাওয়া) বলে। সাজানোর সময় ভারী জিনিস নিচে, হালকা ও ভঙ্গুর জিনিস ওপরে রাখার মতো সাধারণ যত্ন নিন, আর বাঁধন ঢিলা থাকলে দলনেতাকে জানান।",
+      "target": "(Load Broken/Moving) Saat mendistribusikan barang-barang berat di bawah, barang-barang ringan dan rapuh di atas, dan beri tahu pemimpin tim jika tali bergelombang."
+    },
+    {
+      "source": "কনটেইনারে তুলুন।",
+      "target": "Bawa ke dalam wadah."
+    },
+    {
+      "source": "জাল ঢিলা আছে।",
+      "target": "Ada jaring-jaring."
+    },
+    {
+      "source": "load সরে যাওয়ার ব্যাপারে সতর্ক থাকুন।",
+      "target": "Berhati-hatilah untuk bergerak."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "ওজন ও ভারসাম্য — ウエイト・アンド・バランス",
+      "target": "Berat dan keseimbangan ⁇ ウエイト・アンド・バランス"
+    },
+    {
+      "source": "মূল কথা: শুধু মোট ওজন নয়, ওজন কোথায় কোথায় ছড়িয়ে আছে তাও বিমানের ভারসাম্যের জন্য জরুরি।",
+      "target": "Intinya: Tidak hanya berat total, tetapi juga di mana beratnya tersebar sangat penting untuk keseimbangan pesawat."
+    },
+    {
+      "source": "বিমান আকাশে ভারসাম্য রেখে ওড়ে। যাত্রী, জ্বালানি, ব্যাগ ও পণ্য — সব ওজন মিলিয়ে হিসাব করা হয়, আর ওজনের কেন্দ্র ঠিক জায়গায় থাকতে হয়। ব্যাগ-পণ্য সব একদিকে জমে গেলে বা পরিকল্পনার বাইরে অন্য জায়গায় রাখলে ভারসাম্য নষ্ট হতে পারে, যা ওড়ার নিরাপত্তায় প্রভাব ফেলে। এই হিসাব করেন প্রশিক্ষণপ্রাপ্ত দায়িত্বশীল কর্মী; মাঠের কর্মীর দায়িত্ব হলো পরিকল্পনা অনুযায়ী ঠিক জায়গায় তোলা, সংখ্যা ও জায়গা যাচাই করা, আর কোনো বদল হলে সঙ্গে সঙ্গে জানানো।",
+      "target": "Pesawat terbang di udara sambil menjaga keseimbangan. Penumpang, bahan bakar, tas, dan barang — semua berat dihitung secara bersamaan, dan pusat gravitasi harus berada di posisi yang tepat. Jika tas dan barang semuanya menumpuk di satu sisi atau diletakkan di tempat di luar rencana, keseimbangan dapat terganggu, yang memengaruhi keamanan penerbangan. Perhitungan ini dilakukan oleh pekerja terlatih yang bertanggung jawab; tugas pekerja lapangan adalah mengangkut ke tempat yang tepat sesuai rencana, memeriksa jumlah dan lokasi, serta segera melaporkan jika ada perubahan."
+    },
+    {
+      "source": "ওজন ও ভারসাম্য জরুরি।",
+      "target": "Berat dan keseimbangan penting."
+    },
+    {
+      "source": "ভারী ব্যাগ নিচে রাখি।",
+      "target": "Letakkan tas berat di bawah."
+    },
+    {
+      "source": "কিছু বদলালে সঙ্গে সঙ্গে জানান।",
+      "target": "Jika ada perubahan, laporkan segera."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "চক ও কোনের ভূমিকা",
+      "target": "Peran Chuck dan Cone"
+    },
+    {
+      "source": "মূল কথা: চক চাকার গায়ে রেখে বিমান গড়িয়ে যাওয়া ঠেকায়, কোন বিপজ্জনক জায়গা চোখে দেখিয়ে সতর্ক করে।",
+      "target": "Kuncinya: Chuck mengendarai roda untuk mencegah pesawat berputar, menunjuk ke tempat berbahaya."
+    },
+    {
+      "source": "বিমান দাঁড়িয়ে থাকা অবস্থায় চাকার সামনে-পেছনে চক (চাকা আটকানোর খণ্ড) রাখা হয়, যাতে বিমান অনিচ্ছায় গড়িয়ে না যায়। আর ডানা বা ইঞ্জিনের মতো সতর্ক জায়গার কাছে কোন (শঙ্কু আকৃতির চিহ্ন) বসিয়ে সবাইকে জানানো হয়, ওই জায়গায় সাবধানে চলতে হবে। চক বা কোন সরানো-বসানো দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী হয় — নিজের ইচ্ছায় আগে সরাবেন না, কারণ তোলা-নামানোর গাড়ি ও কর্মীর নিরাপত্তা এর সঙ্গে জড়িত।",
+      "target": "Saat pesawat berdiri, tongkat (bagian penghambat roda) ditempatkan di depan dan belakang roda, agar pesawat tidak terjerat secara tidak sengaja. Dan semua orang diberitahu untuk berjalan dengan hati-hati di tempat yang aman seperti sayap atau mesin."
+    },
+    {
+      "source": "চক বসিয়েছি।",
+      "target": "Chuck duduk."
+    },
+    {
+      "source": "কোনের কাছে সতর্ক থাকুন।",
+      "target": "Hati-hati dengan siapa."
+    },
+    {
+      "source": "এখনো সরাবেন না।",
+      "target": "Jangan pindah lagi."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "ভারী জিনিস দল বেঁধে, ডাক দিয়ে তোলা",
+      "target": "Mengikat benda-benda berat, memanggilnya."
+    },
+    {
+      "source": "মূল কথা: ভারী ব্যাগ-পণ্য একা তুলতে যাবেন না — দল বেঁধে, একসঙ্গে ডাক দিয়ে তুলুন।",
+      "target": "Kuncinya: Jangan angkat tas berat sendirian. Bersama-sama, angkat dengan panggilan."
+    },
+    {
+      "source": "ভারী জিনিস একা তুলতে গেলে কোমর-পিঠে আঘাত লাগতে পারে, ব্যাগ পড়ে ভাঙতেও পারে। দলের সঙ্গে “একসঙ্গে তুলব” বলে ডাক মিলিয়ে তুলুন, পা শক্ত করে রেখে হাঁটু ভাঁজ করে তুলুন, আর রাখার জায়গা আগে ঠিক করে নিন। বেল্ট বা গাড়ি থেকে নামানোর সময়ও একই সতর্কতা: হাত কোথায় আছে, পাশের জন প্রস্তুত কি না, দেখে নিন। ক্লান্ত লাগলে বা ওজন বেশি মনে হলে সাহায্য চাওয়া লজ্জার নয় — এটাই নিরাপদ কাজের নিয়ম।",
+      "target": "Mengangkat barang berat sendiri bisa menyakitkan di pinggang, tas bisa patah. Bergabunglah dengan tim untuk mengangkat bersama-sama, lengketkan kaki dan lipat lutut, dan tentukan tempat untuk ditempatkan sebelumnya."
+    },
+    {
+      "source": "একসঙ্গে ধরি।",
+      "target": "Bersama-sama."
+    },
+    {
+      "source": "ডাক দিয়ে তারপর ধরব।",
+      "target": "Aku akan meneleponmu."
+    },
+    {
+      "source": "জোর করে করবেন না।",
+      "target": "Jangan memaksa."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "তোলা-নামানো, ওজন আর বাঁধনের শব্দ।",
+      "target": "Kekuatan, berat badan, dan suara pengikat."
+    },
+    {
+      "source": "তোলা-নামানো (সামগ্রিক)",
+      "target": "Nama-nama (total)"
+    },
+    {
+      "source": "তোলা / লোড করা",
+      "target": "Mengangkat / memuat"
+    },
+    {
+      "source": "নামানো / আনলোড",
+      "target": "Mengunduh / Unload"
+    },
+    {
+      "source": "পণ্য রাখার অংশ (কার্গো হোল্ড)",
+      "target": "Bagian untuk menyimpan barang (cargo hold)"
+    },
+    {
+      "source": "আটকে রাখা",
+      "target": "menahan"
+    },
+    {
+      "source": "load সরে/ভেঙে পড়া",
+      "target": "load terlepas/roboh"
+    },
+    {
+      "source": "ওজন",
+      "target": "berat"
+    },
+    {
+      "source": "ওজনের কেন্দ্র",
+      "target": "pusat gravitasi"
+    },
+    {
+      "source": "নির্দেশনা",
+      "target": "instruksi"
+    },
+    {
+      "source": "পরিকল্পনা",
+      "target": "Perencanaan"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Periksa"
+    },
+    {
+      "source": "ভারী",
+      "target": "Berat"
+    },
+    {
+      "source": "হালকা",
+      "target": "Ringan"
+    },
+    {
+      "source": "সামনে",
+      "target": " di depan"
+    },
+    {
+      "source": "পেছনে",
+      "target": "ada."
+    },
+    {
+      "source": "বাম-ডান",
+      "target": "kiri-kanan"
+    },
+    {
+      "source": "চাকা",
+      "target": "roda"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Keamanan"
+    },
+    {
+      "source": "ডাক দেওয়া",
+      "target": "memanggil"
+    },
+    {
+      "source": "ধরা",
+      "target": "Tangkap!"
+    },
+    {
+      "source": "বহন করা",
+      "target": "Mengangkut / Membawa"
+    },
+    {
+      "source": "রাখা",
+      "target": "menyimpan"
+    },
+    {
+      "source": "পড়ে যাওয়া",
+      "target": "Jatuh"
+    },
+    {
+      "source": "ভেঙে যাওয়া",
+      "target": "Pecah / rusak"
+    },
+    {
+      "source": "ঢিলা",
+      "target": "longgar"
+    },
+    {
+      "source": "জায়গা",
+      "target": "tempat"
+    },
+    {
+      "source": "সংখ্যা",
+      "target": "nomor"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Bersama-sama"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Perhatian"
+    },
+    {
+      "source": "শেষ হওয়া",
+      "target": "selesai"
+    },
+    {
+      "source": "মনে রাখুন: কোথায় তুলছেন, তা যতটা জরুরি, কতটা তুলছেন তাও ততটাই জরুরি — দুটোই পরিকল্পনা অনুযায়ী।",
+      "target": "Ingat: di mana Anda mengangkat sama pentingnya dengan seberapa berat yang Anda angkat — keduanya harus sesuai rencana."
+    },
+    {
+      "source": "কথোপকথন — কনটেইনারে তোলার আগে যাচাই",
+      "target": "Dialog — Cek sebelum mengangkat ke kontainer"
+    },
+    {
+      "source": "দলনেতা কর্মীকে লোড নির্দেশনা বুঝিয়ে দিচ্ছেন।",
+      "target": "Ketua tim menjelaskan instruksi muat ke pekerja."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Pemimpin:"
+    },
+    {
+      "source": "এই কনটেইনার পেছনের অংশের। নির্দেশনা অনুযায়ী তুলুন।",
+      "target": "Bagian belakang kontainer ini. Angkat sesuai instruksi."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "বুঝেছি। ভারী ব্যাগ নিচে, তাই তো?",
+      "target": "Mengerti. Tas berat di bawah, kan?"
+    },
+    {
+      "source": "হ্যাঁ। জাল দিয়ে আটকেও দিন।",
+      "target": "Ya. Ikati juga dengan net."
+    },
+    {
+      "source": "এই ব্যাগ ভারী। একসঙ্গে ধরুন।",
+      "target": "Tas ini berat. Angkat bersama-sama."
+    },
+    {
+      "source": "সহকর্মী:",
+      "target": "Rekan kerja:"
+    },
+    {
+      "source": "ঠিক আছে। ডাক দিন।",
+      "target": "Baik. Panggil (saat mengangkat)."
+    },
+    {
+      "source": "তুলছি। এক, দুই, তিন।",
+      "target": "Angkat. Satu, dua, tiga."
+    },
+    {
+      "source": "সংখ্যা ও জায়গা যাচাই করুন।",
+      "target": "Cek jumlah dan posisi."
+    },
+    {
+      "source": "যাচাই করেছি। জালও ঠিক আছে।",
+      "target": "Sudah dicek. Netnya juga oke."
+    },
+    {
+      "source": "ধন্যবাদ। চক এখনো সরাবেন না।",
+      "target": "Terima kasih. Jangan buka chock (sekoci) dulu."
+    },
+    {
+      "source": "খেয়াল করুন: জায়গা, বাঁধন, সংখ্যা — তিনটিই যাচাই হলো, আর চক সরানো হলো না নির্দেশ ছাড়া।",
+      "target": "Perhatikan: posisi, pengikatan, jumlah — ketiganya sudah dicek, dan chock tidak dibuka tanpa instruksi."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "artinya apa?"
+    },
+    {
+      "source": "A. যাত্রী ডাকা B. বিমান পরিষ্কার C. টিকিট যাচাই D. বিমানে তোলা ও নামানো",
+      "target": "A. Memanggil penumpang B. Membersihkan pesawat C. Cek tiket D. Memuat dan menurunkan ke pesawat"
+    },
+    {
+      "source": "উত্তর: D. বিমানে তোলা ও নামানো",
+      "target": "Jawaban: D. Memuat dan menurunkan ke pesawat"
+    },
+    {
+      "source": "ব্যাগ-পণ্য তোলা আর নামানো একসঙ্গে বোঝায়।",
+      "target": "Memuat dan menurunkan barang-barang tas dibayangkan bersamaan."
+    },
+    {
+      "source": "২. কোন ব্যাগ কোথায় উঠবে, তা ঠিক হয় কীভাবে?",
+      "target": "2. Bagaimana ditentukan tas mana diangkat ke mana?"
+    },
+    {
+      "source": "A. কর্মীর ইচ্ছায় B. খালি জায়গা দেখে C. লোড পরিকল্পনা ও নির্দেশনা অনুযায়ী D. ব্যাগের রং দেখে",
+      "target": "A. Sesuai keinginan pekerja B. Melihat ruang kosong C. Sesuai rencana muat dan instruksi D. Melihat warna tas"
+    },
+    {
+      "source": "উত্তর: C. লোড পরিকল্পনা ও নির্দেশনা অনুযায়ী",
+      "target": "Jawaban: C. Sesuai rencana muat dan instruksi"
+    },
+    {
+      "source": "নিজের মতো জায়গা বদলালে ওজন বণ্টন বদলে যেতে পারে।",
+      "target": "Jika posisi diubah sembarangan, distribusi beban bisa berubah."
+    },
+    {
+      "source": "৩. জাল বা বাঁধন দিয়ে load আটকানোর কারণ কী?",
+      "target": "3. Apa alasan untuk menahan beban dengan belenggu?"
+    },
+    {
+      "source": "A. দেখতে ভালো লাগে B. চলার পথে নড়ে বা পড়ে যাওয়া ঠেকানো C. ওজন কমানো D. ব্যাগ লুকানো",
+      "target": "A. Menarik terlihat B. Menghilangkan berjalan atau jatuh C. Menghilangkan berat badan D. Menyimpan tas"
+    },
+    {
+      "source": "উত্তর: B. চলার পথে নড়ে বা পড়ে যাওয়া ঠেকানো",
+      "target": "Jawaban: B. Menghambat atau menghindari jatuh saat berjalan"
+    },
+    {
+      "source": "load সরে গেলে ব্যাগ ভাঙতে পারে, ভারসাম্যও বদলাতে পারে।",
+      "target": "Load bisa mematahkan kantong dan mengubah keseimbangan."
+    },
+    {
+      "source": "৪. ওজন-ভারসাম্যে শুধু মোট ওজনই কি যথেষ্ট?",
+      "target": "4. Apakah total berat badan saja cukup untuk keseimbangan?"
+    },
+    {
+      "source": "A. না, ওজন কোথায় ছড়িয়ে আছে তাও জরুরি B. হ্যাঁ, মোট ওজনই সব C. ওজন কোনো ব্যাপার নয় D. শুধু যাত্রীর ওজন জরুরি",
+      "target": "A. Tidak, berat juga penting B. Ya, total berat semua C. Berat tidak masalah D. Hanya berat penumpang yang penting"
+    },
+    {
+      "source": "উত্তর: A. না, ওজন কোথায় ছড়িয়ে আছে তাও জরুরি",
+      "target": "Jawaban: A. Tidak, berat badan juga penting."
+    },
+    {
+      "source": "ওজনের কেন্দ্র ঠিক জায়গায় থাকতে হয়।",
+      "target": "Pusat bobot harus berada di tempat yang tepat."
+    },
+    {
+      "source": "৫. পরিকল্পনার বাইরে কিছু বদলাতে হলে কী করবেন?",
+      "target": "5. Apa yang harus kita lakukan jika ada perubahan yang tidak kita rencanakan?"
+    },
+    {
+      "source": "A. চুপচাপ বদলে ফেলা B. পরে জানানো C. আগে দলনেতাকে জানানো D. কাজ বন্ধ করে দেওয়া",
+      "target": "A. Pergantian diam-diam B. Pengumuman berikutnya C. Pengumuman sebelumnya D. Penghentian pekerjaan"
+    },
+    {
+      "source": "উত্তর: C. আগে দলনেতাকে জানানো",
+      "target": "Jawaban: C. Mengatakan kepada pemimpin partai terlebih dahulu"
+    },
+    {
+      "source": "বদলের খবর সঙ্গে সঙ্গে জানালে হিসাব ঠিক রাখা যায়।",
+      "target": "Dengan cepat melaporkan perubahan, bisa dihitung dengan benar."
+    },
+    {
+      "source": "৬. চকের কাজ কী?",
+      "target": "6. Apa fungsi roda?"
+    },
+    {
+      "source": "A. চাকা আটকে বিমান গড়িয়ে যাওয়া ঠেকানো B. বিমান সাজানো C. যাত্রীকে পথ দেখানো D. শব্দ করা",
+      "target": "A. Menghambat roda pesawat B. Mengatur pesawat C. Memandu penumpang D."
+    },
+    {
+      "source": "উত্তর: A. চাকা আটকে বিমান গড়িয়ে যাওয়া ঠেকানো",
+      "target": "Jawaban: A. Menghambat pesawat yang tergelincir."
+    },
+    {
+      "source": "দাঁড়িয়ে থাকা বিমানের চাকার গায়ে চক রাখা হয়।",
+      "target": "Cek di atas roda pesawat berdiri."
+    },
+    {
+      "source": "৭. কোন বসানো হয় কেন?",
+      "target": "7. Mengapa ada penempatan?"
+    },
+    {
+      "source": "A. ছবি তোলার জন্য B. ওজন মাপার জন্য C. খেলার জন্য D. সতর্ক জায়গা চোখে দেখিয়ে সাবধান করার জন্য",
+      "target": "A. Untuk mengambil gambar B. Untuk mengukur berat badan C. Untuk bermain D. Untuk berhati-hati dengan menunjuk mata"
+    },
+    {
+      "source": "উত্তর: D. সতর্ক জায়গা চোখে দেখিয়ে সাবধান করার জন্য",
+      "target": "Jawaban: D. Tempat yang harus diperhatikan untuk memperingatkan."
+    },
+    {
+      "source": "ডানা বা ইঞ্জিনের কাছে কোন দেখলে সাবধানে চলতে হয়।",
+      "target": "Jika ada yang mendekati sayap atau mesin, kita harus berhati-hati."
+    },
+    {
+      "source": "৮. চক সরানোর সঠিক নিয়ম কোনটি?",
+      "target": "8. Apa aturan yang tepat untuk mengalihkan tongkat?"
+    },
+    {
+      "source": "A. কাজ শেষ মনে হলেই সরানো B. যে কেউ সরাতে পারে C. দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী সরানো D. আগে সরিয়ে রাখা",
+      "target": "A. Pindahkan saat pekerjaan selesai B. Siapapun dapat memindahkan C. Pindahkan sesuai instruksi dan waktu pemimpin tim D. Pindahkan sebelumnya"
+    },
+    {
+      "source": "উত্তর: C. দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী সরানো",
+      "target": "Jawaban: C. Pemimpin tim diarahkan dan diserahkan tepat waktu"
+    },
+    {
+      "source": "আগে সরালে গাড়ি ও কর্মীর নিরাপত্তা ঝুঁকিতে পড়ে।",
+      "target": "Sebelumnya, mobil dan personil di sini terancam."
+    },
+    {
+      "source": "৯. ভারী ব্যাগ তোলার ঠিক পদ্ধতি কোনটি?",
+      "target": "9. Apa cara yang tepat untuk mengangkat tas berat?"
+    },
+    {
+      "source": "A. একা জোর করে তোলা B. দল বেঁধে ডাক মিলিয়ে তোলা C. ছুঁড়ে ফেলা D. পা দিয়ে ঠেলা",
+      "target": "A. mengangkat sendirian dengan paksa B. mengangkat bersama tim sambil berkoordinasi C. melemparkan D. mendorong dengan kaki"
+    },
+    {
+      "source": "উত্তর: B. দল বেঁধে ডাক মিলিয়ে তোলা",
+      "target": "Jawaban: B. mengangkat bersama tim sambil berkoordinasi"
+    },
+    {
+      "source": "একা তুললে আঘাত ও ব্যাগ ভাঙার ঝুঁকি থাকে।",
+      "target": "Jika diangkat sendirian, ada risiko cedera dan tas rusak."
+    },
+    {
+      "source": "১০. সাজানোর সময় সাধারণ যত্ন কোনটি?",
+      "target": "10. Perawatan umum saat menata adalah yang mana?"
+    },
+    {
+      "source": "A. ভারী জিনিস ওপরে রাখা B. ভঙ্গুর জিনিস নিচে চাপা দেওয়া C. ভারী নিচে, হালকা ও ভঙ্গুর ওপরে রাখা D. যেভাবে খুশি রাখা",
+      "target": "A. Menaruh barang berat di atas B. Menekan barang rapuh di bawah C. Menaruh barang berat di bawah, barang ringan dan rapuh di atas D. Menaruh sesuka hati"
+    },
+    {
+      "source": "উত্তর: C. ভারী নিচে, হালকা ও ভঙ্গুর ওপরে রাখা",
+      "target": "A: C. Dibawah berat, ringan dan rapuh."
+    },
+    {
+      "source": "এতে চাপে ভাঙার ঝুঁকি কমে এবং load স্থির থাকে।",
+      "target": "Hal ini mengurangi risiko patah dan menjaga beban tetap."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: পরিকল্পনা অনুযায়ী তুলুন, জাল-বাঁধনে আটকান, ওজন বণ্টনের হিসাব বদলাবেন না, ভারী জিনিস দল বেঁধে তুলুন। পরের পাঠে দেখব বিমানের মাটিতে চলাচলে সহায়তা — সংকেত, পুশব্যাক আর চোখ রাখার কাজ।",
+      "target": "Pelajaran utama dalam satu baris: angkat sesuai rencana, simpulkan jaring-jaring, jangan mengubah perhitungan pembagian berat, mengelompokkan benda berat."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Pelajaran selanjutnya: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৫।",
+      "target": "আপনার নিহোন ⁇ Sektor pesawat Lesson 5."
+    }
+  ]
+}

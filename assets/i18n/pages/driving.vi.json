@@ -3,7 +3,7 @@
   "targetLanguage": "vi",
   "page": "driving",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (689 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (537 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (176 strings), NVIDIA NIM z-ai/glm-5.3-flash (1 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -203,12 +203,24 @@
       "target": "Lesson 9 — Đỗ xe, đường ngang đường sắt, expressway và trường hợp khẩn cấp"
     },
     {
-      "source": "আরও যা তৈরি হচ্ছে",
-      "target": "Những nội dung đang được xây dựng thêm"
+      "source": "আরও অনুশীলন",
+      "target": "Luyện tập thêm"
     },
     {
-      "source": "নিচের বিষয়গুলো এখনো তৈরি হচ্ছে — তৈরি না হওয়া পাঠে কোনো ভুয়া লিংক দেওয়া হয়নি। তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
-      "target": "Các chủ đề dưới đây hiện vẫn đang được xây dựng — không có liên kết giả nào được gắn cho những bài học chưa hoàn thành. Khi hoàn thành, bạn sẽ nhận được liên kết ngay tại trang này."
+      "source": "Mock টেস্ট তৈরি — নিচে লিংক দেওয়া আছে। আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে, সেটিতে কোনো ভুয়া লিংক দেওয়া হয়নি; তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
+      "target": "Tạo test Mock — link ở bên dưới. Bài học luyện tập sâu hơn đang được tạo, chưa có link nào đặt trước; khi xong bạn sẽ nhận link từ trang này."
+    },
+    {
+      "source": "Mock পরীক্ষা — ৫০টি ঠিক-ভুল প্রশ্ন",
+      "target": "Kỳ thi Mock — 50 câu hỏi đúng/sai"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে ○× (সত্য/মিথ্যা) অনুশীলন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — পাঁচ ভাগে ১০টি করে মোট ৫০টি, উত্তর ও বাংলা ব্যাখ্যাসহ। আসল পরীক্ষার হিসাব (৯০ শতাংশে পাস) মাথায় রেখে নিজের স্কোর যাচাই করুন।",
+      "target": "Luyện tập theo cấu trúc kỳ thi ○× (đúng/sai): biển báo, tín hiệu và tốc độ, rẽ và ưu tiên, người đi bộ và xe đạp, đỗ xe, đường băng qua đường sắt, expressway và khẩn cấp — 5 phần mỗi phần 10 câu tổng 50, có đáp án và giải thích tiếng Bengal. Nhớ quy tắc kỳ thi thật (đậu 90%) để kiểm tra điểm của bạn."
+    },
+    {
+      "source": "Mock টেস্ট শুরু করুন",
+      "target": "Bắt đầu test Mock"
     },
     {
       "source": "তৈরি হচ্ছে",
@@ -219,16 +231,8 @@
       "target": "Đi sâu hơn — Luyện tập chi tiết về biển báo và luật lệ"
     },
     {
-      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Sau 9 bài học, các bài luyện tập chuyên sâu theo từng biển báo và từng tình huống đang được xây dựng. Hiện chưa có liên kết nào."
-    },
-    {
-      "source": "Mock পরীক্ষা — সময় ধরে পূর্ণ অনুশীলন",
-      "target": "Thi thử Mock — Luyện tập đầy đủ theo thời gian"
-    },
-    {
-      "source": "আসল পরীক্ষার হিসাব ধরে (প্রশ্নসংখ্যা, সময়, ৯০ শতাংশে পাস) mock অনুশীলন তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Bài luyện tập mock dựa trên cấu trúc kỳ thi thật (số câu hỏi, thời gian, đậu ở mức 90 phần trăm) đang được xây dựng. Hiện chưa có liên kết nào."
+      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। আপাতত Mock টেস্টের ৫০টি প্রশ্ন দিয়েই গভীর অনুশীলন করুন। এই কার্ডে এখনো কোনো লিংক নেই।",
+      "target": "Sau 9 bài học, bài học luyện tập sâu hơn theo từng biển báo và tình huống đang được tạo. Hiện tại hãy luyện tập sâu với 50 câu test Mock. Thẻ này chưa có link nào."
     },
     {
       "source": "কীভাবে পড়বেন",

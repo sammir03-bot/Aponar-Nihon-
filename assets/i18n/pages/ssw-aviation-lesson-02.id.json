@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-aviation-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (644 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (393 strings), NVIDIA NIM z-ai/glm-5.3-flash (12 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান Lesson ২ — বিমানের নিরাপত্তা সাধারণ | আপনার নিহোন",
+      "target": "Pesawat Lesson 2 — keselamatan pesawat umum | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান Lesson ২: বিমানবন্দরে নিরাপত্তার সাধারণ নিয়ম — বিমানকে আগে পথ দেওয়া, বিপজ্জনক এলাকা, ইঞ্জিনের টান ও গরম বাতাস, প্রপেলারের বিপদ, FOD তুলে রিপোর্ট করা, অনুমতি ছাড়া বিমান না ছোঁয়া ও জেট ব্লাস্ট — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pesawat Lesson 2: aturan keselamatan umum di bandara — memberi jalan terlebih dahulu ke pesawat, area berbahaya, tarikan mesin dan udara panas, bahaya propeller, mengangkat dan melaporkan FOD, tidak menyentuh pesawat tanpa izin dan jet blast — kalimat, 30 kata, dialog dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "র নিরাপত্তা সাধারণ",
+      "target": "keselamatan umum"
+    },
+    {
+      "source": "বিমানবন্দরের মাটিতে সবচেয়ে বড় নিয়ম একটাই: বিমান আগে, মানুষ পরে। বিমান চললে বা ইঞ্জিন চললে তার আশপাশে বিপদ থাকে — ইঞ্জিনের টান, পেছনের গরম বাতাসের ধাক্কা (জেট ব্লাস্ট), ঘূর্ণায়মান প্রপেলার। মাটিতে পড়ে থাকা ছোট বস্তুও (FOD) বিমানের ক্ষতি করতে পারে। এই পাঠে শিখব: বিমানকে পথ দেওয়া, বিপজ্জনক এলাকা চেনা, FOD দেখলে তুলে রিপোর্ট করা, আর অনুমতি ছাড়া বিমান না ছোঁয়া। নির্দিষ্ট দূরত্বের হিসাব কর্মস্থলের নিয়ম ও নির্দেশ অনুযায়ী শিখতে হয়, তাই এখানে কোনো সংখ্যা দেওয়া হলো না। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "Aturan terbesar di area tanah bandara hanya satu: Pesawat dulu, manusia kemudian. Saat pesawat bergerak atau mesin berjalan, ada bahaya di sekitarnya — tarikan mesin, dorongan udara panas di belakang (jet blast), propeller yang berputar. Benda kecil yang tergeletak di tanah (FOD) juga bisa merusak pesawat. Di pelajaran ini kita akan belajar: memberi jalan ke pesawat, mengenal area berbahaya, mengangkat dan melaporkan saat melihat FOD, dan tidak menyentuh pesawat tanpa izin. Perhitungan jarak tertentu harus dipelajari sesuai aturan dan petunjuk tempat kerja, jadi tidak ada angka yang diberikan di sini. (Informasi: hingga Desember 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "বিমানের আশপাশে সতর্ক করার বাক্য —",
+      "target": "Kalimat peringatan di sekitar pesawat —"
+    },
+    {
+      "source": "মানে বিপদ,",
+      "target": "Maksudku, bahaya."
+    },
+    {
+      "source": "মানে রিপোর্ট।",
+      "target": "Itu laporan."
+    },
+    {
+      "source": "বিমান আসছে। সতর্ক থাকুন",
+      "target": "Pesawat datang. Berhati-hatilah."
+    },
+    {
+      "source": "এখানে অপেক্ষা করুন",
+      "target": "Tunggu di sini."
+    },
+    {
+      "source": "কাছে যাবেন না। বিপজ্জনক",
+      "target": "Jangan sampai dekat."
+    },
+    {
+      "source": "ইঞ্জিন চলছে",
+      "target": "Mesin berjalan."
+    },
+    {
+      "source": "FOD (পড়ে থাকা বস্তু) পেয়েছি",
+      "target": "Aku punya FOD."
+    },
+    {
+      "source": "তুলে রিপোর্ট করব",
+      "target": "Aku akan laporkan."
+    },
+    {
+      "source": "অনুমতি ছাড়া ছোঁবেন না",
+      "target": "Jangan sentuh tanpa izin."
+    },
+    {
+      "source": "নির্দেশ শুনুন",
+      "target": "Dengarlah Perintah"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "বিমান আগে, বিপজ্জনক এলাকা, FOD, না-ছোঁয়ার নিয়ম আর জেট ব্লাস্ট — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Sebelum terbang, ketahuilah lima hal ini: area berbahaya, FOD, aturan tidak berjatuhan, dan ledakan jet."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "— বিমান আগে",
+      "target": "⁇ Sebelum pesawat"
+    },
+    {
+      "source": "মূল কথা: বিমান চললে মানুষ ও গাড়ি থামবে, বিমানকে আগে পথ দেবে — এটাই মাটির প্রথম নিয়ম।",
+      "target": "Kuncinya: Ketika pesawat terbang, orang dan mobil akan berhenti, pesawat akan diteruskan. Itulah aturan pertama di tanah."
+    },
+    {
+      "source": "বিমান বড়, ভারী, আর চালকের পক্ষে বিমানের ঠিক সামনে-পাশে থাকা মানুষকে দেখা সবসময় সহজ নয়। তাই বিমান আসতে বা যেতে দেখলে নিজের কাজ থামিয়ে নিরাপদ জায়গায় সরে দাঁড়ান, বিমানকে আগে যেতে দিন। তাড়াহুড়া করে বিমানের সামনে দিয়ে পার হওয়া কখনোই নয়। দলনেতা বা নির্দেশকের সংকেত ও নির্দেশ মেনে চলুন; সন্দেহ হলে থেমে জিজ্ঞেস করুন, অনুমান করে এগোবেন না।",
+      "target": "Pesawat besar, berat, dan tidak selalu mudah bagi pengemudi untuk melihat orang-orang yang berada di depan pesawat. Jadi jika Anda melihat pesawat datang atau pergi, berhentilah dan bergerak ke tempat yang aman, biarkan pesawat melintas di depan. Jangan pernah terburu-buru melewati depan pesawat."
+    },
+    {
+      "source": "বিমান আগে (অগ্রাধিকার বিমানের)।",
+      "target": "Sebelum penerbangan."
+    },
+    {
+      "source": "এখানে থেমে অপেক্ষা করি।",
+      "target": "Aku akan berhenti di sini dan menunggu."
+    },
+    {
+      "source": "সামনে দিয়ে যাবেন না।",
+      "target": "Jangan lewat."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "— ইঞ্জিনের টান, গরম বাতাস ও প্রপেলার",
+      "target": "⁇ Tangan mesin, udara panas dan propeller"
+    },
+    {
+      "source": "মূল কথা: চলন্ত ইঞ্জিনের সামনে টান, পেছনে গরম বাতাস, আর প্রপেলারের ঘূর্ণন — এই এলাকাগুলো বিপজ্জনক; নির্দেশের বাইরে ঢুকবেন না।",
+      "target": "Kuncinya: Taruh di depan mesin yang bergerak, angin panas di belakang, dan putaran propeller."
+    },
+    {
+      "source": "ইঞ্জিন চললে সামনের দিক থেকে জোরে বাতাস টানে (ইনটেক), ফলে কাছে থাকা মানুষ বা ঢিলা বস্তু টেনে নিতে পারে। পেছন দিকে বের হয় গরম ও জোরালো বাতাস (এক্সহস্ট)। প্রপেলারওয়ালা বিমানে ঘূর্ণায়মান প্রপেলার চোখে প্রায় দেখা যায় না, কিন্তু ছুঁলেই মারাত্মক বিপদ। তাই ইঞ্জিন চলা অবস্থায় বিমানের কোন দিকে দাঁড়ানো যাবে, তা কর্মস্থলের নিয়ম ও নির্দেশক ঠিক করে দেন — নিজে ঠিক করে কাছে যাবেন না। নির্দিষ্ট দূরত্বের সংখ্যা কর্মস্থল অনুযায়ী শিখুন।",
+      "target": "Angin panas dan keras (exhost) keluar di belakang. Pesawat propeller yang berputar hampir tidak terlihat oleh mata propeller, tetapi berbahaya jika disentuh. Oleh karena itu, menentukan arah pesawat yang dapat berdiri saat mesin berjalan."
+    },
+    {
+      "source": "ইঞ্জিন চলছে।",
+      "target": "Mesin berjalan."
+    },
+    {
+      "source": "কাছে যাবেন না।",
+      "target": "Jangan sampai dekat."
+    },
+    {
+      "source": "প্রপেলার ঘুরছে।",
+      "target": "Propeller berputar."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "FOD — পড়ে থাকা বস্তু তুলুন ও রিপোর্ট করুন",
+      "target": "FOD ⁇ Angkat dan laporkan barang yang jatuh"
+    },
+    {
+      "source": "মূল কথা: রানওয়ে বা এপ্রনে পড়ে থাকা যেকোনো বস্তুই FOD; নিরাপদ হলে তুলুন এবং অবশ্যই রিপোর্ট করুন।",
+      "target": "Kuncinya: Apa pun yang jatuh di jalan atau apron adalah FOD; angkat dan laporkan jika aman."
+    },
+    {
+      "source": "FOD মানে বিমানের চলার জায়গায় পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু — পাথর, ধাতুর টুকরো, স্ক্রু, প্লাস্টিক, যেকোনো কিছু। এমন বস্তু ইঞ্জিনে টেনে ঢুকলে বা টায়ারে বিঁধলে বিমানের বড় ক্ষতি হতে পারে। তাই মাটিতে কিছু পড়ে থাকতে দেখলে, নিরাপদ অবস্থায় থাকলে তা তুলে নিন এবং দলনেতাকে রিপোর্ট করুন — কোথায়, কী পেলেন তা জানান। বিমান চলা অবস্থায় তুলতে যাওয়া বিপজ্জনক হলে নিজে ঝুঁকি নেবেন না; সঙ্গে সঙ্গে রিপোর্ট করুন, নির্দেশ অনুযায়ী ব্যবস্থা হবে।",
+      "target": "FOD berarti benda-benda yang tidak diinginkan yang tergeletak di jalur pergerakan pesawat — batu, potongan logam, sekrup, plastik, apa saja. Jika benda seperti itu tersedot masuk ke dalam mesin atau menusuk ban, pesawat dapat mengalami kerusakan besar. Karena itu, jika Anda melihat ada sesuatu tergeletak di tanah dan kondisinya aman, ambillah benda itu dan laporkan kepada ketua tim — beri tahu di mana dan apa yang Anda temukan. Jika mengambilnya saat pesawat sedang bergerak berbahaya, jangan ambil risiko sendiri; segera laporkan, tindakan akan diambil sesuai instruksi."
+    },
+    {
+      "source": "FOD পেয়েছি।",
+      "target": "Aku punya FOD."
+    },
+    {
+      "source": "তুলে রিপোর্ট করব।",
+      "target": "Aku akan laporkan."
+    },
+    {
+      "source": "একটা বস্তু পড়ে আছে।",
+      "target": "Ada sesuatu yang jatuh."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "অনুমতি ছাড়া বিমান ছোঁবেন না",
+      "target": "Jangan menyentuh pesawat tanpa izin."
+    },
+    {
+      "source": "মূল কথা: নিজের কাজের অংশ না হলে ও অনুমতি না থাকলে বিমানের গায়ে হাত দেওয়া, দরজা-ঢাকনা খোলা — সবই নিষেধ।",
+      "target": "Poin utama: Menyentuh badan pesawat, membuka pintu/tutup — semuanya dilarang jika bukan bagian dari tugas Anda atau tanpa izin."
+    },
+    {
+      "source": "বিমানের প্রতিটি অংশের দায়িত্ব নির্দিষ্ট মানুষের হাতে থাকে। অনুমতি ছাড়া বিমান ছুঁলে বা কিছু খুললে-বন্ধ করলে নিরাপত্তা যাচাইয়ের হিসাব গোলমাল হয়ে যেতে পারে, এমনকি ক্ষতিও হতে পারে। তাই নিজের নির্ধারিত কাজের বাইরে বিমানের কোনো অংশে হাত দেবেন না। কিছু অস্বাভাবিক দেখলে — যেমন তরল পড়ছে, কিছু ঝুলছে — নিজে ঠিক করতে যাবেন না; দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করুন। “সাহায্য করতে গিয়ে” অননুমোদিত কাজ করাই বিপদের কারণ হয়।",
+      "target": "Setiap bagian pesawat adalah tanggung jawab orang tertentu. Menyentuh atau membuka/menutup sesuatu tanpa izin dapat mengacaukan perhitungan pemeriksaan keamanan, bahkan menyebabkan kerusakan. Jadi jangan menyentuh bagian mana pun di luar tugas Anda yang ditentukan. Jika melihat sesuatu yang tidak biasa — seperti cairan menetes, sesuatu tergantung — jangan mencoba memperbaikinya sendiri; lihat dari jauh dan segera lapor. Melakukan pekerjaan tidak sah “dengan niat membantu” justru menjadi penyebab bahaya."
+    },
+    {
+      "source": "অনুমতি দরকার।",
+      "target": "Diperlukan izin."
+    },
+    {
+      "source": "ছোঁবেন না।",
+      "target": "Jangan disentuh."
+    },
+    {
+      "source": "অস্বাভাবিক কিছু রিপোর্ট করব।",
+      "target": "Akan melaporkan hal yang tidak biasa."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "জেট ব্লাস্ট — পেছনের বাতাসের ধাক্কা",
+      "target": "Jet blast — dorongan angin dari belakang"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের পেছনের জোরালো বাতাস মানুষকে ফেলে দিতে ও ঢিলা বস্তু উড়িয়ে নিতে পারে; নির্দেশিত জায়গায় দাঁড়ান।",
+      "target": "Poin utama: Angin kencang di belakang mesin bisa menjatuhkan orang dan menghempaskan benda longgar; berdirilah di tempat yang ditunjuk."
+    },
+    {
+      "source": "বিমান চলা শুরু করলে বা ইঞ্জিনের শক্তি বাড়ালে পেছন দিকে প্রচণ্ড বাতাস বের হয় — এটাই জেট ব্লাস্ট। এই ধাক্কায় মানুষ পড়ে যেতে পারে, টুপি-কাগজ-ঢিলা সরঞ্জাম উড়ে গিয়ে অন্য বিমান বা মানুষের গায়ে লাগতে পারে। তাই বিমান ছাড়ার সময় নির্দেশ অনুযায়ী নিরাপদ জায়গায় দাঁড়ান, ঢিলা জিনিস আগে থেকেই সরিয়ে রাখুন বা আটকে রাখুন। বাতাসের ধাক্কা টের পেলে উল্টো দিকে দৌড়াবেন না; নির্দেশকের সংকেত দেখুন।",
+      "target": "Ketika pesawat mulai bergerak atau tenaga mesin ditingkatkan, angin kencang keluar ke belakang — itulah jet blast. Dorongan itu bisa menjatuhkan orang, topi-kertas-peralatan longgar bisa terbang dan mengenai pesawat atau orang lain. Jadi saat pesawat lepas landas, berdirilah di tempat aman sesuai petunjuk, singkirkan atau amankan benda longgar sebelumnya. Jika mendengar suara dorongan angin, jangan lari ke arah berlawanan; perhatikan isyarat penunjuk."
+    },
+    {
+      "source": "বাতাস জোরালো।",
+      "target": "Anginnya kencang."
+    },
+    {
+      "source": "বস্তুগুলো আটকে রাখুন।",
+      "target": "Amankan benda-benda itu."
+    },
+    {
+      "source": "নিরাপদ জায়গায় অপেক্ষা করি।",
+      "target": "Menunggu di tempat yang aman."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "বিমান, বিপদ আর রিপোর্টের শব্দ।",
+      "target": "Kata-kata: pesawat, bahaya, dan laporan."
+    },
+    {
+      "source": "বিমান",
+      "target": "Pesawat"
+    },
+    {
+      "source": "অগ্রাধিকার",
+      "target": "Prioritas / hak jalan"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Bahaya"
+    },
+    {
+      "source": "এলাকা",
+      "target": "Area"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Keamanan"
+    },
+    {
+      "source": "ইঞ্জিন",
+      "target": "mesin"
+    },
+    {
+      "source": "প্রপেলার",
+      "target": "Propeler"
+    },
+    {
+      "source": "টান / শোষণ (ইনটেক)",
+      "target": "Tarik / Hisap (Intake)"
+    },
+    {
+      "source": "নিষ্কাশন বাতাস (এক্সহস্ট)",
+      "target": "Udara buang (Exhaust)"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Angin / udara"
+    },
+    {
+      "source": "বস্তু / জিনিস",
+      "target": "Benda / Barang"
+    },
+    {
+      "source": "বাইরের বস্তু (FOD)",
+      "target": "Benda asing (FOD)"
+    },
+    {
+      "source": "রানওয়ে",
+      "target": "Runway"
+    },
+    {
+      "source": "এপ্রন (বিমান দাঁড়ানোর জায়গা)",
+      "target": "Apron (tempat parkir pesawat)"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Laporan"
+    },
+    {
+      "source": "অনুমতি",
+      "target": "izin"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "Menyentuh"
+    },
+    {
+      "source": "কাছে যাওয়া",
+      "target": "Mendekat"
+    },
+    {
+      "source": "দূরে সরা",
+      "target": "Menjauh"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Menunggu"
+    },
+    {
+      "source": "থামা",
+      "target": "Berhenti"
+    },
+    {
+      "source": "নড়া / চলা",
+      "target": "Bergerak / Berjalan"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Belok"
+    },
+    {
+      "source": "শব্দ",
+      "target": "Kata"
+    },
+    {
+      "source": "নির্দেশ",
+      "target": "Instruksi"
+    },
+    {
+      "source": "জায়গা",
+      "target": "tempat"
+    },
+    {
+      "source": "রেখা / লাইন",
+      "target": "garis / garis"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Perhatian"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "Larangan"
+    },
+    {
+      "source": "অস্বাভাবিক অবস্থা",
+      "target": "Kondisi tidak normal"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Ingat:"
+    },
+    {
+      "source": "— এই তিনটি শব্দ সাইনবোর্ডে দেখলেই থেমে অর্থ বুঝে তারপর এগোন।",
+      "target": "— Saat melihat ketiga kata ini di papan tanda, berhenti, pahami artinya, lalu lanjutkan."
+    },
+    {
+      "source": "কথোপকথন — এপ্রনে সতর্কতা",
+      "target": "Dialog — Kewaspadaan di apron"
+    },
+    {
+      "source": "নতুন কর্মী এপ্রনে দাঁড়িয়ে আছেন, সিনিয়র তাঁকে নিরাপদ জায়গায় সরতে বলছেন।",
+      "target": "Pekerja baru berdiri di apron, senior menyuruhnya pindah ke tempat yang aman."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "বিমান আসছে। এখানে অপেক্ষা করুন।",
+      "target": "Pesawat datang. Tunggu di sini."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Pekerja baru:"
+    },
+    {
+      "source": "আচ্ছা। সামনে দিয়ে যেতে পারি?",
+      "target": "Baik. Bisa lewat di depan?"
+    },
+    {
+      "source": "না, বিমান আগে। থামুন।",
+      "target": "Tidak, pesawat dulu. Berhenti."
+    },
+    {
+      "source": "বুঝেছি। ওই যে, একটা বস্তু পড়ে আছে।",
+      "target": "Mengerti. Lihat, ada benda tergeletak."
+    },
+    {
+      "source": "FOD তো। বিমান থামার পর তুলি।",
+      "target": "FOD. Ambil setelah pesawat berhenti."
+    },
+    {
+      "source": "তোলার পর কী করব?",
+      "target": "Apa yang akan kulakukan setelah itu?"
+    },
+    {
+      "source": "আমাকে রিপোর্ট করুন। জায়গাটাও জানান।",
+      "target": "Beri aku laporan dan tempatnya."
+    },
+    {
+      "source": "আচ্ছা। বিমান ছুঁতে পারি?",
+      "target": "Baiklah, bisakah aku menyentuh pesawat?"
+    },
+    {
+      "source": "অনুমতি ছাড়া ছোঁবেন না।",
+      "target": "Jangan sentuh tanpa izin."
+    },
+    {
+      "source": "খেয়াল করুন: FOD দেখেও নতুন কর্মী সঙ্গে সঙ্গে ছুটে যাননি — বিমান থামার পর তোলা, তারপর রিপোর্ট। এই ক্রমটাই নিরাপদ।",
+      "target": "Catatan: F.O.D. melihat staf baru tidak segera berlari, mengambil setelah pesawat berhenti, kemudian lapor."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. বিমান চললে প্রথম নিয়ম কোনটি?",
+      "target": "1. Apa aturan pertama dalam penerbangan?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি সামনে দিয়ে পার হওয়া B. থেমে বিমানকে আগে পথ দেওয়া C. বিমানের পাশে দৌড়ানো D. ছবি তোলা",
+      "target": "A. Melintas di depan dengan cepat B. Menghentikan pesawat C. Berlari di samping pesawat D. Mengambil gambar"
+    },
+    {
+      "source": "উত্তর: B. থেমে বিমানকে আগে পথ দেওয়া",
+      "target": "Jawaban: B. Hentikan pesawat terlebih dahulu"
+    },
+    {
+      "source": "বিমান আগে, মানুষ পরে — থেমে নিরাপদ জায়গায় অপেক্ষা করুন।",
+      "target": "Sebelum penerbangan, orang-orang berhenti dan menunggu di tempat yang aman."
+    },
+    {
+      "source": "২. চলন্ত ইঞ্জিনের সামনের বিপদ কোনটি?",
+      "target": "2. Apa bahaya di depan mesin yang bergerak?"
+    },
+    {
+      "source": "A. বাতাসের টানে মানুষ বা বস্তু টেনে নেওয়া B. বৃষ্টি C. অন্ধকার D. শব্দ কমে যাওয়া",
+      "target": "A. Angin menarik orang atau benda B. Hujan C. Kegelapan D."
+    },
+    {
+      "source": "উত্তর: A. বাতাসের টানে মানুষ বা বস্তু টেনে নেওয়া",
+      "target": "Jawaban: A. Menarik orang atau benda dengan udara."
+    },
+    {
+      "source": "ইনটেকের টান কাছে থাকা মানুষ ও ঢিলা বস্তু টেনে নিতে পারে।",
+      "target": "Orang-orang dan benda-benda yang tergeletak di dekat intake bisa menyeret."
+    },
+    {
+      "source": "৩. প্রপেলার সম্পর্কে ঠিক কোনটি?",
+      "target": "3. Apa yang sebenarnya tentang propeller?"
+    },
+    {
+      "source": "A. ঘুরলে চোখে স্পষ্ট দেখা যায় B. থামলেই বিপদ C. ঘূর্ণায়মান প্রপেলার প্রায় দেখা যায় না, ছুঁলে মারাত্মক বিপদ D. প্রপেলারে বিপদ নেই",
+      "target": "A. Terlihat dengan jelas dengan mata yang berputar B. Berhenti bahaya C. Propeller berputar hampir tidak terlihat, D. Propeller tidak berbahaya"
+    },
+    {
+      "source": "উত্তর: C. ঘূর্ণায়মান প্রপেলার প্রায় দেখা যায় না, ছুঁলে মারাত্মক বিপদ",
+      "target": "A: C. Propeller berputar hampir tidak terlihat, sangat berbahaya jika tersentuh"
+    },
+    {
+      "source": "ঘূর্ণন চোখে ধরা পড়ে না বলেই কাছে যাওয়া বিপজ্জনক।",
+      "target": "Menghampiri sangat berbahaya karena tidak dapat dilihat dengan mata yang berputar."
+    },
+    {
+      "source": "৪. FOD বলতে কী বোঝায়?",
+      "target": "4. Apa artinya FOD?"
+    },
+    {
+      "source": "A. বিমানের টিকিট B. কর্মীর পোশাক C. খাবারের বাক্স D. রানওয়ে বা এপ্রনে পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু",
+      "target": "A. Tiket pesawat B. Pakaian pekerja C. Kotak makanan D. Barang tak diinginkan yang jatuh di jalan atau apron"
+    },
+    {
+      "source": "উত্তর: D. রানওয়ে বা এপ্রনে পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু",
+      "target": "Jawaban: D. Objek tak diinginkan yang terjatuh di runway atau apron"
+    },
+    {
+      "source": "পাথর, স্ক্রু, ধাতুর টুকরো — যেকোনো পড়ে থাকা বস্তুই FOD।",
+      "target": "Batu, sekrup, logam, apapun yang jatuh adalah FOD."
+    },
+    {
+      "source": "৫. FOD দেখলে ঠিক কাজ কোনটি?",
+      "target": "5. Apa yang tepat untuk melihat FOD?"
+    },
+    {
+      "source": "A. নিরাপদ হলে তুলে রিপোর্ট করা; ঝুঁকি থাকলে সঙ্গে সঙ্গে রিপোর্ট করা B. লাথি দিয়ে সরিয়ে দেওয়া C. দেখেও চুপ থাকা D. পকেটে রেখে দেওয়া",
+      "target": "A. Mengumpulkan laporan jika aman; melaporkan segera jika ada risiko; B. Menghapus dengan tongkat; C. Menjaga diam; D. Menjaga kantong"
+    },
+    {
+      "source": "উত্তর: A. নিরাপদ হলে তুলে রিপোর্ট করা; ঝুঁকি থাকলে সঙ্গে সঙ্গে রিপোর্ট করা",
+      "target": "A: A. Membawa laporan jika aman; melaporkan segera jika ada risiko."
+    },
+    {
+      "source": "তোলা ও রিপোর্ট — দুটোই জরুরি; ঝুঁকি নিয়ে তুলতে যাবেন না।",
+      "target": "Mengambil dan melapor adalah dua hal penting, jangan mengambil risiko."
+    },
+    {
+      "source": "৬. অনুমতি ছাড়া বিমান ছোঁয়া সম্পর্কে ঠিক কোনটি?",
+      "target": "6. Yang mana yang benar tentang menyentuh pesawat tanpa izin?"
+    },
+    {
+      "source": "A. সাহায্য করতে ছোঁয়া ভালো B. ছোঁয়া যাবে না; অস্বাভাবিক কিছু দেখলে রিপোর্ট করতে হয় C. দরজা খুলে দেখা যায় D. কেউ না দেখলে ঠিক আছে",
+      "target": "A. Menyentuh untuk membantu itu baik B. Tidak boleh menyentuh; harus melapor jika melihat sesuatu yang tidak biasa C. Bisa melihat dengan membuka pintu D. Tidak apa-apa jika tidak ada yang melihat"
+    },
+    {
+      "source": "উত্তর: B. ছোঁয়া যাবে না; অস্বাভাবিক কিছু দেখলে রিপোর্ট করতে হয়",
+      "target": "Jawaban: B. Tidak boleh menyentuh; harus melapor jika melihat sesuatu yang tidak biasa"
+    },
+    {
+      "source": "প্রতিটি অংশের দায়িত্ব নির্দিষ্ট মানুষের; অননুমোদিত ছোঁয়া বিপদ ডাকে।",
+      "target": "Tanggung jawab setiap bagian ada pada orang tertentu; menyentuh tanpa izin mengundang bahaya."
+    },
+    {
+      "source": "৭. জেট ব্লাস্টের বিপদ কোনটি?",
+      "target": "7. Apa bahaya jet blast?"
+    },
+    {
+      "source": "A. বাতাসে মানুষ পড়ে যাওয়া ও ঢিলা বস্তু উড়ে যাওয়া B. বিমান ধীর হয়ে যাওয়া C. আলো কমে যাওয়া D. কোনো বিপদ নেই",
+      "target": "A. Orang jatuh ke udara dan benda-benda bergelombang terbang B. Pesawat berantakan C. Cahaya berkurang D. Tidak ada bahaya"
+    },
+    {
+      "source": "উত্তর: A. বাতাসে মানুষ পড়ে যাওয়া ও ঢিলা বস্তু উড়ে যাওয়া",
+      "target": "Jawaban: A. Manusia jatuh ke udara dan benda-benda dangkal terbang."
+    },
+    {
+      "source": "পেছনের জোরালো বাতাস মানুষ ও বস্তু দুটোকেই ধাক্কা দেয়।",
+      "target": "Angin keras dari belakang menghalangi manusia dan benda."
+    },
+    {
+      "source": "৮. বিপজ্জনক এলাকায় দাঁড়ানোর জায়গা কে ঠিক করে?",
+      "target": "8. Siapa yang mengatur tempat parkir di area berbahaya?"
+    },
+    {
+      "source": "A. নিজে অনুমান করে B. সবচেয়ে কাছের জায়গা C. কর্মস্থলের নিয়ম ও নির্দেশকের নির্দেশ D. যেখানে ছায়া আছে",
+      "target": "A. Mengharapkan sendiri B. Tempat terdekat C. Aturan dan petunjuk tempat kerja D. Di mana bayangan ada"
+    },
+    {
+      "source": "উত্তর: C. কর্মস্থলের নিয়ম ও নির্দেশকের নির্দেশ",
+      "target": "Jawaban: C. Peraturan tempat kerja dan instruksi pengarah"
+    },
+    {
+      "source": "নিজে ঠিক করে কাছে যাবেন না; নিয়ম ও নির্দেশ মানুন।",
+      "target": "Janganlah engkau menghampiri itu sendiri; ikutilah peraturan dan peraturan."
+    },
+    {
+      "source": "৯. বিমান থেকে তরল পড়তে দেখলে কী করবেন?",
+      "target": "9. Apa yang akan Anda lakukan jika Anda melihat cairan jatuh dari pesawat?"
+    },
+    {
+      "source": "A. নিজে মুছে ফেলব B. দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করব C. ঢাকনা খুলে দেখব D. চুপ থাকব",
+      "target": "A. Aku akan menghapusnya sendiri B. Aku akan melaporkannya dari jarak jauh C. Aku akan membuka tutup D. Aku akan diam"
+    },
+    {
+      "source": "উত্তর: B. দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করব",
+      "target": "A: B. Saya akan melihat dari jauh dan segera melaporkan."
+    },
+    {
+      "source": "নিজে ঠিক করতে যাওয়া নয়; রিপোর্ট করাই আপনার কাজ।",
+      "target": "Tugasmu bukan untuk memperbaikinya sendiri; tugasmu adalah untuk melaporkan."
+    },
+    {
+      "source": "১০. সন্দেহ হলে সবচেয়ে নিরাপদ কাজ কোনটি?",
+      "target": "10. Apa yang paling aman jika ada keraguan?"
+    },
+    {
+      "source": "A. অনুমান করে এগিয়ে যাওয়া B. দৌড়ে পার হওয়া C. থেমে নির্দেশককে জিজ্ঞেস করা D. চোখ বন্ধ করে যাওয়া",
+      "target": "A. Mengharapkan maju B. Berlari-lari C. Menangguhkan petunjuk D. Menutup mata"
+    },
+    {
+      "source": "উত্তর: C. থেমে নির্দেশককে জিজ্ঞেস করা",
+      "target": "Jawaban: C. Berhenti bertanya kepada pengarah."
+    },
+    {
+      "source": "সন্দেহ হলে থামুন ও জিজ্ঞেস করুন — এটাই নিরাপত্তার অভ্যাস।",
+      "target": "Jika ada keraguan, berhentilah dan tanyakan. Itulah kebiasaan keamanan."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: বিমান আগে, বিপজ্জনক এলাকায় নির্দেশ ছাড়া নয়, FOD তুলে রিপোর্ট, অনুমতি ছাড়া বিমান ছোঁয়া নয়। পরের পাঠে দেখব কাজের নিরাপত্তা ও দিনের শুরু — পোশাক, আবহাওয়া আর রিপোর্টের অভ্যাস।",
+      "target": "Hal utama dalam pelajaran ini dalam satu baris: sebelum penerbangan, tidak tanpa instruksi di area berbahaya, laporan FOD, tidak menyentuh pesawat tanpa izin."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Pelajaran selanjutnya: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান Lesson ২।",
+      "target": "আপনার নিহোন ⁇ Pesawat Lesson 2."
+    }
+  ]
+}

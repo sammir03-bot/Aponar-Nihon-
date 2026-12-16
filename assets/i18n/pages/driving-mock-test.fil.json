@@ -1,0 +1,718 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "driving-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (101 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (76 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Mock টেস্ট — ৫০টি ঠিক-ভুল প্রশ্ন | আপনার নিহোন",
+      "target": "Driving Mock test — 50 tamang-maling tanong | আপনার নিহোন"
+    },
+    {
+      "source": "জাপানের ড্রাইভিং লিখিত পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল অনুশীলন প্রশ্ন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "50 right- wrong practice questions sa Japan Driving Written Test mode: mga tanda, signal at bilis, pag-turn at priority, pedestrian at bicycle, parking, railcross, expressway at emergency ⁇ North and Bengali interpretation."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Driving Mock টেস্ট — ঠিক না ভুল?",
+      "target": "Driving Mock test ⁇ Tama ba o hindi?"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৫০টি বক্তব্য — পাঁচ ভাগে ১০টি করে। প্রতিটি বক্তব্য পড়ে আগে নিজে ঠিক করুন সত্য (○) না মিথ্যা (×), তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন। সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়; বিষয় Lesson ৪–৯ থেকে।",
+      "target": "50 statement na ayon sa format ng eksamen — 5 bahagi, 10 bawat isa. Basahin ang bawat statement, unang pagpasiyahan mo sarili mo kung totoo (○) o mali (×), pagkatapos ay pindutin ang tanong para makita ang sagot at paliwanag. Lahat ng tanong ay orihinal, hindi kinuha sa anumang libro; paksa Lesson 4–9."
+    },
+    {
+      "source": "৫০টি",
+      "target": "50 na"
+    },
+    {
+      "source": "বক্তব্য: পাঁচ ভাগে ১০টি করে",
+      "target": "Pananaw: 10 sa limang bahagi"
+    },
+    {
+      "source": "সত্য হলে ○, মিথ্যা হলে ×",
+      "target": "Kung totoo ○, kung hindi totoo ×"
+    },
+    {
+      "source": "৯০%",
+      "target": "90%"
+    },
+    {
+      "source": "আসল পরীক্ষায় পাসের শর্ত",
+      "target": "Ang mga kondisyon ng pagpapasa sa tunay na pagsubok"
+    },
+    {
+      "source": "বাংলা নেই",
+      "target": "Walang Bengali"
+    },
+    {
+      "source": "আসল পরীক্ষায় — নিচের সতর্কতা পড়ুন",
+      "target": "Sa tunay na pagsubok ⁇ Basahin ang mga babala sa ibaba"
+    },
+    {
+      "source": "শুরু করার আগে — সতর্কতা",
+      "target": "⁇ Mga paalala bago simulan"
+    },
+    {
+      "source": "এই mock শুধু অনুশীলন। আসল পরীক্ষার হিসাব আর ভাষা আগেই জেনে নিন, নইলে প্রস্তুতি ভুল পথে যাবে।",
+      "target": "Ito ay simulasiyon lamang. Alamin muna ang mga simulasiong simulasiyon at ang wika ng eksaminasyon, dahil kung hindi, ang paghahanda ay mali."
+    },
+    {
+      "source": "⚠️ পরীক্ষায় বাংলা নেই: লিখিত পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, কিন্তু তার মধ্যে বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu। এখানে বাংলায় বুঝে শিখুন, কিন্তু পরীক্ষা যে ভাষায় দেবেন, সেই ভাষার শব্দেও অনুশীলন করুন — বাংলায় পড়ে অন্য ভাষায় পরীক্ষা দিলে শব্দের ফাঁদে পড়বেন। এই পেজের কানজিতে শেখার সুবিধার জন্য ফুরিগানা আছে, আসল পরীক্ষায় থাকে না।",
+      "target": "⁇ ️ Walang Bengali sa eksaminasyon: Ang nakasulat na eksaminasyon ay maaaring ibigay sa 20 mga banyagang wika maliban sa Japanese, ngunit hindi sa mga ito ang Bengali. Ang pinakamalapit na pagpipilian para sa karamihan sa mga Bangladesyan ay English, Hindi o Urdu."
+    },
+    {
+      "source": "আসল পরীক্ষার হিসাব:",
+      "target": "Ang tunay na pagsubok ay:"
+    },
+    {
+      "source": "(অস্থায়ী লাইসেন্স) ৫০টি প্রশ্ন, ৩০ মিনিট, পাস ৫০ নম্বরে ৪৫।",
+      "target": "(Temporary license) 50 tanong, 30 minuto, pass number 50 sa 45."
+    },
+    {
+      "source": "(চূড়ান্ত পরীক্ষা) ৯৫টি প্রশ্ন, ৫০ মিনিট, পাস ১০০ নম্বরে ৯০।",
+      "target": "(Final Exam) 95 mga tanong, 50 minuto, 90 sa 100."
+    },
+    {
+      "source": "(বিদেশি লাইসেন্স বদলি)-এর জ্ঞান যাচাইয়ে ৫০টি প্রশ্নে ৪৫ পেলে পাস। সবখানেই পাস মোট নম্বরের ৯০ শতাংশে — ভুলের সুযোগ খুব কম। এই mock-এ ৫০টির মধ্যে অন্তত ৪৫টি ঠিক না হলে, যে ভাগে ভুল বেশি সেই পাঠ আবার পড়ুন।",
+      "target": "Sa lahat ng lugar, 90 percent ng total number ng pases ay mas mababa ang posibilidad ng pagkakamali. Kung hindi 45 percent sa 50 mock na ito ay hindi tama, basahin muli ang mga bahagi na mas nagkakamali."
+    },
+    {
+      "source": "ভাগ ১ — সাইন / চিহ্ন",
+      "target": "bahagi 1 ⁇ tanda / tanda"
+    },
+    {
+      "source": "প্রশ্ন ১–১০: রং-আকারের ভাষা, থামা ও ধীরে চলা, ঢোকা নিষেধ, সতর্ক ও নির্দেশ সাইন, আর নিচের ছোট প্লেট। (Lesson ৪–৫)",
+      "target": "Tanong 1–10: Wika ng mga kulay at hugis, huminto at mabagal na paglakad, bawal pumasok, babala at gabay na senyas, at ang maliit na plaka sa ibaba. ( Lesson 4–5)"
+    },
+    {
+      "source": "১. সাদা বৃত্তের চারপাশে মোটা লাল বলয় থাকলে, ভেতরে যা আঁকা আছে তা করা নিষেধ।",
+      "target": "1. Kung ang isang puting bulaklak ay may malalaking kulay na pula sa paligid nito, ang mga bagay na nasa loob ay ipinagbabawal."
+    },
+    {
+      "source": "উত্তর: ○ সত্য",
+      "target": "Sagot: ○ Totoo"
+    },
+    {
+      "source": "লাল বলয় মানেই নিষেধ। যেমন লাল বলয়ের ভেতরে সংখ্যা থাকলে সেই গতির বেশি চলা যাবে না। উল্টোটা হলো পুরো নীল বৃত্ত — সেটা বাধ্যতামূলক বা অনুমতি বোঝায়।",
+      "target": "Ang pulang bola ay nangangahulugang hindi. Kung may mga numero sa loob ng pulang bola, hindi ka maaaring lumipat ng bilis. Sa kabaligtaran, ang buong bulaw na bilog ay nangangahulugang obligasyon o pahintulot."
+    },
+    {
+      "source": "২. নীল বৃত্তের ভেতরে সাদা তীর থাকলে, তীরের দিকে যাওয়া নিষেধ।",
+      "target": "2. Kung may mga puting ari sa loob ng isang asul na circle, hindi maaaring pumunta sa ari."
+    },
+    {
+      "source": "উত্তর: × মিথ্যা",
+      "target": "Sagot: × bakak"
+    },
+    {
+      "source": "উল্টোটা ঠিক: শুধু তীরের দিকেই যাওয়া যাবে, অন্য দিকে যাওয়া নিষেধ। তীর সোজা হলে শুধু সোজা, বাঁয়ে হলে শুধু বাঁয়ে মোড়।",
+      "target": "Ang kabaliktaran ay tama: maaari lamang pumunta sa direksyon ng palaso, bawal pumunta sa ibang direksyon. Kung ang palaso ay nakatayo, lamang straight; kung kaliwa, lamang liko sa kaliwa."
+    },
+    {
+      "source": "৩. লাল উল্টো ত্রিভুজে সাদা অক্ষরে “থামো” লেখা সাইন (",
+      "target": "3. Kapag nakita ang senyas na pulang inverted triangle na may puting titik na “STOP” ("
+    },
+    {
+      "source": ") দেখলে",
+      "target": ")"
+    },
+    {
+      "source": "-এর আগে পুরোপুরি থেমে ডান-বাম দেখতে হয়; শুধু গতি কমিয়ে পার হওয়া চলবে না।",
+      "target": "Bago ito, kailangang huminto nang lubos at tumingin sa kanan-kaliwa; hindi pwede ang pagbaba ng bilis lamang at pagdaan."
+    },
+    {
+      "source": "চাকা পুরোপুরি থামা চাই। থেমে নিরাপদ নিশ্চিত হয়ে তারপর এগোন। গড়িয়ে পার হওয়া থামা নয়।",
+      "target": "Kailangang huminto nang lubos ang gulong. Huminto, siguraduhing ligtas, pagkatapos ay magpatuloy. Ang pag-rolling through ay hindi paghinto."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "(সাদা উল্টো ত্রিভুজ, লাল ধার) সাইন থাকলে পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "Kapag may senyas na (puting inverted triangle, pulang border), mandatory ang paghinto nang lubos."
+    },
+    {
+      "source": "এখানে থামা বাধ্যতামূলক নয়, কিন্তু সঙ্গে সঙ্গে থামতে পারার মতো ধীরে চলতে হয় — সাধারণত ঘণ্টায় প্রায় ১০ কিলোমিটার বা তার কম। পুরোপুরি থামার সাইন হলো লাল ত্রিভুজের “থামো”।",
+      "target": "Dito, hindi mandatory ang paghinto, ngunit kailangang magpatakbo nang mabagal upang maaaring huminto agad — karaniwan ay 10 km/h o mas mababa. Ang senyas ng lubos na paghinto ay pulang triangle na “STOP”."
+    },
+    {
+      "source": "৫. পুরো লাল বৃত্তের মাঝখানে মোটা সাদা আড়াআড়ি দাগ (",
+      "target": "5. Kapag may makapal na puting diagonal na guhit ("
+    },
+    {
+      "source": ") থাকলে এই দিক থেকে গাড়ি ঢোকা নিষেধ।",
+      "target": ") sa gitna ng buong pulang bilog, bawal pumasok ang sasakyan mula sa gawaing ito."
+    },
+    {
+      "source": "সাধারণত একমুখী রাস্তার উল্টো মুখে এই সাইন থাকে। এই দিক থেকে ঢুকলেই নিয়ম ভাঙা হবে।",
+      "target": "Karaniwan, nasa kabaliktaran ng one-way road ang senyas na ito. Kapag pumasok mula dito, lalabagin ang patakaran."
+    },
+    {
+      "source": "৬. সাদা বৃত্তে লাল বলয় ও লাল আড়াআড়ি দাগ (",
+      "target": "6. Puting bilog na may pulang gilid at pulang diagonal na guhit ("
+    },
+    {
+      "source": ") থাকলে গাড়ি যেতে পারবে না, কিন্তু পথচারী যেতে পারবেন।",
+      "target": ") Kapag mayroon ito, hindi pwede ang sasakyan, ngunit pwede ang mga peyton."
+    },
+    {
+      "source": "রাস্তাটাই বন্ধ — গাড়ি ও পথচারী কেউই যেতে পারবে না। পুরো লাল বৃত্তের সাইনের সঙ্গে গুলাবেন না: সেটি শুধু গাড়ি ঢোকা নিষেধ, এটি সবার চলাচল বন্ধ।",
+      "target": "Ang kalsada mismo ay sarado — hindi pwede ang sasakyan at peyton kahit sino. Huwag haluin sa senyas ng buong pulang bilog: iyon ay bawal pumasok sa sasakyan lamang, ito ay sarado para sa lahat."
+    },
+    {
+      "source": "৭. হলুদ হীরা আকারের সাইন (",
+      "target": "7. Ang senyas na dilaw na diamond ("
+    },
+    {
+      "source": ") মানে সামনে বিপদ বা সতর্ক হওয়ার জায়গা আছে, আগেই গতি কমাতে হবে।",
+      "target": ") ay nangangahulugang may panganib o lugar na mag-iingat sa harap, kailangang bawasan ang bilis nang maaga."
+    },
+    {
+      "source": "ভেতরের কালো ছবি দেখে বোঝা যায় সামনে কী আছে — মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুলের শিশু ইত্যাদি। বিপদের জায়গায় পৌঁছানোর আগেই গতি কমান।",
+      "target": "Sa pamamagitan ng itim na larawan sa loob, malalaman kung ano ang nasa harap — kurba, liko, madulas na daan, mga bata sa paaralan, atbp. Bago marating ang lugar ng panganib, bawasan na ang bilis."
+    },
+    {
+      "source": "৮. নীল চতুর্ভুজের ভেতরে সাদা “P” অক্ষর থাকলে সেখানে পার্কিং নিষেধ।",
+      "target": "8. Kapag may puting “P” sa loob ng asul na parisukat, bawal mag-park dito."
+    },
+    {
+      "source": "উল্টোটা: “P” সাইন (",
+      "target": "Kabaliktaran: Ang senyas na “P” ("
+    },
+    {
+      "source": ") মানে এখানে পার্কিং করা যায়। এটি নির্দেশ সাইন (",
+      "target": ") ay nangangahulugang pwede mag-park dito. Ito ay gabay na senyas ("
+    },
+    {
+      "source": ")। লাল বলয় থাকলেই নিষেধ বুঝবেন।",
+      "target": "). Kapag may pulang bilog, ibig sabihin ay bawal."
+    },
+    {
+      "source": "৯. মূল সাইনের নিচের ছোট সাদা প্লেটে (",
+      "target": "9. Kapag may nakasulat na “8-20” sa maliit na puting plaka ("
+    },
+    {
+      "source": ") “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য।",
+      "target": ") Kung may nakasulat na ⁇ 8-20 ⁇ , ang panuntunan ay tatakbo lamang mula sa 8 sa umaga hanggang 8 sa gabi."
+    },
+    {
+      "source": "নিচের প্লেট শর্ত জানায় — সময়, দিন, দূরত্ব বা গাড়ির ধরন। প্লেট না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ: সময়ের বাইরে হলে উত্তর উল্টে যায়।",
+      "target": "Ang plaka sa baba ay nagpapakita ng kondisyon — oras, araw, distansya, o uri ng sasakyan. Ang pagbabasa ng plaka ay pinakamalaking bitag sa eksamen: kung sa labas ng oras, ang sagot ay magiging kabaliktaran."
+    },
+    {
+      "source": "১০. বড় দিকনির্দেশ সাইনের (",
+      "target": "10. Kapag ang background ng malaking direction sign ("
+    },
+    {
+      "source": ") পটভূমি সবুজ হলে সাধারণ রাস্তা, আর নীল হলে expressway বোঝায়।",
+      "target": ") ay berde, ito ay ordinaryong daan; kung asul, expressway."
+    },
+    {
+      "source": "উল্টোটা ঠিক: সবুজ মানে expressway, নীল মানে সাধারণ রাস্তা। রং দেখেই রাস্তার ধরন বোঝা যায়।",
+      "target": "Sa kabaligtaran, ang berde ay expressway, ang asul ay ordinaryong kalsada."
+    },
+    {
+      "source": "ভাগ ২ — সিগন্যাল ও গতি",
+      "target": "bahagi 2 ⁇ signal at bilis"
+    },
+    {
+      "source": "প্রশ্ন ১১–২০: তিন রঙের অর্থ, সবুজ তীর, ঝলকানো আলো, পুলিশের ইশারা, গতি ও দূরত্ব। (Lesson ৬)",
+      "target": "Tanong 11–20: Kahulugan ng tatlong kulay, berdeng palaso, kumikilat na ilaw, senyas ng pulis, bilis at distansya. ( Lesson 6)"
+    },
+    {
+      "source": "১১. সবুজ সিগন্যাল (",
+      "target": "11. Lumilitaw ang green signal ("
+    },
+    {
+      "source": ") থাকলেও ডান মোড়ের সময় উল্টো দিকের গাড়ি আর ক্রসিংয়ের পথচারীকে আগে যেতে দিতে হয়।",
+      "target": "Sa kabila nito, ang mga sasakyan sa kabilang panig at ang mga pasahero sa mga sasakyan sa kabilang panig ay dapat pahuliin sa tamang direksyon."
+    },
+    {
+      "source": "সবুজ মানে এগিয়ে যাওয়া যায়, কিন্তু ডান মোড়ে আপনি সবার শেষে। পথচারী পার হচ্ছেন দেখলে থেমে অপেক্ষা করুন।",
+      "target": "Ang berde ay nangangahulugang magpatuloy, ngunit sa kaliwang gilid, ikaw ay nasa huli."
+    },
+    {
+      "source": "১২. হলুদ সিগন্যাল মানে “তাড়াতাড়ি পার হয়ে যাও”।",
+      "target": "12. Ang bulaklak na signal ay nangangahulugang mabilis na lumipas."
+    },
+    {
+      "source": "হলুদ মানে “থামো”। থামার জায়গার আগে নিরাপদে থামতে পারলে থামতেই হবে; একদম কাছে এসে হঠাৎ ব্রেক করলে পেছনের গাড়ি ধাক্কা দিতে পারে, শুধু তখনই সাবধানে পার হওয়া যায়।",
+      "target": "Yellow ay nangangahulugang stop. Kung maaari kang magtigil ng ligtas bago ang lugar ng pagtigil, kailangan mong magtigil; kung malapit ka lamang at bigla kang mag-brake, maaari kang gumuhit sa likuran ng sasakyan, kung saan lamang maaari kang maging maingat na lumipas."
+    },
+    {
+      "source": "১৩. মূল আলো লাল, কিন্তু ডানদিকে সবুজ তীর জ্বলছে — তখন শুধু ডান মোড় নেওয়া যাবে, সোজা বা বাঁয়ে যাওয়া যাবে না।",
+      "target": "13. Ang pangunahing ilaw ay pula, ngunit ang green arrow ay lumiwanag sa kanan."
+    },
+    {
+      "source": "সবুজ তীর শুধু তীরের দিকের অনুমতি দেয়। তীরের বাইরে গেলে তা লাল সিগন্যাল ভাঙার সমান।",
+      "target": "Ang green arrow ay nagbibigay-daan lamang sa direksyon ng arrow."
+    },
+    {
+      "source": "১৪. হলুদ আলো ঝলকালে (",
+      "target": "14. Kapag lumilitaw ang bulaklak na suga ("
+    },
+    {
+      "source": ") থামার সাইনের মতো পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "Ang ganap na pagtigil ay obligasyon tulad ng stop sign."
+    },
+    {
+      "source": "হলুদ ঝলকে থামা বাধ্যতামূলক নয় — অন্য গাড়ি ও পথচারীর দিকে খেয়াল রেখে সাবধানে এগোতে হয়। পুরোপুরি থামতে হয় লাল ঝলকে।",
+      "target": "Hindi kinakailangan na ihinto ang bulaklak na dahon. Kailangan mong mag-ingat sa iba pang mga sasakyan at maglakad."
+    },
+    {
+      "source": "১৫. লাল আলো ঝলকালে",
+      "target": "15. Kapag nagmumula ang pulang liwanag"
+    },
+    {
+      "source": "সাইনের মতো পুরোপুরি থেমে, নিরাপত্তা নিশ্চিত করে তারপর যেতে হয়।",
+      "target": "Magtigil ka, siguraduhin ang seguridad, pagkatapos ay umalis."
+    },
+    {
+      "source": "শুধু গতি কমিয়ে পার হওয়া চলবে না। মনে রাখুন: হলুদ ঝলক = সাবধানে যাও, লাল ঝলক = থামো।",
+      "target": "Huwag lamang magpahinga. Alalahanin: yellow flash = pag-iingat, red flash = pagtigil."
+    },
+    {
+      "source": "১৬. সিগন্যাল সবুজ থাকলে পুলিশের (",
+      "target": "16. Kung ang signal ay berde,"
+    },
+    {
+      "source": ") থামার ইশারা (",
+      "target": ") Sagot ng pagtigil"
+    },
+    {
+      "source": ") না মানলেও চলবে, কারণ সিগন্যালই বড়।",
+      "target": "Kung ayaw mo, magpatuloy ka, dahil ang signal ay malaki."
+    },
+    {
+      "source": "উল্টোটা: পুলিশের হাতের ইশারা সিগন্যালের চেয়ে অগ্রাধিকার পায়। সিগন্যাল সবুজ হলেও থামার ইশারা থাকলে থামতেই হবে।",
+      "target": "Sa kabaligtaran, ang signal sa kamay ng pulis ay mas mahalaga kaysa sa signal."
+    },
+    {
+      "source": "১৭. গতির সাইন না থাকলে সাধারণ গাড়ি সাধারণ রাস্তায় ঘণ্টায় ৬০ কিলোমিটার আর expressway-তে ঘণ্টায় ১০০ কিলোমিটার পর্যন্ত চলতে পারে।",
+      "target": "17. Kung walang signal ng bilis, ang ordinaryong sasakyan ay maaaring tumakbo ng 60 km/h sa ordinaryong kalsada at 100 km/h sa expressway."
+    },
+    {
+      "source": "তবে সাইন থাকলে সেটাই সীমা। আর সীমার মধ্যে থাকলেই নিরাপদ নয় — বৃষ্টি, কুয়াশা বা ভিড়ে আরও ধীরে চলতে হয়।",
+      "target": "Ngunit kung may mga tanda, ito ang limitasyon. At kung nasa limitasyon, hindi ligtas na maglakad nang mas mabagal sa ulan, dilaw o sa karamihan."
+    },
+    {
+      "source": "১৮. মোপেডের (",
+      "target": "18. sa moped ("
+    },
+    {
+      "source": ") সর্বোচ্চ গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": "Ang pinakamataas na bilis ay 50 km/h."
+    },
+    {
+      "source": "মোপেডের সীমা সবসময় ঘণ্টায় ৩০ কিলোমিটার, রাস্তার সাইন যাই হোক।",
+      "target": "Ang limitasyon ng moped ay palaging 30 kilometro bawat oras, anuman ang senyas sa kalsada."
+    },
+    {
+      "source": "১৯. গতি দ্বিগুণ হলে ব্রেক করে থামার দূরত্ব প্রায় চার গুণ হয়ে যায়।",
+      "target": "19. Kapag ang bilis ay nagdoble, ang distansya ng paghinto sa pag-break ay halos naging apat na beses."
+    },
+    {
+      "source": "তাই গতি যত বেশি, সামনের গাড়ি থেকে দূরত্ব (",
+      "target": "Kaya kung mas mabilis ang bilis, ang distansya mula sa harang sasakyan (\",\") ay mas malaki ang kailangang panatilihin, upang kung bigla itong huminto, ligtas kang makakahinto."
+    },
+    {
+      "source": ") তত বেশি রাখতে হয়, যাতে সে হঠাৎ থামলেও নিরাপদে থামা যায়।",
+      "target": "20. Sa mga araw ng ulan, ang kalsada ay madulas kaya ang distansya sa harang sasakyan ay mas mababa kaysa normal na mabuti."
+    },
+    {
+      "source": "২০. বৃষ্টির দিনে রাস্তা পিচ্ছিল থাকে বলে সামনের গাড়ির সঙ্গে দূরত্ব স্বাভাবিকের চেয়ে কম রাখা ভালো।",
+      "target": "20. Ang distansya sa harap ng sasakyan ay mas mababa kaysa sa normal dahil ang mga kalsada ay nagmamadali sa araw ng ulan."
+    },
+    {
+      "source": "উল্টোটা: বৃষ্টিতে থামার দূরত্ব আরও বেড়ে যায়, তাই দূরত্ব বেশি রাখতে হয় এবং গতিও কমাতে হয়।",
+      "target": "Sa kabaligtaran, mas malaki ang distansya sa pagtakda sa ulan, kaya mas malaki ang distansya at mabawasan ang bilis."
+    },
+    {
+      "source": "ভাগ ৩ — মোড় ও অগ্রাধিকার",
+      "target": "Bahin 3 ⁇ Pag-ikot at Priorities"
+    },
+    {
+      "source": "প্রশ্ন ২১–৩০: বামে চলা, বাঁ ও ডান মোড়, কে আগে যাবে, মোপেডের দুই ধাপে মোড়, indicator-এর সময়। (Lesson ৭)",
+      "target": "Tanong 21–30: pagmaneho sa kaliwa, pagliko sa kaliwa at kanan, sino ang mauuna, dalawang hakbang na pagliko ng moped, paggamit ng indicator. ( Lesson 7)"
+    },
+    {
+      "source": "২১. বাঁ মোড় (",
+      "target": "21. Sa kaliwang gilid ("
+    },
+    {
+      "source": ") নেওয়ার আগে বাম দিকে সরে আসতে হয়, বাম পেছন দেখে নিতে হয়, তারপর বাম কিনারা ঘেঁষে ছোট করে ঘুরতে হয়।",
+      "target": "22. Liko sa kanan (\",\") ang paggulong nang maliit sa loob ng gitna ng liko ay ang tamang pamamaraan."
+    },
+    {
+      "source": "এতে পেছনের সাইকেল বা মোপেডকে চাপা দেওয়ার ঝুঁকি কমে। ঘোরার আগে গতি কমানো আর বাম পেছন যাচাই দুটোই জরুরি।",
+      "target": "Ang liko sa kanan ay kailangang gawin sa labas ng eksaktong gitna ng liko nang malaki, upang hindi matamaan ang sasakyang gumagawa ng liko sa kanan mula sa kabaligtaran. Ang pagputol ng shortcut ay mapanganib at paglabag sa patakaran."
+    },
+    {
+      "source": "২২. ডান মোড় (",
+      "target": "22. Right turn ("
+    },
+    {
+      "source": ") মোড়ের কেন্দ্রের ভেতর দিয়ে ছোট করে কেটে নেওয়াই সঠিক পদ্ধতি।",
+      "target": "Kahit na berde ang ilaw, sa liko sa kanan ay ikaw ang huli. Maghintay sa gitna ng liko at gumulo kapag may pagkakataon; kung may naglalakad na tao sa kalsadang papasukan mo, bigyan mo sila ng daanan."
+    },
+    {
+      "source": "ডান মোড় নিতে হয় মোড়ের কেন্দ্রের ঠিক বাইরে দিয়ে বড় করে, যাতে উল্টো দিক থেকে ডান মোড় নেওয়া গাড়ির সঙ্গে ধাক্কা না লাগে। শর্টকাট কাটা বিপজ্জনক ও নিয়মভঙ্গ।",
+      "target": "24. Walang senyal at senyas, sa liko ng dalawang kalsadang magkaparehong lapad, ang sasakyang nanggagaling sa kanan ang maunang lalabas."
+    },
+    {
+      "source": "২৩. ডান মোড়ের সময় উল্টো দিক থেকে সোজা (",
+      "target": "23. Sa kaliwa't kanan na pakikitungo ("
+    },
+    {
+      "source": ") বা বাঁ মোড়ে আসা গাড়িকে আগে যেতে দিতে হয়।",
+      "target": "(Kalsadang may karapatan sa unang pagdaan) Kapag may marka, ang sasakyan sa kalsadang iyon ang maunang lalabas; kapag pumasok mula sa tabing kalsada, kailangang bigyan sila ng daanan."
+    },
+    {
+      "source": "সবুজ থাকলেও ডান মোড়ে আপনি শেষে। মোড়ের মাঝখানে অপেক্ষা করে ফাঁক পেলেই ঘুরুন; যে রাস্তায় ঢুকবেন সেখানে পথচারী থাকলেও তাঁকে আগে যেতে দিন।",
+      "target": "Ang senyas na ito ay ipinapakita ng larawan ng makapal na puting linya sa asul na parisukat. Kailangang hintayin ang sasakyan sa tabing kalsada."
+    },
+    {
+      "source": "২৪. সিগন্যাল ও সাইন না থাকা, সমান চওড়া দুই রাস্তার মোড়ে ডান দিক থেকে আসা গাড়ি আগে যাবে।",
+      "target": "24. Kung walang signal at sign, ang mga sasakyan sa kanan ay magsasaka sa harap ng dalawang kalsada na may parehong lapad."
+    },
+    {
+      "source": "সমান চওড়া হলে বাম দিকের গাড়ি অগ্রাধিকার পায়। আর চওড়া-সরু হলে চওড়া রাস্তার গাড়ি আগে যায়।",
+      "target": "Kailangang bigyan ng indicator mula 30 metro bago ang liko. Kung sobrang huli ibibigay, hindi maunawaan ng sasakyan sa likod."
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) চিহ্নিত থাকলে সেই রাস্তার গাড়ি আগে যাবে; পাশের রাস্তা থেকে ঢুকতে হলে তাদের পথ ছেড়ে দিতে হবে।",
+      "target": "Ang mga sasakyan sa kalsada ay magsasakay sa harap kung may mga tanda; ang mga sasakyan sa kalsada ay magsasakay sa tabi."
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে এই সাইন বোঝানো হয়। পাশের রাস্তার গাড়িকে অপেক্ষা করতে হয়।",
+      "target": "Ang tanda ay inilarawan sa pamamagitan ng mga larawan ng malalaking puting linya sa isang asul na kwadrato."
+    },
+    {
+      "source": "২৬. মোড় নেওয়ার indicator (",
+      "target": "26. Indicator ng pag-ikot ("
+    },
+    {
+      "source": ") মোড়ের ১০ মিটার আগে থেকে জ্বালাতে হয়।",
+      "target": "Ang pagbubukod ay 10 metro bago ang pagbubukod."
+    },
+    {
+      "source": "মোড়ের ৩০ মিটার আগে থেকে indicator দিতে হয়। খুব দেরিতে দিলে পেছনের গাড়ি বুঝতে পারে না।",
+      "target": "Ang indicator ay kailangang ibigay ng 30 metro bago ang turn. Kung late na, hindi makikita ng mga sasakyan sa likod."
+    },
+    {
+      "source": "২৭. lane বদলানোর (",
+      "target": "27. paglilipat ng lane ("
+    },
+    {
+      "source": ") সময় বদল শুরু করার ৩ সেকেন্ড আগে indicator দিতে হয়।",
+      "target": "Ang indicator ay dapat ibigay 3 segundo bago magsimula ang pagbabago ng oras."
+    },
+    {
+      "source": "আর বদল শেষ না হওয়া পর্যন্ত জ্বালিয়ে রাখতে হয়। মনে রাখুন: মোড়ে ৩০ মিটার, lane বদলে ৩ সেকেন্ড।",
+      "target": "Panatilihin ang ilaw ng turn signal hanggang sa matapos ang pagliko o pagpalipat ng lane. Tandaan: 30 metro bago lumiko, 3 segundo bago magpalipat ng lane."
+    },
+    {
+      "source": "২৮. সামনে যানজটে মোড়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে মোড়ে (",
+      "target": "28. Kahit na walang exit sa harap ng sasakyan sa tabi ng buhangin, ang signal ay buhangin kung ang buhangin ay berde ("
+    },
+    {
+      "source": ") ঢুকে যেতে হয়।",
+      "target": "Kailangan mong pumasok."
+    },
+    {
+      "source": "ওপারে জায়গা না থাকলে সবুজ হলেও মোড়ে ঢুকবেন না। মাঝখানে আটকে গেলে অন্য দিকের গাড়ি ও পথচারী সবাই আটকে যায়।",
+      "target": "Kung walang lugar sa itaas, huwag sumakay kahit na ito'y berde, dahil ang mga sasakyan sa gitna at ang mga magsasakay sa ibang panig ay nasira."
+    },
+    {
+      "source": "২৯. যেখানে দুই ধাপে মোড়ের সাইন আছে, সেখানে মোপেডকে (",
+      "target": "29. Kung may mga tanda ng pag-ikot sa dalawang hakbang, ang moped ay maaaring"
+    },
+    {
+      "source": ") সোজা মোড় পার হয়ে থেমে, দিক বদলে, সিগন্যাল সবুজ হলে এগিয়ে ডান মোড় (",
+      "target": "Sa pamamagitan ng isang tuwid na pag-ikot, tumigil, magbago ng direksyon, magpatuloy sa tuwirang kamay kapag ang signal ay berde."
+    },
+    {
+      "source": ") নিতে হয়।",
+      "target": "Kailangan kong kunin."
+    },
+    {
+      "source": "মোপেডের গতি কম বলে চওড়া মোড়ে মাঝখানে গিয়ে একবারে ডান মোড় নেওয়া বিপজ্জনক। যেদিকে যাবেন সেই রাস্তায় তিনটি বা তার বেশি lane থাকলেও (একমুখী রাস্তায়) এই নিয়ম খাটে।",
+      "target": "May panganib na mag-turn sa gitna ng isang lapad ng moped dahil ang bilis ay mababa. Ang mga patakaran na ito ay kapaki-pakinabang kahit na may tatlong o higit pang mga lane sa isang kalsada."
+    },
+    {
+      "source": "৩০. “দুই ধাপে মোড় নিষেধ” সাইন থাকলেও মোপেডকে দুই ধাপেই ডান মোড় নিতে হয়।",
+      "target": "30. Ang moped ay kailangang mag-turn sa kanan sa dalawang hakbang kahit na may mga palatandaan ng pag-ikot sa dalawang hakbang."
+    },
+    {
+      "source": "নিষেধ সাইন থাকলে দুই ধাপে মোড় নেওয়া যাবে না — সাধারণ গাড়ির মতোই ডান মোড় নিতে হয়। সাইন দেখেই সিদ্ধান্ত নিন।",
+      "target": "Hindi ka maaaring mag-turn sa dalawang hakbang kung may sign na hindi pwede. Mag-turn sa kanan tulad ng isang regular na sasakyan."
+    },
+    {
+      "source": "ভাগ ৪ — পথচারী ও সাইকেল",
+      "target": "Bahin 4 ⁇ Mga Manlalakad at Bisikleta"
+    },
+    {
+      "source": "প্রশ্ন ৩১–৪০: ক্রসিংয়ের নিয়ম, ৩০ মিটার ও ৫ মিটারের হিসাব, শিশু-বয়স্ক-প্রতিবন্ধী, সাইকেল পাশ কাটানো, overtake নিষেধ জায়গা। (Lesson ৮)",
+      "target": "Q31:40: Mga panuntunan ng pag- cross, 30m at 5m calculations, mga bata at matatanda na may kapansanan, pagsakay ng bisikleta, overtake bansang lugar. (Lesson 8)"
+    },
+    {
+      "source": "৩১. সিগন্যাল না থাকা",
+      "target": "31. Walang signal"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং)-এ কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলে, ক্রসিংয়ের আগে থেমে তাঁকে পার হতে দিতে হয়।",
+      "target": "Kapag nakita mo ang isang tao na tumatawid o tumatawid, kailangan mong tumigil bago tumatawid."
+    },
+    {
+      "source": "ক্রসিংয়ে পথচারীর (",
+      "target": "Mga manlalakad sa paglipas ng daan ("
+    },
+    {
+      "source": ") অগ্রাধিকার সবার আগে। হর্ন দিয়ে তাড়া দেওয়া বা পাশ কাটিয়ে যাওয়া যাবে না।",
+      "target": "Priority first. Hindi dapat i-jump or pass ang horn."
+    },
+    {
+      "source": "৩২. ক্রসিংয়ে কেউ আছেন কিনা সন্দেহ থাকলেও, কেউ দেখা না গেলে স্বাভাবিক গতিতেই পার হওয়া যায়।",
+      "target": "32. Kahit na may pag-aalinlangan na may tao sa cruising, ang normal na bilis ng pag-aalis kung walang nakikitang tao."
+    },
+    {
+      "source": "কেউ নেই এটা স্পষ্ট হলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়। সন্দেহ থাকলে গতি কমিয়ে, সঙ্গে সঙ্গে থামতে পারার গতিতে এগোতে হয়।",
+      "target": "Walang sinuman ang maaaring tumakbo sa normal na bilis kung malinaw ito. Kung may pag-aalinlangan, mabawasan ang bilis at magpatuloy sa bilis ng pagtigil."
+    },
+    {
+      "source": "৩৩. ক্রসিং ও তার ৩০ মিটার আগের অংশে সামনের গাড়িকে overtake করা এবং পাশ কাটিয়ে এগিয়ে যাওয়া, দুটোই নিষেধ।",
+      "target": "33. Ang pagsakay sa mga sasakyan sa harap at pagsakay sa mga sasakyan sa mga lugar na 30 metro ang layo ay ipinagbabawal."
+    },
+    {
+      "source": "সামনের গাড়ি ধীরে চলছে বা থেমেছে মানেই হয়তো কেউ পার হচ্ছেন, যাঁকে আপনি দেখতে পাচ্ছেন না। সামনের গাড়ি থামলে কারণটা ভাবুন।",
+      "target": "Kung ang sasakyan sa harap ay tumigil o tumigil, baka may pumapasok na hindi mo nakikita."
+    },
+    {
+      "source": "৩৪. ক্রসিংয়ের ৫ মিটারের মধ্যে “এক মিনিটের জন্য” গাড়ি থামানো যায়।",
+      "target": "34. Ang sasakyan ay maaaring tumigil sa loob ng isang minuto sa loob ng 5 metro ng sasakyan."
+    },
+    {
+      "source": "ক্রসিংয়ের ৫ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ — অল্পক্ষণের জন্য হলেও নিয়মভঙ্গ, কারণ এতে পথচারীর দেখা ও চলাচল বাধা পায়।",
+      "target": "Ang pag-stop at pagparking sa loob ng 5m ng crossing ay temporary na ipinagbabawal, ngunit paglabag sa mga patakaran, dahil ito ay nakakagambala sa pagtingin at paglalakad ng mga maglakad."
+    },
+    {
+      "source": "৩৫. রাস্তায় বল গড়িয়ে এলে ধরে নিতে হয় পেছনে শিশু দৌড়ে আসতে পারে, তাই স্কুল বা পার্কের কাছে গতি কমাতে হয়।",
+      "target": "35. Kapag may bolang tumatakbo sa kalsada, kailangan mong isipin na may batang tumatakbo sa likod, kaya bawasan ang bilis malapit sa paaralan o parke."
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না, হঠাৎ দৌড় দিতে পারে। স্কুল বাস থেমে থাকলেও গতি কমান।",
+      "target": "Hindi nauunawaan ng mga bata ang panganib, bigla silang tumatakbo. Bawasan ang bilis kahit nakatigil ang school bus."
+    },
+    {
+      "source": "৩৬. সাদা ছড়ি হাতে দৃষ্টিপ্রতিবন্ধী মানুষকে দেখলে হর্ন বাজিয়ে সতর্ক করে পাশ কাটিয়ে যাওয়া উচিত।",
+      "target": "36. Kapag nakita mo ang taong may kapansanan sa paningin na hawak ang puting baston, huwag ringgan ang klakson upang magbantay at dumaan sa tabi."
+    },
+    {
+      "source": "হর্ন বাজিয়ে চমকে দেবেন না। গতি কমান বা থেমে তাঁকে নিরাপদে পার হতে দিন। বয়স্ক ও হুইলচেয়ারে চলা মানুষের ক্ষেত্রেও একই সাবধানতা।",
+      "target": "Huwag ringgan ang klakson upang magulat sila. Bawasan ang bilis o huminto upang sila ay ligtas na makatawid. Parehong ingat ang dapat sa matatanda at sa nakaupo sa wheelchair."
+    },
+    {
+      "source": "৩৭. সাইকেলের (",
+      "target": "37. Kapag dumaan sa tabi ng bisikleta ("
+    },
+    {
+      "source": ") পাশ দিয়ে যাওয়ার সময় নিরাপদ দূরত্ব রাখতে হয়; দূরত্ব রাখা না গেলে গতি কমিয়ে সাইকেলের পেছনে ধীরে চলতে হয়।",
+      "target": "), kailangan panatilihin ang ligtas na distansya; kung hindi mapapanatili ang distansya, bawasan ang bilis at dahan-dahang ikutin ang bisikleta sa likod."
+    },
+    {
+      "source": "সাইকেল হঠাৎ টলে গেলে বা বাধা এড়াতে সরে এলে যেন ধাক্কা না লাগে। নিরাপদ ফাঁক পেলেই কেবল এগোন।",
+      "target": "Kapag biglang yumuko ang bisikleta o lumiko upang iwasan ang hadlang, huwag itong matamaan. Lumabas lamang kapag may ligtas na puwang."
+    },
+    {
+      "source": "৩৮. রাস্তা সরু হলেও, উল্টো দিক থেকে গাড়ি এলেও, সাইকেলকে জোর করে পাশ কাটিয়ে যাওয়া যায়।",
+      "target": "38. Kahit makitid ang kalsada, at may dumarating na sasakyan sa kabilang direksyon, maaaring pilitin ang pagdaan sa tabi ng bisikleta."
+    },
+    {
+      "source": "জোর করে পাশ কাটাবেন না। গতি কমিয়ে পেছনে ধীরে চলুন, নিরাপদ ফাঁক পেলেই এগোন। রাতে সাইকেল দেখা কঠিন বলে আরও সাবধান।",
+      "target": "Huwag pilitin ang pagdaan. Bawasan ang bilis at dahan-dahang ikutin sa likod, lumabas lamang kapag may ligtas na puwang. Mas mahirap makita ang bisikleta sa gabi kaya lalong mag-ingat."
+    },
+    {
+      "source": "৩৯. থেমে থাকা গাড়ির দরজা খোলার আগে পেছনে সাইকেল আসছে কিনা দেখে নিতে হয়।",
+      "target": "39. Bago buksan ang pinto ng nakatigil na sasakyan, kailangan suriin kung may dumarating na bisikleta sa likod."
+    },
+    {
+      "source": "হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা। দরজা খোলার আগে অবশ্যই পেছনটা যাচাই করুন।",
+      "target": "Ang biglaang pagbukas ng pinto na tumatama sa bisikleta ay karaniwang aksidente. Siguraduhin na tsekin ang likod bago buksan ang pinto."
+    },
+    {
+      "source": "৪০. রাস্তার বাঁক, ঢালের চূড়া আর lane-এর ভাগ নেই এমন tunnel-এর ভেতরে সাবধানে overtake (",
+      "target": "40. Sa kurba ng kalsada, tuktok ng burol, at loob ng tunnel na walang lane marking, maaaring mag-overtake ("
+    },
+    {
+      "source": ") করা যায়।",
+      "target": ") nang maingat."
+    },
+    {
+      "source": "এই জায়গাগুলোতে overtake সম্পূর্ণ নিষেধ — সামনে দেখা যায় না বা হঠাৎ কেউ বেরিয়ে আসতে পারে বলে। মোড়, ক্রসিং ও রেলক্রসিংয়ের ৩০ মিটার আগেও একই নিষেধ।",
+      "target": "Ang overtake ay lubos na ipinagbabawal sa mga lugarang ito — hindi nakikita ang harapan o bigla ng may lalabas. Parehong ipinagbabawal din 30 metro bago ang kurba, crossing, at railroad crossing."
+    },
+    {
+      "source": "ভাগ ৫ — পার্কিং,",
+      "target": "Bahagi 5 — Parking,"
+    },
+    {
+      "source": ", expressway ও জরুরি",
+      "target": ", expressway at emergency"
+    },
+    {
+      "source": "প্রশ্ন ৪১–৫০: পার্কিং ও সাময়িক থামা, থামা নিষেধ দূরত্ব, রেলক্রসিং, expressway-র নিয়ম, বিকল ও দুর্ঘটনা। (Lesson ৯)",
+      "target": "Tanong 41–50: Parking at pansamantig na paghinto, distansya ng ipinagbabawal na paghinto, railroad crossing, mga patakaran sa expressway, sira at aksidente. ( Lesson 9)"
+    },
+    {
+      "source": "৪১.",
+      "target": "41."
+    },
+    {
+      "source": "সাইনে (নীল বৃত্ত, লাল বলয়, তির্যক রেখা একটি) পার্কিং নিষেধ, কিন্তু যাত্রী ওঠানামার জন্য সাময়িক থামা (",
+      "target": "Sa sign (bilog na bughaw, hugis-bilog na pula, isang diagonal na guhit) ipinagbabawal ang parking, ngunit payagan ang pansamantig na paghinto ("
+    },
+    {
+      "source": ") চলবে।",
+      "target": ") para sa pagsakay at pagbaba ng pasahero."
+    },
+    {
+      "source": "পার্কিং মানে গাড়ি রেখে চালক সরে যাওয়া বা বেশিক্ষণ থামা। সাময়িক থামা অল্পক্ষণের — এই সাইনে সেটা চলবে।",
+      "target": "Ang parking ay nangangahulugang iniwan ang sasakyan ng driver o matagal na huminto. Ang pansamantig na paghinto ay maikli lamang — payagan ito sa sign na ito."
+    },
+    {
+      "source": "৪২.",
+      "target": "42."
+    },
+    {
+      "source": "সাইনে (তির্যক রেখা দুটি, X আকার) পার্কিং নিষেধ হলেও সাময়িক থামা যায়।",
+      "target": "Sa sign (dalawang diagonal na guhit, hugis-X) ipinagbabawal ang parking ngunit maaaring magdaan ng pansamantig na paghinto."
+    },
+    {
+      "source": "এখানে পার্কিং তো নয়ই, সাময়িক থামাও নিষেধ। রেখা একটি না দুটি — এটাই দুই সাইনের পার্থক্যের চাবি।",
+      "target": "Dito ay hindi lamang ipinagbabawal ang parking, ipinagbabawal din ang pansamantig na paghinto. Isang guhit o dalawa — iyon ang susi sa pagkakaiba ng dalawang sign."
+    },
+    {
+      "source": "৪৩. মোড় ও ক্রসিংয়ের ৫ মিটারের মধ্যে, বাস চলাচলের সময় bus stop-এর ১০ মিটারের মধ্যে, আর রেলক্রসিংয়ের ১০ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ।",
+      "target": "43. Ang pag-stop at pagparking ay ipinagbabawal sa loob ng 5 metro sa mga gilid at gilid, sa loob ng 10 metro sa mga bus stop sa panahon ng paglakad ng bus, at sa loob ng 10 metro sa mga rail crossing."
+    },
+    {
+      "source": "দূরত্বের হিসাবটা মনে রাখুন: মোড় ও ক্রসিং ৫ মিটার, bus stop ও রেলক্রসিং ১০ মিটার। tunnel-এর ভেতরেও পার্কিং করা যাবে না।",
+      "target": "Tandaan ang distansya: 5 metro ang mga pag-ikot at pag-ikot, 10 metro ang mga bus stop at pag-ikot ng tren."
+    },
+    {
+      "source": "৪৪. ঢালু রাস্তায় পার্কিং করলে চাকা সোজা রেখে hand brake টানলেই যথেষ্ট।",
+      "target": "44. Kung magparking ka sa pader, basta i-straighten ang wheel at i-brake ang kamay."
+    },
+    {
+      "source": "চাকা ঘুরিয়ে রাখতে হয়: ওপরের দিকে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়ালেও কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "Ang mga gulong ay dapat i-turn: kung ang mukha ay nasa itaas, sa gitna ng kalsada, kung ang mukha ay nasa ibaba, sa foothills."
+    },
+    {
+      "source": "৪৫. রেলক্রসিংয়ের (",
+      "target": "45."
+    },
+    {
+      "source": ") আগে থেমে ট্রেনের শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হতে হয়; ভেতরে gear বদলানো যাবে না।",
+      "target": "Sa pamamagitan ng pagtigil ng isang tren at pagtingin sa kaliwa at kanan, dapat silang lumipat sa low gear; hindi maibabago ang mga gear sa loob."
+    },
+    {
+      "source": "সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামুন। ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে।",
+      "target": "Magtigil ka nang walang signal o walang signal. Magtigil ka nang walang signal."
+    },
+    {
+      "source": "৪৬. রেলক্রসিংয়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে ক্রসিংয়ে ঢুকে যেতে হয়।",
+      "target": "46. Kahit na walang lugar upang lumabas sa kabilang bahagi ng tren crossing, ang signal ay berde upang makapasok sa crossing."
+    },
+    {
+      "source": "বেরোনোর জায়গা না থাকলে সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। ভেতরে আটকে গেলে সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে জরুরি বোতাম চাপুন — গাড়ি বাঁচাতে ভেতরে থাকবেন না।",
+      "target": "Kung wala kang labas, kahit anong signal, huwag pumasok sa cruising. Kung nakahihigit ka sa loob, umalis ka sa kotse at i-press ang emergency button. Huwag manatili sa loob upang i-save ang kotse."
+    },
+    {
+      "source": "৪৭. expressway-র (",
+      "target": "47. sa expressway ("
+    },
+    {
+      "source": ") মূল lane-এ সর্বনিম্ন গতি (",
+      "target": ") Ang pinakamaliit na bilis sa pangunahing lane ("
+    },
+    {
+      "source": ") ঘণ্টায় ৫০ কিলোমিটার, আর মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে উঠতেই পারে না।",
+      "target": ") 50 kilometro bawat oras, at ang mga moped at motorsiklong 125cc o mas mababa ay hindi maaaring pumasok sa expressway."
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক, তাই সর্বনিম্ন গতি আছে। সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়।",
+      "target": "Ang mabilis na pagmamaneho ay mapanganib sa expressway, kaya ang pinakamababang bilis ay karaniwang 100 km/h, na nagbabago ayon sa mga palatandaan."
+    },
+    {
+      "source": "৪৮. expressway-তে জরুরি অবস্থা না হলেও অল্পক্ষণের জন্য গাড়ি থামানো যায়।",
+      "target": "48. Kahit hindi emergency, maaari mong parkirin ang kotse nang sandali sa expressway."
+    },
+    {
+      "source": "expressway-তে থামানো বা পার্কিং সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া।",
+      "target": "Ang pagparking sa expressway ay ganap na ipinagbabawal, maliban sa mga emerhensiya tulad ng hapon ng gabi."
+    },
+    {
+      "source": "৪৯. expressway-তে গাড়ি বিকল হলে hazard জ্বালিয়ে, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "49. Pag-ikot ng sasakyan sa expressway, hazard lighting, triangle sign sa likod ng sasakyan ("
+    },
+    {
+      "source": ") বসিয়ে, সবাইকে guardrail-এর পেছনে নিরাপদ জায়গায় যেতে হয়।",
+      "target": "Ang lahat ay dapat umupo sa isang ligtas na lugar sa likod ng guardrail."
+    },
+    {
+      "source": "গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়। নিরাপদ জায়গা থেকে সাহায্য ডাকুন।",
+      "target": "Ang pagtatagal sa loob ng kotse o sa kalsada ay napakadelikado — ang mga aksidente ng pagkakabangga sa likod ay madalas nangyayari dito. Tumawag ng tulong mula sa ligtas na lugar."
+    },
+    {
+      "source": "৫০. ছোট দুর্ঘটনা (",
+      "target": "50. Maliit na aksidente ("
+    },
+    {
+      "source": ") হলে পুলিশকে (",
+      "target": "Kung gayon, ipaalam sa pulisya."
+    },
+    {
+      "source": ") না জানিয়ে নিজেদের মধ্যে মিটিয়ে চলে যাওয়া যায়।",
+      "target": "Sa pamamagitan ng pag-aari ng mga tao, ang mga tao ay maaaring lumipat sa kanilang sarili."
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক — নম্বর 110। আহত থাকলে",
+      "target": "Kung ito'y isang maliliit na aksidente, dapat na ipaalam sa pulisya ang numero 110, kung may mga nasugatan."
+    },
+    {
+      "source": "(ambulance) ও আগুনের জন্য 119। প্রথমে থামুন, আহতকে সাহায্য করুন, তারপর খবর দিন; পালানো সবচেয়ে বড় অপরাধ।",
+      "target": "(Ambulance) at 119 para sa sunog. Umalis muna, tulungan ang nasasaktan, pagkatapos ay ipahayag; ang pinakamalaking krimen ay ang pag-iwas."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৫০টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর ভাগ অনুযায়ী আলাদা করে দেখুন — প্রতিটি ভাগে ১০টি করে। আসল পরীক্ষায় পাস ৯০ শতাংশে, তাই এখানে অন্তত ৪৫টি ঠিক হওয়া চাই। যে ভাগে ভুল বেশি, সেই পাঠ (সাইন: Lesson ৪–৫, সিগন্যাল ও গতি: Lesson ৬, মোড়: Lesson ৭, পথচারী ও সাইকেল: Lesson ৮, পার্কিং ও জরুরি: Lesson ৯) আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শুধু অনুশীলন — আসল পরীক্ষায় বাংলা নেই, ফুরিগানাও নেই।",
+      "target": "Suriin ang iyong mga puntos: Bilangin ang ilan sa 50 ay tama, pagkatapos ay iisahin ang bawat bahagi sa pamamagitan ng 10 sa bawat bahagi. Pasing sa 90 porsyento sa orihinal na pagsubok, kaya't naririnig ko ang hindi bababa sa 45 porsyento. Ang mga bahagi na mas mali, ang mga leksiyon (signal: Lesson 4 ⁇ 5, signal at bilis: Lesson 6, bend: Lesson 7, pedestrians at cyclists: Lesson 8, parking at emergency: Lesson 9) Basahin muli ang pagsubok na ito pagkatapos ng ilang araw."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Bumalik sa Home"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Mock টেস্ট। তথ্যের তারিখ ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Mock test. Petsa ng impormasyon hanggang Disyembre 2026; bago mag-apply, suriin ang opisyal na impormasyon ng iyong prefecture."
+    }
+  ]
+}

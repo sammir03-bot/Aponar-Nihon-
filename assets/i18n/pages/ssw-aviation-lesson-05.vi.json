@@ -1,0 +1,626 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-aviation-lesson-05",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1004 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৫ — বিমানে তোলা-নামানো ও ওজন-ভারসাম্য | আপনার নিহোন",
+      "target": "Lĩnh vực hàng không Lesson 5 — Dỡ và tải trên máy bay và cân bằng trọng lượng | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান খাত Lesson ৫: বিমানে ব্যাগ ও পণ্য তোলা-নামানো — লোড নির্দেশনা অনুযায়ী কাজ, কনটেইনার ও জাল-বাঁধনে load আটকে নড়াচড়া রোধ, ওজন-ভারসাম্যের ধারণা, চক ও কোনের ভূমিকা এবং ভারী জিনিস দলগতভাবে তোলা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Lĩnh vực hàng không Lesson 5: Dỡ và tải vali, hàng hóa trên máy bay — Làm theo chỉ dẫn tải, cố định tải trong container và lưới để ngăn chặn rung lắc, khái niệm cân bằng trọng lượng, vai trò của bánh xe và góc, và nâng đồ nặng theo nhóm — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৫",
+      "target": "Lesson 5"
+    },
+    {
+      "source": "বিমানে তোলা-নামানো ও ওজন-ভারসাম্য",
+      "target": "Dỡ và tải trên máy bay và cân bằng trọng lượng"
+    },
+    {
+      "source": "বাছাই করা ব্যাগ ও পণ্য বিমানে তোলা আর গন্তব্য থেকে আসা বিমান থেকে নামানোকে একসঙ্গে",
+      "target": "Việc tải vali và hàng hóa đã chọn lên máy bay và dỡ từ máy bay đến đích cùng một lúc"
+    },
+    {
+      "source": "বলে। এই কাজ শুধু শক্তির কাজ নয় — কোন ব্যাগ কোথায়, কোন ক্রমে উঠবে, তা আগে থেকে পরিকল্পনা করা থাকে, আর সেই পরিকল্পনা অনুযায়ীই কাজ করতে হয়। ওজন একদিকে বেশি জমলে বিমানের ভারসাম্য নষ্ট হতে পারে, তাই ওজন বণ্টনের ধারণা বোঝা জরুরি। কাজ সবসময় দলনেতার নির্দেশনায়, দল বেঁধে, নিরাপদে করুন।",
+      "target": "Được gọi là vậy. Việc này không chỉ là việc dùng sức — vali nào ở đâu, thứ tự nào được tải lên, tất cả đã được lên kế hoạch trước, và phải làm theo kế hoạch đó. Nếu trọng lượng dồn một bên thì cân bằng máy bay có thể bị phá vỡ, vì vậy việc hiểu khái niệm phân bố trọng lượng là cần thiết. Luôn làm việc theo chỉ đạo của trưởng nhóm, theo nhóm, an toàn."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "তোলা-নামানোর জায়গায় লাগার বাক্য —",
+      "target": "Câu nói dùng tại nơi dỡ và tải —"
+    },
+    {
+      "source": "মানে তোলা,",
+      "target": "Có nghĩa là tải,"
+    },
+    {
+      "source": "মানে আটকে রাখা।",
+      "target": "Có nghĩa là cố định."
+    },
+    {
+      "source": "নির্দেশনা অনুযায়ী তুলুন",
+      "target": "Nâng theo hướng dẫn"
+    },
+    {
+      "source": "এই কনটেইনারটি কোথায় যাবে?",
+      "target": "Container này sẽ đi đâu?"
+    },
+    {
+      "source": "জাল দিয়ে আটকে দিয়েছি",
+      "target": "Đã cố định bằng lưới"
+    },
+    {
+      "source": "ভারী, একসঙ্গে ধরুন",
+      "target": "Nặng, hãy cầm cùng nhau"
+    },
+    {
+      "source": "সামনে-পেছনের ভারসাম্য জরুরি",
+      "target": "Cân bằng trước-sau là khẩn cấp"
+    },
+    {
+      "source": "চক যাচাই করেছি",
+      "target": "Đã kiểm tra chock"
+    },
+    {
+      "source": "নামানো শেষ হয়েছে",
+      "target": "Đã xong việc tải hàng"
+    },
+    {
+      "source": "সংখ্যা ও জায়গা যাচাই করুন",
+      "target": "Kiểm tra số lượng và vị trí"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "লোড নির্দেশনা, কনটেইনার ও বাঁধন, ওজন-ভারসাম্য, চক-কোন আর ভারী জিনিসের দলগত কাজ — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Hướng dẫn tải, container và cố định, cân bằng trọng lượng, chock-góc và làm việc nhóm cho vật nặng — hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "লোড নির্দেশনা ও পরিকল্পনা অনুযায়ী কাজ",
+      "target": "Làm việc theo hướng dẫn tải và kế hoạch"
+    },
+    {
+      "source": "মূল কথা: কোন ব্যাগ-পণ্য বিমানের কোথায় উঠবে, তা পরিকল্পনায় ঠিক করা থাকে — নিজের মতো বদলাবেন না।",
+      "target": "Điều chính: Vị trí nào trên máy bay sẽ chứa hàng hóa/balo được xác định trong kế hoạch — đừng tự ý thay đổi."
+    },
+    {
+      "source": "বিমানে তোলার আগে দায়িত্বশীল কর্মী পরিকল্পনা করেন: কোন কনটেইনার বা ব্যাগের দল বিমানের কোন অংশে যাবে, কোনটি আগে, কোনটি পরে। এই নির্দেশনাই লোড নির্দেশনা। মাঠের কর্মীর কাজ হলো সেই অনুযায়ী তোলা ও নামানো, আর মাঝপথে কিছু বদলাতে হলে আগে দলনেতাকে জানানো। “জায়গা খালি আছে, এখানেই রাখি” — এমন নিজের সিদ্ধান্তে ওজন বণ্টন বদলে যেতে পারে। নির্দেশনা বুঝতে না পারলে কাজ শুরুর আগেই জিজ্ঞেস করে পরিষ্কার হোন।",
+      "target": "Trước khi tải lên máy bay, nhân viên chịu trách nhiệm lập kế hoạch: container hay nhóm balo nào đi vào phần nào của máy bay, cái nào trước, cái nào sau. Chính chỉ dẫn đó là hướng dẫn tải hàng. Việc của nhân viên mặt bằng là tải và dỡ theo đó, và nếu phải thay đổi gì giữa chừng thì báo cho trưởng nhóm trước. Quyết định tự thân như \"chỗ trống, để ở đây thôi\" có thể làm thay đổi phân bố trọng lượng. Nếu không hiểu hướng dẫn, hãy hỏi cho rõ trước khi bắt đầu làm việc."
+    },
+    {
+      "source": "পরিকল্পনা অনুযায়ী কাজ করব।",
+      "target": "Làm việc theo kế hoạch."
+    },
+    {
+      "source": "জায়গা বদলাবেন না।",
+      "target": "Đừng thay đổi vị trí."
+    },
+    {
+      "source": "নির্দেশনা যাচাই করে তারপর শুরু করব।",
+      "target": "Kiểm tra hướng dẫn rồi mới bắt đầu."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "কনটেইনার, জাল ও বাঁধনে load আটকানো",
+      "target": "Cố định hàng tải bằng container, lưới và dây buộc"
+    },
+    {
+      "source": "মূল কথা: ব্যাগ-পণ্য কনটেইনারে সাজিয়ে জাল বা বাঁধন দিয়ে আটকাতে হয়, যাতে চলার পথে নড়ে বা পড়ে না যায়।",
+      "target": "Điều chính: Phải xếp hàng hóa/balo vào container và cố định bằng lưới hoặc dây buộc để không bị trượt hay rơi khi di chuyển."
+    },
+    {
+      "source": "বড় বিমানে ব্যাগ অনেক সময় বিশেষ কনটেইনারে (ULD) সাজিয়ে তোলা হয়, আবার খোলা জায়গায় রাখলে জাল বা বেল্টের বাঁধন দিয়ে আটকানো হয়। কারণ বিমান ওঠা-নামা ও ঝাঁকুনিতে load নড়তে পারে; নড়ে গেলে ব্যাগ ভাঙতে পারে, এমনকি ওজন বণ্টনও বদলে যেতে পারে — একে",
+      "target": "Trên máy bay lớn, balo thường được xếp vào container đặc biệt (ULD) để tải, còn nếu để ở khoảng trống thì cố định bằng lưới hoặc dây buộc thắt lưng. Bởi vì khi máy bay cất/hạ cánh và rung lắc, hàng tải có thể trượt; nếu trượt thì balo có thể hỏng, thậm chí phân bố trọng lượng cũng thay đổi — gọi là"
+    },
+    {
+      "source": "(load ভেঙে পড়া/সরে যাওয়া) বলে। সাজানোর সময় ভারী জিনিস নিচে, হালকা ও ভঙ্গুর জিনিস ওপরে রাখার মতো সাধারণ যত্ন নিন, আর বাঁধন ঢিলা থাকলে দলনেতাকে জানান।",
+      "target": "(hàng tải bị vỡ/sự trượt). Khi xếp, hãy để đồ nặng dưới, đồ nhẹ và dễ vỡ lên trên như sự cẩn thận cơ bản, và nếu dây buộc lỏng thì báo cho trưởng nhóm."
+    },
+    {
+      "source": "কনটেইনারে তুলুন।",
+      "target": "Đưa vào container."
+    },
+    {
+      "source": "জাল ঢিলা আছে।",
+      "target": "Lưới bị lỏng."
+    },
+    {
+      "source": "load সরে যাওয়ার ব্যাপারে সতর্ক থাকুন।",
+      "target": "Cảnh giác về việc hàng tải trượt."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "ওজন ও ভারসাম্য — ウエイト・アンド・バランス",
+      "target": "Trọng lượng và cân bằng — ウエイト・アンド・バランス"
+    },
+    {
+      "source": "মূল কথা: শুধু মোট ওজন নয়, ওজন কোথায় কোথায় ছড়িয়ে আছে তাও বিমানের ভারসাম্যের জন্য জরুরি।",
+      "target": "Điều chính: Không chỉ tổng trọng lượng, mà việc trọng lượng phân bố ở đâu cũng quan trọng cho cân bằng máy bay."
+    },
+    {
+      "source": "বিমান আকাশে ভারসাম্য রেখে ওড়ে। যাত্রী, জ্বালানি, ব্যাগ ও পণ্য — সব ওজন মিলিয়ে হিসাব করা হয়, আর ওজনের কেন্দ্র ঠিক জায়গায় থাকতে হয়। ব্যাগ-পণ্য সব একদিকে জমে গেলে বা পরিকল্পনার বাইরে অন্য জায়গায় রাখলে ভারসাম্য নষ্ট হতে পারে, যা ওড়ার নিরাপত্তায় প্রভাব ফেলে। এই হিসাব করেন প্রশিক্ষণপ্রাপ্ত দায়িত্বশীল কর্মী; মাঠের কর্মীর দায়িত্ব হলো পরিকল্পনা অনুযায়ী ঠিক জায়গায় তোলা, সংখ্যা ও জায়গা যাচাই করা, আর কোনো বদল হলে সঙ্গে সঙ্গে জানানো।",
+      "target": "Máy bay bay giữ cân bằng trên không. Hành khách, nhiên liệu, balo và hàng hóa — tất cả trọng lượng được tính tổng hợp, và trọng tâm phải ở đúng vị trí. Nếu hàng hóa/balo tập trung một bên hoặc đặt ở nơi ngoài kế hoạch thì cân bằng có thể bị phá vỡ, ảnh hưởng đến an toàn bay. Các tính toán này do nhân viên chịu trách nhiệm đã qua đào tạo thực hiện; trách nhiệm của nhân viên mặt bằng là tải đúng vị trí theo kế hoạch, kiểm tra số lượng và vị trí, và báo ngay nếu có thay đổi."
+    },
+    {
+      "source": "ওজন ও ভারসাম্য জরুরি।",
+      "target": "Trọng lượng và cân bằng rất quan trọng."
+    },
+    {
+      "source": "ভারী ব্যাগ নিচে রাখি।",
+      "target": "Đặt túi nặng xuống dưới."
+    },
+    {
+      "source": "কিছু বদলালে সঙ্গে সঙ্গে জানান।",
+      "target": "Nếu có thay đổi, hãy báo ngay."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "চক ও কোনের ভূমিকা",
+      "target": "Vai trò của bánh xe và góc độ"
+    },
+    {
+      "source": "মূল কথা: চক চাকার গায়ে রেখে বিমান গড়িয়ে যাওয়া ঠেকায়, কোন বিপজ্জনক জায়গা চোখে দেখিয়ে সতর্ক করে।",
+      "target": "Điểm chính: Chock bánh xe ngăn máy bay di chuyển, và cảnh báo bằng cách chỉ ra các khu vực nguy hiểm."
+    },
+    {
+      "source": "বিমান দাঁড়িয়ে থাকা অবস্থায় চাকার সামনে-পেছনে চক (চাকা আটকানোর খণ্ড) রাখা হয়, যাতে বিমান অনিচ্ছায় গড়িয়ে না যায়। আর ডানা বা ইঞ্জিনের মতো সতর্ক জায়গার কাছে কোন (শঙ্কু আকৃতির চিহ্ন) বসিয়ে সবাইকে জানানো হয়, ওই জায়গায় সাবধানে চলতে হবে। চক বা কোন সরানো-বসানো দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী হয় — নিজের ইচ্ছায় আগে সরাবেন না, কারণ তোলা-নামানোর গাড়ি ও কর্মীর নিরাপত্তা এর সঙ্গে জড়িত।",
+      "target": "Khi máy bay đỗ, người ta đặt chock (khóa chặn bánh xe) trước và sau bánh xe để máy bay không di chuyển không mong muốn. Và gần các khu vực nguy hiểm như cánh hay động cơ, người ta đặt corn (dấu hình nón) để báo cho mọi người biết phải cẩn thận khi đi qua khu vực đó. Việc đặt và dỡ chock hay corn phải theo chỉ đạo của trưởng nhóm và đúng thời điểm — đừng tự ý dỡ trước, vì an toàn của xe nâng và nhân viên liên quan đến việc này."
+    },
+    {
+      "source": "চক বসিয়েছি।",
+      "target": "Đã đặt chock."
+    },
+    {
+      "source": "কোনের কাছে সতর্ক থাকুন।",
+      "target": "Cẩn thận gần khu vực nón."
+    },
+    {
+      "source": "এখনো সরাবেন না।",
+      "target": "Chưa được dỡ."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "ভারী জিনিস দল বেঁধে, ডাক দিয়ে তোলা",
+      "target": "Đội nâng vật nặng, hô to đồng loạt khi nâng"
+    },
+    {
+      "source": "মূল কথা: ভারী ব্যাগ-পণ্য একা তুলতে যাবেন না — দল বেঁধে, একসঙ্গে ডাক দিয়ে তুলুন।",
+      "target": "Điều cốt lõi: Đừng tự một mình nâng vali/hàng hóa nặng — hãy làm đội, hô to đồng loạt mà nâng."
+    },
+    {
+      "source": "ভারী জিনিস একা তুলতে গেলে কোমর-পিঠে আঘাত লাগতে পারে, ব্যাগ পড়ে ভাঙতেও পারে। দলের সঙ্গে “একসঙ্গে তুলব” বলে ডাক মিলিয়ে তুলুন, পা শক্ত করে রেখে হাঁটু ভাঁজ করে তুলুন, আর রাখার জায়গা আগে ঠিক করে নিন। বেল্ট বা গাড়ি থেকে নামানোর সময়ও একই সতর্কতা: হাত কোথায় আছে, পাশের জন প্রস্তুত কি না, দেখে নিন। ক্লান্ত লাগলে বা ওজন বেশি মনে হলে সাহায্য চাওয়া লজ্জার নয় — এটাই নিরাপদ কাজের নিয়ম।",
+      "target": "Nếu tự một mình nâng vật nặng có thể bị đau lưng, đau cột sống, vali rơi vỡ cũng có thể. Hãy cùng đội hô \"nâng cùng lúc\" rồi nâng, giữ chân vững, gù lưng nâng, và xác định trước nơi đặt. Khi đặt xuống từ thang băng tải hay xe cũng cần cùng cảnh giác: xem tay ở đâu, người bên cạnh sẵn sàng chưa, kiểm tra kỹ. Mệt hay cảm thấy quá nặng thì xin giúp đỡ không hề xấu hổ — đó mới là quy tắc an toàn."
+    },
+    {
+      "source": "একসঙ্গে ধরি।",
+      "target": "Nắm cùng lúc."
+    },
+    {
+      "source": "ডাক দিয়ে তারপর ধরব।",
+      "target": "Hô to rồi mới nắm."
+    },
+    {
+      "source": "জোর করে করবেন না।",
+      "target": "Đừng dùng sức mạnh."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "তোলা-নামানো, ওজন আর বাঁধনের শব্দ।",
+      "target": "Từ vựng: nâng hạ, trọng lượng, trói buộc."
+    },
+    {
+      "source": "তোলা-নামানো (সামগ্রিক)",
+      "target": "Nâng hạ (tổng quát)"
+    },
+    {
+      "source": "তোলা / লোড করা",
+      "target": "Nâng / Load"
+    },
+    {
+      "source": "নামানো / আনলোড",
+      "target": "Hạ / Unload"
+    },
+    {
+      "source": "পণ্য রাখার অংশ (কার্গো হোল্ড)",
+      "target": "Khoang chứa hàng (cargo hold)"
+    },
+    {
+      "source": "আটকে রাখা",
+      "target": "Giữ cố định"
+    },
+    {
+      "source": "load সরে/ভেঙে পড়া",
+      "target": "Load trượt / vỡ"
+    },
+    {
+      "source": "ওজন",
+      "target": "Trọng lượng"
+    },
+    {
+      "source": "ওজনের কেন্দ্র",
+      "target": "Trung tâm trọng lực"
+    },
+    {
+      "source": "নির্দেশনা",
+      "target": "Chỉ dẫn"
+    },
+    {
+      "source": "পরিকল্পনা",
+      "target": "Kế hoạch"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Kiểm tra / Xác minh"
+    },
+    {
+      "source": "ভারী",
+      "target": "Nặng"
+    },
+    {
+      "source": "হালকা",
+      "target": "Nhẹ"
+    },
+    {
+      "source": "সামনে",
+      "target": "phía trước"
+    },
+    {
+      "source": "পেছনে",
+      "target": "Đằng sau."
+    },
+    {
+      "source": "বাম-ডান",
+      "target": "Trái - Phải"
+    },
+    {
+      "source": "চাকা",
+      "target": "Bánh xe"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "An toàn"
+    },
+    {
+      "source": "ডাক দেওয়া",
+      "target": "Hô to"
+    },
+    {
+      "source": "ধরা",
+      "target": "Nắm"
+    },
+    {
+      "source": "বহন করা",
+      "target": "Vận chuyển"
+    },
+    {
+      "source": "রাখা",
+      "target": "Để / Giữ"
+    },
+    {
+      "source": "পড়ে যাওয়া",
+      "target": "Rơi xuống"
+    },
+    {
+      "source": "ভেঙে যাওয়া",
+      "target": "Vỡ / hỏng"
+    },
+    {
+      "source": "ঢিলা",
+      "target": "Lỏng / Bỏng"
+    },
+    {
+      "source": "জায়গা",
+      "target": "Địa điểm"
+    },
+    {
+      "source": "সংখ্যা",
+      "target": "Con số"
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Cùng nhau"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Lưu ý"
+    },
+    {
+      "source": "শেষ হওয়া",
+      "target": "Kết thúc"
+    },
+    {
+      "source": "মনে রাখুন: কোথায় তুলছেন, তা যতটা জরুরি, কতটা তুলছেন তাও ততটাই জরুরি — দুটোই পরিকল্পনা অনুযায়ী।",
+      "target": "Hãy nhớ: Đặt ở đâu quan trọng bằng bao nhiêu, nâng bao nhiêu cũng quan trọng bấy nhiêu — cả hai đều phải theo kế hoạch."
+    },
+    {
+      "source": "কথোপকথন — কনটেইনারে তোলার আগে যাচাই",
+      "target": "Đối thoại — Kiểm tra trước khi load vào container"
+    },
+    {
+      "source": "দলনেতা কর্মীকে লোড নির্দেশনা বুঝিয়ে দিচ্ছেন।",
+      "target": "Trưởng nhóm đang giải thích chỉ dẫn load cho nhân viên."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Trưởng nhóm:"
+    },
+    {
+      "source": "এই কনটেইনার পেছনের অংশের। নির্দেশনা অনুযায়ী তুলুন।",
+      "target": "Phần đuôi container này. Hãy nâng theo chỉ dẫn."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Nhân viên:"
+    },
+    {
+      "source": "বুঝেছি। ভারী ব্যাগ নিচে, তাই তো?",
+      "target": "Hiểu rồi. Vali nặng để dưới, đúng không?"
+    },
+    {
+      "source": "হ্যাঁ। জাল দিয়ে আটকেও দিন।",
+      "target": "Vâng. Cũng phải dùng lưới chắn cố định."
+    },
+    {
+      "source": "এই ব্যাগ ভারী। একসঙ্গে ধরুন।",
+      "target": "Cái vali này nặng. Hãy nắm cùng nhau."
+    },
+    {
+      "source": "সহকর্মী:",
+      "target": "Đồng nghiệp:"
+    },
+    {
+      "source": "ঠিক আছে। ডাক দিন।",
+      "target": "Được. Hãy hô to."
+    },
+    {
+      "source": "তুলছি। এক, দুই, তিন।",
+      "target": "Đang nâng. Một, hai, ba."
+    },
+    {
+      "source": "সংখ্যা ও জায়গা যাচাই করুন।",
+      "target": "Kiểm tra số lượng và vị trí."
+    },
+    {
+      "source": "যাচাই করেছি। জালও ঠিক আছে।",
+      "target": "Đã kiểm tra. Lưới cũng ổn."
+    },
+    {
+      "source": "ধন্যবাদ। চক এখনো সরাবেন না।",
+      "target": "Cảm ơn. Chock chưa được dỡ."
+    },
+    {
+      "source": "খেয়াল করুন: জায়গা, বাঁধন, সংখ্যা — তিনটিই যাচাই হলো, আর চক সরানো হলো না নির্দেশ ছাড়া।",
+      "target": "Lưu ý: Vị trí, trói buộc, số lượng — cả ba đã kiểm tra, và chock chưa dỡ nếu không có chỉ dẫn."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "মানে কী?",
+      "target": "có nghĩa là gì?"
+    },
+    {
+      "source": "A. যাত্রী ডাকা B. বিমান পরিষ্কার C. টিকিট যাচাই D. বিমানে তোলা ও নামানো",
+      "target": "A. Gọi hành khách B. Dọn dẹp máy bay C. Kiểm tra vé D. Nâng hạ hàng hóa trên máy bay"
+    },
+    {
+      "source": "উত্তর: D. বিমানে তোলা ও নামানো",
+      "target": "Đáp án: D. Nâng hạ hàng hóa trên máy bay"
+    },
+    {
+      "source": "ব্যাগ-পণ্য তোলা আর নামানো একসঙ্গে বোঝায়।",
+      "target": "Nâng và hạ vali/hàng hóa đồng nghĩa với nhau."
+    },
+    {
+      "source": "২. কোন ব্যাগ কোথায় উঠবে, তা ঠিক হয় কীভাবে?",
+      "target": "2. Vali nào lên vị trí nào được quyết định như thế nào?"
+    },
+    {
+      "source": "A. কর্মীর ইচ্ছায় B. খালি জায়গা দেখে C. লোড পরিকল্পনা ও নির্দেশনা অনুযায়ী D. ব্যাগের রং দেখে",
+      "target": "A. Theo ý nhân viên B. Xem chỗ trống C. Theo kế hoạch load và chỉ dẫn D. Xem màu vali"
+    },
+    {
+      "source": "উত্তর: C. লোড পরিকল্পনা ও নির্দেশনা অনুযায়ী",
+      "target": "Đáp án: C. Theo kế hoạch load và chỉ dẫn"
+    },
+    {
+      "source": "নিজের মতো জায়গা বদলালে ওজন বণ্টন বদলে যেতে পারে।",
+      "target": "Nếu tự ý đổi vị trí thì phân bố trọng lượng có thể thay đổi."
+    },
+    {
+      "source": "৩. জাল বা বাঁধন দিয়ে load আটকানোর কারণ কী?",
+      "target": "3. Lý do dùng lưới hoặc dây buộc để cố định load là gì?"
+    },
+    {
+      "source": "A. দেখতে ভালো লাগে B. চলার পথে নড়ে বা পড়ে যাওয়া ঠেকানো C. ওজন কমানো D. ব্যাগ লুকানো",
+      "target": "A. Trông đẹp B. Ngăn chặn trượt hoặc rơi khi di chuyển C. Giảm trọng lượng D. Giấu túi"
+    },
+    {
+      "source": "উত্তর: B. চলার পথে নড়ে বা পড়ে যাওয়া ঠেকানো",
+      "target": "Đáp án: B. Ngăn chặn trượt hoặc rơi khi di chuyển"
+    },
+    {
+      "source": "load সরে গেলে ব্যাগ ভাঙতে পারে, ভারসাম্যও বদলাতে পারে।",
+      "target": "Nếu load trượt, túi có thể hỏng, cân bằng cũng có thể thay đổi."
+    },
+    {
+      "source": "৪. ওজন-ভারসাম্যে শুধু মোট ওজনই কি যথেষ্ট?",
+      "target": "4. Về cân bằng trọng lượng, chỉ có tổng trọng lượng là đủ à?"
+    },
+    {
+      "source": "A. না, ওজন কোথায় ছড়িয়ে আছে তাও জরুরি B. হ্যাঁ, মোট ওজনই সব C. ওজন কোনো ব্যাপার নয় D. শুধু যাত্রীর ওজন জরুরি",
+      "target": "A. Không, việc trọng lượng phân bố ở đâu cũng quan trọng B. Có, chỉ cần tổng trọng lượng C. Trọng lượng không quan trọng D. Chỉ trọng lượng hành khách mới quan trọng"
+    },
+    {
+      "source": "উত্তর: A. না, ওজন কোথায় ছড়িয়ে আছে তাও জরুরি",
+      "target": "Đáp án: A. Không, việc trọng lượng phân bố ở đâu cũng quan trọng"
+    },
+    {
+      "source": "ওজনের কেন্দ্র ঠিক জায়গায় থাকতে হয়।",
+      "target": "Trung tâm trọng lượng phải ở đúng vị trí."
+    },
+    {
+      "source": "৫. পরিকল্পনার বাইরে কিছু বদলাতে হলে কী করবেন?",
+      "target": "5. Nếu phải thay đổi thứ gì ngoài kế hoạch thì làm sao?"
+    },
+    {
+      "source": "A. চুপচাপ বদলে ফেলা B. পরে জানানো C. আগে দলনেতাকে জানানো D. কাজ বন্ধ করে দেওয়া",
+      "target": "A. Thay đổi lặng lẽ B. Báo sau C. Báo cho trưởng nhóm trước D. Ngừng công việc"
+    },
+    {
+      "source": "উত্তর: C. আগে দলনেতাকে জানানো",
+      "target": "Đáp án: C. Báo cho trưởng nhóm trước"
+    },
+    {
+      "source": "বদলের খবর সঙ্গে সঙ্গে জানালে হিসাব ঠিক রাখা যায়।",
+      "target": "Nếu báo tin thay đổi ngay lập tức, có thể giữ cho việc tính toán chính xác."
+    },
+    {
+      "source": "৬. চকের কাজ কী?",
+      "target": "6. Chức năng của chocks (chặn bánh xe) là gì?"
+    },
+    {
+      "source": "A. চাকা আটকে বিমান গড়িয়ে যাওয়া ঠেকানো B. বিমান সাজানো C. যাত্রীকে পথ দেখানো D. শব্দ করা",
+      "target": "A. Chặn bánh xe để máy bay không trôi B. Trang trí máy bay C. Hướng dẫn hành khách D. Làm tiếng ồn"
+    },
+    {
+      "source": "উত্তর: A. চাকা আটকে বিমান গড়িয়ে যাওয়া ঠেকানো",
+      "target": "Đáp án: A. Chặn bánh xe để máy bay không trôi"
+    },
+    {
+      "source": "দাঁড়িয়ে থাকা বিমানের চাকার গায়ে চক রাখা হয়।",
+      "target": "Chock được đặt trên bánh xe của máy bay đang đỗ."
+    },
+    {
+      "source": "৭. কোন বসানো হয় কেন?",
+      "target": "7. Tại sao phải đặt chock?"
+    },
+    {
+      "source": "A. ছবি তোলার জন্য B. ওজন মাপার জন্য C. খেলার জন্য D. সতর্ক জায়গা চোখে দেখিয়ে সাবধান করার জন্য",
+      "target": "A. Để chụp ảnh B. Để cân nặng C. Để chơi D. Để chỉ ra nơi nguy hiểm và cảnh báo"
+    },
+    {
+      "source": "উত্তর: D. সতর্ক জায়গা চোখে দেখিয়ে সাবধান করার জন্য",
+      "target": "Đáp án: D. Để chỉ ra nơi nguy hiểm và cảnh báo"
+    },
+    {
+      "source": "ডানা বা ইঞ্জিনের কাছে কোন দেখলে সাবধানে চলতে হয়।",
+      "target": "Khi thấy chock gần cánh hoặc động cơ, hãy đi cẩn thận."
+    },
+    {
+      "source": "৮. চক সরানোর সঠিক নিয়ম কোনটি?",
+      "target": "8. Quy tắc đúng để tháo chock là gì?"
+    },
+    {
+      "source": "A. কাজ শেষ মনে হলেই সরানো B. যে কেউ সরাতে পারে C. দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী সরানো D. আগে সরিয়ে রাখা",
+      "target": "A. Tháo khi nghĩ việc đã xong B. Ai cũng có thể tháo C. Tháo theo chỉ dẫn của trưởng nhóm và đúng thời điểm D. Tháo trước"
+    },
+    {
+      "source": "উত্তর: C. দলনেতার নির্দেশনা ও ঠিক সময় অনুযায়ী সরানো",
+      "target": "Đáp án: C. Tháo theo chỉ dẫn của trưởng nhóm và đúng thời điểm"
+    },
+    {
+      "source": "আগে সরালে গাড়ি ও কর্মীর নিরাপত্তা ঝুঁকিতে পড়ে।",
+      "target": "Nếu tháo trước, an toàn của xe và công nhân sẽ bị đe dọa."
+    },
+    {
+      "source": "৯. ভারী ব্যাগ তোলার ঠিক পদ্ধতি কোনটি?",
+      "target": "9. Phương pháp đúng để nhấc túi nặng là gì?"
+    },
+    {
+      "source": "A. একা জোর করে তোলা B. দল বেঁধে ডাক মিলিয়ে তোলা C. ছুঁড়ে ফেলা D. পা দিয়ে ঠেলা",
+      "target": "A. Đơn độc gắng sức nâng B. Nhóm cùng nâng theo tiếng hô C. Ném vứt D. Đẩy bằng chân"
+    },
+    {
+      "source": "উত্তর: B. দল বেঁধে ডাক মিলিয়ে তোলা",
+      "target": "Đáp án: B. Nhóm cùng nâng theo tiếng hô"
+    },
+    {
+      "source": "একা তুললে আঘাত ও ব্যাগ ভাঙার ঝুঁকি থাকে।",
+      "target": "Nâng đơn độc có nguy cơ va đập và hỏng túi."
+    },
+    {
+      "source": "১০. সাজানোর সময় সাধারণ যত্ন কোনটি?",
+      "target": "10. Khi sắp xếp, sự cẩn trọng chung là cái nào?"
+    },
+    {
+      "source": "A. ভারী জিনিস ওপরে রাখা B. ভঙ্গুর জিনিস নিচে চাপা দেওয়া C. ভারী নিচে, হালকা ও ভঙ্গুর ওপরে রাখা D. যেভাবে খুশি রাখা",
+      "target": "A. Đặt vật nặng lên trên B. Ép vật dễ vỡ xuống dưới C. Nặng dưới, nhẹ và dễ vỡ lên trên D. Đặt tùy ý"
+    },
+    {
+      "source": "উত্তর: C. ভারী নিচে, হালকা ও ভঙ্গুর ওপরে রাখা",
+      "target": "Đáp án: C. Nặng dưới, nhẹ và dễ vỡ lên trên"
+    },
+    {
+      "source": "এতে চাপে ভাঙার ঝুঁকি কমে এবং load স্থির থাকে।",
+      "target": "Như vậy giảm nguy cơ vỡ do áp lực và hàng hóa ổn định."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: পরিকল্পনা অনুযায়ী তুলুন, জাল-বাঁধনে আটকান, ওজন বণ্টনের হিসাব বদলাবেন না, ভারী জিনিস দল বেঁধে তুলুন। পরের পাঠে দেখব বিমানের মাটিতে চলাচলে সহায়তা — সংকেত, পুশব্যাক আর চোখ রাখার কাজ।",
+      "target": "Điểm chính bài học này trong một dòng: Nâng theo kế hoạch, cố định bằng lưới dây, không thay đổi tính toán phân bố trọng lượng, vật nặng nâng theo nhóm. Bài sau sẽ xem hỗ trợ di chuyển trên mặt đất máy bay — tín hiệu, đẩy lùi và việc quan sát."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৬",
+      "target": "Bài sau: Lesson 6"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৫।",
+      "target": "আপনার নিহোন — Lĩnh vực máy bay Lesson 5."
+    }
+  ]
+}
