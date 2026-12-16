@@ -35,3 +35,17 @@ test('Level switching updates lessons without losing the grid or the active quiz
   await expect(page.locator('#challenge .ok')).toBeVisible();
   await expect(page.locator('#start')).toHaveAttribute('href','/n3-quartet-study-guide.html#guide-2-part-6');
 });
+test('Header brand, flags and section order match the phone feedback', async ({page}) => {
+  await expect(page.locator('.app-brand-copy small')).toHaveText('Learning Hub');
+  await expect(page.locator('.app-brand-copy small')).toBeVisible();
+  const logoBox = await page.locator('.app-brand img').boundingBox();
+  expect(logoBox.width).toBeGreaterThanOrEqual(44);
+  await expect(page.locator('#aponarLanguageButton [data-language-flag]')).toBeVisible();
+  await expect(page.locator('#aponarLanguageButton [data-language-flag]')).toHaveText('🇧🇩');
+  const headings = await page.locator('.home-group h2').allTextContents();
+  expect(headings[0]).toContain('কোর্স');
+  expect(headings[1]).toContain('অনুশীলন');
+  const flags = await page.locator('[data-language-option] .aponar-language-flag').allTextContents();
+  expect(flags).toHaveLength(14);
+  expect(flags).toContain('🇯🇵');
+});

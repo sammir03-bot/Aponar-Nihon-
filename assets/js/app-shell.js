@@ -319,7 +319,7 @@
     if (!document.querySelector('link[data-daily-news-style]')) {
       var link = document.createElement("link");
       link.rel = "stylesheet";
-      link.href = "/assets/css/daily-news.css?v=20260904.1";
+      link.href = "/assets/css/daily-news.css?v=20261216.2";
       link.dataset.dailyNewsStyle = "true";
       document.head.appendChild(link);
     }
@@ -337,7 +337,7 @@
 
     if (document.querySelector('script[data-daily-news-script]')) return;
     var script = document.createElement("script");
-    script.src = "/assets/js/daily-news.js?v=20261007.news2";
+    script.src = "/assets/js/daily-news.js?v=20261216.2";
     script.async = true;
     script.dataset.dailyNewsScript = "true";
     script.addEventListener("load", mount, { once: true });
