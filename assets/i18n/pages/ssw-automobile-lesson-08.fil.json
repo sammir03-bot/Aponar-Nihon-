@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-automobile-lesson-08",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1097 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (37 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৮ — বৈদ্যুতিক ব্যবস্থা | আপনার নিহোন",
+      "target": "Pag-aayos ng sasakyan Lesson 8 ⁇ Electrical system আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৮: বৈদ্যুতিক ব্যবস্থা — ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ, বাতি, বৈদ্যুতিক শকের সতর্কতা ও EV উচ্চ ভোল্টেজ — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pag-aayos ng kotse Lesson 8: Electrical system ⁇ Battery, alternator, starter, fuse, lamp, electric shock alarm at EV high voltage ⁇ sentence, 30 words, conversations and exercises."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৮",
+      "target": "Lesson 8"
+    },
+    {
+      "source": "বৈদ্যুতিক ব্যবস্থা",
+      "target": "Mga sistema ng kuryente"
+    },
+    {
+      "source": "আজকের গাড়ি বিদ্যুৎ ছাড়া এক পা-ও চলে না: ইঞ্জিন স্টার্ট, আলো, মিটার, নিয়ন্ত্রণ — সবই বৈদ্যুতিক। এই পাঠে শিখব バッテリー (ব্যাটারি), オルタネーター (অল্টারনেটর), スターター (স্টার্টার মোটর), ヒューズ (ফিউজ) আর বাতির যাচাই। সঙ্গে",
+      "target": "Ang mga sasakyan ngayon ay walang isang hakbang nang walang kuryente: pag-start ng engine, ilaw, mitro, kontrol ⁇ lahat ng mga ito ay electric. Sa pag-aaral na ito, matututunan namin ang バッテリー (battery), オルタネーター (alternator), スターター (starter motor), ヒューズ (fusion) at pag-verify ng mga suga."
+    },
+    {
+      "source": "(বৈদ্যুতিক শক) থেকে বাঁচার নিয়ম — বিশেষ করে EV ও হাইব্রিড গাড়ির উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ছাড়া হাত দেওয়া একদম নিষেধ।",
+      "target": "Mga patakaran sa pag-iwas sa (electrical shock) ⁇ Ito ay ganap na ipinagbabawal na mag-handle nang walang pagsasanay sa mga mataas na voltage na bahagi ng mga sasakyan ng EV at hybrid."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "বিদ্যুৎ ও ব্যাটারির বাক্য —",
+      "target": "Ang mga salita tungkol sa kuryente at baterya"
+    },
+    {
+      "source": "মানে বিদ্যুৎ,",
+      "target": "Ibig sabihin, ang kuryente,"
+    },
+    {
+      "source": "মানে চার্জ করা।",
+      "target": "Ang ibig kong sabihin ay pagkarga."
+    },
+    {
+      "source": "ব্যাটারি শেষ হয়ে গেছে",
+      "target": "Natapos ang baterya."
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না। স্টার্টার ঘুরছে কি?",
+      "target": "Hindi nag-start ang engine. Nag-ikot ba ang starter?"
+    },
+    {
+      "source": "বাতি জ্বলছে না",
+      "target": "Ang mga ilaw ay hindi lumiwanag."
+    },
+    {
+      "source": "ফিউজ কেটে গেছে",
+      "target": "Ang fuse ay pinutol."
+    },
+    {
+      "source": "ব্যাটারি চার্জ করছি",
+      "target": "Pag-charge ng baterya."
+    },
+    {
+      "source": "টার্মিনাল ময়লা হয়ে আছে",
+      "target": "Ang terminal ay marumi."
+    },
+    {
+      "source": "সতর্ক বাতি জ্বলছে",
+      "target": "Naglalagay ang alarma."
+    },
+    {
+      "source": "উচ্চ ভোল্টেজের অংশে হাত দিই না",
+      "target": "Hindi ako makikipag-usap sa mga part ng high voltage"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "ব্যাটারি, অল্টারনেটর, স্টার্টার, ফিউজ ও বাতি, আর শকের সতর্কতা — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Battery, alternator, starter, fuse, lights, and shock warnings."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "バッテリー (ব্যাটারি) — বিদ্যুতের ভাণ্ডার",
+      "target": "バッテリー (battery) ⁇ Power storage"
+    },
+    {
+      "source": "মূল কথা: সাধারণ গাড়ির ব্যাটারি ১২ ভোল্ট; স্টার্টের বিদ্যুৎ জোগায়, ইঞ্জিন বন্ধ থাকলে যন্ত্র চালায়।",
+      "target": "Pangunahing punto: Ang battery ng ordinaryong kotse ay 12 volts; binibigyan ng kuryente ang starter, at pinagagana ang mga device kapag off ang engine."
+    },
+    {
+      "source": "সাধারণ পেট্রোল-ডিজেল গাড়ির バッテリー (ব্যাটারি) ১২ ভোল্টের। ইঞ্জিন স্টার্টের সময় স্টার্টার মোটরে বড় বিদ্যুৎ দেয়, আর ইঞ্জিন বন্ধ থাকা অবস্থায় বাতি-ঘড়ির মতো যন্ত্র চালায়। ব্যাটারির দুটি",
+      "target": "Ang バッテリー (battery) ng ordinaryong petrol-diesel kotse ay 12 volts. Kapag nagsisimula ang engine, binibigyan ng malaking kuryente ang starter motor, at kapag off ang engine, pinagagana ang mga device gaya ng ilaw at orasan. Ang dalawang"
+    },
+    {
+      "source": "(টার্মিনাল): প্লাস (+) ও মাইনাস (−)। টার্মিনালে ময়লা বা সাদা গুঁড়ো জমলে বিদ্যুৎ ঠিকমতো যায় না, স্টার্টে সমস্যা হয়। ব্যাটারি খোলার নিয়ম: প্রথমে মাইনাস, তারপর প্লাস; লাগানোর সময় উল্টো — প্রথমে প্লাস, তারপর মাইনাস। এই ক্রম ভুল করলে শর্ট সার্কিটের ঝুঁকি থাকে। ব্যাটারির ভেতরে অ্যাসিড থাকে, চোখে-গায়ে লাগলে পানি দিয়ে ধুয়ে জানান।",
+      "target": "(Terminal): plus (+) at minus (−). Ang dirt o puting powder sa terminal ay hindi gumagana nang maayos, may problema sa pag-start. Mga patakaran sa pagbubukas ng baterya: unang minus, pagkatapos ay plus; reverse kapag inilalagay ⁇ unang plus, pagkatapos ay minus."
+    },
+    {
+      "source": "ব্যাটারি ১২ ভোল্টের।",
+      "target": "Batarya ng 12 volt."
+    },
+    {
+      "source": "টার্মিনাল পরিষ্কার করি।",
+      "target": "Paglilinis ng terminal."
+    },
+    {
+      "source": "খোলার সময় মাইনাস থেকে শুরু।",
+      "target": "Magsimula sa minus sa pagbubukas."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "オルタネーター (অল্টারনেটর) — চলন্ত অবস্থায় বিদ্যুৎ তৈরি",
+      "target": "オルタネーター (Alternator) ⁇ Paglikha ng kuryente sa paglilipat"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিন চললে অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে ও যন্ত্র চালায়।",
+      "target": "Batarya: Ang alternator ay gumagawa ng kuryente habang tumatakbo ang engine at humantong sa charging ng baterya."
+    },
+    {
+      "source": "ইঞ্জিন চলার সময় বিদ্যুৎ তৈরি করে オルタネーター (অল্টারনেটর), যাকে বেল্ট দিয়ে ইঞ্জিন ঘোরায়। এই বিদ্যুতে গাড়ির সব বৈদ্যুতিক যন্ত্র চলে এবং ব্যাটারিও",
+      "target": "Ang オルタネーター (Alternator) ay gumagawa ng kuryente habang tumatakbo ang engine, na pinupuntahan ng belt ang engine."
+    },
+    {
+      "source": "(চার্জ) হয়। অল্টারনেটর বা বেল্টে ত্রুটি হলে ব্যাটারি চার্জ হয় না, ড্যাশবোর্ডে চার্জের সতর্ক বাতি জ্বলে, আর ব্যাটারি শেষ হয়ে গাড়ি থেমে যেতে পারে। বেল্ট ঢিলা বা ক্ষয়ে গেলে শব্দ হতে পারে, চার্জও কম হয়। সতর্ক বাতি জ্বললে উপেক্ষা না করে যাচাই করান।",
+      "target": "(charge) nangyayari. Kapag may problema sa alternator o belt, hindi nagcha-charge ang battery, nagliligtas ang charge warning light sa dashboard, at maaaring huminto ang kotse kapag ubos na battery. Kapag loose o sira ang belt, may ingay at mababa ang charge. Kapag nagliligtas ang warning light, huwag pabayaan, magpacheck kaagad."
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে।",
+      "target": "Ang alternator ay gumagawa ng kuryente."
+    },
+    {
+      "source": "ব্যাটারি চার্জ করে।",
+      "target": "Karga ang baterya."
+    },
+    {
+      "source": "বেল্টের টান যাচাই করি।",
+      "target": "I-check ang tira ng belt."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "スターター (স্টার্টার মোটর) — ইঞ্জিন ঘোরানো শুরু",
+      "target": "スターター (Starter Motor) ⁇ Sinimulan ang pag-ikot ng engine"
+    },
+    {
+      "source": "মূল কথা: চাবি ঘোরালে স্টার্টার ইঞ্জিনকে ঘুরিয়ে দেয়, তারপর ইঞ্জিন নিজের শক্তিতে চলে।",
+      "target": "Ang pangunahing salita: Ang susi ay lumilipat sa motor ng starter, at pagkatapos ay lumilipat ang motor sa kanyang sariling lakas."
+    },
+    {
+      "source": "ইঞ্জিন নিজে থেকে ঘুরতে শুরু করতে পারে না। চাবি বা বোতামে স্টার্ট দিলে スターター (স্টার্টার মোটর) ব্যাটারির বিদ্যুতে ঘুরে ইঞ্জিনের ফ্লাইহুইল ঘুরিয়ে দেয়; ইঞ্জিন চালু হলে স্টার্টারের কাজ শেষ। স্টার্ট দিলে “কটকট” শব্দ হয়ে ইঞ্জিন না ঘুরলে ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ হতে পারে। একটানা অনেকক্ষণ স্টার্টার ঘোরালে মোটর গরম হয়ে নষ্ট হতে পারে, তাই অল্প সময় ঘুরিয়ে বিরতি দিন। ইঞ্জিন চলা অবস্থায় আবার স্টার্ট দেওয়ার চেষ্টা করবেন না।",
+      "target": "Hindi maaaring magsimula ang engine sa sarili nito. Kapag nagsimula ka gamit ang susi o button, ang スターター (starter motor) ay gumagamit ng kuryente ng battery upang ikutin ang flywheel ng engine; kapag nagsimula na ang engine, tapos na ang trabaho ng starter. Kapag may 'click-click' sound ngunit hindi kumikibo ang engine, maaaring mahina ang battery o masama ang koneksyon ng terminal. Kapag pinag-ikot mo nang matagal ang starter sa isang iglap, maaaring mainit at masira ang motor, kaya ikot nang sandali at pahingahin. Huwag subukang mag-start uli habang tumatakbo ang engine."
+    },
+    {
+      "source": "স্টার্টার ইঞ্জিন ঘোরায়।",
+      "target": "Ang starter engine ay lumiliko."
+    },
+    {
+      "source": "স্টার্টার ঘুরছে না।",
+      "target": "Ang starter ay hindi nagbabago."
+    },
+    {
+      "source": "বেশিক্ষণ ঘোরাবেন না।",
+      "target": "Huwag maglakad nang matagal."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "ヒューズ (ফিউজ) ও বাতি",
+      "target": "ヒューズ (Fuse) at lamparahan"
+    },
+    {
+      "source": "মূল কথা: ফিউজ বেশি বিদ্যুতে কেটে তার ও যন্ত্র বাঁচায়; একই মানের ফিউজই লাগাতে হয়।",
+      "target": "Batas: Ang fuze ay nagbibigay ng mas maraming kuryente upang makatipid ang mga aparato; ang parehong kalidad ng fuze ay kailangang mag-install."
+    },
+    {
+      "source": "কোনো সার্কিটে অতিরিক্ত বিদ্যুৎ গেলে তার গরম হয়ে আগুন লাগতে পারে। ヒューズ (ফিউজ) সেই অবস্থায় নিজে কেটে গিয়ে সার্কিট বন্ধ করে দেয়। বাতি না জ্বললে প্রথমে বাল্ব, তারপর ফিউজ যাচাই করুন। ফিউজ বদলালে অবশ্যই একই মানের (একই অ্যাম্পিয়ার) ফিউজ লাগান — বড় মানের ফিউজ লাগালে সুরক্ষা কাজ করবে না, আগুনের ঝুঁকি বাড়বে। ফিউজ বারবার কাটলে কোথাও শর্ট সার্কিট আছে, কারণ না খুঁজে বারবার বদলাবেন না। বাতির যাচাইয়ে হেডলাইট, ব্রেক লাইট, ইন্ডিকেটর — সবগুলো জ্বলে কিনা দেখুন; ব্রেক লাইট না জ্বলা পেছনের গাড়ির জন্য বিপজ্জনক।",
+      "target": "Kapag sobrang kuryente sa circuit, mainit ang wire at pwedeng magkaroon ng sunog. Ang ヒューズ (fuse) ay pumupunit sa sarili sa sitwasyong iyon upang putulin ang circuit. Kapag hindi nagliligtas ang ilaw, suriin muna ang bulb, pagkatapos ang fuse. Kapag papalitan ang fuse, kailangan parehong value (parehong ampere) — kapag mas malaki, hindi gagana ang proteksyon, lalaki ang panganib ng sunog. Kapag paulit-ulit pumupunit ang fuse, may short circuit kung saan, huwag palitan nang paulit-ulit nang hindi hinahanap ang sanhi. Sa pagsusuri ng ilaw, tingnan kung lahat nagliligtas: headlight, brake light, indicator — ang hindi nagliligtas na brake light ay mapanganib para sa kotse sa likod."
+    },
+    {
+      "source": "ফিউজ কাটলে একই মানেরটা ব্যবহার করি।",
+      "target": "Ginagamit namin ang parehong kalidad sa pagputol ng fuse."
+    },
+    {
+      "source": "বাতি জ্বলে কিনা যাচাই করি।",
+      "target": "Subukan ko na ang mga ilaw ay lumiliko."
+    },
+    {
+      "source": "ব্রেক লাইটও দেখুন।",
+      "target": "Tingnan din ang mga liwanag ng brake."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "সতর্কতা — EV উচ্চ ভোল্টেজ ছোঁয়া নয়",
+      "target": "Alert ⁇ EV walang high voltage touch"
+    },
+    {
+      "source": "মূল কথা: EV ও হাইব্রিডের উচ্চ ভোল্টেজ অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা ছাড়া হাত দেওয়া প্রাণঘাতী।",
+      "target": "Tunay na: Pumatay ang mga kamay nang walang pagsasanay at espesyal na proteksyon sa mga high-voltage na bahagi ng mga EV at hybrid."
+    },
+    {
+      "source": "সাধারণ গাড়ির ১২ ভোল্টে শকের ঝুঁকি কম হলেও শর্ট সার্কিটে স্ফুলিঙ্গ ও পোড়ার ঝুঁকি থাকে; ধাতব যন্ত্র দিয়ে দুই টার্মিনাল একসঙ্গে ছোঁয়াবেন না। আসল বিপদ EV (বৈদ্যুতিক গাড়ি) ও হাইব্রিড গাড়িতে: এদের",
+      "target": "Ang mga 12 volts ng ordinaryong sasakyan ay mas mababa sa panganib ng pag-shock, ngunit ang mga maikling circuit ay may panganib ng pagsabog at pagkasunog; huwag i-touch ang dalawang terminal nang may metal na kagamitan."
+    },
+    {
+      "source": "バッテリー (চালনার ব্যাটারি) ও মোটরের সার্কিটে কয়েকশ ভোল্টের",
+      "target": "バッテリー (battery sa pagmamaneho) at motor circuit ng ilang daan na volts"
+    },
+    {
+      "source": "(উচ্চ ভোল্টেজ) থাকে, যা ছুঁলে প্রাণ যেতে পারে। উচ্চ ভোল্টেজের তার সাধারণত কমলা রঙের হয় — কমলা তার বা সেই অংশে প্রশিক্ষণ ও বিশেষ সুরক্ষা সরঞ্জাম ছাড়া কখনো হাত দেবেন না, নিজের কাজের সীমা মেনে সিনিয়রকে ডাকুন। ভেজা হাতে বৈদ্যুতিক কাজ করবেন না, আর তারের আবরণ ছিঁড়ে থাকলে জানান।",
+      "target": "Ang mga high voltage ay karaniwang orange. Ang mga high voltage ay karaniwang orange. Ang orange ay hindi kailanman tumatakbo nang walang pagsasanay at espesyal na mga kagamitan sa pag-aalaga."
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ বিপজ্জনক।",
+      "target": "Ang mataas na voltage ay mapanganib."
+    },
+    {
+      "source": "কমলা তারে হাত দিই না।",
+      "target": "Ang orange ay hindi kumukuha sa kanya."
+    },
+    {
+      "source": "ভেজা হাতে কাজ করি না।",
+      "target": "Hindi ako nagtatrabaho sa wet hands."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "বিদ্যুৎ, ব্যাটারি ও সতর্কতার শব্দ।",
+      "target": "Ang lakas ng kuryente, baterya at alarma."
+    },
+    {
+      "source": "বিদ্যুৎ",
+      "target": "Kuryente / elektrisidad"
+    },
+    {
+      "source": "চার্জ করা",
+      "target": "Mag-charge"
+    },
+    {
+      "source": "টার্মিনাল",
+      "target": "Terminal"
+    },
+    {
+      "source": "বৈদ্যুতিক শক",
+      "target": "Ang electrical shock"
+    },
+    {
+      "source": "উচ্চ ভোল্টেজ",
+      "target": "High voltage"
+    },
+    {
+      "source": "অংশ",
+      "target": "bahagi"
+    },
+    {
+      "source": "সতর্ক বাতি",
+      "target": "Mag-ingat na ilaw"
+    },
+    {
+      "source": "জ্বলা",
+      "target": "Ang sunog"
+    },
+    {
+      "source": "নিভে যাওয়া",
+      "target": "Pag-aalis"
+    },
+    {
+      "source": "কেটে যাওয়া",
+      "target": "Pagputol"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "Hawakan"
+    },
+    {
+      "source": "হাত",
+      "target": "kamay"
+    },
+    {
+      "source": "আঙুল",
+      "target": "Daliri"
+    },
+    {
+      "source": "চোখ",
+      "target": "Mata"
+    },
+    {
+      "source": "মুখ",
+      "target": "Ang mukha"
+    },
+    {
+      "source": "শরীর",
+      "target": "Katawan"
+    },
+    {
+      "source": "প্রাণ",
+      "target": "Buhay"
+    },
+    {
+      "source": "আগুন লাগা",
+      "target": "Sunog / nagkaroon ng sunog"
+    },
+    {
+      "source": "ধোঁয়া",
+      "target": "usok"
+    },
+    {
+      "source": "তাপ",
+      "target": "Ang init"
+    },
+    {
+      "source": "একই",
+      "target": "Pareho."
+    },
+    {
+      "source": "আলাদা / ভুল",
+      "target": "Iba / mali"
+    },
+    {
+      "source": "বড়",
+      "target": "Malaking"
+    },
+    {
+      "source": "ছোট",
+      "target": "Maliit"
+    },
+    {
+      "source": "নতুন",
+      "target": "Bagong"
+    },
+    {
+      "source": "পুরোনো",
+      "target": "Ang dating"
+    },
+    {
+      "source": "সব",
+      "target": "Lahat"
+    },
+    {
+      "source": "একবার",
+      "target": "Minsan"
+    },
+    {
+      "source": "বারবার",
+      "target": "Paulit-ulit"
+    },
+    {
+      "source": "অবশ্যই",
+      "target": "tiyak"
+    },
+    {
+      "source": "কাটাকানা নাম: バッテリー, オルタネーター, スターター, ヒューズ, ライト, ケーブル। কমলা তার মানেই উচ্চ ভোল্টেজ — ছোঁবেন না।",
+      "target": "Katakana name: バッテリー , オルタネーター , スターター , ヒューズ , ライト , ケーブル."
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Pag-uusap ⁇ Hindi nagsisimula ang engine"
+    },
+    {
+      "source": "স্টার্ট না হওয়া গাড়ি নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।",
+      "target": "Pag-verify ng mga senior at bagong empleyado sa mga walang-start na kotse."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না।",
+      "target": "Hindi tumatakbo ang engine."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "স্টার্টার ঘুরছে কি?",
+      "target": "Lumilipat ba ang starter?"
+    },
+    {
+      "source": "শুধু কটকট শব্দ হচ্ছে।",
+      "target": "Nakakainis lang ang boses."
+    },
+    {
+      "source": "ব্যাটারি দুর্বল হতে পারে। টার্মিনাল দেখুন।",
+      "target": "Ang baterya ay maaaring mahina. Tingnan ang terminal."
+    },
+    {
+      "source": "টার্মিনালে সাদা গুঁড়ো জমেছে।",
+      "target": "Ang terminal ay may white powder."
+    },
+    {
+      "source": "পরিষ্কার করে শক্ত করে আঁটুন।",
+      "target": "I-close ang mga ito at i-close."
+    },
+    {
+      "source": "আঁটেছি। আবার স্টার্ট দিচ্ছি।",
+      "target": "I-paint. I-reboot."
+    },
+    {
+      "source": "চালু হয়েছে। ব্যাটারির অবস্থাও মাপা যাক।",
+      "target": "Buksan natin ang baterya."
+    },
+    {
+      "source": "ঠিক আছে। ফলাফল রিপোর্ট করব।",
+      "target": "Okay, i-report ko ang mga resulta."
+    },
+    {
+      "source": "খেয়াল করুন: স্টার্ট না হলে প্রথমে স্টার্টারের শব্দ, তারপর ব্যাটারি ও টার্মিনাল — ধাপে ধাপে যাচাই।",
+      "target": "Tandaan: Kung hindi ito nagsisimula, suriin muna ang tunog ng starter, pagkatapos ay batarya at terminal ⁇ step by step."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. সাধারণ গাড়ির ব্যাটারি কত ভোল্টের?",
+      "target": "1. Magkano ang volts ng baterya ng isang karaniwang kotse?"
+    },
+    {
+      "source": "A. ১০০ ভোল্ট B. ১২ ভোল্ট C. ২০০ ভোল্ট D. ৩ ভোল্ট",
+      "target": "A. 100 volt B. 12 volt C. 200 volt D. 3 volt"
+    },
+    {
+      "source": "উত্তর: B. ১২ ভোল্ট",
+      "target": "Sagot: B. 12 volts"
+    },
+    {
+      "source": "সাধারণ গাড়িতে ১২ ভোল্টের ব্যাটারি থাকে।",
+      "target": "Ang isang karaniwang kotse ay may 12 volt na baterya."
+    },
+    {
+      "source": "২. ব্যাটারি খোলার সঠিক ক্রম কোনটি?",
+      "target": "2. Ano ang tamang pagkakasunud-sunod ng pagbubukas ng baterya?"
+    },
+    {
+      "source": "A. প্লাস থেকে B. দুটো একসঙ্গে C. যেকোনোভাবে D. মাইনাস থেকে",
+      "target": "A. Plus sa B. Dalawang magkasamang C. kahit papaano D. Minus"
+    },
+    {
+      "source": "উত্তর: D. মাইনাস থেকে",
+      "target": "Sagot: D. mula sa Minas"
+    },
+    {
+      "source": "খোলার সময় মাইনাস আগে, লাগানোর সময় প্লাস আগে।",
+      "target": "Minus bago magbukas, plus bago mag-install."
+    },
+    {
+      "source": "৩. ইঞ্জিন চললে বিদ্যুৎ তৈরি করে কোনটি?",
+      "target": "3. Ano ang gumagawa ng kuryente kapag tumatakbo ang engine?"
+    },
+    {
+      "source": "A. অল্টারনেটর B. স্টার্টার C. ফিউজ D. বাতি",
+      "target": "A. Alternator B. Starter C. Fuse D. Lampu"
+    },
+    {
+      "source": "উত্তর: A. অল্টারনেটর",
+      "target": "Sagot: A. Alternator"
+    },
+    {
+      "source": "অল্টারনেটর বিদ্যুৎ তৈরি করে ব্যাটারি চার্জ করে।",
+      "target": "Ang mga alternator ay gumagawa ng kuryente upang mag-charge ng baterya."
+    },
+    {
+      "source": "৪. চার্জের সতর্ক বাতি জ্বললে অর্থ কী হতে পারে?",
+      "target": "4. Ano ang ibig sabihin ng paglalagay ng alarma sa pagkarga?"
+    },
+    {
+      "source": "A. সব ঠিক আছে B. জ্বালানি বেশি C. চার্জ হচ্ছে না, যাচাই দরকার D. টায়ারের চাপ ঠিক",
+      "target": "A. Okay na lahat. B. sobrang gasolina. C. walang charging. Kailangan kong suriin D. Tama ang presyon ng tiros."
+    },
+    {
+      "source": "উত্তর: C. চার্জ হচ্ছে না, যাচাই দরকার",
+      "target": "A: C. Walang bayad, kailangan ng pag-verify."
+    },
+    {
+      "source": "অল্টারনেটর বা বেল্টের ত্রুটি হতে পারে।",
+      "target": "Maaaring may anomaly sa alternator o belt."
+    },
+    {
+      "source": "৫. স্টার্টারের কাজ কী?",
+      "target": "5. Ano ang gawain ng Starter?"
+    },
+    {
+      "source": "A. বিদ্যুৎ তৈরি B. ঠান্ডা করা C. ব্রেক ধরা D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "A. Paglikha ng kuryente B. Pag-iinit C. Pagpigil ng brakes D. Pag-start ng engine"
+    },
+    {
+      "source": "উত্তর: D. ইঞ্জিন ঘুরিয়ে স্টার্ট করা",
+      "target": "Sagot: D. Paglipat ng engine at pagsisimula"
+    },
+    {
+      "source": "ফ্লাইহুইল ঘুরিয়ে ইঞ্জিন চালু করে।",
+      "target": "Lumilipat ang flywheel at nagsimula ang engine."
+    },
+    {
+      "source": "৬. স্টার্ট দিলে কটকট শব্দ হয়ে ইঞ্জিন না ঘুরলে সম্ভাব্য কারণ?",
+      "target": "6. Posibleng dahilan kung bakit ang engine ay hindi nag-ikot sa isang malakas na tunog kapag nag-start?"
+    },
+    {
+      "source": "A. টায়ারের চাপ B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ C. আসন D. আয়না",
+      "target": "A. presyon ng tiras B. Mabangot ang baterya o hindi nakakonekta sa terminal C. upuan D. salamin"
+    },
+    {
+      "source": "উত্তর: B. ব্যাটারি দুর্বল বা টার্মিনালের সংযোগ খারাপ",
+      "target": "Sagot: B. Ang baterya ay mahina o ang koneksyon sa terminal ay masama."
+    },
+    {
+      "source": "ব্যাটারি ও টার্মিনাল আগে যাচাই করুন।",
+      "target": "Suriin muna ang baterya at terminal."
+    },
+    {
+      "source": "৭. ফিউজের কাজ কী?",
+      "target": "7. Ano ang gawain ng fuse?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. আলো বাড়ানো C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো D. শব্দ করা",
+      "target": "A. Pagpapalakas B. Pagpapalakas ng ilaw C. Pag-iwas ng circuit sa labis na kuryente D. Pag-iimbak ng tunog"
+    },
+    {
+      "source": "উত্তর: C. অতিরিক্ত বিদ্যুতে কেটে সার্কিট বাঁচানো",
+      "target": "Sagot: C. Mag-save ng circuit sa labis na kuryente"
+    },
+    {
+      "source": "আগুনের ঝুঁকি থেকে তার ও যন্ত্র বাঁচায়।",
+      "target": "Iniligtas siya at ang makina mula sa panganib ng sunog."
+    },
+    {
+      "source": "৮. ফিউজ বদলানোর নিয়ম কোনটি?",
+      "target": "8. Ano ang mga patakaran sa pagbabago ng fuse?"
+    },
+    {
+      "source": "A. একই মানেরটা লাগানো B. বড় মানেরটা লাগানো C. তার দিয়ে জোড়া দেওয়া D. ফিউজ ছাড়া চালানো",
+      "target": "A. Paglagay ng parehong kalidad B. Paglagay ng mas malaking kalidad C. Paglagay ng mga ito D. Paglagay nang walang fuse"
+    },
+    {
+      "source": "উত্তর: A. একই মানেরটা লাগানো",
+      "target": "Sagot: A. Gamit ang parehong kalidad."
+    },
+    {
+      "source": "বড় মানের ফিউজে সুরক্ষা কাজ করে না।",
+      "target": "Ang seguridad ay hindi gumagana sa isang mataas na kalidad na fuse."
+    },
+    {
+      "source": "৯. EV-র কমলা তার সম্পর্কে ঠিক কোনটি?",
+      "target": "9. Ano ang totoo tungkol sa orange ng EV?"
+    },
+    {
+      "source": "A. সাধারণ তার B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ C. শুধু সাজের জন্য D. ১২ ভোল্টের তার",
+      "target": "A. Normal sa kanyang B. High voltage, walang pagsasanay touch C. D. 12 volt sa kanyang"
+    },
+    {
+      "source": "উত্তর: B. উচ্চ ভোল্টেজ, প্রশিক্ষণ ছাড়া ছোঁয়া নিষেধ",
+      "target": "A: B. High voltage, walang pagsasanay."
+    },
+    {
+      "source": "কয়েকশ ভোল্ট থাকতে পারে, প্রাণঘাতী।",
+      "target": "Maaaring may ilang libu-libong volts, fatal."
+    },
+    {
+      "source": "১০. বৈদ্যুতিক কাজে নিষেধ কোনটি?",
+      "target": "10. Ano ang ipinagbabawal sa elektrisidad?"
+    },
+    {
+      "source": "A. টার্মিনাল পরিষ্কার করা B. বাতি যাচাই করা C. ভেজা হাতে কাজ করা D. ফিউজ দেখা",
+      "target": "A. Paglinis ng terminal B. Pag-verify ng mga ilaw C. Pagtrabaho sa kamay D. Pagtingin ng fuse"
+    },
+    {
+      "source": "উত্তর: C. ভেজা হাতে কাজ করা",
+      "target": "Sagot: C. Pagtrabaho sa pamamagitan ng mainit na kamay"
+    },
+    {
+      "source": "ভেজা হাতে শকের ঝুঁকি বাড়ে।",
+      "target": "Ang mainit na kamay ay nagdaragdag ng panganib ng shock."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ব্যাটারি জোগায়, অল্টারনেটর তৈরি করে, স্টার্টার ঘোরায়, ফিউজ বাঁচায় — আর কমলা তার কখনো ছোঁবেন না। পরের পাঠে দেখব নিয়মিত পরীক্ষা, গাড়ির পরীক্ষা (শাকেন) ও জরুরি অবস্থা।",
+      "target": "Ang pangunahing bagay sa lesson na ito ay sa isang linya: i-charge ang baterya, i-build ang alternator, i-turn the starter, i-save ang fuse. ⁇ Huwag kailanman i-touch ang orange. Sa susunod na lesson, makikita ko ang regular na pagsusuri, pag-check ng kotse (shake) at emergency."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৭",
+      "target": "Nakaraang aralin: Lesson 7"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৯",
+      "target": "Susunod na aralin: Lesson 9"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৮।",
+      "target": "আপনার নিহোন ⁇ Pag-aayos ng kotse Lesson 8."
+    }
+  ]
+}

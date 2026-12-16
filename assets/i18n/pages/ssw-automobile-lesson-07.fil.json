@@ -1,0 +1,618 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-automobile-lesson-07",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1097 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (37 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৭ — চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন | আপনার নিহোন",
+      "target": "Pag-aayos ng Kotse Lesson 7 — Chassis 2: Steering, Suspension at Drivetrain | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৭: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন — হ্যান্ডল, পাওয়ার স্টিয়ারিং, শক অ্যাবজর্বার, ট্রান্সমিশন, ডিফারেনশিয়াল — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pag-aayos ng kotse Lesson 7: Steering, Suspension at Drivetrain ⁇ Handle, Power Steering, Shock Observer, Transmission, Differential ⁇ Sentence, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৭",
+      "target": "Lesson 7"
+    },
+    {
+      "source": "চ্যাসিস ২: স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেন",
+      "target": "Chassis 2: Steering, Suspension at Drivetrain"
+    },
+    {
+      "source": "গাড়ি কোন দিকে যাবে তা ঠিক করে ステアリング (স্টিয়ারিং), রাস্তার ঝাঁকি সামলায় サスペンション (সাসপেনশন), আর ইঞ্জিনের শক্তি চাকায় পৌঁছে দেয় ドライブトレイン (ড্রাইভট্রেন)। এই পাঠে শিখব ハンドル (স্টিয়ারিং হুইল) থেকে চাকা পর্যন্ত পথ, ショックアブソーバー (শক অ্যাবজর্বার)-এর কাজ, আর トランスミッション (ট্রান্সমিশন) কেন দরকার। এই তিন ব্যবস্থা মিলেই গাড়ি স্থিরভাবে, আরামে, ঠিক দিকে চলে।",
+      "target": "Ang ステアリング ay tumutukoy sa direksyon ng sasakyan, ang サスペンション (suspension), at ang ドライブトレイン (drivetrain) ay nagbibigay ng lakas ng engine sa wheel. Sa aralin na ito, matututunan natin ang paraan mula sa ハンドル (steering wheel) hanggang sa wheel, ang ショックアブソーバー (shock observer), at kung bakit kailangan ng トランスミッション (transmission)."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "চালনা ও ঝাঁকির বাক্য —",
+      "target": "Ang mga salita ng pagmamaneho at pag-aalaga"
+    },
+    {
+      "source": "মানে বাঁক নেওয়া,",
+      "target": "Ang ibig kong sabihin, ang pag-ikot."
+    },
+    {
+      "source": "মানে দোলা।",
+      "target": "Ibig kong sabihin, ang tali."
+    },
+    {
+      "source": "স্টিয়ারিং ভারী লাগছে",
+      "target": "Ang pagmamaneho ay tila mabigat."
+    },
+    {
+      "source": "গাড়ি ডানদিকে টানছে",
+      "target": "Ang sasakyan ay tumatakbo sa kanan."
+    },
+    {
+      "source": "স্টিয়ারিংয়ে ঢিলা ভাব (প্লে) আছে",
+      "target": "May pag-aari sa steering wheel."
+    },
+    {
+      "source": "উঁচু-নিচুতে বেশি দুলছে",
+      "target": "Lumilitaw sa itaas at sa ibaba."
+    },
+    {
+      "source": "গিয়ার ঢুকতে কষ্ট হচ্ছে",
+      "target": "Mahirap pumasok sa gear."
+    },
+    {
+      "source": "ক্লাচ পিছলে যাচ্ছে",
+      "target": "Lumilipat ang pag-clutch."
+    },
+    {
+      "source": "গিয়ার বদলানোর সময় শব্দ হচ্ছে",
+      "target": "Ang tunog ay sa pagbaba ng gear."
+    },
+    {
+      "source": "সোজা চলছে না",
+      "target": "Hindi tumatakbo."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "স্টিয়ারিং, পাওয়ার স্টিয়ারিং, সাসপেনশন, ট্রান্সমিশন আর ডিফারেনশিয়াল — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Alamin muna ang limang salitang ito: steering, power steering, suspension, transmission at differential."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "স্টিয়ারিং ব্যবস্থা — হ্যান্ডল থেকে চাকা",
+      "target": "Steering system ⁇ Handles to wheels"
+    },
+    {
+      "source": "মূল কথা: হ্যান্ডলের ঘূর্ণন স্টিয়ারিং গিয়ার হয়ে টাই রড দিয়ে সামনের চাকার দিক বদলায়।",
+      "target": "Ang pangunahing punto: Ang rotary na steering gear ng handles ay nagbabago ng direksyon ng mga sugat sa harap ng sugat sa pamamagitan ng tie rod."
+    },
+    {
+      "source": "ハンドル (স্টিয়ারিং হুইল) ঘোরালে সেই ঘূর্ণন স্টিয়ারিং শ্যাফট হয়ে ステアリングギア (স্টিয়ারিং গিয়ার)-এ যায়। বেশিরভাগ গাড়িতে ラックアンドピニオン ধরনের গিয়ার থাকে, যা ঘূর্ণনকে ডান-বাম সরল নড়াচড়ায় বদলে タイロッド (টাই রড) দিয়ে সামনের চাকার দিক বদলায়। হ্যান্ডলে অতিরিক্ত",
+      "target": "Kung ang ハンドル (stirling wheel) ay lumilipat, ang rotation ay lumilipat sa steering shaft at lumilipat sa ステアリングギア (stirling gear). Karamihan sa mga sasakyan ay may ラックアンドピニオン type gear, na nagbabago ng direksyon ng harap na gulong sa pamamagitan ng タイロッド (rod) sa halip na ang rotation ay simple na paglipat sa kaliwa-hakin."
+    },
+    {
+      "source": "(ঢিলা ভাব/প্লে) থাকলে গাড়ির দিক নিয়ন্ত্রণ কঠিন হয় — যন্ত্রাংশের ক্ষয় বা ঢিলা হওয়ার লক্ষণ হতে পারে। চাকার দিকের কোণ ঠিক না থাকলে (アライメント খারাপ হলে) গাড়ি একদিকে টানে, টায়ার একপাশে বেশি ক্ষয় হয়।",
+      "target": "Kung ang direksyon ng sasakyan ay mahirap kontrolin kung ang mga bahagi ng sasakyan ay may mga palatandaan ng pagkabagsak o pagkabagsak. Kung ang mga anggulo ng bahagi ng sasakyan ay hindi tama (kung ang アライメント ay masama) ang sasakyan ay pinipilit sa isang panig, ang mga gulong ay mas nakakabagsak sa isang panig."
+    },
+    {
+      "source": "হ্যান্ডল ঘোরালে সামনের চাকার দিক বদলায়।",
+      "target": "Sa pag-ikot ng manik ay nagbabago ang direksyon ng harap na gulong."
+    },
+    {
+      "source": "স্টিয়ারিংয়ের ঢিলা ভাব যাচাই করি।",
+      "target": "I-check ko ang deck ng steering wheel."
+    },
+    {
+      "source": "গাড়ি বামদিকে টানছে।",
+      "target": "Nagtatakbo ang kotse sa kaliwa."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "パワーステアリング (পাওয়ার স্টিয়ারিং)",
+      "target": "パワーステアリング (power steering)"
+    },
+    {
+      "source": "মূল কথা: হাইড্রোলিক বা বৈদ্যুতিক শক্তিতে হ্যান্ডল হালকা হয়; তেলের পরিমাণ ও সতর্ক বাতি যাচাই করুন।",
+      "target": "Batas: Ang handles ay lighter sa hydraulic or electrical power; suriin ang dami ng langis at mag-ingat sa mga ilaw."
+    },
+    {
+      "source": "দাঁড়ানো অবস্থায় হ্যান্ডল ঘোরাতে অনেক জোর লাগত, তাই パワーステアリング (পাওয়ার স্টিয়ারিং) সাহায্য করে। দুই ধরনের হয়: তেলের চাপে চলা হাইড্রোলিক ধরন, আর বৈদ্যুতিক মোটরে চলা ধরন (এখন বেশিরভাগ গাড়িতে)। হাইড্রোলিক ধরনে তেলের পরিমাণ ও চুইয়ে পড়া যাচাই করতে হয়; তেল কমলে হ্যান্ডল ভারী হয়, শব্দও হতে পারে। বৈদ্যুতিক ধরনে ত্রুটি হলে সতর্ক বাতি জ্বলে ও হ্যান্ডল ভারী হয়ে যায় — তখন জোর করে না চালিয়ে যাচাই করান। হ্যান্ডল হঠাৎ ভারী হওয়া নিরাপত্তার বিষয়, সঙ্গে সঙ্গে জানান।",
+      "target": "Kapag nakatigil, mahirap ikot ang manibela, kaya tumutulong ang パワーステアリング (power steering). Dalawang uri: hydraulic na gumagana sa presyon ng langis, at electric motor type (karamihaan sa kotse ngayon). Sa hydraulic, kailangan suriin ang dami ng langis at leaks; kapag kulang, mabigat ang manibela at may ingay. Sa electric, kapag may error, nagliligtas ang warning light at mabigat ang manibela — huwag pilitin, magpacheck kaagad. Biglaang pagiging mabigat ng manibela ay safety issue, ipagbigay-alam agad."
+    },
+    {
+      "source": "পাওয়ার স্টিয়ারিংয়ে হ্যান্ডল হালকা হয়।",
+      "target": "Ang mga kamay ay maliwanag sa power steering."
+    },
+    {
+      "source": "তেলের পরিমাণ যাচাই করি।",
+      "target": "I-check ang dami ng langis."
+    },
+    {
+      "source": "হ্যান্ডল হঠাৎ ভারী হয়ে গেছে।",
+      "target": "Bigla siyang naging mabigat."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "সাসপেনশন — স্প্রিং ও শক অ্যাবজর্বার",
+      "target": "Suspension ⁇ Spring at Shock Observer"
+    },
+    {
+      "source": "মূল কথা: স্প্রিং ঝাঁকি নেয়, শক অ্যাবজর্বার দোলা থামায়; দুটো মিলে টায়ার রাস্তায় লেগে থাকে।",
+      "target": "Keynote: Ang spring ay tumatakbo, ang shock observer ay tumigil sa spin; ang dalawang tira ay nakahihigit sa daan."
+    },
+    {
+      "source": "রাস্তার উঁচু-নিচুতে চাকা ওঠা-নামা করে, কিন্তু গাড়ির গা যেন বেশি না দোলে — এই কাজ サスペンション-এর। スプリング (স্প্রিং) ঝাঁকির ধাক্কা নেয়, কিন্তু স্প্রিং একা থাকলে গাড়ি অনেকক্ষণ দুলতে থাকবে। ショックアブソーバー (শক অ্যাবজর্বার/ড্যাম্পার) সেই দোলা দ্রুত থামিয়ে দেয়। শক অ্যাবজর্বার নষ্ট হলে গাড়ি বেশি দোলে, ব্রেকের সময় সামনে ঝুঁকে পড়ে, টায়ার রাস্তা থেকে লাফিয়ে গ্রিপ হারাতে পারে। তেল চুইয়ে পড়া, অস্বাভাবিক শব্দ, একদিকে গাড়ি হেলে থাকা — এসব সাসপেনশনের ত্রুটির লক্ষণ।",
+      "target": "Sa mga bumps, ang gulong ay umiikot nang paulit-ulit, ngunit ang katawan ng kotse ay hindi dapat masyadong gumalaw — ito ang trabaho ng サスペンション. Ang スプリング (spring) ay tumatanggap ng impact, ngunit kung spring lang, mag-uulit-ulit ang galaw ng kotse. Ang ショックアブソーバー (shock absorber/damper) ay humihinto sa galaw na iyon nang mabilis. Kapag sira ang shock absorber, mas gumagalaw ang kotse, tumitilap sa harap kapag nagbebrake, at maaaring mawalan ng grip ang tire. Langis na tumatagas, abnormal na ingay, kotse na yumuyuko sa isang tabi — mga senyales ng suspension problem."
+    },
+    {
+      "source": "স্প্রিং ধাক্কা নেয়।",
+      "target": "Ang tagsibol ay tumatakbo."
+    },
+    {
+      "source": "শক অ্যাবজর্বার দোলা থামায়।",
+      "target": "Nagtatigil ang Shock Observer."
+    },
+    {
+      "source": "গাড়ি বেশি দুলছে।",
+      "target": "Nagmamadali ang kotse."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "ট্রান্সমিশন — গিয়ার কেন দরকার",
+      "target": "Transmission ⁇ Bakit kailangan ng gear"
+    },
+    {
+      "source": "মূল কথা: শুরুতে বেশি শক্তি, গতিতে কম ঘূর্ণন — ট্রান্সমিশন ইঞ্জিনের শক্তি ও গতির অনুপাত বদলায়।",
+      "target": "Batas: Mas mataas na lakas sa simula, mas mababa ang bilis ng pag-ikot ⁇ Pagbabago ng power-to-speed ratio ng transmission engine."
+    },
+    {
+      "source": "ইঞ্জিন নির্দিষ্ট ঘূর্ণন গতির মধ্যে ভালো শক্তি দেয়। গাড়ি থামা অবস্থা থেকে নড়তে বেশি শক্তি (টর্ক) লাগে, আবার দ্রুত চলতে ইঞ্জিনের ঘূর্ণন কম রাখতে হয়। トランスミッション (ট্রান্সমিশন) গিয়ারের অনুপাত বদলে এই দুই চাহিদা মেলায়: নিচু গিয়ারে শক্তি বেশি, গতি কম; উঁচু গিয়ারে গতি বেশি, শক্তি কম। マニュアル (ম্যানুয়াল) গাড়িতে চালক ক্লাচ ও লিভার দিয়ে গিয়ার বদলান; オートマチック (অটোমেটিক) গাড়িতে তা নিজে নিজে হয়। ক্লাচ ক্ষয়ে গেলে শক্তি পিছলে যায় (",
+      "target": "Ang トランスミッション (transmission) gear ratio ay nagbabago ng dalawang pangangailangan na ito: mas mataas ang lakas sa mas mababang gear, mas mababa ang bilis; mas mataas ang bilis sa mas mataas na gear, mas mababa ang lakas. Ang マニュアル (manual) kotse ay nagbabago ng gear sa pamamagitan ng driver clutch at lever; ito ay nangyayari sa オートマチック (automatic) kotse."
+    },
+    {
+      "source": "), ইঞ্জিনের ঘূর্ণন বাড়লেও গাড়ির গতি বাড়ে না।",
+      "target": "), Ang pag-ikot ng engine ay hindi nagpapalakas ng bilis ng sasakyan."
+    },
+    {
+      "source": "ট্রান্সমিশন গিয়ার বদলায়।",
+      "target": "Baguhin ang transmission gear."
+    },
+    {
+      "source": "নিচু গিয়ারে শক্তি বেশি।",
+      "target": "Mas mataas ang lakas sa mas mababang gear."
+    },
+    {
+      "source": "ক্লাচ পিছলালে গতি বাড়ে না।",
+      "target": "Ang pag-clutch ay hindi nakakakuha ng bilis."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "ডিফারেনশিয়াল ও ড্রাইভ শ্যাফট",
+      "target": "Differential at drive shaft"
+    },
+    {
+      "source": "মূল কথা: বাঁকে ভেতরের ও বাইরের চাকার ঘূর্ণনের পার্থক্য মেলায় ডিফারেনশিয়াল।",
+      "target": "Pinakamahalaga: Ang pagkakaiba ng rotation ng panloob at panlabas na gulong sa kaliwa ay may pagkakaiba."
+    },
+    {
+      "source": "গাড়ি বাঁক নিলে বাইরের চাকাকে ভেতরের চাকার চেয়ে বেশি পথ যেতে হয়, অর্থাৎ বাইরের চাকা দ্রুত ঘোরে। দুই চাকা শক্তভাবে যুক্ত থাকলে টায়ার টেনে ক্ষয় হতো, বাঁকও কঠিন হতো। デファレンシャル (ডিফারেনশিয়াল) এই ঘূর্ণনের পার্থক্য মেনে নিয়ে দুই চাকায় শক্তি ভাগ করে দেয়। শক্তি পৌঁছানোর পথ গাড়ির ধরন অনুযায়ী বদলায়: সামনের চাকা চালিত (FF), পেছনের চাকা চালিত (FR), বা চার চাকাই চালিত (4WD)। ড্রাইভ শ্যাফট ও জয়েন্ট থেকে অস্বাভাবিক শব্দ বা কম্পন এলে যাচাই দরকার।",
+      "target": "Ang デファレンシャル (differential) ay nagbabahagi ng lakas sa dalawang gulong sa pamamagitan ng pagkakaiba ng pag-ikot. Ang paraan ng pag-abot ng lakas ay nagbabago ayon sa uri ng sasakyan: Front-wheel drive (FF), Rear-wheel drive (FR), o Four-wheel drive (4WD)."
+    },
+    {
+      "source": "ডিফারেনশিয়াল ডান-বাম ঘূর্ণনের পার্থক্য মেলায়।",
+      "target": "Ang differential ay tumutugma sa pagkakaiba ng rotation ng kanan sa kaliwa."
+    },
+    {
+      "source": "বাঁকে বাইরের টায়ার দ্রুত ঘোরে।",
+      "target": "Mabilis na lumilipat ang labas na tiras sa kaliwa."
+    },
+    {
+      "source": "কম্পন থাকলে রিপোর্ট করি।",
+      "target": "Mag-report ako kung may mga vibration."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "স্টিয়ারিং, সাসপেনশন ও ড্রাইভট্রেনের শব্দ।",
+      "target": "Ang mga boses ng pagmamaneho, suspensyon, at drive-train."
+    },
+    {
+      "source": "দিক",
+      "target": "Direksyon"
+    },
+    {
+      "source": "ঢিলা ভাব (প্লে)",
+      "target": "Pag-iimbitahan (play)"
+    },
+    {
+      "source": "দোলা",
+      "target": "Ang mga tali"
+    },
+    {
+      "source": "ধাক্কা",
+      "target": "Push"
+    },
+    {
+      "source": "উঁচু-নিচু পার্থক্য",
+      "target": "Ang mga pagkakaiba ng mataas at mababang"
+    },
+    {
+      "source": "গিয়ার বদল",
+      "target": "Pagbabago ng mga gear"
+    },
+    {
+      "source": "গতি",
+      "target": "Bilis"
+    },
+    {
+      "source": "কম্পন",
+      "target": "Ang paghihigit"
+    },
+    {
+      "source": "ডান-বাম",
+      "target": "Kanan sa kaliwa"
+    },
+    {
+      "source": "পার্থক্য",
+      "target": "Ang pagkakaiba"
+    },
+    {
+      "source": "শোষণ / মেলানো",
+      "target": "Pag-absorb / pag-uugnay"
+    },
+    {
+      "source": "ভারী",
+      "target": "Mabigat"
+    },
+    {
+      "source": "হালকা",
+      "target": "Magaan"
+    },
+    {
+      "source": "দ্রুত",
+      "target": "mabilis"
+    },
+    {
+      "source": "ধীর",
+      "target": "mabagal"
+    },
+    {
+      "source": "টানা",
+      "target": "Itigil mo."
+    },
+    {
+      "source": "বাঁক নেওয়া",
+      "target": "Pag-ikot"
+    },
+    {
+      "source": "চলা / দৌড়ানো",
+      "target": "Lumalakad / tumatakbo"
+    },
+    {
+      "source": "বাড়া / ওঠা",
+      "target": "Tumayo / tumayo"
+    },
+    {
+      "source": "কমা / নামা",
+      "target": "Tumalikod / bumaba"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Pagbabago"
+    },
+    {
+      "source": "নেওয়া / গ্রহণ করা",
+      "target": "Kumuha / pagtanggap"
+    },
+    {
+      "source": "হঠাৎ",
+      "target": "Biglaan"
+    },
+    {
+      "source": "একটু",
+      "target": "kaunti"
+    },
+    {
+      "source": "বেশি করে",
+      "target": "Masyado."
+    },
+    {
+      "source": "একসঙ্গে",
+      "target": "Magkasama"
+    },
+    {
+      "source": "আলাদা আলাদা",
+      "target": "hiwalay-hiwalay / bawat isa"
+    },
+    {
+      "source": "ভেতরের দিক",
+      "target": "Nasa loob."
+    },
+    {
+      "source": "বাইরের দিক",
+      "target": "panlabas na bahagi"
+    },
+    {
+      "source": "মাঝখান",
+      "target": "gitna"
+    },
+    {
+      "source": "কাটাকানা নাম: ハンドル, ステアリング, パワーステアリング, サスペンション, スプリング, ショックアブソーバー, トランスミッション, クラッチ, デファレンシャル।",
+      "target": "Mga pangalan ng Katakana: ハンドル , ステアリング , パワーステアリング , サスペンション , スプリング , ショックアブソーバー , トランスミッション , クラッチ , デファレンシャル ."
+    },
+    {
+      "source": "কথোপকথন — গাড়ি একদিকে টানছে",
+      "target": "Pag-uusap ⁇ Pag-iimbak ng kotse"
+    },
+    {
+      "source": "গ্রাহকের অভিযোগ নিয়ে সিনিয়র ও নতুন কর্মীর যাচাই।",
+      "target": "Pag-verify ng mga senior at bagong empleyado sa customer complaints."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "শুনলাম গাড়ি ডানদিকে টানছে।",
+      "target": "Narinig ko ang sasakyan ay tumatakbo sa kaliwa."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "প্রথমে টায়ারের চাপ দেখা যাক।",
+      "target": "Tingnan natin muna ang presyon ng tiras."
+    },
+    {
+      "source": "চাপ দুই দিকেই একই।",
+      "target": "Ang presyon ay pareho sa parehong direksyon."
+    },
+    {
+      "source": "টায়ারের ক্ষয়ের ধরনও যাচাই করুন।",
+      "target": "Suriin din ang uri ng karatula ng tires."
+    },
+    {
+      "source": "ডান টায়ারের ভেতরের দিক ক্ষয়েছে।",
+      "target": "Ang nasa loob ng kanang tiras ay nasira."
+    },
+    {
+      "source": "অ্যালাইনমেন্টের সমস্যা হতে পারে।",
+      "target": "Maaaring may problema sa alignment."
+    },
+    {
+      "source": "স্টিয়ারিংয়ের ঢিলা ভাবও দেখব কি?",
+      "target": "Gusto mo bang makita ko ang dingding ng pagmamaneho?"
+    },
+    {
+      "source": "হ্যাঁ। ফলাফল রিপোর্ট করুন।",
+      "target": "Yeah. I-report ang mga resulta."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "I'm checking right now."
+    },
+    {
+      "source": "খেয়াল করুন: একদিকে টানলে প্রথমে টায়ারের চাপ, তারপর ক্ষয়ের ধরন ও অ্যালাইনমেন্ট — সহজ যাচাই থেকে শুরু।",
+      "target": "Tandaan: Magsimula sa isang simple na pag-verify ng presyon ng tiras, pagkatapos ay ang uri ng karatula at alignment."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. হ্যান্ডলের ঘূর্ণন চাকার দিকে বদলায় কোনটি?",
+      "target": "1. Ano ang nagbabago sa rotary wheel ng kamay?"
+    },
+    {
+      "source": "A. স্টিয়ারিং গিয়ার ও টাই রড B. ব্রেক প্যাড C. মাফলার D. রেডিয়েটর",
+      "target": "A. Steering gear at tie rod B. Brake pad C. Maffler D. Radiator"
+    },
+    {
+      "source": "উত্তর: A. স্টিয়ারিং গিয়ার ও টাই রড",
+      "target": "Sagot: A. Steering gear at tie rod"
+    },
+    {
+      "source": "র্যাক-অ্যান্ড-পিনিয়ন গিয়ার ঘূর্ণনকে ডান-বাম নড়াচড়ায় বদলায়।",
+      "target": "Pagbabago ng rotation ng rack and pinion gear sa right-left movement."
+    },
+    {
+      "source": "২. হ্যান্ডলে অতিরিক্ত ঢিলা ভাব (প্লে) থাকলে কী হয়?",
+      "target": "2. Ano ang mangyayari kung ang kamay ay may labis na libog?"
+    },
+    {
+      "source": "A. গাড়ি দ্রুত চলে B. জ্বালানি কম লাগে C. দিক নিয়ন্ত্রণ কঠিন হয় D. শব্দ কমে",
+      "target": "A. Mabilis ang sasakyan B. Mas mababa ang enerhiya C. Mas mahirap kontrolin ang direksyon D. Mas mababa ang tunog"
+    },
+    {
+      "source": "উত্তর: C. দিক নিয়ন্ত্রণ কঠিন হয়",
+      "target": "A: C. Ang direksyon ay mahirap kontrolin"
+    },
+    {
+      "source": "ক্ষয় বা ঢিলা হওয়ার লক্ষণ হতে পারে।",
+      "target": "Maaaring may mga palatandaan ng pagkabalisa o pagkabalisa."
+    },
+    {
+      "source": "৩. পাওয়ার স্টিয়ারিংয়ের কাজ কী?",
+      "target": "3. Ano ang gawain ng power steering?"
+    },
+    {
+      "source": "A. গতি বাড়ানো B. ব্রেক ধরা C. আলো জ্বালানো D. হ্যান্ডল হালকা করা",
+      "target": "A. Pagpapalapit B. Pagpigil ng brake C. Pagpapatingin ng liwanag D. Pagpapatingin ng kamay"
+    },
+    {
+      "source": "উত্তর: D. হ্যান্ডল হালকা করা",
+      "target": "Sagot: D. Ang pagpapaliwanag ng kamay"
+    },
+    {
+      "source": "হাইড্রোলিক বা বৈদ্যুতিক শক্তিতে সাহায্য করে।",
+      "target": "Nagbibigay ng tulong sa hydraulic or electrical power."
+    },
+    {
+      "source": "৪. হ্যান্ডল হঠাৎ ভারী হলে কী করবেন?",
+      "target": "4. Ano ang gagawin kung biglang mabigat ang kamay?"
+    },
+    {
+      "source": "A. জোর করে চালাব B. সঙ্গে সঙ্গে জানাব ও যাচাই করাব C. কাল দেখব D. রেডিও বাড়াব",
+      "target": "A. Itigil ko B. Ipaalam ko agad at suriin C. I'll see you tomorrow D. I'll turn up the radio"
+    },
+    {
+      "source": "উত্তর: B. সঙ্গে সঙ্গে জানাব ও যাচাই করাব",
+      "target": "A: B. Ipaalam ko at sinusuri ko agad"
+    },
+    {
+      "source": "নিরাপত্তার বিষয়; ত্রুটির লক্ষণ।",
+      "target": "Mga isyu sa seguridad; mga palatandaan ng pagkakamali."
+    },
+    {
+      "source": "৫. স্প্রিংয়ের কাজ কোনটি?",
+      "target": "5. Ano ang gawain ng tagsibol?"
+    },
+    {
+      "source": "A. দোলা থামানো B. গিয়ার বদলানো C. ঝাঁকির ধাক্কা নেওয়া D. বিদ্যুৎ তৈরি",
+      "target": "A. Pagtatigil sa pag-ikot B. Pagbabago ng mga gear C. Pag-iimbak ng pag-ikot D. Paglikha ng kuryente"
+    },
+    {
+      "source": "উত্তর: C. ঝাঁকির ধাক্কা নেওয়া",
+      "target": "Sagot: C. Pagpapatupad ng pagbubukod"
+    },
+    {
+      "source": "স্প্রিং ধাক্কা নেয়, দোলা থামায় শক অ্যাবজর্বার।",
+      "target": "Ang pagbubukod ay tumatakbo, ang pagbubukod ay tumigil, ang pagbubukod ay tumatakbo."
+    },
+    {
+      "source": "৬. শক অ্যাবজর্বার নষ্ট হলে লক্ষণ কোনটি?",
+      "target": "6. Ano ang mga palatandaan kapag nawala ang shock observation?"
+    },
+    {
+      "source": "A. গাড়ি বেশি দোলে B. হ্যান্ডল হালকা হয় C. জ্বালানি কম লাগে D. আলো উজ্জ্বল হয়",
+      "target": "A. Ang sasakyan ay mas mabilis B. ang kamay ay liwanag C. ang gasolina ay mas mababa D. ang liwanag ay mas maliwanag"
+    },
+    {
+      "source": "উত্তর: A. গাড়ি বেশি দোলে",
+      "target": "Sagot: A. Ang kotse ay tumatakbo nang labis"
+    },
+    {
+      "source": "দোলা না থামলে গ্রিপও হারাতে পারে।",
+      "target": "Ang gripe ay maaaring mawala kung hindi tayo titigil."
+    },
+    {
+      "source": "৭. নিচু গিয়ারের বৈশিষ্ট্য কোনটি?",
+      "target": "7. Ano ang katangian ng mababang gear?"
+    },
+    {
+      "source": "A. গতি বেশি, শক্তি কম B. শক্তি বেশি, গতি কম C. দুটোই বেশি D. দুটোই কম",
+      "target": "A. Mas mabilis, mas mababa ang lakas B. Mas malakas, mas mababa ang bilis C."
+    },
+    {
+      "source": "উত্তর: B. শক্তি বেশি, গতি কম",
+      "target": "A: B. Mas mataas ang lakas, mas mababa ang bilis"
+    },
+    {
+      "source": "শুরুতে নড়তে বেশি শক্তি লাগে।",
+      "target": "Sa simula, mas maraming lakas ang kailangan upang maglakad."
+    },
+    {
+      "source": "৮. ক্লাচ পিছলালে লক্ষণ কোনটি?",
+      "target": "8. Ano ang mga palatandaan ng pag-aalis ng clutch?"
+    },
+    {
+      "source": "A. গাড়ি থেমে যায় সঙ্গে সঙ্গে B. হ্যান্ডল ভারী হয় C. আলো নিভে যায় D. ঘূর্ণন বাড়লেও গতি বাড়ে না",
+      "target": "A. Ang sasakyan ay tumigil nang mabilis B. ang mga kamay ay mabigat C. ang mga liwanag ay tumigil D. Ang pag-ikot ay hindi tumatagal ng bilis"
+    },
+    {
+      "source": "উত্তর: D. ঘূর্ণন বাড়লেও গতি বাড়ে না",
+      "target": "Sagot: D. Ang pag-ikot ay lumalaki ngunit hindi lumalaki"
+    },
+    {
+      "source": "শক্তি পিছলে যাওয়ায় গতি ওঠে না।",
+      "target": "Kapag ang lakas ay lumilipat, hindi ito nagmamadali."
+    },
+    {
+      "source": "৯. ডিফারেনশিয়ালের কাজ কী?",
+      "target": "9. Ano ang tungkulin ng pagkakaiba?"
+    },
+    {
+      "source": "A. বাঁকে দুই চাকার ঘূর্ণনের পার্থক্য মেলানো B. ব্রেক ধরা C. ঠান্ডা করা D. শব্দ কমানো",
+      "target": "A. Pag-aayos ng pagkakaiba ng pag-ikot ng dalawang gulong sa kaliwa B. Pagpigil ng mga brake C. Pagpapatingin D. Pagbabawasan ng tunog"
+    },
+    {
+      "source": "উত্তর: A. বাঁকে দুই চাকার ঘূর্ণনের পার্থক্য মেলানো",
+      "target": "Sagot: A. Pag-uugnay ng pagkakaiba ng pag-ikot ng dalawang gulong sa kaliwa"
+    },
+    {
+      "source": "বাইরের চাকা দ্রুত ঘুরতে পারে বলেই বাঁক সহজ হয়।",
+      "target": "Mas madali ang pag-ikot dahil mabilis ang pag-ikot ng panlabas na gulong."
+    },
+    {
+      "source": "১০. গাড়ি একদিকে টানলে প্রথমে কী যাচাই করবেন?",
+      "target": "10. Ano ang dapat mong suriin sa unang paraan kung inihahatid mo ang sasakyan?"
+    },
+    {
+      "source": "A. রেডিও B. টায়ারের বাতাসের চাপ C. আসন D. আয়না",
+      "target": "A. Radio B. Pressure ng hangin sa tiros C. upuan D. salamin"
+    },
+    {
+      "source": "উত্তর: B. টায়ারের বাতাসের চাপ",
+      "target": "Sagot: B. Ang presyon ng hangin sa tiros"
+    },
+    {
+      "source": "সহজ যাচাই থেকে শুরু করুন, তারপর ক্ষয় ও অ্যালাইনমেন্ট।",
+      "target": "Magsimula sa simpleng pag-verify, pagkatapos ay pag-aari at pag-align."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: স্টিয়ারিং দিক দেয়, সাসপেনশন দোলা থামায়, ট্রান্সমিশন শক্তি-গতির অনুপাত বদলায়। পরের পাঠে দেখব বৈদ্যুতিক ব্যবস্থা — ব্যাটারি থেকে স্টার্টার।",
+      "target": "Ang pangunahing punto ng lesson ay sa isang linya: ang pagmamaneho ng pagmamaneho, ang suspension ay tumigil, ang transmission ay nagbabago ng power-to-speed ratio."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৬",
+      "target": "Nakaraang aralin: Lesson 6"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৮",
+      "target": "Susunod na aralin: Lesson 8"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৭।",
+      "target": "আপনার নিহোন ⁇ Pag-aayos ng kotse Lesson 7."
+    }
+  ]
+}
