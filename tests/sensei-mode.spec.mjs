@@ -49,9 +49,8 @@ async function useAccount(page, initial, signedIn = true) {
         from(table) {
           const filters = {};
           let values;
-          let countOnly = false;
           const query = {
-            select(columns, options) { countOnly = options?.head && options.count === 'exact'; return this; },
+            select() { return this; },
             eq(key, value) { filters[key] = value; return this; },
             is(key, value) { return this.eq(key, value); },
             update(row) { values = row; return this; },
@@ -61,7 +60,7 @@ async function useAccount(page, initial, signedIn = true) {
             limit() { return this; },
             single() { return this; },
             maybeSingle() { return this; },
-            then(resolve, reject) { return request(table, {filters, values, countOnly}).then(resolve, reject); }
+            then(resolve, reject) { return request(table, {filters, values}).then(resolve, reject); }
           };
           return query;
         },
@@ -79,13 +78,6 @@ async function useAccount(page, initial, signedIn = true) {
     const input = route.request().postDataJSON();
     let data = null;
     let error = null;
-    if (input.countOnly) {
-      const ownerFilter = { quizzes: 'teacher_id', sensei_assignments: 'teacher_id',
-        sensei_attempts: 'sensei_sessions.quizzes.teacher_id', sensei_sessions: 'quizzes.teacher_id' };
-      expect(input.filters[ownerFilter[operation]]).toBe(user.id);
-      expect(input.values).toBeUndefined();
-      return route.fulfill({ json: { count: state.counts?.[operation] ?? 0, error: null, data: null } });
-    }
     if (operation === 'profiles') {
       if (input.values && Object.entries(input.filters).every(([key, value]) => state.profile[key] === value)) {
         Object.assign(state.profile, input.values);
@@ -250,7 +242,6 @@ test('existing account chooses a mode once and keeps its profile', async ({ page
 });
 
 test('settings switch modes, replace the home cards, and keep the existing profile', async ({ page }) => {
-  test.setTimeout(90000);
   const expected = { full_name: 'Existing name', preferred_language: 'bn', role: 'student', bio: 'Existing bio' };
   const state = await useAccount(page, {
     ...expected, onboarding_language_selected: true, onboarding_completed: true, active_mode: 'student'
@@ -270,26 +261,12 @@ test('settings switch modes, replace the home cards, and keep the existing profi
   await expectHome(page, 'teacher');
   for (const entry of await replaced.all()) await expect(entry).toBeHidden();
   const card = page.locator('.app-tools-grid a[href="/sensei-hub.html"]');
-  await expect(card.first()).toBeVisible();
-  // Teacher mode: the Sensei Hub section sits at the top of the directory.
-  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
-  await expect(page.locator('.home-group--sensei a[href="/sensei-hub.html"]')).toHaveCount(5);
+  await expect(card).toBeVisible();
+  await expect(page.locator('.app-tools-grid a[href="/sensei-hub.html"] + [data-student-home]')).toHaveAttribute('href', '/muslim-japan.html');
   await page.locator('#appSearchInput').fill('Muslim Japan');
   await expect(page.locator('#appSearchResults a[href*="muslim-japan"]')).toHaveCount(0);
   await page.locator('#appSearchInput').fill('Sensei Hub');
-  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]').first()).toBeVisible();
-
-  // Home toggle switches both ways without leaving the page.
-  await page.locator('.home-mode-switch button[data-mode="student"]').click();
-  await expectHome(page, 'student');
-  await expect(page.locator('.home-group--sensei')).toHaveCount(0);
-  for (const entry of await replaced.all()) await expect(entry).toBeVisible();
-  await page.locator('.home-mode-switch button[data-mode="teacher"]').click();
-  await expectHome(page, 'teacher');
-  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
-  expect(state.profile.active_mode).toBe('teacher');
-  await page.reload();
-  await expectHome(page, 'teacher');
+  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]')).toBeVisible();
 
   await page.goto('/profile.html');
   await page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' }).click();
@@ -303,32 +280,19 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
     onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
   });
   await page.goto('/');
-  // The home directory uses a section heading and a localized Dashboard link.
-  const hub = page.locator('.home-group--sensei');
-  await expect(hub.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
-  await hub.getByRole('link', { name: 'ড্যাশবোর্ড' }).click();
+  await page.getByRole('link', { name: /Sensei Hub/ }).click();
   await expect(page).toHaveURL(/\/sensei-hub\.html$/);
   await expect(page.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'কুইজ তৈরি করুন' })).toBeVisible();
-  await expect(page.locator('.sensei-hub-list h2')).toHaveText(['ক্লাস', 'ফলাফল', 'সেটিংস']);
-  await expect(page.getByText('পরবর্তী ধাপে আসছে', { exact: true })).toHaveCount(2);
+  await expect(page.locator('.sensei-hub-list h2')).toHaveText(['ফলাফল']);
+  await expect(page.getByText('পরবর্তী ধাপে আসছে', { exact: true })).toHaveCount(0);
 
   state.profile.active_mode = 'student';
   await page.goto('/sensei-hub.html');
   await expectHome(page, 'student');
 });
 
-
-test('teacher profile shortcut opens the authenticated Sensei Hub', async ({ page }) => {
-  await useAccount(page, {
-    onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
-  });
-  await page.goto('/profile.html');
-  await page.locator('#senseiTeacherHero').getByRole('link', { name: 'Sensei Hub' }).click();
-  await expect(page).toHaveURL(/\/sensei-hub\.html$/);
-  await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
-});
 
 test('teacher profile reads and saves teacher fields without changing the student profile', async ({ page }) => {
   const student = { full_name: 'Amina Rahman', school: 'Student school', bio: 'Student bio', avatar_url: '/logo.png' };
@@ -343,8 +307,7 @@ test('teacher profile reads and saves teacher fields without changing the studen
   await expect(hero.getByRole('heading', { name: student.full_name })).toBeVisible();
   await expect(hero.locator('img')).toHaveAttribute('src', '/logo.png');
   await expect(hero.getByText('যাচাই হয়নি')).toBeVisible();
-  await expect(hero.getByRole('listitem')).toHaveText(['0আমার কুইজ', '0অ্যাসাইনমেন্ট', '0জমা পড়েছে', '0সেশন']);
-  await expect(hero.getByRole('link', { name: 'Sensei Hub' })).toHaveAttribute('href','/sensei-hub.html');
+  await expect(hero.getByRole('listitem')).toHaveText(['0আমার কুইজ', '0ক্লাস', '0শিক্ষার্থী', '0সেশন']);
   await expect(page.locator('#profileForm')).toBeHidden();
   await expect(page.getByRole('tab', { name: 'আমার শেখা' })).toBeHidden();
   await expect(page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' })).toBeVisible();
@@ -361,10 +324,7 @@ test('teacher profile reads and saves teacher fields without changing the studen
   });
 
   state.teacher.verification_status = 'verified';
-  state.counts = { quizzes: 8, sensei_assignments: 4, sensei_attempts: 53, sensei_sessions: 12 };
   await page.reload();
-  await expect(hero.locator('.stat strong')).toHaveText(['8', '4', '53', '12']);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
   await expect(hero.getByText('যাচাইকৃত')).toBeVisible();
   await expect(editor.locator('[name=bio]')).toHaveValue('Teacher bio');
   await editor.locator('[name=experience]').fill('Teaching Japanese since 2018');

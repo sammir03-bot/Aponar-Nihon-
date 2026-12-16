@@ -30,8 +30,9 @@
     return node;
   }
 
-  function button(text, action, { variant = '', disabled = false, label, pressed } = {}) {
+  function button(text, action, { variant = '', disabled = false, label, pressed, dataAction } = {}) {
     const node = el('button', text, { type: 'button', class: 'quiz-button ' + variant });
+    if (dataAction) node.dataset.action = dataAction;
     node.onclick = action;
     node.disabled = disabled;
     if (label) node.setAttribute('aria-label', label);
@@ -308,8 +309,8 @@
     function renderDashboard() {
       const header = group('quiz-toolbar', el('h2', sensei('quizzes')),
         group('quiz-actions',
-          button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy }),
-          button(t('create'), create, { variant: 'primary', disabled: busy })));
+          button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy, dataAction: 'import' }),
+          button(t('create'), create, { variant: 'primary', disabled: busy, dataAction: 'create' })));
       const area = group('quiz-card quiz-view quiz-library', header);
       if (shareNotice) {
         area.append(group('quiz-entry', el('p', t('shareCreated')),
@@ -407,7 +408,7 @@
           stats.append(item);
         }
         const actions = group('quiz-actions',
-          button(t('edit'), () => dashboardAction(async () => edit(await load(row))), { disabled: busy }),
+          button(t('edit'), () => dashboardAction(async () => edit(await load(row))), { disabled: busy, dataAction: 'edit' }),
           button(t('duplicate'), () => dashboardAction(async () => {
             const source = await load(row);
             const title = [...(t('copy') + ' ' + source.title)].slice(0, 160).join('');
@@ -415,30 +416,30 @@
               questions: source.questions.map(copyQuestion) };
             await persist(copy, 'draft');
             await dashboard();
-          }), { disabled: busy }));
+          }), { disabled: busy, dataAction: 'duplicate' }));
         actions.append(button(t('shareQuiz'), () => dashboardAction(async () => {
           shareNotice = await result(db().rpc('create_sensei_share', { target_quiz: row.id }));
-        }), { disabled: busy }));
+        }), { disabled: busy, dataAction: 'share-code' }));
         if (row.status === 'published') actions.append(
-          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy }),
-          button(play('assignHomework'), () => openPlay('assign', row), { disabled: busy }));
+          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy, dataAction: 'run' }),
+          button(play('assignHomework'), () => openPlay('assign', row), { disabled: busy, dataAction: 'assign' }));
         if (row.status !== 'draft') actions.append(
-          button(sensei('results'), () => openPlay('results', row), { disabled: busy }));
+          button(sensei('results'), () => openPlay('results', row), { disabled: busy, dataAction: 'results' }));
         if (row.status !== 'archived') actions.append(button(t('archive'), () => dashboardAction(async () => {
           const source = await load(row);
           await persist(source, 'archived');
           await dashboard();
-        }), { disabled: busy }));
+        }), { disabled: busy, dataAction: 'archive' }));
         actions.append(button(t('delete'), () => {
           if (!window.confirm(t('confirmDelete'))) return;
           dashboardAction(async () => {
             await result(db().from('quizzes').delete().eq('id', row.id).eq('updated_at', row.updated_at).select('id').single());
             await dashboard();
           });
-        }, { disabled: busy, variant: 'danger' }));
+        }, { disabled: busy, variant: 'danger', dataAction: 'delete' }));
         const metadata = group('library-meta');
         if (row.jlpt_level) metadata.append(el('span', row.jlpt_level, { class: 'library-level' }));
-        if (row.category) metadata.append(el('span', row.category));
+        if (row.category) metadata.append(el('span', row.category, { class: 'library-category' }));
         if (row.content_language && i18n.languages[row.content_language]) {
           metadata.append(el('span', i18n.languages[row.content_language].label));
         }
@@ -451,13 +452,27 @@
         else if (row.status === 'draft') editAction.classList.add('primary');
         lead.append(editAction);
         actions.classList.add('library-management');
+        const subjectText = ((row.category || '') + ' ' + (row.title || '')).toLocaleLowerCase();
+        const subjectIcon = /文法|grammar|ব্যাকরণ/.test(subjectText) ? '文'
+          : /語彙|vocab|শব্দ/.test(subjectText) ? '語'
+          : /漢字|kanji|কাঞ্জি/.test(subjectText) ? '漢'
+          : /聴解|listening|শোনা/.test(subjectText) ? '♪'
+          : /読解|reading|পড়া/.test(subjectText) ? '読'
+          : /会話|speaking|কথা/.test(subjectText) ? '話' : 'あ';
+        let subjectHash = 0;
+        for (const ch of (row.category || row.jlpt_level || '')) {
+          subjectHash = (subjectHash * 31 + ch.codePointAt(0)) % 6;
+        }
         const card = group('quiz-entry quiz-library-item',
-          group('library-cover', el('span', '', { class: 'library-cover-mark', 'aria-hidden': 'true' }),
+          group('library-cover', el('span', subjectIcon, { class: 'library-cover-mark', 'aria-hidden': 'true' }),
             el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
           group('library-card-content', el('h3', row.title || t('untitled')),
             ...(metadata.children.length ? [metadata] : []),
             ...(row.description ? [el('p', row.description)] : [])),
           stats, lead, actions);
+        card.dataset.status = row.status;
+        card.dataset.level = row.jlpt_level || '';
+        card.dataset.subject = String(subjectHash);
         list.append(card);
         entries.push({ row, node: card, haystack: [row.title, row.description, row.category, row.jlpt_level,
           row.content_language, i18n.languages[row.content_language]?.label].filter(Boolean).join(' ').normalize('NFKC').toLocaleLowerCase() });
@@ -465,7 +480,7 @@
       area.append(list);
       list.dispatchEvent(new Event('sensei:library-ready'));
       const more = el('ul', '', { class: 'sensei-hub-list' });
-      for (const key of ['classes', 'results', 'settings']) {
+      for (const key of ['results']) {
         const item = el('li', '', { class: 'sensei-hub-entry' });
         item.append(el('h2', sensei(key)));
         if (key === 'results') {
@@ -473,7 +488,7 @@
           if (available.length) for (const row of available) {
             item.append(button(row.title, () => openPlay('results', row)));
           } else item.append(el('p', play('empty')));
-        } else item.append(el('p', sensei('coming')));
+        }
         more.append(item);
       }
       content.append(area, more);
