@@ -3,7 +3,7 @@
   "targetLanguage": "ja",
   "page": "jft-lesson-54",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (967 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (193 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -216,7 +216,7 @@
     },
     {
       "source": "সাক্ষাৎকার",
-      "target": "面接"
+      "target": "インタビュー"
     },
     {
       "source": "আত্মপরিচয়",
@@ -563,8 +563,32 @@
       "target": "面接の最後に言うような、誠実な言葉。"
     },
     {
-      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। Mock section এখনো তৈরি হচ্ছে, তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না; তৈরি হলে JFT হোম থেকেই পাবেন।",
-      "target": "このレッスンで JFT の54レッスンが終了です。正直に言うと、一度読んだだけでは試験の準備はできません。今度は前のレッスンを復習し、単語や文を声に出して練習し、時間を計って模擬練習をしてください。模擬セクションはまだ作成中なので、ここにはダミーリンクは置いていません。完成したら JFT のホームからアクセスできます。"
+      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। এবার",
+      "target": "このレッスンでJFTの54レッスンが終了です。正直なところ、一度読んだだけでは試験対策にはなりません — 今度は前のレッスンを復習し、単語と文を声に出して練習し、時間を計って模擬練習をしてください。今度は"
+    },
+    {
+      "source": "মক টেস্টে",
+      "target": "模擬テストで"
+    },
+    {
+      "source": "নিজেকে যাচাই করুন, সঙ্গে",
+      "target": "自分をチェックしてください、それと"
+    },
+    {
+      "source": "শব্দভান্ডার",
+      "target": "語彙"
+    },
+    {
+      "source": "ও",
+      "target": "彼は..."
+    },
+    {
+      "source": "কাঞ্জি",
+      "target": "カンジ"
+    },
+    {
+      "source": "অংশ দুটোও দেখে নিন।",
+      "target": "両方のパートも確認してください。"
     },
     {
       "source": "আগের পাঠ: Lesson 53",

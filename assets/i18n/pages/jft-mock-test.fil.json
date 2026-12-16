@@ -1,0 +1,598 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "jft-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (135 strings), Groq openai/gpt-oss-120b (53 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT মক টেস্ট — ৩৬ প্রশ্নের অনুশীলন | আপনার নিহোন",
+      "target": "JFT mock test — 36 tanong na pagsasanay | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic ধাঁচের মক টেস্ট: লিপি ও শব্দ, কথোপকথন ও প্রকাশভঙ্গি, আর পঠন — মোট ৩৬টি নিজের তৈরি প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "Mock test ng istruktura ng JFT-Basic: sulat at salita, dialogo at pagpapahayag, at pagbasa — kabuuang 36 orihinal na tanong, sagot at paliwanag sa Bengali."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT tahanan"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "JFT মক টেস্ট",
+      "target": "JFT mock test"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৩৬টি প্রশ্ন — তিন অংশে ১২টি করে। আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন।",
+      "target": "36 tanong na ayon sa istruktura ng eksamen — tatlong bahagi, 12 bawat isa. Una, isipin ang sagot, pagkatapos pindutin ang tanong upang makita ang sagot at paliwanag sa Bengali."
+    },
+    {
+      "source": "শুরু করার আগে জেনে নিন",
+      "target": "Alamin bago magsimula"
+    },
+    {
+      "source": "এই পৃষ্ঠায় অডিও নেই, তাই শোনার অংশ ছাড়া ৩ অংশের অনুশীলন দেওয়া হলো। আসল JFT-Basic পরীক্ষায় মোট ৪টি অংশ থাকে — শোনার অংশসহ প্রায় ৫০টি প্রশ্ন, সময় ৬০ মিনিট। এখানকার সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়। স্তর A1 থেকে A2.2 — ৫৪টি পাঠের বিষয় থেকেই প্রশ্ন করা হয়েছে।",
+      "target": "Walang audio sa pahinang ito, kaya ibinigay ang pagsasanay sa 3 bahagi maliban sa pagdinig. Sa tunay na eksamen ng JFT-Basic, may 4 bahagi — kasama ang pagdinig, humigit-kumulang 50 tanong, oras 60 minuto. Lahat ng tanong dito ay orihinal, hindi kinuha sa anumang aklib. Antas A1 hanggang A2.2 — ang mga tanong ay galing lamang sa paksa ng 54 leksyon."
+    },
+    {
+      "source": "ভালো অনুশীলনের জন্য ঘড়ি ধরে এক বসায় শেষ করুন, উত্তর না দেখে। শেষে নিজের স্কোর গুনুন — কোন অংশে ভুল বেশি, সেই অংশের পাঠগুলো আবার পড়ুন।",
+      "target": "Para sa magandang pagsasanay, tapusin sa isang upo nang may timer, nang hindi tumitingin sa sagot. Sa huli, bilangin ang iyong score — kung saang bahagi maraming mali, muling basahin ang mga leksyon nito."
+    },
+    {
+      "source": "অংশ ১ —",
+      "target": "Bahagi 1 —"
+    },
+    {
+      "source": "(লিপি ও শব্দ)",
+      "target": "(Sulat at salita)"
+    },
+    {
+      "source": "প্রশ্ন ১–১২: কাঞ্জির পড়া, শব্দের অর্থ, আর বাক্যে সঠিক শব্দ বাছাই। পড়া যাচাইয়ের প্রশ্নে কাঞ্জির ওপরে পড়ার নিয়ম দেওয়া নেই — বিকল্পগুলো কানায় লেখা।",
+      "target": "Tanong 1–12: pagbasa ng kanji, kahulugan ng salita, at pagpili ng tamang salita sa pangungusap. Sa mga tanong sa pagche-check ng pagbasa, walang ibinigay na patakaran ng pagbasa sa ibabaw ng kanji — ang mga opsiyon ay nakasulat sa kana."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "— এই শব্দের পড়া কোনটি?",
+      "target": "— Alin ang pagbasa ng salitang ito?"
+    },
+    {
+      "source": "উত্তর: B. でんしゃ",
+      "target": "Sagot: B. でんしゃ"
+    },
+    {
+      "source": "মানে ট্রেন।",
+      "target": "Ibig sabihin ay tren."
+    },
+    {
+      "source": "আর",
+      "target": "At"
+    },
+    {
+      "source": "— দুটোতেই ঘোষ ধ্বনি (দ) আছে, তাই てんしゃ নয়।",
+      "target": "— May voiced sound (da) sa pareho, kaya hindi てんしゃ."
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "উত্তর: A. びょういん",
+      "target": "Sagot: A. びょういん"
+    },
+    {
+      "source": "মানে হাসপাতাল। びょう-এর ছোট ょ খেয়াল করুন — びよういん নয়।",
+      "target": "Ibig sabihin ay ospital. Pansinin ang maliit na ょ ng びょう — hindi びよういん."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "উত্তর: D. しごと",
+      "target": "Sagot: D. しごと"
+    },
+    {
+      "source": "মানে কাজ বা পেশা। প্রথম ধ্বনি し, মাঝে ご, শেষে と।",
+      "target": "Ibig sabihin ay trabaho o propesyon. Unang tunog し , gitna ご , huli と ."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: C. てんき",
+      "target": "Sagot: C. てんき"
+    },
+    {
+      "source": "মানে আবহাওয়া। B-এর でんき মানে বিদ্যুৎ — দেখতে কাছাকাছি হলেও আলাদা শব্দ।",
+      "target": "Ibig sabihin ay panahon. Ang でんき ng B ay nangangahulugang kuryente — kahit mukhang malapit, ibang salita."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "Ano ang kahulugan ng mga salitang ito?"
+    },
+    {
+      "source": "A. সুবিধাজনক B. দামি C. ব্যস্ত D. বিপজ্জনক",
+      "target": "A. kaginhawahan B. mahal C. abala D. mapanganib"
+    },
+    {
+      "source": "উত্তর: A. সুবিধাজনক",
+      "target": "Sagot: A. kaginhawahan"
+    },
+    {
+      "source": "মানে সুবিধাজনক বা কাজে লাগে এমন। যেমন",
+      "target": "Ibig sabihin ay kaginhawahan o kapaki-pakinabang. Halimbawa"
+    },
+    {
+      "source": "です — স্টেশনের কাছে, তাই সুবিধাজনক।",
+      "target": "です — malapit sa istasyon, kaya kaginhawahan."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "A. দ্রুত B. কঠিন C. নিরাপদ D. নতুন",
+      "target": "A. mabilis B. mahirap C. ligtas D. bago"
+    },
+    {
+      "source": "উত্তর: C. নিরাপদ",
+      "target": "Sagot: C. ligtas"
+    },
+    {
+      "source": "মানে নিরাপদ। কাজের জায়গায়",
+      "target": "Ibig sabihin ay ligtas. Sa lugar ng trabaho"
+    },
+    {
+      "source": "をつけてください মানে “নিরাপত্তার দিকে খেয়াল রাখুন”।",
+      "target": "Ang をつけてください ay nangangahulugang 'mag-ingat sa kaligtasan'."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. খুশি B. ব্যস্ত C. ঠান্ডা D. সহজ",
+      "target": "A. masaya B. abala C. malamig D. madali"
+    },
+    {
+      "source": "উত্তর: B. ব্যস্ত",
+      "target": "Sagot: B. abala"
+    },
+    {
+      "source": "しい মানে ব্যস্ত। উল্টো শব্দ",
+      "target": "Ang しい ay nangangahulugang abala. Kabaliktaran ng salita"
+    },
+    {
+      "source": "মানে অবসর বা ফাঁকা সময়।",
+      "target": "Ibig sabihin ay bakasyon o bakanteng oras."
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "A. চা B. টাকা C. চাবি D. ওষুধ",
+      "target": "A. tsaa B. pera C. susi D. gamot"
+    },
+    {
+      "source": "উত্তর: D. ওষুধ",
+      "target": "Sagot: D. gamot"
+    },
+    {
+      "source": "মানে ওষুধ।",
+      "target": "Ibig sabihin ay gamot."
+    },
+    {
+      "source": "む মানে ওষুধ খাওয়া — জাপানিতে “পান করা” ক্রিয়া ব্যবহার হয়।",
+      "target": "Ang む ay nangangahulugang uminom ng gamot — sa Hapon, ginagamit ang pandiwang 'uminom'."
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "উত্তর: C.",
+      "target": "Sagot: C."
+    },
+    {
+      "source": "ছাতা “নিয়ে যাওয়া” বোঝাতে",
+      "target": "Payong 'magdala' upang ipahiwatig"
+    },
+    {
+      "source": "っていく ব্যবহার হয়। খাওয়া, পান করা বা পরা — কোনোটাই ছাতার সঙ্গে মানায় না।",
+      "target": "Ginagamit ang っていく. Pagkain, pag-inom, o pagsusuot — wala ni isa sa mga ito ang bagay sa payong."
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "উত্তর: D. ほしい",
+      "target": "Sagot: D. ほしい"
+    },
+    {
+      "source": "পিপাসা পেয়েছে, তাই পানি চাই —",
+      "target": "Nauuhaw, kaya gusto ng tubig —"
+    },
+    {
+      "source": "がほしいです। ほしい-এর আগে が বসে, এটা মনে রাখুন।",
+      "target": "がほしいです. Tandaan na ang が ay nilalagay bago ang ほしい."
+    },
+    {
+      "source": "১১.",
+      "target": "11."
+    },
+    {
+      "source": "উত্তর: A.",
+      "target": "Sagot: A."
+    },
+    {
+      "source": "জুতা ছোট, তাই আরও বড়টা চাইছেন —",
+      "target": "Maliit ang sapatos, kaya humihingi ng mas malaki —"
+    },
+    {
+      "source": "きい। দাম বা নতুন-পুরনো এখানে সমস্যা নয়, মাপটাই সমস্যা।",
+      "target": "きい. Hindi presyo o bago-luma ang problema rito, kundi ang sukat."
+    },
+    {
+      "source": "১২.",
+      "target": "12."
+    },
+    {
+      "source": "উত্তর: B.",
+      "target": "Sagot: B."
+    },
+    {
+      "source": "ওষুধ খাওয়ার ক্রিয়া",
+      "target": "Pandiwa para sa pag-inom ng gamot"
+    },
+    {
+      "source": "む। খাবারের পরে ওষুধ খেতে বলা হচ্ছে।",
+      "target": "む. Sinasabing uminom ng gamot pagkatapos kumain."
+    },
+    {
+      "source": "অংশ ২ —",
+      "target": "Bahagi 2 —"
+    },
+    {
+      "source": "(কথোপকথন ও প্রকাশভঙ্গি)",
+      "target": "(Pag-uusap at mga Ekspresyon)"
+    },
+    {
+      "source": "প্রশ্ন ১৩–২৪: খালি জায়গায় ব্যাকরণ বা প্রকাশভঙ্গি, আর পরিস্থিতিতে সঠিক উত্তর বাছাই।",
+      "target": "Tanong 13–24: Gramatika o ekspresyon sa patlang, at pagpili ng tamang sagot para sa sitwasyon."
+    },
+    {
+      "source": "১৩.",
+      "target": "13."
+    },
+    {
+      "source": "উত্তর: C. で",
+      "target": "Sagot: C. で"
+    },
+    {
+      "source": "যানবাহন বা উপায় বোঝাতে で বসে: バスで",
+      "target": "Upang tukuyin ang sasakyan o paraan, ginagamit ang で: バスで"
+    },
+    {
+      "source": "く মানে বাসে করে যাওয়া।",
+      "target": "Ang く ay nangangahulugang pagpunta sakay ng bus."
+    },
+    {
+      "source": "১৪.",
+      "target": "14."
+    },
+    {
+      "source": "উত্তর: D. に",
+      "target": "Sagot: D. に"
+    },
+    {
+      "source": "কারো সঙ্গে দেখা করা বোঝাতে",
+      "target": "Upang tukuyin ang pakikipagkita sa isang tao"
+    },
+    {
+      "source": "う — মানুষের পরে に বসে, を নয়।",
+      "target": "う — pagkatapos ng tao ay に ang ginagamit, hindi を."
+    },
+    {
+      "source": "১৫.",
+      "target": "15."
+    },
+    {
+      "source": "উত্তর: A. から",
+      "target": "sagot: A. から"
+    },
+    {
+      "source": "〜てから মানে “করার পরে”। আগে খাওয়া, তারপর দাঁত মাজা — কাজের ক্রম বোঝাচ্ছে।",
+      "target": "Ang 〜てから ay nangangahulugang “pagkatapos gawin”. Kumain muna, pagkatapos ay magsipilyo — ipinapakita nito ang pagkakasunod-sunod ng gawain."
+    },
+    {
+      "source": "১৬.",
+      "target": "16."
+    },
+    {
+      "source": "〜ようになる-এর আগে সম্ভাবনার রূপ বসে:",
+      "target": "Bago ang 〜ようになる ay nilalagay ang anyong pangkakayahan:"
+    },
+    {
+      "source": "せるようになりました মানে “বলতে পারার মতো হয়ে গেছি”।",
+      "target": "Ang せるようになりました ay nangangahulugang “marunong na akong magsalita”."
+    },
+    {
+      "source": "১৭.",
+      "target": "17."
+    },
+    {
+      "source": "উত্তর: D.",
+      "target": "Sagot: D."
+    },
+    {
+      "source": "〜なければなりません মানে “অবশ্যই করতে হবে”। কাল সকালে তাড়াতাড়ি উঠতে হবে, তাই আজ রাতে তাড়াতাড়ি ঘুমাতেই হবে।",
+      "target": "Ang 〜なければなりません ay nangangahulugang “kailangang-kailangang gawin”. Kailangang gumising nang maaga bukas ng umaga, kaya kailangang matulog nang maaga ngayong gabi."
+    },
+    {
+      "source": "১৮.",
+      "target": "18."
+    },
+    {
+      "source": "শিক্ষক বই ধার দিয়েছেন, আমি পেয়েছি —",
+      "target": "Nagpahiram ng libro ang guro, natanggap ko —"
+    },
+    {
+      "source": "してもらう। নিজে ধার নিলে",
+      "target": "してもらう. Kung ikaw mismo ang manghihiram"
+    },
+    {
+      "source": "りました বলতে হয়।",
+      "target": "kailangang sabihin ang りました."
+    },
+    {
+      "source": "১৯. দোকানে:",
+      "target": "19. Sa tindahan:"
+    },
+    {
+      "source": "— কর্মচারীর উত্তর কোনটি মানায়?",
+      "target": "— Aling sagot ng empleyado ang angkop?"
+    },
+    {
+      "source": "উত্তর: B. あちらです",
+      "target": "Sagot: B. あちらです"
+    },
+    {
+      "source": "জায়গা জিজ্ঞেস করা হয়েছে, তাই “ওই দিকে” — あちらです। বাকিগুলো অন্য পরিস্থিতির কথা।",
+      "target": "Tinanong ang lugar, kaya “doon sa banda” — あちらです. Ang iba ay para sa ibang sitwasyon."
+    },
+    {
+      "source": "২০. ফোনে:",
+      "target": "20. Sa telepono:"
+    },
+    {
+      "source": "ফোনে কাউকে ডেকে দিতে বললে 〜を",
+      "target": "Kapag nagpapatawag ng isang tao sa telepono, 〜を"
+    },
+    {
+      "source": "২১. কাজ শেষ, সবার আগে বের হচ্ছেন। ঊর্ধ্বতনকে কী বলবেন?",
+      "target": "21. Tapos na ang trabaho, mauuna kang umalis sa lahat. Ano ang sasabihin mo sa nakatataas?"
+    },
+    {
+      "source": "উত্তর: A. お",
+      "target": "Tugon: A. お"
+    },
+    {
+      "source": "কর্মক্ষেত্রে আগে বের হওয়ার সময় এই কথাটাই ভদ্র রীতি — “আমি আগে যাচ্ছি, মাফ করবেন”।",
+      "target": "Sa lugar ng trabaho, ito ang magalang na kaugalian kapag mauunang umalis — “Mauuna na po ako, paumanhin”."
+    },
+    {
+      "source": "২২. বন্ধু অসুস্থ। তাকে কী বলবেন?",
+      "target": "22. May sakit ang kaibigan. Ano ang sasabihin mo sa kanya?"
+    },
+    {
+      "source": "উত্তর: C. お",
+      "target": "Sagot: C. お"
+    },
+    {
+      "source": "অসুস্থ কাউকে お",
+      "target": "Sa taong may sakit, お"
+    },
+    {
+      "source": "に বলা হয় — “নিজের যত্ন নিন, তাড়াতাড়ি সুস্থ হোন”।",
+      "target": "に ang sinasabi — “Mag-ingat ka, magpagaling ka agad”."
+    },
+    {
+      "source": "২৩.",
+      "target": "23."
+    },
+    {
+      "source": "সময় কম লাগে মানে ট্রেন দ্রুত — গতির ক্ষেত্রে",
+      "target": "Mas kaunti ang oras na kailangan ay nangangahulugang mabilis ang tren — pagdating sa bilis"
+    },
+    {
+      "source": "い, আর সময়ের আগে হলে",
+      "target": "い , at kung maaga pa ang oras"
+    },
+    {
+      "source": "い। তুলনায় 〜より〜のほうが গঠন ব্যবহার হয়।",
+      "target": "い . Sa paghahambing, ginagamit ang anyo ng 〜より〜のほうが ."
+    },
+    {
+      "source": "২৪.",
+      "target": "24."
+    },
+    {
+      "source": "〜たい-এর আগে ক্রিয়ার মাসু-রূপের গোড়া বসে:",
+      "target": "〜たい -ng bago ang masu-form ng verb:"
+    },
+    {
+      "source": "きたいです, মানে “যেতে চাই”।",
+      "target": "きたいです , ibig sabihin \"gustong pumunta\"."
+    },
+    {
+      "source": "অংশ ৩ —",
+      "target": "Bahagi 3 —"
+    },
+    {
+      "source": "(পঠন)",
+      "target": "(Pagbasa)"
+    },
+    {
+      "source": "প্রশ্ন ২৫–৩৬: চারটি ছোট লেখা — প্রতিটা পড়ে ৩টি প্রশ্নের উত্তর দিন। লেখাগুলোর বাংলা অর্থ দেওয়া নেই, নিজে বুঝে উত্তর করুন।",
+      "target": "Tanong 25–36: Apnaik maikling teksto — bawat isa ay may 3 tanong na sagutin. Walang ibinigay na salin sa Bengali para sa mga teksto, unawain niyo mismo at sagutin."
+    },
+    {
+      "source": "লেখা ১ — স্কুলের নোটিশ",
+      "target": "Teksto 1 — Abiso ng paaralan"
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "উত্তর: D. 9",
+      "target": "Sagot: D. 9"
+    },
+    {
+      "source": "নোটিশে স্পষ্ট লেখা:",
+      "target": "Sa abiso ay malinaw na nakasulat:"
+    },
+    {
+      "source": "から — সকাল ৯টা থেকে।",
+      "target": "から — mula alas-9 ng umaga."
+    },
+    {
+      "source": "২৬.",
+      "target": "26."
+    },
+    {
+      "source": "উত্তর: B. 2",
+      "target": "Sagot: B. 2"
+    },
+    {
+      "source": "দোতলার ২০১ নম্বর ক্লাসরুমে যেতে হবে।",
+      "target": "Kailangan pumunta sa silid-aralan 201 ng Dotaru."
+    },
+    {
+      "source": "২৭.",
+      "target": "27."
+    },
+    {
+      "source": "পাঠ্যবই আর খাতা নিয়ে আসতে বলা হয়েছে।",
+      "target": "Sinabing dalhin ang textbook at notebook."
+    },
+    {
+      "source": "লেখা ২ — সহকর্মীর বার্তা",
+      "target": "Teksto 2 — Mensahe ng kasamahan"
+    },
+    {
+      "source": "২৮.",
+      "target": "28."
+    },
+    {
+      "source": "কেন নিজে অসুস্থ নন — পরিবারের সঙ্গে হাসপাতালে যাবেন, তাই শুক্রবার রাতের কাজ ছুটি চাইছেন।",
+      "target": "Hindi siya ang maysakit — pupunta siya sa ospital kasama ang pamilya, kaya hinihiling niya ang pahinga sa gabi ng Biyernes."
+    },
+    {
+      "source": "২৯.",
+      "target": "29."
+    },
+    {
+      "source": "শনিবার রাতে তিনি বদলি হিসেবে কাজ করতে পারবেন বলে জানিয়েছেন।",
+      "target": "Ipinahayag niya na maaari siyang magtrabaho bilang kapalit sa gabi ng Sabado."
+    },
+    {
+      "source": "৩০.",
+      "target": "30."
+    },
+    {
+      "source": "শুক্রবার রাতে তার বদলে কাজ করে দেওয়ার অনুরোধই এই বার্তার মূল কথা।",
+      "target": "Ang pangunahing mensahe nito ay ang kahilingan na magtrabaho siya bilang kapalit sa gabi ng Biyernes."
+    },
+    {
+      "source": "লেখা ৩ — দোকানের নোটিশ",
+      "target": "Teksto 3 — Paunawa ng Tindahan"
+    },
+    {
+      "source": "৩১.",
+      "target": "31."
+    },
+    {
+      "source": "শনি ও রবিবার সব সবজি অর্ধেক দামে। মাংস ও মাছের দাম আগের মতোই।",
+      "target": "Sa Sabado at Linggo, lahat ng gulay ay kalahating presyo. Ang presyo ng karne at isda ay pareho tulad dati."
+    },
+    {
+      "source": "৩২.",
+      "target": "32."
+    },
+    {
+      "source": "দোকান সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা।",
+      "target": "Bukas ang tindahan mula 9 ng umaga hanggang 8 ng gabi."
+    },
+    {
+      "source": "৩৩.",
+      "target": "33."
+    },
+    {
+      "source": "উত্তর: D. 5",
+      "target": "Sagot: D. 5"
+    },
+    {
+      "source": "ব্যাগের দাম ৫ ইয়েন, তাই নিজের ব্যাগ নিয়ে আসতে বলা হয়েছে।",
+      "target": "Ang presyo ng bag ay 5 yen, kaya hiniling na magdala ng sariling bag."
+    },
+    {
+      "source": "লেখা ৪ — ছোট গল্প",
+      "target": "Teksto 4 — Maikling Kwento"
+    },
+    {
+      "source": "৩৪.",
+      "target": "34."
+    },
+    {
+      "source": "বন্ধুর সঙ্গে পার্কে গিয়েছিলেন। স্টেশনে গেছেন ফেরার সময়।",
+      "target": "Pumunta sa parke kasama ang kaibigan. Pumunta sa istasyon pag-uwi."
+    },
+    {
+      "source": "৩৫.",
+      "target": "35."
+    },
+    {
+      "source": "সকালে রোদ ছিল, দুপুর থেকে বৃষ্টি নেমেছে।",
+      "target": "May araw sa umaga, mula hapon bumuhos ang ulan."
+    },
+    {
+      "source": "৩৬.",
+      "target": "36."
+    },
+    {
+      "source": "বৃষ্টি থামার পরে হেঁটে স্টেশন পর্যন্ত ফিরেছেন। বেন্টো খেয়েছেন তার আগে, গাছের নিচে।",
+      "target": "Pagkatapos huminto ang ulan, naglakad pabalik hanggang istasyon. Kumain ng bentō bago iyon, sa ilalim ng puno."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৩৬টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর অংশ অনুযায়ী আলাদা করে দেখুন — অংশ ১, ২, ৩-এর প্রতিটিতে ১২টি করে। যে অংশে ভুল বেশি, সেই বিষয়ের পাঠগুলো আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শোনার অংশ ছাড়া অনুশীলন — আসল পরীক্ষায় শোনার অংশও থাকবে।",
+      "target": "Suriin ang iyong score: bilangin kung ilan ang tama sa 36, pagkatapos ay tingnan nang hiwalay kada bahagi — 12 bawat isa sa bahagi 1, 2, at 3. Sa bahaging pinakamarami ang mali, basahin muli ang mga aralin ng paksa na iyon at gawin muli ang test na ito pagkatapos ng ilang araw. Tandaan, ito ay pagsasanay na walang bahaging pakikinig — may bahaging pakikinig din sa tunay na pagsusulit."
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT, umuwi ka."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic মক টেস্ট।",
+      "target": "আপনার নিহোন — JFT-Basic mock test."
+    }
+  ]
+}

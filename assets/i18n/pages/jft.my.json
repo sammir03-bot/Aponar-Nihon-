@@ -3,7 +3,7 @@
   "targetLanguage": "my",
   "page": "jft",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (332 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (575 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (398 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (477 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (100 strings), Groq openai/gpt-oss-120b (70 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings), NVIDIA NIM z-ai/glm-5.3-flash (25 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -459,36 +459,32 @@
       "target": "စကားလုံး၊ ကန်ဂျီနဲ့ မော့ကက် စမ်းသပ်မှု"
     },
     {
-      "source": "পাঠের পাশাপাশি আলাদা অনুশীলনী অংশও তৈরি হচ্ছে। এখন প্রতিটি পাঠের ভেতরেই শব্দ ও ছোট অনুশীলনী আছে।",
-      "target": "သင်ခန်းစာတွေအပြင် လေ့ကျင့်ခန်းအပိုင်းတွေလည်း ဖန်တီးနေပါတယ်။ စာသင်ခန်းတိုင်းမှာ စကားလုံးတွေနဲ့ လေ့ကျင့်ခန်းတွေရှိတယ်။"
-    },
-    {
-      "source": "তৈরি হচ্ছে",
-      "target": "ပြင်ဆင်နေတာပါ။"
+      "source": "পাঠ শেষ হলে এই তিনটি অংশে নিজেকে যাচাই করুন: বাছাই করা শব্দ, দরকারি কাঞ্জি, আর পরীক্ষার ধাঁচে মক টেস্ট।",
+      "target": "ပाठတမ်း ပြီးသွားရင် ဤသုံးပိုင်းတွင် မိမိကိုယ်ကို စစ်ဆေးပါ: ရွေးချယ်ထားသော စကားဝှက်များ၊ လိုအပ်သော ကန်ဂျီ၊ နှင့် စာမေးပွဲ၏ ဓာတ်ပုံဖြင့် မောက်တက်စ်။"
     },
     {
       "source": "শব্দভান্ডার",
       "target": "ဝေါဟာရ"
     },
     {
-      "source": "বিষয় অনুযায়ী সাজানো শব্দের তালিকা, উচ্চারণসহ।",
-      "target": "အကြောင်းအရာအလိုက် စာလုံးစာရင်း၊ အသံထွက်အပါအဝင်"
+      "source": "৫৪ পাঠের শব্দ থেকে সবচেয়ে দরকারি ১৮০টি, বিষয় অনুযায়ী সাজানো, উচ্চারণসহ।",
+      "target": "54 သင်ခန်းစာ၏ စကားလုံးများထဲမှ အရေးကြီးဆုံး 180 လုံး၊ အကြောင်းအရာအလိုက် စီထားပြီး အသံထွက်နှင့်အတူ။"
     },
     {
       "source": "কাঞ্জি",
       "target": "ကန်ဂျီ"
     },
     {
-      "source": "JFT-Basic-এর জন্য দরকারি কাঞ্জি শব্দ পড়া ও অর্থের অনুশীলনী।",
-      "target": "JFT-Basic အတွက် အသုံးဝင်တဲ့ ကန်ဂျီဟာ စာလုံးဖတ်ခြင်းနဲ့ ငွေကြေး လေ့ကျင့်မှုပါ။"
+      "source": "সবচেয়ে দরকারি ১২০টি কাঞ্জি শব্দ পড়া ও অর্থ, সঙ্গে ১০টি অনুশীলনী প্রশ্ন।",
+      "target": "အရေးကြီးဆုံး 120 ကန့်ဂျီ စကားလုံးများကို ဖတ်ခြင်းနှင့် အဓိပ္ပါယ်၊ 10 ခုသော လေ့ကျင့်ခန်း မေးခွန်းများနှင့်အတူ။"
     },
     {
       "source": "মক টেস্ট",
       "target": "မောက်တက်စ်"
     },
     {
-      "source": "আসল পরীক্ষার মতো ৪ অংশ, প্রায় ৫০ প্রশ্ন, ৬০ মিনিট — নিজের তৈরি প্রশ্নে।",
-      "target": "တကယ့်စာမေးပွဲကဲ့သို့ အပိုင်း 4 ပိုင်း၊ မေးခွန်း 50 ခန့်၊ မိနစ် 60 — ကိုယ်တိုင်ဖန်တီးထားသော မေးခွန်းများဖြင့်။"
+      "source": "পরীক্ষার ধাঁচে ৩ অংশে ৩৬টি প্রশ্ন — নিজের তৈরি প্রশ্নে, উত্তর ও ব্যাখ্যাসহ। শোনার অংশ অডিও ছাড়া এখানে নেই।",
+      "target": "စာမေးပွဲပုံစံအတိုင်း 3 အပိုင်းတွင် 36 မေးခွန်း — ကိုယ်တိုင် ဖန်တီးထားသော မေးခွန်းများ၊ အဖြေ နှင့် အကြောင်းပြချက်များပါ။ နားထောင်ခြင်း အပိုင်းအတွက် အော်ဒီယို မပါဝင်ပါ။"
     },
     {
       "source": "Lesson 1 শুরু করুন",

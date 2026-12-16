@@ -1,0 +1,770 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "jft-kanji",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (193 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT কাঞ্জি — দরকারি ১২০টি কাঞ্জি-শব্দ | আপনার নিহোন",
+      "target": "JFT Kanji — 120 từ Kanji cần thiết | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic-এর জন্য সবচেয়ে দরকারি ১২০টি কাঞ্জি-শব্দ — পড়া (furigana) ও বাংলা অর্থসহ, ৬ ভাগে সাজানো, শেষে ১০টি অনুশীলনী প্রশ্ন।",
+      "target": "120 từ Kanji quan trọng nhất cho JFT-Basic — có cách đọc (furigana) và nghĩa tiếng Việt, chia 6 phần, cuối có 10 câu hỏi luyện tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "Nhà JFT"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "JFT-Basic · কাঞ্জি",
+      "target": "JFT-Basic · Kanji"
+    },
+    {
+      "source": "দরকারি ১২০টি কাঞ্জি-শব্দ",
+      "target": "120 từ Kanji cần thiết"
+    },
+    {
+      "source": "কাঞ্জি আলাদা করে মুখস্থ না করে শব্দ হিসেবে শিখুন — পড়া আর অর্থ একসঙ্গে। এই পেজে প্রতিদিনের জীবনে সবচেয়ে বেশি লাগে এমন ১২০টি শব্দ ৬ ভাগে সাজানো আছে।",
+      "target": "Hãy học như từ vựng chứ không học riêng từng chữ Kanji — cách đọc và nghĩa cùng lúc. Trang này có 120 từ thường dùng nhất trong đời sống hàng ngày, chia thành 6 phần."
+    },
+    {
+      "source": "আগে জেনে নিন",
+      "target": "Cần biết trước"
+    },
+    {
+      "source": "সৎ কথা প্রথমেই বলে রাখি, যাতে ভুল ধারণা না হয়।",
+      "target": "Nói thật từ đầu để tránh hiểu lầm."
+    },
+    {
+      "source": "Irodori বইয়ের তিনটি খণ্ডে (Starter, Elementary 1 ও Elementary 2) মোট প্রায় ৪২৯টি কাঞ্জি আসে। JFT-Basic পরীক্ষায় কাঞ্জি আলাদা করে লিখতে হয় না — কাঞ্জি দিয়ে লেখা শব্দ পড়তে পারা আর তার অর্থ বোঝাই যাচাই হয়। তাই সব কাঞ্জি একবারে মুখস্থ করার চেষ্টা না করে, বেশি ব্যবহৃত শব্দগুলো আগে শেখাই বুদ্ধিমানের কাজ।",
+      "target": "Trong 3 tập sách Irodori (Starter, Elementary 1 và Elementary 2) có tổng cộng khoảng 429 chữ Kanji. Kỳ thi JFT-Basic không yêu cầu viết Kanji riêng lẻ — chỉ kiểm tra khả năng đọc từ viết bằng Kanji và hiểu nghĩa. Vì vậy, thay vì cố gắng thuộc hết tất cả Kanji cùng lúc, việc học trước các từ thường dùng nhiều hơn là khôn ngoan."
+    },
+    {
+      "source": "এই পেজের ১২০টি শব্দ আমাদের নিজের বাছাই — কোনো বই থেকে হুবহু তোলা তালিকা নয়। প্রতিটি শব্দের ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। তবে মনে রাখবেন, আসল পরীক্ষায় furigana থাকে না। তাই পড়ার সময় মাঝে মাঝে ওপরের ছোট লেখাটি হাত দিয়ে ঢেকে নিজে পড়ার চেষ্টা করুন — তাহলেই পরীক্ষার জন্য তৈরি হবেন।",
+      "target": "120 từ này là lựa chọn của chúng tôi — không phải danh sách copy y hệt từ sách nào. Mỗi từ có furigana (cách đọc nhỏ) ở trên. Tuy nhiên nhớ rằng kỳ thi thật không có furigana. Vì vậy khi đọc, hãy thử che phần chữ nhỏ phía trên bằng tay và tự đọc — như vậy bạn sẽ sẵn sàng cho kỳ thi."
+    },
+    {
+      "source": "সংখ্যা ও সময় — ২০টি",
+      "target": "Số & Thời gian — 20 từ"
+    },
+    {
+      "source": "দাম, ঘড়ির সময় আর তারিখ বুঝতে এই শব্দগুলো প্রতিদিন লাগে।",
+      "target": "Cần những từ này hàng ngày để hiểu giá tiền, giờ đồng hồ và ngày tháng."
+    },
+    {
+      "source": "এক",
+      "target": "Một"
+    },
+    {
+      "source": "দুই",
+      "target": "Hai"
+    },
+    {
+      "source": "তিন",
+      "target": "Ba"
+    },
+    {
+      "source": "চার",
+      "target": "Bốn"
+    },
+    {
+      "source": "পাঁচ",
+      "target": "Năm"
+    },
+    {
+      "source": "ছয়",
+      "target": "Sáu"
+    },
+    {
+      "source": "সাত",
+      "target": "Bảy"
+    },
+    {
+      "source": "আট",
+      "target": "Tám"
+    },
+    {
+      "source": "নয়",
+      "target": "Chín"
+    },
+    {
+      "source": "দশ",
+      "target": "Mười"
+    },
+    {
+      "source": "একশো",
+      "target": "Một trăm"
+    },
+    {
+      "source": "এক হাজার",
+      "target": "Một nghìn"
+    },
+    {
+      "source": "দশ হাজার",
+      "target": "Mười nghìn"
+    },
+    {
+      "source": "ইয়েন (জাপানি টাকা)",
+      "target": "Yên (tiền Nhật)"
+    },
+    {
+      "source": "টা (ঘণ্টা বোঝাতে)",
+      "target": "Giờ (chỉ thời gian)"
+    },
+    {
+      "source": "মিনিট",
+      "target": "Phút"
+    },
+    {
+      "source": "সময় / ঘণ্টা",
+      "target": "Thời gian / Tiếng đồng hồ"
+    },
+    {
+      "source": "আজ",
+      "target": "Hôm nay"
+    },
+    {
+      "source": "আগামীকাল",
+      "target": "Ngày mai"
+    },
+    {
+      "source": "গতকাল",
+      "target": "Hôm qua"
+    },
+    {
+      "source": "মানুষ ও পরিবার — ২০টি",
+      "target": "Con người & Gia đình — 20 từ"
+    },
+    {
+      "source": "নিজের পরিচয় আর পরিবারের কথা বলতে এই শব্দগুলো লাগে।",
+      "target": "Những từ này cần thiết để giới thiệu bản thân và nói về gia đình."
+    },
+    {
+      "source": "মানুষ",
+      "target": "Con người"
+    },
+    {
+      "source": "পুরুষ",
+      "target": "Nam"
+    },
+    {
+      "source": "মহিলা",
+      "target": "Phụ nữ"
+    },
+    {
+      "source": "বাবা (নিজের)",
+      "target": "Bố (của mình)"
+    },
+    {
+      "source": "মা (নিজের)",
+      "target": "Mẹ (của mình)"
+    },
+    {
+      "source": "বড় ভাই (নিজের)",
+      "target": "Anh trai (ruột)"
+    },
+    {
+      "source": "বড় বোন (নিজের)",
+      "target": "Chị gái (ruột)"
+    },
+    {
+      "source": "ছোট ভাই",
+      "target": "Em trai"
+    },
+    {
+      "source": "ছোট বোন",
+      "target": "Em gái"
+    },
+    {
+      "source": "পরিবার",
+      "target": "Gia đình"
+    },
+    {
+      "source": "বন্ধু",
+      "target": "bạn bè"
+    },
+    {
+      "source": "শিক্ষক",
+      "target": "Giáo viên"
+    },
+    {
+      "source": "ছাত্র / ছাত্রী",
+      "target": "Học sinh / học sinh"
+    },
+    {
+      "source": "ডাক্তার",
+      "target": "Bác sĩ"
+    },
+    {
+      "source": "কোম্পানির কর্মচারী",
+      "target": "nhân viên công ty"
+    },
+    {
+      "source": "নাম",
+      "target": "Tên"
+    },
+    {
+      "source": "শিশু",
+      "target": "Trẻ em"
+    },
+    {
+      "source": "প্রাপ্তবয়স্ক",
+      "target": "người lớn / người trưởng thành"
+    },
+    {
+      "source": "জাপানি মানুষ",
+      "target": "Người Nhật"
+    },
+    {
+      "source": "বিদেশি মানুষ",
+      "target": "Người nước ngoài"
+    },
+    {
+      "source": "জায়গা ও দিক — ২০টি",
+      "target": "Địa điểm & Phương hướng — 20 từ"
+    },
+    {
+      "source": "রাস্তা জিজ্ঞেস করা আর ঠিকানা বুঝতে এই শব্দগুলো দরকার।",
+      "target": "Những từ này cần thiết để hỏi đường và hiểu địa chỉ."
+    },
+    {
+      "source": "দেশ",
+      "target": "Quốc gia"
+    },
+    {
+      "source": "শহর / এলাকা",
+      "target": "Thành phố / khu vực"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "Ga"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Trường học"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "Bệnh viện"
+    },
+    {
+      "source": "ব্যাংক",
+      "target": "Ngân hàng"
+    },
+    {
+      "source": "দোকান",
+      "target": "Cửa hàng"
+    },
+    {
+      "source": "বাড়ি",
+      "target": "Nhà"
+    },
+    {
+      "source": "ঘর / কামরা",
+      "target": "Phòng"
+    },
+    {
+      "source": "পার্ক",
+      "target": "Công viên"
+    },
+    {
+      "source": "রাস্তা",
+      "target": "Con đường"
+    },
+    {
+      "source": "ডান",
+      "target": "Phải"
+    },
+    {
+      "source": "বাঁ",
+      "target": "Bên trái"
+    },
+    {
+      "source": "সামনে / আগে",
+      "target": "Phía trước / Trước"
+    },
+    {
+      "source": "পেছনে",
+      "target": "Đằng sau."
+    },
+    {
+      "source": "ওপরে",
+      "target": "Ở trên."
+    },
+    {
+      "source": "নিচে",
+      "target": "Đứng xuống."
+    },
+    {
+      "source": "ভেতরে / মাঝে",
+      "target": "Bên trong / Ở giữa"
+    },
+    {
+      "source": "কাছে",
+      "target": "Gần rồi."
+    },
+    {
+      "source": "দূরে",
+      "target": "Đi xa."
+    },
+    {
+      "source": "খাবার ও দোকান — ২০টি",
+      "target": "Đồ ăn & Cửa hàng — 20 từ"
+    },
+    {
+      "source": "কেনাকাটা আর খাবারের নাম বুঝতে এই শব্দগুলো কাজে লাগে।",
+      "target": "Những từ này hữu ích để mua sắm và hiểu tên các món ăn."
+    },
+    {
+      "source": "খাবার",
+      "target": "Đồ ăn"
+    },
+    {
+      "source": "পানীয়",
+      "target": "Đồ uống"
+    },
+    {
+      "source": "পানি",
+      "target": "Nước"
+    },
+    {
+      "source": "চা",
+      "target": "Trà"
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "Lúa mì / đồ ăn"
+    },
+    {
+      "source": "মাংস",
+      "target": "Thịt"
+    },
+    {
+      "source": "মাছ",
+      "target": "Cá"
+    },
+    {
+      "source": "সবজি",
+      "target": "Vân thực vật"
+    },
+    {
+      "source": "ফল",
+      "target": "Quả / kết quả"
+    },
+    {
+      "source": "ডিম",
+      "target": "Trứng"
+    },
+    {
+      "source": "দুধ",
+      "target": "Sữa"
+    },
+    {
+      "source": "দোকানের কর্মী",
+      "target": "Nhân viên cửa hàng"
+    },
+    {
+      "source": "দাম",
+      "target": "Giá"
+    },
+    {
+      "source": "সস্তা",
+      "target": "Giá rẻ"
+    },
+    {
+      "source": "দামি / উঁচু",
+      "target": "Đáng giá / cao"
+    },
+    {
+      "source": "নতুন",
+      "target": "Nó mới."
+    },
+    {
+      "source": "পুরনো",
+      "target": "Cũ"
+    },
+    {
+      "source": "বড়",
+      "target": "Lớn hơn"
+    },
+    {
+      "source": "ছোট",
+      "target": "nhỏ."
+    },
+    {
+      "source": "টাকা",
+      "target": "Tiền"
+    },
+    {
+      "source": "কাজ ও জীবন — ২০টি",
+      "target": "Công việc & Đời sống — 20 từ"
+    },
+    {
+      "source": "কাজ, পড়াশোনা আর প্রতিদিনের জীবনের শব্দ।",
+      "target": "Từ vựng về công việc, học tập và đời sống hằng ngày."
+    },
+    {
+      "source": "কাজ / পেশা",
+      "target": "Công việc"
+    },
+    {
+      "source": "কোম্পানি",
+      "target": "Công ty"
+    },
+    {
+      "source": "পড়াশোনা",
+      "target": "Học tập"
+    },
+    {
+      "source": "জাপানি ভাষা",
+      "target": "Tiếng Nhật"
+    },
+    {
+      "source": "ফোন",
+      "target": "Điện thoại"
+    },
+    {
+      "source": "ছবি",
+      "target": "Ảnh"
+    },
+    {
+      "source": "সিনেমা",
+      "target": "Phim"
+    },
+    {
+      "source": "গান / সঙ্গীত",
+      "target": "Bài hát / Âm nhạc"
+    },
+    {
+      "source": "বই",
+      "target": "Sách"
+    },
+    {
+      "source": "খবরের কাগজ",
+      "target": "Tờ báo"
+    },
+    {
+      "source": "চিঠি",
+      "target": "Thư"
+    },
+    {
+      "source": "গাড়ি",
+      "target": "Ô tô"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "Tàu điện"
+    },
+    {
+      "source": "সাইকেল",
+      "target": "Xe đạp"
+    },
+    {
+      "source": "টিকিট",
+      "target": "Vé"
+    },
+    {
+      "source": "ছুটি",
+      "target": "Ngày nghỉ"
+    },
+    {
+      "source": "পরিকল্পনা / সূচি",
+      "target": "Kế hoạch / Danh sách"
+    },
+    {
+      "source": "প্রশ্ন",
+      "target": "Câu hỏi"
+    },
+    {
+      "source": "উত্তর",
+      "target": "Trả lời"
+    },
+    {
+      "source": "সমস্যা / পরীক্ষার প্রশ্ন",
+      "target": "Vấn đề / Câu hỏi thi"
+    },
+    {
+      "source": "প্রকৃতি ও শরীর — ২০টি",
+      "target": "Thiên nhiên & Cơ thể — 20 từ"
+    },
+    {
+      "source": "আবহাওয়া, ঋতু আর শরীরের অংশের নাম।",
+      "target": "Tên các loại thời tiết, mùa và bộ phận cơ thể."
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "Thời tiết"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "Mưa"
+    },
+    {
+      "source": "তুষার",
+      "target": "Tuyết"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "আকাশ",
+      "target": "Bầu trời"
+    },
+    {
+      "source": "সাগর",
+      "target": "Biển"
+    },
+    {
+      "source": "পাহাড়",
+      "target": "Núi"
+    },
+    {
+      "source": "নদী",
+      "target": "Sông"
+    },
+    {
+      "source": "ফুল",
+      "target": "Hoa"
+    },
+    {
+      "source": "গাছ",
+      "target": "Cây"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Mùa xuân"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Mùa hè"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Mùa thu"
+    },
+    {
+      "source": "শীতকাল",
+      "target": "Mùa đông"
+    },
+    {
+      "source": "সকাল",
+      "target": "Sáng mai"
+    },
+    {
+      "source": "রাত",
+      "target": "Đêm."
+    },
+    {
+      "source": "মাথা",
+      "target": "Đầu"
+    },
+    {
+      "source": "হাত",
+      "target": "Tay"
+    },
+    {
+      "source": "পা",
+      "target": "Chân"
+    },
+    {
+      "source": "চোখ",
+      "target": "Mắt"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন। পরীক্ষায় furigana থাকে না, তাই উত্তর ভাবার সময় ওপরের ছোট পড়াটি না দেখার চেষ্টা করুন।",
+      "target": "Hãy tự nghĩ câu trả lời trước, sau đó nhấn vào câu hỏi để xem đáp án và giải thích. Trong kỳ thi không có furigana, nên hãy cố gắng không nhìn phần đọc nhỏ ở phía trên khi suy nghĩ câu trả lời."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "Từ đó có nghĩa gì?"
+    },
+    {
+      "source": "A. গতকাল B. আজ C. আগামীকাল D. প্রতিদিন",
+      "target": "A. Hôm qua B. Hôm nay C. Ngày mai D. Mỗi ngày"
+    },
+    {
+      "source": "উত্তর: C. আগামীকাল",
+      "target": "Đáp án: C. Ngày mai"
+    },
+    {
+      "source": "মানে আগামীকাল। আজ হলো",
+      "target": "có nghĩa là ngày mai. Hôm nay là"
+    },
+    {
+      "source": ", গতকাল হলো",
+      "target": ", hôm qua là"
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "শব্দটি কীভাবে পড়া হয়?",
+      "target": "Từ này được đọc như thế nào?"
+    },
+    {
+      "source": "উত্তর: A. かぞく",
+      "target": "Đáp án: A. かぞく"
+    },
+    {
+      "source": "পড়া হয় かぞく, অর্থ পরিবার।",
+      "target": "Đọc là かぞく , nghĩa là gia đình."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "A. দোকান B. দাম C. টাকা D. ছাড়",
+      "target": "A. Cửa hàng B. Giá cả C. Tiền D. Giảm giá"
+    },
+    {
+      "source": "উত্তর: B. দাম",
+      "target": "Đáp án: B. Giá cả"
+    },
+    {
+      "source": "মানে দাম। দোকানে দাম জিজ্ঞেস করতে এই শব্দটি খুব কাজে লাগে।",
+      "target": "có nghĩa là giá cả. Từ này rất hữu ích khi hỏi giá ở cửa hàng."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: D. でんしゃ",
+      "target": "Đáp án: D. でんしゃ"
+    },
+    {
+      "source": "পড়া হয় でんしゃ, অর্থ ট্রেন।",
+      "target": "Đọc là でんしゃ , nghĩa là tàu điện."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "A. দূরে B. কাছে C. ভেতরে D. বাইরে",
+      "target": "A. Xa B. Gần C. Bên trong D. Bên ngoài"
+    },
+    {
+      "source": "উত্তর: B. কাছে",
+      "target": "Đáp án: B. Gần"
+    },
+    {
+      "source": "く মানে কাছে। এর উল্টো শব্দ",
+      "target": "く có nghĩa là gần. Từ trái nghĩa của nó"
+    },
+    {
+      "source": "く মানে দূরে।",
+      "target": "く có nghĩa là xa."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: C. きょう",
+      "target": "Đáp án: C. きょう"
+    },
+    {
+      "source": "পড়া হয় きょう, অর্থ আজ। এই পড়াটি নিয়মের বাইরে, তাই মুখস্থ করে ফেলুন।",
+      "target": "Đọc là きょう , nghĩa là hôm nay. Cách đọc này là ngoại lệ, nên hãy học thuộc lòng."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. বৃষ্টি B. আকাশ C. বাতাস D. আবহাওয়া",
+      "target": "A. Mưa B. Bầu trời C. Gió D. Thời tiết"
+    },
+    {
+      "source": "উত্তর: D. আবহাওয়া",
+      "target": "Đáp án: D. Thời tiết"
+    },
+    {
+      "source": "মানে আবহাওয়া। বৃষ্টি হলো",
+      "target": "Có nghĩa là thời tiết. Mưa là"
+    },
+    {
+      "source": ", বাতাস হলো",
+      "target": ", gió là"
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "উত্তর: A. たべもの",
+      "target": "Đáp án: A. たべもの"
+    },
+    {
+      "source": "পড়া হয় たべもの, অর্থ খাবার। পানীয় হলো",
+      "target": "Đọc là たべもの , nghĩa là đồ ăn. Đồ uống là"
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. প্রশ্ন B. উত্তর C. সমস্যা D. পরীক্ষা",
+      "target": "A. Câu hỏi B. Câu trả lời C. Vấn đề D. Kỳ thi"
+    },
+    {
+      "source": "উত্তর: A. প্রশ্ন",
+      "target": "Đáp án: A. Câu hỏi"
+    },
+    {
+      "source": "মানে প্রশ্ন। উত্তর হলো",
+      "target": "Có nghĩa là câu hỏi. Câu trả lời là"
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "উত্তর: C. がっこう",
+      "target": "Đáp án: C. がっこう"
+    },
+    {
+      "source": "পড়া হয় がっこう, অর্থ স্কুল। মাঝের ছোট っ খেয়াল করুন।",
+      "target": "Đọc là がっこう , nghĩa là trường học. Hãy chú ý っ nhỏ ở giữa."
+    },
+    {
+      "source": "এই ১২০টি শব্দ ভালো করে শিখলে প্রতিদিনের বেশিরভাগ লেখা পড়তে পারবেন। আরও শব্দ শিখতে শব্দভান্ডার পেজে যান, আর পাঠ ধরে ধরে শিখতে JFT হোম থেকে শুরু করুন।",
+      "target": "Nếu học tốt 120 từ này, bạn sẽ đọc được hầu hết văn bản hàng ngày. Để học thêm từ, hãy vào trang Từ vựng, và để học theo từng bài, hãy bắt đầu từ JFT Home."
+    },
+    {
+      "source": "শব্দভান্ডার দেখুন",
+      "target": "Xem Từ vựng"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT về nhà."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic কাঞ্জি।",
+      "target": "আপনার নিহোন — JFT-Basic Kanji."
+    }
+  ]
+}

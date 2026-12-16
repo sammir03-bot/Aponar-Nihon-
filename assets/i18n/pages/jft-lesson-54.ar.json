@@ -3,7 +3,7 @@
   "targetLanguage": "ar",
   "page": "jft-lesson-54",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (330 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (524 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (451 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (462 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (215 strings), Groq openai/gpt-oss-120b (25 strings), NVIDIA NIM z-ai/glm-5.3-flash (15 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -216,7 +216,7 @@
     },
     {
       "source": "সাক্ষাৎকার",
-      "target": "مقابلة شخصية"
+      "target": "مقابلة"
     },
     {
       "source": "আত্মপরিচয়",
@@ -292,7 +292,7 @@
     },
     {
       "source": "পছন্দ",
-      "target": "مفضل"
+      "target": "الإعجاب / المفضل"
     },
     {
       "source": "দক্ষ / ভালো পারেন",
@@ -320,7 +320,7 @@
     },
     {
       "source": "আত্মবিশ্বাস",
-      "target": "الثقة بالنفس"
+      "target": "ثقة بالنفس"
     },
     {
       "source": "নার্ভাস হওয়া",
@@ -563,8 +563,32 @@
       "target": "جملة صادقة تُقال في نهاية المقابلة."
     },
     {
-      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। Mock section এখনো তৈরি হচ্ছে, তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না; তৈরি হলে JFT হোম থেকেই পাবেন।",
-      "target": "بهذا الدرس، انتهت دروس JFT الـ 54. الحقيقة هي أن القراءة مرة واحدة لا تجعلك جاهزاً للامتحان — الآن راجع الدروس السابقة، تدرب على نطق الكلمات والجمل بصوت عالٍ، ومارس التدريب التجريبي مع تحديد الوقت. قسم Mock لا يزال قيد الإنشاء، لذا لا يوجد رابط وهمي هنا؛ عندما يصبح جاهزاً، ستحصل عليه من الصفحة الرئيسية JFT."
+      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। এবার",
+      "target": "ب هذا الدرس، تنتهي 54 درسًا من JFT. الحقيقة هي أن القراءة مرة واحدة لا تجعلك جاهزًا للامتحان — الآن راجع الدروس السابقة، تدرب على نطق الكلمات والجمل، وتدرب على الاختبار التجريبي مع مراعاة الوقت. الآن"
+    },
+    {
+      "source": "মক টেস্টে",
+      "target": "في الاختبار التجريبي"
+    },
+    {
+      "source": "নিজেকে যাচাই করুন, সঙ্গে",
+      "target": "تحقق من نفسك، مع"
+    },
+    {
+      "source": "শব্দভান্ডার",
+      "target": "المفردات"
+    },
+    {
+      "source": "ও",
+      "target": "و"
+    },
+    {
+      "source": "কাঞ্জি",
+      "target": "كانجي"
+    },
+    {
+      "source": "অংশ দুটোও দেখে নিন।",
+      "target": "راجع الجزأين معًا."
     },
     {
       "source": "আগের পাঠ: Lesson 53",

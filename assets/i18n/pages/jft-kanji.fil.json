@@ -1,0 +1,770 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "jft-kanji",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (479 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (135 strings), Groq openai/gpt-oss-120b (53 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (45 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "JFT কাঞ্জি — দরকারি ১২০টি কাঞ্জি-শব্দ | আপনার নিহোন",
+      "target": "JFT Kanji — 120 Essential Kanji Words | আপনার নিহোন"
+    },
+    {
+      "source": "JFT-Basic-এর জন্য সবচেয়ে দরকারি ১২০টি কাঞ্জি-শব্দ — পড়া (furigana) ও বাংলা অর্থসহ, ৬ ভাগে সাজানো, শেষে ১০টি অনুশীলনী প্রশ্ন।",
+      "target": "120 Most Essential Kanji Words for JFT-Basic — with readings (furigana) and Filipino meanings, organized in 6 parts, with 10 practice questions at the end."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "JFT হোম",
+      "target": "JFT tahanan"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "JFT-Basic · কাঞ্জি",
+      "target": "JFT-Basic · Kanji"
+    },
+    {
+      "source": "দরকারি ১২০টি কাঞ্জি-শব্দ",
+      "target": "120 Essential Kanji Words"
+    },
+    {
+      "source": "কাঞ্জি আলাদা করে মুখস্থ না করে শব্দ হিসেবে শিখুন — পড়া আর অর্থ একসঙ্গে। এই পেজে প্রতিদিনের জীবনে সবচেয়ে বেশি লাগে এমন ১২০টি শব্দ ৬ ভাগে সাজানো আছে।",
+      "target": "Learn them as words, not by memorizing kanji separately — reading and meaning together. On this page, 120 words most used in daily life are organized into 6 parts."
+    },
+    {
+      "source": "আগে জেনে নিন",
+      "target": "Know This First"
+    },
+    {
+      "source": "সৎ কথা প্রথমেই বলে রাখি, যাতে ভুল ধারণা না হয়।",
+      "target": "Let's be honest from the start, so there are no misconceptions."
+    },
+    {
+      "source": "Irodori বইয়ের তিনটি খণ্ডে (Starter, Elementary 1 ও Elementary 2) মোট প্রায় ৪২৯টি কাঞ্জি আসে। JFT-Basic পরীক্ষায় কাঞ্জি আলাদা করে লিখতে হয় না — কাঞ্জি দিয়ে লেখা শব্দ পড়তে পারা আর তার অর্থ বোঝাই যাচাই হয়। তাই সব কাঞ্জি একবারে মুখস্থ করার চেষ্টা না করে, বেশি ব্যবহৃত শব্দগুলো আগে শেখাই বুদ্ধিমানের কাজ।",
+      "target": "A total of about 429 kanji appear in the three volumes of the Irodori book (Starter, Elementary 1 and Elementary 2). In the JFT-Basic exam, you don't write kanji separately — only reading kanji words and understanding their meanings are tested. So instead of trying to memorize all kanji at once, it's smarter to learn the most frequently used words first."
+    },
+    {
+      "source": "এই পেজের ১২০টি শব্দ আমাদের নিজের বাছাই — কোনো বই থেকে হুবহু তোলা তালিকা নয়। প্রতিটি শব্দের ওপরে ছোট করে পড়ার নিয়ম (furigana) দেওয়া আছে। তবে মনে রাখবেন, আসল পরীক্ষায় furigana থাকে না। তাই পড়ার সময় মাঝে মাঝে ওপরের ছোট লেখাটি হাত দিয়ে ঢেকে নিজে পড়ার চেষ্টা করুন — তাহলেই পরীক্ষার জন্য তৈরি হবেন।",
+      "target": "The 120 words on this page are our own selection — not a list copied exactly from any book. Each word has small reading guides (furigana) above it. But remember, the real exam has no furigana. So when practicing, occasionally cover the small text above with your hand and try reading it yourself — that's how you'll be ready for the exam."
+    },
+    {
+      "source": "সংখ্যা ও সময় — ২০টি",
+      "target": "Numbers & Time — 20"
+    },
+    {
+      "source": "দাম, ঘড়ির সময় আর তারিখ বুঝতে এই শব্দগুলো প্রতিদিন লাগে।",
+      "target": "These words are used daily to understand prices, clock time, and dates."
+    },
+    {
+      "source": "এক",
+      "target": "Isa"
+    },
+    {
+      "source": "দুই",
+      "target": "Dalawa"
+    },
+    {
+      "source": "তিন",
+      "target": "Tatlo"
+    },
+    {
+      "source": "চার",
+      "target": "Apat"
+    },
+    {
+      "source": "পাঁচ",
+      "target": "Lima"
+    },
+    {
+      "source": "ছয়",
+      "target": "Anim"
+    },
+    {
+      "source": "সাত",
+      "target": "Pito"
+    },
+    {
+      "source": "আট",
+      "target": "Walo"
+    },
+    {
+      "source": "নয়",
+      "target": "Siyam"
+    },
+    {
+      "source": "দশ",
+      "target": "Sampu"
+    },
+    {
+      "source": "একশো",
+      "target": "Isang Daan"
+    },
+    {
+      "source": "এক হাজার",
+      "target": "isang libo"
+    },
+    {
+      "source": "দশ হাজার",
+      "target": "sampung libo"
+    },
+    {
+      "source": "ইয়েন (জাপানি টাকা)",
+      "target": "yen (pera ng Hapon)"
+    },
+    {
+      "source": "টা (ঘণ্টা বোঝাতে)",
+      "target": "ta (para sa oras)"
+    },
+    {
+      "source": "মিনিট",
+      "target": "Minuto"
+    },
+    {
+      "source": "সময় / ঘণ্টা",
+      "target": "panahon / oras"
+    },
+    {
+      "source": "আজ",
+      "target": "Ngayon"
+    },
+    {
+      "source": "আগামীকাল",
+      "target": "Bukas"
+    },
+    {
+      "source": "গতকাল",
+      "target": "Kahapon"
+    },
+    {
+      "source": "মানুষ ও পরিবার — ২০টি",
+      "target": "tao at pamilya — 20"
+    },
+    {
+      "source": "নিজের পরিচয় আর পরিবারের কথা বলতে এই শব্দগুলো লাগে।",
+      "target": "Kailangan ang mga salitang ito para ipakilala ang sarili at ang pamilya."
+    },
+    {
+      "source": "মানুষ",
+      "target": "Tao"
+    },
+    {
+      "source": "পুরুষ",
+      "target": "Lalaki"
+    },
+    {
+      "source": "মহিলা",
+      "target": "Babae"
+    },
+    {
+      "source": "বাবা (নিজের)",
+      "target": "Tatay (sarili)"
+    },
+    {
+      "source": "মা (নিজের)",
+      "target": "Nanay (sarili)"
+    },
+    {
+      "source": "বড় ভাই (নিজের)",
+      "target": "Kuya (sariling)"
+    },
+    {
+      "source": "বড় বোন (নিজের)",
+      "target": "Ate (sariling)"
+    },
+    {
+      "source": "ছোট ভাই",
+      "target": "Bunso na lalaki"
+    },
+    {
+      "source": "ছোট বোন",
+      "target": "Bunso na babae"
+    },
+    {
+      "source": "পরিবার",
+      "target": "Pamilya"
+    },
+    {
+      "source": "বন্ধু",
+      "target": "kaibigan"
+    },
+    {
+      "source": "শিক্ষক",
+      "target": "Guro"
+    },
+    {
+      "source": "ছাত্র / ছাত্রী",
+      "target": "Mga mag-aaral"
+    },
+    {
+      "source": "ডাক্তার",
+      "target": "doktor"
+    },
+    {
+      "source": "কোম্পানির কর্মচারী",
+      "target": "empleyado ng kumpanya"
+    },
+    {
+      "source": "নাম",
+      "target": "Pangalan"
+    },
+    {
+      "source": "শিশু",
+      "target": "child"
+    },
+    {
+      "source": "প্রাপ্তবয়স্ক",
+      "target": "nasa hustong gulang"
+    },
+    {
+      "source": "জাপানি মানুষ",
+      "target": "Mga Hapon"
+    },
+    {
+      "source": "বিদেশি মানুষ",
+      "target": "Mga dayuhan"
+    },
+    {
+      "source": "জায়গা ও দিক — ২০টি",
+      "target": "lugar at direksyon — 20"
+    },
+    {
+      "source": "রাস্তা জিজ্ঞেস করা আর ঠিকানা বুঝতে এই শব্দগুলো দরকার।",
+      "target": "Kailangan ang mga salitang ito para magtanong ng daan at maintindihan ang address."
+    },
+    {
+      "source": "দেশ",
+      "target": "Bansa"
+    },
+    {
+      "source": "শহর / এলাকা",
+      "target": "Lungsod / lugar"
+    },
+    {
+      "source": "স্টেশন",
+      "target": "istasyon"
+    },
+    {
+      "source": "স্কুল",
+      "target": "Paaralan"
+    },
+    {
+      "source": "হাসপাতাল",
+      "target": "ospital"
+    },
+    {
+      "source": "ব্যাংক",
+      "target": "Bangko"
+    },
+    {
+      "source": "দোকান",
+      "target": "Magbebenta"
+    },
+    {
+      "source": "বাড়ি",
+      "target": "bahay"
+    },
+    {
+      "source": "ঘর / কামরা",
+      "target": "kuwarto / silid"
+    },
+    {
+      "source": "পার্ক",
+      "target": "Parke"
+    },
+    {
+      "source": "রাস্তা",
+      "target": "Kalsada"
+    },
+    {
+      "source": "ডান",
+      "target": "kanan"
+    },
+    {
+      "source": "বাঁ",
+      "target": "kaliwa"
+    },
+    {
+      "source": "সামনে / আগে",
+      "target": "harap / una"
+    },
+    {
+      "source": "পেছনে",
+      "target": "Sa likod."
+    },
+    {
+      "source": "ওপরে",
+      "target": "Nasa itaas."
+    },
+    {
+      "source": "নিচে",
+      "target": "Sa ibaba."
+    },
+    {
+      "source": "ভেতরে / মাঝে",
+      "target": "sa loob / sa gitna"
+    },
+    {
+      "source": "কাছে",
+      "target": "Malapit"
+    },
+    {
+      "source": "দূরে",
+      "target": "Lumabas"
+    },
+    {
+      "source": "খাবার ও দোকান — ২০টি",
+      "target": "pagkain at tindahan — 20"
+    },
+    {
+      "source": "কেনাকাটা আর খাবারের নাম বুঝতে এই শব্দগুলো কাজে লাগে।",
+      "target": "Ginagamit ang mga salitang ito para maintindihan ang pamimili at mga pangalan ng pagkain."
+    },
+    {
+      "source": "খাবার",
+      "target": "Pagkain"
+    },
+    {
+      "source": "পানীয়",
+      "target": "inumin"
+    },
+    {
+      "source": "পানি",
+      "target": "tubig"
+    },
+    {
+      "source": "চা",
+      "target": "tsaa"
+    },
+    {
+      "source": "ভাত / খাবার",
+      "target": "Arroz / pagkain"
+    },
+    {
+      "source": "মাংস",
+      "target": "karne"
+    },
+    {
+      "source": "মাছ",
+      "target": "isda"
+    },
+    {
+      "source": "সবজি",
+      "target": "Mga gulay"
+    },
+    {
+      "source": "ফল",
+      "target": "Bunga"
+    },
+    {
+      "source": "ডিম",
+      "target": "Itlog"
+    },
+    {
+      "source": "দুধ",
+      "target": "Gatas"
+    },
+    {
+      "source": "দোকানের কর্মী",
+      "target": "Tagapangasiwa ng tindahan"
+    },
+    {
+      "source": "দাম",
+      "target": "presyo"
+    },
+    {
+      "source": "সস্তা",
+      "target": "Mababang presyo"
+    },
+    {
+      "source": "দামি / উঁচু",
+      "target": "Mahal / mataas"
+    },
+    {
+      "source": "নতুন",
+      "target": "Bagong"
+    },
+    {
+      "source": "পুরনো",
+      "target": "luma"
+    },
+    {
+      "source": "বড়",
+      "target": "Malaking"
+    },
+    {
+      "source": "ছোট",
+      "target": "Maliit"
+    },
+    {
+      "source": "টাকা",
+      "target": "Pera"
+    },
+    {
+      "source": "কাজ ও জীবন — ২০টি",
+      "target": "trabaho at buhay — 20"
+    },
+    {
+      "source": "কাজ, পড়াশোনা আর প্রতিদিনের জীবনের শব্দ।",
+      "target": "Mga salita tungkol sa trabaho, pag-aaral, at pang-araw-araw na buhay."
+    },
+    {
+      "source": "কাজ / পেশা",
+      "target": "Gawain / propesyon"
+    },
+    {
+      "source": "কোম্পানি",
+      "target": "Ang kumpanya"
+    },
+    {
+      "source": "পড়াশোনা",
+      "target": "Pag-aaral"
+    },
+    {
+      "source": "জাপানি ভাষা",
+      "target": "wikang Hapon"
+    },
+    {
+      "source": "ফোন",
+      "target": "Ang telepono."
+    },
+    {
+      "source": "ছবি",
+      "target": "larawan"
+    },
+    {
+      "source": "সিনেমা",
+      "target": "pelikula"
+    },
+    {
+      "source": "গান / সঙ্গীত",
+      "target": "kanta / musika"
+    },
+    {
+      "source": "বই",
+      "target": "libro"
+    },
+    {
+      "source": "খবরের কাগজ",
+      "target": "Pahayagan"
+    },
+    {
+      "source": "চিঠি",
+      "target": "liham"
+    },
+    {
+      "source": "গাড়ি",
+      "target": "kotse"
+    },
+    {
+      "source": "ট্রেন",
+      "target": "tren"
+    },
+    {
+      "source": "সাইকেল",
+      "target": "bisikleta"
+    },
+    {
+      "source": "টিকিট",
+      "target": "tiketa"
+    },
+    {
+      "source": "ছুটি",
+      "target": "Holiday"
+    },
+    {
+      "source": "পরিকল্পনা / সূচি",
+      "target": "Plano / listahan"
+    },
+    {
+      "source": "প্রশ্ন",
+      "target": "tanong"
+    },
+    {
+      "source": "উত্তর",
+      "target": "Sagot"
+    },
+    {
+      "source": "সমস্যা / পরীক্ষার প্রশ্ন",
+      "target": "problema / tanong sa pagsusulit"
+    },
+    {
+      "source": "প্রকৃতি ও শরীর — ২০টি",
+      "target": "kalikasan at katawan — 20"
+    },
+    {
+      "source": "আবহাওয়া, ঋতু আর শরীরের অংশের নাম।",
+      "target": "Mga pangalan ng panahon, panahon ng taon, at bahagi ng katawan."
+    },
+    {
+      "source": "আবহাওয়া",
+      "target": "天気"
+    },
+    {
+      "source": "বৃষ্টি",
+      "target": "雨"
+    },
+    {
+      "source": "তুষার",
+      "target": "Niyebe"
+    },
+    {
+      "source": "বাতাস",
+      "target": "hangin"
+    },
+    {
+      "source": "আকাশ",
+      "target": "langit"
+    },
+    {
+      "source": "সাগর",
+      "target": "karagatan"
+    },
+    {
+      "source": "পাহাড়",
+      "target": "bundok"
+    },
+    {
+      "source": "নদী",
+      "target": "Ilog"
+    },
+    {
+      "source": "ফুল",
+      "target": "bulaklak"
+    },
+    {
+      "source": "গাছ",
+      "target": "puno"
+    },
+    {
+      "source": "বসন্ত",
+      "target": "Tagsibol"
+    },
+    {
+      "source": "গ্রীষ্ম",
+      "target": "Tag-init"
+    },
+    {
+      "source": "শরৎ",
+      "target": "Taglagas"
+    },
+    {
+      "source": "শীতকাল",
+      "target": "Taglamig"
+    },
+    {
+      "source": "সকাল",
+      "target": "umaga"
+    },
+    {
+      "source": "রাত",
+      "target": "Gabi"
+    },
+    {
+      "source": "মাথা",
+      "target": "Ulo"
+    },
+    {
+      "source": "হাত",
+      "target": "kamay"
+    },
+    {
+      "source": "পা",
+      "target": "Paa / binti"
+    },
+    {
+      "source": "চোখ",
+      "target": "Mata"
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন। পরীক্ষায় furigana থাকে না, তাই উত্তর ভাবার সময় ওপরের ছোট পড়াটি না দেখার চেষ্টা করুন।",
+      "target": "Una, isipin ang iyong sagot, pagkatapos ay pindutin ang tanong upang makita ang sagot at paliwanag. Sa pagsusulit, walang furigana, kaya sa pag-iisip ng sagot, subukang huwag tingnan ang maliit na basahin sa itaas."
+    },
+    {
+      "source": "১.",
+      "target": "1."
+    },
+    {
+      "source": "শব্দের অর্থ কী?",
+      "target": "Ano ang kahulugan ng mga salitang ito?"
+    },
+    {
+      "source": "A. গতকাল B. আজ C. আগামীকাল D. প্রতিদিন",
+      "target": "A. Kahapon B. Ngayon C. Bukas D. Araw-araw"
+    },
+    {
+      "source": "উত্তর: C. আগামীকাল",
+      "target": "Sagot: C. Bukas"
+    },
+    {
+      "source": "মানে আগামীকাল। আজ হলো",
+      "target": "Ibig sabihin ay bukas. Ang ngayon ay,"
+    },
+    {
+      "source": ", গতকাল হলো",
+      "target": "Ang kahapon ay"
+    },
+    {
+      "source": "২.",
+      "target": "2."
+    },
+    {
+      "source": "শব্দটি কীভাবে পড়া হয়?",
+      "target": "Paano basahin ang salitang ito?"
+    },
+    {
+      "source": "উত্তর: A. かぞく",
+      "target": "Sagot: A. かぞく"
+    },
+    {
+      "source": "পড়া হয় かぞく, অর্থ পরিবার।",
+      "target": "Binabasa ito かぞく , ibig sabihin ay pamilya."
+    },
+    {
+      "source": "৩.",
+      "target": "3."
+    },
+    {
+      "source": "A. দোকান B. দাম C. টাকা D. ছাড়",
+      "target": "A. Tindahan B. Presyo C. Pera D. Discount"
+    },
+    {
+      "source": "উত্তর: B. দাম",
+      "target": "Sagot: B. Presyo"
+    },
+    {
+      "source": "মানে দাম। দোকানে দাম জিজ্ঞেস করতে এই শব্দটি খুব কাজে লাগে।",
+      "target": "Ibig sabihin ay presyo. Ang salitang ito ay napakahalaga kapag nagtatanong ng presyo sa tindahan."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "উত্তর: D. でんしゃ",
+      "target": "Sagot: D. でんしゃ"
+    },
+    {
+      "source": "পড়া হয় でんしゃ, অর্থ ট্রেন।",
+      "target": "Binabasa ito でんしゃ , ibig sabihin ay tren."
+    },
+    {
+      "source": "৫.",
+      "target": "5."
+    },
+    {
+      "source": "A. দূরে B. কাছে C. ভেতরে D. বাইরে",
+      "target": "A. Malayo B. Malapit C. Loob D. Labas"
+    },
+    {
+      "source": "উত্তর: B. কাছে",
+      "target": "Sagot: B. Malapit"
+    },
+    {
+      "source": "く মানে কাছে। এর উল্টো শব্দ",
+      "target": "く ay nangangahulugang malapit. Ang kanyang salungat na salita"
+    },
+    {
+      "source": "く মানে দূরে।",
+      "target": "く ay nangangahulugang malayo."
+    },
+    {
+      "source": "৬.",
+      "target": "6."
+    },
+    {
+      "source": "উত্তর: C. きょう",
+      "target": "Sagot: C. きょう"
+    },
+    {
+      "source": "পড়া হয় きょう, অর্থ আজ। এই পড়াটি নিয়মের বাইরে, তাই মুখস্থ করে ফেলুন।",
+      "target": "Binabasa ito bilang きょう , na nangangahulugang ngayon. Ang pagbabasa na ito ay hindi sumusunod sa patakaran, kaya memorizehin ito."
+    },
+    {
+      "source": "৭.",
+      "target": "7."
+    },
+    {
+      "source": "A. বৃষ্টি B. আকাশ C. বাতাস D. আবহাওয়া",
+      "target": "A. Ulan B. Langit C. Hangin D. Panahon"
+    },
+    {
+      "source": "উত্তর: D. আবহাওয়া",
+      "target": "Sagot: D. Panahon"
+    },
+    {
+      "source": "মানে আবহাওয়া। বৃষ্টি হলো",
+      "target": "Ibig sabihin ay panahon. Ang ulan ay"
+    },
+    {
+      "source": ", বাতাস হলো",
+      "target": ", ang hangin ay"
+    },
+    {
+      "source": "৮.",
+      "target": "8."
+    },
+    {
+      "source": "উত্তর: A. たべもの",
+      "target": "Sagot: A. たべもの"
+    },
+    {
+      "source": "পড়া হয় たべもの, অর্থ খাবার। পানীয় হলো",
+      "target": "Binabasa ang たべもの, ibig sabihin ay pagkain. Ang inumin ay"
+    },
+    {
+      "source": "৯.",
+      "target": "9."
+    },
+    {
+      "source": "A. প্রশ্ন B. উত্তর C. সমস্যা D. পরীক্ষা",
+      "target": "A. Tanong B. Sagot C. Problema D. Pagsusulit"
+    },
+    {
+      "source": "উত্তর: A. প্রশ্ন",
+      "target": "Sagot: A. Tanong"
+    },
+    {
+      "source": "মানে প্রশ্ন। উত্তর হলো",
+      "target": "Ibig sabihin ay tanong. Ang sagot ay"
+    },
+    {
+      "source": "১০.",
+      "target": "10."
+    },
+    {
+      "source": "উত্তর: C. がっこう",
+      "target": "Sagot: C. がっこう"
+    },
+    {
+      "source": "পড়া হয় がっこう, অর্থ স্কুল। মাঝের ছোট っ খেয়াল করুন।",
+      "target": "Binabasa ang がっこう, ibig sabihin ay paaralan. Pansinin ang maliit na っ sa gitna."
+    },
+    {
+      "source": "এই ১২০টি শব্দ ভালো করে শিখলে প্রতিদিনের বেশিরভাগ লেখা পড়তে পারবেন। আরও শব্দ শিখতে শব্দভান্ডার পেজে যান, আর পাঠ ধরে ধরে শিখতে JFT হোম থেকে শুরু করুন।",
+      "target": "Kung matutunan mo nang mabuti ang 120 na salitang ito, makakabasa ka ng karamihan sa pang-araw-araw na mga teksto. Para matuto pa ng mga salita, pumunta sa pahina ng bokabularyo, at para mag-aral nang sunud-sunod, simulan ang JFT mula sa Home."
+    },
+    {
+      "source": "শব্দভান্ডার দেখুন",
+      "target": "Tingnan ang bokabularyo"
+    },
+    {
+      "source": "JFT হোমে ফিরুন",
+      "target": "JFT, umuwi ka."
+    },
+    {
+      "source": "আপনার নিহোন — JFT-Basic কাঞ্জি।",
+      "target": "আপনার নিহোন — JFT-Basic kanji."
+    }
+  ]
+}

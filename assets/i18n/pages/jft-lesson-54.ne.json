@@ -3,7 +3,7 @@
   "targetLanguage": "ne",
   "page": "jft-lesson-54",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (333 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (950 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (22 strings)",
+  "generatedBy": "validated reuse from prior JFT packs (478 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (234 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -272,7 +272,7 @@
     },
     {
       "source": "স্কুল",
-      "target": "स्कुल"
+      "target": "विद्यालय"
     },
     {
       "source": "ছাত্র",
@@ -563,8 +563,32 @@
       "target": "साक्षात्कारको अन्त्यमा भन्ने जस्तो इमान्दार वाक्य।"
     },
     {
-      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। Mock section এখনো তৈরি হচ্ছে, তাই এখানে কোনো ভুয়া লিংক দেওয়া হচ্ছে না; তৈরি হলে JFT হোম থেকেই পাবেন।",
-      "target": "यो पाठसँगै JFT -को 54 वटा पाठ समाप्त भयो। सच्चाई यो हो, एकचोटि पढ्दै परीक्षाका लागि तयार हुन सकिँदैन — यसमाथि अगाडिको पाठहरू पुनरावृत्ति गर्नुहोस्, शब्द र वाक्यहरू मुखबाट भन्न अभ्यास गर्नुहोस्, र समय अनुसार mock अभ्यास गर्नुहोस्। Mock section अहिलै तयार हुदैछ, त्यसैले यहाँ कुनै नकली लिङ्क दिएको छैन; तयार भएसम्म JFT होमबाट नै पाउनुहुनेछ।"
+      "source": "এই পাঠ দিয়েই JFT-এর ৫৪টি পাঠ শেষ হলো। সত্যি কথা হলো, একবার পড়লেই পরীক্ষার জন্য তৈরি হওয়া যায় না — এবার আগের পাঠগুলো পুনরাবৃত্তি করুন, শব্দ আর বাক্যগুলো মুখে বলে অনুশীলন করুন, আর সময় ধরে mock অনুশীলন করুন। এবার",
+      "target": "यो पाठसँग JFT को ५४ पाठ सकियो। सच्चाई यो हो, एकचोटि पढ्दाले परीक्षाका लागि तयार हुन सकिँदैन — यसमाथि अगाडिका पाठहरू पुनरावृत्ति गर्नुहोस्, शब्द र वाक्यहरू मुखबाट भन्न अभ्यास गर्नुहोस्, र समय राखेर mock अभ्यास गर्नुहोस्। यसमाथि"
+    },
+    {
+      "source": "মক টেস্টে",
+      "target": "मक टेष्टमा"
+    },
+    {
+      "source": "নিজেকে যাচাই করুন, সঙ্গে",
+      "target": "आफ्नालाई जाँच गर्नुहोस्, सँग"
+    },
+    {
+      "source": "শব্দভান্ডার",
+      "target": "शब्दभण्डार"
+    },
+    {
+      "source": "ও",
+      "target": "ऊ"
+    },
+    {
+      "source": "কাঞ্জি",
+      "target": "कान्जी"
+    },
+    {
+      "source": "অংশ দুটোও দেখে নিন।",
+      "target": "दुवै भाग हेर्नुहोस्।"
     },
     {
       "source": "আগের পাঠ: Lesson 53",
