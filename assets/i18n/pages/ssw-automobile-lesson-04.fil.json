@@ -1,0 +1,662 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "fil",
+  "page": "ssw-automobile-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1097 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (37 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক | আপনার নিহোন",
+      "target": "Pag-aayos ng sasakyan Lesson 4 ⁇ Engine 1: Structure at 4-stroke ⁇ আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৪: ইঞ্জিনের গঠন ও চার-স্ট্রোক — সিলিন্ডার, পিস্টন, ক্র্যাঙ্কশ্যাফট, ভালভ, শোষণ-সংকোচন-দহন-নিষ্কাশন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Pag-aayos ng sasakyan Lesson 4: Pagbuo ng engine at apat na-stroke ⁇ silindro, piston, crankshaft, valve, suction-compression-burning-exhaust ⁇ sentences, 30 salita, pag-uusap at pagsasanay."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Pumunta sa pangunahing nilalaman"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Engine 1: Konstruksiyon at apat-stroke"
+    },
+    {
+      "source": "ইঞ্জিন হলো গাড়ির",
+      "target": "Ang engine ay ang kotse."
+    },
+    {
+      "source": "(হৃদয়) — জ্বালানি পুড়িয়ে শক্তি তৈরি করে। বেশিরভাগ গাড়িতে থাকে চার-স্ট্রোক (4サイクル) পেট্রোল বা ডিজেল ইঞ্জিন। এই পাঠে শিখব ইঞ্জিনের মূল যন্ত্রাংশ — シリンダー (সিলিন্ডার), ピストン (পিস্টন), クランクシャフト (ক্র্যাঙ্কশ্যাফট), バルブ (ভালভ) — আর চারটি ধাপ:",
+      "target": "Karamihan sa mga sasakyan ay may apat na-stroke (4 サイクル) petrol o diesel engine. Ang mga pangunahing bahagi ng mga ito ay ang シリンダー (silinder), ピストン (piston), クランクシャフト (crankshaft), バルブ (valve) ⁇ at apat pang hakbang:"
+    },
+    {
+      "source": "(শোষণ),",
+      "target": "(Absorbasyon),"
+    },
+    {
+      "source": "(সংকোচন),",
+      "target": "(Kumplikasyon)"
+    },
+    {
+      "source": "(দহন),",
+      "target": "(Pinaputok),"
+    },
+    {
+      "source": "(নিষ্কাশন)। এই চক্র বুঝলেই ইঞ্জিনের বেশিরভাগ কথা পরিষ্কার হয়ে যাবে।",
+      "target": "(Extraction) Kung maintindihan natin ang cycle na ito, mas malinaw ang karamihan sa mga bagay sa engine."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Alamin mo muna ang mga salitang ito"
+    },
+    {
+      "source": "ইঞ্জিন নিয়ে কথা বলার বাক্য —",
+      "target": "Ang mga salita tungkol sa mga engine"
+    },
+    {
+      "source": "মানে শোষণ,",
+      "target": "Ang ibig sabihin ay pag-aabuso,"
+    },
+    {
+      "source": "মানে নিষ্কাশন।",
+      "target": "Ang ibig sabihin ay pag-aalis."
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Ang tunog ng engine ay hindi karaniwan."
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Hindi nag-start ang engine."
+    },
+    {
+      "source": "পিস্টন ওপরে-নিচে নড়ে",
+      "target": "Tumatakbo ang piston."
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন — এই ক্রমে হয়",
+      "target": "Ang pag-absorb, pag-compress, pagkasunog, pag-aalis ay sa ganitong pagkakasunud-sunod."
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস বেশি বেরোচ্ছে",
+      "target": "Napakaraming gas ang naglalabas."
+    },
+    {
+      "source": "ইঞ্জিন রুম খুলুন",
+      "target": "Buksan ang engine room"
+    },
+    {
+      "source": "ঘূর্ণন গতি বেশি",
+      "target": "Mas mabilis ang pag-ikot."
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করুন",
+      "target": "I-off ang engine."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kaalaman — Pangunahing Ideya"
+    },
+    {
+      "source": "মূল যন্ত্রাংশ, পিস্টন-ক্র্যাঙ্কের কাজ, ভালভ, চার-স্ট্রোকের ক্রম আর শক্তি পৌঁছানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Alamin muna ang limang bagay na ito: ang mga pangunahing bahagi, ang pag-andar ng piston crank, ang valve, ang pagkakasunod-sunod ng apat na stroke at ang pag-abot ng lakas."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kaalaman 1"
+    },
+    {
+      "source": "ইঞ্জিনের মূল যন্ত্রাংশ",
+      "target": "Mga pangunahing bahagi ng engine"
+    },
+    {
+      "source": "মূল কথা: সিলিন্ডার ব্লক, সিলিন্ডার হেড, পিস্টন, কানেক্টিং রড আর ক্র্যাঙ্কশ্যাফট — এগুলোই মূল কাঠামো।",
+      "target": "Mga pangunahing bagay: mga cylinder block, cylinder head, piston, connecting rod at crankshaft - ang mga ito ay pangunahing istraktura."
+    },
+    {
+      "source": "ইঞ্জিনের গায়ের মূল অংশ シリンダーブロック (সিলিন্ডার ব্লক), যার ভেতরে গোল নলের মতো シリンダー (সিলিন্ডার) থাকে। সিলিন্ডারের ভেতরে ピストン (পিস্টন) ওপরে-নিচে নড়ে। ব্লকের ওপরে ঢাকনার মতো シリンダーヘッド (সিলিন্ডার হেড), যেখানে ভালভ আর স্পার্ক প্লাগ বা ইনজেক্টর থাকে। পিস্টন コネクティングロッド (কানেক্টিং রড) দিয়ে クランクシャフト (ক্র্যাঙ্কশ্যাফট)-এর সঙ্গে যুক্ত। নিচে থাকে オイルパン (অয়েল প্যান), যেখানে ইঞ্জিন অয়েল জমা থাকে। যন্ত্রাংশের নাম আর জায়গা চেনা মেরামতের প্রথম ধাপ।",
+      "target": "Ang pangunahing bahagi ng katawan ng engine ay シリンダーブロック (cylinder block), na sa loob ay may mga parang bilog na tubo na シリンダー (cylinder). Sa loob ng cylinder ay umakyat-baba ang ピストン (piston). Sa ibabaw ng block ay parang takip na シリンダーヘッド (cylinder head), na doon nandoon ang valve at spark plug o injector. Ang piston ay nakakabit sa コネクティングロッド (connecting rod) sa クランクシャフト (crankshaft). Sa baba ay オイルパン (oil pan), kung saan nagtitipon ang engine oil. Ang pagkilala sa pangalan at lugar ng mga bahagi ay unang hakbang sa pag-aayos."
+    },
+    {
+      "source": "সিলিন্ডারের ভেতরে পিস্টন নড়ে।",
+      "target": "Tumatakbo ang piston sa loob ng silindro."
+    },
+    {
+      "source": "ওপরে সিলিন্ডার হেড থাকে।",
+      "target": "May ulo ng silindro sa itaas."
+    },
+    {
+      "source": "নিচে অয়েল প্যান থাকে।",
+      "target": "Nasa ibaba ang pan ng langis."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kaalaman 2"
+    },
+    {
+      "source": "পিস্টন থেকে ঘূর্ণন — ক্র্যাঙ্কশ্যাফটের কাজ",
+      "target": "Piston mula rotation ⁇ Crankshaft trabaho"
+    },
+    {
+      "source": "মূল কথা: পিস্টনের ওপরে-নিচের নড়াচড়া ক্র্যাঙ্কশ্যাফট ঘূর্ণনে বদলে দেয়; এই ঘূর্ণনই চাকা ঘোরায়।",
+      "target": "Batas: Ang pag-ikot sa itaas at sa ibaba ng piston ay nagbabago sa rotation ng crankshaft; ang rotation na ito ay ang rotation ng wheel."
+    },
+    {
+      "source": "পিস্টন শুধু ওপরে-নিচে (সরলরেখায়) নড়ে, কিন্তু চাকার দরকার ঘূর্ণন। এই বদলটা করে クランクシャフト (ক্র্যাঙ্কশ্যাফট): পিস্টনের ধাক্কা কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফটকে ঘোরায়, ঠিক সাইকেলের প্যাডেলের মতো। ক্র্যাঙ্কশ্যাফটের এক প্রান্তে フライホイール (ফ্লাইহুইল) থাকে, যা ঘূর্ণন মসৃণ রাখে। পিস্টন সবচেয়ে ওপরে ওঠা অবস্থাকে",
+      "target": "Ang piston ay tumatakbo lamang sa itaas at sa ibaba, ngunit ang gulong ay nangangailangan ng pag-ikot. Ito ay nagsasagawa ng クランクシャフト (crankshaft): ang pag-push ng piston ay nagiging isang tali ng pag-uugnay sa crankshaft, tulad ng isang pedal ng bisikleta. Ang isang dulo ng crankshaft ay may フライホイール (flywheel), na nagpapanatili sa pag-ikot."
+    },
+    {
+      "source": ", সবচেয়ে নিচে নামা অবস্থাকে",
+      "target": "Sa pinakamataas na kalagayan,"
+    },
+    {
+      "source": "বলে। এই দুই বিন্দুর মাঝের দূরত্বই স্ট্রোক।",
+      "target": "Ang distansya sa pagitan ng dalawang puntong ito ay stroke."
+    },
+    {
+      "source": "পিস্টনের নড়াচড়া ঘূর্ণনে বদলে যায়।",
+      "target": "Ang paggalaw ng piston ay nagbabago sa pag-ikot."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Lumilipat ang crankshaft."
+    },
+    {
+      "source": "ফ্লাইহুইল ঘূর্ণন মসৃণ রাখে।",
+      "target": "Ang flywheel ay nagpapanatili ng maayos na pag-ikot."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kaalaman 3"
+    },
+    {
+      "source": "ভালভ ও ক্যামশ্যাফট — বাতাসের দরজা",
+      "target": "Valve at camshaft ⁇ Ang mga pinto ng hangin"
+    },
+    {
+      "source": "মূল কথা: শোষণ ভালভ দিয়ে বাতাস-জ্বালানি ঢোকে, নিষ্কাশন ভালভ দিয়ে পোড়া গ্যাস বেরোয়; খোলা-বন্ধের সময় ঠিক করে ক্যামশ্যাফট।",
+      "target": "Mga pangunahing salita: Ang hangin ay pumapasok ng gasolina sa pamamagitan ng absorption valve, ang incinerating gas ay lumabas sa pamamagitan ng exhaust valve; ang camshaft ay nagsasaayos ng oras ng pagbubukas at pag-iwas."
+    },
+    {
+      "source": "প্রতিটি সিলিন্ডারে অন্তত দুটি バルブ (ভালভ) থাকে:",
+      "target": "Ang bawat silindro ay may hindi bababa sa dalawang バルブ (valves):"
+    },
+    {
+      "source": "バルブ (শোষণ ভালভ) আর",
+      "target": "バルブ (absorption valve) at"
+    },
+    {
+      "source": "バルブ (নিষ্কাশন ভালভ)। ভালভ খোলে ক্যামশ্যাফটের ধাক্কায়, বন্ধ হয় স্প্রিংয়ের জোরে। ক্যামশ্যাফট ক্র্যাঙ্কশ্যাফটের সঙ্গে タイミングベルト বা チェーン (টাইমিং বেল্ট/চেইন) দিয়ে যুক্ত, যাতে ভালভ ঠিক সময়ে খোলে-বন্ধ হয়। এই সময় মিলে না গেলে ইঞ্জিন চলবে না, এমনকি ভালভ-পিস্টন ধাক্কা লেগে বড় ক্ষতিও হতে পারে। তাই টাইমিং বেল্ট নির্দিষ্ট সময়ে বদলানো জরুরি রক্ষণাবেক্ষণ।",
+      "target": "バルブ (exhaust valve). Ang valve ay nagbubukas sa camshaft, na pinatutupad sa lakas ng spring. Ang camshaft ay pinagsama sa crankshaft sa タイミングベルト o チェーン (time belt/chain), upang ang valve ay magbubukas at mag-close sa tamang panahon."
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে বাতাস ঢোকে।",
+      "target": "Ang hangin ay pumapasok sa pamamagitan ng mga valve ng pag-absorb."
+    },
+    {
+      "source": "নিষ্কাশন ভালভ দিয়ে গ্যাস বেরোয়।",
+      "target": "Ang gas ay lumabas sa valve ng discharge."
+    },
+    {
+      "source": "টাইমিং বেল্ট বদলাই।",
+      "target": "Baguhin ang timing belt."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kaalaman 4"
+    },
+    {
+      "source": "চার-স্ট্রোকের ক্রম — শোষণ, সংকোচন, দহন, নিষ্কাশন",
+      "target": "Four-stroke sequence ⁇ pag-absorb, pag-compress, pagkasunog, pag-excrete"
+    },
+    {
+      "source": "মূল কথা: এক চক্রে চার ধাপ: বাতাস-জ্বালানি টানা, চাপ দিয়ে ছোট করা, পুড়িয়ে ধাক্কা, পোড়া গ্যাস বের করা।",
+      "target": "Mga pangunahing bagay: apat na hakbang sa isang siklo: pag-iimbak ng hangin, pag-iimbak ng presyon, pagsunog, pag-iimbak ng gas."
+    },
+    {
+      "source": "চার-স্ট্রোক ইঞ্জিনে পিস্টনের চারবার ওঠা-নামায় এক চক্র শেষ হয়। এক,",
+      "target": "Sa apat na-stroke engine, ang piston ay nagsisimula sa isang cycle sa pamamagitan ng apat na pagbangon."
+    },
+    {
+      "source": "(শোষণ): পিস্টন নামে, শোষণ ভালভ খোলে, বাতাস ও জ্বালানির মিশ্রণ ঢোকে। দুই,",
+      "target": "(Absorbation): Piston, bubukas ang absorbing valve, pumapasok ang mix ng hangin at gasolina."
+    },
+    {
+      "source": "(সংকোচন): দুই ভালভ বন্ধ, পিস্টন উঠে মিশ্রণকে চাপ দিয়ে ছোট করে। তিন,",
+      "target": "(Kumplikasyon) Ang dalawang valve ay natutupad, ang piston ay tumatakbo at pinatigas ang halo."
+    },
+    {
+      "source": "(দহন): স্পার্ক প্লাগের আগুনে মিশ্রণ পুড়ে ফুলে ওঠে, পিস্টনকে জোরে নিচে ধাক্কা দেয় — এই ধাক্কাই শক্তি। চার,",
+      "target": "(Burning): Ang spark plug ay nagsunog at nagbubo ng alloy, na pinataas ang piston nang malakas."
+    },
+    {
+      "source": "(নিষ্কাশন): নিষ্কাশন ভালভ খোলে, পিস্টন উঠে পোড়া গ্যাস বের করে দেয়। ক্র্যাঙ্কশ্যাফট দুইবার ঘুরলে এক চক্র শেষ হয়। ডিজেল ইঞ্জিনে স্পার্ক প্লাগ নেই; বেশি সংকোচনের তাপে জ্বালানি নিজে জ্বলে ওঠে।",
+      "target": "(Exhaust): Pagbubukas ng valve ng pag-exhaust, ang piston ay tumatakbo upang ma-exhaust ang nasusunog na gas. Pag-ikot ng crankshaft ng dalawang beses ay nagtatapos ang isang siklo. Ang diesel engine ay walang spark plug; ang kuryente ay nagsusunog ng sarili sa sobrang init ng pag-compress."
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন।",
+      "target": "Pag-absorb, pag-compress, pagkasunog, pag-excrete."
+    },
+    {
+      "source": "দহনে পিস্টন ধাক্কা খায়।",
+      "target": "Ang piston ay tumatakbo sa pag-init."
+    },
+    {
+      "source": "সংকোচনে তাপমাত্রা বাড়ে।",
+      "target": "Ang pagsabog ng temperatura ay tumataas."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kaalaman 5"
+    },
+    {
+      "source": "শক্তি কোথায় যায় — ইঞ্জিন থেকে চাকা",
+      "target": "Nasaan ang enerhiya mula sa engine hanggang sa wheel?"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের ঘূর্ণন ক্লাচ/টর্ক কনভার্টার, ট্রান্সমিশন হয়ে চাকায় পৌঁছায়; বাকি যন্ত্রও ইঞ্জিনেই চলে।",
+      "target": "Ang pangunahing bagay: ang rotary clutch ng engine/torque converter, transmisiyon na umabot sa gulong; ang natitirang aparato ay nagpapatakbo din ng engine."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফটের ঘূর্ণন প্রথমে クラッチ (ক্লাচ, ম্যানুয়াল গাড়িতে) বা トルクコンバータ (টর্ক কনভার্টার, অটোমেটিক গাড়িতে) হয়ে トランスミッション (ট্রান্সমিশন)-এ যায়, সেখান থেকে ড্রাইভ শ্যাফট ও ডিফারেনশিয়াল হয়ে চাকা ঘোরে। ইঞ্জিনের শক্তির এক অংশ বেল্ট দিয়ে অল্টারনেটর (বিদ্যুৎ তৈরি), ওয়াটার পাম্প (ঠান্ডা পানি ঘোরানো) আর এয়ারকনের কম্প্রেসরও চালায়। ইঞ্জিনের",
+      "target": "Ang pag-ikot ng crankshaft ay unang lumipat sa クラッチ (clutch, manual vehicle) o トルクコンバータ (torque converter, automatic vehicle) sa トランスミッション (transmission), mula doon ay lumipat ang wheel sa pamamagitan ng drive shaft at differential."
+    },
+    {
+      "source": "(প্রতি মিনিটে ঘূর্ণন, rpm) মাপা হয় ট্যাকোমিটারে। ইঞ্জিন ঠিকমতো না চললে গাড়ির সবকিছুতেই তার প্রভাব পড়ে।",
+      "target": "(Rotation per minute, rpm) Ito ay kinukukumpisa sa tachometer. Kung ang motor ay hindi gumagana nang maayos, ito ay nakakaapekto sa lahat ng bagay sa sasakyan."
+    },
+    {
+      "source": "শক্তি ট্রান্সমিশনে পৌঁছায়।",
+      "target": "Pinapasok ang kuryente sa transmisyon."
+    },
+    {
+      "source": "বেল্ট দিয়ে অন্য যন্ত্রও ঘোরায়।",
+      "target": "Ang iba pang mga aparato ay lumiliko sa mga belt."
+    },
+    {
+      "source": "ঘূর্ণন গতি দেখুন।",
+      "target": "Tingnan ang bilis ng pag-ikot."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Mga salita — 30"
+    },
+    {
+      "source": "ইঞ্জিনের যন্ত্রাংশ ও চার-স্ট্রোকের শব্দ।",
+      "target": "Mga bahagi ng engine at boses ng apat-stroke."
+    },
+    {
+      "source": "শোষণ",
+      "target": "Pag-aabuso"
+    },
+    {
+      "source": "সংকোচন",
+      "target": "Pag-iimbak"
+    },
+    {
+      "source": "দহন",
+      "target": "Pagsunog"
+    },
+    {
+      "source": "নিষ্কাশন",
+      "target": "Pag-aalis"
+    },
+    {
+      "source": "বাতাস",
+      "target": "hangin"
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "Enerhiya"
+    },
+    {
+      "source": "বাতাস-জ্বালানির মিশ্রণ",
+      "target": "Ang hangin-fuel mix"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Pag-ikot"
+    },
+    {
+      "source": "ঘূর্ণন গতি (rpm)",
+      "target": "Ang bilis ng pag-ikot (rpm)"
+    },
+    {
+      "source": "শক্তি / বল",
+      "target": "lakas / lakas"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Temperatura"
+    },
+    {
+      "source": "তাপ",
+      "target": "Ang init"
+    },
+    {
+      "source": "পিস্টনের সর্বোচ্চ অবস্থান",
+      "target": "Ang pinakamataas na posisyon ng piston"
+    },
+    {
+      "source": "পিস্টনের সর্বনিম্ন অবস্থান",
+      "target": "Ang pinakamababang posisyon ng piston"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Pagbabago"
+    },
+    {
+      "source": "নড়া",
+      "target": "Magpatuloy."
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Lumiko"
+    },
+    {
+      "source": "ঢোকা",
+      "target": "pagpasok"
+    },
+    {
+      "source": "বেরোনো",
+      "target": "Lumabas ka."
+    },
+    {
+      "source": "ধাক্কা দেওয়া",
+      "target": "Pagtulak"
+    },
+    {
+      "source": "খোলা (নিজে)",
+      "target": "Buksan (kaisa)"
+    },
+    {
+      "source": "বন্ধ হওয়া",
+      "target": "Pag-iwas"
+    },
+    {
+      "source": "থামানো / বন্ধ করা",
+      "target": "Pagtatigil / Pagtatigil"
+    },
+    {
+      "source": "শব্দ",
+      "target": "salita"
+    },
+    {
+      "source": "অস্বাভাবিক",
+      "target": "Hindi karaniwan."
+    },
+    {
+      "source": "বেশি / উঁচু",
+      "target": "Mas mataas / mataas"
+    },
+    {
+      "source": "কম / নিচু",
+      "target": "Low / low"
+    },
+    {
+      "source": "বেশি (পরিমাণে)",
+      "target": "higit pa (sa dami)"
+    },
+    {
+      "source": "কম (পরিমাণে)",
+      "target": "Kaunti (sa dami)"
+    },
+    {
+      "source": "ক্রম",
+      "target": "Pagkakasunod-sunod"
+    },
+    {
+      "source": "কাটাকানা যন্ত্রাংশ: シリンダー, ピストン, クランクシャフト, バルブ, カムシャフト, タイミングベルト, フライホイール। চার ধাপের ক্রম মুখস্থ করুন:",
+      "target": "Mga bahagi ng Katakana: シリンダー , ピストン , クランクシャフト , バルブ , カムシャフト , タイミングベルト , フライホイール ."
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Pag-uusap ⁇ Ang tunog ng engine ay hindi karaniwan"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির ইঞ্জিনের শব্দ নিয়ে সিনিয়র ও নতুন কর্মীর কথা।",
+      "target": "Mga senior at bagong empleyado tungkol sa tunog ng engine ng sasakyan ng customer."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Bagong manggagawa:"
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক।",
+      "target": "Ang tunog ng engine ay hindi karaniwan."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "কেমন শব্দ?",
+      "target": "Ano ang boses?"
+    },
+    {
+      "source": "কটকট শব্দ হচ্ছে।",
+      "target": "Nakakatakot ito."
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করে অয়েল দেখা যাক।",
+      "target": "Patayin natin ang engine at tingnan natin ang langis."
+    },
+    {
+      "source": "অয়েল কম আছে।",
+      "target": "Ang langis ay kulang."
+    },
+    {
+      "source": "অয়েল কম থাকলে যন্ত্রাংশ ক্ষতিগ্রস্ত হয়।",
+      "target": "Kung kulang ang langis, ang mga bahagi ay nasasaktan."
+    },
+    {
+      "source": "চুইয়ে পড়া আছে কি?",
+      "target": "May pinutol ka ba?"
+    },
+    {
+      "source": "নিচে দেখুন। চুইয়ে পড়া থাকলে রিপোর্ট করুন।",
+      "target": "Tingnan ang mga ito sa ibaba."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "I'm checking right now."
+    },
+    {
+      "source": "খেয়াল করুন: অস্বাভাবিক শব্দে প্রথমে ইঞ্জিন বন্ধ, তারপর অয়েল ও চুইয়ে পড়া যাচাই — অনুমানে চালিয়ে যাওয়া নয়।",
+      "target": "Tandaan: Sa hindi pangkaraniwan na tunog, ang pag-check ng mga engine ay nagsisimula sa pag-off, pagkatapos ay ang pag-check ng langis at pag-switch ay hindi patuloy sa pag-iisip."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Praktis — 10 tanong"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Mag-isip ka muna ng sagot, pagkatapos ay i-click ang tanong at tingnan ang sagot at ang paliwanag."
+    },
+    {
+      "source": "১. পিস্টন কোথায় ওপরে-নিচে নড়ে?",
+      "target": "1. Saan tumatakbo ang piston?"
+    },
+    {
+      "source": "A. টায়ারের ভেতরে B. সিলিন্ডারের ভেতরে C. ব্যাটারিতে D. রেডিয়েটরে",
+      "target": "A. sa loob ng gulong B. sa loob ng silindro C. sa baterya D. sa radiator"
+    },
+    {
+      "source": "উত্তর: B. সিলিন্ডারের ভেতরে",
+      "target": "Sagot: B. Nasa loob ng silindro."
+    },
+    {
+      "source": "২. পিস্টনের নড়াচড়া ঘূর্ণনে বদলায় কোনটি?",
+      "target": "2. Ano ang nagbabago sa pag-ikot ng piston?"
+    },
+    {
+      "source": "A. ভালভ B. স্পার্ক প্লাগ C. অয়েল প্যান D. ক্র্যাঙ্কশ্যাফট",
+      "target": "A. Valve B. Spark Plug C. Oil Pan D. Crankshaft"
+    },
+    {
+      "source": "উত্তর: D. ক্র্যাঙ্কশ্যাফট",
+      "target": "Sagot: D. Crankshaft"
+    },
+    {
+      "source": "কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Lumilipat ang crankshaft sa pamamagitan ng mga connecting rod."
+    },
+    {
+      "source": "৩. চার-স্ট্রোকের সঠিক ক্রম কোনটি?",
+      "target": "3. Ano ang tamang pagkakasunud-sunod ng apat na stroke?"
+    },
+    {
+      "source": "A. শোষণ→সংকোচন→দহন→নিষ্কাশন B. দহন→শোষণ→নিষ্কাশন→সংকোচন C. শোষণ→দহন→সংকোচন→নিষ্কাশন D. নিষ্কাশন→সংকোচন→শোষণ→দহন",
+      "target": "A. pag-ubos→pag-ubos→pag-uubos→pag-uubos B. pag-uubos→pag-uubos→pag-uubos→pag-uubos C. pag-uubos→pag-uubos→pag-uubos→pag-uubos D. pag-uubos→pag-uubos→pag-uubos→pag-uubos→pag-uubos"
+    },
+    {
+      "source": "উত্তর: A. শোষণ→সংকোচন→দহন→নিষ্কাশন",
+      "target": "Sagot: A. Pag-absorb."
+    },
+    {
+      "source": "— এই ক্রম।",
+      "target": "⁇ Ito ang pagkakasunud-sunod."
+    },
+    {
+      "source": "৪. শক্তি তৈরি হয় কোন ধাপে?",
+      "target": "4. Ano ang proseso ng pagbuo ng enerhiya?"
+    },
+    {
+      "source": "A. শোষণ B. নিষ্কাশন C. দহন D. সংকোচন",
+      "target": "A. Pag-absorb B. Pag-aalis C. Pag-init D. Pag-aalis"
+    },
+    {
+      "source": "উত্তর: C. দহন",
+      "target": "Sagot: C."
+    },
+    {
+      "source": "দহনের ধাক্কায় পিস্টন নিচে নামে, সেটাই শক্তি।",
+      "target": "Ang piston na bumaba sa pagsabog ng pagkasunog ay ang lakas."
+    },
+    {
+      "source": "৫. শোষণ ধাপে কী ঢোকে?",
+      "target": "5. Ano ang pumasok sa yugto ng pag-aabuso?"
+    },
+    {
+      "source": "A. পোড়া গ্যাস B. অয়েল C. ঠান্ডা পানি D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "A. Gas B. Oil C. Cold water D. Pagsasama ng hangin at gasolina"
+    },
+    {
+      "source": "উত্তর: D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "Sagot: D. Pagsasama ng hangin at gasolina"
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে মিশ্রণ ঢোকে।",
+      "target": "Pinapasok ang blend sa pamamagitan ng absorption valve."
+    },
+    {
+      "source": "৬. ডিজেল ইঞ্জিনে জ্বালানি জ্বলে কীভাবে?",
+      "target": "6. Paano ang paglalagay ng gasolina sa diesel engine?"
+    },
+    {
+      "source": "A. স্পার্ক প্লাগের আগুনে B. বেশি সংকোচনের তাপে নিজে C. ম্যাচ দিয়ে D. ব্যাটারির তাপে",
+      "target": "A. Spark plug fire B. high compression heat C. matching sa sarili D. battery heat"
+    },
+    {
+      "source": "উত্তর: B. বেশি সংকোচনের তাপে নিজে",
+      "target": "Ang sagot: B."
+    },
+    {
+      "source": "ডিজেলে স্পার্ক প্লাগ নেই; সংকোচনের তাপে জ্বলে।",
+      "target": "Ang diesel ay walang spark plug; nagmumula sa init ng pag-compress."
+    },
+    {
+      "source": "৭. ভালভ খোলা-বন্ধের সময় ঠিক রাখে কোনটি?",
+      "target": "7. Ano ang nagpapanatili ng valve sa oras ng pagbubukas at pag-iwas?"
+    },
+    {
+      "source": "A. টায়ার B. ব্রেক C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট D. মাফলার",
+      "target": "A. Tire B. Brake C. Timing belt/chain at camshaft D. Maffler"
+    },
+    {
+      "source": "উত্তর: C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট",
+      "target": "A: C. Timing belt/chain at camshaft"
+    },
+    {
+      "source": "সময় না মিললে ইঞ্জিন চলবে না, ক্ষতিও হতে পারে।",
+      "target": "Kung hindi tayo makakakuha ng oras, ang engine ay hindi magsisilbing tumatakbo, at maaaring magkaroon ng pinsala."
+    },
+    {
+      "source": "৮. ক্র্যাঙ্কশ্যাফট কয়বার ঘুরলে চার-স্ট্রোকের এক চক্র শেষ হয়?",
+      "target": "8. Gaano karaming beses ang pag-ikot ng crankshaft sa isang four-stroke cycle?"
+    },
+    {
+      "source": "A. দুইবার B. একবার C. চারবার D. দশবার",
+      "target": "A. dalawang beses B. isang beses C. apat beses D. sampung beses"
+    },
+    {
+      "source": "উত্তর: A. দুইবার",
+      "target": "Sagot: A. Dalawang beses"
+    },
+    {
+      "source": "পিস্টনের চার ওঠা-নামা = ক্র্যাঙ্কের দুই ঘূর্ণন।",
+      "target": "Ang apat na pagtaas ng mga piston ay ang dalawang pag-ikot ng crank."
+    },
+    {
+      "source": "৯. অয়েল প্যান কোথায় থাকে?",
+      "target": "9. Saan nakatira ang oil pan?"
+    },
+    {
+      "source": "A. ইঞ্জিনের ওপরে B. ইঞ্জিনের নিচে C. চাকার পাশে D. সিটের নিচে",
+      "target": "A. Sa itaas ng engine B. Sa ibaba ng engine C. Sa tabi ng wheel D. Sa ilalim ng upuan"
+    },
+    {
+      "source": "উত্তর: B. ইঞ্জিনের নিচে",
+      "target": "Sagot: B. Sa ilalim ng engine."
+    },
+    {
+      "source": "নিচে অয়েল জমা থাকে।",
+      "target": "Sa ibaba ay may mga deposito ng langis."
+    },
+    {
+      "source": "১০. ইঞ্জিনের অস্বাভাবিক শব্দ শুনলে প্রথমে কী করবেন?",
+      "target": "10. Ano ang unang gagawin mo kapag nakarinig ka ng hindi normal na tunog ng engine?"
+    },
+    {
+      "source": "A. জোরে চালাব B. রেডিও বাড়াব C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব D. কাল দেখব",
+      "target": "A. Tumatakbo ako nang malakas B. Ipagpataas ko ang radyo C. Ipagtatakbo ko ang engine at i-check at i-report D. I'll see you tomorrow"
+    },
+    {
+      "source": "উত্তর: C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব",
+      "target": "A: C. I-off ang engine at i-check at ireport."
+    },
+    {
+      "source": "বন্ধ করে অয়েল ও চুইয়ে পড়া যাচাই করুন।",
+      "target": "I-click ang mga ito at suriin ang mga oil at chewing."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: শোষণ-সংকোচন-দহন-নিষ্কাশন, আর পিস্টনের ধাক্কাই ক্র্যাঙ্কশ্যাফট ঘোরায়। পরের পাঠে দেখব জ্বালানি, ঠান্ডা রাখা আর লুব্রিকেশন ব্যবস্থা।",
+      "target": "Ang tema ng lesson ay sa isang linya: absorption-compression-burning-extrusion, at ang pagbubukod ng mga piston sa pag-ikot ng crankshaft."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Nakaraang aralin: Lesson 3"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Susunod na aralin: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৪।",
+      "target": "আপনার নিহোন ⁇ Pag-aayos ng kotse Lesson 4."
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-automobile-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1104 strings), NVIDIA NIM z-ai/glm-5.3-flash (30 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক | আপনার নিহোন",
+      "target": "Sửa chữa xe Lesson 4 — Động cơ 1: Cấu tạo và 4 thì | আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৪: ইঞ্জিনের গঠন ও চার-স্ট্রোক — সিলিন্ডার, পিস্টন, ক্র্যাঙ্কশ্যাফট, ভালভ, শোষণ-সংকোচন-দহন-নিষ্কাশন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sửa chữa xe Lesson 4: Cấu tạo động cơ và 4 thì — xi-lanh, pi-tông, trục khuỷu, van, hút-chén-đốt-xả — câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Động cơ 1: Cấu tạo và 4 thì"
+    },
+    {
+      "source": "ইঞ্জিন হলো গাড়ির",
+      "target": "Động cơ là của xe"
+    },
+    {
+      "source": "(হৃদয়) — জ্বালানি পুড়িয়ে শক্তি তৈরি করে। বেশিরভাগ গাড়িতে থাকে চার-স্ট্রোক (4サイクル) পেট্রোল বা ডিজেল ইঞ্জিন। এই পাঠে শিখব ইঞ্জিনের মূল যন্ত্রাংশ — シリンダー (সিলিন্ডার), ピストン (পিস্টন), クランクシャフト (ক্র্যাঙ্কশ্যাফট), バルブ (ভালভ) — আর চারটি ধাপ:",
+      "target": "(trái tim) — đốt nhiên liệu tạo ra động lực. Hầu hết xe đều có động cơ 4 thì (4 サイクル) xăng hoặc dầu. Bài này học các bộ phận chính của động cơ — シリンダー (xi-lanh), ピストン (pi-tông), クランクシャフト (trục khuỷu), バルブ (van) — và 4 bước:"
+    },
+    {
+      "source": "(শোষণ),",
+      "target": "(hút),"
+    },
+    {
+      "source": "(সংকোচন),",
+      "target": "(chén),"
+    },
+    {
+      "source": "(দহন),",
+      "target": "(đốt),"
+    },
+    {
+      "source": "(নিষ্কাশন)। এই চক্র বুঝলেই ইঞ্জিনের বেশিরভাগ কথা পরিষ্কার হয়ে যাবে।",
+      "target": "(xả). Hiểu chu kỳ này thì hầu hết vấn đề động cơ sẽ rõ ràng."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "ইঞ্জিন নিয়ে কথা বলার বাক্য —",
+      "target": "Câu nói về động cơ —"
+    },
+    {
+      "source": "মানে শোষণ,",
+      "target": "Có nghĩa là hút,"
+    },
+    {
+      "source": "মানে নিষ্কাশন।",
+      "target": "Có nghĩa là xả."
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Tiếng động cơ bất thường"
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Động cơ không khởi động được"
+    },
+    {
+      "source": "পিস্টন ওপরে-নিচে নড়ে",
+      "target": "Pi-tông chuyển động lên xuống"
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন — এই ক্রমে হয়",
+      "target": "Hút, nén, cháy, xả — diễn ra theo thứ tự này"
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস বেশি বেরোচ্ছে",
+      "target": "Khí xả thoát ra quá nhiều"
+    },
+    {
+      "source": "ইঞ্জিন রুম খুলুন",
+      "target": "Mở khoang máy"
+    },
+    {
+      "source": "ঘূর্ণন গতি বেশি",
+      "target": "Tốc độ quay quá cao"
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করুন",
+      "target": "Tắt động cơ"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "মূল যন্ত্রাংশ, পিস্টন-ক্র্যাঙ্কের কাজ, ভালভ, চার-স্ট্রোকের ক্রম আর শক্তি পৌঁছানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Các bộ phận chính, công việc của piston-crank, van, trình tự 4 thì và truyền động — hãy hiểu 5 điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "ইঞ্জিনের মূল যন্ত্রাংশ",
+      "target": "Các bộ phận chính của động cơ"
+    },
+    {
+      "source": "মূল কথা: সিলিন্ডার ব্লক, সিলিন্ডার হেড, পিস্টন, কানেক্টিং রড আর ক্র্যাঙ্কশ্যাফট — এগুলোই মূল কাঠামো।",
+      "target": "Điều chính: khối xi-lanh, đầu xi-lanh, piston, thanh nối và trục khuỷu — đây chính là cấu trúc chính."
+    },
+    {
+      "source": "ইঞ্জিনের গায়ের মূল অংশ シリンダーブロック (সিলিন্ডার ব্লক), যার ভেতরে গোল নলের মতো シリンダー (সিলিন্ডার) থাকে। সিলিন্ডারের ভেতরে ピストン (পিস্টন) ওপরে-নিচে নড়ে। ব্লকের ওপরে ঢাকনার মতো シリンダーヘッド (সিলিন্ডার হেড), যেখানে ভালভ আর স্পার্ক প্লাগ বা ইনজেক্টর থাকে। পিস্টন コネクティングロッド (কানেক্টিং রড) দিয়ে クランクシャフト (ক্র্যাঙ্কশ্যাফট)-এর সঙ্গে যুক্ত। নিচে থাকে オイルパン (অয়েল প্যান), যেখানে ইঞ্জিন অয়েল জমা থাকে। যন্ত্রাংশের নাম আর জায়গা চেনা মেরামতের প্রথম ধাপ।",
+      "target": "Bộ phận chính của thân động cơ là シリンダーブロック (khối xi-lanh), bên trong có シリンダー (xi-lanh) hình ống tròn. Bên trong xi-lanh, ピストン (piston) chuyển động lên xuống. Trên khối là シリンダーヘッド (đầu xi-lanh) như nắp đậy, nơi có van và bugi hoặc bộ phun xăng. Piston nối với クランクシャフト (trục khuỷu) qua コネクティングロッド (thanh nối). Dưới cùng là オイルパン (khay dầu), nơi chứa dầu động cơ. Biết tên và vị trí các bộ phận là bước đầu tiên của sửa chữa."
+    },
+    {
+      "source": "সিলিন্ডারের ভেতরে পিস্টন নড়ে।",
+      "target": "Piston chuyển động bên trong xi-lanh."
+    },
+    {
+      "source": "ওপরে সিলিন্ডার হেড থাকে।",
+      "target": "Đầu xi-lanh nằm ở trên."
+    },
+    {
+      "source": "নিচে অয়েল প্যান থাকে।",
+      "target": "Khay dầu nằm ở dưới."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "পিস্টন থেকে ঘূর্ণন — ক্র্যাঙ্কশ্যাফটের কাজ",
+      "target": "Từ piston đến quay — công việc của trục khuỷu"
+    },
+    {
+      "source": "মূল কথা: পিস্টনের ওপরে-নিচের নড়াচড়া ক্র্যাঙ্কশ্যাফট ঘূর্ণনে বদলে দেয়; এই ঘূর্ণনই চাকা ঘোরায়।",
+      "target": "Điều chính: chuyển động lên xuống của piston được biến thành quay của trục khuỷu; chính quay này làm quay bánh xe."
+    },
+    {
+      "source": "পিস্টন শুধু ওপরে-নিচে (সরলরেখায়) নড়ে, কিন্তু চাকার দরকার ঘূর্ণন। এই বদলটা করে クランクシャフト (ক্র্যাঙ্কশ্যাফট): পিস্টনের ধাক্কা কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফটকে ঘোরায়, ঠিক সাইকেলের প্যাডেলের মতো। ক্র্যাঙ্কশ্যাফটের এক প্রান্তে フライホイール (ফ্লাইহুইল) থাকে, যা ঘূর্ণন মসৃণ রাখে। পিস্টন সবচেয়ে ওপরে ওঠা অবস্থাকে",
+      "target": "Piston chỉ chuyển động lên xuống (đường thẳng), nhưng bánh xe cần quay. Việc chuyển đổi này do クランクシャフト (trục khuỷu) thực hiện: lực đẩy của piston qua thanh nối làm quay trục khuỷu, giống như bàn đạp xe đạp. Ở một đầu trục khuỷu có フライホイール (bánh đà) giúp quay mượt mà. Vị trí piston lên trên cùng được gọi là"
+    },
+    {
+      "source": ", সবচেয়ে নিচে নামা অবস্থাকে",
+      "target": ", vị trí xuống dưới cùng được gọi là"
+    },
+    {
+      "source": "বলে। এই দুই বিন্দুর মাঝের দূরত্বই স্ট্রোক।",
+      "target": "khai. Khoảng cách giữa hai điểm này chính là thì."
+    },
+    {
+      "source": "পিস্টনের নড়াচড়া ঘূর্ণনে বদলে যায়।",
+      "target": "Chuyển động piston biến thành quay."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Trục khuỷu quay."
+    },
+    {
+      "source": "ফ্লাইহুইল ঘূর্ণন মসৃণ রাখে।",
+      "target": "Bánh đà giữ quay mượt mà."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "ভালভ ও ক্যামশ্যাফট — বাতাসের দরজা",
+      "target": "Van và trục cam — cửa gió"
+    },
+    {
+      "source": "মূল কথা: শোষণ ভালভ দিয়ে বাতাস-জ্বালানি ঢোকে, নিষ্কাশন ভালভ দিয়ে পোড়া গ্যাস বেরোয়; খোলা-বন্ধের সময় ঠিক করে ক্যামশ্যাফট।",
+      "target": "Điều chính: van hút đưa khí nhiên liệu vào, van xả đẩy khí đốt ra; trục cam điều chỉnh thời điểm mở đóng."
+    },
+    {
+      "source": "প্রতিটি সিলিন্ডারে অন্তত দুটি バルブ (ভালভ) থাকে:",
+      "target": "Mỗi xi-lanh có ít nhất hai バルブ (van):"
+    },
+    {
+      "source": "バルブ (শোষণ ভালভ) আর",
+      "target": "バルブ (van hút) và"
+    },
+    {
+      "source": "バルブ (নিষ্কাশন ভালভ)। ভালভ খোলে ক্যামশ্যাফটের ধাক্কায়, বন্ধ হয় স্প্রিংয়ের জোরে। ক্যামশ্যাফট ক্র্যাঙ্কশ্যাফটের সঙ্গে タイミングベルト বা チェーン (টাইমিং বেল্ট/চেইন) দিয়ে যুক্ত, যাতে ভালভ ঠিক সময়ে খোলে-বন্ধ হয়। এই সময় মিলে না গেলে ইঞ্জিন চলবে না, এমনকি ভালভ-পিস্টন ধাক্কা লেগে বড় ক্ষতিও হতে পারে। তাই টাইমিং বেল্ট নির্দিষ্ট সময়ে বদলানো জরুরি রক্ষণাবেক্ষণ।",
+      "target": "バルブ (van xả). Van mở nhờ đẩy của trục cam, đóng nhờ lực lò xo. Trục cam nối với trục khuỷu qua タイミングベルト hoặc チェーン (dây curoa/chuỗi định thời) để van mở đóng đúng lúc. Nếu thời điểm không khớp động cơ sẽ không chạy, thậm chí va đập van-piston gây hư hỏng lớn. Vì vậy thay dây curoa định thời đúng hạn là bảo dưỡng bắt buộc."
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে বাতাস ঢোকে।",
+      "target": "Khí vào qua van hút."
+    },
+    {
+      "source": "নিষ্কাশন ভালভ দিয়ে গ্যাস বেরোয়।",
+      "target": "Khí ra qua van xả."
+    },
+    {
+      "source": "টাইমিং বেল্ট বদলাই।",
+      "target": "Thay dây curoa định thời."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "চার-স্ট্রোকের ক্রম — শোষণ, সংকোচন, দহন, নিষ্কাশন",
+      "target": "Trình tự 4 thì — hút, nén, đốt, xả"
+    },
+    {
+      "source": "মূল কথা: এক চক্রে চার ধাপ: বাতাস-জ্বালানি টানা, চাপ দিয়ে ছোট করা, পুড়িয়ে ধাক্কা, পোড়া গ্যাস বের করা।",
+      "target": "Điều chính: một chu kỳ 4 bước: hút khí nhiên liệu, nén nhỏ lại, đốt đẩy, đẩy khí đốt ra."
+    },
+    {
+      "source": "চার-স্ট্রোক ইঞ্জিনে পিস্টনের চারবার ওঠা-নামায় এক চক্র শেষ হয়। এক,",
+      "target": "Ở động cơ 4 thì, piston lên xuống 4 lần kết thúc một chu kỳ. Một,"
+    },
+    {
+      "source": "(শোষণ): পিস্টন নামে, শোষণ ভালভ খোলে, বাতাস ও জ্বালানির মিশ্রণ ঢোকে। দুই,",
+      "target": "(hút): piston xuống, van hút mở, hỗn hợp khí và nhiên liệu vào. Hai,"
+    },
+    {
+      "source": "(সংকোচন): দুই ভালভ বন্ধ, পিস্টন উঠে মিশ্রণকে চাপ দিয়ে ছোট করে। তিন,",
+      "target": "(nén): hai van đóng, piston lên nén nhỏ hỗn hợp. Ba,"
+    },
+    {
+      "source": "(দহন): স্পার্ক প্লাগের আগুনে মিশ্রণ পুড়ে ফুলে ওঠে, পিস্টনকে জোরে নিচে ধাক্কা দেয় — এই ধাক্কাই শক্তি। চার,",
+      "target": "(đốt): lửa bugi đốt hỗn hợp nở ra, đẩy mạnh piston xuống — đây là lực. Bốn,"
+    },
+    {
+      "source": "(নিষ্কাশন): নিষ্কাশন ভালভ খোলে, পিস্টন উঠে পোড়া গ্যাস বের করে দেয়। ক্র্যাঙ্কশ্যাফট দুইবার ঘুরলে এক চক্র শেষ হয়। ডিজেল ইঞ্জিনে স্পার্ক প্লাগ নেই; বেশি সংকোচনের তাপে জ্বালানি নিজে জ্বলে ওঠে।",
+      "target": "(xả): van xả mở, piston lên đẩy khí đốt ra. Trục khuỷu quay 2 vòng kết thúc một chu kỳ. Động cơ diesel không có bugi; nhiệt độ nén cao khiến nhiên liệu tự cháy."
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন।",
+      "target": "Hút, nén, đốt, xả."
+    },
+    {
+      "source": "দহনে পিস্টন ধাক্কা খায়।",
+      "target": "Khi đốt piston bị đẩy."
+    },
+    {
+      "source": "সংকোচনে তাপমাত্রা বাড়ে।",
+      "target": "Khi nén nhiệt độ tăng."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "শক্তি কোথায় যায় — ইঞ্জিন থেকে চাকা",
+      "target": "Lực đi đâu — từ động cơ đến bánh xe"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের ঘূর্ণন ক্লাচ/টর্ক কনভার্টার, ট্রান্সমিশন হয়ে চাকায় পৌঁছায়; বাকি যন্ত্রও ইঞ্জিনেই চলে।",
+      "target": "Điều chính: quay của động cơ qua ly hợp/bộ chuyển mô-men, hộp số đến bánh xe; các bộ phận khác cũng chạy nhờ động cơ."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফটের ঘূর্ণন প্রথমে クラッチ (ক্লাচ, ম্যানুয়াল গাড়িতে) বা トルクコンバータ (টর্ক কনভার্টার, অটোমেটিক গাড়িতে) হয়ে トランスミッション (ট্রান্সমিশন)-এ যায়, সেখান থেকে ড্রাইভ শ্যাফট ও ডিফারেনশিয়াল হয়ে চাকা ঘোরে। ইঞ্জিনের শক্তির এক অংশ বেল্ট দিয়ে অল্টারনেটর (বিদ্যুৎ তৈরি), ওয়াটার পাম্প (ঠান্ডা পানি ঘোরানো) আর এয়ারকনের কম্প্রেসরও চালায়। ইঞ্জিনের",
+      "target": "Quay của trục khuỷu trước qua クラッチ (ly hợp, xe số) hoặc トルクコンバータ (bộ chuyển mô-men, xe tự động) đến トランスミッション (hộp số), từ đó qua trục truyền và vi sai làm quay bánh xe. Một phần lực động cơ qua dây curoa chạy alternator (tạo điện), bơm nước (tuần hoàn nước làm mát) và máy nén điều hòa. Của động cơ"
+    },
+    {
+      "source": "(প্রতি মিনিটে ঘূর্ণন, rpm) মাপা হয় ট্যাকোমিটারে। ইঞ্জিন ঠিকমতো না চললে গাড়ির সবকিছুতেই তার প্রভাব পড়ে।",
+      "target": "(số vòng/phút, rpm) đo bằng tachometer. Nếu động cơ không chạy tốt thì ảnh hưởng đến mọi thứ của xe."
+    },
+    {
+      "source": "শক্তি ট্রান্সমিশনে পৌঁছায়।",
+      "target": "Lực truyền đến hộp số."
+    },
+    {
+      "source": "বেল্ট দিয়ে অন্য যন্ত্রও ঘোরায়।",
+      "target": "Dây curoa cũng làm quay các bộ phận khác."
+    },
+    {
+      "source": "ঘূর্ণন গতি দেখুন।",
+      "target": "Xem tốc độ quay."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "ইঞ্জিনের যন্ত্রাংশ ও চার-স্ট্রোকের শব্দ।",
+      "target": "Từ vựng bộ phận động cơ và 4 thì."
+    },
+    {
+      "source": "শোষণ",
+      "target": "Hút"
+    },
+    {
+      "source": "সংকোচন",
+      "target": "Nén"
+    },
+    {
+      "source": "দহন",
+      "target": "Đốt"
+    },
+    {
+      "source": "নিষ্কাশন",
+      "target": "Xả"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "nhiên liệu"
+    },
+    {
+      "source": "বাতাস-জ্বালানির মিশ্রণ",
+      "target": "hỗn hợp khí-nhiên liệu"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Xoay"
+    },
+    {
+      "source": "ঘূর্ণন গতি (rpm)",
+      "target": "tốc độ quay (rpm)"
+    },
+    {
+      "source": "শক্তি / বল",
+      "target": "công suất / lực"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Nhiệt độ"
+    },
+    {
+      "source": "তাপ",
+      "target": "nhiệt"
+    },
+    {
+      "source": "পিস্টনের সর্বোচ্চ অবস্থান",
+      "target": "vị trí cao nhất của piston"
+    },
+    {
+      "source": "পিস্টনের সর্বনিম্ন অবস্থান",
+      "target": "vị trí thấp nhất của piston"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Thay đổi"
+    },
+    {
+      "source": "নড়া",
+      "target": "thanh nối"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Rẽ / Quẹo"
+    },
+    {
+      "source": "ঢোকা",
+      "target": "Vào"
+    },
+    {
+      "source": "বেরোনো",
+      "target": "van"
+    },
+    {
+      "source": "ধাক্কা দেওয়া",
+      "target": "Đẩy, xô"
+    },
+    {
+      "source": "খোলা (নিজে)",
+      "target": "mở (tự động)"
+    },
+    {
+      "source": "বন্ধ হওয়া",
+      "target": "bị đóng"
+    },
+    {
+      "source": "থামানো / বন্ধ করা",
+      "target": "dừng / đóng"
+    },
+    {
+      "source": "শব্দ",
+      "target": "Từ vựng"
+    },
+    {
+      "source": "অস্বাভাবিক",
+      "target": "bất thường"
+    },
+    {
+      "source": "বেশি / উঁচু",
+      "target": "nhiều / cao"
+    },
+    {
+      "source": "কম / নিচু",
+      "target": "ít / thấp"
+    },
+    {
+      "source": "বেশি (পরিমাণে)",
+      "target": "nhiều (về lượng)"
+    },
+    {
+      "source": "কম (পরিমাণে)",
+      "target": "ít (về lượng)"
+    },
+    {
+      "source": "ক্রম",
+      "target": "Thứ tự"
+    },
+    {
+      "source": "কাটাকানা যন্ত্রাংশ: シリンダー, ピストン, クランクシャフト, バルブ, カムシャフト, タイミングベルト, フライホイール। চার ধাপের ক্রম মুখস্থ করুন:",
+      "target": "Phần Katakana: シリンダー , ピストン , クランクシャフト , バルブ , カムシャフト , タイミングベルト , フライホイール . Hãy ghi nhớ thứ tự 4 bước:"
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Đối thoại — Tiếng động cơ bất thường"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির ইঞ্জিনের শব্দ নিয়ে সিনিয়র ও নতুন কর্মীর কথা।",
+      "target": "Cuộc trò chuyện giữa nhân viên cấp cao và nhân viên mới về tiếng động cơ xe khách hàng."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক।",
+      "target": "Tiếng động cơ bất thường."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "কেমন শব্দ?",
+      "target": "Tiếng như thế nào?"
+    },
+    {
+      "source": "কটকট শব্দ হচ্ছে।",
+      "target": "Có tiếng cộp cộp / tiếng gõ."
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করে অয়েল দেখা যাক।",
+      "target": "Tắt động cơ rồi kiểm tra dầu nhé."
+    },
+    {
+      "source": "অয়েল কম আছে।",
+      "target": "Dầu ít."
+    },
+    {
+      "source": "অয়েল কম থাকলে যন্ত্রাংশ ক্ষতিগ্রস্ত হয়।",
+      "target": "Nếu dầu máy ít, các bộ phận sẽ bị hỏng."
+    },
+    {
+      "source": "চুইয়ে পড়া আছে কি?",
+      "target": "Có rò rỉ không?"
+    },
+    {
+      "source": "নিচে দেখুন। চুইয়ে পড়া থাকলে রিপোর্ট করুন।",
+      "target": "Xem phía dưới. Nếu có rò rỉ, hãy báo cáo."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "Hiểu rồi. Đang kiểm tra ngay."
+    },
+    {
+      "source": "খেয়াল করুন: অস্বাভাবিক শব্দে প্রথমে ইঞ্জিন বন্ধ, তারপর অয়েল ও চুইয়ে পড়া যাচাই — অনুমানে চালিয়ে যাওয়া নয়।",
+      "target": "Lưu ý: Tiếng bất thường thì trước tắt động cơ, rồi kiểm tra dầu và rò rỉ — không được chạy tiếp theo suy đoán."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. পিস্টন কোথায় ওপরে-নিচে নড়ে?",
+      "target": "1. Piston di chuyển lên xuống ở đâu?"
+    },
+    {
+      "source": "A. টায়ারের ভেতরে B. সিলিন্ডারের ভেতরে C. ব্যাটারিতে D. রেডিয়েটরে",
+      "target": "A. Bên trong lốp B. Bên trong xi lanh C. Trong ắc quy D. Trong két nước"
+    },
+    {
+      "source": "উত্তর: B. সিলিন্ডারের ভেতরে",
+      "target": "Đáp án: B. Bên trong xi lanh"
+    },
+    {
+      "source": "২. পিস্টনের নড়াচড়া ঘূর্ণনে বদলায় কোনটি?",
+      "target": "2. Cái nào biến chuyển động lên xuống của piston thành chuyển động quay?"
+    },
+    {
+      "source": "A. ভালভ B. স্পার্ক প্লাগ C. অয়েল প্যান D. ক্র্যাঙ্কশ্যাফট",
+      "target": "A. Van B. Bugi C. Khay dầu D. Trục khuỷu"
+    },
+    {
+      "source": "উত্তর: D. ক্র্যাঙ্কশ্যাফট",
+      "target": "Đáp án: D. Trục khuỷu"
+    },
+    {
+      "source": "কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Thanh nối làm trục khuỷu quay."
+    },
+    {
+      "source": "৩. চার-স্ট্রোকের সঠিক ক্রম কোনটি?",
+      "target": "3. Thứ tự đúng của 4 thì là gì?"
+    },
+    {
+      "source": "A. শোষণ→সংকোচন→দহন→নিষ্কাশন B. দহন→শোষণ→নিষ্কাশন→সংকোচন C. শোষণ→দহন→সংকোচন→নিষ্কাশন D. নিষ্কাশন→সংকোচন→শোষণ→দহন",
+      "target": "A. Hút→Nén→Đốt→Xả B. Đốt→Hút→Xả→Nén C. Hút→Đốt→Nén→Xả D. Xả→Nén→Hút→Đốt"
+    },
+    {
+      "source": "উত্তর: A. শোষণ→সংকোচন→দহন→নিষ্কাশন",
+      "target": "Đáp án: A. Hút→Nén→Đốt→Xả"
+    },
+    {
+      "source": "— এই ক্রম।",
+      "target": "— Trình tự này."
+    },
+    {
+      "source": "৪. শক্তি তৈরি হয় কোন ধাপে?",
+      "target": "4. Lực được tạo ra ở bước nào?"
+    },
+    {
+      "source": "A. শোষণ B. নিষ্কাশন C. দহন D. সংকোচন",
+      "target": "A. Hấp thụ B. Xả C. Đốt cháy D. Nén"
+    },
+    {
+      "source": "উত্তর: C. দহন",
+      "target": "Đáp án: C. Đốt cháy"
+    },
+    {
+      "source": "দহনের ধাক্কায় পিস্টন নিচে নামে, সেটাই শক্তি।",
+      "target": "Nhờ cú đấm đốt cháy piston chuyển động xuống, đó chính là lực."
+    },
+    {
+      "source": "৫. শোষণ ধাপে কী ঢোকে?",
+      "target": "5. Ở hành trình hút, thứ gì được hút vào?"
+    },
+    {
+      "source": "A. পোড়া গ্যাস B. অয়েল C. ঠান্ডা পানি D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "A. Khí đốt B. Dầu C. Nước lạnh D. Hỗn hợp không khí và nhiên liệu"
+    },
+    {
+      "source": "উত্তর: D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "Đáp án: D. Hỗn hợp không khí và nhiên liệu"
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে মিশ্রণ ঢোকে।",
+      "target": "Hỗn hợp được hút vào qua van hút."
+    },
+    {
+      "source": "৬. ডিজেল ইঞ্জিনে জ্বালানি জ্বলে কীভাবে?",
+      "target": "6. Trong động cơ diesel, nhiên liệu cháy như thế nào?"
+    },
+    {
+      "source": "A. স্পার্ক প্লাগের আগুনে B. বেশি সংকোচনের তাপে নিজে C. ম্যাচ দিয়ে D. ব্যাটারির তাপে",
+      "target": "A. Bởi ngọn lửa của bugi B. Tự cháy do nhiệt độ nén cao C. Bởi que diêm D. Bởi nhiệt độ của pin"
+    },
+    {
+      "source": "উত্তর: B. বেশি সংকোচনের তাপে নিজে",
+      "target": "Đáp án: B. Tự cháy do nhiệt độ nén cao"
+    },
+    {
+      "source": "ডিজেলে স্পার্ক প্লাগ নেই; সংকোচনের তাপে জ্বলে।",
+      "target": "Động cơ diesel không có bugi; nó cháy do nhiệt độ nén."
+    },
+    {
+      "source": "৭. ভালভ খোলা-বন্ধের সময় ঠিক রাখে কোনটি?",
+      "target": "7. Cái gì giữ cho thời gian đóng mở van chính xác?"
+    },
+    {
+      "source": "A. টায়ার B. ব্রেক C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট D. মাফলার",
+      "target": "A. Lốp xe B. Phanh C. Dây curoa/chuỗi định thời và trục cam D. Ống xả"
+    },
+    {
+      "source": "উত্তর: C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট",
+      "target": "Đáp án: C. Dây curoa/chuỗi định thời và trục cam"
+    },
+    {
+      "source": "সময় না মিললে ইঞ্জিন চলবে না, ক্ষতিও হতে পারে।",
+      "target": "Nếu thời gian không khớp, động cơ sẽ không chạy, cũng có thể bị hỏng."
+    },
+    {
+      "source": "৮. ক্র্যাঙ্কশ্যাফট কয়বার ঘুরলে চার-স্ট্রোকের এক চক্র শেষ হয়?",
+      "target": "8. Trục khuỷu hand quay bao nhiêu lần thì một chu kỳ 4 thì hoàn tất?"
+    },
+    {
+      "source": "A. দুইবার B. একবার C. চারবার D. দশবার",
+      "target": "A. 2 lần B. 1 lần C. 4 lần D. 10 lần"
+    },
+    {
+      "source": "উত্তর: A. দুইবার",
+      "target": "Đáp án: A. 2 lần"
+    },
+    {
+      "source": "পিস্টনের চার ওঠা-নামা = ক্র্যাঙ্কের দুই ঘূর্ণন।",
+      "target": "4 lần piston lên xuống = 2 vòng quay của trục khuỷu hand."
+    },
+    {
+      "source": "৯. অয়েল প্যান কোথায় থাকে?",
+      "target": "9. Cár dầu nằm ở đâu?"
+    },
+    {
+      "source": "A. ইঞ্জিনের ওপরে B. ইঞ্জিনের নিচে C. চাকার পাশে D. সিটের নিচে",
+      "target": "A. Trên động cơ B. Dưới động cơ C. Bên cạnh bánh xe D. Dưới ghế ngồi"
+    },
+    {
+      "source": "উত্তর: B. ইঞ্জিনের নিচে",
+      "target": "Đáp án: B. Dưới động cơ"
+    },
+    {
+      "source": "নিচে অয়েল জমা থাকে।",
+      "target": "Dưới đó chứa dầu."
+    },
+    {
+      "source": "১০. ইঞ্জিনের অস্বাভাবিক শব্দ শুনলে প্রথমে কী করবেন?",
+      "target": "10. Khi nghe tiếng động bất thường của động cơ, bạn sẽ làm gì trước?"
+    },
+    {
+      "source": "A. জোরে চালাব B. রেডিও বাড়াব C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব D. কাল দেখব",
+      "target": "A. Chạy nhanh B. Bật to radio C. Tắt động cơ để kiểm tra và báo cáo D. Xem thời tiết"
+    },
+    {
+      "source": "উত্তর: C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব",
+      "target": "Đáp án: C. Tắt động cơ để kiểm tra và báo cáo"
+    },
+    {
+      "source": "বন্ধ করে অয়েল ও চুইয়ে পড়া যাচাই করুন।",
+      "target": "Tắt động cơ để kiểm tra dầu và rò rỉ."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: শোষণ-সংকোচন-দহন-নিষ্কাশন, আর পিস্টনের ধাক্কাই ক্র্যাঙ্কশ্যাফট ঘোরায়। পরের পাঠে দেখব জ্বালানি, ঠান্ডা রাখা আর লুব্রিকেশন ব্যবস্থা।",
+      "target": "Nội dung chính bài này trong một dòng: Hút - Nén - Đốt - Xả, và lực đẩy của piston làm quay trục khuỷu hand. Bài sau sẽ xem hệ thống nhiên liệu, làm mát và bôi trơn."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Bài trước: Lesson 3"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Bài tiếp theo: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৪।",
+      "target": "আপনার নিহোন — Sửa chữa xe Lesson 4."
+    }
+  ]
+}

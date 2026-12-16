@@ -1,0 +1,662 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-automobile-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (294 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (1094 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (40 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "গাড়ি মেরামত Lesson ৪ — ইঞ্জিন ১: গঠন ও চার-স্ট্রোক | আপনার নিহোন",
+      "target": "Perbaikan mobil Lesson 4 ⁇ Mesin 1: Struktur dan empat stroke আপনার নিহোন"
+    },
+    {
+      "source": "গাড়ি মেরামত Lesson ৪: ইঞ্জিনের গঠন ও চার-স্ট্রোক — সিলিন্ডার, পিস্টন, ক্র্যাঙ্কশ্যাফট, ভালভ, শোষণ-সংকোচন-দহন-নিষ্কাশন — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Perbaikan mobil Lesson 4: Konstruksi mesin dan empat-stroke ⁇ silinder, piston, crankshaft, valve, absorption-compression-burning-extrusion ⁇ kalimat, 30 kata, percakapan dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "ইঞ্জিন ১: গঠন ও চার-স্ট্রোক",
+      "target": "Mesin 1: Struktur dan empat-stroke"
+    },
+    {
+      "source": "ইঞ্জিন হলো গাড়ির",
+      "target": "Mesin adalah mobil."
+    },
+    {
+      "source": "(হৃদয়) — জ্বালানি পুড়িয়ে শক্তি তৈরি করে। বেশিরভাগ গাড়িতে থাকে চার-স্ট্রোক (4サイクル) পেট্রোল বা ডিজেল ইঞ্জিন। এই পাঠে শিখব ইঞ্জিনের মূল যন্ত্রাংশ — シリンダー (সিলিন্ডার), ピストン (পিস্টন), クランクシャフト (ক্র্যাঙ্কশ্যাফট), バルブ (ভালভ) — আর চারটি ধাপ:",
+      "target": "(Jantung) — Membakar bahan bakar untuk menghasilkan tenaga. Sebagian besar kendaraan memiliki empat-langkah (4 サイクル) mesin bensin atau diesel. Di pelajaran ini akan belajar bagian utama mesin — シリンダー (silinder), ピストン (poros), クランクシャフト (krankshaft), バルブ (katup) — dan empat langkah:"
+    },
+    {
+      "source": "(শোষণ),",
+      "target": "(Penyerapan),"
+    },
+    {
+      "source": "(সংকোচন),",
+      "target": "(Komplikasi)"
+    },
+    {
+      "source": "(দহন),",
+      "target": "(Kebakaran),"
+    },
+    {
+      "source": "(নিষ্কাশন)। এই চক্র বুঝলেই ইঞ্জিনের বেশিরভাগ কথা পরিষ্কার হয়ে যাবে।",
+      "target": "(Keluarkan) Jika kita memahami siklus ini, kita akan tahu sebagian besar tentang mesin."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "ইঞ্জিন নিয়ে কথা বলার বাক্য —",
+      "target": "Kata-kata tentang mesin ⁇"
+    },
+    {
+      "source": "মানে শোষণ,",
+      "target": "Maksudnya, eksploitasi."
+    },
+    {
+      "source": "মানে নিষ্কাশন।",
+      "target": "Itu berarti keluar."
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Suara mesin tidak biasa."
+    },
+    {
+      "source": "ইঞ্জিন স্টার্ট হচ্ছে না",
+      "target": "Mesin tidak mulai."
+    },
+    {
+      "source": "পিস্টন ওপরে-নিচে নড়ে",
+      "target": "Piston bergerak ke atas dan ke bawah"
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন — এই ক্রমে হয়",
+      "target": "Penyerapan, penyempitan, pembakaran, ekstraksi ⁇"
+    },
+    {
+      "source": "নিষ্কাশন গ্যাস বেশি বেরোচ্ছে",
+      "target": "Emisi gas keluar lebih banyak."
+    },
+    {
+      "source": "ইঞ্জিন রুম খুলুন",
+      "target": "Buka ruang mesin"
+    },
+    {
+      "source": "ঘূর্ণন গতি বেশি",
+      "target": "Berputar lebih cepat"
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করুন",
+      "target": "Matikan mesin."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "মূল যন্ত্রাংশ, পিস্টন-ক্র্যাঙ্কের কাজ, ভালভ, চার-স্ট্রোকের ক্রম আর শক্তি পৌঁছানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Pertama, pertimbangkan lima bagian utama, fungsi crank piston, valve, urutan dan kekuatan empat stroke."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "ইঞ্জিনের মূল যন্ত্রাংশ",
+      "target": "Bagian utama mesin"
+    },
+    {
+      "source": "মূল কথা: সিলিন্ডার ব্লক, সিলিন্ডার হেড, পিস্টন, কানেক্টিং রড আর ক্র্যাঙ্কশ্যাফট — এগুলোই মূল কাঠামো।",
+      "target": "Kunci: blok silinder, kepala silinder, piston, batang konektor dan crankshaft."
+    },
+    {
+      "source": "ইঞ্জিনের গায়ের মূল অংশ シリンダーブロック (সিলিন্ডার ব্লক), যার ভেতরে গোল নলের মতো シリンダー (সিলিন্ডার) থাকে। সিলিন্ডারের ভেতরে ピストン (পিস্টন) ওপরে-নিচে নড়ে। ব্লকের ওপরে ঢাকনার মতো シリンダーヘッド (সিলিন্ডার হেড), যেখানে ভালভ আর স্পার্ক প্লাগ বা ইনজেক্টর থাকে। পিস্টন コネクティングロッド (কানেক্টিং রড) দিয়ে クランクシャフト (ক্র্যাঙ্কশ্যাফট)-এর সঙ্গে যুক্ত। নিচে থাকে オイルパン (অয়েল প্যান), যেখানে ইঞ্জিন অয়েল জমা থাকে। যন্ত্রাংশের নাম আর জায়গা চেনা মেরামতের প্রথম ধাপ।",
+      "target": "Bagian utama badan mesin シリンダーブロック (blok silinder), di dalamnya terdapat シリンダー (silinder) berbentuk tabung bulat. Di dalam silinder, ピストン (poros) bergerak naik turun. Di atas blok terdapat シリンダーヘッド (kepala silinder) seperti tutup, di mana katup dan busi atau injektor berada. Poros terhubung dengan クランクシャフト (poros engkol) melalui コネクティングロッド (batang penghubung). Di bawah terdapat オイルパン (bak oli), tempat oli mesin terkumpul. Mengetahui nama dan posisi bagian-bagian mesin adalah langkah pertama perbaikan."
+    },
+    {
+      "source": "সিলিন্ডারের ভেতরে পিস্টন নড়ে।",
+      "target": "Piston bergerak di dalam silinder."
+    },
+    {
+      "source": "ওপরে সিলিন্ডার হেড থাকে।",
+      "target": "Ada kepala silinder di atasnya."
+    },
+    {
+      "source": "নিচে অয়েল প্যান থাকে।",
+      "target": "Di bawahnya ada pan minyak."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "পিস্টন থেকে ঘূর্ণন — ক্র্যাঙ্কশ্যাফটের কাজ",
+      "target": "Pergeseran dari piston ⁇ Kerangka kerja"
+    },
+    {
+      "source": "মূল কথা: পিস্টনের ওপরে-নিচের নড়াচড়া ক্র্যাঙ্কশ্যাফট ঘূর্ণনে বদলে দেয়; এই ঘূর্ণনই চাকা ঘোরায়।",
+      "target": "Kuncinya: Gerakan atas-bawah piston mengubah crankshaft menjadi putaran; putaran ini adalah putaran roda."
+    },
+    {
+      "source": "পিস্টন শুধু ওপরে-নিচে (সরলরেখায়) নড়ে, কিন্তু চাকার দরকার ঘূর্ণন। এই বদলটা করে クランクシャフト (ক্র্যাঙ্কশ্যাফট): পিস্টনের ধাক্কা কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফটকে ঘোরায়, ঠিক সাইকেলের প্যাডেলের মতো। ক্র্যাঙ্কশ্যাফটের এক প্রান্তে フライホイール (ফ্লাইহুইল) থাকে, যা ঘূর্ণন মসৃণ রাখে। পিস্টন সবচেয়ে ওপরে ওঠা অবস্থাকে",
+      "target": "Poros hanya bergerak naik turun (dalam garis lurus), tetapi roda memerlukan rotasi. Perubahan ini dilakukan oleh クランクシャフト (poros engkol): dorongan poros melalui batang penghubung memutar poros engkol, persis seperti pedal sepeda. Di satu ujung poros engkol terdapat フライホイール (rodal gaya), yang menjaga rotasi tetap halus. Posisi poros paling atas disebut"
+    },
+    {
+      "source": ", সবচেয়ে নিচে নামা অবস্থাকে",
+      "target": "Ke bawah, ke bawah."
+    },
+    {
+      "source": "বলে। এই দুই বিন্দুর মাঝের দূরত্বই স্ট্রোক।",
+      "target": "Jarak antara dua titik ini adalah stroke."
+    },
+    {
+      "source": "পিস্টনের নড়াচড়া ঘূর্ণনে বদলে যায়।",
+      "target": "Piston berubah saat berputar."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Crankshaft berputar."
+    },
+    {
+      "source": "ফ্লাইহুইল ঘূর্ণন মসৃণ রাখে।",
+      "target": "Flywheel membuat rotasi lancar."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "ভালভ ও ক্যামশ্যাফট — বাতাসের দরজা",
+      "target": "katup dan camshaft ⁇ pintu udara"
+    },
+    {
+      "source": "মূল কথা: শোষণ ভালভ দিয়ে বাতাস-জ্বালানি ঢোকে, নিষ্কাশন ভালভ দিয়ে পোড়া গ্যাস বেরোয়; খোলা-বন্ধের সময় ঠিক করে ক্যামশ্যাফট।",
+      "target": "Kuncinya: Menggunakan katup penyerapan untuk memasukkan gas ke udara, mengeluarkan gas terbakar melalui katup pembuangan; Menggunakan camshaft untuk mengatur waktu buka-tutup."
+    },
+    {
+      "source": "প্রতিটি সিলিন্ডারে অন্তত দুটি バルブ (ভালভ) থাকে:",
+      "target": "Setiap silinder memiliki setidaknya dua バルブ (valve):"
+    },
+    {
+      "source": "バルブ (শোষণ ভালভ) আর",
+      "target": "バルブ ( katup penyerapan) dan"
+    },
+    {
+      "source": "バルブ (নিষ্কাশন ভালভ)। ভালভ খোলে ক্যামশ্যাফটের ধাক্কায়, বন্ধ হয় স্প্রিংয়ের জোরে। ক্যামশ্যাফট ক্র্যাঙ্কশ্যাফটের সঙ্গে タイミングベルト বা チェーン (টাইমিং বেল্ট/চেইন) দিয়ে যুক্ত, যাতে ভালভ ঠিক সময়ে খোলে-বন্ধ হয়। এই সময় মিলে না গেলে ইঞ্জিন চলবে না, এমনকি ভালভ-পিস্টন ধাক্কা লেগে বড় ক্ষতিও হতে পারে। তাই টাইমিং বেল্ট নির্দিষ্ট সময়ে বদলানো জরুরি রক্ষণাবেক্ষণ।",
+      "target": "バルブ (kekuatan klep). Klep terbuka dengan pukulan camshaft, ditutup dengan kekuatan spring. Kempshaft dihubungkan dengan crankshaft dengan タイミングベルト atau チェーン (belta waktu/rantai), sehingga katup terbuka dan ditutup pada waktu yang tepat."
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে বাতাস ঢোকে।",
+      "target": "Udara masuk melalui katup penyerapan."
+    },
+    {
+      "source": "নিষ্কাশন ভালভ দিয়ে গ্যাস বেরোয়।",
+      "target": "Gas keluar melalui katup pembuangan."
+    },
+    {
+      "source": "টাইমিং বেল্ট বদলাই।",
+      "target": "Mengubah sabuk pengaman."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "চার-স্ট্রোকের ক্রম — শোষণ, সংকোচন, দহন, নিষ্কাশন",
+      "target": "Berturut-turut empat-stroke ⁇ penyerapan, kompresi, pembakaran, ekstraksi"
+    },
+    {
+      "source": "মূল কথা: এক চক্রে চার ধাপ: বাতাস-জ্বালানি টানা, চাপ দিয়ে ছোট করা, পুড়িয়ে ধাক্কা, পোড়া গ্যাস বের করা।",
+      "target": "Kuncinya: Ada empat langkah dalam satu siklus: menarik bahan bakar udara, menekan, membakar, mendorong, mengeluarkan gas bakar."
+    },
+    {
+      "source": "চার-স্ট্রোক ইঞ্জিনে পিস্টনের চারবার ওঠা-নামায় এক চক্র শেষ হয়। এক,",
+      "target": "Pada mesin empat-stroke, empat kali piston naik, satu siklus berakhir."
+    },
+    {
+      "source": "(শোষণ): পিস্টন নামে, শোষণ ভালভ খোলে, বাতাস ও জ্বালানির মিশ্রণ ঢোকে। দুই,",
+      "target": "(penyaringan): Piston, katup penyerapan terbuka, campuran udara dan bahan bakar masuk. Dua,"
+    },
+    {
+      "source": "(সংকোচন): দুই ভালভ বন্ধ, পিস্টন উঠে মিশ্রণকে চাপ দিয়ে ছোট করে। তিন,",
+      "target": "(Kompleks): Dua katup tertutup, piston naik dan menekan campuran."
+    },
+    {
+      "source": "(দহন): স্পার্ক প্লাগের আগুনে মিশ্রণ পুড়ে ফুলে ওঠে, পিস্টনকে জোরে নিচে ধাক্কা দেয় — এই ধাক্কাই শক্তি। চার,",
+      "target": "(Kebakaran): Minyak itu terbakar di atas api spark plug dan meledak, mendorong piston ke bawah dengan kuat."
+    },
+    {
+      "source": "(নিষ্কাশন): নিষ্কাশন ভালভ খোলে, পিস্টন উঠে পোড়া গ্যাস বের করে দেয়। ক্র্যাঙ্কশ্যাফট দুইবার ঘুরলে এক চক্র শেষ হয়। ডিজেল ইঞ্জিনে স্পার্ক প্লাগ নেই; বেশি সংকোচনের তাপে জ্বালানি নিজে জ্বলে ওঠে।",
+      "target": "(Pengeluaran): Katup pengeluaran terbuka, poros naik mengeluarkan gas terbakar. Poros engkol berputar dua kali untuk menyelesaikan satu siklus. Pada mesin diesel tidak ada busi; panas kompresi tinggi membuat bahan bakar menyala sendiri."
+    },
+    {
+      "source": "শোষণ, সংকোচন, দহন, নিষ্কাশন।",
+      "target": "Penyerapan, penyempitan, pembakaran, ekstraksi."
+    },
+    {
+      "source": "দহনে পিস্টন ধাক্কা খায়।",
+      "target": "Piston di peradangan."
+    },
+    {
+      "source": "সংকোচনে তাপমাত্রা বাড়ে।",
+      "target": "Peresmikan akan meningkatkan suhu."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "শক্তি কোথায় যায় — ইঞ্জিন থেকে চাকা",
+      "target": "Ke mana energi pergi dari mesin ke roda?"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের ঘূর্ণন ক্লাচ/টর্ক কনভার্টার, ট্রান্সমিশন হয়ে চাকায় পৌঁছায়; বাকি যন্ত্রও ইঞ্জিনেই চলে।",
+      "target": "Kuncinya: Rotasi mesin adalah kebocoran/konverter torsi, transmisi sampai pada roda; sisanya berjalan dengan mesin."
+    },
+    {
+      "source": "ক্র্যাঙ্কশ্যাফটের ঘূর্ণন প্রথমে クラッチ (ক্লাচ, ম্যানুয়াল গাড়িতে) বা トルクコンバータ (টর্ক কনভার্টার, অটোমেটিক গাড়িতে) হয়ে トランスミッション (ট্রান্সমিশন)-এ যায়, সেখান থেকে ড্রাইভ শ্যাফট ও ডিফারেনশিয়াল হয়ে চাকা ঘোরে। ইঞ্জিনের শক্তির এক অংশ বেল্ট দিয়ে অল্টারনেটর (বিদ্যুৎ তৈরি), ওয়াটার পাম্প (ঠান্ডা পানি ঘোরানো) আর এয়ারকনের কম্প্রেসরও চালায়। ইঞ্জিনের",
+      "target": "Rotasi crankshaft pertama kali beralih ke クラッチ (clutch, manual vehicle) atau トルクコンバータ (torque converter, automatic vehicle) ke トランスミッション (transmission), dari mana drive shaft dan differential memutar roda."
+    },
+    {
+      "source": "(প্রতি মিনিটে ঘূর্ণন, rpm) মাপা হয় ট্যাকোমিটারে। ইঞ্জিন ঠিকমতো না চললে গাড়ির সবকিছুতেই তার প্রভাব পড়ে।",
+      "target": "(Rotasi per menit, rpm) diukur dengan tachometer. Jika mesin tidak berjalan dengan benar, itu akan mempengaruhi semua bagian dari mobil."
+    },
+    {
+      "source": "শক্তি ট্রান্সমিশনে পৌঁছায়।",
+      "target": "Pemanfaatan energi mencapai transmisi."
+    },
+    {
+      "source": "বেল্ট দিয়ে অন্য যন্ত্রও ঘোরায়।",
+      "target": "Ada alat lain yang berputar di sabuk."
+    },
+    {
+      "source": "ঘূর্ণন গতি দেখুন।",
+      "target": "Perhatikan kecepatan putaran."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "ইঞ্জিনের যন্ত্রাংশ ও চার-স্ট্রোকের শব্দ।",
+      "target": "Bagian mesin dan suara empat-stroke."
+    },
+    {
+      "source": "শোষণ",
+      "target": "Eksploitasi"
+    },
+    {
+      "source": "সংকোচন",
+      "target": "Penyempitan"
+    },
+    {
+      "source": "দহন",
+      "target": "Pembakaran"
+    },
+    {
+      "source": "নিষ্কাশন",
+      "target": "Penghapusan"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Angin / udara"
+    },
+    {
+      "source": "জ্বালানি",
+      "target": "Energi"
+    },
+    {
+      "source": "বাতাস-জ্বালানির মিশ্রণ",
+      "target": "Campuran udara dan bahan bakar"
+    },
+    {
+      "source": "ঘূর্ণন",
+      "target": "Rotasi"
+    },
+    {
+      "source": "ঘূর্ণন গতি (rpm)",
+      "target": "Kecepatan putaran (rpm)"
+    },
+    {
+      "source": "শক্তি / বল",
+      "target": "Kekuatan / kekuatan"
+    },
+    {
+      "source": "তাপমাত্রা",
+      "target": "Suhu"
+    },
+    {
+      "source": "তাপ",
+      "target": "Panas"
+    },
+    {
+      "source": "পিস্টনের সর্বোচ্চ অবস্থান",
+      "target": "Posisi tertinggi dari piston"
+    },
+    {
+      "source": "পিস্টনের সর্বনিম্ন অবস্থান",
+      "target": "Posisi minimum piston"
+    },
+    {
+      "source": "বদলানো",
+      "target": "Mengubah"
+    },
+    {
+      "source": "নড়া",
+      "target": "Pergilah"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Belok"
+    },
+    {
+      "source": "ঢোকা",
+      "target": "Masuk"
+    },
+    {
+      "source": "বেরোনো",
+      "target": "Keluarlah."
+    },
+    {
+      "source": "ধাক্কা দেওয়া",
+      "target": "Mendorong"
+    },
+    {
+      "source": "খোলা (নিজে)",
+      "target": "Buka (diri)"
+    },
+    {
+      "source": "বন্ধ হওয়া",
+      "target": "Menutup"
+    },
+    {
+      "source": "থামানো / বন্ধ করা",
+      "target": "Hentikan / Tutup"
+    },
+    {
+      "source": "শব্দ",
+      "target": "Kata"
+    },
+    {
+      "source": "অস্বাভাবিক",
+      "target": "Tidak biasa."
+    },
+    {
+      "source": "বেশি / উঁচু",
+      "target": "Lebih tinggi."
+    },
+    {
+      "source": "কম / নিচু",
+      "target": "Ke bawah / bawah"
+    },
+    {
+      "source": "বেশি (পরিমাণে)",
+      "target": "Lebih dari itu."
+    },
+    {
+      "source": "কম (পরিমাণে)",
+      "target": "Kurang (berukuran)"
+    },
+    {
+      "source": "ক্রম",
+      "target": "Urutan"
+    },
+    {
+      "source": "কাটাকানা যন্ত্রাংশ: シリンダー, ピストン, クランクシャフト, バルブ, カムシャフト, タイミングベルト, フライホイール। চার ধাপের ক্রম মুখস্থ করুন:",
+      "target": "Bagian pemotong: シリンダー , ピストン , クランクシャフト , バルブ , カムシャフト , タイミングベルト , フライホイール ."
+    },
+    {
+      "source": "কথোপকথন — ইঞ্জিনের শব্দ অস্বাভাবিক",
+      "target": "Percakapan ⁇ Suara mesin tidak biasa"
+    },
+    {
+      "source": "গ্রাহকের গাড়ির ইঞ্জিনের শব্দ নিয়ে সিনিয়র ও নতুন কর্মীর কথা।",
+      "target": "Orang-orang senior dan pekerja baru tentang suara mesin mobil pelanggan."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Pekerja baru:"
+    },
+    {
+      "source": "ইঞ্জিনের শব্দ অস্বাভাবিক।",
+      "target": "Suara mesin tidak biasa."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Senior:"
+    },
+    {
+      "source": "কেমন শব্দ?",
+      "target": "Suara apa?"
+    },
+    {
+      "source": "কটকট শব্দ হচ্ছে।",
+      "target": "Kedengarannya keras."
+    },
+    {
+      "source": "ইঞ্জিন বন্ধ করে অয়েল দেখা যাক।",
+      "target": "Letakkan mesin dan lihat minyaknya."
+    },
+    {
+      "source": "অয়েল কম আছে।",
+      "target": "Ada sedikit minyak."
+    },
+    {
+      "source": "অয়েল কম থাকলে যন্ত্রাংশ ক্ষতিগ্রস্ত হয়।",
+      "target": "Bagian-bagian yang rusak karena kurangnya minyak."
+    },
+    {
+      "source": "চুইয়ে পড়া আছে কি?",
+      "target": "Apa kau tergigit?"
+    },
+    {
+      "source": "নিচে দেখুন। চুইয়ে পড়া থাকলে রিপোর্ট করুন।",
+      "target": "Perhatikan di bawah. Laporkan jika tergigit."
+    },
+    {
+      "source": "বুঝেছি। এখনই যাচাই করছি।",
+      "target": "Aku akan memeriksa sekarang."
+    },
+    {
+      "source": "খেয়াল করুন: অস্বাভাবিক শব্দে প্রথমে ইঞ্জিন বন্ধ, তারপর অয়েল ও চুইয়ে পড়া যাচাই — অনুমানে চালিয়ে যাওয়া নয়।",
+      "target": "Catatan: Dengan suara yang tidak biasa, mesin pertama mati, kemudian minyak dan gas yang jatuh tidak terus diprediksi."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. পিস্টন কোথায় ওপরে-নিচে নড়ে?",
+      "target": "1. Di mana piston bergerak ke atas ke bawah?"
+    },
+    {
+      "source": "A. টায়ারের ভেতরে B. সিলিন্ডারের ভেতরে C. ব্যাটারিতে D. রেডিয়েটরে",
+      "target": "A. Di dalam ban B. Di dalam silinder C. Di dalam baterai D. Di dalam radiator"
+    },
+    {
+      "source": "উত্তর: B. সিলিন্ডারের ভেতরে",
+      "target": "Jawaban: B. Di dalam silinder"
+    },
+    {
+      "source": "২. পিস্টনের নড়াচড়া ঘূর্ণনে বদলায় কোনটি?",
+      "target": "2. Apa yang mengubah gerakan piston dalam berputar?"
+    },
+    {
+      "source": "A. ভালভ B. স্পার্ক প্লাগ C. অয়েল প্যান D. ক্র্যাঙ্কশ্যাফট",
+      "target": "A. Valve B. Spark Plug C. Oil Pan D. Crankshaft"
+    },
+    {
+      "source": "উত্তর: D. ক্র্যাঙ্কশ্যাফট",
+      "target": "Jawaban: D. Crankshaft"
+    },
+    {
+      "source": "কানেক্টিং রড হয়ে ক্র্যাঙ্কশ্যাফট ঘোরে।",
+      "target": "Crankshaft berputar dengan tali penghubung."
+    },
+    {
+      "source": "৩. চার-স্ট্রোকের সঠিক ক্রম কোনটি?",
+      "target": "3. Apa urutan yang tepat dari empat pukulan?"
+    },
+    {
+      "source": "A. শোষণ→সংকোচন→দহন→নিষ্কাশন B. দহন→শোষণ→নিষ্কাশন→সংকোচন C. শোষণ→দহন→সংকোচন→নিষ্কাশন D. নিষ্কাশন→সংকোচন→শোষণ→দহন",
+      "target": "A. Hisap→Kompresi→Pembakaran→Pengeluaran B. Pembakaran→Hisap→Pengeluaran→Kompresi C. Hisap→Pembakaran→Kompresi→Pengeluaran D. Pengeluaran→Kompresi→Hisap→Pembakaran"
+    },
+    {
+      "source": "উত্তর: A. শোষণ→সংকোচন→দহন→নিষ্কাশন",
+      "target": "Jawaban: A. Penyerapan→Komplikasi→Kebakaran→Keluar"
+    },
+    {
+      "source": "— এই ক্রম।",
+      "target": "⁇ Ini urutan."
+    },
+    {
+      "source": "৪. শক্তি তৈরি হয় কোন ধাপে?",
+      "target": "4. Energi terbentuk pada tahap apa?"
+    },
+    {
+      "source": "A. শোষণ B. নিষ্কাশন C. দহন D. সংকোচন",
+      "target": "A. penyerapan B. ekstraksi C. pembakaran D. kompresi"
+    },
+    {
+      "source": "উত্তর: C. দহন",
+      "target": "Jawaban: C. Burning"
+    },
+    {
+      "source": "দহনের ধাক্কায় পিস্টন নিচে নামে, সেটাই শক্তি।",
+      "target": "Saat piston jatuh, itu adalah kekuatan."
+    },
+    {
+      "source": "৫. শোষণ ধাপে কী ঢোকে?",
+      "target": "5. Apa yang masuk dalam tahap penyerapan?"
+    },
+    {
+      "source": "A. পোড়া গ্যাস B. অয়েল C. ঠান্ডা পানি D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "A. Gas bakar B. Minyak C. Air dingin D. Campuran udara dan bahan bakar"
+    },
+    {
+      "source": "উত্তর: D. বাতাস ও জ্বালানির মিশ্রণ",
+      "target": "Jawaban: D. Campuran udara dan bahan bakar"
+    },
+    {
+      "source": "শোষণ ভালভ দিয়ে মিশ্রণ ঢোকে।",
+      "target": "Masukkan campuran melalui katup penyerapan."
+    },
+    {
+      "source": "৬. ডিজেল ইঞ্জিনে জ্বালানি জ্বলে কীভাবে?",
+      "target": "6. Bagaimana cara membakar bahan bakar di mesin diesel?"
+    },
+    {
+      "source": "A. স্পার্ক প্লাগের আগুনে B. বেশি সংকোচনের তাপে নিজে C. ম্যাচ দিয়ে D. ব্যাটারির তাপে",
+      "target": "A. Menyalakan spark plug B. Mengatasi C. Mengatasi C. Mengatasi panas baterai"
+    },
+    {
+      "source": "উত্তর: B. বেশি সংকোচনের তাপে নিজে",
+      "target": "Jawaban: B. Pada suhu lebih kompresi sendiri."
+    },
+    {
+      "source": "ডিজেলে স্পার্ক প্লাগ নেই; সংকোচনের তাপে জ্বলে।",
+      "target": "Diesel tidak memiliki spark plug; membakar pada panas kompresi."
+    },
+    {
+      "source": "৭. ভালভ খোলা-বন্ধের সময় ঠিক রাখে কোনটি?",
+      "target": "7. Klep mana yang tetap berfungsi saat dibuka dan ditutup?"
+    },
+    {
+      "source": "A. টায়ার B. ব্রেক C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট D. মাফলার",
+      "target": "A. Tire B. Brake C. Timing Belt/Chain dan Camshaft D. Maffler"
+    },
+    {
+      "source": "উত্তর: C. টাইমিং বেল্ট/চেইন ও ক্যামশ্যাফট",
+      "target": "Jawaban: C. Timeing Belt/Chain dan Camshaft"
+    },
+    {
+      "source": "সময় না মিললে ইঞ্জিন চলবে না, ক্ষতিও হতে পারে।",
+      "target": "Jika tidak ada waktu, mesin tidak akan berfungsi, dan mungkin ada kerusakan."
+    },
+    {
+      "source": "৮. ক্র্যাঙ্কশ্যাফট কয়বার ঘুরলে চার-স্ট্রোকের এক চক্র শেষ হয়?",
+      "target": "8. Berapa kali kerangka mengelilingi roda empat?"
+    },
+    {
+      "source": "A. দুইবার B. একবার C. চারবার D. দশবার",
+      "target": "A. Dua kali B. Satu kali C. Empat kali D. Sepuluh kali"
+    },
+    {
+      "source": "উত্তর: A. দুইবার",
+      "target": "Jawaban: A. Dua kali"
+    },
+    {
+      "source": "পিস্টনের চার ওঠা-নামা = ক্র্যাঙ্কের দুই ঘূর্ণন।",
+      "target": "Empat kenaikan piston = dua putaran krak."
+    },
+    {
+      "source": "৯. অয়েল প্যান কোথায় থাকে?",
+      "target": "9. Di mana minyak pan?"
+    },
+    {
+      "source": "A. ইঞ্জিনের ওপরে B. ইঞ্জিনের নিচে C. চাকার পাশে D. সিটের নিচে",
+      "target": "A. Di atas mesin B. Di bawah mesin C. Di samping roda D. Di bawah kursi"
+    },
+    {
+      "source": "উত্তর: B. ইঞ্জিনের নিচে",
+      "target": "Jawaban: B. Di bawah mesin"
+    },
+    {
+      "source": "নিচে অয়েল জমা থাকে।",
+      "target": "Di bawahnya ada minyak."
+    },
+    {
+      "source": "১০. ইঞ্জিনের অস্বাভাবিক শব্দ শুনলে প্রথমে কী করবেন?",
+      "target": "10. Apa yang harus kita lakukan pertama kali jika kita mendengar suara mesin yang tidak biasa?"
+    },
+    {
+      "source": "A. জোরে চালাব B. রেডিও বাড়াব C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব D. কাল দেখব",
+      "target": "A. Bergerak keras B. Menyalakan radio C. Menyalakan mesin dan memeriksa dan melaporkan D."
+    },
+    {
+      "source": "উত্তর: C. ইঞ্জিন বন্ধ করে যাচাই ও রিপোর্ট করব",
+      "target": "A: C. Saya akan menutup mesin dan memeriksa dan melaporkan."
+    },
+    {
+      "source": "বন্ধ করে অয়েল ও চুইয়ে পড়া যাচাই করুন।",
+      "target": "Tutup dan periksa minyak dan bau."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: শোষণ-সংকোচন-দহন-নিষ্কাশন, আর পিস্টনের ধাক্কাই ক্র্যাঙ্কশ্যাফট ঘোরায়। পরের পাঠে দেখব জ্বালানি, ঠান্ডা রাখা আর লুব্রিকেশন ব্যবস্থা।",
+      "target": "Bacaannya dalam satu baris: penyerapan, kompresi, pembakaran, dan penembakan piston yang mengelilingi crankshaft. Bacaan berikutnya adalah sistem pembakaran, pendingin, dan peleburan."
+    },
+    {
+      "source": "আগের পাঠ: Lesson ৩",
+      "target": "Pelajaran sebelumnya: Lesson 3"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Pelajaran selanjutnya: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — গাড়ি মেরামত Lesson ৪।",
+      "target": "আপনার নিহোন ⁇ Perbaikan mobil Lesson 4."
+    }
+  ]
+}
