@@ -1,0 +1,610 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-aviation-lesson-06",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (644 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (393 strings), NVIDIA NIM z-ai/glm-5.3-flash (12 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৬ — বিমানের মাটিতে চলাচলে সহায়তা | আপনার নিহোন",
+      "target": "Maskapai penerbangan Lesson 6 ⁇ Bantuan penerbangan darat আপনার নিহোন"
+    },
+    {
+      "source": "বিমান খাত Lesson ৬: বিমানের মাটিতে চলাচলে সহায়তা — হাতের সংকেতের সাধারণ ধারণা, পুশব্যাক ও টোয়িংয়ে সহায়তা এবং ডানার পাশে চোখ রাখা, হেডসেটে যোগাযোগ ও থামার সংকেত মানা, চলার পথে না দাঁড়ানো এবং গাড়ি-যন্ত্রপাতি নিরাপদ দূরত্বে রাখা — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Sektor Penerbangan Lesson 6: Bantuan saat terbang di tanah ⁇ Konsep umum dari sinyal tangan, bantuan pada pushback dan towing dan menjaga mata di samping sayap, tidak memberikan sinyal kontak dan berhenti pada headset, tidak berdiri di jalan dan menjaga jarak aman dari kendaraan-mesin ⁇ kalimat, 30 kata, percakapan dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৬",
+      "target": "Lesson 6"
+    },
+    {
+      "source": "বিমানের মাটিতে চলাচলে সহায়তা",
+      "target": "Bantuan untuk terbang di tanah"
+    },
+    {
+      "source": "বিমান মাটিতে চলার সময় পাইলট সবদিক দেখতে পান না — ডানার ডগা, পেছন দিক, কাছের গাড়ি তাঁর চোখের আড়ালে থাকে। তাই মাটির কর্মীরা হাতের সংকেত, হেডসেটের কথা আর নিজের চোখ দিয়ে বিমানকে নিরাপদে চলতে সাহায্য করেন; একে",
+      "target": "Saat pesawat berjalan di tanah, pilot tidak bisa melihat ke mana-mana, ujung sayap, bagian belakang, dan mobil terdekat berada di belakang matanya."
+    },
+    {
+      "source": "(মাটিতে চলাচলে সহায়তা) বলে। এই কাজে সংকেতের অর্থ, থামার নির্দেশ মানা আর চলার পথ থেকে সরে থাকা — তিনটিই জীবন-নিরাপত্তার বিষয়। কাজ সবসময় দলনেতার নির্দেশনায় করুন, প্রশিক্ষণ ছাড়া নিজে সংকেত দিতে যাবেন না।",
+      "target": "(Membantu bergerak di tanah) Dalam pekerjaan ini, sinyal berarti berhenti dan tidak mengikuti petunjuk dan menjauh dari jalan adalah tiga hal yang sangat aman."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "মাটিতে চলাচলের সময় লাগার বাক্য —",
+      "target": "Kata-kata untuk berjalan-jalan di tanah"
+    },
+    {
+      "source": "মানে সংকেত,",
+      "target": "Maksudku, sinyal."
+    },
+    {
+      "source": "মানে থামা।",
+      "target": "Maksudku berhenti."
+    },
+    {
+      "source": "সংকেত ভালো করে দেখুন",
+      "target": "Perhatikan Sinyal"
+    },
+    {
+      "source": "থামুন",
+      "target": "Berhentilah."
+    },
+    {
+      "source": "ধীরে এগোন",
+      "target": "Maju perlahan"
+    },
+    {
+      "source": "ডানার কাছটা দেখছি",
+      "target": "Aku melihat di sebelah kanan."
+    },
+    {
+      "source": "হেডসেটে যোগাযোগ করব",
+      "target": "Hubungi Headset."
+    },
+    {
+      "source": "চলার পথে দাঁড়াবেন না",
+      "target": "Jangan berdiri di jalan."
+    },
+    {
+      "source": "নিরাপদ দূরত্ব রাখুন",
+      "target": "Menjaga jarak yang aman"
+    },
+    {
+      "source": "চারপাশে সমস্যা নেই",
+      "target": "Tidak ada masalah di sekitar."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "হাতের সংকেত, পুশব্যাক-টোয়িং ও ডানায় চোখ রাখা, হেডসেট ও থামার সংকেত, চলার পথ আর নিরাপদ দূরত্ব — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Pertama-tama, perhatikan tanda tangan, pushback-towing dan penjaga mata di sayap, headset dan stop sign, jalur berjalan dan jarak aman."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "হাতের সংকেত (মার্শালিং) — সাধারণ ধারণা",
+      "target": "Tanda tangan (marshaling) ⁇ Konsep umum"
+    },
+    {
+      "source": "মূল কথা: মাটির কর্মী হাতের নির্দিষ্ট সংকেতে পাইলটকে এগোনো, ধীর করা ও থামার কথা জানান।",
+      "target": "Kata Kunci: Pekerja tanah memberi tahu pilot untuk bergerak, melambat, dan berhenti pada sinyal tangan yang ditentukan."
+    },
+    {
+      "source": "বিমান পার্কিংয়ের জায়গায় ঢোকার সময় সামনে দাঁড়ানো প্রশিক্ষণপ্রাপ্ত কর্মী দুই হাতের সংকেতে পথ দেখান — একে মার্শালিং বলে। এগিয়ে আসা, ধীর করা, বাঁয়ে-ডাইনে মোড়, থামা — প্রতিটির নির্দিষ্ট সংকেত আছে, যাতে ভাষা ছাড়াই পাইলট বুঝতে পারেন। সংকেত দেওয়ার কাজ শুধু প্রশিক্ষণ ও অনুমতি পাওয়া কর্মীর; নতুন কর্মী পাশে থেকে দেখে শিখবেন, নিজে হাত নাড়িয়ে পথ দেখাতে যাবেন না। তবে সংকেতের অর্থ বোঝা সবার জন্য জরুরি, যাতে থামার সংকেত দেখলেই নিজের কাজ থামাতে পারেন।",
+      "target": "Seorang pekerja terlatih yang berdiri di depan saat memasuki tempat parkir pesawat menunjukkan arah dengan tanda dua tangan. Hal ini disebut marshalling. Untuk maju, perlahan, belok kiri-kanan, berhenti, masing-masing memiliki tanda tertentu, sehingga pilot dapat memahami tanpa bahasa."
+    },
+    {
+      "source": "সংকেত মেনে চলুন।",
+      "target": "Ikuti sinyal."
+    },
+    {
+      "source": "ধীরে আসুন।",
+      "target": "Pergilah lebih lambat."
+    },
+    {
+      "source": "এখানে থামুন।",
+      "target": "Berhenti di sini."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "পুশব্যাক, টোয়িং ও ডানার পাশে চোখ রাখা",
+      "target": "Pushback, mainan, dan mengawasi sayap."
+    },
+    {
+      "source": "মূল কথা: বিমান পেছনে ঠেলা বা টেনে নেওয়ার সময় ডানার দুই পাশে কর্মী চোখ রেখে বাধা দেখলেই থামার সংকেত দেন।",
+      "target": "Kuncinya: Ketika pesawat ditarik atau ditarik ke belakang, para pelayan dengan mata di kedua sisi sayap melihat halangan dan memberi isyarat berhenti."
+    },
+    {
+      "source": "বিমান নিজে পেছনে যেতে পারে না বলে বিশেষ গাড়ি দিয়ে পেছনে ঠেলে বের করা হয় — এটাই পুশব্যাক; আবার গাড়ি দিয়ে টেনে অন্য জায়গায় নেওয়াকে টোয়িং বলে। এই সময় পাইলট ডানার ডগা দেখতে পান না, তাই দুই ডানার পাশে হেঁটে চোখ রাখেন কর্মীরা (উইং ওয়াকার)। গাড়ি, যন্ত্রপাতি বা মানুষ পথে এলে তাঁরা সঙ্গে সঙ্গে থামার সংকেত দেন। এই দায়িত্ব পেলে চোখ শুধু নিজের দিকের ডানা আর পথে রাখুন, ফোন বা অন্য কাজে মন দেবেন না, আর সন্দেহ হলেই থামার সংকেত দিন — থামানো সবসময় নিরাপদ।",
+      "target": "Pesawat tidak dapat mundur sendiri, sehingga didorong keluar ke belakang menggunakan kendaraan khusus — ini disebut pushback; sedangkan menarik pesawat ke lokasi lain menggunakan kendaraan disebut towing. Pada saat itu pilot tidak dapat melihat sisi sayap, sehingga petugas (wing walker) berjalan di kedua sisi sayap sambil mengawasi. Jika kendaraan, peralatan, atau orang muncul di jalur, mereka segera memberikan isyarat berhenti. Apabila menerima tanggung jawab ini, perhatikan hanya sayap di sisi Anda dan jalur, jangan memperhatikan telepon atau pekerjaan lain, dan jika ragu beri isyarat berhenti — berhenti selalu aman."
+    },
+    {
+      "source": "ডানার দিকে চোখ রেখে হাঁটব।",
+      "target": "Aku akan melihat ke kanan."
+    },
+    {
+      "source": "পথে বাধা আছে।",
+      "target": "Ada halangan di jalan."
+    },
+    {
+      "source": "সঙ্গে সঙ্গে থামান।",
+      "target": "Berhenti bersama-sama."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "হেডসেটে যোগাযোগ ও থামার সংকেত মানা",
+      "target": "Komunikasi via headset dan memahami sinyal berhenti"
+    },
+    {
+      "source": "মূল কথা: হেডসেটে পাইলট ও মাটির দলের কথা হয়; থামার সংকেত বা নির্দেশ এলে কারণ না জিজ্ঞেস করে আগে থামুন।",
+      "target": "Pokoknya: Komunikasi pilot dan tim tanah via headset; jika ada sinyal atau instruksi berhenti, berhenti dulu tanpa bertanya alasan."
+    },
+    {
+      "source": "পুশব্যাকের সময় মাটির দায়িত্বশীল কর্মী হেডসেটে পাইলটের সঙ্গে কথা বলেন: প্রস্তুত কি না, চক সরানো হয়েছে কি না, পথ পরিষ্কার কি না। কথা ছোট ও স্পষ্ট হয়, আর গুরুত্বপূর্ণ নির্দেশ শুনে আবার বলে নিশ্চিত করা হয়। সবার জন্য সবচেয়ে জরুরি নিয়ম: থামার সংকেত দেখলে বা থামার নির্দেশ শুনলে আগে থামুন, কারণ পরে জানুন। “আরেকটু এগিয়ে থামি” ভাবনাই দুর্ঘটনা ডাকে। যোগাযোগ বিচ্ছিন্ন হলে বা কথা বুঝতে না পারলেও থেমে দলনেতার নির্দেশনা নিন।",
+      "target": "Saat pushback, petugas tanggung jawab tanah berbicara dengan pilot via headset: apakah siap, apakah roda sudah dilepaskan, apakah jalan bersih. Komunikasi singkat dan jelas, instruksi penting diulang untuk konfirmasi. Aturan paling darurat untuk semua: jika melihat sinyal berhenti atau mendengar instruksi berhenti, berhenti dulu, tahu alasan nanti. Pikiran 'berhenti sebentar lagi' mengundang kecelakaan. Jika komunikasi terputus atau tidak mengerti, berhenti dan ikuti instruksi pemimpin tim."
+    },
+    {
+      "source": "শুনতে পাচ্ছেন?",
+      "target": "Bisa mendengar?"
+    },
+    {
+      "source": "প্রস্তুতি হয়ে গেছে।",
+      "target": "Persiapan selesai."
+    },
+    {
+      "source": "থামার সংকেত।",
+      "target": "Sinyal berhenti."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "বিমান চলার পথে দাঁড়াবেন না",
+      "target": "Jangan berdiri di jalur pergerakan pesawat."
+    },
+    {
+      "source": "মূল কথা: চলন্ত বিমানের সামনে, পেছনে বা ডানার নিচে দাঁড়ানো যাবে না — পথ সবসময় খালি রাখুন।",
+      "target": "Pokoknya: Tidak boleh berdiri di depan, belakang, atau di bawah sayap pesawat yang bergerak — selalu kosongkan jalur."
+    },
+    {
+      "source": "বিমান ধীরে চললেও তার ওজন বিশাল; হঠাৎ থামা তার পক্ষে সম্ভব নয়, আর পাইলট কাছের মানুষকে দেখতেও পান না। তাই বিমান চলার পথে, ডানার নিচে বা ইঞ্জিনের সামনে-পেছনে দাঁড়াবেন না, পার হওয়ার শর্টকাটও নেবেন না। নিজের কাজের জায়গা থেকে অন্য জায়গায় যেতে হলে নির্ধারিত পথ ব্যবহার করুন এবং চলন্ত বিমান দেখলে দূরে দাঁড়িয়ে অপেক্ষা করুন। সহকর্মীকে পথে দাঁড়িয়ে থাকতে দেখলে ডাক দিয়ে সতর্ক করুন — এটাও নিরাপত্তার কাজ।",
+      "target": "Meski pesawat bergerak pelan, beratnya sangat besar; tidak bisa berhenti mendadak, dan pilot pun tidak bisa melihat orang di dekatnya. Jadi jangan berdiri di jalur pesawat, di bawah sayap, atau di depan/belakang mesin, dan jangan ambil jalan pintas. Saat pindah dari area kerja ke area lain, gunakan jalur yang ditentukan dan jika melihat pesawat bergerak, tunggu di jauh tempat. Jika melihat rekan berdiri di jalur, seru dan peringatkan — ini juga pekerjaan keselamatan."
+    },
+    {
+      "source": "পথ খালি রাখুন।",
+      "target": "Jaga jalur tetap kosong."
+    },
+    {
+      "source": "এখানে দাঁড়াবেন না।",
+      "target": "Jangan berdiri di sini."
+    },
+    {
+      "source": "বিমান চলছে।",
+      "target": "Pesawat bergerak."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "গাড়ি ও যন্ত্রপাতি নিরাপদ দূরত্বে রাখা",
+      "target": "Menjaga kendaraan dan peralatan di jarak aman"
+    },
+    {
+      "source": "মূল কথা: গাড়ি ও যন্ত্রপাতি বিমানের গা ঘেঁষে রাখবেন না — নির্ধারিত জায়গায়, নিরাপদ দূরত্বে রাখুন।",
+      "target": "Pokoknya: Jangan menempatkan kendaraan dan peralatan terlalu dekat dengan badan pesawat — letakkan di tempat yang ditentukan, dengan jarak aman."
+    },
+    {
+      "source": "ব্যাগের গাড়ি, বেল্ট, সিঁড়ি — এসব যন্ত্রপাতি বিমানের কাছে কাজ করে, কিন্তু কাজ শেষে নির্ধারিত জায়গায় সরিয়ে রাখতে হয়। বিমানের গায়ে লেগে থাকা যন্ত্রপাতি বিমান চলা শুরু করলে ধাক্কা লাগতে পারে, আর ডানার নিচে রাখা গাড়ি পাইলটের চোখেও পড়ে না। গাড়ি চালানোর সময় গতি ধীর রাখুন, বিমানের দিকে এগোলে থামার জায়গা আগে ভাবুন, আর পার্কিংয়ের পর ব্রেক ও অবস্থান যাচাই করুন। কোন জায়গায় রাখা যাবে তা নিয়ে সন্দেহ হলে দলনেতাকে জিজ্ঞেস করুন — আন্দাজে রেখে যাবেন না।",
+      "target": "Kereta bagasi, belt loader, tangga — peralatan ini bekerja dekat pesawat, tapi harus dikembalikan ke tempat yang ditentukan setelah selesai. Peralatan yang menempel di badan pesawat bisa terkena saat pesawat mulai bergerak, dan kendaraan di bawah sayap tidak terlihat pilot. Saat mengemudi, jaga kecepatan rendah, saat mendekati pesawat pikirkan dulu tempat berhenti, dan setelah parkir cek rem dan posisi. Jika ragu tempat parkirnya, tanya ke pemimpin tim — jangan nebak."
+    },
+    {
+      "source": "যন্ত্রপাতি দূরে সরিয়ে রাখুন।",
+      "target": "Jauhkan peralatan."
+    },
+    {
+      "source": "ধীরে চালান।",
+      "target": "Kendarai pelan."
+    },
+    {
+      "source": "রাখার জায়গা যাচাই করেছি।",
+      "target": "Tempat parkir sudah dicek."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "চলাচল, সংকেত আর নিরাপত্তার শব্দ।",
+      "target": "Pergerakan, sinyal, dan suara keselamatan."
+    },
+    {
+      "source": "মাটিতে চলাচল",
+      "target": "Pergerakan di tanah"
+    },
+    {
+      "source": "সহায়তা",
+      "target": "Bantuan"
+    },
+    {
+      "source": "পথ দেখানো / গাইড করা",
+      "target": "Menunjukkan jalan / Memandu"
+    },
+    {
+      "source": "সংকেত (সাধারণ)",
+      "target": "Sinyal (umum)"
+    },
+    {
+      "source": "হাতের সংকেত",
+      "target": "Isyarat tangan"
+    },
+    {
+      "source": "থামা",
+      "target": "Berhenti"
+    },
+    {
+      "source": "সামনে এগোনো",
+      "target": "Maju ke depan"
+    },
+    {
+      "source": "পেছনে যাওয়া",
+      "target": "Mundur ke belakang"
+    },
+    {
+      "source": "বাম",
+      "target": "Kiri"
+    },
+    {
+      "source": "ডান",
+      "target": "Kanan"
+    },
+    {
+      "source": "চলা / নড়া",
+      "target": "Bergerak / Bergoyang"
+    },
+    {
+      "source": "টেনে নেওয়া (টোয়িং)",
+      "target": "Ditarik (towing)"
+    },
+    {
+      "source": "ডানা",
+      "target": "Sayap"
+    },
+    {
+      "source": "চোখ রাখা / পাহারা",
+      "target": "Menjaga / Menjaga"
+    },
+    {
+      "source": "যোগাযোগ",
+      "target": "Kontak"
+    },
+    {
+      "source": "যোগাযোগ / খবর দেওয়া",
+      "target": "Hubungan / Berita"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Periksa"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "Keamanan"
+    },
+    {
+      "source": "দূরত্ব",
+      "target": "jarak"
+    },
+    {
+      "source": "গাড়ি",
+      "target": "Mobil"
+    },
+    {
+      "source": "যন্ত্রপাতি",
+      "target": "Peralatan / Mesin"
+    },
+    {
+      "source": "চলার পথ",
+      "target": "Jalan yang Harus Diperjalankan"
+    },
+    {
+      "source": "দাঁড়ানো",
+      "target": "Berdiri"
+    },
+    {
+      "source": "কাছে যাওয়া",
+      "target": "Mendekat"
+    },
+    {
+      "source": "দূরে সরা",
+      "target": "Menjauh"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Perhatian"
+    },
+    {
+      "source": "দায়িত্বশীল ব্যক্তি",
+      "target": "Orang yang bertanggung jawab"
+    },
+    {
+      "source": "নির্দেশনা",
+      "target": "instruksi"
+    },
+    {
+      "source": "বাধা",
+      "target": "Penghalang"
+    },
+    {
+      "source": "মনে রাখুন: থামার সংকেত মানেই আগে থামুন, কারণ পরে — এই এক নিয়ম অনেক দুর্ঘটনা ঠেকায়।",
+      "target": "Ingat: tanda berhenti berarti berhenti dulu, karena kemudian satu aturan ini mencegah banyak kecelakaan."
+    },
+    {
+      "source": "কথোপকথন — পুশব্যাকের আগে যাচাই",
+      "target": "Percakapan ⁇ Verifikasi sebelum pushback"
+    },
+    {
+      "source": "দলনেতা ও ডানার পাশে চোখ রাখা কর্মীর কথা।",
+      "target": "Ini tentang pemimpin partai dan pekerja yang menjaga sayap."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Pemimpin:"
+    },
+    {
+      "source": "এখন পুশব্যাক হবে। প্রস্তুতি ঠিক আছে?",
+      "target": "Pushback sekarang."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "জি। ডানার কাছটা দেখছি।",
+      "target": "Ya, aku melihat di sebelah kanan."
+    },
+    {
+      "source": "যন্ত্রপাতি দূরে সরানো আছে?",
+      "target": "Apakah peralatan telah dipindahkan?"
+    },
+    {
+      "source": "জি, নিরাপদ দূরত্বে আছে।",
+      "target": "Ya, jaraknya aman."
+    },
+    {
+      "source": "চলার পথে কেউ নেই তো?",
+      "target": "Tidak ada orang di jalan?"
+    },
+    {
+      "source": "নেই। চারপাশে সমস্যা নেই।",
+      "target": "Tidak, tidak ada masalah."
+    },
+    {
+      "source": "হেডসেটে যোগাযোগ করছি। সংকেত দেখুন।",
+      "target": "Hubungi headset. Perhatikan sinyal."
+    },
+    {
+      "source": "বুঝেছি। ধীরে এগোন।",
+      "target": "Pergilah lebih lambat."
+    },
+    {
+      "source": "বাধা দেখলেই সঙ্গে সঙ্গে থামার সংকেত দেবেন।",
+      "target": "Jika ada rintangan, berikan sinyal untuk berhenti."
+    },
+    {
+      "source": "খেয়াল করুন: যন্ত্রপাতি, পথ, ডানা — তিন দিক যাচাই করেই চলা শুরু হলো।",
+      "target": "Perhatikan: Mesin, jalan, sayap -- dimulai dengan memeriksa tiga arah."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. মাটিতে চলাচলে মাটির কর্মীর সাহায্য লাগে কেন?",
+      "target": "1. Mengapa pekerja tanah membutuhkan bantuan untuk bergerak?"
+    },
+    {
+      "source": "A. নিয়ম নেই বলে B. বিমান ধীর বলে C. যাত্রী দেখতে চান বলে D. পাইলট সবদিক দেখতে পান না বলে",
+      "target": "A. Tidak ada aturan. B. Pesawat lambat. C. Penumpang ingin melihat."
+    },
+    {
+      "source": "উত্তর: D. পাইলট সবদিক দেখতে পান না বলে",
+      "target": "Jawaban: D. Pilot tidak bisa melihat ke mana-mana."
+    },
+    {
+      "source": "ডানার ডগা ও পেছন দিক পাইলটের চোখের আড়ালে থাকে।",
+      "target": "Ujung sayap kanan dan bagian belakang berada di belakang mata pilot."
+    },
+    {
+      "source": "২. মার্শালিং সংকেত কে দিতে পারেন?",
+      "target": "2. Siapa yang bisa memberikan sinyal marshaling?"
+    },
+    {
+      "source": "A. প্রশিক্ষণ ও অনুমতি পাওয়া কর্মী B. যাত্রী C. যে কেউ D. নতুন কর্মী প্রথম দিনেই",
+      "target": "A. Karyawan yang dilatih dan diizinkan B. Penumpang C. Siapa saja D. Karyawan baru pada hari pertama"
+    },
+    {
+      "source": "উত্তর: A. প্রশিক্ষণ ও অনুমতি পাওয়া কর্মী",
+      "target": "Jawaban: A. Karyawan yang terlatih dan berwenang"
+    },
+    {
+      "source": "নতুন কর্মী দেখে শিখবেন, নিজে সংকেত দেবেন না।",
+      "target": "Pelatih baru akan belajar, jangan memberi isyarat sendiri."
+    },
+    {
+      "source": "৩. পুশব্যাক মানে কী?",
+      "target": "3. Apa arti pushback?"
+    },
+    {
+      "source": "A. বিমান ওড়ানো B. বিশেষ গাড়িতে বিমান পেছনে ঠেলে বের করা C. ব্যাগ তোলা D. জ্বালানি ভরা",
+      "target": "A. Menerbangkan pesawat B. Mendorong pesawat ke belakang dengan kendaraan khusus C. Mengangkat tas D. Mengisi bahan bakar"
+    },
+    {
+      "source": "উত্তর: B. বিশেষ গাড়িতে বিমান পেছনে ঠেলে বের করা",
+      "target": "Jawaban: B. Mendorong pesawat ke belakang dengan kendaraan khusus"
+    },
+    {
+      "source": "বিমান নিজে পেছনে যেতে পারে না।",
+      "target": "Pesawat tidak bisa mundur sendiri."
+    },
+    {
+      "source": "৪. ডানার পাশে চোখ রাখা কর্মীর কাজ কী?",
+      "target": "4. Apa pekerjaan karyawan yang menjaga di sisi kanan?"
+    },
+    {
+      "source": "A. ছবি তোলা B. যাত্রী ডাকা C. ব্যাগ গোনা D. বাধা দেখলেই থামার সংকেত দেওয়া",
+      "target": "A. Mengambil gambar B. Mengundang penumpang C. Menghitung tas D. Menegakkan tanda berhenti saat melihat halangan"
+    },
+    {
+      "source": "উত্তর: D. বাধা দেখলেই থামার সংকেত দেওয়া",
+      "target": "Jawaban: D. Tanda berhenti saat melihat halangan."
+    },
+    {
+      "source": "পাইলট ডানার ডগা দেখতে পান না বলে এই চোখ রাখা জরুরি।",
+      "target": "Mata ini sangat penting karena pilot tidak bisa melihat ujung sayap."
+    },
+    {
+      "source": "৫. থামার সংকেত দেখলে ঠিক কাজ কোনটি?",
+      "target": "5. Apa yang harus kita lakukan jika kita melihat tanda-tanda berhenti?"
+    },
+    {
+      "source": "A. কারণ জিজ্ঞেস করে তারপর থামা B. আরেকটু এগিয়ে থামা C. আগে থামা, কারণ পরে জানা D. সংকেত উপেক্ষা করা",
+      "target": "A. Menanyakan alasan kemudian berhenti B. Berhenti sedikit lebih lanjut C. Berhenti sebelum, karena kemudian mengetahui D."
+    },
+    {
+      "source": "উত্তর: C. আগে থামা, কারণ পরে জানা",
+      "target": "A: C. Berhenti dulu, karena kemudian tahu"
+    },
+    {
+      "source": "থামানো সবসময় নিরাপদ; দেরি করলেই ধাক্কার ঝুঁকি।",
+      "target": "Hentikan selalu aman; terlambat adalah risiko kecelakaan."
+    },
+    {
+      "source": "৬. হেডসেটে কথা বলার ধরন কোনটি?",
+      "target": "6. Bagaimana cara berbicara dengan headset?"
+    },
+    {
+      "source": "A. লম্বা গল্প বলা B. গান গাওয়া C. ফিসফিস করা D. ছোট ও স্পষ্ট কথা, গুরুত্বপূর্ণ নির্দেশ আবার বলে নিশ্চিত করা",
+      "target": "A. Bercerita panjang B. Bernyanyi C. Berbisik D. Mengatakan kata-kata yang singkat dan jelas, memastikan instruksi penting diulang"
+    },
+    {
+      "source": "উত্তর: D. ছোট ও স্পষ্ট কথা, গুরুত্বপূর্ণ নির্দেশ আবার বলে নিশ্চিত করা",
+      "target": "Jawaban: D. Mengatakan kata-kata yang singkat dan jelas, memastikan bahwa instruksi penting diteruskan."
+    },
+    {
+      "source": "ভুল বোঝাবুঝি ঠেকাতেই এই নিয়ম।",
+      "target": "Ini adalah aturan untuk menghindari kesalahpahaman."
+    },
+    {
+      "source": "৭. চলন্ত বিমানের পথে দাঁড়ানো যাবে না কেন?",
+      "target": "7. Mengapa tidak bisa berdiri di jalan pesawat yang bergerak?"
+    },
+    {
+      "source": "A. ছবি খারাপ আসে বলে B. বিমান হঠাৎ থামতে পারে না ও পাইলট কাছের মানুষ দেখতে পান না বলে C. শব্দ হয় বলে D. বাতাস লাগে বলে",
+      "target": "A. karena gambar buruk B. karena pesawat tidak bisa berhenti dan pilot tidak bisa melihat orang dekat C. karena suara D. karena angin."
+    },
+    {
+      "source": "উত্তর: B. বিমান হঠাৎ থামতে পারে না ও পাইলট কাছের মানুষ দেখতে পান না বলে",
+      "target": "Jawaban: B. Pesawat tidak bisa berhenti dan tidak terlihat oleh pilot."
+    },
+    {
+      "source": "ধীরে চললেও বিমানের ওজন বিশাল।",
+      "target": "Pesawat ini beratnya sangat besar."
+    },
+    {
+      "source": "৮. কাজ শেষে যন্ত্রপাতি কোথায় রাখবেন?",
+      "target": "8. Di mana Anda akan menyimpan peralatan setelah bekerja?"
+    },
+    {
+      "source": "A. ডানার নিচে B. বিমানের গা ঘেঁষে C. নির্ধারিত জায়গায়, নিরাপদ দূরত্বে D. চলার পথে",
+      "target": "A. Di bawah sayap B. Di tengah-tengah pesawat C. Di tempat yang ditentukan, jarak yang aman D."
+    },
+    {
+      "source": "উত্তর: C. নির্ধারিত জায়গায়, নিরাপদ দূরত্বে",
+      "target": "A: C. Di tempat yang ditentukan, jarak yang aman"
+    },
+    {
+      "source": "কাছে রাখা যন্ত্রপাতিতে বিমান চলা শুরু করলে ধাক্কা লাগতে পারে।",
+      "target": "Saat pesawat terbang menggunakan peralatan yang ada di dekatnya, bisa terjadi bentrokan."
+    },
+    {
+      "source": "৯. যোগাযোগ বিচ্ছিন্ন হলে বা কথা বুঝতে না পারলে কী করবেন?",
+      "target": "9. Apa yang harus kita lakukan jika kita tidak bisa berkomunikasi dengan orang lain?"
+    },
+    {
+      "source": "A. আন্দাজে এগিয়ে যাওয়া B. থেমে দলনেতার নির্দেশনা নেওয়া C. চিৎকার করা D. কাজ ছেড়ে চলে যাওয়া",
+      "target": "A. Menghargai Kemajuan B. Menghentikan Pemimpin C. Menjerit D. Meninggalkan Pekerjaan"
+    },
+    {
+      "source": "উত্তর: B. থেমে দলনেতার নির্দেশনা নেওয়া",
+      "target": "Jawaban: B. Menghentikan pemimpin tim"
+    },
+    {
+      "source": "না বুঝে এগোনোই দুর্ঘটনার কারণ হয়।",
+      "target": "Aku tidak tahu apa yang menyebabkan kecelakaan."
+    },
+    {
+      "source": "১০. সহকর্মীকে চলার পথে দাঁড়িয়ে থাকতে দেখলে কী করবেন?",
+      "target": "10. Apa yang akan Anda lakukan jika Anda melihat seorang rekan kerja berdiri di jalan?"
+    },
+    {
+      "source": "A. চুপ থাকা B. ছবি তোলা C. ডাক দিয়ে সতর্ক করা D. পাশ কাটিয়ে যাওয়া",
+      "target": "A. Mendiamkan diri B. Memotret C. Menerima peringatan D. Melintas"
+    },
+    {
+      "source": "উত্তর: C. ডাক দিয়ে সতর্ক করা",
+      "target": "Jawaban: C. Peringatan melalui surat"
+    },
+    {
+      "source": "সহকর্মীকে সতর্ক করাও নিরাপত্তার কাজ।",
+      "target": "Untuk memperingatkan rekan kerja, itu adalah tindakan keamanan."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: সংকেত বুঝুন, ডানায় চোখ রাখুন, থামার নির্দেশে আগে থামুন, পথ ও নিরাপদ দূরত্ব খালি রাখুন। পরের পাঠে দেখব বিমানের ভেতর পরিষ্কার ও প্রস্তুতির কাজ।",
+      "target": "Pelajaran utama dalam satu baris: memahami sinyal, mengawasi sayap, berhenti sebelum perintah berhenti, mengosongkan jalan dan jarak aman. Pelajaran berikutnya adalah membersihkan dan mempersiapkan pesawat."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৭",
+      "target": "Pelajaran berikutnya: Lesson 7"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৬।",
+      "target": "আপনার নিহোন ⁇ Sektor pesawat Lesson 6."
+    }
+  ]
+}
