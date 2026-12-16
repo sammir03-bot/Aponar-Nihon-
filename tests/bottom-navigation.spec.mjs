@@ -12,11 +12,16 @@ const pages = [
 ];
 
 for (const [path, activeHref] of pages) {
-  test(`compact dark navigation with usable content: ${path}`, async ({ page }) => {
+  test(`compact navigation with usable content: ${path}`, async ({ page }) => {
     await page.goto(path);
     const nav = page.locator('[data-an-bottom-nav]');
     await expect(nav).toHaveCount(1);
-    await expect(nav).toHaveCSS('background-color', 'rgb(11, 23, 43)');
+    const background = path === '/' ? 'rgba(255, 255, 255, 0.98)' : 'rgb(11, 23, 43)';
+    await expect(nav).toHaveCSS('background-color', background);
+    if (path === '/') {
+      await expect(nav.locator(':scope > a')).toHaveCount(5);
+      await expect(nav.locator('[data-nav="home"]')).toHaveCSS('background-color','rgb(238, 236, 255)');
+    }
     const box = await nav.boundingBox();
     const phone = page.viewportSize().width <= 800;
     expect(box.height).toBeGreaterThanOrEqual(phone ? 56 : 64);

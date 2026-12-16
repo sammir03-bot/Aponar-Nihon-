@@ -142,7 +142,9 @@
       }
       const delta = top - lastTop;
       lastTop = top;
-      if (!phone.matches || top < 64 || remaining < 12 ||
+      // A keyboard resize can scroll the focused field into view. Only
+      // keyboard state should hide the bar while a field is being edited.
+      if (!phone.matches || top < 64 || remaining < 12 || typing() ||
           document.body.classList.contains('an-nav-keyboard-open') ||
           navs.some(nav => nav.contains(document.activeElement))) {
         show();
@@ -177,7 +179,7 @@
     }, { passive: true, capture: true });
 
     document.addEventListener('focusin', event => {
-      if (navs.some(nav => nav.contains(event.target))) show();
+      if (typing() || navs.some(nav => nav.contains(event.target))) show();
       scheduleViewport();
     });
     document.addEventListener('focusout', scheduleViewport);

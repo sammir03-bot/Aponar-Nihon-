@@ -242,7 +242,8 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
 @layer an-professional {
  html body.nihon-home.an-has-bottom-nav nav.app-dock.an-bottom-nav[data-an-bottom-nav]{
    background:#fffffffa!important;border:1px solid #e2e5ef!important;box-shadow:0 4px 24px #19215512!important;
-   padding:5px!important;border-radius:22px!important;grid-auto-columns:minmax(0,1fr)!important;color-scheme:light
+   padding:5px max(5px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(5px,env(safe-area-inset-left,0px))!important;
+   border-radius:22px!important;grid-auto-columns:minmax(0,1fr)!important;color-scheme:light
  }
  html body.nihon-home.an-has-bottom-nav nav.app-dock.an-bottom-nav[data-an-bottom-nav] > a.app-dock-link{
    color:#555e77!important;font-size:clamp(.74rem,3.26vw,.88rem)!important;border-radius:16px!important;gap:3px!important
