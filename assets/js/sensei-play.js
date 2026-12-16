@@ -71,14 +71,15 @@ function share(root, row, back) {
       self.disabled = live.disabled = cancel.disabled = false;
     }
   }
-  const selfCard = group('quiz-entry session-mode session-self', el('span', '', { class: 'session-mark', 'aria-hidden': 'true' }),
+  const selfCard = group('quiz-entry session-mode session-self', el('h3', t('self')),
     field(t('deadline'), deadline), field(t('timer'), on), self);
-  const liveCard = group('quiz-entry session-mode session-live', el('span', '', { class: 'session-mark', 'aria-hidden': 'true' }),
+  const liveCard = group('quiz-entry session-mode session-live', el('h3', t('live')),
     field(t('teamMode'), teamMode), field(t('teamCount'), teamCount),
     field(t('autoAdvance'), autoAdvance), field(t('speedBonus'), speedBonus),
     field(t('hideAnswer'), hideAnswer), field(t('projectorMode'), projector), live);
   live.classList.add('primary');
-  const setup = panel(t('share'), el('h3', row.title), group('session-choices', liveCard, selfCard), status, cancel);
+  const setup = panel(i18n.t('quiz.launch'),
+    group('quiz-toolbar', el('h3', row.title), cancel), group('session-choices', liveCard, selfCard), status);
   setup.classList.add('session-setup');
   root.replaceChildren(setup);
 }
@@ -98,7 +99,7 @@ window.ANSenseiPlay = {
   async results(root, row, back) {
     root.replaceChildren(panel(sensei('results'), el('p', sensei('loading'))));
     try {
-      const { results } = await import('./sensei-results.js');
+      const { results } = await import('./sensei-results.js?v=2');
       await results(root, row, back, i18n);
     } catch {
       root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(t('back'), back)));

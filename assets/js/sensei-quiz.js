@@ -30,9 +30,39 @@
     return node;
   }
 
-  function button(text, action, { variant = '', disabled = false, label, pressed, dataAction } = {}) {
+  function icon(name, className = 'studio-icon') {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', className);
+    svg.setAttribute('aria-hidden', 'true');
+    const use = document.createElementNS(ns, 'use');
+    const shared = ['home', 'cap', 'chart', 'quiz', 'spark', 'arrow', 'clock', 'more', 'book'];
+    const file = shared.includes(name) ? 'profile-icons' : 'sensei-art';
+    use.setAttribute('href', '/assets/images/' + file + '.svg#' + name);
+    svg.append(use);
+    return svg;
+  }
+
+  // Categories are free text, so use the level as a stable fallback for custom names.
+  function cover(row) {
+    const category = [row.category, row.title].join(' ').normalize('NFKC').toLowerCase();
+    const art = /grammar|ব্যাকরণ|文法|ぶんぽう|bunpou/.test(category) ? 'books'
+      : /vocab|word|শব্দ|গোই|語彙|単語|ごい/.test(category) ? 'cards'
+      : /kanji|কানজি|কাঞ্জি|漢字|かんじ/.test(category) ? 'brush'
+      : /listen|audio|লিসেনিং|শ্রবণ|শোনা|聴解/.test(category) ? 'audio'
+      : /reading|পড়া|読解/.test(category) ? 'books'
+      : /speaking|কথা|会話/.test(category) ? 'crane'
+      : ({ N5: 'cards', N4: 'brush', N3: 'books', N2: 'audio' })[row.jlpt_level] || 'crane';
+    return group('library-art art-' + art, icon(art, 'studio-illustration'));
+  }
+
+  function button(text, action, { variant = '', disabled = false, label, pressed, glyph, dataAction } = {}) {
     const node = el('button', text, { type: 'button', class: 'quiz-button ' + variant });
     if (dataAction) node.dataset.action = dataAction;
+    if (glyph) {
+      node.classList.add('with-icon');
+      node.prepend(icon(glyph));
+    }
     node.onclick = action;
     node.disabled = disabled;
     if (label) node.setAttribute('aria-label', label);
@@ -112,6 +142,7 @@
   function mount(content, owner, preferredLanguage) {
     const hero = document.querySelector('.quiz-hero');
     const home = document.getElementById('senseiHubHome');
+    const profile = document.getElementById('teacherProfile');
     hero.querySelector('h1').textContent = 'Sensei Hub';
     hero.hidden = false;
     let view = 'dashboard';
@@ -192,6 +223,9 @@
       errors = [];
       content.querySelector('.quiz-errors')?.remove();
       setSaveState('saving');
+      refreshReadiness();
+      const selected = content.querySelector('.quiz-question-list [aria-pressed=true]');
+      if (selected && quiz.questions[index]) selected.textContent = questionLabel(quiz.questions[index], index);
       clearTimeout(debounce);
       debounce = setTimeout(() => flush(), 650);
     }
@@ -309,12 +343,17 @@
     function renderDashboard() {
       const header = group('quiz-toolbar', el('h2', sensei('quizzes')),
         group('quiz-actions',
-          button(t('importQuiz'), () => { importOpen = !importOpen; render(); }, { disabled: busy, dataAction: 'import' }),
-          button(t('create'), create, { variant: 'primary', disabled: busy, dataAction: 'create' })));
+          button(t('importQuiz'), () => {
+            importOpen = !importOpen;
+            render();
+            content.querySelector(importOpen ? 'form input' : '.library-import')?.focus();
+          }, { variant: 'library-import', glyph: 'import', dataAction: 'import', disabled: busy }),
+          button(t('create'), create, { variant: 'primary library-create', glyph: 'plus', dataAction: 'create', disabled: busy })));
+      header.querySelector('.library-import').setAttribute('aria-expanded', String(importOpen));
       const area = group('quiz-card quiz-view quiz-library', header);
       if (shareNotice) {
         area.append(group('quiz-entry', el('p', t('shareCreated')),
-          el('strong', shareNotice, { class: 'quiz-share-code' }),
+          el('strong', shareNotice, { class: 'quiz-share-code', dir: 'ltr', tabindex: '-1' }),
           button(t('close'), () => { shareNotice = ''; render(); })));
       }
       if (importOpen) {
@@ -343,7 +382,13 @@
         area.append(status);
         if (dashboardState === 'error') area.append(button(sensei('retry'), dashboard));
       } else if (!cards.length) {
-        area.append(el('p', t('empty'), { class: 'quiz-empty' }));
+        const guide = el('ol', '', { class: 'studio-guide' });
+        for (const [step, key] of ['quizSettings', 'addQuestion', 'publish'].entries()) {
+          const item = el('li', t(key));
+          item.prepend(el('span', number(step + 1)));
+          guide.append(item);
+        }
+        area.append(group('studio-start', icon('crane', 'studio-illustration'), el('h3', t('empty')), guide));
       }
       if (dashboardError) area.append(el('p', sensei(dashboardError), { role: 'alert' }));
       const list = group('quiz-cards');
@@ -353,17 +398,15 @@
       if (!dashboardState && cards.length) {
         const search = el('input', '', { type: 'search', placeholder: t('librarySearch'), autocomplete: 'off' });
         search.value = libraryQuery;
-        const searchLabel = group('quiz-field library-search');
-        const searchWrapper = el('label', '', { class: 'quiz-field' });
-        searchWrapper.append(el('span', t('librarySearch')), search);
-        searchLabel.append(searchWrapper);
+        const searchLabel = el('label', '', { class: 'quiz-field library-search' });
+        searchLabel.append(el('span', t('librarySearch'), { class: 'studio-sr' }), icon('search'), search);
         const status = el('select', '', { 'aria-label': t('libraryStatus') });
         for (const key of ['', 'draft', 'published', 'archived']) {
           status.add(new Option(key ? t(key) : t('libraryAll'), key));
         }
         status.value = libraryStatus;
         const statusLabel = el('label', '', { class: 'quiz-field library-status' });
-        statusLabel.append(el('span', t('libraryStatus')), status);
+        statusLabel.append(el('span', t('libraryStatus'), { class: 'studio-sr' }), status);
         const count = el('p', '', { class: 'library-count', role: 'status' });
         const empty = el('p', t('libraryNoMatch'), { class: 'quiz-empty library-no-match', hidden: '' });
         const normalize = text => String(text ?? '').normalize('NFKC').toLocaleLowerCase();
@@ -378,22 +421,27 @@
             node.hidden = !matches;
             if (matches) visible++;
           }
-          count.textContent = number(visible) + ' / ' + number(cards.length) + ' · ' + sensei('quizzes');
+          count.textContent = libraryStatus || terms.length
+            ? number(visible) + ' / ' + number(cards.length) + ' · ' + sensei('quizzes') : '';
           empty.hidden = visible !== 0;
         };
         const summary = el('dl', '', { class: 'library-summary' });
-        for (const [label, value] of [
-          [sensei('quizzes'), cards.length],
-          [t('questions'), cards.reduce((sum, row) => sum + (row.quiz_questions?.length || 0), 0)],
-          [t('libraryReady'), cards.filter(row => row.status === 'published').length]
-        ]) summary.append(group('library-metric', el('dt', label), el('dd', number(value))));
+        for (const [glyph, label, value] of [
+          ['layers', sensei('quizzes'), cards.length],
+          ['question', t('questions'), cards.reduce((sum, row) => sum + (row.quiz_questions?.length || 0), 0)],
+          ['check', t('libraryReady'), cards.filter(row => row.status === 'published').length]
+        ]) {
+          const term = el('dt', label);
+          term.prepend(icon(glyph));
+          summary.append(group('library-metric', term, el('dd', number(value))));
+        }
         area.append(summary, group('library-tools', searchLabel, statusLabel), count, empty);
         search.addEventListener('input', update);
         status.addEventListener('change', update);
         // Initial filtering runs after all existing action buttons are mounted.
         list.addEventListener('sensei:library-ready', update, { once: true });
       }
-      for (const row of cards) {
+      for (const row of dashboardState ? [] : cards) {
         const questions = row.quiz_questions || [];
         const seconds = questions.reduce((sum, q) => sum + (q.time_limit_sec ?? 30), 0);
         const stats = el('dl', '', { class: 'quiz-stats' });
@@ -407,8 +455,14 @@
           const item = group('quiz-stat', el('dt', t(key)), el('dd', value));
           stats.append(item);
         }
-        const actions = group('quiz-actions',
-          button(t('edit'), () => dashboardAction(async () => edit(await load(row))), { disabled: busy, dataAction: 'edit' }),
+        const lead = group('quiz-actions library-lead');
+        if (row.status === 'published') lead.append(
+          button(t('launch'), () => openPlay('share', row), { variant: 'primary', glyph: 'launch', dataAction: 'run', disabled: busy }));
+        lead.append(button(t('edit'), () => dashboardAction(async () => edit(await load(row))),
+          { variant: row.status === 'draft' ? 'primary' : '', glyph: 'pen', dataAction: 'edit', disabled: busy }));
+        if (row.status !== 'draft') lead.append(
+          button(sensei('results'), () => openPlay('results', row), { glyph: 'chart', dataAction: 'results', disabled: busy }));
+        const actions = group('quiz-actions library-management',
           button(t('duplicate'), () => dashboardAction(async () => {
             const source = await load(row);
             const title = [...(t('copy') + ' ' + source.title)].slice(0, 160).join('');
@@ -416,62 +470,50 @@
               questions: source.questions.map(copyQuestion) };
             await persist(copy, 'draft');
             await dashboard();
-          }), { disabled: busy, dataAction: 'duplicate' }));
-        actions.append(button(t('shareQuiz'), () => dashboardAction(async () => {
+          }), { glyph: 'copy', dataAction: 'duplicate', disabled: busy }));
+        const shareCode = button(t('shareQuiz'), () => dashboardAction(async () => {
           shareNotice = await result(db().rpc('create_sensei_share', { target_quiz: row.id }));
-        }), { disabled: busy, dataAction: 'share-code' }));
-        if (row.status === 'published') actions.append(
-          button(play('share'), () => openPlay('share', row), { variant: 'primary', disabled: busy, dataAction: 'run' }),
-          button(play('assignHomework'), () => openPlay('assign', row), { disabled: busy, dataAction: 'assign' }));
-        if (row.status !== 'draft') actions.append(
-          button(sensei('results'), () => openPlay('results', row), { disabled: busy, dataAction: 'results' }));
+          requestAnimationFrame(() => content.querySelector('.quiz-share-code')?.focus());
+        }), { glyph: 'code', dataAction: 'share-code', disabled: busy });
         if (row.status !== 'archived') actions.append(button(t('archive'), () => dashboardAction(async () => {
           const source = await load(row);
           await persist(source, 'archived');
           await dashboard();
-        }), { disabled: busy, dataAction: 'archive' }));
+        }), { glyph: 'archive', dataAction: 'archive', disabled: busy }));
         actions.append(button(t('delete'), () => {
           if (!window.confirm(t('confirmDelete'))) return;
           dashboardAction(async () => {
             await result(db().from('quizzes').delete().eq('id', row.id).eq('updated_at', row.updated_at).select('id').single());
             await dashboard();
           });
-        }, { disabled: busy, variant: 'danger', dataAction: 'delete' }));
+        }, { glyph: 'delete', dataAction: 'delete', disabled: busy, variant: 'danger' }));
+        const extra = el('details', '', { class: 'library-extra' });
+        const toggle = el('summary', t('more'));
+        toggle.prepend(icon('more'));
+        extra.append(toggle, actions);
+        const footer = group('library-footer');
+        if (row.status === 'published') footer.append(
+          button(play('assignHomework'), () => openPlay('assign', row), { glyph: 'quiz', dataAction: 'assign', disabled: busy }));
+        footer.append(shareCode, extra);
         const metadata = group('library-meta');
         if (row.jlpt_level) metadata.append(el('span', row.jlpt_level, { class: 'library-level' }));
         if (row.category) metadata.append(el('span', row.category, { class: 'library-category' }));
         if (row.content_language && i18n.languages[row.content_language]) {
           metadata.append(el('span', i18n.languages[row.content_language].label));
         }
-        // Keep every existing action visible and keyboard reachable. Put the
-        // two most common actions in a distinct row; never hide management.
-        const launch = actions.querySelector('.primary');
-        const editAction = actions.firstElementChild;
-        const lead = group('quiz-actions library-lead');
-        if (launch) lead.append(launch);
-        else if (row.status === 'draft') editAction.classList.add('primary');
-        lead.append(editAction);
-        actions.classList.add('library-management');
-        const subjectText = ((row.category || '') + ' ' + (row.title || '')).toLocaleLowerCase();
-        const subjectIcon = /文法|grammar|ব্যাকরণ/.test(subjectText) ? '文'
-          : /語彙|vocab|শব্দ/.test(subjectText) ? '語'
-          : /漢字|kanji|কাঞ্জি/.test(subjectText) ? '漢'
-          : /聴解|listening|শোনা/.test(subjectText) ? '♪'
-          : /読解|reading|পড়া/.test(subjectText) ? '読'
-          : /会話|speaking|কথা/.test(subjectText) ? '話' : 'あ';
+        const title = richEl('h3', row.title || t('untitled'));
+        const badge = el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status });
+        const heading = group('library-heading', cover(row),
+          group('library-info', group('library-title', title, badge), metadata));
+        const card = group('quiz-entry quiz-library-item', heading);
+        if (row.description) card.append(richEl('p', row.description));
+        card.append(stats, lead, footer);
+        card.dataset.status = row.status;
+        card.dataset.level = row.jlpt_level || '';
         let subjectHash = 0;
         for (const ch of (row.category || row.jlpt_level || '')) {
           subjectHash = (subjectHash * 31 + ch.codePointAt(0)) % 6;
         }
-        const card = group('quiz-entry quiz-library-item',
-          group('library-cover', el('span', subjectIcon, { class: 'library-cover-mark', 'aria-hidden': 'true' }),
-            el('span', t(row.status), { class: 'quiz-badge', 'data-status': row.status })),
-          group('library-card-content', el('h3', row.title || t('untitled')),
-            ...(metadata.children.length ? [metadata] : []),
-            ...(row.description ? [el('p', row.description)] : [])),
-          stats, lead, actions);
-        card.dataset.status = row.status;
-        card.dataset.level = row.jlpt_level || '';
         card.dataset.subject = String(subjectHash);
         list.append(card);
         entries.push({ row, node: card, haystack: [row.title, row.description, row.category, row.jlpt_level,
@@ -479,23 +521,26 @@
       }
       area.append(list);
       list.dispatchEvent(new Event('sensei:library-ready'));
+      content.append(area);
+      if (dashboardState) return;
       const more = el('ul', '', { class: 'sensei-hub-list' });
-      for (const key of ['results']) {
-        const item = el('li', '', { class: 'sensei-hub-entry' });
-        item.append(el('h2', sensei(key)));
-        if (key === 'results') {
-          const available = cards.filter(row => row.status !== 'draft');
-          if (available.length) for (const row of available) {
-            item.append(button(row.title, () => openPlay('results', row)));
-          } else item.append(el('p', play('empty')));
-        }
-        more.append(item);
+      const reports = el('li', '', { class: 'sensei-hub-entry' });
+      const heading = el('h2', sensei('results'));
+      heading.prepend(icon('chart'));
+      reports.append(heading);
+      const available = cards.filter(row => row.status !== 'draft');
+      for (const row of available) {
+        reports.append(button(row.title || t('untitled'), () => openPlay('results', row), { disabled: busy }));
       }
-      content.append(area, more);
+      if (!available.length) reports.append(el('p', play('empty')));
+      more.append(reports);
+      content.append(more);
     }
 
     function settings() {
-      const area = group('quiz-card quiz-view', el('h2', t('quizSettings')));
+      const heading = el('h2', t('quizSettings'));
+      heading.prepend(icon('layers'));
+      const area = group('quiz-card quiz-view studio-settings', heading);
       const update = key => value => { quiz[key] = value; changed(); };
       area.append(
         field('title', quiz.title, update('title'), { maxlength: 160 }),
@@ -506,7 +551,7 @@
           field('content_language', quiz.content_language, update('content_language'), {
             choices: Object.entries(i18n.languages).map(([code, entry]) => [code, entry.label])
           })),
-        button(t('questions'), () => go('questions'), { variant: 'primary' })
+        button(t('questions'), () => go('questions'), { variant: 'primary', glyph: 'arrow' })
       );
       return area;
     }
@@ -778,6 +823,11 @@
       return panel;
     }
 
+    function questionLabel(q, i) {
+      return number(i + 1) + '. ' + typeIcons[q.question_type] + ' ' +
+        (q.question_text.trim() || t(q.question_type)) + (questionIssues(q).length ? ' ⚠' : '');
+    }
+
     function questions() {
       // A new question is always blank. Only the type, points and time limit
       // carry over from the current question — never its text or options.
@@ -794,9 +844,7 @@
       const list = el('ol', '', { class: 'quiz-question-list' });
       quiz.questions.forEach((q, i) => {
         const item = el('li');
-        const incomplete = questionIssues(q).length > 0;
-        const select = button(number(i + 1) + '. ' + typeIcons[q.question_type] + ' ' +
-          (q.question_text.trim() || t(q.question_type)) + (incomplete ? ' ⚠' : ''), () => {
+        const select = button(questionLabel(q, i), () => {
           index = i;
           render();
           content.querySelector('[name=question_text]')?.focus();
@@ -805,9 +853,9 @@
         list.append(item);
       });
       const side = group('quiz-card quiz-question-nav', el('h2', t('questions')), list,
-        button(t('addQuestion'), add, { variant: 'primary' }),
+        button(t('addQuestion'), add, { variant: 'primary', glyph: 'plus' }),
         button(t('aiGenerate'), openAiGen),
-        button(t('questionBank'), openBank));
+        button(t('questionBank'), openBank, { glyph: 'book' }));
       if (aiGen) side.append(aiPanel());
       if (bank) {
         const panel = group('quiz-entry');
@@ -840,7 +888,7 @@
       const editor = group('quiz-card quiz-view');
       const layout = group('quiz-editor', side, editor);
       if (!q) {
-        editor.append(el('p', t('needQuestion')));
+        editor.append(group('studio-start', icon('cards', 'studio-illustration'), el('p', t('needQuestion'))));
         return layout;
       }
 
@@ -852,9 +900,6 @@
       });
       const update = key => value => {
         q[key] = value;
-        if (key === 'question_text') list.children[index].firstChild.textContent =
-          number(index + 1) + '. ' + typeIcons[q.question_type] + ' ' + (value.trim() || t(q.question_type)) +
-          (questionIssues(q).length ? ' ⚠' : '');
         changed();
       };
       editor.append(
@@ -869,8 +914,7 @@
             word_bank_tiles: false, points: ungraded(q.question_type) || ungraded(type) ? fresh.points : q.points
           });
         }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
-        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 }),
-        imageEditor(q)
+        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 })
       );
       if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
         editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
@@ -898,6 +942,7 @@
               { type: 'number', min: 0, max: 2147483647, step: 1 })
           ]),
           field('time_limit_sec', q.time_limit_sec, value => update('time_limit_sec')(value ? Number(value) : null), { choices: limits })),
+        imageEditor(q),
         field('explanation', q.explanation, update('explanation'), { multiline: true, maxlength: 3000 }),
         field('hint', q.hint, update('hint'), { maxlength: 1000 }),
         group('quiz-actions',
@@ -1078,10 +1123,24 @@
       return area;
     }
 
+    function refreshReadiness() {
+      const note = content.querySelector('.quiz-readiness');
+      if (!note) return;
+      const issues = validate();
+      if (note.dataset.issues === String(issues.length)) return;
+      note.dataset.issues = String(issues.length);
+      note.dataset.ready = String(!issues.length);
+      note.textContent = issues.length ? t('notReadyPublish') + ' (' + number(issues.length) + ')'
+        : t('readyPublish');
+      note.prepend(icon(issues.length ? 'clock' : 'check'));
+    }
+
     function renderEditor() {
       const steps = group('quiz-steps');
-      for (const [step, key] of [['settings', 'quizSettings'], ['questions', 'questions']]) {
-        const control = button(t(key), () => go(step), { disabled: busy });
+      for (const [step, key] of [['settings', 'quizSettings'], ['questions', 'questions'], ['preview', 'preview']]) {
+        const control = button(t(key), step === 'preview' ? startPreview : () => go(step), { disabled: busy });
+        const complete = view === 'questions' && step === 'settings' && quiz.title.trim();
+        control.prepend(el('span', complete ? '✓' : number(steps.childElementCount + 1), { 'aria-hidden': 'true' }));
         if (view === step) control.setAttribute('aria-current', 'step');
         steps.append(control);
       }
@@ -1094,10 +1153,9 @@
         busy = false;
         if (saved && !dirty) await dashboard();
         else render();
-      }, { disabled: busy });
+      }, { glyph: 'back', disabled: busy });
       const actions = group('quiz-actions',
-        button(sensei('save'), () => flush(), { disabled: busy }),
-        button(t('preview'), startPreview, { disabled: busy }),
+        button(sensei('save'), () => flush(), { glyph: 'save', disabled: busy }),
         button(t('publish'), async () => {
           if (busy) return;
           errors = validate();
@@ -1111,21 +1169,19 @@
           await flush('published');
           busy = false;
           render();
-        }, { variant: 'primary', disabled: busy }));
-      if (quiz.status === 'published') actions.append(button(play('share'), async () => {
+        }, { variant: 'primary', glyph: 'send', disabled: busy }));
+      if (quiz.status === 'published') actions.append(button(t('launch'), async () => {
         if (await flush('published')) {
           const step = view;
           openPlay('share', quiz, () => go(step));
         }
-      }, { disabled: busy }));
-      const issues = validate();
-      const readiness = el('p', quiz.status === 'published' ? '✓ ' + t('published')
-        : issues.length ? '⚠ ' + t('notReadyPublish') + ' (' + number(issues.length) + ')'
-        : '✓ ' + t('readyPublish'), { class: 'quiz-note quiz-readiness' });
+      }, { glyph: 'launch', disabled: busy }));
+      const readiness = el('p', '', { class: 'quiz-note quiz-readiness' });
       content.append(group('quiz-card quiz-editor-top',
         group('quiz-toolbar editor-heading', back, el('span', t(quiz.status), { class: 'quiz-badge', 'data-status': quiz.status })),
         group('editor-workspace', steps, actions),
         group('editor-state', statusNode, readiness)));
+      refreshReadiness();
       if (errors.length) {
         const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
         for (const error of errors) {
@@ -1145,7 +1201,9 @@
     }
 
     function render(focusHeading = false) {
-      home.textContent = sensei('home');
+      home.replaceChildren(icon('home'), sensei('home'));
+      profile.replaceChildren(icon('cap'), sensei('teacherProfile'));
+      hero.querySelector('.studio-brand p').textContent = sensei('description');
       if (view === 'play') return;
       document.body.dataset.senseiView = view;
       content.replaceChildren();
