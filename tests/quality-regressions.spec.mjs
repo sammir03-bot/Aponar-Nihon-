@@ -1,16 +1,23 @@
 import {test,expect} from '@playwright/test';
 
-test('Bangla home labels survive tracker initialization and scanner starts row two',async({page})=>{
+test('Bangla home keeps the course links and scanner in their own groups after tracker initialization',async({page})=>{
  await page.goto('/');
  const grid=page.locator('.app-tools-grid');
  await expect(grid.locator('a[href="/quiz.html"] b')).toHaveText('কুইজ');
- await expect(grid.locator('a[href="/n5.html"] small')).toHaveText('বেসিক কোর্স');
- const scanner=grid.locator('a[href="/halal-scanner.html"]');
+ const courses=grid.locator('[aria-labelledby="heading-course"] .app-tool');
+ await expect(courses.first()).toHaveAttribute('href','/n5.html');
+ await expect(courses.first()).toHaveAccessibleName('JLPT N5');
+ await expect(courses.first()).toBeVisible();
+ const life=grid.locator('[aria-labelledby="heading-life"]');
+ const scanner=life.locator('a[href="/halal-scanner.html"]');
+ await expect(scanner).toBeVisible();
  await expect(scanner).toHaveClass(/app-tool-halal/);
- await expect(scanner).toHaveCSS('grid-row-start','2');
- await expect(scanner).toHaveCSS('grid-column-start','1');
- await expect(scanner.locator('small')).toContainText('উপাদান');
- await expect(page.locator('.app-quick-item[href="/n5.html"]')).toHaveText('JLPT N5');
+ await expect(scanner).toHaveAccessibleName('হালাল স্ক্যান');
+ await expect(scanner.locator('.home-key svg')).toBeVisible();
+ await expect(life.locator('.app-tool')).toHaveCount(4);
+ await expect(life.locator('.app-tool').nth(2)).toHaveAttribute('href','/halal-scanner.html');
+ await expect(grid.locator('a[href="/halal-scanner.html"]')).toHaveCount(1);
+ await expect(page.locator('.levels [data-level="5"]')).toHaveText('N5 প্রাথমিক');
 });
 
 test('N4 vocabulary keeps the reviewed meaning and persists progress',async({page})=>{

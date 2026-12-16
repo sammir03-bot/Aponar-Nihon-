@@ -126,7 +126,7 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
  .app-tool:hover .home-key .object{transform:rotate(-4deg) translateY(-1px)}
 }
 
-#rail{min-width:0;position:sticky;top:20px}
+#rail{display:block;min-width:0;position:sticky;top:20px}
 .topline{justify-content:space-between;gap:10px}
 #challenge{background:white;border:1px solid var(--line);border-radius:24px;box-shadow:var(--lift);padding:22px;position:relative;min-width:0}
 .quizTitle{gap:10px;font-size:1.23rem;font-weight:700}

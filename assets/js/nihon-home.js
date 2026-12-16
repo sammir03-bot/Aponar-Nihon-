@@ -742,7 +742,7 @@ const words = {
     "tools": "මෙවලම්",
     "tutor": "AI ගුරු",
     "game": "ක්‍රීඩා",
-    "library": "ඊ පොත්",
+    "library": "විද්‍යුත් පොත්",
     "news": "ජපන් පුවත්",
     "japan": "ජීවන රටාව",
     "mosque": "මුස්ලිම් ජීවිතය",
@@ -1262,7 +1262,6 @@ function render(){
     a.innerHTML='<span class="home-nav-icon">'+icon(glyph)+'</span><span>'+label+'</span>';
   }
   $('.app-dock').setAttribute('aria-label',ui.menu);
-  $('#all-sections-title').textContent=ui.menu;
   $('.app-search-card').setAttribute('aria-label',ui.search);
   input.setAttribute('aria-label',ui.search);
 
