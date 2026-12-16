@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
 
-const hubs = ['/n5.html', '/n4.html', '/jft.html', '/driving.html', '/quiz.html', '/daily-news.html', '/muslim-japan.html', '/student-tools.html'];
+const hubs = ['/jft.html', '/driving.html', '/quiz.html', '/daily-news.html', '/muslim-japan.html', '/student-tools.html'];
 
 test.beforeEach(async ({page}) => {
   await page.addInitScript(() => {

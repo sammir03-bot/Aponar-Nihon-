@@ -41,8 +41,8 @@ MOVED_PAGE_ARCHIVES = {
     # outgoing home byte-for-byte below.
     "index.html": "archive/home-pre-feedback-20261216.html",
     "tutor-section.html": "archive/tutor-section-v2.html",
-    "n5.html": "archive/n5-hub-v1.html",
-    "n4.html": "archive/n4-hub-v1.html",
+    "n5.html": "archive/n5-pre-kyoto-20261216.html",
+    "n4.html": "archive/n4-pre-kyoto-20261216.html",
     # TRY! N3 Deep Grammar card on /n3 deliberately redesigned (Codex design,
     # user-approved 2026-12-04): the card's 文法 eyebrow/watermark gained real
     # ruby furigana, which splits that one visible text node; the outgoing
@@ -100,6 +100,9 @@ MOVED_PAGE_ARCHIVES.update({
         f"n4-shin-bunka-lesson-{n}.html" for n in range(19, 37)
     ]
 })
+# N4 hub replaced by Kyoto x Tokyo home UI (user order 2026-12-16, same
+# design as N3 home); outgoing hub preserved byte-for-byte below.
+MOVED_PAGE_ARCHIVES["n4.html"] = "archive/n4-pre-kyoto-20261216.html"
 
 
 def git(*args: str) -> str:
