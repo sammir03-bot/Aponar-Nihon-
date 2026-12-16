@@ -35,9 +35,11 @@ MOVED_PAGE_ARCHIVES = {
     "muslim-japan.html": "archive/muslim-japan-pre-open-source-20261006.html",
     "jlpt-exam.html": "archive/jlpt-exam-v7-pre-navigation.html",
     "mock-test.html": "archive/mock-test-v5-source.html",
-    # The five-tab home replaces the former directory. Preserve the entire
-    # outgoing page. The earlier pre-news archive remains in the repository.
-    "index.html": "archive/home-pre-directory-20261216.html",
+    # The five-tab home replaced the former directory (pre-directory archive
+    # remains in the repository). User phone-feedback fixes 2026-12-16 then
+    # reordered sections and changed the brand subtitle; preserve that
+    # outgoing home byte-for-byte below.
+    "index.html": "archive/home-pre-feedback-20261216.html",
     "tutor-section.html": "archive/tutor-section-v2.html",
     "n5.html": "archive/n5-hub-v1.html",
     "n4.html": "archive/n4-hub-v1.html",
