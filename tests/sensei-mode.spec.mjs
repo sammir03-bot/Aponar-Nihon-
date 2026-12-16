@@ -1090,12 +1090,18 @@ test('assignment homework: student report card hides answers, teacher progress a
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect(play.getByRole('button', { name: 'Next question' })).toHaveCount(0);
     await play.getByRole('button', { name: 'True', exact: true }).click();
+    // These questions reuse the same input and submit labels. Wait for the
+    // server-confirmed prompt before interacting with each new form.
+    await expect(play.getByRole('heading', { name: 'How do you say train?' })).toBeVisible();
     await play.getByLabel('Your answer').fill('デンシャ');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'Write the word for to eat.' })).toBeVisible();
     await play.getByLabel('Your answer').fill('食べる');
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'Build the word for a station.' })).toBeVisible();
     await play.getByRole('button', { name: '駅', exact: true }).click();
     await play.getByRole('button', { name: 'Submit answer' }).click();
+    await expect(play.getByRole('heading', { name: 'Which topic should we practice next?' })).toBeVisible();
     await play.getByRole('button', { name: 'Travel', exact: true }).click();
     await expect(play.getByRole('heading', { name: 'Report card' })).toBeVisible();
     await expect(play.getByText(/Score · 400 \/ 500/)).toBeVisible();
