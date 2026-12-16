@@ -49,8 +49,9 @@ async function useAccount(page, initial, signedIn = true) {
         from(table) {
           const filters = {};
           let values;
+          let countOnly = false;
           const query = {
-            select() { return this; },
+            select(columns, options) { countOnly = options?.head && options.count === 'exact'; return this; },
             eq(key, value) { filters[key] = value; return this; },
             is(key, value) { return this.eq(key, value); },
             update(row) { values = row; return this; },
@@ -60,7 +61,7 @@ async function useAccount(page, initial, signedIn = true) {
             limit() { return this; },
             single() { return this; },
             maybeSingle() { return this; },
-            then(resolve, reject) { return request(table, {filters, values}).then(resolve, reject); }
+            then(resolve, reject) { return request(table, {filters, values, countOnly}).then(resolve, reject); }
           };
           return query;
         },
@@ -78,6 +79,13 @@ async function useAccount(page, initial, signedIn = true) {
     const input = route.request().postDataJSON();
     let data = null;
     let error = null;
+    if (input.countOnly) {
+      const ownerFilter = { quizzes: 'teacher_id', sensei_assignments: 'teacher_id',
+        sensei_attempts: 'sensei_sessions.quizzes.teacher_id', sensei_sessions: 'quizzes.teacher_id' };
+      expect(input.filters[ownerFilter[operation]]).toBe(user.id);
+      expect(input.values).toBeUndefined();
+      return route.fulfill({ json: { count: state.counts?.[operation] ?? 0, error: null, data: null } });
+    }
     if (operation === 'profiles') {
       if (input.values && Object.entries(input.filters).every(([key, value]) => state.profile[key] === value)) {
         Object.assign(state.profile, input.values);
@@ -242,6 +250,7 @@ test('existing account chooses a mode once and keeps its profile', async ({ page
 });
 
 test('settings switch modes, replace the home cards, and keep the existing profile', async ({ page }) => {
+  test.setTimeout(90000);
   const expected = { full_name: 'Existing name', preferred_language: 'bn', role: 'student', bio: 'Existing bio' };
   const state = await useAccount(page, {
     ...expected, onboarding_language_selected: true, onboarding_completed: true, active_mode: 'student'
@@ -261,12 +270,26 @@ test('settings switch modes, replace the home cards, and keep the existing profi
   await expectHome(page, 'teacher');
   for (const entry of await replaced.all()) await expect(entry).toBeHidden();
   const card = page.locator('.app-tools-grid a[href="/sensei-hub.html"]');
-  await expect(card).toBeVisible();
-  await expect(page.locator('.app-tools-grid a[href="/sensei-hub.html"] + [data-student-home]')).toHaveAttribute('href', '/muslim-japan.html');
+  await expect(card.first()).toBeVisible();
+  // Teacher mode: the Sensei Hub section sits at the top of the directory.
+  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
+  await expect(page.locator('.home-group--sensei a[href="/sensei-hub.html"]')).toHaveCount(5);
   await page.locator('#appSearchInput').fill('Muslim Japan');
   await expect(page.locator('#appSearchResults a[href*="muslim-japan"]')).toHaveCount(0);
   await page.locator('#appSearchInput').fill('Sensei Hub');
-  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]')).toBeVisible();
+  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]').first()).toBeVisible();
+
+  // Home toggle switches both ways without leaving the page.
+  await page.locator('.home-mode-switch button[data-mode="student"]').click();
+  await expectHome(page, 'student');
+  await expect(page.locator('.home-group--sensei')).toHaveCount(0);
+  for (const entry of await replaced.all()) await expect(entry).toBeVisible();
+  await page.locator('.home-mode-switch button[data-mode="teacher"]').click();
+  await expectHome(page, 'teacher');
+  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
+  expect(state.profile.active_mode).toBe('teacher');
+  await page.reload();
+  await expectHome(page, 'teacher');
 
   await page.goto('/profile.html');
   await page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' }).click();
@@ -280,12 +303,17 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
     onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
   });
   await page.goto('/');
-  await page.getByRole('link', { name: /Sensei Hub/ }).click();
+  // The home directory uses a section heading and a localized Dashboard link.
+  const hub = page.locator('.home-group--sensei');
+  await expect(hub.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
+  await hub.getByRole('link', { name: 'ড্যাশবোর্ড' }).click();
   await expect(page).toHaveURL(/\/sensei-hub\.html$/);
   await expect(page.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'কুইজ তৈরি করুন' })).toBeVisible();
   await expect(page.locator('.sensei-hub-list h2')).toHaveText(['ফলাফল']);
+  await expect(page.locator('.studio-guide li')).toHaveCount(3);
+  await expect(page.getByRole('link', { name: 'শিক্ষক প্রোফাইল' })).toHaveAttribute('href', '/profile.html');
   await expect(page.getByText('পরবর্তী ধাপে আসছে', { exact: true })).toHaveCount(0);
 
   state.profile.active_mode = 'student';
@@ -293,6 +321,16 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
   await expectHome(page, 'student');
 });
 
+
+test('teacher profile shortcut opens the authenticated Sensei Hub', async ({ page }) => {
+  await useAccount(page, {
+    onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
+  });
+  await page.goto('/profile.html');
+  await page.locator('#senseiTeacherHero').getByRole('link', { name: 'Sensei Hub' }).click();
+  await expect(page).toHaveURL(/\/sensei-hub\.html$/);
+  await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
+});
 
 test('teacher profile reads and saves teacher fields without changing the student profile', async ({ page }) => {
   const student = { full_name: 'Amina Rahman', school: 'Student school', bio: 'Student bio', avatar_url: '/logo.png' };
@@ -307,7 +345,8 @@ test('teacher profile reads and saves teacher fields without changing the studen
   await expect(hero.getByRole('heading', { name: student.full_name })).toBeVisible();
   await expect(hero.locator('img')).toHaveAttribute('src', '/logo.png');
   await expect(hero.getByText('যাচাই হয়নি')).toBeVisible();
-  await expect(hero.getByRole('listitem')).toHaveText(['0আমার কুইজ', '0ক্লাস', '0শিক্ষার্থী', '0সেশন']);
+  await expect(hero.getByRole('listitem')).toHaveText(['0আমার কুইজ', '0অ্যাসাইনমেন্ট', '0জমা পড়েছে', '0সেশন']);
+  await expect(hero.getByRole('link', { name: 'Sensei Hub' })).toHaveAttribute('href','/sensei-hub.html');
   await expect(page.locator('#profileForm')).toBeHidden();
   await expect(page.getByRole('tab', { name: 'আমার শেখা' })).toBeHidden();
   await expect(page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' })).toBeVisible();
@@ -324,7 +363,10 @@ test('teacher profile reads and saves teacher fields without changing the studen
   });
 
   state.teacher.verification_status = 'verified';
+  state.counts = { quizzes: 8, sensei_assignments: 4, sensei_attempts: 53, sensei_sessions: 12 };
   await page.reload();
+  await expect(hero.locator('.stat strong')).toHaveText(['8', '4', '53', '12']);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
   await expect(hero.getByText('যাচাইকৃত')).toBeVisible();
   await expect(editor.locator('[name=bio]')).toHaveValue('Teacher bio');
   await editor.locator('[name=experience]').fill('Teaching Japanese since 2018');
@@ -467,6 +509,7 @@ test('preview reveals the answer without saving and duplicate makes an independe
   await page.getByRole('button', { name: 'Back to editor' }).click();
   await page.getByRole('button', { name: 'My Quizzes' }).click();
   const original = page.locator('.quiz-entry').filter({ has: page.getByRole('heading', { name: 'Greetings in Japanese', exact: true }) });
+  await original.locator('summary').click();
   await original.getByRole('button', { name: 'Duplicate', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Copy of Greetings in Japanese' })).toBeVisible();
   const [before, copy] = [...state.quizzes.values()];
@@ -480,9 +523,11 @@ test('preview reveals the answer without saving and duplicate makes an independe
     await page.screenshot({ path: screenshots + '/dashboard.png', fullPage: true, animations: 'disabled', scale: 'css' });
   }
 
+  await original.locator('summary').click();
   await original.getByRole('button', { name: 'Archive' }).click();
   await expect(original.getByText('Archived', { exact: true })).toBeVisible();
   page.once('dialog', dialog => dialog.accept());
+  await original.locator('summary').click();
   await original.getByRole('button', { name: 'Delete', exact: true }).click();
   await expect(original).toHaveCount(0);
   expect(state.quizzes.size).toBe(1);
@@ -553,7 +598,7 @@ async function setupPlay(page, baseURL, live = false, pollTypes = false) {
   if (!live) await capture(page, 'editor');
   await page.getByRole('button', { name: 'Publish' }).click();
   await expect(page.getByText('Published', { exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Share', exact: true }).click();
+  await page.getByRole('button', { name: 'Run quiz', exact: true }).click();
   await page.getByRole('button', { name: live ? 'Live class' : 'Self-paced' }).click();
   await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
   const link = await page.locator('.play-link').getAttribute('href');
@@ -836,7 +881,7 @@ async function startLive(page, baseURL, options = {}) {
   await page.getByRole('button', { name: 'Edit', exact: true }).click();
   await page.getByRole('button', { name: 'Publish' }).click();
   await expect(page.getByText('Published', { exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Share', exact: true }).click();
+  await page.getByRole('button', { name: 'Run quiz', exact: true }).click();
   if (options.teams) {
     await page.getByLabel('Team mode').check();
     await page.getByLabel('Number of teams').selectOption(String(options.teams));
@@ -969,7 +1014,7 @@ test('builder sets an image, copies from the question bank, and shares/imports b
   const state = await useQuizTeacher(page);
   seedPlayQuiz(state, true);
   await page.goto('/sensei-hub.html');
-  await page.getByRole('button', { name: 'Share code', exact: true }).click();
+  await page.getByRole('button', { name: 'Code for teachers', exact: true }).click();
   await expect(page.locator('.quiz-share-code')).toHaveText('ABCDEF0123456789ABCD');
   await page.getByRole('button', { name: 'Import with a code' }).click();
   await page.getByLabel('Enter share code').fill('ABCDEF0123456789ABCD');
@@ -1522,8 +1567,10 @@ test('studio library filters real teacher quiz summaries without writing data', 
   await expect(firstCard).toBeVisible();
   await expect(secondCard).toBeVisible();
   await expect(secondCard).toContainText('N3');
-  await expect(secondCard.locator('.library-lead').getByRole('button', { name: 'Share', exact: true })).toBeVisible();
+  await expect(secondCard.locator('.library-lead').getByRole('button', { name: 'Run quiz', exact: true })).toBeVisible();
   await expect(firstCard.locator('.library-lead').getByRole('button', { name: 'Edit', exact: true })).toBeVisible();
+  await expect(secondCard.locator('.library-management')).toBeHidden();
+  await secondCard.locator('summary').press('Enter');
   await expect(secondCard.locator('.library-management').getByRole('button', { name: 'Duplicate', exact: true })).toBeVisible();
   await expect(page.locator('body')).toHaveAttribute('data-sensei-view', 'dashboard');
   await search.fill('Ｎ３ 文法');
@@ -1539,4 +1586,37 @@ test('studio library filters real teacher quiz summaries without writing data', 
   await expect(secondCard).toBeVisible();
   expect(state.quizWrites).toBe(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+});
+
+test('teacher can launch the first published quiz on a phone and read graded and poll results', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(() => localStorage.setItem('aponarNihonCookieConsent', 'essential'));
+  const state = await useQuizTeacher(page);
+  seedPlayQuiz(state);
+  const quiz = [...state.quizzes.values()][0];
+  quiz.status = 'published';
+  const attempt = (nickname, score, possible) => ({
+    nickname, score, possible, completed_at: '2026-01-01T00:00:00.000Z', elapsed_ms: 8000,
+    questions: [{ id: 'q1', prompt: '朝{あさ}', correct: possible ? score > 0 : null }]
+  });
+  state.play = { sessions: new Map([['room', { mode: 'self', sensei_attempts: [
+    attempt('Rina', 100, 100), attempt('Kai', 0, 100), attempt('Ema', 0, 0)
+  ] }]]) };
+  await page.goto('/sensei-hub.html');
+  const launch = page.getByRole('button', { name: 'Run quiz', exact: true });
+  await expect(launch).toBeInViewport({ ratio: 1 });
+  await launch.click();
+  await expect(page.getByRole('heading', { name: 'Live class' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Self-paced' })).toBeVisible();
+  await page.getByRole('button', { name: 'Back', exact: true }).click();
+  await page.getByRole('button', { name: 'Results', exact: true }).click();
+  await expect(page.locator('.report-summary dd')).toHaveText(['3', '50%', '100%']);
+  await expect(page.locator('.report-chart meter')).toHaveAttribute('value', '1');
+  await expect(page.locator('.report-chart meter')).toHaveAttribute('max', '2');
+  await expect(page.locator('.report-chart rt')).toHaveText('あさ');
+  await expect(page.locator('.report-attempts meter')).toHaveCount(2);
+  await page.setViewportSize({ width: 320, height: 740 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  expect(state.quizWrites).toBe(0);
 });

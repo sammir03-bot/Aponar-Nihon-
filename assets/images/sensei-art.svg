@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Line icons inherit the control colour. Illustrations use their own palette. -->
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="import" viewBox="0 0 24 24"><path d="M3 16v4h18v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="m3 21 1-6L16 3q1-1 2 0l3 3q1 1 0 2L9 20Zm10-15 5 5M4 15l5 5M13 21h8"/></symbol>
+  <symbol id="launch" viewBox="0 0 24 24"><path d="M6 4q0-2 2-1l13 8q1 1 0 2L8 21q-2 1-2-1Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5q0-2-2-2H5q-2 0-2 2v9q0 2 2 2"/></symbol>
+  <symbol id="archive" viewBox="0 0 24 24"><path d="M4 8v12h16V8M2 4h20v4H2Zm7 9h6"/></symbol>
+  <symbol id="delete" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15m-9 4v7m4-7v7"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="question" viewBox="0 0 24 24"><path d="M8 9a4 4 0 1 1 6 3.4Q12 13 12 15m0 2.5v.1"/><circle cx="12" cy="12" r="10"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m7 12 4 4 7-8"/><circle cx="12" cy="12" r="10"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M3 3h13l5 5v13H3Zm4 0v6h9V3M8 21v-7h8v7"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M2 10 22 2l-8 20-3-9Zm9 3L22 2"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3l7-7m-7 7 7 7"/></symbol>
+  <symbol id="books" viewBox="0 0 96 96">
+    <g stroke="none">
+      <path fill="#24489e" d="M11 50 48 32l36 18v20L48 88 11 70Z"/>
+      <path fill="#a7d5fa" d="m11 55 37 17 36-17v11L48 84 11 66Z"/>
+      <path fill="#5671cf" d="m11 50 37 17v21L11 70Z"/>
+      <path fill="#5bdbd3" d="M15 27 50 10l33 16v23L48 68 15 51Z"/>
+      <path fill="#fff5ce" d="M48 47 82 30v15L48 62Z"/>
+      <path fill="#148586" d="m15 27 33 16v24L15 51Z"/>
+      <path fill="#27bca9" d="M15 27 50 10l9 4-35 18v23l-9-4Z"/>
+      <path fill="#fff9d8" d="m34 26 16-8 15 7-16 8Z"/>
+      <path fill="#ffad52" d="m63 44 8-4v19l-4-2-4 6Z"/>
+      <path fill="#fff" d="m78 5 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+    </g>
+  </symbol>
+  <symbol id="cards" viewBox="0 0 96 96">
+    <g stroke="none">
+      <rect x="13" y="13" width="50" height="63" rx="8" fill="#ab98ff" transform="rotate(-16 38 44)"/>
+      <rect x="23" y="10" width="50" height="65" rx="8" fill="#7462dc"/>
+      <g transform="rotate(13 57 50)">
+        <rect x="32" y="18" width="50" height="66" rx="8" fill="#fceaff"/>
+        <circle cx="57" cy="39" r="13" fill="#ffa96e"/>
+        <path d="m53 42 8-11v7h4L53 50l4-8Z" fill="#fff"/>
+        <path d="M43 62h28M47 70h20" stroke-width="4" stroke-linecap="round" stroke="#8f65d2"/>
+      </g>
+      <path d="m16 4 3 9 8 3-8 3-3 9-3-9-9-3 9-3Z" fill="#fff0b0"/>
+    </g>
+  </symbol>
+  <symbol id="brush" viewBox="0 0 96 96">
+    <g stroke="none">
+      <path d="M15 17h57v67H15z" fill="#e98850" transform="rotate(-9 44 50)"/>
+      <rect x="18" y="14" width="57" height="66" rx="6" fill="#ffeed0"/>
+      <path d="M18 36h57M18 58h57M37 14v66M56 14v66" stroke="#ffbc8e" stroke-width="2"/>
+      <path d="M42 49q2 11-6 16l-12 4q4-4 4-11 1-10 10-13Z" fill="#283255"/>
+      <path d="M34 44 78 4q6-4 10 5L45 55Z" fill="#e68632"/>
+      <path d="M41 47 86 6l2 3-43 46Z" fill="#a8432b"/>
+      <path d="m35 44 9-9 10 10-9 10Z" fill="#384764"/>
+      <path d="m42 38 10 10" stroke="#ffcd68" stroke-width="3"/>
+      <rect x="58" y="63" width="11" height="11" rx="2" fill="#e64c43"/>
+    </g>
+  </symbol>
+  <symbol id="audio" viewBox="0 0 96 96">
+    <g stroke="none">
+      <path d="M14 61V46a34 34 0 0 1 68 0v15" fill="none" stroke="#8fceff" stroke-width="9"/>
+      <path d="M14 44a34 34 0 0 1 68 0" fill="none" stroke="#efedff" stroke-width="9"/>
+      <rect x="8" y="46" width="22" height="35" rx="9" fill="#5098ff"/>
+      <rect x="66" y="46" width="22" height="35" rx="9" fill="#5098ff"/>
+      <path d="M38 50v13m10-25v36m10-26v16" stroke-linecap="round" stroke="#67f9dd" stroke-width="5"/>
+    </g>
+  </symbol>
+  <symbol id="crane" viewBox="0 0 96 96">
+    <g stroke="none">
+      <path d="M7 41 26 22l12 2 16 36-21-9-7-20Z" fill="#ffbd55"/>
+      <path d="M26 22 7 41l19-10Z" fill="#fff2bf"/>
+      <path d="M44 52 23 5l39 41Z" fill="#ff9f4d"/>
+      <path d="M34 50 87 9 64 59l-22 9Z" fill="#fff1b7"/>
+      <path d="m34 50 19 35 11-26 29-21-50 19Z" fill="#ffc65a"/>
+      <path d="M34 50 87 9 43 57l10 28Z" fill="#ffde7d"/>
+      <path d="m43 57 21 2-11 26Z" fill="#ed8241"/>
+    </g>
+  </symbol>
+</svg>

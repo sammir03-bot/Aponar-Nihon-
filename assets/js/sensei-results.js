@@ -38,7 +38,7 @@ export async function results(root, row, back, i18n) {
     sort.value = 'date';
     const percent = new Intl.NumberFormat(i18n.getLanguage(), { style: 'percent', maximumFractionDigits: 1 });
     const date = new Intl.DateTimeFormat(i18n.getLanguage(), { dateStyle: 'medium', timeStyle: 'short' });
-    const cards = group('quiz-cards');
+    const cards = group('quiz-cards report-attempts');
     function draw() {
       const key = fields[columns.indexOf(sort.value)];
       attempts.sort((a, b) => {
@@ -57,17 +57,43 @@ export async function results(root, row, back, i18n) {
         for (const [index, key] of columns.slice(1).entries()) {
           metrics.append(group('quiz-stat', el('dt', t(key)), el('dd', values[index])));
         }
-        return group('quiz-entry', el('h3', attempt.nickname), metrics);
+        const card = group('quiz-entry', el('h3', attempt.nickname), metrics);
+        if (attempt.percent !== null) {
+          card.append(el('meter', '', { class: 'play-rate-meter', min: 0, max: 1,
+            value: attempt.percent, 'aria-hidden': 'true' }));
+        }
+        return card;
       }));
     }
     sort.addEventListener('change', draw);
     draw();
-    const area = panel(sensei('results'), el('h3', row.title), field(t('sort'), sort), cards);
-    if (!attempts.length) area.append(el('p', t('empty')));
-    if (rates.size) area.append(el('h3', t('rates')),
-      ...[...rates.values()].map(rate => group('quiz-entry', prompt(rate.prompt, 'p'),
-        el('strong', percent.format(rate.correct / rate.total) + ' · ' + number(rate.correct) + ' / ' + number(rate.total)),
-        el('meter', '', { class: 'play-rate-meter', min: '0', max: rate.total, value: rate.correct, 'aria-hidden': 'true' }))));
+    const area = panel(sensei('results'), group('quiz-toolbar', el('h3', row.title), done));
+    area.classList.add('quiz-report');
+    if (!attempts.length) area.append(el('p', t('empty'), { class: 'studio-start' }));
+    else {
+      // Count attempts, not nicknames. Ungraded attempts have no percentage.
+      const scored = attempts.filter(a => a.percent !== null);
+      const average = scored.reduce((sum, a) => sum + a.percent, 0) / Math.max(1, scored.length);
+      const best = scored.reduce((max, a) => Math.max(max, a.percent), 0);
+      const summary = el('dl', '', { class: 'report-summary' });
+      for (const [label, value] of [
+        [i18n.t('quiz.attemptCount'), number(attempts.length)],
+        [t('average'), scored.length ? percent.format(average) : '—'],
+        [t('bestScore'), scored.length ? percent.format(best) : '—']
+      ]) summary.append(group('library-metric', el('dt', label), el('dd', value)));
+      area.append(summary);
+    }
+    if (rates.size) {
+      const chart = group('report-chart');
+      for (const [index, rate] of [...rates.values()].entries()) {
+        const line = group('report-rate', el('span', number(index + 1)), prompt(rate.prompt, 'p'),
+          el('strong', percent.format(rate.correct / rate.total) + ' · ' + number(rate.correct) + ' / ' + number(rate.total)),
+          el('meter', '', { class: 'play-rate-meter', min: 0, max: rate.total, value: rate.correct, 'aria-hidden': 'true' }));
+        chart.append(line);
+      }
+      area.append(el('h3', t('rates')), chart);
+    }
+    if (attempts.length) area.append(field(t('sort'), sort), cards);
     if (polls.size) {
       area.append(el('h3', t('pollResults')));
       for (const poll of polls.values()) {
@@ -104,7 +130,7 @@ export async function results(root, row, back, i18n) {
       }
     }
     area.append(group('quiz-actions',
-      button(t('assignments'), () => window.ANSenseiPlay.assign(root, row, back)), done));
+      button(t('assignments'), () => window.ANSenseiPlay.assign(root, row, back))));
     root.replaceChildren(area);
   } catch {
     root.replaceChildren(panel(sensei('results'), el('p', sensei('error')), button(sensei('retry'), () => results(root, row, back, i18n)), done));
