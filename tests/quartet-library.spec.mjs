@@ -78,3 +78,27 @@ test('QUARTET II companion restores its own chapter and contains readable origin
   await page.goto('/n3-quartet-study-guide.html');
   await expect(page.getByLabel('অধ্যায় বেছে নিন')).toHaveValue('0');
 });
+
+test('N3 keeps the selected theme, bookmarked study guide and weekly plan after reload', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 760 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/n3.html');
+  await expect(page.locator('#grid article')).toHaveCount(9);
+  await page.locator('.switch button').first().click();
+  await page.locator('#grid .pin').nth(6).click();
+  await page.locator('#planner .tasks label').first().click();
+  await page.reload();
+  await expect(page.locator('body')).toHaveAttribute('data-tone', 'day');
+  await expect(page.locator('#planner input').first()).toBeChecked();
+  await page.locator('#saved').click();
+  const visible = page.locator('#grid article:visible');
+  await expect(visible).toHaveCount(1);
+  await expect(visible.locator('.pin')).toHaveAttribute('aria-pressed', 'true');
+  await visible.locator('.course').click();
+  await expect(page.locator('#inside a.primary')).toHaveAttribute('href', '/n3-quartet-study-guide.html');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#pop')).toBeHidden();
+  await page.locator('#saved').click();
+  await expect(visible).toHaveCount(9);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
