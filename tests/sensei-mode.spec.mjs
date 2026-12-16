@@ -242,6 +242,7 @@ test('existing account chooses a mode once and keeps its profile', async ({ page
 });
 
 test('settings switch modes, replace the home cards, and keep the existing profile', async ({ page }) => {
+  test.setTimeout(90000);
   const expected = { full_name: 'Existing name', preferred_language: 'bn', role: 'student', bio: 'Existing bio' };
   const state = await useAccount(page, {
     ...expected, onboarding_language_selected: true, onboarding_completed: true, active_mode: 'student'
@@ -261,12 +262,26 @@ test('settings switch modes, replace the home cards, and keep the existing profi
   await expectHome(page, 'teacher');
   for (const entry of await replaced.all()) await expect(entry).toBeHidden();
   const card = page.locator('.app-tools-grid a[href="/sensei-hub.html"]');
-  await expect(card).toBeVisible();
-  await expect(page.locator('.app-tools-grid a[href="/sensei-hub.html"] + [data-student-home]')).toHaveAttribute('href', '/muslim-japan.html');
+  await expect(card.first()).toBeVisible();
+  // Teacher mode: the Sensei Hub section sits at the top of the directory.
+  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
+  await expect(page.locator('.home-group--sensei a[href="/sensei-hub.html"]')).toHaveCount(5);
   await page.locator('#appSearchInput').fill('Muslim Japan');
   await expect(page.locator('#appSearchResults a[href*="muslim-japan"]')).toHaveCount(0);
   await page.locator('#appSearchInput').fill('Sensei Hub');
-  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]')).toBeVisible();
+  await expect(page.locator('#appSearchResults a[href="/sensei-hub.html"]').first()).toBeVisible();
+
+  // Home toggle switches both ways without leaving the page.
+  await page.locator('.home-mode-switch button[data-mode="student"]').click();
+  await expectHome(page, 'student');
+  await expect(page.locator('.home-group--sensei')).toHaveCount(0);
+  for (const entry of await replaced.all()) await expect(entry).toBeVisible();
+  await page.locator('.home-mode-switch button[data-mode="teacher"]').click();
+  await expectHome(page, 'teacher');
+  await expect(page.locator('.app-tools-grid > .home-group').first()).toHaveClass(/home-group--sensei/);
+  expect(state.profile.active_mode).toBe('teacher');
+  await page.reload();
+  await expectHome(page, 'teacher');
 
   await page.goto('/profile.html');
   await page.getByRole('button', { name: 'শিক্ষার্থী মোডে যান' }).click();

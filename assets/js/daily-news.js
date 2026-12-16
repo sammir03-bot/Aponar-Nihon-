@@ -245,11 +245,24 @@ Object.assign(dynT._b,{"dn.homeLoadFail": "নিউজ লোড করা য�
     return '<img class="news-photo" src="' + escapeHtml(image.src) + '" alt="' + escapeHtml(image.alt_bn || '') + '" width="960" height="638" loading="lazy" decoding="async">';
   }
 
+  function newsFallbackArt() {
+    return '<span class="news-fallback-art" aria-hidden="true"><svg viewBox="0 0 320 118" preserveAspectRatio="xMidYMid slice" focusable="false">' +
+      '<defs><linearGradient id="dnSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset=".62" stop-color="#fde7f1"/><stop offset="1" stop-color="#fff4e0"/></linearGradient></defs>' +
+      '<rect width="320" height="118" fill="url(#dnSky)"/><circle cx="252" cy="34" r="17" fill="#ffd98a"/>' +
+      '<path d="M52 118 L138 34 L162 52 L186 34 L272 118 Z" fill="#7c8fc9"/>' +
+      '<path d="M138 34 L162 52 L186 34 L176 62 L162 52 L148 62 Z" fill="#ffffff"/>' +
+      '<path d="M0 118 L70 82 L128 118 Z" fill="#5b6fb4"/><path d="M196 118 L258 84 L320 118 Z" fill="#4c5fa8"/>' +
+      '<g fill="#f4a9c4"><circle cx="34" cy="26" r="6"/><circle cx="52" cy="18" r="4.5"/><circle cx="292" cy="66" r="5"/><circle cx="276" cy="52" r="3.6"/><circle cx="96" cy="20" r="3.4"/></g>' +
+      '</svg></span>';
+  }
+
   function homeCard(article, index, latestDate) {
     var isFirst = index === 0;
     var badge = isFirst ? (latestDate === tokyoToday() ? dynT('dn.badgeLead') : dynT('dn.badgeLatest')) : "";
-    return '<a class="daily-news-card' + (newsImage(article) ? ' has-news-photo' : '') + '" href="/daily-news-reader.html?id=' + encodeURIComponent(article.id) + '">' +
-      newsImage(article) + (article.image ? '<span class="news-art-label">' + escapeHtml(article.image.caption_bn || dynT('dn.illustrative')) + '</span>' : '') +
+    var photo = newsImage(article);
+    return '<a class="daily-news-card' + (photo ? ' has-news-photo' : '') + '" href="/daily-news-reader.html?id=' + encodeURIComponent(article.id) + '">' +
+      (photo || newsFallbackArt()) +
+      '<span class="news-art-label">' + escapeHtml(article.image ? (article.image.caption_bn || dynT('dn.illustrative')) : dynT('dn.illustrative')) + '</span>' +
       '<div>' +
         '<div class="daily-news-meta">' +
           (badge ? '<span class="daily-news-badge">' + badge + '</span>' : '') +
@@ -325,6 +338,13 @@ Object.assign(dynT._b,{"dn.homeLoadFail": "নিউজ লোড করা য�
       var latest = all.filter(function (article) { return article.date === latestDate; }).slice(0, 3);
       if (!latest.length) latest = all.slice(0, 3);
       list.innerHTML = latest.map(function (article, index) { return homeCard(article, index, latestDate); }).join("");
+      list.querySelectorAll("img.news-photo").forEach(function (img) {
+        img.addEventListener("error", function () {
+          var holder = document.createElement("span");
+          holder.innerHTML = newsFallbackArt();
+          img.replaceWith(holder.firstChild);
+        }, { once: true });
+      });
       if (freshness) freshness.innerHTML = '<i class="fa-solid fa-circle" aria-hidden="true"></i> ' + escapeHtml(freshnessText(latestDate)) + ' · ' + escapeHtml(syncText(data));
     }).catch(function () {
       list.innerHTML = '<div class="daily-news-state">' + dynT('dn.homeLoadFail') + '</div>';

@@ -16,17 +16,20 @@ html:has(.nihon-home){background:#f7f8fc!important;color-scheme:light}
 .nihon-home .app-topbar{background:white;border-bottom:1px solid var(--line);box-shadow:none;height:74px;position:relative;z-index:10}
 .nihon-home .app-topbar-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .nihon-home .app-brand{flex:none;gap:9px;color:#232544;direction:ltr}
-.nihon-home .app-brand img{border:0;box-shadow:none;border-radius:0;object-fit:contain}
+.nihon-home .app-brand img{border:0;box-shadow:none;border-radius:0;object-fit:contain;width:52px;height:52px}
 .nihon-home .app-brand-copy strong{color:#232544;font-size:1.36rem;line-height:1.3;font-weight:800;letter-spacing:-.4px}
-.nihon-home .app-brand-copy small{color:#687083;letter-spacing:1.2px;font:650 .72rem/1.45 system-ui}
+.nihon-home .app-brand-copy{display:flex;flex-direction:column;min-width:0}
+.nihon-home .app-brand-copy strong{white-space:nowrap}
+.nihon-home .app-brand-copy small{display:block;color:#687083;letter-spacing:.4px;font:650 .8rem/1.35 system-ui;white-space:nowrap}
 .nihon-home .app-top-actions{display:flex;gap:9px;align-items:center}
 .nihon-home .app-icon-button{background:var(--wash);border:0;border-radius:50%;color:var(--purple);box-shadow:none;width:44px;height:44px}
 .nihon-home .app-icon-button>i:has(svg){display:contents}
 .nihon-home #aponarLanguageButton{width:auto!important;flex:none!important;min-width:0!important;min-height:42px!important;height:auto!important;gap:5px!important;
   padding:6px 10px!important;border-radius:13px!important;background:white!important;color:#363c5b!important;border:1px solid var(--line)!important;box-shadow:none!important}
-.nihon-home #aponarLanguageButton :is([data-language-flag],[data-language-code]){display:none!important}
+.nihon-home #aponarLanguageButton [data-language-code]{display:none!important}
+.nihon-home #aponarLanguageButton [data-language-flag]{display:inline-block!important;font-size:1.05rem;line-height:1}
 .nihon-home #aponarLanguageButton [data-language-label]{display:block!important;color:inherit!important;max-width:132px;font-size:.9rem!important}
-.nihon-home #aponarLanguageButton .aponar-language-globe{display:grid!important;place-items:center;color:var(--purple);font-size:0;width:18px;height:18px}
+.nihon-home #aponarLanguageButton .aponar-language-globe{display:none!important}
 .nihon-home #aponarLanguageButton .aponar-language-globe:before{content:"";width:17px;height:17px;background:var(--purple);mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M22%2012a10%2010%200%201%201-20%200%2010%2010%200%200%201%2020%200%20M2%2012h20%20M12%202c-5.6%205-5.6%2015%200%2020%205.6-5%205.6-15%200-20Z%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22/%3E%3C/svg%3E") center/contain no-repeat}
 .nihon-home .app-search-card{position:relative;flex:1;min-width:0;max-width:460px;padding:0;background:none;border:0;box-shadow:none}
 .nihon-home .app-search-row{border:1px solid var(--line);border-radius:14px;box-shadow:none;background:#f8f9fc;display:flex;align-items:center;min-height:44px;padding:0 12px;gap:8px}
@@ -35,7 +38,7 @@ html:has(.nihon-home){background:#f7f8fc!important;color-scheme:light}
 .nihon-home .app-search-row:focus-within{outline:2px solid #aaa1f0}
 .nihon-home .app-search-input:focus{outline:none}
 .nihon-home .app-search-results{position:absolute;top:calc(100% + 6px);inset-inline:0;width:auto;max-height:58dvh;overflow:auto;background:white;border-radius:16px;box-shadow:0 8px 25px #14193929}
-.nihon-home .app-main{padding:20px 0;display:block}
+.nihon-home .app-main{padding:14px 0;display:block}
 .nihon-home :where(.hero,.levels,#challenge) :where(button,.start,.primary){
   color:inherit;font:inherit;font-weight:600;display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:8px;cursor:pointer;touch-action:manipulation;
   border-radius:14px;transition:background .18s,color .18s,transform .18s
@@ -90,23 +93,23 @@ html:has(.nihon-home){background:#f7f8fc!important;color-scheme:light}
 #hero .start{background:white;color:#32276c;padding:11px 18px;font-size:1.01rem;font-weight:700}
 #hero.still #petals{display:none}
 #hero.still *,#hero.still{animation:none!important;transition:none!important}
-.nihon-home .levels{margin:16px 0 21px}
+.nihon-home .levels{margin:12px 0 14px}
 .nihon-home .levels button{font:750 1.15rem/1.4 system-ui;min-height:46px;color:#393960}
 .nihon-home .levels button[aria-pressed=true]{color:white}
-#dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,32%);gap:22px;align-items:start}
+#dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,32%);gap:16px;align-items:start}
 .nihon-home .app-dashboard-card{padding:0 18px;background:#fff;box-shadow:none;border:1px solid var(--line);border-radius:20px;min-width:0;overflow:visible}
 .nihon-home .app-tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
-.home-group{min-width:0;grid-column:1/-1;padding:21px 0 23px}
+.home-group{min-width:0;grid-column:1/-1;padding:15px 0 16px}
 .home-group+.home-group{border-top:1px solid var(--line)}
-.home-group h2{font-size:1.18rem;line-height:1.4;font-weight:700;color:#202844;margin:0 0 17px 2px}
-.home-items{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));row-gap:20px}
-.nihon-home .app-tool{isolation:isolate;position:relative;display:flex;align-items:center;justify-content:flex-start;flex-direction:column;gap:10px;min-height:0;min-width:0;padding:1px 0;background:none;border:0;box-shadow:none;overflow:visible;color:#252c46;text-align:center;border-radius:14px}
+.home-group h2{font-size:1.18rem;line-height:1.4;font-weight:700;color:#202844;margin:0 0 11px 2px}
+.home-items{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));row-gap:14px}
+.nihon-home .app-tool{isolation:isolate;position:relative;display:flex;align-items:center;justify-content:flex-start;flex-direction:column;gap:7px;min-height:0;min-width:0;padding:1px 0;background:none;border:0;box-shadow:none;overflow:visible;color:#252c46;text-align:center;border-radius:14px}
 .nihon-home .app-tool b{display:block;max-width:calc(100% - 4px);font:600 .91rem/1.42 'Noto Sans Bengali',system-ui,sans-serif;overflow-wrap:anywhere;text-wrap:balance;white-space:normal;overflow:visible;color:inherit}
 .nihon-home:not(:lang(bn)) .app-tool b{font:550 .82rem/1.4 system-ui,sans-serif;hyphens:auto}
 .nihon-home .app-tool small{display:none}
 .nihon-home .app-tool:hover{color:var(--purple);transform:none}
 .nihon-home .app-tool svg.object{display:block;flex:none;transition:transform .22s ease}
-.nihon-home .app-tool[data-key=jobs]{margin-top:16px;padding:8px 13px;border-radius:14px;background:#f3f6fc;flex-direction:row;gap:12px}
+.nihon-home .app-tool[data-key=jobs]{margin-top:12px;padding:8px 13px;border-radius:14px;background:#f3f6fc;flex-direction:row;gap:12px}
 .nihon-home .app-tool[data-key=jobs] .home-key{width:34px;background:none;box-shadow:none;border:0}
 .nihon-home .app-tool[data-key=jobs]:after{content:'›';font:500 1.5rem/1 system-ui;color:#6865a5;margin-inline-start:auto}
 html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
@@ -153,7 +156,7 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
 #challenge .primary,#challenge .secondary{background:var(--purple);color:white;width:100%;padding:9px 13px;margin-top:14px}
 #challenge .secondary{background:var(--wash);color:var(--purple)}
 #challenge .jp{line-height:1.8}
-.nihon-home .daily-news-home,.nihon-home .app-panel{margin-top:24px;box-shadow:none}
+.nihon-home .daily-news-home,.nihon-home .app-panel{margin-top:16px;box-shadow:none}
 .nihon-home .app-footer{padding-block:14px}
 @media(min-width:1111px){
  .home-group:nth-child(n+4){grid-column:span 1}
@@ -171,12 +174,12 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
 @media(max-width:780px){
  .nihon-home,.nihon-home .app-topbar{background:white}
  .nihon-home .app-shell{width:min(calc(100% - 32px),640px)}
- .nihon-home .app-topbar{height:66px;border:none}
+ .nihon-home .app-topbar{height:74px;border:none}
  .nihon-home .app-topbar-inner{gap:6px}
  .nihon-home .app-brand{gap:6px;margin-inline-end:auto}
- .nihon-home .app-brand img{width:36px;height:36px}
- .nihon-home .app-brand-copy strong{font-size:1.05rem}
- .nihon-home .app-brand-copy small{display:none}
+ .nihon-home .app-brand img{width:50px;height:50px}
+ .nihon-home .app-brand-copy strong{font-size:1.14rem;line-height:1.25}
+ .nihon-home .app-brand-copy small{display:block;font-size:.72rem}
  .nihon-home .app-top-actions{gap:6px}
  .nihon-home .app-search-card{max-width:40px;flex:none;width:40px}
  .nihon-home .app-search-row{border:0;background:none;padding:0;display:grid;grid-template-columns:1fr}
@@ -201,7 +204,7 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
  #hero .controls>button{font-size:.855rem}
  #hero #seasons{padding:0 10px;gap:4px}
  .hero:after{content:'';background:linear-gradient(90deg,#101741c9,#14144265 39%,transparent 77%);z-index:-1}
- .nihon-home .levels{padding:4px;border-radius:14px;margin:12px 0 23px;background:#f2f3f8;border:0}
+ .nihon-home .levels{padding:4px;border-radius:14px;margin:10px 0 14px;background:#f2f3f8;border:0}
  .nihon-home .levels button{min-height:44px;font-size:1.09rem}
  #slider{inset:4px auto 4px 4px;width:calc((100% - 26px)/4);border-radius:10px}
  #dashboard,.nihon-home .app-tools-grid{display:block}
@@ -214,8 +217,8 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
 }
 @media(max-width:414px){
  .nihon-home .app-topbar-inner{gap:4px}
- .nihon-home .app-brand img{width:30px;height:30px}
- .nihon-home .app-brand-copy strong{font-size:1rem}
+ .nihon-home .app-brand img{width:46px;height:46px}
+ .nihon-home .app-brand-copy strong{font-size:1.06rem}
  .nihon-home #aponarLanguageButton .aponar-language-chevron{display:none}
  .nihon-home:not(:lang(bn)) #aponarLanguageButton [data-language-label]{display:none!important}
  .nihon-home:not(:lang(bn)) #aponarLanguageButton [data-language-code]{display:inline!important;color:#37305b}
@@ -227,8 +230,9 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
 @media(max-width:370px){
  .nihon-home .app-shell{width:calc(100% - 22px)}
  .nihon-home .app-brand{gap:3px}
- .nihon-home .app-brand-copy strong{font-size:.94rem}
- .nihon-home .app-brand img{width:25px;height:25px}
+ .nihon-home .app-brand-copy strong{font-size:.98rem}
+ .nihon-home .app-brand img{width:42px;height:42px}
+ .nihon-home .app-brand-copy small{font-size:.64rem}
  .nihon-home .app-top-actions{gap:3px}
  .nihon-home .app-tool b{font-size:.84rem;max-width:100%}
  .nihon-home .app-icon-button{width:40px;height:40px}
@@ -274,3 +278,36 @@ html[dir=rtl] .app-tool[data-key=jobs]:after{transform:rotate(180deg)}
   .nihon-home #aponarLanguageButton{padding:4px 6px!important}
 }
 .nihon-home #aponarLanguageLayer .aponar-language-native{white-space:normal;overflow-wrap:anywhere}
+
+/* Mode switch (student/teacher) + teacher Sensei section on home */
+.home-mode-switch{display:flex;gap:4px;padding:4px;margin:0 0 12px;background:#f2f3f8;border:1px solid var(--line);border-radius:14px}
+.home-mode-switch button{flex:1;min-height:44px;border:0;border-radius:11px;background:none;color:#393960;font:650 .98rem/1.4 'Noto Sans Bengali',system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.home-mode-switch button[aria-pressed=true]{background:#5147b9;color:#fff;box-shadow:0 2px 4px #42319620}
+.home-mode-switch button:disabled{opacity:.55;cursor:default}
+.home-mode-switch .home-mode-error{flex:1 0 100%;color:#9f3053;font-size:.86rem;text-align:center}
+.home-group--sensei{background:linear-gradient(160deg,#f4f2ff,#fdf7ff);border:1px solid #ddd6fb;border-radius:18px;padding-inline:14px;margin-bottom:4px}
+.home-group--sensei h2{color:#42379e}
+@media(max-width:780px){.home-mode-switch{margin-bottom:10px}.home-group--sensei{padding-inline:10px}}
+
+/* Seasonal sakura wash on the white home background (subtle, tiles stay on white cards) */
+.nihon-home{
+  --bg-top:#fff3f7;--bg-mid:#fff9fb;--bg-petal:%23f0a6c0;
+  background:
+    linear-gradient(180deg,var(--bg-top) 0,var(--bg-mid) 300px,#f7f8fc 560px),
+    #f7f8fc;
+}
+.nihon-home:has(#hero[data-season="summer"]){--bg-top:#effaf4;--bg-mid:#f7fdf9}
+.nihon-home:has(#hero[data-season="autumn"]){--bg-top:#fff6ea;--bg-mid:#fffaf2}
+.nihon-home:has(#hero[data-season="winter"]){--bg-top:#eef5ff;--bg-mid:#f7faff}
+.nihon-home .app-main{position:relative}
+.nihon-home .app-main:before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='190' viewBox='0 0 190 190'%3E%3Cg fill='%23efa3bf' fill-opacity='.14'%3E%3Cellipse cx='34' cy='30' rx='11' ry='6' transform='rotate(-32 34 30)'/%3E%3Cellipse cx='128' cy='66' rx='9' ry='5' transform='rotate(24 128 66)'/%3E%3Cellipse cx='70' cy='128' rx='10' ry='5.5' transform='rotate(-14 70 128)'/%3E%3Cellipse cx='162' cy='152' rx='8' ry='4.5' transform='rotate(38 162 152)'/%3E%3Ccircle cx='96' cy='24' r='2.4'/%3E%3Ccircle cx='22' cy='104' r='2'/%3E%3Ccircle cx='150' cy='112' r='2.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:190px 190px;
+  -webkit-mask-image:linear-gradient(180deg,#000 0,transparent 720px);
+  mask-image:linear-gradient(180deg,#000 0,transparent 720px);
+}
+.nihon-home .app-main>*{position:relative}
+@media(max-width:780px){
+  .nihon-home{background:linear-gradient(180deg,var(--bg-top) 0,var(--bg-mid) 260px,#f7f8fc 480px),#f7f8fc}
+}

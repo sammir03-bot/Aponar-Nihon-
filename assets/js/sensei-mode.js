@@ -390,49 +390,133 @@
 
   function mountHome() {
     const grid = document.querySelector('.app-tools-grid');
-    const anchor = grid.querySelector('[data-student-home]');
-    let card;
+    const dashboard = document.getElementById('dashboard');
+    if (!grid || !dashboard) return;
+    let section;
+    let toggle;
     let generation = 0;
+    let canSwitch = false;
+    let currentMode = 'student';
+    let switching = false;
+
+    function teacherSection() {
+      const wrap = element('section', '', { className: 'home-group home-group--sensei' });
+      wrap.setAttribute('aria-labelledby', 'heading-sensei');
+      wrap.setAttribute('data-i18n-preserve', '');
+      const heading = element('h2', 'Sensei Hub', { id: 'heading-sensei' });
+      const items = element('div', '', { className: 'home-items' });
+      const tiles = [
+        ['dashboard', 'teacher', 'fa-chalkboard-user'],
+        ['quizzes', 'quiz', 'fa-clipboard-question'],
+        ['classes', 'talk', 'fa-users'],
+        ['results', 'test', 'fa-chart-simple'],
+        ['settings', 'tools', 'fa-gear']
+      ];
+      for (const [key, iconKey, fa] of tiles) {
+        const tile = element('a', '', { className: 'app-tool', href: hubUrl });
+        tile.dataset.label = 'Sensei Hub ' + t(key);
+        tile.dataset.search = 'Sensei Hub ' + t(key) + ' ' + t('description');
+        tile.dataset.searchIcon = fa;
+        tile.dataset.key = iconKey;
+        tile.setAttribute('data-i18n-preserve', '');
+        tile.innerHTML = '<span class="home-key" aria-hidden="true"></span><b></b>';
+        tile.querySelector('b').textContent = t(key);
+        items.append(tile);
+      }
+      wrap.append(heading, items);
+      return wrap;
+    }
+
+    function renderToggle() {
+      if (!toggle) {
+        toggle = element('div', '', { className: 'home-mode-switch' });
+        toggle.setAttribute('role', 'group');
+        toggle.setAttribute('aria-label', t('modeSetting'));
+        toggle.setAttribute('data-i18n-preserve', '');
+        for (const mode of modes) {
+          const btn = element('button', '', { type: 'button' });
+          btn.dataset.mode = mode;
+          btn.onclick = () => switchMode(mode);
+          toggle.append(btn);
+        }
+        dashboard.before(toggle);
+      }
+      toggle.hidden = !canSwitch;
+      toggle.querySelectorAll('button').forEach(btn => {
+        const mode = btn.dataset.mode;
+        btn.textContent = (mode === 'student' ? '🎓 ' : '🧑‍🏫 ') + t(mode);
+        btn.setAttribute('aria-pressed', String(mode === currentMode));
+        btn.disabled = switching;
+      });
+    }
 
     function render(teacher) {
-      document.body.dataset.activeMode = teacher ? 'teacher' : 'student';
+      currentMode = teacher ? 'teacher' : 'student';
+      document.body.dataset.activeMode = currentMode;
       grid.querySelectorAll('[data-student-home]').forEach(entry => { entry.hidden = teacher; });
-      if (teacher && !card) {
-        card = element('a', '', { className: 'app-tool', href: hubUrl });
-        card.dataset.label = 'Sensei Hub';
-        card.dataset.searchIcon = 'fa-chalkboard-user';
-        card.setAttribute('data-i18n-preserve', '');
-        card.innerHTML = '<span class="app-tool-icon tone-purple"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span><b>Sensei Hub</b><small></small>';
-        anchor.before(card);
-        translateCard();
-      } else if (!teacher && card) {
-        card.remove();
-        card = null;
+      if (teacher && !section) {
+        section = teacherSection();
+        grid.prepend(section);
+      } else if (!teacher && section) {
+        section.remove();
+        section = null;
       }
+      renderToggle();
       window.dispatchEvent(new Event('an-home-mode'));
     }
 
-    function translateCard() {
-      if (!card) return;
-      card.querySelector('small').textContent = t('description');
-      card.dataset.search = 'Sensei Hub ' + t('description');
+    async function switchMode(next) {
+      if (!canSwitch || switching || next === currentMode) return;
+      switching = true;
+      toggle.querySelector('.home-mode-error')?.remove();
+      renderToggle();
+      try {
+        await updateProfile({ active_mode: next }, query => query.eq('onboarding_completed', true));
+        switching = false;
+        render(next === 'teacher');
+      } catch {
+        switching = false;
+        renderToggle();
+        const note = element('p', t('error'), { className: 'home-mode-error' });
+        note.setAttribute('role', 'status');
+        toggle.append(note);
+      }
     }
 
     async function sync() {
       const current = ++generation;
       try {
-        if (!window.AN && !localStorage.getItem(sessionKey)) return render(false);
+        if (!window.AN && !localStorage.getItem(sessionKey)) {
+          canSwitch = false;
+          return render(false);
+        }
         const account = await window.ANLearning.account();
         const profile = await account.profile();
         if (current !== generation) return;
+        if (!profile) {
+          canSwitch = false;
+          return render(false);
+        }
         if (step(profile) !== 'done') return location.replace(onboardingUrl);
-        render(profile?.active_mode === 'teacher');
+        canSwitch = modes.includes(profile.active_mode);
+        render(profile.active_mode === 'teacher');
       } catch {
-        if (current === generation) render(false);
+        if (current === generation) {
+          canSwitch = false;
+          render(false);
+        }
       }
     }
 
-    window.addEventListener('aponar:languagechange', translateCard);
+    window.addEventListener('aponar:languagechange', () => {
+      if (section) {
+        const fresh = teacherSection();
+        section.replaceWith(fresh);
+        section = fresh;
+      }
+      renderToggle();
+      window.dispatchEvent(new Event('an-home-mode'));
+    });
     window.addEventListener('an-auth-changed', event => {
       if (['SIGNED_IN', 'SIGNED_OUT'].includes(event.detail.event)) setTimeout(sync, 0);
     });
