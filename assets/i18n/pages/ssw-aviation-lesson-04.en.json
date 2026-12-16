@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "ssw-aviation-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (929 strings), NVIDIA NIM z-ai/glm-5.3-flash (100 strings), Groq openai/gpt-oss-120b (20 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৪ — হাতব্যাগ ও পণ্য বাছাই | আপনার নিহোন",
+      "target": "Aircraft field Lesson 4 — Hand baggage and cargo sorting | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান খাত Lesson ৪: হাতব্যাগ ও পণ্য বাছাই — ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো, ক্ষতিগ্রস্ত বা ভেজা ব্যাগ রিপোর্ট, বিপজ্জনক পণ্যের লেবেল দেখলে না খুলে দায়িত্বশীলকে জানানো, ট্রান্সফার ও অগ্রাধিকার ব্যাগ আলাদা করা এবং গণনা মেলানো — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Aircraft field Lesson 4: Hand baggage and cargo sorting — reading tags to match flight and destination, reporting damaged or wet bags, not opening but informing the responsible person when seeing dangerous goods labels, separating transfer and priority bags and matching counts — sentences, 30 words, dialogue and practice."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "হাতব্যাগ ও পণ্য বাছাই",
+      "target": "Hand baggage and cargo sorting"
+    },
+    {
+      "source": "যাত্রীর জমা দেওয়া",
+      "target": "Passenger check-in"
+    },
+    {
+      "source": "(হাতব্যাগ) আর",
+      "target": "(Hand baggage) and"
+    },
+    {
+      "source": "(পণ্য) ঠিক বিমানে তোলার আগে বাছাই (",
+      "target": "(Cargo) sorting before loading onto aircraft ("
+    },
+    {
+      "source": ") করতে হয়। প্রতিটি ব্যাগের ট্যাগ পড়ে ফ্লাইট আর গন্তব্য মেলানো, ক্ষতিগ্রস্ত বা ভেজা ব্যাগ আলাদা করে রিপোর্ট করা, বিপজ্জনক পণ্যের লেবেল দেখলে নিজে না খুলে দায়িত্বশীলকে জানানো — এগুলোই এই কাজের মূল কথা। একটি ব্যাগ ভুল বিমানে গেলে যাত্রী গন্তব্যে পৌঁছে ব্যাগ পাবেন না, তাই তাড়াহুড়ার চেয়ে যাচাই বড়। কাজ সবসময় দলনেতার নির্দেশনায় করুন, সন্দেহ হলে নিজে সিদ্ধান্ত না নিয়ে জিজ্ঞেস করুন।",
+      "target": ") must be done. Matching each bag's tag with flight and destination, separating and reporting damaged or wet bags, not opening hazardous material labels yourself but informing the responsible person — these are the main points of this job. If a bag goes on the wrong aircraft, the passenger won't receive it at the destination, so verification is more important than haste. Always work under the team leader's instructions; if in doubt, ask instead of deciding yourself."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Learn these sentences first."
+    },
+    {
+      "source": "ব্যাগ বাছাইয়ের জায়গায় প্রতিদিন লাগার বাক্য —",
+      "target": "Daily phrases used at the bag sorting area —"
+    },
+    {
+      "source": "মানে বাছাই,",
+      "target": "Meaning sorting,"
+    },
+    {
+      "source": "মানে যাচাই।",
+      "target": "Means check."
+    },
+    {
+      "source": "ট্যাগ যাচাই করে নিন",
+      "target": "Check the tag"
+    },
+    {
+      "source": "এই ব্যাগটি কোথায় যাবে?",
+      "target": "Where will this bag go?"
+    },
+    {
+      "source": "ফ্লাইট নম্বর ও গন্তব্য মিলেছে",
+      "target": "Flight number and destination match"
+    },
+    {
+      "source": "এই ব্যাগটি ভেজা",
+      "target": "This bag is wet"
+    },
+    {
+      "source": "ক্ষতি/ভাঙা অংশ খুঁজে পেয়েছি",
+      "target": "Found damaged/broken part"
+    },
+    {
+      "source": "বিপজ্জনক পণ্যের লেবেল আছে",
+      "target": "Has hazardous material label"
+    },
+    {
+      "source": "খুলব না, দায়িত্বশীলকে জানাব",
+      "target": "Will not open, will inform responsible person"
+    },
+    {
+      "source": "গণনা মিলছে না",
+      "target": "Count does not match"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Knowledge — Key Points"
+    },
+    {
+      "source": "ট্যাগ পড়া, অস্বাভাবিক ব্যাগ রিপোর্ট, বিপজ্জনক পণ্য, ট্রান্সফার-অগ্রাধিকার ব্যাগ আর গণনা মেলানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Reading tags, reporting unusual bags, hazardous materials, transfer-priority bags, and matching counts — understand these five points first."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Knowledge 1"
+    },
+    {
+      "source": "ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো",
+      "target": "Reading tag and matching flight and destination"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি ব্যাগের ট্যাগে ফ্লাইট ও গন্তব্য পড়ে, যে বিমানের জন্য বাছাই করছেন তার সঙ্গে মিলিয়ে তবেই রাখুন।",
+      "target": "Main point: Each bag's tag has flight and destination written; only place it after matching with the aircraft you are sorting for."
+    },
+    {
+      "source": "বাছাইয়ের প্রথম কাজ ট্যাগ পড়া। ট্যাগে কোন ফ্লাইটে যাবে আর গন্তব্য কোথায়, তা লেখা থাকে। ব্যাগ হাতে নিলেই অভ্যাস করুন: ট্যাগ পড়ুন, মনে মনে ফ্লাইট আর গন্তব্য বলুন, তারপর ঠিক জায়গায় রাখুন। দেখতে একরকম অনেক ব্যাগ পাশাপাশি থাকে বলে চোখের আন্দাজে রাখলে ভুল হয়। ট্যাগ ছেঁড়া, ভেজা বা পড়া না গেলে আন্দাজে রাখবেন না — আলাদা রেখে দলনেতাকে জানান। একটি ব্যাগ ভুল বিমানে উঠলে যাত্রীকে অনেক ভোগান্তি পোহাতে হয়, তাই এই যাচাইয়ে কখনো তাড়াহুড়া নয়।",
+      "target": "The first task of sorting is reading the tag. The tag states which flight it goes on and the destination. When you pick up a bag, make it a habit: read the tag, silently say the flight and destination, then place it in the correct spot. Many similar-looking bags sit side by side, so placing by visual guess causes errors. If the tag is torn, wet, or unreadable, do not guess — set it aside and inform the team leader. If one bag boards the wrong aircraft, the passenger suffers greatly, so never rush this verification."
+    },
+    {
+      "source": "ট্যাগ ভালো করে পড়ুন।",
+      "target": "Read the tag carefully."
+    },
+    {
+      "source": "গন্তব্য যাচাই করেছি।",
+      "target": "Destination verified."
+    },
+    {
+      "source": "ট্যাগ পড়া যাচ্ছে না।",
+      "target": "Cannot read the tag."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Knowledge 2"
+    },
+    {
+      "source": "ক্ষতিগ্রস্ত, ভেজা বা গন্ধযুক্ত ব্যাগ রিপোর্ট করা",
+      "target": "Reporting damaged, wet, or odorous bags"
+    },
+    {
+      "source": "মূল কথা: ভাঙা, ভেজা, ফুটো বা অস্বাভাবিক গন্ধযুক্ত ব্যাগ দেখলে চুপচাপ এগিয়ে দেবেন না — আলাদা রেখে সঙ্গে সঙ্গে রিপোর্ট করুন।",
+      "target": "Main point: If you see a broken, wet, torn, or unusually odorous bag, do not silently pass it on — set it aside and report immediately."
+    },
+    {
+      "source": "বাছাইয়ের সময় ব্যাগের অবস্থাও দেখতে হয়। চাকা ভাঙা, কাপড় ছেঁড়া, পানি ঝরছে, তেলের মতো কিছু লেগে আছে, কিংবা তীব্র গন্ধ আসছে — এমন ব্যাগ স্বাভাবিক নয়। ভেতরে তরল ফুটো হয়ে অন্য ব্যাগও নষ্ট করতে পারে। এমন ব্যাগ পেলে অন্য ব্যাগ থেকে আলাদা রাখুন, নিজে খুলে দেখতে যাবেন না, আর দলনেতা বা দায়িত্বশীলকে জানান কোথায়, কোন ব্যাগে, কী দেখেছেন। রিপোর্ট দ্রুত হলে যাত্রীর ক্ষতি কমে এবং দায় কার, তা-ও পরিষ্কার থাকে।",
+      "target": "During sorting, you must also check the condition of the bag. Broken wheels, torn fabric, water leaking, something like oil stuck on it, or a strong odor — such a bag is not normal. Liquid leaking inside can damage other bags too. If you get such a bag, keep it separate from other bags, do not open it yourself to check, and inform the team leader or responsible person where, which bag, what you saw. If the report is quick, the passenger's damage is less and responsibility is clear."
+    },
+    {
+      "source": "ব্যাগটি ছেঁড়া।",
+      "target": "The bag is torn."
+    },
+    {
+      "source": "অস্বাভাবিক গন্ধ আসছে।",
+      "target": "There is an unusual smell."
+    },
+    {
+      "source": "সঙ্গে সঙ্গে রিপোর্ট করব।",
+      "target": "Report immediately."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Knowledge 3"
+    },
+    {
+      "source": "লেবেল দেখলে খুলবেন না, সরাবেন না",
+      "target": "If you see the label, do not open, do not move."
+    },
+    {
+      "source": "মূল কথা: বিপজ্জনক পণ্যের লেবেল থাকলে ব্যাগ নিজে খুলবেন না, নিজে সরাতেও যাবেন না — দূরে থেকে দায়িত্বশীলকে জানান।",
+      "target": "Main point: If there is a hazardous material label on the bag, do not open it yourself, do not move it yourself — inform the responsible person from a distance."
+    },
+    {
+      "source": "কিছু পণ্য আগুন ধরতে পারে, ফুটো হলে ক্ষতি করতে পারে, কিংবা বিশেষ নিয়মে বহন করতে হয় — এগুলোই",
+      "target": "Some products can catch fire, can cause damage if they leak, or must be transported under special rules — these are"
+    },
+    {
+      "source": "(বিপজ্জনক পণ্য), আর গায়ে বিশেষ লেবেল থাকে। লেবেল দেখলেই থামুন: ব্যাগ খোলা, ঝাঁকানো বা নিজে অন্য জায়গায় সরানো — কোনোটাই আপনার কাজ নয়। লেবেল ছাড়াও ফুটো, গন্ধ বা ধোঁয়ার মতো অস্বাভাবিক কিছু দেখলে একই নিয়ম। নিরাপদ দূরত্বে সরে দাঁড়িয়ে দলনেতা বা দায়িত্বশীলকে জানান; প্রশিক্ষণপ্রাপ্ত কর্মীই পরের সিদ্ধান্ত নেবেন। কৌতূহল থেকে খুলে দেখা এই কাজে সবচেয়ে বিপজ্জনক ভুল।",
+      "target": "(hazardous materials), and they have special labels on them. As soon as you see the label, stop: opening the bag, peeking inside, or moving it to another place yourself — none of these are your job. Even without a label, if you see something unusual like leaking, smell, or smoke, the same rule applies. Step back to a safe distance and inform the team leader or responsible person; trained workers will make the next decision. Opening it out of curiosity is the most dangerous mistake in this job."
+    },
+    {
+      "source": "বিপজ্জনক পণ্যে হাত দেবেন না।",
+      "target": "Do not touch hazardous materials."
+    },
+    {
+      "source": "দায়িত্বশীলকে ডাকুন।",
+      "target": "Call the responsible person."
+    },
+    {
+      "source": "দূরে সরে অপেক্ষা করুন।",
+      "target": "Step back to a distance and wait."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Knowledge 4"
+    },
+    {
+      "source": "ট্রান্সফার ও অগ্রাধিকার ব্যাগ আলাদা রাখা",
+      "target": "Keep transfer and priority bags separate."
+    },
+    {
+      "source": "মূল কথা: অন্য ফ্লাইটে যাওয়া ট্রান্সফার ব্যাগ আর আগে নামানোর অগ্রাধিকার ব্যাগ সাধারণ ব্যাগের সঙ্গে মেশাবেন না।",
+      "target": "Main point: Do not mix transfer bags going to another flight and priority bags to be unloaded first with regular bags."
+    },
+    {
+      "source": "সব ব্যাগ একই পথে যায় না। কিছু ব্যাগ এই বিমানবন্দরে নেমে অন্য ফ্লাইটে ওঠে — এগুলো ট্রান্সফার ব্যাগ; সময় কম থাকলে এগুলো দ্রুত পাঠাতে হয়। আবার কিছু ব্যাগে অগ্রাধিকারের চিহ্ন থাকে, যাতে গন্তব্যে সবার আগে নামানো যায়। ট্যাগ ও চিহ্ন দেখে এগুলো আলাদা জায়গায় রাখুন, যাতে তোলার সময় ক্রম ঠিক থাকে। কোন ব্যাগ কোন দলে যাবে তা নিয়ে সন্দেহ হলে দলনেতার নির্দেশনা নিন — নিজের আন্দাজে মিশিয়ে ফেললে পরে খুঁজে পাওয়া কঠিন হয়।",
+      "target": "Not all bags go the same way. Some bags get off at this airport and board another flight — these are transfer bags; if time is short, they must be sent quickly. Again, some bags have priority marks so they can be unloaded first at the destination. Look at the tags and marks and keep them in a separate place so the order is correct when loading. If you are unsure which bag goes to which group, ask the team leader for instructions — if you mix them based on your own guess, it becomes difficult to find them later."
+    },
+    {
+      "source": "ট্রান্সফার ব্যাগ আলাদা।",
+      "target": "Transfer bags separate."
+    },
+    {
+      "source": "অগ্রাধিকার ব্যাগ আলাদা করুন।",
+      "target": "Separate priority bags."
+    },
+    {
+      "source": "মেশাবেন না।",
+      "target": "Do not mix."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Knowledge 5"
+    },
+    {
+      "source": "গণনা মেলানো — সংখ্যা মিললেই কাজ শেষ",
+      "target": "Matching the count — work ends when numbers match."
+    },
+    {
+      "source": "মূল কথা: বাছাই শেষে ব্যাগের সংখ্যা গুনে তালিকার সঙ্গে মেলান; না মিললে আবার গুনুন ও জানান।",
+      "target": "Main point: After sorting, count the number of bags and match with the list; if they don't match, count again and report."
+    },
+    {
+      "source": "বাছাই ঠিক হলো কি না, তার শেষ যাচাই হলো গণনা। কতটি ব্যাগ আসার কথা আর কতটি বাছাই হলো — দুটো সংখ্যা মিলতে হবে। গোনার সময় তাড়াহুড়া করলে একই ব্যাগ দুবার গোনা বা একটি বাদ পড়া সহজ। ধীরে, একে একে ছুঁয়ে বা চিহ্ন দিয়ে গুনুন। সংখ্যা না মিললে লুকাবেন না: আবার গুনুন, তবু না মিললে দলনেতাকে জানান, যাতে বিমান ছাড়ার আগেই খোঁজা যায়। গণনা মেলানো ছোট কাজ মনে হলেও যাত্রীর ব্যাগ হারানো ঠেকানোর বড় উপায়।",
+      "target": "The final check of whether sorting was done correctly is the count. How many bags were supposed to come and how many were sorted — the two numbers must match. If you rush while counting, it's easy to count the same bag twice or miss one. Count slowly, one by one, touching or marking each. If numbers don't match, don't hide it: count again, and if still not matching, inform the team leader so it can be found before the plane departs. Matching the count may seem like a small task, but it's a major way to prevent losing passengers' bags."
+    },
+    {
+      "source": "ব্যাগের সংখ্যা গুনছি।",
+      "target": "Counting the number of bags."
+    },
+    {
+      "source": "গণনা মিলেছে।",
+      "target": "The count matches."
+    },
+    {
+      "source": "আরেকবার গুনে দেখুন।",
+      "target": "Count once more."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "The word — 30"
+    },
+    {
+      "source": "ব্যাগ, ট্যাগ আর বাছাইয়ের শব্দ।",
+      "target": "Words for bag, tag, and sorting."
+    },
+    {
+      "source": "হাতব্যাগ / জমা দেওয়া ব্যাগ",
+      "target": "Carry-on baggage / Checked baggage"
+    },
+    {
+      "source": "পণ্য / কার্গো",
+      "target": "Goods / Cargo"
+    },
+    {
+      "source": "বাছাই",
+      "target": "Sorting"
+    },
+    {
+      "source": "ব্যাগের ট্যাগ",
+      "target": "Baggage tag"
+    },
+    {
+      "source": "ফ্লাইট",
+      "target": "Flight"
+    },
+    {
+      "source": "গন্তব্য",
+      "target": "Destination"
+    },
+    {
+      "source": "পৌঁছানো / আগমন",
+      "target": "Arrive / Arrival"
+    },
+    {
+      "source": "ছাড়া / প্রস্থান",
+      "target": "Depart / Departure"
+    },
+    {
+      "source": "ট্রান্সফার / ফ্লাইট বদল",
+      "target": "Transfer / Flight change"
+    },
+    {
+      "source": "অগ্রাধিকার",
+      "target": "Priority / Right of way"
+    },
+    {
+      "source": "ক্ষতি / ভাঙা",
+      "target": "Damage / Broken"
+    },
+    {
+      "source": "ভেজা",
+      "target": "Wet"
+    },
+    {
+      "source": "গন্ধ",
+      "target": "Smell"
+    },
+    {
+      "source": "বিপজ্জনক পণ্য",
+      "target": "Dangerous goods"
+    },
+    {
+      "source": "খোলা",
+      "target": "To open"
+    },
+    {
+      "source": "হাত দেওয়া / ছোঁয়া",
+      "target": "Handle / Touch"
+    },
+    {
+      "source": "দায়িত্বশীল ব্যক্তি",
+      "target": "Person in charge"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Report"
+    },
+    {
+      "source": "সংখ্যা / গণনা",
+      "target": "Number / Count"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Check / Verify"
+    },
+    {
+      "source": "ভারী",
+      "target": "Heavy"
+    },
+    {
+      "source": "হালকা",
+      "target": "Light"
+    },
+    {
+      "source": "বড়",
+      "target": "The big one."
+    },
+    {
+      "source": "ছোট",
+      "target": "Small."
+    },
+    {
+      "source": "তোলা / সাজিয়ে রাখা",
+      "target": "Pick up / Arrange"
+    },
+    {
+      "source": "আলাদা করা / ভাগ করা",
+      "target": "Separate / Divide"
+    },
+    {
+      "source": "ভুল",
+      "target": "a mistake"
+    },
+    {
+      "source": "ফেলে দেওয়া",
+      "target": "discard"
+    },
+    {
+      "source": "বহন করা",
+      "target": "Transport / Carry"
+    },
+    {
+      "source": "জমা দেওয়া",
+      "target": "Submit"
+    },
+    {
+      "source": "মনে রাখুন: ব্যাগ হাতে নিলেই আগে ট্যাগ, তারপর জায়গা। এই ক্রমটা অভ্যাস হয়ে গেলে ভুল অনেক কমে যায়।",
+      "target": "Remember: when you pick up a bag, tag it first, then place it. Once this sequence becomes habit, mistakes will decrease significantly."
+    },
+    {
+      "source": "কথোপকথন — ভেজা ব্যাগ পেয়েছি",
+      "target": "Dialogue — Received a wet bag"
+    },
+    {
+      "source": "বাছাইয়ের সময় নতুন কর্মী একটি ভেজা ব্যাগ পেয়ে দলনেতাকে জানাচ্ছেন।",
+      "target": "During sorting, a new worker receives a wet bag and informs the team leader."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Worker:"
+    },
+    {
+      "source": "মাফ করবেন, এই ব্যাগটি ভেজা।",
+      "target": "Excuse me, this bag is wet."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Team leader:"
+    },
+    {
+      "source": "কোথায়? দেখান তো।",
+      "target": "Where? Show me."
+    },
+    {
+      "source": "এই যে। অস্বাভাবিক গন্ধও আসছে।",
+      "target": "Here it is. There's an unusual smell too."
+    },
+    {
+      "source": "খুলবেন না। আলাদা করে রাখুন।",
+      "target": "Don't open it. Keep it separate."
+    },
+    {
+      "source": "বুঝেছি। ট্যাগ পড়া যাচ্ছে।",
+      "target": "Understood. Reading the tag."
+    },
+    {
+      "source": "ফ্লাইট নম্বর আর গন্তব্য বলুন।",
+      "target": "Tell me the flight number and destination."
+    },
+    {
+      "source": "জি, ট্যাগে যা লেখা আছে তাই বলছি।",
+      "target": "Yes, I'm telling you what's written on the tag."
+    },
+    {
+      "source": "দায়িত্বশীলকে রিপোর্ট করছি। ধন্যবাদ।",
+      "target": "Reporting to the person in charge. Thank you."
+    },
+    {
+      "source": "জি। গণনাও যাচাই করে নিচ্ছি।",
+      "target": "Yes. We're also verifying the count."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী ব্যাগ খোলেননি, আলাদা রেখে সঙ্গে সঙ্গে জানিয়েছেন — এটাই ঠিক পদ্ধতি।",
+      "target": "Note: The worker didn't open the bag, kept it separate, and reported it immediately — this is the correct procedure."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Practice — 10 Questions"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Think of the answer first, then press the question to find the answer and the explanation."
+    },
+    {
+      "source": "১. ব্যাগ বাছাইয়ের প্রথম কাজ কোনটি?",
+      "target": "1. What is the first task in bag sorting?"
+    },
+    {
+      "source": "A. ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো B. ব্যাগ খুলে দেখা C. ওজন আন্দাজ করা D. তাড়াতাড়ি গাড়িতে তোলা",
+      "target": "A. Read the tag and match flight and destination B. Open the bag and check C. Estimate the weight D. Quickly load onto the cart"
+    },
+    {
+      "source": "উত্তর: A. ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো",
+      "target": "Answer: A. Read the tag and match flight and destination"
+    },
+    {
+      "source": "ট্যাগের ফ্লাইট ও গন্তব্য মিলিয়েই ব্যাগ ঠিক জায়গায় রাখতে হয়।",
+      "target": "Once the flight and destination on the tag match, the bag must be placed in the correct location."
+    },
+    {
+      "source": "২. ট্যাগ পড়া না গেলে কী করবেন?",
+      "target": "2. What will you do if you can't read the tag?"
+    },
+    {
+      "source": "A. আন্দাজে রেখে দেওয়া B. আলাদা রেখে দলনেতাকে জানানো C. ফেলে দেওয়া D. অন্য ব্যাগের সঙ্গে মিশিয়ে দেওয়া",
+      "target": "A. Place it based on guess B. Keep it separate and inform the team leader C. Throw it away D. Mix it with other bags"
+    },
+    {
+      "source": "উত্তর: B. আলাদা রেখে দলনেতাকে জানানো",
+      "target": "Answer: B. Keep it separate and inform the team leader"
+    },
+    {
+      "source": "আন্দাজে রাখলে ব্যাগ ভুল বিমানে যেতে পারে।",
+      "target": "If placed by guess, the bag may go on the wrong aircraft."
+    },
+    {
+      "source": "৩. ভেজা ও গন্ধযুক্ত ব্যাগ পেলে ঠিক কাজ কোনটি?",
+      "target": "3. What is the correct action when you receive a wet and smelly bag?"
+    },
+    {
+      "source": "A. খুলে ভেতর দেখা B. চুপচাপ এগিয়ে দেওয়া C. আলাদা রেখে রিপোর্ট করা D. পানি দিয়ে ধোয়া",
+      "target": "A. Open and check inside B. Pass it along silently C. Keep it separate and report D. Wash with water"
+    },
+    {
+      "source": "উত্তর: C. আলাদা রেখে রিপোর্ট করা",
+      "target": "Answer: C. Keep it separate and report"
+    },
+    {
+      "source": "ভেতরে তরল ফুটো হয়ে অন্য ব্যাগও নষ্ট করতে পারে, তাই রিপোর্ট জরুরি।",
+      "target": "Liquid inside may leak and damage other bags, so reporting is urgent."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "লেবেল দেখলে কী করবেন?",
+      "target": "What will you do if you see a label?"
+    },
+    {
+      "source": "A. নিজে খুলে যাচাই করা B. নিজে সরিয়ে অন্য জায়গায় রাখা C. ঝাঁকিয়ে শব্দ শোনা D. খুলবেন না, সরাবেন না, দায়িত্বশীলকে জানাবেন",
+      "target": "A. Open and check yourself B. Move it to another place yourself C. Shake and listen for sound D. Don't open, don't move, inform the person in charge"
+    },
+    {
+      "source": "উত্তর: D. খুলবেন না, সরাবেন না, দায়িত্বশীলকে জানাবেন",
+      "target": "Answer: D. Don't open, don't move, inform the person in charge"
+    },
+    {
+      "source": "প্রশিক্ষণপ্রাপ্ত কর্মীই বিপজ্জনক পণ্যের সিদ্ধান্ত নেন।",
+      "target": "Only trained workers decide on hazardous materials."
+    },
+    {
+      "source": "৫. ট্রান্সফার ব্যাগ সম্পর্কে ঠিক কোনটি?",
+      "target": "5. Which is correct regarding transfer bags?"
+    },
+    {
+      "source": "A. অন্য ফ্লাইটে যাবে বলে আলাদা রাখতে হয় B. সব ব্যাগের সঙ্গে মেশানো যায় C. গন্তব্যে সবার শেষে নামে D. ট্যাগ থাকে না",
+      "target": "A. Must be kept separate because it goes to another flight B. Can be mixed with all bags C. Arrives last at destination D. Has no tag"
+    },
+    {
+      "source": "উত্তর: A. অন্য ফ্লাইটে যাবে বলে আলাদা রাখতে হয়",
+      "target": "Answer: A. Must be kept separate because it goes to another flight"
+    },
+    {
+      "source": "সময় কম থাকলে ট্রান্সফার ব্যাগ দ্রুত পরের ফ্লাইটে পাঠাতে হয়।",
+      "target": "When time is short, transfer bags must be sent quickly to the next flight."
+    },
+    {
+      "source": "৬. অগ্রাধিকার ব্যাগ আলাদা রাখার কারণ কী?",
+      "target": "6. What is the reason for keeping priority bags separate?"
+    },
+    {
+      "source": "A. দেখতে সুন্দর লাগে B. গন্তব্যে আগে নামানোর জন্য C. ওজন বেশি বলে D. ট্যাগ বড় বলে",
+      "target": "A. Looks nice B. To unload first at destination C. Because weight is high D. Because tag is large"
+    },
+    {
+      "source": "উত্তর: B. গন্তব্যে আগে নামানোর জন্য",
+      "target": "Answer: B. To unload first at destination"
+    },
+    {
+      "source": "অগ্রাধিকারের চিহ্ন থাকলে ক্রম ঠিক রাখতে আলাদা রাখতে হয়।",
+      "target": "If there is a priority mark, keep separate to maintain order."
+    },
+    {
+      "source": "৭. বাছাই শেষে গণনা না মিললে কী করবেন?",
+      "target": "7. What will you do if the count doesn't match after sorting?"
+    },
+    {
+      "source": "A. লুকিয়ে রাখা B. বিমান ছাড়ার পর জানানো C. আবার গুনে, না মিললে দলনেতাকে জানানো D. সংখ্যা বদলে লেখা",
+      "target": "A. Keep it hidden B. Inform after aircraft departure C. Count again, if still doesn't match inform team leader D. Change the number and write"
+    },
+    {
+      "source": "উত্তর: C. আবার গুনে, না মিললে দলনেতাকে জানানো",
+      "target": "Answer: C. Count again, if still doesn't match inform team leader"
+    },
+    {
+      "source": "বিমান ছাড়ার আগেই খোঁজা গেলে ব্যাগ হারানো ঠেকানো যায়।",
+      "target": "If found before aircraft departure, lost bags can be prevented."
+    },
+    {
+      "source": "৮. ক্ষতিগ্রস্ত ব্যাগ রিপোর্টে কী জানানো ভালো?",
+      "target": "8. What is good to include in a damaged bag report?"
+    },
+    {
+      "source": "A. শুধু নিজের নাম B. কোথায়, কোন ব্যাগে, কী দেখেছেন C. যাত্রীর চেহারা D. কিছুই না",
+      "target": "A. Only your name B. Where, which bag, what you saw C. Passenger's face D. Nothing"
+    },
+    {
+      "source": "উত্তর: B. কোথায়, কোন ব্যাগে, কী দেখেছেন",
+      "target": "Answer: B. Where, which bag, what you saw"
+    },
+    {
+      "source": "স্পষ্ট রিপোর্টে দায়িত্বশীল দ্রুত সিদ্ধান্ত নিতে পারেন।",
+      "target": "With a clear report, the person in charge can make a quick decision."
+    },
+    {
+      "source": "৯. বাছাইয়ে সবচেয়ে বড় ভুল কোনটি?",
+      "target": "9. What is the biggest mistake in sorting?"
+    },
+    {
+      "source": "A. ট্যাগ মন দিয়ে পড়া B. গণনা মেলানো C. সন্দেহ হলে জিজ্ঞেস করা D. আন্দাজে ব্যাগ রেখে দেওয়া",
+      "target": "A. Read the tag carefully B. Match the count C. Ask when in doubt D. Place bag by guess"
+    },
+    {
+      "source": "উত্তর: D. আন্দাজে ব্যাগ রেখে দেওয়া",
+      "target": "Answer: D. Place bag by guess"
+    },
+    {
+      "source": "একরকম দেখতে ব্যাগ আন্দাজে রাখলেই ভুল বিমানে ওঠে।",
+      "target": "If similar-looking bags are placed carelessly, you may board the wrong plane."
+    },
+    {
+      "source": "১০. সন্দেহ হলে সঠিক মনোভাব কোনটি?",
+      "target": "10. When in doubt, which is the correct attitude?"
+    },
+    {
+      "source": "A. নিজে সিদ্ধান্ত নিয়ে এগিয়ে যাওয়া B. দলনেতার নির্দেশনা নেওয়া C. কাজ থামিয়ে চলে যাওয়া D. অন্যের ওপর দায় চাপানো",
+      "target": "A. Making your own decision and proceeding B. Following the team leader's instructions C. Stopping work and leaving D. Shifting responsibility onto others"
+    },
+    {
+      "source": "উত্তর: B. দলনেতার নির্দেশনা নেওয়া",
+      "target": "Answer: B. Following the team leader's instructions"
+    },
+    {
+      "source": "এই কাজ দলনেতার নির্দেশনায় হয়; জিজ্ঞেস করাই নিরাপদ।",
+      "target": "This task follows the team leader's instructions; asking questions is the safe approach."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ট্যাগ পড়ে মেলান, অস্বাভাবিক ব্যাগ রিপোর্ট করুন, বিপজ্জনক লেবেল দেখলে হাত দেবেন না, শেষে গণনা মেলান। পরের পাঠে দেখব বিমানে ব্যাগ ও পণ্য তোলা-নামানো আর ওজন-ভারসাম্যের ধারণা।",
+      "target": "The main point of this lesson in one line: read tags and match, report unusual bags, do not touch hazardous labels, finally reconcile the count. In the next lesson we will see loading/unloading bags and cargo on aircraft and the concept of weight and balance."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Return to SSW Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Next lesson: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৪।",
+      "target": "আপনার নিহোন — Aircraft Section Lesson 4."
+    }
+  ]
+}

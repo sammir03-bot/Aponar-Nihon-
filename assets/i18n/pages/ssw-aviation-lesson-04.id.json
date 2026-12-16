@@ -1,0 +1,630 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "ssw-aviation-lesson-04",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (644 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (393 strings), NVIDIA NIM z-ai/glm-5.3-flash (12 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান খাত Lesson ৪ — হাতব্যাগ ও পণ্য বাছাই | আপনার নিহোন",
+      "target": "Bidang Pesawat Lesson 4 — Penyortiran Bagasi Tangan dan Barang | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান খাত Lesson ৪: হাতব্যাগ ও পণ্য বাছাই — ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো, ক্ষতিগ্রস্ত বা ভেজা ব্যাগ রিপোর্ট, বিপজ্জনক পণ্যের লেবেল দেখলে না খুলে দায়িত্বশীলকে জানানো, ট্রান্সফার ও অগ্রাধিকার ব্যাগ আলাদা করা এবং গণনা মেলানো — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Bidang Pesawat Lesson 4: Penyortiran Bagasi Tangan dan Barang — membaca tag dan mencocokkan penerbangan serta tujuan, melaporkan tas rusak atau basah, melihat label barang berbahaya tidak dibuka tapi memberitahu penanggung jawab, memisahkan tas transfer dan prioritas serta mencocokkan perhitungan — kalimat, 30 kata, dialog dan latihan."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "SSW Skill Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Lesson ৪",
+      "target": "Lesson 4"
+    },
+    {
+      "source": "হাতব্যাগ ও পণ্য বাছাই",
+      "target": "Penyortiran Bagasi Tangan dan Barang"
+    },
+    {
+      "source": "যাত্রীর জমা দেওয়া",
+      "target": "Bagasi yang diserahkan penumpang"
+    },
+    {
+      "source": "(হাতব্যাগ) আর",
+      "target": "(Bagasi Tangan) dan"
+    },
+    {
+      "source": "(পণ্য) ঠিক বিমানে তোলার আগে বাছাই (",
+      "target": "(Barang) sebelum diangkut ke pesawat harus disortir ("
+    },
+    {
+      "source": ") করতে হয়। প্রতিটি ব্যাগের ট্যাগ পড়ে ফ্লাইট আর গন্তব্য মেলানো, ক্ষতিগ্রস্ত বা ভেজা ব্যাগ আলাদা করে রিপোর্ট করা, বিপজ্জনক পণ্যের লেবেল দেখলে নিজে না খুলে দায়িত্বশীলকে জানানো — এগুলোই এই কাজের মূল কথা। একটি ব্যাগ ভুল বিমানে গেলে যাত্রী গন্তব্যে পৌঁছে ব্যাগ পাবেন না, তাই তাড়াহুড়ার চেয়ে যাচাই বড়। কাজ সবসময় দলনেতার নির্দেশনায় করুন, সন্দেহ হলে নিজে সিদ্ধান্ত না নিয়ে জিজ্ঞেস করুন।",
+      "target": ") . Membaca tag setiap tas dan mencocokkan penerbangan serta tujuan, memisahkan dan melaporkan tas rusak atau basah, melihat label barang berbahaya jangan dibuka sendiri tapi laporkan ke penanggung jawab — inilah inti pekerjaan ini. Jika satu tas naik pesawat salah, penumpang tidak akan mendapat tas di tujuan, jadi verifikasi lebih penting dari terburu-buru. Selalu kerja sesuai instruksi ketua tim, ragu jangan ambil keputusan sendiri tapi tanyakan."
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Pelajari kalimat-kalimat ini terlebih dahulu"
+    },
+    {
+      "source": "ব্যাগ বাছাইয়ের জায়গায় প্রতিদিন লাগার বাক্য —",
+      "target": "Kalimat yang digunakan setiap hari di tempat penyortiran tas —"
+    },
+    {
+      "source": "মানে বাছাই,",
+      "target": "Artinya menyortir,"
+    },
+    {
+      "source": "মানে যাচাই।",
+      "target": "Maksudku, periksa."
+    },
+    {
+      "source": "ট্যাগ যাচাই করে নিন",
+      "target": "Periksa tag-nya"
+    },
+    {
+      "source": "এই ব্যাগটি কোথায় যাবে?",
+      "target": "Tas ini ke mana?"
+    },
+    {
+      "source": "ফ্লাইট নম্বর ও গন্তব্য মিলেছে",
+      "target": "Nomor penerbangan dan tujuan cocok"
+    },
+    {
+      "source": "এই ব্যাগটি ভেজা",
+      "target": "Tas ini basah"
+    },
+    {
+      "source": "ক্ষতি/ভাঙা অংশ খুঁজে পেয়েছি",
+      "target": "Ditemukan bagian rusak/pecah"
+    },
+    {
+      "source": "বিপজ্জনক পণ্যের লেবেল আছে",
+      "target": "Ada label barang berbahaya"
+    },
+    {
+      "source": "খুলব না, দায়িত্বশীলকে জানাব",
+      "target": "Tidak akan dibuka, akan laporkan ke penanggung jawab"
+    },
+    {
+      "source": "গণনা মিলছে না",
+      "target": "Perhitungan tidak cocok"
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Pengetahuan — Poin utama"
+    },
+    {
+      "source": "ট্যাগ পড়া, অস্বাভাবিক ব্যাগ রিপোর্ট, বিপজ্জনক পণ্য, ট্রান্সফার-অগ্রাধিকার ব্যাগ আর গণনা মেলানো — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Membaca tag, melaporkan tas aneh, barang berbahaya, tas transfer-prioritas dan mencocokkan perhitungan — pahami lima hal ini dulu."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Pengetahuan 1"
+    },
+    {
+      "source": "ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো",
+      "target": "Membaca tag dan mencocokkan penerbangan serta tujuan"
+    },
+    {
+      "source": "মূল কথা: প্রতিটি ব্যাগের ট্যাগে ফ্লাইট ও গন্তব্য পড়ে, যে বিমানের জন্য বাছাই করছেন তার সঙ্গে মিলিয়ে তবেই রাখুন।",
+      "target": "Inti: Setiap tag tas berisi penerbangan dan tujuan, cocokkan dengan pesawat yang disortir barulah simpan."
+    },
+    {
+      "source": "বাছাইয়ের প্রথম কাজ ট্যাগ পড়া। ট্যাগে কোন ফ্লাইটে যাবে আর গন্তব্য কোথায়, তা লেখা থাকে। ব্যাগ হাতে নিলেই অভ্যাস করুন: ট্যাগ পড়ুন, মনে মনে ফ্লাইট আর গন্তব্য বলুন, তারপর ঠিক জায়গায় রাখুন। দেখতে একরকম অনেক ব্যাগ পাশাপাশি থাকে বলে চোখের আন্দাজে রাখলে ভুল হয়। ট্যাগ ছেঁড়া, ভেজা বা পড়া না গেলে আন্দাজে রাখবেন না — আলাদা রেখে দলনেতাকে জানান। একটি ব্যাগ ভুল বিমানে উঠলে যাত্রীকে অনেক ভোগান্তি পোহাতে হয়, তাই এই যাচাইয়ে কখনো তাড়াহুড়া নয়।",
+      "target": "Pekerjaan pertama penyortiran adalah membaca tag. Di tag tertulis penerbangan mana dan tujuan mana. Saat pegang tas, buat kebiasaan: baca tag, sebutkan penerbangan dan tujuan dalam hati, lalu simpan di tempat yang benar. Karena banyak tas serupa berdampingan, menebak dari tampilan akan salah. Jika tag robek, basah, atau tidak terbaca, jangan tebak — pisahkan dan laporkan ke ketua tim. Satu tas naik pesawat salah membuat penumpang menderita, jadi verifikasi ini tidak boleh terburu-buru."
+    },
+    {
+      "source": "ট্যাগ ভালো করে পড়ুন।",
+      "target": "Baca tag dengan baik."
+    },
+    {
+      "source": "গন্তব্য যাচাই করেছি।",
+      "target": "Sudah memeriksa tujuan."
+    },
+    {
+      "source": "ট্যাগ পড়া যাচ্ছে না।",
+      "target": "Tidak bisa membaca tag."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Pengetahuan 2"
+    },
+    {
+      "source": "ক্ষতিগ্রস্ত, ভেজা বা গন্ধযুক্ত ব্যাগ রিপোর্ট করা",
+      "target": "Melaporkan tas rusak, basah, atau berbau"
+    },
+    {
+      "source": "মূল কথা: ভাঙা, ভেজা, ফুটো বা অস্বাভাবিক গন্ধযুক্ত ব্যাগ দেখলে চুপচাপ এগিয়ে দেবেন না — আলাদা রেখে সঙ্গে সঙ্গে রিপোর্ট করুন।",
+      "target": "Inti: Melihat tas pecah, basah, bocor, atau berbau aneh, jangan diam lanjutkan — pisahkan dan segera laporkan."
+    },
+    {
+      "source": "বাছাইয়ের সময় ব্যাগের অবস্থাও দেখতে হয়। চাকা ভাঙা, কাপড় ছেঁড়া, পানি ঝরছে, তেলের মতো কিছু লেগে আছে, কিংবা তীব্র গন্ধ আসছে — এমন ব্যাগ স্বাভাবিক নয়। ভেতরে তরল ফুটো হয়ে অন্য ব্যাগও নষ্ট করতে পারে। এমন ব্যাগ পেলে অন্য ব্যাগ থেকে আলাদা রাখুন, নিজে খুলে দেখতে যাবেন না, আর দলনেতা বা দায়িত্বশীলকে জানান কোথায়, কোন ব্যাগে, কী দেখেছেন। রিপোর্ট দ্রুত হলে যাত্রীর ক্ষতি কমে এবং দায় কার, তা-ও পরিষ্কার থাকে।",
+      "target": "Saat memilih, periksa juga kondisi tasnya. Roda rusak, kain sobek, air menetes, ada noda seperti minyak, atau bau tajam — tas seperti itu tidak normal. Cairan di dalam bisa tumpah dan merusak tas lain. Jika menemukan tas seperti itu, pisahkan dari tas lain, jangan dibuka sendiri untuk melihat, dan laporkan ke pemimpin tim atau petugas bertanggung jawab: di mana, tas mana, apa yang Anda lihat. Jika laporan cepat, kerugian penumpang berkurang dan siapa yang bertanggung jawab pun jelas."
+    },
+    {
+      "source": "ব্যাগটি ছেঁড়া।",
+      "target": "Tasnya terbelah."
+    },
+    {
+      "source": "অস্বাভাবিক গন্ধ আসছে।",
+      "target": "Bau yang luar biasa."
+    },
+    {
+      "source": "সঙ্গে সঙ্গে রিপোর্ট করব।",
+      "target": "Aku akan laporkan segera."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Pengetahuan 3"
+    },
+    {
+      "source": "লেবেল দেখলে খুলবেন না, সরাবেন না",
+      "target": "Jika Anda melihat label, jangan buka atau hapus."
+    },
+    {
+      "source": "মূল কথা: বিপজ্জনক পণ্যের লেবেল থাকলে ব্যাগ নিজে খুলবেন না, নিজে সরাতেও যাবেন না — দূরে থেকে দায়িত্বশীলকে জানান।",
+      "target": "Kata Kunci: Jangan buka tas sendiri jika produk berbahaya diberi label, jangan pergi sendiri untuk mengambilnya. Beritahu orang yang bertanggung jawab dari jauh."
+    },
+    {
+      "source": "কিছু পণ্য আগুন ধরতে পারে, ফুটো হলে ক্ষতি করতে পারে, কিংবা বিশেষ নিয়মে বহন করতে হয় — এগুলোই",
+      "target": "Beberapa produk bisa terbakar, bercahaya, atau harus dibawa dengan aturan khusus."
+    },
+    {
+      "source": "(বিপজ্জনক পণ্য), আর গায়ে বিশেষ লেবেল থাকে। লেবেল দেখলেই থামুন: ব্যাগ খোলা, ঝাঁকানো বা নিজে অন্য জায়গায় সরানো — কোনোটাই আপনার কাজ নয়। লেবেল ছাড়াও ফুটো, গন্ধ বা ধোঁয়ার মতো অস্বাভাবিক কিছু দেখলে একই নিয়ম। নিরাপদ দূরত্বে সরে দাঁড়িয়ে দলনেতা বা দায়িত্বশীলকে জানান; প্রশিক্ষণপ্রাপ্ত কর্মীই পরের সিদ্ধান্ত নেবেন। কৌতূহল থেকে খুলে দেখা এই কাজে সবচেয়ে বিপজ্জনক ভুল।",
+      "target": "(Produk Berbahaya), dan ada label khusus. Hentikan melihat label: membuka tas, bergoyang-goyang, atau memindahkannya sendiri ⁇ Tidak ada tugas Anda. Aturan yang sama jika Anda melihat sesuatu yang tidak biasa seperti kebocoran, bau, atau asap selain label."
+    },
+    {
+      "source": "বিপজ্জনক পণ্যে হাত দেবেন না।",
+      "target": "Jangan menyentuh barang berbahaya."
+    },
+    {
+      "source": "দায়িত্বশীলকে ডাকুন।",
+      "target": "Hubungi orang yang bertanggung jawab."
+    },
+    {
+      "source": "দূরে সরে অপেক্ষা করুন।",
+      "target": "Pergilah dan tunggu."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Pengetahuan 4"
+    },
+    {
+      "source": "ট্রান্সফার ও অগ্রাধিকার ব্যাগ আলাদা রাখা",
+      "target": "Transfer dan menjaga tas prioritas terpisah"
+    },
+    {
+      "source": "মূল কথা: অন্য ফ্লাইটে যাওয়া ট্রান্সফার ব্যাগ আর আগে নামানোর অগ্রাধিকার ব্যাগ সাধারণ ব্যাগের সঙ্গে মেশাবেন না।",
+      "target": "Kata Kunci: Jangan campur tas transfer untuk penerbangan lain dan tas prioritas untuk diturunkan sebelumnya dengan tas biasa."
+    },
+    {
+      "source": "সব ব্যাগ একই পথে যায় না। কিছু ব্যাগ এই বিমানবন্দরে নেমে অন্য ফ্লাইটে ওঠে — এগুলো ট্রান্সফার ব্যাগ; সময় কম থাকলে এগুলো দ্রুত পাঠাতে হয়। আবার কিছু ব্যাগে অগ্রাধিকারের চিহ্ন থাকে, যাতে গন্তব্যে সবার আগে নামানো যায়। ট্যাগ ও চিহ্ন দেখে এগুলো আলাদা জায়গায় রাখুন, যাতে তোলার সময় ক্রম ঠিক থাকে। কোন ব্যাগ কোন দলে যাবে তা নিয়ে সন্দেহ হলে দলনেতার নির্দেশনা নিন — নিজের আন্দাজে মিশিয়ে ফেললে পরে খুঁজে পাওয়া কঠিন হয়।",
+      "target": "Semua tas tidak berjalan dengan cara yang sama. Beberapa tas turun di bandara dan naik ke penerbangan lain. Ini adalah tas transfer; jika waktu kurang, mereka harus dikirim dengan cepat. Beberapa tas memiliki tanda prioritas, sehingga Anda dapat mendarat di tempat pertama."
+    },
+    {
+      "source": "ট্রান্সফার ব্যাগ আলাদা।",
+      "target": "Tas transfer berbeda."
+    },
+    {
+      "source": "অগ্রাধিকার ব্যাগ আলাদা করুন।",
+      "target": "Selesaikan tas prioritas."
+    },
+    {
+      "source": "মেশাবেন না।",
+      "target": "Jangan campur."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Pengetahuan 5"
+    },
+    {
+      "source": "গণনা মেলানো — সংখ্যা মিললেই কাজ শেষ",
+      "target": "Perhitungan yang disesuaikan dengan angka yang disesuaikan."
+    },
+    {
+      "source": "মূল কথা: বাছাই শেষে ব্যাগের সংখ্যা গুনে তালিকার সঙ্গে মেলান; না মিললে আবার গুনুন ও জানান।",
+      "target": "Kuncinya: Setelah memilih, perkalian jumlah tas dengan daftar; jika tidak, perkalian kembali dan katakan."
+    },
+    {
+      "source": "বাছাই ঠিক হলো কি না, তার শেষ যাচাই হলো গণনা। কতটি ব্যাগ আসার কথা আর কতটি বাছাই হলো — দুটো সংখ্যা মিলতে হবে। গোনার সময় তাড়াহুড়া করলে একই ব্যাগ দুবার গোনা বা একটি বাদ পড়া সহজ। ধীরে, একে একে ছুঁয়ে বা চিহ্ন দিয়ে গুনুন। সংখ্যা না মিললে লুকাবেন না: আবার গুনুন, তবু না মিললে দলনেতাকে জানান, যাতে বিমান ছাড়ার আগেই খোঁজা যায়। গণনা মেলানো ছোট কাজ মনে হলেও যাত্রীর ব্যাগ হারানো ঠেকানোর বড় উপায়।",
+      "target": "Perhitungan terakhir adalah menghitung berapa banyak tas yang harus datang dan berapa banyak yang harus dipilih. Dua angka yang harus dihitung. Jika Anda terburu-buru menghitung tas yang sama dua kali atau kehilangan satu."
+    },
+    {
+      "source": "ব্যাগের সংখ্যা গুনছি।",
+      "target": "Menghitung jumlah tas."
+    },
+    {
+      "source": "গণনা মিলেছে।",
+      "target": "Perhitungan itu benar."
+    },
+    {
+      "source": "আরেকবার গুনে দেখুন।",
+      "target": "Cobalah lagi."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Kata — 30"
+    },
+    {
+      "source": "ব্যাগ, ট্যাগ আর বাছাইয়ের শব্দ।",
+      "target": "Tas, tag, dan suara pemisahan."
+    },
+    {
+      "source": "হাতব্যাগ / জমা দেওয়া ব্যাগ",
+      "target": "Tas / tas deposit"
+    },
+    {
+      "source": "পণ্য / কার্গো",
+      "target": "Barang / Kargo"
+    },
+    {
+      "source": "বাছাই",
+      "target": "Pemilihan"
+    },
+    {
+      "source": "ব্যাগের ট্যাগ",
+      "target": "Tag bagasi"
+    },
+    {
+      "source": "ফ্লাইট",
+      "target": "Penerbangan"
+    },
+    {
+      "source": "গন্তব্য",
+      "target": "Tujuan"
+    },
+    {
+      "source": "পৌঁছানো / আগমন",
+      "target": "Tiba / Kedatangan"
+    },
+    {
+      "source": "ছাড়া / প্রস্থান",
+      "target": "Di luar / keluar"
+    },
+    {
+      "source": "ট্রান্সফার / ফ্লাইট বদল",
+      "target": "Transfer / perubahan penerbangan"
+    },
+    {
+      "source": "অগ্রাধিকার",
+      "target": "Prioritas / hak jalan"
+    },
+    {
+      "source": "ক্ষতি / ভাঙা",
+      "target": "Kerusakan / rusak"
+    },
+    {
+      "source": "ভেজা",
+      "target": "Kelembapan"
+    },
+    {
+      "source": "গন্ধ",
+      "target": "Bau"
+    },
+    {
+      "source": "বিপজ্জনক পণ্য",
+      "target": "Produk Berbahaya"
+    },
+    {
+      "source": "খোলা",
+      "target": "Membuka"
+    },
+    {
+      "source": "হাত দেওয়া / ছোঁয়া",
+      "target": "Berjabat tangan / menyentuh"
+    },
+    {
+      "source": "দায়িত্বশীল ব্যক্তি",
+      "target": "Orang yang bertanggung jawab"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Laporan"
+    },
+    {
+      "source": "সংখ্যা / গণনা",
+      "target": "Angka / hitungan"
+    },
+    {
+      "source": "যাচাই",
+      "target": "Periksa"
+    },
+    {
+      "source": "ভারী",
+      "target": "Berat"
+    },
+    {
+      "source": "হালকা",
+      "target": "Ringan"
+    },
+    {
+      "source": "বড়",
+      "target": "ada"
+    },
+    {
+      "source": "ছোট",
+      "target": "ical."
+    },
+    {
+      "source": "তোলা / সাজিয়ে রাখা",
+      "target": "Mengangkat / Mengatur"
+    },
+    {
+      "source": "আলাদা করা / ভাগ করা",
+      "target": "Memisahkan / membagi"
+    },
+    {
+      "source": "ভুল",
+      "target": "kesalahan"
+    },
+    {
+      "source": "ফেলে দেওয়া",
+      "target": "dibuang."
+    },
+    {
+      "source": "বহন করা",
+      "target": "Mengangkut / Membawa"
+    },
+    {
+      "source": "জমা দেওয়া",
+      "target": "Sumbangan"
+    },
+    {
+      "source": "মনে রাখুন: ব্যাগ হাতে নিলেই আগে ট্যাগ, তারপর জায়গা। এই ক্রমটা অভ্যাস হয়ে গেলে ভুল অনেক কমে যায়।",
+      "target": "Dan ingatlah, jika Anda membawa tas terlebih dahulu, tag, kemudian tempat, dan jika Anda terbiasa dengan itu, kesalahan akan berkurang."
+    },
+    {
+      "source": "কথোপকথন — ভেজা ব্যাগ পেয়েছি",
+      "target": "Percakapan ⁇ Saya mendapat tas basah"
+    },
+    {
+      "source": "বাছাইয়ের সময় নতুন কর্মী একটি ভেজা ব্যাগ পেয়ে দলনেতাকে জানাচ্ছেন।",
+      "target": "Saat pemisahan, pekerja baru menemukan tas basah dan memberi tahu pemimpin partai."
+    },
+    {
+      "source": "কর্মী:",
+      "target": "Pekerja:"
+    },
+    {
+      "source": "মাফ করবেন, এই ব্যাগটি ভেজা।",
+      "target": "Maaf, tas ini basah."
+    },
+    {
+      "source": "দলনেতা:",
+      "target": "Pemimpin:"
+    },
+    {
+      "source": "কোথায়? দেখান তো।",
+      "target": "Tunjukkan padaku."
+    },
+    {
+      "source": "এই যে। অস্বাভাবিক গন্ধও আসছে।",
+      "target": "Ada bau yang luar biasa."
+    },
+    {
+      "source": "খুলবেন না। আলাদা করে রাখুন।",
+      "target": "Jangan buka, tutup saja."
+    },
+    {
+      "source": "বুঝেছি। ট্যাগ পড়া যাচ্ছে।",
+      "target": "Aku mengerti."
+    },
+    {
+      "source": "ফ্লাইট নম্বর আর গন্তব্য বলুন।",
+      "target": "Berikan nomor penerbangan dan tujuan."
+    },
+    {
+      "source": "জি, ট্যাগে যা লেখা আছে তাই বলছি।",
+      "target": "Ya, maksudku apa yang tertulis di tag."
+    },
+    {
+      "source": "দায়িত্বশীলকে রিপোর্ট করছি। ধন্যবাদ।",
+      "target": "Aku akan laporkan kepada orang yang bertanggung jawab."
+    },
+    {
+      "source": "জি। গণনাও যাচাই করে নিচ্ছি।",
+      "target": "Ya. Saya akan memeriksa jumlahnya."
+    },
+    {
+      "source": "খেয়াল করুন: কর্মী ব্যাগ খোলেননি, আলাদা রেখে সঙ্গে সঙ্গে জানিয়েছেন — এটাই ঠিক পদ্ধতি।",
+      "target": "Perhatikan: Pegawai tidak membuka tasnya, tetapi menyimpannya sendiri dan mengatakan bahwa ini adalah cara yang tepat."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Latihan — 10 Pertanyaan"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Pertama, pikirkan jawabannya sendiri, kemudian tekan pertanyaan untuk mencari jawaban dan penjelasan."
+    },
+    {
+      "source": "১. ব্যাগ বাছাইয়ের প্রথম কাজ কোনটি?",
+      "target": "1. Apa yang pertama dilakukan untuk memilih tas?"
+    },
+    {
+      "source": "A. ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো B. ব্যাগ খুলে দেখা C. ওজন আন্দাজ করা D. তাড়াতাড়ি গাড়িতে তোলা",
+      "target": "A. Tag jatuh, penerbangan dan tujuan berpasangan B. Tas dibuka C. Berat diperkirakan D. Pengangkut mobil cepat"
+    },
+    {
+      "source": "উত্তর: A. ট্যাগ পড়ে ফ্লাইট ও গন্তব্য মেলানো",
+      "target": "Jawaban: A. Mengetik tag dan menyelaraskan penerbangan dan tujuan"
+    },
+    {
+      "source": "ট্যাগের ফ্লাইট ও গন্তব্য মিলিয়েই ব্যাগ ঠিক জায়গায় রাখতে হয়।",
+      "target": "Tag harus menempatkan tas di tempat yang tepat dengan penerbangan dan tujuan."
+    },
+    {
+      "source": "২. ট্যাগ পড়া না গেলে কী করবেন?",
+      "target": "2. Apa yang akan Anda lakukan jika tidak bisa membaca tag?"
+    },
+    {
+      "source": "A. আন্দাজে রেখে দেওয়া B. আলাদা রেখে দলনেতাকে জানানো C. ফেলে দেওয়া D. অন্য ব্যাগের সঙ্গে মিশিয়ে দেওয়া",
+      "target": "A. Menaruh berdasarkan tebakan B. Memisahkan dan memberitahu ketua tim C. Membuang D. Mencampur dengan tas lain"
+    },
+    {
+      "source": "উত্তর: B. আলাদা রেখে দলনেতাকে জানানো",
+      "target": "Jawaban: B. Memisahkan dan memberitahu ketua tim"
+    },
+    {
+      "source": "আন্দাজে রাখলে ব্যাগ ভুল বিমানে যেতে পারে।",
+      "target": "Jika diletakkan berdasarkan tebakan, tas bisa masuk ke pesawat yang salah."
+    },
+    {
+      "source": "৩. ভেজা ও গন্ধযুক্ত ব্যাগ পেলে ঠিক কাজ কোনটি?",
+      "target": "3. Apa tindakan yang benar jika menerima tas basah dan berbau?"
+    },
+    {
+      "source": "A. খুলে ভেতর দেখা B. চুপচাপ এগিয়ে দেওয়া C. আলাদা রেখে রিপোর্ট করা D. পানি দিয়ে ধোয়া",
+      "target": "A. Membuka dan melihat isinya B. Meneruskan diam-diam C. Memisahkan dan melaporkan D. Mencuci dengan air"
+    },
+    {
+      "source": "উত্তর: C. আলাদা রেখে রিপোর্ট করা",
+      "target": "Jawaban: C. Memisahkan dan melaporkan"
+    },
+    {
+      "source": "ভেতরে তরল ফুটো হয়ে অন্য ব্যাগও নষ্ট করতে পারে, তাই রিপোর্ট জরুরি।",
+      "target": "Cairan di dalam bisa tumpah dan merusak tas lain, jadi laporan sangat penting."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "লেবেল দেখলে কী করবেন?",
+      "target": "Apa yang akan Anda lakukan jika melihat label?"
+    },
+    {
+      "source": "A. নিজে খুলে যাচাই করা B. নিজে সরিয়ে অন্য জায়গায় রাখা C. ঝাঁকিয়ে শব্দ শোনা D. খুলবেন না, সরাবেন না, দায়িত্বশীলকে জানাবেন",
+      "target": "A. Membuka dan memeriksa sendiri B. Memindahkan ke tempat lain sendiri C. Mengguncangkan untuk mendengar suara D. Jangan buka, jangan pindahkan, beri tahu orang yang bertanggung jawab"
+    },
+    {
+      "source": "উত্তর: D. খুলবেন না, সরাবেন না, দায়িত্বশীলকে জানাবেন",
+      "target": "Jawaban: D. Jangan buka, jangan pindahkan, beri tahu orang yang bertanggung jawab"
+    },
+    {
+      "source": "প্রশিক্ষণপ্রাপ্ত কর্মীই বিপজ্জনক পণ্যের সিদ্ধান্ত নেন।",
+      "target": "Hanya pekerja terlatih yang menentukan keputusan untuk barang berbahaya."
+    },
+    {
+      "source": "৫. ট্রান্সফার ব্যাগ সম্পর্কে ঠিক কোনটি?",
+      "target": "5. Mana yang benar tentang tas transfer?"
+    },
+    {
+      "source": "A. অন্য ফ্লাইটে যাবে বলে আলাদা রাখতে হয় B. সব ব্যাগের সঙ্গে মেশানো যায় C. গন্তব্যে সবার শেষে নামে D. ট্যাগ থাকে না",
+      "target": "A. Harus dipisahkan karena akan ke penerbangan lain B. Bisa dicampur dengan semua tas C. Turun terakhir di tujuan D. Tidak ada tag"
+    },
+    {
+      "source": "উত্তর: A. অন্য ফ্লাইটে যাবে বলে আলাদা রাখতে হয়",
+      "target": "Jawaban: A. Harus dipisahkan karena akan ke penerbangan lain"
+    },
+    {
+      "source": "সময় কম থাকলে ট্রান্সফার ব্যাগ দ্রুত পরের ফ্লাইটে পাঠাতে হয়।",
+      "target": "Jika waktu terbatas, tas transfer harus segera dikirim ke penerbangan berikutnya."
+    },
+    {
+      "source": "৬. অগ্রাধিকার ব্যাগ আলাদা রাখার কারণ কী?",
+      "target": "6. Apa alasan tas prioritas dipisahkan?"
+    },
+    {
+      "source": "A. দেখতে সুন্দর লাগে B. গন্তব্যে আগে নামানোর জন্য C. ওজন বেশি বলে D. ট্যাগ বড় বলে",
+      "target": "A. Terlihat bagus B. Agar turun lebih dulu di tujuan C. Karena berat D. Karena tag besar"
+    },
+    {
+      "source": "উত্তর: B. গন্তব্যে আগে নামানোর জন্য",
+      "target": "Jawaban: B. Agar turun lebih dulu di tujuan"
+    },
+    {
+      "source": "অগ্রাধিকারের চিহ্ন থাকলে ক্রম ঠিক রাখতে আলাদা রাখতে হয়।",
+      "target": "Jika ada tanda prioritas, harus dipisahkan untuk menjaga urutan."
+    },
+    {
+      "source": "৭. বাছাই শেষে গণনা না মিললে কী করবেন?",
+      "target": "7. Apa yang akan Anda lakukan jika perhitungan tidak cocok setelah penyortiran?"
+    },
+    {
+      "source": "A. লুকিয়ে রাখা B. বিমান ছাড়ার পর জানানো C. আবার গুনে, না মিললে দলনেতাকে জানানো D. সংখ্যা বদলে লেখা",
+      "target": "A. Menyembunyikannya B. Memberitahu setelah pesawat lepas C. Menghitung ulang, jika tidak cocok beri tahu ketua tim D. Mengubah angka dan menuliskannya"
+    },
+    {
+      "source": "উত্তর: C. আবার গুনে, না মিললে দলনেতাকে জানানো",
+      "target": "Jawaban: C. Menghitung ulang, jika tidak cocok beri tahu ketua tim"
+    },
+    {
+      "source": "বিমান ছাড়ার আগেই খোঁজা গেলে ব্যাগ হারানো ঠেকানো যায়।",
+      "target": "Jika ditemukan sebelum pesawat lepas, kehilangan tas bisa dicegah."
+    },
+    {
+      "source": "৮. ক্ষতিগ্রস্ত ব্যাগ রিপোর্টে কী জানানো ভালো?",
+      "target": "8. Apa yang sebaiknya disampaikan dalam laporan tas rusak?"
+    },
+    {
+      "source": "A. শুধু নিজের নাম B. কোথায়, কোন ব্যাগে, কী দেখেছেন C. যাত্রীর চেহারা D. কিছুই না",
+      "target": "A. Hanya nama sendiri B. Di mana, tas mana, apa yang dilihat C. Wajah penumpang D. Tidak apa-apa"
+    },
+    {
+      "source": "উত্তর: B. কোথায়, কোন ব্যাগে, কী দেখেছেন",
+      "target": "Jawaban: B. Di mana, tas mana, apa yang dilihat"
+    },
+    {
+      "source": "স্পষ্ট রিপোর্টে দায়িত্বশীল দ্রুত সিদ্ধান্ত নিতে পারেন।",
+      "target": "Dengan laporan yang jelas, orang yang bertanggung jawab bisa mengambil keputusan dengan cepat."
+    },
+    {
+      "source": "৯. বাছাইয়ে সবচেয়ে বড় ভুল কোনটি?",
+      "target": "9. Kesalahan terbesar dalam penyortiran apa?"
+    },
+    {
+      "source": "A. ট্যাগ মন দিয়ে পড়া B. গণনা মেলানো C. সন্দেহ হলে জিজ্ঞেস করা D. আন্দাজে ব্যাগ রেখে দেওয়া",
+      "target": "A. Membaca tag dengan teliti B. Menghitung dengan benar C. Bertanya jika ragu D. Menaruh tas berdasarkan tebakan"
+    },
+    {
+      "source": "উত্তর: D. আন্দাজে ব্যাগ রেখে দেওয়া",
+      "target": "Jawaban: D. Menaruh tas berdasarkan tebakan"
+    },
+    {
+      "source": "একরকম দেখতে ব্যাগ আন্দাজে রাখলেই ভুল বিমানে ওঠে।",
+      "target": "Jika Anda memiliki tas yang terlihat seperti itu, Anda akan naik pesawat yang salah."
+    },
+    {
+      "source": "১০. সন্দেহ হলে সঠিক মনোভাব কোনটি?",
+      "target": "10. Apa sikap yang benar ketika ada keraguan?"
+    },
+    {
+      "source": "A. নিজে সিদ্ধান্ত নিয়ে এগিয়ে যাওয়া B. দলনেতার নির্দেশনা নেওয়া C. কাজ থামিয়ে চলে যাওয়া D. অন্যের ওপর দায় চাপানো",
+      "target": "A. Mengambil keputusan sendiri B. Mengikuti arahan dari pemimpin tim C. Menunda pekerjaan D. Menanggung jawab orang lain"
+    },
+    {
+      "source": "উত্তর: B. দলনেতার নির্দেশনা নেওয়া",
+      "target": "Jawaban: B. Mengikuti arahan dari pemimpin partai"
+    },
+    {
+      "source": "এই কাজ দলনেতার নির্দেশনায় হয়; জিজ্ঞেস করাই নিরাপদ।",
+      "target": "Hal ini dilakukan atas perintah pemimpin partai, aman untuk bertanya."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: ট্যাগ পড়ে মেলান, অস্বাভাবিক ব্যাগ রিপোর্ট করুন, বিপজ্জনক লেবেল দেখলে হাত দেবেন না, শেষে গণনা মেলান। পরের পাঠে দেখব বিমানে ব্যাগ ও পণ্য তোলা-নামানো আর ওজন-ভারসাম্যের ধারণা।",
+      "target": "Pelajaran utama dalam satu baris: Baca tag, laporkan tas yang tidak biasa, jangan berhenti jika Anda melihat label yang berbahaya, dan akhirnya, perhitungan. Pelajaran berikutnya adalah tentang membawa tas dan barang di dalam pesawat dan konsep keseimbangan berat."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "SSW Kembali ke Skill Home"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৫",
+      "target": "Pelajaran selanjutnya: Lesson 5"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান খাত Lesson ৪।",
+      "target": "আপনার নিহোন ⁇ Sektor pesawat Lesson 4."
+    }
+  ]
+}

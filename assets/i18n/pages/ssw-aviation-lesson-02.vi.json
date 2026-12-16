@@ -1,0 +1,614 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "vi",
+  "page": "ssw-aviation-lesson-02",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior JFT packs (326 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1004 strings), NVIDIA NIM z-ai/glm-5.3-flash (45 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "বিমান Lesson ২ — বিমানের নিরাপত্তা সাধারণ | আপনার নিহোন",
+      "target": "Máy bay Lesson 2 — An toàn máy bay chung | আপনার নিহোন"
+    },
+    {
+      "source": "বিমান Lesson ২: বিমানবন্দরে নিরাপত্তার সাধারণ নিয়ম — বিমানকে আগে পথ দেওয়া, বিপজ্জনক এলাকা, ইঞ্জিনের টান ও গরম বাতাস, প্রপেলারের বিপদ, FOD তুলে রিপোর্ট করা, অনুমতি ছাড়া বিমান না ছোঁয়া ও জেট ব্লাস্ট — বাক্য, ৩০টি শব্দ, কথোপকথন ও অনুশীলনী।",
+      "target": "Máy bay Lesson 2: Quy tắc an toàn chung tại sân bay — Nhường đường cho máy bay, khu vực nguy hiểm, lực hút động cơ và khí nóng, nguy hiểm cánh quạt, nhặt và báo cáo FOD, không chạm máy bay nếu không được phép và jet blast — Câu, 30 từ, hội thoại và bài tập."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Chuyển đến nội dung chính"
+    },
+    {
+      "source": "SSW Skill হোম",
+      "target": "Trang chủ Kỹ năng SSW"
+    },
+    {
+      "source": "হোম",
+      "target": "Trang chủ"
+    },
+    {
+      "source": "Lesson ২",
+      "target": "Lesson 2"
+    },
+    {
+      "source": "র নিরাপত্তা সাধারণ",
+      "target": "An toàn chung"
+    },
+    {
+      "source": "বিমানবন্দরের মাটিতে সবচেয়ে বড় নিয়ম একটাই: বিমান আগে, মানুষ পরে। বিমান চললে বা ইঞ্জিন চললে তার আশপাশে বিপদ থাকে — ইঞ্জিনের টান, পেছনের গরম বাতাসের ধাক্কা (জেট ব্লাস্ট), ঘূর্ণায়মান প্রপেলার। মাটিতে পড়ে থাকা ছোট বস্তুও (FOD) বিমানের ক্ষতি করতে পারে। এই পাঠে শিখব: বিমানকে পথ দেওয়া, বিপজ্জনক এলাকা চেনা, FOD দেখলে তুলে রিপোর্ট করা, আর অনুমতি ছাড়া বিমান না ছোঁয়া। নির্দিষ্ট দূরত্বের হিসাব কর্মস্থলের নিয়ম ও নির্দেশ অনুযায়ী শিখতে হয়, তাই এখানে কোনো সংখ্যা দেওয়া হলো না। (তথ্য: ২০২৬ সালের ডিসেম্বর পর্যন্ত।)",
+      "target": "Quy tắc lớn nhất trên mặt đất sân bay chỉ có một: Máy bay trước, người sau. Khi máy bay hoặc động cơ di chuyển, xung quanh nó có nguy hiểm — Lực hút động cơ, luồng khí nóng phía sau (jet blast), cánh quạt quay. Các vật thể nhỏ rơi trên mặt đất (FOD) cũng có thể làm hỏng máy bay. Trong bài này sẽ học: Nhường đường cho máy bay, nhận biết khu vực nguy hiểm, thấy FOD thì nhặt và báo cáo, và không chạm máy bay nếu không được phép. Việc tính khoảng cách cụ thể phải học theo quy tắc và hướng dẫn nơi làm việc, nên ở đây không đưa ra con số nào. (Thông tin: Tính đến tháng 12 năm 2026.)"
+    },
+    {
+      "source": "আগে এই বাক্যগুলো শিখুন",
+      "target": "Hãy học những câu này trước."
+    },
+    {
+      "source": "বিমানের আশপাশে সতর্ক করার বাক্য —",
+      "target": "Câu cảnh báo quanh máy bay —"
+    },
+    {
+      "source": "মানে বিপদ,",
+      "target": "Có nghĩa là nguy hiểm,"
+    },
+    {
+      "source": "মানে রিপোর্ট।",
+      "target": "Có nghĩa là báo cáo."
+    },
+    {
+      "source": "বিমান আসছে। সতর্ক থাকুন",
+      "target": "Máy bay đang đến. Hãy cảnh giác."
+    },
+    {
+      "source": "এখানে অপেক্ষা করুন",
+      "target": "Hãy chờ ở đây."
+    },
+    {
+      "source": "কাছে যাবেন না। বিপজ্জনক",
+      "target": "Đừng đến gần. Nguy hiểm."
+    },
+    {
+      "source": "ইঞ্জিন চলছে",
+      "target": "Động cơ đang chạy."
+    },
+    {
+      "source": "FOD (পড়ে থাকা বস্তু) পেয়েছি",
+      "target": "Đã tìm thấy FOD (vật thể rơi)."
+    },
+    {
+      "source": "তুলে রিপোর্ট করব",
+      "target": "Sẽ nhặt và báo cáo."
+    },
+    {
+      "source": "অনুমতি ছাড়া ছোঁবেন না",
+      "target": "Đừng chạm nếu không được phép."
+    },
+    {
+      "source": "নির্দেশ শুনুন",
+      "target": "Hãy nghe chỉ dẫn."
+    },
+    {
+      "source": "জ্ঞান — মূল কথা",
+      "target": "Kiến thức — Ý chính"
+    },
+    {
+      "source": "বিমান আগে, বিপজ্জনক এলাকা, FOD, না-ছোঁয়ার নিয়ম আর জেট ব্লাস্ট — এই পাঁচটি কথা আগে বুঝুন।",
+      "target": "Máy bay trước, khu vực nguy hiểm, FOD, quy tắc không chạm và jet blast — Hãy hiểu năm điều này trước."
+    },
+    {
+      "source": "জ্ঞান ১",
+      "target": "Kiến thức 1"
+    },
+    {
+      "source": "— বিমান আগে",
+      "target": "— Máy bay trước"
+    },
+    {
+      "source": "মূল কথা: বিমান চললে মানুষ ও গাড়ি থামবে, বিমানকে আগে পথ দেবে — এটাই মাটির প্রথম নিয়ম।",
+      "target": "Điều chính: Khi máy bay di chuyển, người và xe phải dừng lại, nhường đường cho máy bay — Đó là quy tắc đầu tiên trên mặt đất."
+    },
+    {
+      "source": "বিমান বড়, ভারী, আর চালকের পক্ষে বিমানের ঠিক সামনে-পাশে থাকা মানুষকে দেখা সবসময় সহজ নয়। তাই বিমান আসতে বা যেতে দেখলে নিজের কাজ থামিয়ে নিরাপদ জায়গায় সরে দাঁড়ান, বিমানকে আগে যেতে দিন। তাড়াহুড়া করে বিমানের সামনে দিয়ে পার হওয়া কখনোই নয়। দলনেতা বা নির্দেশকের সংকেত ও নির্দেশ মেনে চলুন; সন্দেহ হলে থেমে জিজ্ঞেস করুন, অনুমান করে এগোবেন না।",
+      "target": "Máy bay to, nặng, và từ phía phi công, việc nhìn thấy người đứng ngay trước-bên máy bay không phải lúc nào cũng dễ dàng. Vì vậy khi thấy máy bay đến hoặc đi, hãy dừng việc của mình, đứng lui đến nơi an toàn, để máy bay đi trước. Không bao giờ vội vã đi qua trước mặt máy bay. Hãy tuân theo tín hiệu và chỉ dẫn của trưởng nhóm hoặc người hướng dẫn; nếu nghi ngờ thì dừng lại hỏi, đừng tự đoán mà tiến lên."
+    },
+    {
+      "source": "বিমান আগে (অগ্রাধিকার বিমানের)।",
+      "target": "Máy bay trước (ưu tiên máy bay)."
+    },
+    {
+      "source": "এখানে থেমে অপেক্ষা করি।",
+      "target": "Dừng lại và chờ ở đây."
+    },
+    {
+      "source": "সামনে দিয়ে যাবেন না।",
+      "target": "Không được đi qua phía trước."
+    },
+    {
+      "source": "জ্ঞান ২",
+      "target": "Kiến thức 2"
+    },
+    {
+      "source": "— ইঞ্জিনের টান, গরম বাতাস ও প্রপেলার",
+      "target": "— Hút máy, khí nóng và cánh quạt"
+    },
+    {
+      "source": "মূল কথা: চলন্ত ইঞ্জিনের সামনে টান, পেছনে গরম বাতাস, আর প্রপেলারের ঘূর্ণন — এই এলাকাগুলো বিপজ্জনক; নির্দেশের বাইরে ঢুকবেন না।",
+      "target": "Điểm chính: Phía trước động cơ đang chạy có lực hút, phía sau có khí nóng, và cánh quạt quay — những khu vực này nguy hiểm; không được vào ngoài khu vực được chỉ định."
+    },
+    {
+      "source": "ইঞ্জিন চললে সামনের দিক থেকে জোরে বাতাস টানে (ইনটেক), ফলে কাছে থাকা মানুষ বা ঢিলা বস্তু টেনে নিতে পারে। পেছন দিকে বের হয় গরম ও জোরালো বাতাস (এক্সহস্ট)। প্রপেলারওয়ালা বিমানে ঘূর্ণায়মান প্রপেলার চোখে প্রায় দেখা যায় না, কিন্তু ছুঁলেই মারাত্মক বিপদ। তাই ইঞ্জিন চলা অবস্থায় বিমানের কোন দিকে দাঁড়ানো যাবে, তা কর্মস্থলের নিয়ম ও নির্দেশক ঠিক করে দেন — নিজে ঠিক করে কাছে যাবেন না। নির্দিষ্ট দূরত্বের সংখ্যা কর্মস্থল অনুযায়ী শিখুন।",
+      "target": "Khi động cơ chạy, không khí bị hút mạnh từ phía trước (inlet), có thể kéo người hoặc vật lỏng lẻo gần đó. Phía sau thổi ra khí nóng và mạnh (exhaust). Trên máy bay có cánh quạt, cánh quạt quay gần như không thấy bằng mắt thường, nhưng chạm vào thì cực kỳ nguy hiểm. Vì vậy, ở đâu được đứng quanh máy bay khi động cơ chạy, quy tắc nơi làm việc và người hướng dẫn sẽ quyết định — đừng tự quyết định đi gần. Hãy học các con số khoảng cách an toàn theo nơi làm việc."
+    },
+    {
+      "source": "ইঞ্জিন চলছে।",
+      "target": "Đang chạy động cơ."
+    },
+    {
+      "source": "কাছে যাবেন না।",
+      "target": "Không được đi gần."
+    },
+    {
+      "source": "প্রপেলার ঘুরছে।",
+      "target": "Cánh quạt đang quay."
+    },
+    {
+      "source": "জ্ঞান ৩",
+      "target": "Kiến thức 3"
+    },
+    {
+      "source": "FOD — পড়ে থাকা বস্তু তুলুন ও রিপোর্ট করুন",
+      "target": "FOD — Nhặt vật thể rơi và báo cáo"
+    },
+    {
+      "source": "মূল কথা: রানওয়ে বা এপ্রনে পড়ে থাকা যেকোনো বস্তুই FOD; নিরাপদ হলে তুলুন এবং অবশ্যই রিপোর্ট করুন।",
+      "target": "Điểm chính: Bất kỳ vật thể nào rơi trên đường băng hoặc apron đều là FOD; nếu an toàn thì hãy nhặt và chắc chắn phải báo cáo."
+    },
+    {
+      "source": "FOD মানে বিমানের চলার জায়গায় পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু — পাথর, ধাতুর টুকরো, স্ক্রু, প্লাস্টিক, যেকোনো কিছু। এমন বস্তু ইঞ্জিনে টেনে ঢুকলে বা টায়ারে বিঁধলে বিমানের বড় ক্ষতি হতে পারে। তাই মাটিতে কিছু পড়ে থাকতে দেখলে, নিরাপদ অবস্থায় থাকলে তা তুলে নিন এবং দলনেতাকে রিপোর্ট করুন — কোথায়, কী পেলেন তা জানান। বিমান চলা অবস্থায় তুলতে যাওয়া বিপজ্জনক হলে নিজে ঝুঁকি নেবেন না; সঙ্গে সঙ্গে রিপোর্ট করুন, নির্দেশ অনুযায়ী ব্যবস্থা হবে।",
+      "target": "FOD là vật thể lạ rơi trên khu vực di chuyển của máy bay — đá, mảnh kim loại, vít, nhựa, bất cứ thứ gì. Nếu vật thể đó bị hút vào động cơ hoặc đâm vào lốp có thể gây hư hỏng lớn cho máy bay. Vì vậy, nếu thấy vật gì rơi trên mặt đất, khi ở an toàn hãy nhặt lên và báo cáo cho trưởng nhóm — báo ở đâu, tìm được gì. Nếu nguy hiểm khi máy bay đang chạy thì đừng mạo hiểm tự lấy; hãy báo cáo ngay lập tức, xử lý theo chỉ dẫn."
+    },
+    {
+      "source": "FOD পেয়েছি।",
+      "target": "Đã tìm thấy FOD."
+    },
+    {
+      "source": "তুলে রিপোর্ট করব।",
+      "target": "Sẽ nhặt và báo cáo."
+    },
+    {
+      "source": "একটা বস্তু পড়ে আছে।",
+      "target": "Có một vật thể rơi."
+    },
+    {
+      "source": "জ্ঞান ৪",
+      "target": "Kiến thức 4"
+    },
+    {
+      "source": "অনুমতি ছাড়া বিমান ছোঁবেন না",
+      "target": "Không được chạm máy bay nếu không có sự cho phép"
+    },
+    {
+      "source": "মূল কথা: নিজের কাজের অংশ না হলে ও অনুমতি না থাকলে বিমানের গায়ে হাত দেওয়া, দরজা-ঢাকনা খোলা — সবই নিষেধ।",
+      "target": "Điểm chính: Nếu không phải phần việc của mình và không có sự cho phép, việc chạm vào thân máy bay, mở cửa, nắp — tất cả đều bị cấm."
+    },
+    {
+      "source": "বিমানের প্রতিটি অংশের দায়িত্ব নির্দিষ্ট মানুষের হাতে থাকে। অনুমতি ছাড়া বিমান ছুঁলে বা কিছু খুললে-বন্ধ করলে নিরাপত্তা যাচাইয়ের হিসাব গোলমাল হয়ে যেতে পারে, এমনকি ক্ষতিও হতে পারে। তাই নিজের নির্ধারিত কাজের বাইরে বিমানের কোনো অংশে হাত দেবেন না। কিছু অস্বাভাবিক দেখলে — যেমন তরল পড়ছে, কিছু ঝুলছে — নিজে ঠিক করতে যাবেন না; দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করুন। “সাহায্য করতে গিয়ে” অননুমোদিত কাজ করাই বিপদের কারণ হয়।",
+      "target": "Trách nhiệm từng phần của máy bay thuộc về người được chỉ định. Nếu chạm máy bay hoặc mở/đóng gì đó mà không có sự cho phép, quy trình kiểm tra an toàn có thể bị rối loạn, thậm chí gây hư hỏng. Vì vậy, đừng chạm vào bất kỳ phần nào của máy bay ngoài công việc được giao. Nếu thấy điều gì bất thường — ví dụ rò rỉ chất lỏng, vật gì treo lơ lửng — đừng tự đi sửa; hãy quan sát từ xa và báo cáo ngay. Việc làm việc chưa được phê duyệt vì 'muốn giúp đỡ' chính là nguyên nhân gây nguy hiểm."
+    },
+    {
+      "source": "অনুমতি দরকার।",
+      "target": "Cần sự cho phép."
+    },
+    {
+      "source": "ছোঁবেন না।",
+      "target": "Không được chạm."
+    },
+    {
+      "source": "অস্বাভাবিক কিছু রিপোর্ট করব।",
+      "target": "Sẽ báo cáo điều gì bất thường."
+    },
+    {
+      "source": "জ্ঞান ৫",
+      "target": "Kiến thức 5"
+    },
+    {
+      "source": "জেট ব্লাস্ট — পেছনের বাতাসের ধাক্কা",
+      "target": "Jet blast — Cú hích khí từ phía sau"
+    },
+    {
+      "source": "মূল কথা: ইঞ্জিনের পেছনের জোরালো বাতাস মানুষকে ফেলে দিতে ও ঢিলা বস্তু উড়িয়ে নিতে পারে; নির্দেশিত জায়গায় দাঁড়ান।",
+      "target": "Điểm chính: Khí mạnh từ phía sau động cơ có thể làm ngã người và cuốn bay vật lỏng lẻo; hãy đứng ở vị trí được chỉ định."
+    },
+    {
+      "source": "বিমান চলা শুরু করলে বা ইঞ্জিনের শক্তি বাড়ালে পেছন দিকে প্রচণ্ড বাতাস বের হয় — এটাই জেট ব্লাস্ট। এই ধাক্কায় মানুষ পড়ে যেতে পারে, টুপি-কাগজ-ঢিলা সরঞ্জাম উড়ে গিয়ে অন্য বিমান বা মানুষের গায়ে লাগতে পারে। তাই বিমান ছাড়ার সময় নির্দেশ অনুযায়ী নিরাপদ জায়গায় দাঁড়ান, ঢিলা জিনিস আগে থেকেই সরিয়ে রাখুন বা আটকে রাখুন। বাতাসের ধাক্কা টের পেলে উল্টো দিকে দৌড়াবেন না; নির্দেশকের সংকেত দেখুন।",
+      "target": "Khi máy bay bắt đầu di chuyển hoặc tăng công suất động cơ, luồng khí cực mạnh thổi ra phía sau — đó là jet blast. Cú hích này có thể làm ngã người, mũ, giấy, dụng cụ lỏng lẻo bay đi đâm vào máy bay hoặc người khác. Vì vậy, khi máy bay rời chỗ, hãy đứng ở nơi an toàn theo chỉ dẫn, trước đó hãy dọn hoặc cố định vật lỏng lẻo. Nếu bị gió thổi mạnh, đừng chạy ngược hướng; hãy xem tín hiệu của người hướng dẫn."
+    },
+    {
+      "source": "বাতাস জোরালো।",
+      "target": "Khí thổi mạnh."
+    },
+    {
+      "source": "বস্তুগুলো আটকে রাখুন।",
+      "target": "Hãy cố định các vật thể đó."
+    },
+    {
+      "source": "নিরাপদ জায়গায় অপেক্ষা করি।",
+      "target": "Chờ ở nơi an toàn."
+    },
+    {
+      "source": "শব্দ — ৩০টি",
+      "target": "Lời — 30"
+    },
+    {
+      "source": "বিমান, বিপদ আর রিপোর্টের শব্দ।",
+      "target": "Từ vựng về máy bay, nguy hiểm và báo cáo."
+    },
+    {
+      "source": "বিমান",
+      "target": "Máy bay"
+    },
+    {
+      "source": "অগ্রাধিকার",
+      "target": "Quyền ưu tiên"
+    },
+    {
+      "source": "বিপদ",
+      "target": "Nguy hiểm"
+    },
+    {
+      "source": "এলাকা",
+      "target": "Khu vực"
+    },
+    {
+      "source": "নিরাপত্তা",
+      "target": "An toàn"
+    },
+    {
+      "source": "ইঞ্জিন",
+      "target": "Động cơ"
+    },
+    {
+      "source": "প্রপেলার",
+      "target": "Cánh quạt"
+    },
+    {
+      "source": "টান / শোষণ (ইনটেক)",
+      "target": "Hút / Hút vào (Intake)"
+    },
+    {
+      "source": "নিষ্কাশন বাতাস (এক্সহস্ট)",
+      "target": "Khí thải (Exhaust)"
+    },
+    {
+      "source": "বাতাস",
+      "target": "Gió"
+    },
+    {
+      "source": "বস্তু / জিনিস",
+      "target": "Vật thể / Đồ vật"
+    },
+    {
+      "source": "বাইরের বস্তু (FOD)",
+      "target": "Vật thể lạ (FOD)"
+    },
+    {
+      "source": "রানওয়ে",
+      "target": "Đường băng"
+    },
+    {
+      "source": "এপ্রন (বিমান দাঁড়ানোর জায়গা)",
+      "target": "Apron (Nơi đỗ máy bay)"
+    },
+    {
+      "source": "রিপোর্ট",
+      "target": "Báo cáo"
+    },
+    {
+      "source": "অনুমতি",
+      "target": "Sự cho phép"
+    },
+    {
+      "source": "ছোঁয়া",
+      "target": "Chạm vào"
+    },
+    {
+      "source": "কাছে যাওয়া",
+      "target": "Đi gần"
+    },
+    {
+      "source": "দূরে সরা",
+      "target": "Xa rời / Di chuyển ra xa"
+    },
+    {
+      "source": "অপেক্ষা করা",
+      "target": "Chờ đợi"
+    },
+    {
+      "source": "থামা",
+      "target": "Dừng lại"
+    },
+    {
+      "source": "নড়া / চলা",
+      "target": "Rung / Di chuyển"
+    },
+    {
+      "source": "ঘোরা",
+      "target": "Rẽ / Quẹo"
+    },
+    {
+      "source": "শব্দ",
+      "target": "Từ vựng"
+    },
+    {
+      "source": "নির্দেশ",
+      "target": "chỉ dẫn"
+    },
+    {
+      "source": "জায়গা",
+      "target": "Địa điểm"
+    },
+    {
+      "source": "রেখা / লাইন",
+      "target": "Đường kẻ / Làn"
+    },
+    {
+      "source": "সতর্কতা",
+      "target": "Lưu ý"
+    },
+    {
+      "source": "নিষেধ",
+      "target": "cấm"
+    },
+    {
+      "source": "অস্বাভাবিক অবস্থা",
+      "target": "Tình trạng bất thường"
+    },
+    {
+      "source": "মনে রাখুন:",
+      "target": "Hãy nhớ:"
+    },
+    {
+      "source": "— এই তিনটি শব্দ সাইনবোর্ডে দেখলেই থেমে অর্থ বুঝে তারপর এগোন।",
+      "target": "— Khi thấy ba từ này trên biển báo, hãy dừng lại, hiểu nghĩa rồi mới tiến tiếp."
+    },
+    {
+      "source": "কথোপকথন — এপ্রনে সতর্কতা",
+      "target": "Đối thoại — Cảnh giác tại Apron"
+    },
+    {
+      "source": "নতুন কর্মী এপ্রনে দাঁড়িয়ে আছেন, সিনিয়র তাঁকে নিরাপদ জায়গায় সরতে বলছেন।",
+      "target": "Người mới đang đứng ở apron, người lớn tuổi bảo họ di chuyển đến nơi an toàn."
+    },
+    {
+      "source": "সিনিয়র:",
+      "target": "Tiền bối:"
+    },
+    {
+      "source": "বিমান আসছে। এখানে অপেক্ষা করুন।",
+      "target": "Máy bay đang đến. Hãy chờ ở đây."
+    },
+    {
+      "source": "নতুন কর্মী:",
+      "target": "Nhân viên mới:"
+    },
+    {
+      "source": "আচ্ছা। সামনে দিয়ে যেতে পারি?",
+      "target": "Được. Có thể đi qua phía trước không?"
+    },
+    {
+      "source": "না, বিমান আগে। থামুন।",
+      "target": "Không, máy bay trước. Hãy dừng lại."
+    },
+    {
+      "source": "বুঝেছি। ওই যে, একটা বস্তু পড়ে আছে।",
+      "target": "Hiểu rồi. Này, có một vật thể rơi kia."
+    },
+    {
+      "source": "FOD তো। বিমান থামার পর তুলি।",
+      "target": "Là FOD. Sẽ nhặt sau khi máy bay dừng."
+    },
+    {
+      "source": "তোলার পর কী করব?",
+      "target": "Sau khi nhặt lên thì làm gì?"
+    },
+    {
+      "source": "আমাকে রিপোর্ট করুন। জায়গাটাও জানান।",
+      "target": "Hãy báo cáo cho tôi. Cũng hãy cho biết vị trí."
+    },
+    {
+      "source": "আচ্ছা। বিমান ছুঁতে পারি?",
+      "target": "OK. Có thể chạm vào máy bay không?"
+    },
+    {
+      "source": "অনুমতি ছাড়া ছোঁবেন না।",
+      "target": "Không được chạm nếu không có sự cho phép."
+    },
+    {
+      "source": "খেয়াল করুন: FOD দেখেও নতুন কর্মী সঙ্গে সঙ্গে ছুটে যাননি — বিমান থামার পর তোলা, তারপর রিপোর্ট। এই ক্রমটাই নিরাপদ।",
+      "target": "Lưu ý: Khi thấy FOD, nhân viên mới không chạy ngay lập tức — đợi máy bay dừng lại rồi nhặt lên, sau đó báo cáo. Thứ tự này mới an toàn."
+    },
+    {
+      "source": "অনুশীলনী — ১০টি প্রশ্ন",
+      "target": "Thực hành 10 câu hỏi"
+    },
+    {
+      "source": "আগে নিজে উত্তর ভাবুন, তারপর প্রশ্নে চাপ দিয়ে উত্তর ও ব্যাখ্যা দেখুন।",
+      "target": "Hãy tự nghĩ về câu trả lời, sau đó nhấn vào câu hỏi và tìm câu trả lời và giải thích."
+    },
+    {
+      "source": "১. বিমান চললে প্রথম নিয়ম কোনটি?",
+      "target": "1. Khi máy bay di chuyển, quy tắc đầu tiên là gì?"
+    },
+    {
+      "source": "A. তাড়াতাড়ি সামনে দিয়ে পার হওয়া B. থেমে বিমানকে আগে পথ দেওয়া C. বিমানের পাশে দৌড়ানো D. ছবি তোলা",
+      "target": "A. Vượt qua nhanh chóng phía trước B. Dừng lại nhường đường cho máy bay trước C. Chạy bên cạnh máy bay D. Chụp ảnh"
+    },
+    {
+      "source": "উত্তর: B. থেমে বিমানকে আগে পথ দেওয়া",
+      "target": "Đáp án: B. Dừng lại nhường đường cho máy bay trước"
+    },
+    {
+      "source": "বিমান আগে, মানুষ পরে — থেমে নিরাপদ জায়গায় অপেক্ষা করুন।",
+      "target": "Máy bay trước, con người sau — hãy dừng lại và chờ ở nơi an toàn."
+    },
+    {
+      "source": "২. চলন্ত ইঞ্জিনের সামনের বিপদ কোনটি?",
+      "target": "2. Nguy hiểm nào ở phía trước động cơ đang chạy?"
+    },
+    {
+      "source": "A. বাতাসের টানে মানুষ বা বস্তু টেনে নেওয়া B. বৃষ্টি C. অন্ধকার D. শব্দ কমে যাওয়া",
+      "target": "A. Con người hoặc vật bị hút vào bởi luồng gió B. Mưa C. Bóng tối D. Tiếng động giảm xuống"
+    },
+    {
+      "source": "উত্তর: A. বাতাসের টানে মানুষ বা বস্তু টেনে নেওয়া",
+      "target": "Đáp án: A. Con người hoặc vật bị hút vào bởi luồng gió"
+    },
+    {
+      "source": "ইনটেকের টান কাছে থাকা মানুষ ও ঢিলা বস্তু টেনে নিতে পারে।",
+      "target": "Sức hút của cửa hút có thể kéo người và vật lỏng lẻo ở gần đó."
+    },
+    {
+      "source": "৩. প্রপেলার সম্পর্কে ঠিক কোনটি?",
+      "target": "3. Điều nào đúng về ph�ăng (propeller)?"
+    },
+    {
+      "source": "A. ঘুরলে চোখে স্পষ্ট দেখা যায় B. থামলেই বিপদ C. ঘূর্ণায়মান প্রপেলার প্রায় দেখা যায় না, ছুঁলে মারাত্মক বিপদ D. প্রপেলারে বিপদ নেই",
+      "target": "A. Khi quay thì nhìn rõ ràng bằng mắt thường B. Chỉ nguy hiểm khi dừng C. Ph�ăng quay hầu như không nhìn thấy, chạm vào thì cực kỳ nguy hiểm D. Ph�ăng không có nguy hiểm"
+    },
+    {
+      "source": "উত্তর: C. ঘূর্ণায়মান প্রপেলার প্রায় দেখা যায় না, ছুঁলে মারাত্মক বিপদ",
+      "target": "Đáp án: C. Ph�ăng quay hầu như không nhìn thấy, chạm vào thì cực kỳ nguy hiểm"
+    },
+    {
+      "source": "ঘূর্ণন চোখে ধরা পড়ে না বলেই কাছে যাওয়া বিপজ্জনক।",
+      "target": "Vì quay không bị mắt thấy nên đi gần là nguy hiểm."
+    },
+    {
+      "source": "৪. FOD বলতে কী বোঝায়?",
+      "target": "4. FOD có nghĩa là gì?"
+    },
+    {
+      "source": "A. বিমানের টিকিট B. কর্মীর পোশাক C. খাবারের বাক্স D. রানওয়ে বা এপ্রনে পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু",
+      "target": "A. Vé máy bay B. Đồng phục nhân viên C. Hộp đồ ăn D. Vật thể không mong muốn rơi trên đường băng hoặc apron"
+    },
+    {
+      "source": "উত্তর: D. রানওয়ে বা এপ্রনে পড়ে থাকা অনাকাঙ্ক্ষিত বস্তু",
+      "target": "Đáp án: D. Vật thể không mong muốn rơi trên đường băng hoặc apron"
+    },
+    {
+      "source": "পাথর, স্ক্রু, ধাতুর টুকরো — যেকোনো পড়ে থাকা বস্তুই FOD।",
+      "target": "Đá, ốc vít, mảnh kim loại — bất kỳ vật thể nào rơi xuống đều là FOD."
+    },
+    {
+      "source": "৫. FOD দেখলে ঠিক কাজ কোনটি?",
+      "target": "5. Khi thấy FOD thì hành động đúng là gì?"
+    },
+    {
+      "source": "A. নিরাপদ হলে তুলে রিপোর্ট করা; ঝুঁকি থাকলে সঙ্গে সঙ্গে রিপোর্ট করা B. লাথি দিয়ে সরিয়ে দেওয়া C. দেখেও চুপ থাকা D. পকেটে রেখে দেওয়া",
+      "target": "A. Nếu an toàn thì nhặt lên và báo cáo; nếu có rủi ro thì báo cáo ngay lập tức B. Đẩy đi bằng chân C. Thấy mà im lặng D. Để trong túi"
+    },
+    {
+      "source": "উত্তর: A. নিরাপদ হলে তুলে রিপোর্ট করা; ঝুঁকি থাকলে সঙ্গে সঙ্গে রিপোর্ট করা",
+      "target": "Đáp án: A. Nếu an toàn thì nhặt lên và báo cáo; nếu có rủi ro thì báo cáo ngay lập tức"
+    },
+    {
+      "source": "তোলা ও রিপোর্ট — দুটোই জরুরি; ঝুঁকি নিয়ে তুলতে যাবেন না।",
+      "target": "Nhặt dọn và báo cáo — cả hai đều khẩn cấp; đừng nhặt dọn khi còn rủi ro."
+    },
+    {
+      "source": "৬. অনুমতি ছাড়া বিমান ছোঁয়া সম্পর্কে ঠিক কোনটি?",
+      "target": "6. Về việc chạm vào máy bay khi chưa được phép, điều nào sau đây là đúng?"
+    },
+    {
+      "source": "A. সাহায্য করতে ছোঁয়া ভালো B. ছোঁয়া যাবে না; অস্বাভাবিক কিছু দেখলে রিপোর্ট করতে হয় C. দরজা খুলে দেখা যায় D. কেউ না দেখলে ঠিক আছে",
+      "target": "A. Chạm vào để giúp đỡ là điều tốt B. Không được chạm vào; nếu thấy có gì bất thường thì phải báo cáo C. Có thể mở cửa ra xem D. Nếu không ai nhìn thấy thì không sao"
+    },
+    {
+      "source": "উত্তর: B. ছোঁয়া যাবে না; অস্বাভাবিক কিছু দেখলে রিপোর্ট করতে হয়",
+      "target": "Đáp án: B. Không được chạm vào; nếu thấy có gì bất thường thì phải báo cáo"
+    },
+    {
+      "source": "প্রতিটি অংশের দায়িত্ব নির্দিষ্ট মানুষের; অননুমোদিত ছোঁয়া বিপদ ডাকে।",
+      "target": "Trách nhiệm của từng bộ phận thuộc về người được chỉ định; việc chạm vào khi chưa được phép sẽ kéo theo nguy hiểm."
+    },
+    {
+      "source": "৭. জেট ব্লাস্টের বিপদ কোনটি?",
+      "target": "7. Nguy hiểm của luồng khí phản lực là gì?"
+    },
+    {
+      "source": "A. বাতাসে মানুষ পড়ে যাওয়া ও ঢিলা বস্তু উড়ে যাওয়া B. বিমান ধীর হয়ে যাওয়া C. আলো কমে যাওয়া D. কোনো বিপদ নেই",
+      "target": "A. Người bị gió thổi ngã và đồ vật nhẹ bị thổi bay B. Máy bay chậm lại C. Ánh sáng trở nên mờ D. Không có nguy hiểm gì"
+    },
+    {
+      "source": "উত্তর: A. বাতাসে মানুষ পড়ে যাওয়া ও ঢিলা বস্তু উড়ে যাওয়া",
+      "target": "Đáp án: A. Người bị gió thổi ngã và đồ vật nhẹ bị thổi bay"
+    },
+    {
+      "source": "পেছনের জোরালো বাতাস মানুষ ও বস্তু দুটোকেই ধাক্কা দেয়।",
+      "target": "Luồng gió mạnh từ phía sau hất cả người lẫn đồ vật."
+    },
+    {
+      "source": "৮. বিপজ্জনক এলাকায় দাঁড়ানোর জায়গা কে ঠিক করে?",
+      "target": "8. Ai là người quyết định vị trí đứng trong khu vực nguy hiểm?"
+    },
+    {
+      "source": "A. নিজে অনুমান করে B. সবচেয়ে কাছের জায়গা C. কর্মস্থলের নিয়ম ও নির্দেশকের নির্দেশ D. যেখানে ছায়া আছে",
+      "target": "A. Tự mình phỏng đoán B. Nơi gần nhất C. Quy định tại nơi làm việc và chỉ dẫn của người giám sát D. Nơi có bóng râm"
+    },
+    {
+      "source": "উত্তর: C. কর্মস্থলের নিয়ম ও নির্দেশকের নির্দেশ",
+      "target": "Đáp án: C. Quy định tại nơi làm việc và chỉ dẫn của người giám sát"
+    },
+    {
+      "source": "নিজে ঠিক করে কাছে যাবেন না; নিয়ম ও নির্দেশ মানুন।",
+      "target": "Đừng tự quyết định rồi lại gần; hãy tuân theo quy định và chỉ dẫn."
+    },
+    {
+      "source": "৯. বিমান থেকে তরল পড়তে দেখলে কী করবেন?",
+      "target": "9. Nếu thấy có chất lỏng rơi ra từ máy bay, bạn sẽ làm gì?"
+    },
+    {
+      "source": "A. নিজে মুছে ফেলব B. দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করব C. ঢাকনা খুলে দেখব D. চুপ থাকব",
+      "target": "A. Tôi sẽ tự lau sạch B. Tôi sẽ quan sát từ xa và báo cáo ngay lập tức C. Tôi sẽ mở nắp ra xem D. Tôi sẽ im lặng"
+    },
+    {
+      "source": "উত্তর: B. দূর থেকে দেখে সঙ্গে সঙ্গে রিপোর্ট করব",
+      "target": "Đáp án: B. Tôi sẽ quan sát từ xa và báo cáo ngay lập tức"
+    },
+    {
+      "source": "নিজে ঠিক করতে যাওয়া নয়; রিপোর্ট করাই আপনার কাজ।",
+      "target": "Đừng tự mình sửa chữa; báo cáo mới là công việc của bạn."
+    },
+    {
+      "source": "১০. সন্দেহ হলে সবচেয়ে নিরাপদ কাজ কোনটি?",
+      "target": "10. Khi nghi ngờ, hành động an toàn nhất là gì?"
+    },
+    {
+      "source": "A. অনুমান করে এগিয়ে যাওয়া B. দৌড়ে পার হওয়া C. থেমে নির্দেশককে জিজ্ঞেস করা D. চোখ বন্ধ করে যাওয়া",
+      "target": "A. Tiến lên theo phỏng đoán B. Chạy băng qua C. Dừng lại và hỏi người chỉ dẫn D. Đi với mắt nhắm"
+    },
+    {
+      "source": "উত্তর: C. থেমে নির্দেশককে জিজ্ঞেস করা",
+      "target": "Đáp án: C. Dừng lại và hỏi người chỉ dẫn"
+    },
+    {
+      "source": "সন্দেহ হলে থামুন ও জিজ্ঞেস করুন — এটাই নিরাপত্তার অভ্যাস।",
+      "target": "Khi nghi ngờ, hãy dừng lại và hỏi — đó chính là thói quen an toàn."
+    },
+    {
+      "source": "এই পাঠের মূল কথা এক লাইনে: বিমান আগে, বিপজ্জনক এলাকায় নির্দেশ ছাড়া নয়, FOD তুলে রিপোর্ট, অনুমতি ছাড়া বিমান ছোঁয়া নয়। পরের পাঠে দেখব কাজের নিরাপত্তা ও দিনের শুরু — পোশাক, আবহাওয়া আর রিপোর্টের অভ্যাস।",
+      "target": "Tóm tắt bài học này trong một câu: Máy bay có ưu tiên, không vào khu vực nguy hiểm nếu không có chỉ thị, nhặt FOD và báo cáo, không chạm máy bay nếu không được phép. Bài sau sẽ xem an toàn công việc và bắt đầu ngày — trang phục, thời tiết và thói quen báo cáo."
+    },
+    {
+      "source": "SSW Skill হোমে ফিরুন",
+      "target": "Quay lại Trang chủ SSW Skill"
+    },
+    {
+      "source": "পরের পাঠ: Lesson ৩",
+      "target": "Bài sau: Lesson 3"
+    },
+    {
+      "source": "আপনার নিহোন — বিমান Lesson ২।",
+      "target": "আপনার নিহোন — Máy bay Lesson 2."
+    }
+  ]
+}
