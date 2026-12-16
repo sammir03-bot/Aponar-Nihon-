@@ -1,3 +1,4 @@
+/* SECTION HOME UI (2026-12-16): cache v73 -> v74 — shared section-home-ui.css on all hubs. */
 /* SSW AVIATION + DRIVING MOCK (2026-12-16): cache v72 -> v73. */
 /* JFT LESSONS 46-54 (2026-12-15): cache names bumped v64 -> v65 — JFT-Basic
    Elementary 2 final batch, 54 lessons complete (14 languages). */
@@ -45,8 +46,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v73";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v73";
+const STATIC_CACHE = "aponar-nihon-static-v74";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v74";
 
 const STATIC_ASSETS = [
   "/",
@@ -54,6 +55,7 @@ const STATIC_ASSETS = [
   "/manifest.json",
   "/logo.png",
   "/assets/css/app-shell.css?v=20260829",
+  "/assets/css/section-home-ui.css?v=20261216.1",
   "/assets/css/tutor-pro.css?v=20260829",
   "/assets/js/app-shell.js?v=20261214",
   "/assets/js/tutor-pro.js?v=20260831.2",

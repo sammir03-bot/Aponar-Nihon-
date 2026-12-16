@@ -1,0 +1,159 @@
+/* Aponar Nihon — shared section-home UI layer (2026-12-16).
+   One family with the N3 Kyoto home (paper, deep green ink, coral) and the
+   new main home (light wash, purple primary, pastel tiles, sakura).
+   Loaded LAST on section hub pages only; body.section-home-ui scopes every
+   rule so lesson interiors and tools keep their own logic/layout. */
+body.section-home-ui{
+  --shu-ink:#1c2440; --shu-muted:#5b6378; --shu-line:#e3e6f0;
+  --shu-paper:#fbfaf6; --shu-wash:#f6f5fb; --shu-purple:#5144b8;
+  --shu-green:#196247; --shu-coral:#f26a50; --shu-pink:#f7c8d8;
+  --shu-accent:var(--shu-purple); --shu-accent-soft:#efeffc;
+  --shu-radius:20px; --shu-shadow:0 6px 22px rgba(38,44,92,.07);
+  /* Re-token the older systems instead of fighting every rule. */
+  --lh-bg:var(--shu-wash); --lh-panel:#ffffff; --lh-panel-strong:#ffffff;
+  --lh-line:var(--shu-line); --lh-text:var(--shu-ink); --lh-muted:var(--shu-muted);
+  --lh-accent:var(--shu-accent); --lh-accent-2:#e88bb0; --lh-glow:rgba(81,68,184,.14);
+  --app-primary:var(--shu-purple); --app-primary-strong:#3f3496;
+  --app-primary-soft:var(--shu-accent-soft); --app-ink:var(--shu-ink);
+  --app-muted:var(--shu-muted); --app-line:var(--shu-line);
+  --app-canvas:var(--shu-wash); --app-surface:#fff; --app-surface-soft:#fbfbfd;
+  --an-card-bg:#ffffff; --an-card-bg-2:#fbfbfd; --an-card-line:var(--shu-line);
+  --an-card-hot:var(--shu-purple); --an-card-text:var(--shu-ink);
+  --an-card-muted:var(--shu-muted); --an-card-radius:var(--shu-radius);
+  --an-inner-panel:#ffffff; --an-inner-panel-2:#fbfbfd;
+  background:
+    radial-gradient(560px 300px at 88% -60px, rgba(247,200,216,.38), transparent 65%),
+    radial-gradient(520px 320px at -8% 120px, rgba(190,214,196,.34), transparent 65%),
+    linear-gradient(180deg,#fdf9f4 0,var(--shu-wash) 340px,var(--shu-wash) 100%);
+  color:var(--shu-ink);
+  font-family:'Noto Sans Bengali','Noto Sans JP',system-ui,sans-serif;
+}
+body.section-home-ui[data-shu-group="programme"]{--shu-accent:var(--shu-green);--shu-accent-soft:#e9f3ec;--lh-accent:var(--shu-green)}
+body.section-home-ui[data-shu-group="life"]{--shu-accent:#d6543a;--shu-accent-soft:#fdeee9;--lh-accent:#d6543a}
+body.section-home-ui[data-shu-group="tools"]{--shu-accent:#2563a8;--shu-accent-soft:#e9f1fa;--lh-accent:#2563a8}
+/* faint sakura petals, CSS only, never behind text contrast */
+body.section-home-ui::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='%23f2a9c4' fill-opacity='.16'%3E%3Cpath d='M30 22c6-8 18-6 20 3-7 6-18 5-20-3z'/%3E%3Cpath d='M128 96c7-7 18-4 19 5-8 5-18 3-19-5z'/%3E%3Cpath d='M66 148c5-8 17-7 20 1-6 7-17 7-20-1z'/%3E%3C/g%3E%3C/svg%3E");
+}
+body.section-home-ui>*{position:relative;z-index:1}
+body.section-home-ui :where(h1,h2,h3){color:var(--shu-ink);letter-spacing:-.02em}
+body.section-home-ui :where(a,button,input,select,textarea):focus-visible{outline:3px solid #9a92e0;outline-offset:2px}
+body.section-home-ui ::selection{background:#ddd8f7}
+
+/* ---- shared header / nav shell ---- */
+body.section-home-ui :where(.lh-topbar,.app-topbar,.site-nav,.study-bar,.tutor-topbar,.topbar){
+  background:rgba(255,255,255,.94);border-bottom:1px solid var(--shu-line);
+  box-shadow:0 2px 14px rgba(38,44,92,.05);color:var(--shu-ink);
+}
+body.section-home-ui :where(.brand,.app-brand,.lh-brand,.study-brand,.tutor-brand-group){color:var(--shu-ink)}
+body.section-home-ui :where(.brand,.app-brand,.lh-brand) img{border-radius:12px}
+body.section-home-ui :where(.nav-link,.lh-icon-button,.app-back-button,.study-back,.home){
+  min-height:44px;border-radius:999px;color:var(--shu-ink);
+}
+body.section-home-ui :where(.nav-link:hover,.lh-icon-button:hover){background:var(--shu-accent-soft)}
+
+/* ---- hero family: Kyoto dusk gradient, white copy ---- */
+body.section-home-ui :where(.hero,.lh-hero,.hub-hero,.study-hero,.tutor-hero,.page-hero){
+  border-radius:28px;border:1px solid rgba(255,255,255,.35);
+  background:
+    radial-gradient(420px 220px at 86% 0%,rgba(247,200,216,.75),transparent 60%),
+    linear-gradient(118deg,#232a5e 0%,#5144b8 46%,#196247 115%);
+  color:#fff;box-shadow:0 14px 34px rgba(38,44,92,.18);
+}
+body.section-home-ui :where(.hero,.lh-hero,.hub-hero,.study-hero,.tutor-hero,.page-hero) :where(h1,h2,h3,p,small,span,li){color:#fff}
+body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow,.badge,.chip){
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;
+}
+body.section-home-ui .lh-ambient,body.section-home-ui .bg,body.section-home-ui .gridbg{display:none}
+
+/* ---- cards / tiles ---- */
+body.section-home-ui :where(.card,.lh-resource-card,.lh-roadmap-card,.lh-progress-card,.lh-coach-card,
+  .lesson-card,.hub-resource-card,.app-card,.tool-card,.section-card,.book-card,.news-card,
+  .an-section-overview,.panel,.stat,.lh-stat,.notice,.tablewrap){
+  background:#fff;border:1px solid var(--shu-line);border-radius:var(--shu-radius);
+  box-shadow:var(--shu-shadow);color:var(--shu-ink);
+}
+body.section-home-ui :where(.card,.lesson-card,.hub-resource-card,.lh-resource-card,.lh-quick-link,.lesson-row){
+  transition:transform .15s ease,border-color .15s ease;
+}
+body.section-home-ui :where(a.card,a.lesson-card,a.hub-resource-card,.lh-quick-link,a.lesson-row):hover{
+  transform:translateY(-2px);border-color:#c9c2ee;
+}
+body.section-home-ui :where(.lh-resource-icon,.hub-resource-icon,.app-tool-icon){
+  border-radius:16px;background:var(--shu-accent-soft);color:var(--shu-accent);
+}
+body.section-home-ui :where(.lh-section-head,.section-head) h2{font-size:clamp(1.15rem,4.6vw,1.5rem)}
+body.section-home-ui :where(.eyebrow,.lh-eyebrow,.lh-card-kicker){color:var(--shu-accent);font-weight:800}
+body.section-home-ui :where(.sub,.small,.lh-card-status,.muted){color:var(--shu-muted)}
+
+/* ---- buttons / inputs / chips ---- */
+body.section-home-ui :where(.btn,.lh-button,.primary,button.primary,.cta){
+  background:var(--shu-accent);color:#fff;border:0;border-radius:999px;
+  min-height:44px;font-weight:800;box-shadow:0 6px 16px rgba(81,68,184,.22);
+}
+body.section-home-ui :where(.btn.secondary,.lh-button.secondary,.chip,.badge){
+  background:var(--shu-accent-soft);color:var(--shu-accent);border:1px solid var(--shu-line);
+  border-radius:999px;box-shadow:none;
+}
+body.section-home-ui :where(input,select,textarea){
+  border:1px solid var(--shu-line);border-radius:14px;background:#fff;color:var(--shu-ink);
+}
+body.section-home-ui :where(input,select,textarea):focus{border-color:var(--shu-accent);outline:3px solid rgba(81,68,184,.16)}
+
+/* ---- learning-hub dark remnants -> light ---- */
+body.section-home-ui.learning-hub-page{color:var(--shu-ink)}
+body.section-home-ui :where(.lh-plan,.lh-checklist,.lh-practice-layout,.lh-level-launch){
+  background:#fff;border:1px solid var(--shu-line);border-radius:var(--shu-radius);box-shadow:var(--shu-shadow);color:var(--shu-ink);
+}
+body.section-home-ui :where(.lh-quick-link){background:#fff;border:1px solid var(--shu-line);border-radius:18px;color:var(--shu-ink)}
+body.section-home-ui .lh-level-orb{background:linear-gradient(140deg,var(--shu-purple),#e88bb0);color:#fff}
+body.section-home-ui :where(.lh-footer,.lh-footer-links){color:var(--shu-muted)}
+
+/* ---- inner-section overview (was near-black) ---- */
+body.section-home-ui .an-section-overview{color:var(--shu-ink)}
+body.section-home-ui .an-section-overview :where(h2,h3){color:var(--shu-ink)}
+body.section-home-ui .an-section-overview-kicker{color:var(--shu-accent)}
+
+/* ---- bottom dock family ---- */
+body.section-home-ui :where(.app-dock,.bottom-nav,.learning-hub-dock){
+  background:rgba(255,255,255,.96);border:1px solid var(--shu-line);
+  border-radius:22px;box-shadow:0 12px 30px rgba(38,44,92,.14);
+}
+body.section-home-ui :where(.app-dock-link){color:var(--shu-muted);min-height:44px}
+body.section-home-ui :where(.app-dock-link.active,.app-dock-link[aria-current="page"]){color:var(--shu-purple);font-weight:800}
+
+@media (max-width:680px){
+  body.section-home-ui :where(.hero,.lh-hero,.hub-hero,.study-hero,.tutor-hero){border-radius:22px}
+  body.section-home-ui :where(.card,.lh-resource-card,.lesson-card,.hub-resource-card){border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  body.section-home-ui :where(.card,.lesson-card,.hub-resource-card,.lh-quick-link){transition:none}
+}
+
+/* Build-injected sheets (pro-core, bottom-navigation) load after this file,
+   so the shared shell wins explicitly on the surfaces users see first. */
+body.section-home-ui :where(.lh-topbar,.app-topbar,.site-nav,.study-bar,.tutor-topbar,.topbar){
+  background:rgba(255,255,255,.96)!important;color:var(--shu-ink)!important;
+}
+body.section-home-ui :where(.lh-hero,.hero,.hub-hero,.study-hero,.tutor-hero,.page-hero){
+  background:
+    radial-gradient(420px 220px at 86% 0%,rgba(247,200,216,.75),transparent 60%),
+    linear-gradient(118deg,#232a5e 0%,#5144b8 46%,#196247 115%)!important;
+  color:#fff!important;
+}
+body.section-home-ui :where(.lh-hero,.hero) :where(.eyebrow,.lh-eyebrow,.badge,.chip){
+  background:rgba(255,255,255,.16)!important;color:#fff!important;
+}
+body.section-home-ui :where(.nav-link,.nav-actions a,.lh-top-actions button,.lh-icon-button){
+  background:var(--shu-accent-soft)!important;color:var(--shu-ink)!important;
+}
+body.section-home-ui :where(.stat,.lh-stat) :where(b,strong){color:var(--shu-accent)!important}
+body.section-home-ui :where(.stat,.lh-stat) :where(span,small,p){color:var(--shu-muted)!important}
+body.section-home-ui :where(.app-dock,.bottom-nav,.learning-hub-dock,.lh-dock){
+  background:rgba(255,255,255,.97)!important;color:var(--shu-ink)!important;
+}
+body.section-home-ui :where(.app-dock-link,.bottom-nav a){color:var(--shu-muted)!important}
+body.section-home-ui :where(.app-dock-link.active,.bottom-nav a.active){color:var(--shu-purple)!important}
+body.section-home-ui :where(.an-bottom-nav,.app-dock-wrap){background:transparent!important}
+body.section-home-ui .app-dock.an-bottom-nav{background:rgba(255,255,255,.97)!important;border:1px solid var(--shu-line)!important;box-shadow:0 12px 30px rgba(38,44,92,.14)!important}
