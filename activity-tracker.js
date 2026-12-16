@@ -46,6 +46,7 @@
   }
 
   function applyHomeCardLanguage(){
+    if(document.body?.hasAttribute("data-home-directory"))return;
     if(!document.body||document.body.dataset.page!=='home')return;
     const lang=window.AponarI18n&&typeof window.AponarI18n.getLanguage==='function'?window.AponarI18n.getLanguage():(document.documentElement.lang||'bn');
     if(lang!=='bn')return;
@@ -62,6 +63,7 @@
   }
 
   function mountRevisionCards(){
+    if(document.body?.hasAttribute("data-home-directory"))return;
     if(!document.body||document.body.dataset.page!=='home')return;
     const grid=document.querySelector('.app-tools-grid');
     if(!grid)return;
