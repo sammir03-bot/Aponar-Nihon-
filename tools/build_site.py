@@ -117,8 +117,11 @@ def rewrite_production_origin(destination: Path) -> tuple[int, int, int]:
 # sign-in flow is never interrupted.
 FIRST_PAINT_CSS = (
     "<style id=\"an-first-paint-css\">"
+    # Once the toolbar opens, the guide controls visibility with chapter.hidden.
+    # A first-paint hint must never override a later chapter selection.
     + "".join(
-        f'html[data-an-chapter="{n}"] [data-study-chapter]:not([data-study-chapter="{n}"])'
+        f'html[data-an-chapter="{n}"] #study-toolbar[hidden] ~ #study-content '
+        f'[data-study-chapter]:not([data-study-chapter="{n}"])'
         "{display:none!important}"
         for n in range(8)
     )
@@ -140,10 +143,10 @@ def first_paint_head(page_name: str) -> str:
     else:
         default_theme = "''"
     quartet = "quartet-study-guide" in page_name
+    chapter_key = "quartet2StudyLastV1" if "n2-quartet-study-guide" in page_name else "quartetStudyLastV1"
     chapter_js = (
         "var m=/^#guide-([0-7])/.exec(location.hash),"
-        "s=m?m[1]:((localStorage.getItem('quartetStudyLastV1')||"
-        "localStorage.getItem('quartet2StudyLastV1')||'').match(/#guide-([0-7])/)||[])[1];"
+        f"s=m?m[1]:((localStorage.getItem('{chapter_key}')||'').match(/#guide-([0-7])/)||[])[1];"
         "d.dataset.anChapter=s||'0';"
         if quartet
         else ""

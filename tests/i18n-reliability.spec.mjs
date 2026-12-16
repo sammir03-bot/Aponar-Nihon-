@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-const locales = ['bn', 'en', 'ja', 'vi', 'ne', 'hi', 'ur', 'my', 'zh', 'si', 'fil'];
+const locales = ['bn', 'en', 'ja', 'vi', 'ne', 'hi', 'ur', 'my', 'zh', 'si', 'id', 'ml', 'ar', 'fil'];
 const fixturePath = '/i18n-reliability-fixture.html';
 const defaultMarkup = `<h1 id="ui">CV Builder</h1><p id="copy">মূল লেখা</p>
   <textarea id="notes" placeholder="এখানে লিখুন">নিজের ব্যক্তিগত তথ্য</textarea>
@@ -32,7 +32,7 @@ function response(body) {
   })) };
 }
 
-test('all eleven language choices survive navigation and reload', async ({ page }) => {
+test('all fourteen language choices survive navigation and reload', async ({ page }) => {
   test.setTimeout(90_000);
   await page.goto('/');
   for (const language of locales) {
@@ -40,7 +40,7 @@ test('all eleven language choices survive navigation and reload', async ({ page 
     await page.locator(`[data-language-option="${language}"]`).click();
     await expect(page.locator('html')).toHaveAttribute('lang', language);
     await expect(page.locator('#aponarLanguageButton [data-language-code]')).toHaveText(language.toUpperCase());
-    await expect(page.locator('.app-tool > b')).toHaveCount(23);
+    await expect(page.locator('.app-tool > b')).toHaveCount(33);
     await expect.poll(() => page.locator('.app-tool > b').evaluateAll(labels => labels.every(label =>
       label.textContent.trim() && getComputedStyle(label).opacity === '1' && getComputedStyle(label).visibility === 'visible'
     ))).toBe(true);
@@ -48,7 +48,7 @@ test('all eleven language choices survive navigation and reload', async ({ page 
     if (language === 'si') await expect(page.locator('.app-tool[href="/ebook-library.html"] > b')).toHaveText('විද්‍යුත් පොත්');
     await page.goto('/privacy-policy.html');
     await expect(page.locator('html')).toHaveAttribute('lang', language);
-    await expect(page.locator('html')).toHaveAttribute('dir', language === 'ur' ? 'rtl' : 'ltr');
+    await expect(page.locator('html')).toHaveAttribute('dir', ['ur', 'ar'].includes(language) ? 'rtl' : 'ltr');
     await page.goto('/');
     await expect(page.locator('#aponarLanguageButton [data-language-code]')).toHaveText(language.toUpperCase());
   }

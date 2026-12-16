@@ -70,6 +70,7 @@
   }
 
   function ensureHalalAssets() {
+    if (document.body.hasAttribute("data-home-directory")) return;
     if (document.querySelector('link[data-halal-nav-style]')) return;
     var link = document.createElement("link");
     link.rel = "stylesheet";
@@ -79,6 +80,7 @@
   }
 
   function upgradeHalalNavigation() {
+    if (document.body.hasAttribute("data-home-directory")) return;
     var dock = document.querySelector(".app-dock");
     if (!dock) return;
 
@@ -123,6 +125,7 @@
   }
 
   function ensureHalalScannerEntry() {
+    if (document.body.hasAttribute("data-home-directory")) return;
     if (document.body.dataset.page !== "home") return;
     var grid = document.querySelector(".app-tools-grid");
     if (!grid) return;
@@ -193,6 +196,7 @@
       input.lang = window.AponarI18n ? window.AponarI18n.getLanguage() : "bn";
     }
 
+    if (document.body.hasAttribute("data-home-directory")) { setupGreeting(); return; }
     setCard("/n5.html", null, "home.n5.note");
     setCard("/n4.html", null, "home.n4.note");
     setCard("/n3.html", null, "home.n3.note");

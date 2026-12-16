@@ -26,11 +26,11 @@ test('Bangla is default and language choice persists', async ({ page }) => {
   await expect(page.locator('#all-sections-title')).toHaveText('All important sections');
 });
 
-test('language picker exposes all eleven native languages with flags', async ({ page }) => {
+test('language picker exposes all fourteen native languages with flags', async ({ page }) => {
   await page.goto('/');
   await page.locator(languageButton).click();
 
-  await expect(page.locator('[data-language-option]')).toHaveCount(11);
+  await expect(page.locator('[data-language-option]')).toHaveCount(14);
   await expect(page.locator('[data-language-option="si"]')).toContainText('සිංහල');
   await expect(page.locator('[data-language-option="si"] .aponar-language-flag')).toHaveText('🇱🇰');
   await expect(page.locator('[data-language-option="fil"]')).toContainText('Filipino');
@@ -61,7 +61,7 @@ test('legacy profile language labels normalize to locale codes', async ({ page }
       value: select.value
     };
   });
-  expect(profileLanguage).toEqual({ hidden: true, count: 11, value: 'vi' });
+  expect(profileLanguage).toEqual({ hidden: true, count: 14, value: 'vi' });
   await expect.poll(() => page.evaluate(() => localStorage.getItem('aponarNihonLanguage'))).toBe('vi');
 });
 
