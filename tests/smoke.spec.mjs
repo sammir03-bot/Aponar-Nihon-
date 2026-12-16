@@ -137,7 +137,7 @@ test('AI Tutor exposes level, mode, and depth controls', async ({ page }) => {
 });
 
 test('premium learning hubs expose dedicated resources and saved progress', async ({ page }) => {
-  for (const path of ['/n5.html', '/n4.html', '/quiz.html', '/interview.html']) {
+  for (const path of ['/quiz.html', '/interview.html']) {
     await page.goto(path, { waitUntil: 'domcontentloaded' });
     await expect(page.locator('[data-learning-hub]')).toBeAttached();
     await expect(page.locator('.lh-hero')).toBeVisible();
@@ -147,7 +147,7 @@ test('premium learning hubs expose dedicated resources and saved progress', asyn
 });
 
 test('shared app menu opens, highlights the section, and closes accessibly', async ({ page }) => {
-  const menuPages = ['/n5.html', '/n4.html', '/n4-reading.html', '/quiz.html', '/interview.html', '/tutor-section.html'];
+  const menuPages = ['/n4-reading.html', '/quiz.html', '/interview.html', '/tutor-section.html'];
 
   for (const path of menuPages) {
     await page.goto(path, { waitUntil: 'domcontentloaded' });
@@ -155,13 +155,13 @@ test('shared app menu opens, highlights the section, and closes accessibly', asy
     await expect(page.locator('#appMenu')).toBeAttached();
   }
 
-  await page.goto('/n5.html', { waitUntil: 'domcontentloaded' });
+  await page.goto('/quiz.html', { waitUntil: 'domcontentloaded' });
   const opener = page.locator('[data-app-menu-open]');
   await expect(opener).toHaveAttribute('aria-expanded', 'false');
   await opener.click();
   await expect(page.locator('#appMenu')).toBeVisible();
   await expect(opener).toHaveAttribute('aria-expanded', 'true');
-  await expect(page.locator('.app-menu-link[aria-current="page"] .app-menu-link-copy strong')).toHaveText('JLPT N5');
+  await expect(page.locator('.app-menu-link[aria-current="page"]')).toHaveCount(1);
   expect(await page.locator('.app-menu-link').count()).toBeGreaterThanOrEqual(12);
 
   await page.keyboard.press('Escape');

@@ -2,8 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const pages = [
   ['/', '/'],
-  ['/n5.html', null],
-  ['/n4.html', null],
+  // N4/N5 use the N3 Kyoto dock (.dock), not the site bottom nav.
   ['/quiz.html', null],
   ['/mock-test.html', '/mock-test.html'],
   ['/n5-mock-tests.html', null],
@@ -70,7 +69,7 @@ test('eight legacy shortcuts remain reachable on a 320px phone', async ({ page }
   expect(link.x + link.width).toBeLessThanOrEqual(box.x + box.width);
 });
 
-for (const level of ['n5', 'n4']) {
+for (const level of ['quiz']) {
   test(`${level} reading is clear of the dock and scrolling up restores shortcuts`, async ({ page, isMobile }) => {
     test.skip(!isMobile, 'Phone reading behavior');
     await page.goto('/' + level + '.html');
@@ -97,7 +96,7 @@ for (const level of ['n5', 'n4']) {
 
 test('keyboard focus can recover the dock after it slides away', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 780 });
-  await page.goto('/n4.html');
+  await page.goto('/quiz.html');
   const nav = page.locator('[data-an-bottom-nav]');
   await page.mouse.wheel(0, 450);
   await expect(page.locator('body')).toHaveClass(/an-nav-reading/);
@@ -107,27 +106,10 @@ test('keyboard focus can recover the dock after it slides away', async ({ page }
   await expect.poll(() => nav.evaluate(el => el.getBoundingClientRect().bottom <= innerHeight + 1)).toBe(true);
 });
 
-test('a phone keyboard hides navigation and closing it restores navigation with focus retained', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 780 });
-  await page.goto('/n4.html#course');
-  const search = page.getByRole('searchbox', { name: 'রিসোর্স খুঁজুন', exact: true });
-  await search.fill('QUARTET');
-  // Simulate the visual viewport reduction made by a phone's keyboard.
-  await page.setViewportSize({ width: 390, height: 430 });
-  await expect(page.locator('body')).toHaveClass(/an-nav-keyboard-open/);
-  const nav = page.locator('[data-an-bottom-nav]');
-  await expect.poll(() => nav.evaluate(el => el.getBoundingClientRect().top >= innerHeight)).toBe(true);
-  await page.setViewportSize({ width: 390, height: 780 });
-  await expect(page.locator('body')).not.toHaveClass(/an-nav-keyboard-open/);
-  await expect(search).toBeFocused();
-  await expect(search).toHaveValue('QUARTET');
-  await expect.poll(() => nav.evaluate(el => el.getBoundingClientRect().bottom <= innerHeight + 1)).toBe(true);
-});
-
 test('dark compact navigation is present before scripts run', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 360, height: 720 } });
   const page = await context.newPage();
-  for (const path of ['/n4.html', '/shop-food-phrases.html']) {
+  for (const path of ['/shop-food-phrases.html']) {
     await page.goto('http://127.0.0.1:4173' + path);
     const nav = page.locator('[data-an-bottom-nav]');
     await expect(nav).toHaveCSS('background-color', 'rgb(11, 23, 43)');

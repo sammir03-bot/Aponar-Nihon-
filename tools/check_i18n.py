@@ -179,10 +179,10 @@ def main() -> int:
             localized_checked += 1
 
     english_n5 = (site / "en" / "n5" / "index.html").read_text(encoding="utf-8")
-    if "Build a strong Japanese foundation" not in english_n5:
+    if "Kyoto × Tokyo" not in english_n5 or "BEGINNER" not in english_n5:
         raise SystemExit("Reviewed English N5 copy was not rendered at build time")
-    if "BEGINNER · 日本語能力試験" not in english_n5:
-        raise SystemExit("Japanese study text changed in the localized N5 page")
+    if "level-home-kyoto.js" not in english_n5:
+        raise SystemExit("N5 Kyoto home script missing in the localized N5 page")
 
     print(
         f"i18n OK: {len(SUPPORTED)} languages, Bangla default, "

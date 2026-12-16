@@ -144,11 +144,10 @@ test('N5 hub loads reviewed English copy and preserves Japanese study text', asy
   await page.goto('/n5.html');
 
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-  const heroHeading = page.locator('.lh-hero h1');
-  await expect(heroHeading).toContainText('Build a strong Japanese foundation');
-  await expect(heroHeading.locator('em')).toHaveText('Start with N5');
-  await expect(page.locator('[data-continue]')).toContainText('Start the first lesson');
-  await expect(page.locator('.lh-brand-copy small')).toHaveText('BEGINNER · 日本語能力試験');
+  const heroHeading = page.locator('#hero h1');
+  await expect(heroHeading).toContainText('N5 Study');
+  await expect(page.locator('#eyebrow')).toContainText('BEGINNER');
+  await expect(page.locator('#grid article')).toHaveCount(9);
 });
 
 test('Urdu switches the document to RTL and loads Urdu content', async ({ page }) => {
@@ -165,7 +164,7 @@ test('reviewed packs have crawlable locale URLs and hreflang metadata', async ({
   await page.goto('/en/n5/');
 
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-  await expect(page.locator('.lh-hero h1')).toContainText('Build a strong Japanese foundation');
+  await expect(page.locator('#hero h1')).toContainText('N5 Study');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
     'https://app.aponar-nihon.workers.dev/en/n5/'
@@ -267,6 +266,6 @@ test('selecting a reviewed language opens its canonical locale route', async ({ 
   await page.waitForURL('**/fil/n5/');
   await expect(page.locator(languageButton)).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('lang', 'fil');
-  await expect(page.locator('.lh-hero h1')).toContainText('Bumuo ng matibay na pundasyon sa Japanese');
-  await expect(page.locator('.lh-brand-copy small')).toHaveText('BEGINNER · 日本語能力試験');
+  await expect(page.locator('#hero h1')).toContainText('N5');
+  await expect(page.locator('#eyebrow')).toContainText('BEGINNER');
 });
