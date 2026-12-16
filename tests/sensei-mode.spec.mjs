@@ -303,7 +303,10 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
     onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
   });
   await page.goto('/');
-  await page.getByRole('link', { name: /Sensei Hub/ }).click();
+  // The home directory uses a section heading and a localized Dashboard link.
+  const hub = page.locator('.home-group--sensei');
+  await expect(hub.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
+  await hub.getByRole('link', { name: 'ড্যাশবোর্ড' }).click();
   await expect(page).toHaveURL(/\/sensei-hub\.html$/);
   await expect(page.getByRole('heading', { name: 'Sensei Hub' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
@@ -316,6 +319,16 @@ test('Sensei Hub links to the teacher shell and gates direct student visits', as
   await expectHome(page, 'student');
 });
 
+
+test('teacher profile shortcut opens the authenticated Sensei Hub', async ({ page }) => {
+  await useAccount(page, {
+    onboarding_language_selected: true, onboarding_completed: true, preferred_language: 'bn', active_mode: 'teacher'
+  });
+  await page.goto('/profile.html');
+  await page.locator('#senseiTeacherHero').getByRole('link', { name: 'Sensei Hub' }).click();
+  await expect(page).toHaveURL(/\/sensei-hub\.html$/);
+  await expect(page.getByRole('heading', { name: 'আমার কুইজ' })).toBeVisible();
+});
 
 test('teacher profile reads and saves teacher fields without changing the student profile', async ({ page }) => {
   const student = { full_name: 'Amina Rahman', school: 'Student school', bio: 'Student bio', avatar_url: '/logo.png' };
