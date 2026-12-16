@@ -3,7 +3,7 @@
   "targetLanguage": "si",
   "page": "driving-lesson-09",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (851 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (370 strings), NVIDIA NIM z-ai/glm-5.3-flash (5 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (133 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (44 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -595,8 +595,12 @@
       "target": "මෙම නියම් හතරක්වලට කිසිවක් ඇති නොවේ।"
     },
     {
-      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
-      "target": "මෙම පාඨයේ ප්‍රධාන කථාව පෙළෙහි එක් රේඛාවකින්: මුදුවක් සහ crosswalk සිය මීටර 5 තුළ සහ bus stop සිය මීටර 10 තුළ නොනවන්න, දුම්රිය පාරවලින් නවන්න-බලන්න-සිදුන්න, expressway-ද අවම 50, අනතුරේ පොලිස් 110 සහ අස්බුලන්ස් 119, සහ මත් පාන් ගෙන ධාවනය කිරීම කවදාවත් නොවේ. මෙම කොටසේ mock ප්‍රතිඵල සහ වැඩි පාඨ දැනටමත් සාකච්ඡා වන අතර — සාකච්ඡා වුවහොත් Driving හෝම් සිටම ලැබෙනවා, වර්තමානයේ පෙර පාඨ නැවත කියවන්න සහ අභ්‍යාස කර ගන්න।"
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। পরের ধাপ: এই সেকশনের Mock টেস্ট তৈরি — পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল (○×) প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ। ৯টি পাঠ শেষ হলে সময় ধরে mock দিয়ে নিজের স্কোর যাচাই করুন; আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে।",
+      "target": "මෙම පාඨයේ ප්‍රධාන කථාව පෙළ එකකින්: මුර හා crosswalk හැක්කු 5 මීටර් හා bus stop හැක්කු 10 මීටර් අතර සිටින්න එපා, දුම්රිය සංගමයේ සිටින්-බලන්-අහන්, expressway-එහි අවම 50, අනතුරුවලට පොලිස් 110 හා රෝගී වාහන 119, සහ මත් පාවිච්චි කර රථ ධාවනය කිරීම කවදාවත් නොවේ. ඊළඟ පියවර: මෙම කොටසේ Mock ටෙස්ට් සාදන්න — විභාග ආකෘතියේ 50 ක් හොඳ-හොඳද (○×) ප්‍රශ්න, පිළිතුරු හා බෙංගාලි විස්තර සමඟ. 9 ක් පාඨ අවසන් වූ පසු වේලාව ගණනය කර mock එකක් දී ඔබේ ස්කෝරය පරීක්ෂා කරන්න; වැඩි ගැඹුරු අභ්‍යාස පාඨ දැනටමත් සාදන්නවා."
+    },
+    {
+      "source": "পরের ধাপ: Mock টেস্ট দিন",
+      "target": "ඊලඟ පියවර: Mock පරීක්ෂණය කරන්න"
     },
     {
       "source": "Driving হোমে ফিরুন",

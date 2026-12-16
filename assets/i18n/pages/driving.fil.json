@@ -3,7 +3,7 @@
   "targetLanguage": "fil",
   "page": "driving",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (821 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (385 strings), NVIDIA NIM z-ai/glm-5.3-flash (20 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (101 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (76 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -203,12 +203,24 @@
       "target": "Lesson 9 — Parking, Railway Crossing, Expressway at Emergency"
     },
     {
-      "source": "আরও যা তৈরি হচ্ছে",
-      "target": "Iba pang Ginagawa"
+      "source": "আরও অনুশীলন",
+      "target": "Higit pang pagsasanay"
     },
     {
-      "source": "নিচের বিষয়গুলো এখনো তৈরি হচ্ছে — তৈরি না হওয়া পাঠে কোনো ভুয়া লিংক দেওয়া হয়নি। তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
-      "target": "Ang mga paksa sa ibaba ay kasalukuyang ginagawa — walang link na ibinigay para sa mga araling hindi pa tapos. Kapag tapos na, makukuha mo ang link mula sa pahinang ito."
+      "source": "Mock টেস্ট তৈরি — নিচে লিংক দেওয়া আছে। আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে, সেটিতে কোনো ভুয়া লিংক দেওয়া হয়নি; তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
+      "target": "Mock test na ginawa — link ibinigay sa ibaba. Ang lession para sa mas malalim na pagsasanay ay kasalukuyang ginagawa, walang link doon na ibinigay; kapag tapos na, makukuha mo ang link mula sa page na ito."
+    },
+    {
+      "source": "Mock পরীক্ষা — ৫০টি ঠিক-ভুল প্রশ্ন",
+      "target": "Mock eksamen — 50 tamang-maling tanong"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে ○× (সত্য/মিথ্যা) অনুশীলন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — পাঁচ ভাগে ১০টি করে মোট ৫০টি, উত্তর ও বাংলা ব্যাখ্যাসহ। আসল পরীক্ষার হিসাব (৯০ শতাংশে পাস) মাথায় রেখে নিজের স্কোর যাচাই করুন।",
+      "target": "Istruktura ng eksamen ○× (totoo/mali) pagsasanay: sign, signal at bilis, liko at karapatan ng daanan, pedestrian at bisikleta, parking, riles crossing, expressway at emergency — 5 bahagi ng 10 bawat isa kabuuang 50, sagot at paliwanag sa Bengali. Isipin ang tunay na eksamen (90 porsyento para pumasa) at suriin ang iyong score."
+    },
+    {
+      "source": "Mock টেস্ট শুরু করুন",
+      "target": "Simulan ang Mock test"
     },
     {
       "source": "তৈরি হচ্ছে",
@@ -219,16 +231,8 @@
       "target": "Mas Malalim — Detaladong Pagsasanay sa mga Senyas at Patakaran"
     },
     {
-      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Pagkatapos ng 9 na aralin, ginagawa pa ang mga mas malalim na aralin ng pagsasanay ayon sa bawat palatandaan at bawat sitwasyon. Wala pang link sa ngayon."
-    },
-    {
-      "source": "Mock পরীক্ষা — সময় ধরে পূর্ণ অনুশীলন",
-      "target": "Mock na pagsusulit — kumpletong pagsasanay na may oras"
-    },
-    {
-      "source": "আসল পরীক্ষার হিসাব ধরে (প্রশ্নসংখ্যা, সময়, ৯০ শতাংশে পাস) mock অনুশীলন তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Ginagawa pa ang mock na pagsasanay batay sa aktwal na pagsusulit (bilang ng tanong, oras, 90 porsiyento para pumasa). Wala pang link sa ngayon."
+      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। আপাতত Mock টেস্টের ৫০টি প্রশ্ন দিয়েই গভীর অনুশীলন করুন। এই কার্ডে এখনো কোনো লিংক নেই।",
+      "target": "Ang lession para sa mas malalim na pagsasanay ay ginagawa matapos ang 9 na lession, hawak ang mga senyas at situwasyon. Sa ngayon, gumawa ng malalim na pagsasanay gamit ang 50 tanong ng Mock test. Walang link pa sa card na ito."
     },
     {
       "source": "কীভাবে পড়বেন",

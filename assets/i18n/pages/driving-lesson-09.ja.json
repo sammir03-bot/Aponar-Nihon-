@@ -3,7 +3,7 @@
   "targetLanguage": "ja",
   "page": "driving-lesson-09",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (696 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (530 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (177 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -595,8 +595,12 @@
       "target": "この4つのルールに例外はありません。"
     },
     {
-      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
-      "target": "このレッスンの要点まとめ: 交差点や横断歩道から5メートル以内、バス停から10メートル以内は駐停車禁止、踏切では止まって・見て・聞いて確認、高速道路の最低速度は50、事故のときは警察110・救急車119、そして飲酒運転は絶対にしないこと。このセクションの模擬試験や追加レッスンは現在作成中です — 完成したらDrivingのホームからすぐにご利用いただけます。それまでは前のレッスンを読み直して練習問題を復習しておきましょう。"
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। পরের ধাপ: এই সেকশনের Mock টেস্ট তৈরি — পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল (○×) প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ। ৯টি পাঠ শেষ হলে সময় ধরে mock দিয়ে নিজের স্কোর যাচাই করুন; আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে।",
+      "target": "このレッスンの要点をひとことで：曲がり角と横断歩道の5メートル以内、バス停の10メートル以内では停止しない、踏切では「止まれ・見ろ・聞け」、高速道路では最低速度50km/h、事故時は警察110番・救急車119番、飲酒運転は絶対にしない。次のステップ：このセクションのMockテストを作成——試験形式の50問正誤（○×）問題、解答と日本語解説付き。9レッスン修了後、時間を計ってmockで自分のスコアをチェック；より深い演習レッスンは現在制作中。"
+    },
+    {
+      "source": "পরের ধাপ: Mock টেস্ট দিন",
+      "target": "次のステップ：Mockテストを受ける"
     },
     {
       "source": "Driving হোমে ফিরুন",

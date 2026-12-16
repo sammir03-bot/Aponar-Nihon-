@@ -3,7 +3,7 @@
   "targetLanguage": "hi",
   "page": "driving-lesson-09",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (654 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (572 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (103 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (74 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -595,8 +595,12 @@
       "target": "इन चार नियमों में कोई छूट नहीं है।"
     },
     {
-      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। এই সেকশনের mock পরীক্ষা ও আরও পাঠ এখনো তৈরি হচ্ছে — তৈরি হলে Driving হোম থেকেই পাবেন, আপাতত আগের পাঠগুলো আবার পড়ে অনুশীলনীগুলো ঝালিয়ে নিন।",
-      "target": "इस पाठ की मुख्य बात एक लाइन में: मोड़ और क्रॉसवॉक के 5 मीटर और बस स्टॉप के 10 मीटर के अंदर न रुकें, रेलवे क्रॉसिंग पर रुको-देखो-सुनो, एक्सप्रेसवे पर न्यूनतम 50, दुर्घटना में पुलिस 110 और एम्बुलेंस 119, और शराब पीकर चलाना कभी नहीं। इस सेक्शन की मॉक परीक्षा और और पाठ अभी बन रहे हैं — बन जाने पर Driving होम से ही मिल जाएंगे, फिलहाल पिछले पाठों को फिर से पढ़कर अभ्यास पूरे कर लें।"
+      "source": "এই পাঠের মূল কথা এক লাইনে: মোড় ও crosswalk-এর ৫ মিটার আর bus stop-এর ১০ মিটারের মধ্যে থামবেন না, রেলক্রসিংয়ে থামো-দেখো-শোনো, expressway-তে সর্বনিম্ন ৫০, দুর্ঘটনায় পুলিশ 110 ও ambulance 119, আর মদ খেয়ে চালানো কখনোই নয়। পরের ধাপ: এই সেকশনের Mock টেস্ট তৈরি — পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল (○×) প্রশ্ন, উত্তর ও বাংলা ব্যাখ্যাসহ। ৯টি পাঠ শেষ হলে সময় ধরে mock দিয়ে নিজের স্কোর যাচাই করুন; আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে।",
+      "target": "इस पाठ का मुख्य विषय एक पंक्ति में हैः मोड़ और क्रॉसवॉक के 5 मीटर और बस स्टॉप के 10 मीटर के बीच मत रोको, रेलवे क्रॉसिंग पर रोक-देख-सुनें, एक्सप्रेसवे पर न्यूनतम 50, दुर्घटनाओं में पुलिस 110 और एम्बुलेंस 119 और कभी भी शराब पीकर ड्राइव न करें। अगला चरण: इस खंड के Mock टेस्ट बनाए गए ⁇ परीक्षा मोड में 50 सही-गलत (○×) प्रश्न, उत्तर और हिन्दी व्याख्याओं के साथ। 9 पाठों के अंत में अपने स्कोर को मॉक के साथ सत्यापित करें; अधिक गहन अभ्यास पाठ अभी भी बनाया जा रहा है।"
+    },
+    {
+      "source": "পরের ধাপ: Mock টেস্ট দিন",
+      "target": "अगला चरण: Mock परीक्षण करें"
     },
     {
       "source": "Driving হোমে ফিরুন",

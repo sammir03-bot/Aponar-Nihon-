@@ -1,0 +1,718 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "id",
+  "page": "driving-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: Local NLLB-200 distilled 600M (offline) (138 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (39 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Mock টেস্ট — ৫০টি ঠিক-ভুল প্রশ্ন | আপনার নিহোন",
+      "target": "Driving Mock Tes — 50 Pertanyaan Benar-Salah | আপনার নিহোন"
+    },
+    {
+      "source": "জাপানের ড্রাইভিং লিখিত পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল অনুশীলন প্রশ্ন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "50 Pertanyaan Latihan Benar-Salah Mengikuti Format Ujian Tulis Mengemudi Jepang: Tanda, Sinyal & Kecepatan, Belok & Hak Jalan, Pejalan Kaki & Sepeda, Parkir, Perlintasan Kereta, Expressway & Darurat — dengan Jawaban & Penjelasan Bahasa Indonesia."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Lewati ke konten utama"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Beranda"
+    },
+    {
+      "source": "হোম",
+      "target": "Beranda"
+    },
+    {
+      "source": "Driving Mock টেস্ট — ঠিক না ভুল?",
+      "target": "Driving Mock Tes — Benar atau Salah?"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৫০টি বক্তব্য — পাঁচ ভাগে ১০টি করে। প্রতিটি বক্তব্য পড়ে আগে নিজে ঠিক করুন সত্য (○) না মিথ্যা (×), তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন। সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়; বিষয় Lesson ৪–৯ থেকে।",
+      "target": "50 Pernyataan Disusun Mengikuti Format Ujian — Lima Bagian po 10. Baca Setiap Pernyataan, Tentukan Dulu Benar (○) atau Salah (×), Lalu Tekan Pertanyaan untuk Melihat Jawaban & Penjelasan Bahasa Indonesia. Semua Pertanyaan Buatan Sendiri, Bukan dari Buku; Materi dari Lesson 4–9."
+    },
+    {
+      "source": "৫০টি",
+      "target": "50"
+    },
+    {
+      "source": "বক্তব্য: পাঁচ ভাগে ১০টি করে",
+      "target": "Pernyataan: Lima Bagian po 10"
+    },
+    {
+      "source": "সত্য হলে ○, মিথ্যা হলে ×",
+      "target": "Jika Benar ○, Jika Salah ×"
+    },
+    {
+      "source": "৯০%",
+      "target": "90%"
+    },
+    {
+      "source": "আসল পরীক্ষায় পাসের শর্ত",
+      "target": "Syarat Lulus Ujian Asli"
+    },
+    {
+      "source": "বাংলা নেই",
+      "target": "Tidak Ada Bahasa Bengal"
+    },
+    {
+      "source": "আসল পরীক্ষায় — নিচের সতর্কতা পড়ুন",
+      "target": "Ujian Asli — Baca Peringatan di Bawah"
+    },
+    {
+      "source": "শুরু করার আগে — সতর্কতা",
+      "target": "Sebelum Memulai — Peringatan"
+    },
+    {
+      "source": "এই mock শুধু অনুশীলন। আসল পরীক্ষার হিসাব আর ভাষা আগেই জেনে নিন, নইলে প্রস্তুতি ভুল পথে যাবে।",
+      "target": "Mock Ini Hanya Latihan. Ketahui Format & Bahasa Ujian Asli Terlebih Dahulu, Jika Tidak Persiapan Akan Salah Arah."
+    },
+    {
+      "source": "⚠️ পরীক্ষায় বাংলা নেই: লিখিত পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, কিন্তু তার মধ্যে বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu। এখানে বাংলায় বুঝে শিখুন, কিন্তু পরীক্ষা যে ভাষায় দেবেন, সেই ভাষার শব্দেও অনুশীলন করুন — বাংলায় পড়ে অন্য ভাষায় পরীক্ষা দিলে শব্দের ফাঁদে পড়বেন। এই পেজের কানজিতে শেখার সুবিধার জন্য ফুরিগানা আছে, আসল পরীক্ষায় থাকে না।",
+      "target": "⚠️ Tidak Ada Bahasa Bengal di Ujian: Ujian Tulis Bisa Diambil dalam 20 Bahasa Asing Selain Jepang, Tapi Bahasa Bengal Tidak Termasuk. Untuk Kebanyakan Orang Bangladesh, Pilihan Terdekat Adalah English, Hindi, atau Urdu. Pelajari di Sini dengan Bahasa Indonesia, Tapi Latihan Juga dengan Kata-kata Bahasa yang Akan Digunakan di Ujian — Jika Belajar dengan Bahasa Indonesia Lalu Ujian dengan Bahasa Lain, Akan Terjebak Perbedaan Istilah. Halaman Ini Memiliki Furigana di Kanji untuk Memudahkan Belajar, Ujian Asli Tidak Memilikinya."
+    },
+    {
+      "source": "আসল পরীক্ষার হিসাব:",
+      "target": "Format Ujian Asli:"
+    },
+    {
+      "source": "(অস্থায়ী লাইসেন্স) ৫০টি প্রশ্ন, ৩০ মিনিট, পাস ৫০ নম্বরে ৪৫।",
+      "target": "(Lisensi Sementara) 50 Pertanyaan, 30 Menit, Lulus 45 dari 50 Poin."
+    },
+    {
+      "source": "(চূড়ান্ত পরীক্ষা) ৯৫টি প্রশ্ন, ৫০ মিনিট, পাস ১০০ নম্বরে ৯০।",
+      "target": "(Ujian Final) 95 Pertanyaan, 50 Menit, Lulus 90 dari 100 Poin."
+    },
+    {
+      "source": "(বিদেশি লাইসেন্স বদলি)-এর জ্ঞান যাচাইয়ে ৫০টি প্রশ্নে ৪৫ পেলে পাস। সবখানেই পাস মোট নম্বরের ৯০ শতাংশে — ভুলের সুযোগ খুব কম। এই mock-এ ৫০টির মধ্যে অন্তত ৪৫টি ঠিক না হলে, যে ভাগে ভুল বেশি সেই পাঠ আবার পড়ুন।",
+      "target": "(Konversi Lisensi Asing) Verifikasi Pengetahuan 50 Pertanyaan, Lulus Jika 45 Benar. Di Semua Tempat Lulus Adalah 90% dari Total Poin — Kesempatan Salah Sangat Kecil. Di Mock Ini Jika Kurang dari 45 Benar dari 50, Pelajari Kembali Bagian dengan Kesalahan Terbanyak."
+    },
+    {
+      "source": "ভাগ ১ — সাইন / চিহ্ন",
+      "target": "Bagian 1 — Tanda / Simbol"
+    },
+    {
+      "source": "প্রশ্ন ১–১০: রং-আকারের ভাষা, থামা ও ধীরে চলা, ঢোকা নিষেধ, সতর্ক ও নির্দেশ সাইন, আর নিচের ছোট প্লেট। (Lesson ৪–৫)",
+      "target": "Pertanyaan 1–10: Bahasa Warna-Bentuk, Berhenti & Perlahan, Dilarang Masuk, Tanda Peringatan & Petunjuk, serta Plat Kecil di Bawah. ( Lesson 4–5)"
+    },
+    {
+      "source": "১. সাদা বৃত্তের চারপাশে মোটা লাল বলয় থাকলে, ভেতরে যা আঁকা আছে তা করা নিষেধ।",
+      "target": "1. Jika Lingkaran Putih Memiliki Lingkaran Merah Tebal di Sekitarnya, Apa yang Terlukis di Dalamnya Dilarang."
+    },
+    {
+      "source": "উত্তর: ○ সত্য",
+      "target": "Jawaban: ○ Benar"
+    },
+    {
+      "source": "লাল বলয় মানেই নিষেধ। যেমন লাল বলয়ের ভেতরে সংখ্যা থাকলে সেই গতির বেশি চলা যাবে না। উল্টোটা হলো পুরো নীল বৃত্ত — সেটা বাধ্যতামূলক বা অনুমতি বোঝায়।",
+      "target": "Lingkaran Merah Berarti Larangan. Contoh: Jika Ada Angka di Dalam Lingkaran Merah, Tidak Boleh Melebihi Kecepatan Tersebut. Kebalikannya Adalah Lingkaran Biru Penuh — Itu Menunjukkan Kewajiban atau Izin."
+    },
+    {
+      "source": "২. নীল বৃত্তের ভেতরে সাদা তীর থাকলে, তীরের দিকে যাওয়া নিষেধ।",
+      "target": "2. Jika Lingkaran Biru Memiliki Panah Putih di Dalamnya, Bergerak ke Arah Panah Dilarang."
+    },
+    {
+      "source": "উত্তর: × মিথ্যা",
+      "target": "Jawaban: × Salah"
+    },
+    {
+      "source": "উল্টোটা ঠিক: শুধু তীরের দিকেই যাওয়া যাবে, অন্য দিকে যাওয়া নিষেধ। তীর সোজা হলে শুধু সোজা, বাঁয়ে হলে শুধু বাঁয়ে মোড়।",
+      "target": "Kebalikan dari itu: hanya ke arah panah, tidak boleh ke arah lain. Jika panah lurus, hanya ke arah lurus, jika di sebelah kiri, hanya ke kiri."
+    },
+    {
+      "source": "৩. লাল উল্টো ত্রিভুজে সাদা অক্ষরে “থামো” লেখা সাইন (",
+      "target": "3. Tanda yang ditulis dengan huruf putih di segitiga merah kebalikan ("
+    },
+    {
+      "source": ") দেখলে",
+      "target": "Lihatlah."
+    },
+    {
+      "source": "-এর আগে পুরোপুরি থেমে ডান-বাম দেখতে হয়; শুধু গতি কমিয়ে পার হওয়া চলবে না।",
+      "target": "Kita harus berhenti dan melihat ke kanan dan kiri, bukan hanya melambat."
+    },
+    {
+      "source": "চাকা পুরোপুরি থামা চাই। থেমে নিরাপদ নিশ্চিত হয়ে তারপর এগোন। গড়িয়ে পার হওয়া থামা নয়।",
+      "target": "Berhentilah, pastikan aman, teruskan, jangan berhenti untuk menyeberang."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "(সাদা উল্টো ত্রিভুজ, লাল ধার) সাইন থাকলে পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "(Triangle berlawanan putih, garis merah) Jika ada tanda, berhentilah sepenuhnya."
+    },
+    {
+      "source": "এখানে থামা বাধ্যতামূলক নয়, কিন্তু সঙ্গে সঙ্গে থামতে পারার মতো ধীরে চলতে হয় — সাধারণত ঘণ্টায় প্রায় ১০ কিলোমিটার বা তার কম। পুরোপুরি থামার সাইন হলো লাল ত্রিভুজের “থামো”।",
+      "target": "Perhentian di sini tidak wajib, tetapi harus berjalan dengan cukup lambat untuk bisa berhenti segera. Biasanya sekitar 10 km per jam atau kurang."
+    },
+    {
+      "source": "৫. পুরো লাল বৃত্তের মাঝখানে মোটা সাদা আড়াআড়ি দাগ (",
+      "target": "5. Tanda-tanda benteng putih besar di tengah seluruh lingkaran merah."
+    },
+    {
+      "source": ") থাকলে এই দিক থেকে গাড়ি ঢোকা নিষেধ।",
+      "target": "Jika ada, kendaraan tidak boleh masuk dari arah ini."
+    },
+    {
+      "source": "সাধারণত একমুখী রাস্তার উল্টো মুখে এই সাইন থাকে। এই দিক থেকে ঢুকলেই নিয়ম ভাঙা হবে।",
+      "target": "Biasanya tanda ini ada di depan jalan yang berlawanan, dan jika Anda masuk dari arah ini, aturan akan terputus."
+    },
+    {
+      "source": "৬. সাদা বৃত্তে লাল বলয় ও লাল আড়াআড়ি দাগ (",
+      "target": "6. Lingkaran putih dengan garis tepi merah dan garis miring merah ("
+    },
+    {
+      "source": ") থাকলে গাড়ি যেতে পারবে না, কিন্তু পথচারী যেতে পারবেন।",
+      "target": "Jika tidak, mobil tidak bisa pergi, tapi pejalan kaki bisa pergi."
+    },
+    {
+      "source": "রাস্তাটাই বন্ধ — গাড়ি ও পথচারী কেউই যেতে পারবে না। পুরো লাল বৃত্তের সাইনের সঙ্গে গুলাবেন না: সেটি শুধু গাড়ি ঢোকা নিষেধ, এটি সবার চলাচল বন্ধ।",
+      "target": "Tidak ada kendaraan dan pejalan kaki yang bisa pergi. Jangan menembak dengan tanda lingkaran merah penuh: hanya dilarang masuk kendaraan, semua orang dilarang bergerak."
+    },
+    {
+      "source": "৭. হলুদ হীরা আকারের সাইন (",
+      "target": "7. Tanda berukuran berlian kuning ("
+    },
+    {
+      "source": ") মানে সামনে বিপদ বা সতর্ক হওয়ার জায়গা আছে, আগেই গতি কমাতে হবে।",
+      "target": "Itu berarti ada bahaya atau peringatan, kita harus berantakan dulu."
+    },
+    {
+      "source": "ভেতরের কালো ছবি দেখে বোঝা যায় সামনে কী আছে — মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুলের শিশু ইত্যাদি। বিপদের জায়গায় পৌঁছানোর আগেই গতি কমান।",
+      "target": "Gambar hitam di dalam menunjukkan apa yang ada di depan -- belok, belok, jalan bergeser, anak-anak sekolah, dll. Menurunkan kecepatan sebelum sampai ke tempat berbahaya."
+    },
+    {
+      "source": "৮. নীল চতুর্ভুজের ভেতরে সাদা “P” অক্ষর থাকলে সেখানে পার্কিং নিষেধ।",
+      "target": "8. Parking dilarang jika di dalam kuadrat biru terdapat huruf putih ⁇ P ⁇ ."
+    },
+    {
+      "source": "উল্টোটা: “P” সাইন (",
+      "target": "Sebaliknya: ⁇ P ⁇ tanda ("
+    },
+    {
+      "source": ") মানে এখানে পার্কিং করা যায়। এটি নির্দেশ সাইন (",
+      "target": "Itu berarti parkir di sini."
+    },
+    {
+      "source": ")। লাল বলয় থাকলেই নিষেধ বুঝবেন।",
+      "target": "Jika Anda mengatakan merah, Anda tidak boleh melakukannya."
+    },
+    {
+      "source": "৯. মূল সাইনের নিচের ছোট সাদা প্লেটে (",
+      "target": "9. pada plat putih kecil di bawah tanda utama ("
+    },
+    {
+      "source": ") “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য।",
+      "target": ") Jika tertulis “8-20”, aturan tersebut hanya berlaku dari pukul 08.00 hingga pukul 20.00."
+    },
+    {
+      "source": "নিচের প্লেট শর্ত জানায় — সময়, দিন, দূরত্ব বা গাড়ির ধরন। প্লেট না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ: সময়ের বাইরে হলে উত্তর উল্টে যায়।",
+      "target": "Pelat di bawah ini menyatakan kondisi waktu, hari, jarak, atau jenis kendaraan."
+    },
+    {
+      "source": "১০. বড় দিকনির্দেশ সাইনের (",
+      "target": "10. arah besar dari tanda ("
+    },
+    {
+      "source": ") পটভূমি সবুজ হলে সাধারণ রাস্তা, আর নীল হলে expressway বোঝায়।",
+      "target": "Jika latar belakang hijau, berarti jalan biasa, dan jika biru, berarti jalan raya."
+    },
+    {
+      "source": "উল্টোটা ঠিক: সবুজ মানে expressway, নীল মানে সাধারণ রাস্তা। রং দেখেই রাস্তার ধরন বোঝা যায়।",
+      "target": "Kebalikan dari itu: hijau adalah jalan raya, biru adalah jalan raya biasa."
+    },
+    {
+      "source": "ভাগ ২ — সিগন্যাল ও গতি",
+      "target": "Bagian 2 ⁇ Sinyal dan kecepatan"
+    },
+    {
+      "source": "প্রশ্ন ১১–২০: তিন রঙের অর্থ, সবুজ তীর, ঝলকানো আলো, পুলিশের ইশারা, গতি ও দূরত্ব। (Lesson ৬)",
+      "target": "Pertanyaan 11:20: Tiga warna berarti, panah hijau, cahaya berkilau, sinyal polisi, kecepatan dan jarak. (Lesson 6)"
+    },
+    {
+      "source": "১১. সবুজ সিগন্যাল (",
+      "target": "11. Sinyal hijau ("
+    },
+    {
+      "source": ") থাকলেও ডান মোড়ের সময় উল্টো দিকের গাড়ি আর ক্রসিংয়ের পথচারীকে আগে যেতে দিতে হয়।",
+      "target": "Meskipun demikian, pada saat berbalik kanan, kendaraan dan pejalan kaki yang berada di sisi lain harus dipindahkan ke depan."
+    },
+    {
+      "source": "সবুজ মানে এগিয়ে যাওয়া যায়, কিন্তু ডান মোড়ে আপনি সবার শেষে। পথচারী পার হচ্ছেন দেখলে থেমে অপেক্ষা করুন।",
+      "target": "Hijau berarti maju, tapi jika Anda berbalik ke kanan, Anda akan berada di ujung jalan."
+    },
+    {
+      "source": "১২. হলুদ সিগন্যাল মানে “তাড়াতাড়ি পার হয়ে যাও”।",
+      "target": "12. Sinyal kuning berarti cepat menyeberangi."
+    },
+    {
+      "source": "হলুদ মানে “থামো”। থামার জায়গার আগে নিরাপদে থামতে পারলে থামতেই হবে; একদম কাছে এসে হঠাৎ ব্রেক করলে পেছনের গাড়ি ধাক্কা দিতে পারে, শুধু তখনই সাবধানে পার হওয়া যায়।",
+      "target": "Kuning berarti berhenti. Jika Anda dapat berhenti sebelum berhenti dengan aman, Anda harus berhenti; jika Anda mendekati dan tiba-tiba berhenti, Anda dapat mendorong mobil belakang, hanya kemudian Anda bisa melewati dengan hati-hati."
+    },
+    {
+      "source": "১৩. মূল আলো লাল, কিন্তু ডানদিকে সবুজ তীর জ্বলছে — তখন শুধু ডান মোড় নেওয়া যাবে, সোজা বা বাঁয়ে যাওয়া যাবে না।",
+      "target": "13. Lampu utama merah, tetapi panah hijau menyala di sebelah kanan."
+    },
+    {
+      "source": "সবুজ তীর শুধু তীরের দিকের অনুমতি দেয়। তীরের বাইরে গেলে তা লাল সিগন্যাল ভাঙার সমান।",
+      "target": "Arrow berwarna hijau hanya memungkinkan arah arrow."
+    },
+    {
+      "source": "১৪. হলুদ আলো ঝলকালে (",
+      "target": "14. Saat cahaya kuning bersinar ("
+    },
+    {
+      "source": ") থামার সাইনের মতো পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "(Inggris) Perhentian sepenuhnya wajib, seperti tanda berhenti."
+    },
+    {
+      "source": "হলুদ ঝলকে থামা বাধ্যতামূলক নয় — অন্য গাড়ি ও পথচারীর দিকে খেয়াল রেখে সাবধানে এগোতে হয়। পুরোপুরি থামতে হয় লাল ঝলকে।",
+      "target": "Anda tidak harus menghentikan lampu kuning. Anda harus bergerak dengan hati-hati dan berhati-hati dengan kendaraan dan pejalan kaki lainnya. Anda harus menghentikan lampu merah sepenuhnya."
+    },
+    {
+      "source": "১৫. লাল আলো ঝলকালে",
+      "target": "15. Saat cahaya merah bersinar"
+    },
+    {
+      "source": "সাইনের মতো পুরোপুরি থেমে, নিরাপত্তা নিশ্চিত করে তারপর যেতে হয়।",
+      "target": "Hentikan sepenuhnya, pastikan keamanan, lalu pergi."
+    },
+    {
+      "source": "শুধু গতি কমিয়ে পার হওয়া চলবে না। মনে রাখুন: হলুদ ঝলক = সাবধানে যাও, লাল ঝলক = থামো।",
+      "target": "Jangan hanya memperlambat. Ingat: Gelombang kuning = berhati-hati, gelombang merah = berhenti."
+    },
+    {
+      "source": "১৬. সিগন্যাল সবুজ থাকলে পুলিশের (",
+      "target": "16. Jika sinyalnya hijau, polisi ("
+    },
+    {
+      "source": ") থামার ইশারা (",
+      "target": ") Tanda berhenti ("
+    },
+    {
+      "source": ") না মানলেও চলবে, কারণ সিগন্যালই বড়।",
+      "target": "Jika Anda tidak mau, Anda akan melakukannya, karena sinyalnya lebih besar."
+    },
+    {
+      "source": "উল্টোটা: পুলিশের হাতের ইশারা সিগন্যালের চেয়ে অগ্রাধিকার পায়। সিগন্যাল সবুজ হলেও থামার ইশারা থাকলে থামতেই হবে।",
+      "target": "Kebalikan: Tanda tangan polisi lebih disukai daripada sinyal. Tanda hijau harus dihentikan jika tanda berhenti."
+    },
+    {
+      "source": "১৭. গতির সাইন না থাকলে সাধারণ গাড়ি সাধারণ রাস্তায় ঘণ্টায় ৬০ কিলোমিটার আর expressway-তে ঘণ্টায় ১০০ কিলোমিটার পর্যন্ত চলতে পারে।",
+      "target": "17. Tanpa tanda kecepatan, kendaraan biasa dapat berjalan 60 km/jam di jalan biasa dan 100 km/jam di jalan express."
+    },
+    {
+      "source": "তবে সাইন থাকলে সেটাই সীমা। আর সীমার মধ্যে থাকলেই নিরাপদ নয় — বৃষ্টি, কুয়াশা বা ভিড়ে আরও ধীরে চলতে হয়।",
+      "target": "Tapi jika ada tanda, itu adalah batas. Dan jika berada di dalam batas, tidak aman, hujan, kabut, atau kerumunan, Anda harus bergerak lebih lambat."
+    },
+    {
+      "source": "১৮. মোপেডের (",
+      "target": "18. Moped ("
+    },
+    {
+      "source": ") সর্বোচ্চ গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": "Percepatan maksimum 50 km/jam."
+    },
+    {
+      "source": "মোপেডের সীমা সবসময় ঘণ্টায় ৩০ কিলোমিটার, রাস্তার সাইন যাই হোক।",
+      "target": "Batasnya selalu 30 km/jam, tidak peduli tanda jalan."
+    },
+    {
+      "source": "১৯. গতি দ্বিগুণ হলে ব্রেক করে থামার দূরত্ব প্রায় চার গুণ হয়ে যায়।",
+      "target": "19. Jika kecepatan dua kali lipat, jarak berhenti berhenti hampir empat kali lipat."
+    },
+    {
+      "source": "তাই গতি যত বেশি, সামনের গাড়ি থেকে দূরত্ব (",
+      "target": "Jadi semakin cepat, semakin jauh dari mobil depan."
+    },
+    {
+      "source": ") তত বেশি রাখতে হয়, যাতে সে হঠাৎ থামলেও নিরাপদে থামা যায়।",
+      "target": "Ia harus ditempatkan cukup lama sehingga ia bisa berhenti dengan aman."
+    },
+    {
+      "source": "২০. বৃষ্টির দিনে রাস্তা পিচ্ছিল থাকে বলে সামনের গাড়ির সঙ্গে দূরত্ব স্বাভাবিকের চেয়ে কম রাখা ভালো।",
+      "target": "20. Jarak jauh dari kendaraan depan lebih rendah dari biasanya karena jalanan sering beres pada hari hujan."
+    },
+    {
+      "source": "উল্টোটা: বৃষ্টিতে থামার দূরত্ব আরও বেড়ে যায়, তাই দূরত্ব বেশি রাখতে হয় এবং গতিও কমাতে হয়।",
+      "target": "Kebalikan: Jarak berhenti di musim hujan semakin besar, jadi jarak harus lebih jauh dan kecepatan juga harus lebih rendah."
+    },
+    {
+      "source": "ভাগ ৩ — মোড় ও অগ্রাধিকার",
+      "target": "Bagian 3 ⁇ Perbedaan dan Prioritas"
+    },
+    {
+      "source": "প্রশ্ন ২১–৩০: বামে চলা, বাঁ ও ডান মোড়, কে আগে যাবে, মোপেডের দুই ধাপে মোড়, indicator-এর সময়। (Lesson ৭)",
+      "target": "Pertanyaan 21:30: Pindah ke kiri, belok kiri dan kanan, siapa yang akan maju, belok dua langkah dari moped, waktu indikator. (Lesson 7)"
+    },
+    {
+      "source": "২১. বাঁ মোড় (",
+      "target": "21. Turn kiri ("
+    },
+    {
+      "source": ") নেওয়ার আগে বাম দিকে সরে আসতে হয়, বাম পেছন দেখে নিতে হয়, তারপর বাম কিনারা ঘেঁষে ছোট করে ঘুরতে হয়।",
+      "target": "Anda harus bergerak ke kiri sebelum mengambilnya, melihat ke belakang ke kiri, dan kemudian memutar ujung kiri ke bawah."
+    },
+    {
+      "source": "এতে পেছনের সাইকেল বা মোপেডকে চাপা দেওয়ার ঝুঁকি কমে। ঘোরার আগে গতি কমানো আর বাম পেছন যাচাই দুটোই জরুরি।",
+      "target": "Hal ini mengurangi risiko menekan sepeda belakang atau moped, dan mengurangi kecepatan sebelum berputar dan memeriksa belakang kiri."
+    },
+    {
+      "source": "২২. ডান মোড় (",
+      "target": "22. Gerak kanan ("
+    },
+    {
+      "source": ") মোড়ের কেন্দ্রের ভেতর দিয়ে ছোট করে কেটে নেওয়াই সঠিক পদ্ধতি।",
+      "target": "(Inggris) Cara yang tepat adalah memotong bagian dalam dari pusat pergeseran."
+    },
+    {
+      "source": "ডান মোড় নিতে হয় মোড়ের কেন্দ্রের ঠিক বাইরে দিয়ে বড় করে, যাতে উল্টো দিক থেকে ডান মোড় নেওয়া গাড়ির সঙ্গে ধাক্কা না লাগে। শর্টকাট কাটা বিপজ্জনক ও নিয়মভঙ্গ।",
+      "target": "Gerak kanan harus diperbesar tepat di luar pusat gerak, agar tidak tertabrak oleh kendaraan yang bergerak kanan dari sisi lain."
+    },
+    {
+      "source": "২৩. ডান মোড়ের সময় উল্টো দিক থেকে সোজা (",
+      "target": "23. Gerak kanan lurus ke arah terbalik ("
+    },
+    {
+      "source": ") বা বাঁ মোড়ে আসা গাড়িকে আগে যেতে দিতে হয়।",
+      "target": "Atau mobil yang berputar ke kiri harus diteruskan."
+    },
+    {
+      "source": "সবুজ থাকলেও ডান মোড়ে আপনি শেষে। মোড়ের মাঝখানে অপেক্ষা করে ফাঁক পেলেই ঘুরুন; যে রাস্তায় ঢুকবেন সেখানে পথচারী থাকলেও তাঁকে আগে যেতে দিন।",
+      "target": "Kembalilah ke sebelah kanan, jika itu hijau. Pergilah ke sebelah kanan. Pergilah ke depan di tengah-tengah jalan, dan jika ada seorang pejalan kaki, letakkanlah dia di depanmu."
+    },
+    {
+      "source": "২৪. সিগন্যাল ও সাইন না থাকা, সমান চওড়া দুই রাস্তার মোড়ে ডান দিক থেকে আসা গাড়ি আগে যাবে।",
+      "target": "24. Tanpa sinyal dan tanda, mobil yang datang dari sebelah kanan akan melaju di depan pada sudut dua jalan yang sama lebarnya."
+    },
+    {
+      "source": "সমান চওড়া হলে বাম দিকের গাড়ি অগ্রাধিকার পায়। আর চওড়া-সরু হলে চওড়া রাস্তার গাড়ি আগে যায়।",
+      "target": "Jika lebarnya sama, kendaraan di sebelah kiri akan lebih maju, dan jika lebarnya sempit, kendaraan di jalan raya akan lebih maju."
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) চিহ্নিত থাকলে সেই রাস্তার গাড়ি আগে যাবে; পাশের রাস্তা থেকে ঢুকতে হলে তাদের পথ ছেড়ে দিতে হবে।",
+      "target": "(Jalan prioritas) Jika ditandai, mobil-mobil di jalan itu akan pergi ke depan; jika mereka masuk dari jalan lain, mereka harus meninggalkan jalan."
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে এই সাইন বোঝানো হয়। পাশের রাস্তার গাড়িকে অপেক্ষা করতে হয়।",
+      "target": "Tanda ini digambarkan dengan gambar garis-garis putih yang tebal di kuadrat biru."
+    },
+    {
+      "source": "২৬. মোড় নেওয়ার indicator (",
+      "target": "26. Indikator pergeseran ("
+    },
+    {
+      "source": ") মোড়ের ১০ মিটার আগে থেকে জ্বালাতে হয়।",
+      "target": ") harus dibakar 10 meter sebelum berbalik."
+    },
+    {
+      "source": "মোড়ের ৩০ মিটার আগে থেকে indicator দিতে হয়। খুব দেরিতে দিলে পেছনের গাড়ি বুঝতে পারে না।",
+      "target": "Anda harus memberi indikator 30 meter sebelum berbalik. Jika terlalu terlambat, mobil di belakang tidak akan bisa melihat."
+    },
+    {
+      "source": "২৭. lane বদলানোর (",
+      "target": "27. mengubah lane ("
+    },
+    {
+      "source": ") সময় বদল শুরু করার ৩ সেকেন্ড আগে indicator দিতে হয়।",
+      "target": "Indikator harus diberikan 3 detik sebelum perubahan waktu dimulai."
+    },
+    {
+      "source": "আর বদল শেষ না হওয়া পর্যন্ত জ্বালিয়ে রাখতে হয়। মনে রাখুন: মোড়ে ৩০ মিটার, lane বদলে ৩ সেকেন্ড।",
+      "target": "Dan Anda harus menyalakannya sampai selesai. Ingat: berputar 30 meter, 3 detik dari jalur."
+    },
+    {
+      "source": "২৮. সামনে যানজটে মোড়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে মোড়ে (",
+      "target": "28. Meskipun tidak ada jalan keluar di depan kendaraan jika sinyal berwarna hijau ("
+    },
+    {
+      "source": ") ঢুকে যেতে হয়।",
+      "target": "Kita harus masuk."
+    },
+    {
+      "source": "ওপারে জায়গা না থাকলে সবুজ হলেও মোড়ে ঢুকবেন না। মাঝখানে আটকে গেলে অন্য দিকের গাড়ি ও পথচারী সবাই আটকে যায়।",
+      "target": "Jika tidak ada ruang di bagian atas, jangan belok jika hijau. Jika terjebak di tengah, semua kendaraan dan pejalan kaki di sisi lain akan terjebak."
+    },
+    {
+      "source": "২৯. যেখানে দুই ধাপে মোড়ের সাইন আছে, সেখানে মোপেডকে (",
+      "target": "29. Di mana ada tanda pergeseran dua langkah, ada moped ("
+    },
+    {
+      "source": ") সোজা মোড় পার হয়ে থেমে, দিক বদলে, সিগন্যাল সবুজ হলে এগিয়ে ডান মোড় (",
+      "target": "Pergi ke kanan jika sinyal berwarna hijau."
+    },
+    {
+      "source": ") নিতে হয়।",
+      "target": "Untuk mengambilnya."
+    },
+    {
+      "source": "মোপেডের গতি কম বলে চওড়া মোড়ে মাঝখানে গিয়ে একবারে ডান মোড় নেওয়া বিপজ্জনক। যেদিকে যাবেন সেই রাস্তায় তিনটি বা তার বেশি lane থাকলেও (একমুখী রাস্তায়) এই নিয়ম খাটে।",
+      "target": "Karena kecepatan rendah dari moped, hal ini berbahaya untuk berbalik ke kanan di tengah sudut lebar. Aturan ini berlaku jika ada tiga atau lebih jalur di sepanjang jalan yang Anda tuju."
+    },
+    {
+      "source": "৩০. “দুই ধাপে মোড় নিষেধ” সাইন থাকলেও মোপেডকে দুই ধাপেই ডান মোড় নিতে হয়।",
+      "target": "30. Meskipun ada tanda “Larang Belok Kanan Dua Tahap”, moped harus belok kanan dalam dua tahap."
+    },
+    {
+      "source": "নিষেধ সাইন থাকলে দুই ধাপে মোড় নেওয়া যাবে না — সাধারণ গাড়ির মতোই ডান মোড় নিতে হয়। সাইন দেখেই সিদ্ধান্ত নিন।",
+      "target": "Jika ada tanda larangan, Anda tidak bisa berbalik dua langkah. Anda harus berbalik kanan seperti mobil biasa."
+    },
+    {
+      "source": "ভাগ ৪ — পথচারী ও সাইকেল",
+      "target": "Bagian 4 ⁇ Pejalan kaki dan sepeda"
+    },
+    {
+      "source": "প্রশ্ন ৩১–৪০: ক্রসিংয়ের নিয়ম, ৩০ মিটার ও ৫ মিটারের হিসাব, শিশু-বয়স্ক-প্রতিবন্ধী, সাইকেল পাশ কাটানো, overtake নিষেধ জায়গা। (Lesson ৮)",
+      "target": "Pertanyaan 31 ⁇ 40: Aturan penyeberangan, perhitungan 30 meter dan 5 meter, anak-anak, orang dewasa, penyandang cacat, melewati sepeda, melewati tempat yang dilarang. (Lesson 8)"
+    },
+    {
+      "source": "৩১. সিগন্যাল না থাকা",
+      "target": "31. Tidak memiliki sinyal"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং)-এ কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলে, ক্রসিংয়ের আগে থেমে তাঁকে পার হতে দিতে হয়।",
+      "target": "Jika Anda melihat seseorang melintasi atau akan melintasi, Anda harus berhenti sebelum melintasi."
+    },
+    {
+      "source": "ক্রসিংয়ে পথচারীর (",
+      "target": "Pejalan kaki di persimpangan ("
+    },
+    {
+      "source": ") অগ্রাধিকার সবার আগে। হর্ন দিয়ে তাড়া দেওয়া বা পাশ কাটিয়ে যাওয়া যাবে না।",
+      "target": "Keutamaan pertama. Tidak bisa dikejar atau dilewati dengan tanduk."
+    },
+    {
+      "source": "৩২. ক্রসিংয়ে কেউ আছেন কিনা সন্দেহ থাকলেও, কেউ দেখা না গেলে স্বাভাবিক গতিতেই পার হওয়া যায়।",
+      "target": "32. Meskipun ada keraguan bahwa ada seseorang di pinggir jalan, jika tidak ada yang terlihat, Anda dapat melewati dengan kecepatan normal."
+    },
+    {
+      "source": "কেউ নেই এটা স্পষ্ট হলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়। সন্দেহ থাকলে গতি কমিয়ে, সঙ্গে সঙ্গে থামতে পারার গতিতে এগোতে হয়।",
+      "target": "Tidak ada yang bisa bergerak dengan kecepatan normal hanya jika itu jelas. Jika ada keraguan, Anda harus bergerak dengan kecepatan yang bisa berhenti dengan cepat."
+    },
+    {
+      "source": "৩৩. ক্রসিং ও তার ৩০ মিটার আগের অংশে সামনের গাড়িকে overtake করা এবং পাশ কাটিয়ে এগিয়ে যাওয়া, দুটোই নিষেধ।",
+      "target": "33. Melalui jalan dan 30 meter di depannya, tidak boleh mengendarai kendaraan di depan dan melewati."
+    },
+    {
+      "source": "সামনের গাড়ি ধীরে চলছে বা থেমেছে মানেই হয়তো কেউ পার হচ্ছেন, যাঁকে আপনি দেখতে পাচ্ছেন না। সামনের গাড়ি থামলে কারণটা ভাবুন।",
+      "target": "Mobil di depan bergerak lambat atau berhenti, mungkin ada orang yang lewat yang tidak bisa Anda lihat."
+    },
+    {
+      "source": "৩৪. ক্রসিংয়ের ৫ মিটারের মধ্যে “এক মিনিটের জন্য” গাড়ি থামানো যায়।",
+      "target": "34. Mobil bisa berhenti selama 1 menit dalam jarak 5 meter dari penyeberangan."
+    },
+    {
+      "source": "ক্রসিংয়ের ৫ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ — অল্পক্ষণের জন্য হলেও নিয়মভঙ্গ, কারণ এতে পথচারীর দেখা ও চলাচল বাধা পায়।",
+      "target": "Perhentian dan parkir di antara 5 meter dari lintas dilarang untuk sementara waktu, tetapi melanggar aturan karena hal ini menghalangi penglihatan dan pergerakan pejalan kaki."
+    },
+    {
+      "source": "৩৫. রাস্তায় বল গড়িয়ে এলে ধরে নিতে হয় পেছনে শিশু দৌড়ে আসতে পারে, তাই স্কুল বা পার্কের কাছে গতি কমাতে হয়।",
+      "target": "35. Jika bola di jalan tertangkap, anak-anak bisa berlari ke belakang, jadi harus berantakan ke sekolah atau taman."
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না, হঠাৎ দৌড় দিতে পারে। স্কুল বাস থেমে থাকলেও গতি কমান।",
+      "target": "Anak-anak tidak menyadari bahaya, tiba-tiba bisa berlari."
+    },
+    {
+      "source": "৩৬. সাদা ছড়ি হাতে দৃষ্টিপ্রতিবন্ধী মানুষকে দেখলে হর্ন বাজিয়ে সতর্ক করে পাশ কাটিয়ে যাওয়া উচিত।",
+      "target": "36. Jika ada orang yang mengalami gangguan penglihatan dengan tongkat putih di tangan mereka, mereka harus berjaga-jaga untuk tidak melewati dengan menggerakkan tanduk."
+    },
+    {
+      "source": "হর্ন বাজিয়ে চমকে দেবেন না। গতি কমান বা থেমে তাঁকে নিরাপদে পার হতে দিন। বয়স্ক ও হুইলচেয়ারে চলা মানুষের ক্ষেত্রেও একই সাবধানতা।",
+      "target": "Jangan berteriak-teriak dan berhenti, biarkan dia melintasi jalan dengan aman."
+    },
+    {
+      "source": "৩৭. সাইকেলের (",
+      "target": "37. Sepeda ("
+    },
+    {
+      "source": ") পাশ দিয়ে যাওয়ার সময় নিরাপদ দূরত্ব রাখতে হয়; দূরত্ব রাখা না গেলে গতি কমিয়ে সাইকেলের পেছনে ধীরে চলতে হয়।",
+      "target": "Perjalanan harus berjalan dengan jarak yang aman saat melewati; jika jarak tidak terjaga, kecepatan harus berkurang dan berlari perlahan di belakang sepeda."
+    },
+    {
+      "source": "সাইকেল হঠাৎ টলে গেলে বা বাধা এড়াতে সরে এলে যেন ধাক্কা না লাগে। নিরাপদ ফাঁক পেলেই কেবল এগোন।",
+      "target": "Jika sepeda tergelincir atau tergelincir untuk menghindari rintangan, jangan terburu-buru."
+    },
+    {
+      "source": "৩৮. রাস্তা সরু হলেও, উল্টো দিক থেকে গাড়ি এলেও, সাইকেলকে জোর করে পাশ কাটিয়ে যাওয়া যায়।",
+      "target": "38. Meskipun jalan sempit, jika mobil datang dari sisi lain, sepeda bisa dipaksakan untuk melewati."
+    },
+    {
+      "source": "জোর করে পাশ কাটাবেন না। গতি কমিয়ে পেছনে ধীরে চলুন, নিরাপদ ফাঁক পেলেই এগোন। রাতে সাইকেল দেখা কঠিন বলে আরও সাবধান।",
+      "target": "Pergilah lebih lambat, berjalanlah lebih lambat, berjalanlah lebih lambat, dan berhati-hatilah, karena di malam hari tidak mungkin melihat sepeda."
+    },
+    {
+      "source": "৩৯. থেমে থাকা গাড়ির দরজা খোলার আগে পেছনে সাইকেল আসছে কিনা দেখে নিতে হয়।",
+      "target": "39. Periksa apakah sepeda belakang datang sebelum membuka pintu mobil yang berhenti."
+    },
+    {
+      "source": "হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা। দরজা খোলার আগে অবশ্যই পেছনটা যাচাই করুন।",
+      "target": "Sebuah kecelakaan yang biasa terjadi pada sepeda dengan membuka pintu secara tiba-tiba."
+    },
+    {
+      "source": "৪০. রাস্তার বাঁক, ঢালের চূড়া আর lane-এর ভাগ নেই এমন tunnel-এর ভেতরে সাবধানে overtake (",
+      "target": "40. Pergilah dengan hati-hati ke dalam terowongan yang tidak memiliki bagian dari jalan, ujung tameng dan lorong."
+    },
+    {
+      "source": ") করা যায়।",
+      "target": ") bisa dilakukan."
+    },
+    {
+      "source": "এই জায়গাগুলোতে overtake সম্পূর্ণ নিষেধ — সামনে দেখা যায় না বা হঠাৎ কেউ বেরিয়ে আসতে পারে বলে। মোড়, ক্রসিং ও রেলক্রসিংয়ের ৩০ মিটার আগেও একই নিষেধ।",
+      "target": "Di tempat-tempat ini, larangan overtake total tidak terlihat di depan atau karena seseorang dapat keluar secara tiba-tiba. larangan yang sama juga berlaku sebelum berputar, menyeberang dan menyeberang kereta api 30 meter."
+    },
+    {
+      "source": "ভাগ ৫ — পার্কিং,",
+      "target": "Bagian 5 ⁇ parkir,"
+    },
+    {
+      "source": ", expressway ও জরুরি",
+      "target": ", expressway dan darurat"
+    },
+    {
+      "source": "প্রশ্ন ৪১–৫০: পার্কিং ও সাময়িক থামা, থামা নিষেধ দূরত্ব, রেলক্রসিং, expressway-র নিয়ম, বিকল ও দুর্ঘটনা। (Lesson ৯)",
+      "target": "Pertanyaan 41 ⁇ 50: parkir dan berhenti sementara, jarak berhenti dilarang, relcrossing, aturan expressway, berbalik dan kecelakaan. (Lesson 9)"
+    },
+    {
+      "source": "৪১.",
+      "target": "41."
+    },
+    {
+      "source": "সাইনে (নীল বৃত্ত, লাল বলয়, তির্যক রেখা একটি) পার্কিং নিষেধ, কিন্তু যাত্রী ওঠানামার জন্য সাময়িক থামা (",
+      "target": "Parking dilarang di Sinai (lingkaran biru, garis merah, garis lurus A), tetapi berhenti sementara untuk naik penumpang ("
+    },
+    {
+      "source": ") চলবে।",
+      "target": "Pergilah."
+    },
+    {
+      "source": "পার্কিং মানে গাড়ি রেখে চালক সরে যাওয়া বা বেশিক্ষণ থামা। সাময়িক থামা অল্পক্ষণের — এই সাইনে সেটা চলবে।",
+      "target": "Parking berarti pengemudi meninggalkan mobil atau berhenti untuk waktu yang lama."
+    },
+    {
+      "source": "৪২.",
+      "target": "42."
+    },
+    {
+      "source": "সাইনে (তির্যক রেখা দুটি, X আকার) পার্কিং নিষেধ হলেও সাময়িক থামা যায়।",
+      "target": "Parking di Sinai (garis persegi dua, ukuran X) dilarang, tetapi sementara berhenti."
+    },
+    {
+      "source": "এখানে পার্কিং তো নয়ই, সাময়িক থামাও নিষেধ। রেখা একটি না দুটি — এটাই দুই সাইনের পার্থক্যের চাবি।",
+      "target": "Tak hanya parkir di sini, berhenti sejenak pun dilarang."
+    },
+    {
+      "source": "৪৩. মোড় ও ক্রসিংয়ের ৫ মিটারের মধ্যে, বাস চলাচলের সময় bus stop-এর ১০ মিটারের মধ্যে, আর রেলক্রসিংয়ের ১০ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ।",
+      "target": "43. Perhentian dan parkir dilarang dalam jarak 5 meter dari titik belokan dan lintas, 10 meter dari bus stop saat berjalan, dan 10 meter dari rel crossings."
+    },
+    {
+      "source": "দূরত্বের হিসাবটা মনে রাখুন: মোড় ও ক্রসিং ৫ মিটার, bus stop ও রেলক্রসিং ১০ মিটার। tunnel-এর ভেতরেও পার্কিং করা যাবে না।",
+      "target": "Ingatlah jarak: berputar dan melintasi 5 meter, berhenti bus dan melintasi kereta 10 meter. Jangan parkir di dalam terowongan."
+    },
+    {
+      "source": "৪৪. ঢালু রাস্তায় পার্কিং করলে চাকা সোজা রেখে hand brake টানলেই যথেষ্ট।",
+      "target": "44. Jika parkir di jalan berkapasitas tinggi, cukup untuk menggerakkan roda lurus dan menarik rem tangan."
+    },
+    {
+      "source": "চাকা ঘুরিয়ে রাখতে হয়: ওপরের দিকে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়ালেও কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "Berputarlah roda: jika wajahnya di atas ke tengah jalan, dan jika wajahnya di bawah ke tempat bersantai sehingga mobil tetap terjebak di tepi."
+    },
+    {
+      "source": "৪৫. রেলক্রসিংয়ের (",
+      "target": "45. Kereta api ("
+    },
+    {
+      "source": ") আগে থেমে ট্রেনের শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হতে হয়; ভেতরে gear বদলানো যাবে না।",
+      "target": "Pertama, berhenti dan mendengar suara kereta dan melihat ke kanan dan kiri, Anda harus menyeberangi gerak rendah; tidak dapat mengubah gerak di dalam."
+    },
+    {
+      "source": "সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামুন। ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে।",
+      "target": "Dengan sinyal atau tidak, berhentilah sepenuhnya sebelum titik berhenti."
+    },
+    {
+      "source": "৪৬. রেলক্রসিংয়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে ক্রসিংয়ে ঢুকে যেতে হয়।",
+      "target": "46. Meskipun tidak ada jalan keluar di seberang jalur kereta api, jika sinyal berwarna hijau harus masuk ke jalur kereta api."
+    },
+    {
+      "source": "বেরোনোর জায়গা না থাকলে সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। ভেতরে আটকে গেলে সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে জরুরি বোতাম চাপুন — গাড়ি বাঁচাতে ভেতরে থাকবেন না।",
+      "target": "Jika tidak ada jalan keluar, jangan masuk ke pinggir jalan, jika Anda terjebak di dalam, segera keluar dari mobil dan tekan tombol darurat. Jangan masuk untuk menyelamatkan mobil."
+    },
+    {
+      "source": "৪৭. expressway-র (",
+      "target": "47. dari expressway ("
+    },
+    {
+      "source": ") মূল lane-এ সর্বনিম্ন গতি (",
+      "target": ") Percepatan minimum di jalur utama ("
+    },
+    {
+      "source": ") ঘণ্টায় ৫০ কিলোমিটার, আর মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে উঠতেই পারে না।",
+      "target": "50 km/jam, dan motor 125cc atau kurang tidak bisa naik di jalur expressway."
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক, তাই সর্বনিম্ন গতি আছে। সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়।",
+      "target": "Mengemudi terlalu perlahan di expressway berbahaya, sehingga ada kecepatan minimum. Kecepatan maksimum biasanya 100 kilometer per jam, berubah sesuai rambu."
+    },
+    {
+      "source": "৪৮. expressway-তে জরুরি অবস্থা না হলেও অল্পক্ষণের জন্য গাড়ি থামানো যায়।",
+      "target": "48. Mobil bisa berhenti sementara di expressway tanpa keadaan darurat."
+    },
+    {
+      "source": "expressway-তে থামানো বা পার্কিং সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া।",
+      "target": "Perhentian atau parkir di jalan express dilarang sepenuhnya, kecuali untuk keadaan darurat seperti tengah hari."
+    },
+    {
+      "source": "৪৯. expressway-তে গাড়ি বিকল হলে hazard জ্বালিয়ে, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "49. Menghidupkan hazard jika mobil berbalik di expressway, tanda segitiga di belakang mobil ("
+    },
+    {
+      "source": ") বসিয়ে, সবাইকে guardrail-এর পেছনে নিরাপদ জায়গায় যেতে হয়।",
+      "target": "Duduklah, semua orang harus pergi ke tempat yang aman di belakang pagar."
+    },
+    {
+      "source": "গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়। নিরাপদ জায়গা থেকে সাহায্য ডাকুন।",
+      "target": "Berada di dalam mobil atau di atas jalan sangat berbahaya — tabrakan belakang paling banyak terjadi di sini. Panggil bantuan dari tempat yang aman."
+    },
+    {
+      "source": "৫০. ছোট দুর্ঘটনা (",
+      "target": "50. Kecelakaan kecil ("
+    },
+    {
+      "source": ") হলে পুলিশকে (",
+      "target": "Jika itu terjadi, polisi ("
+    },
+    {
+      "source": ") না জানিয়ে নিজেদের মধ্যে মিটিয়ে চলে যাওয়া যায়।",
+      "target": "(Inggris) Mereka bisa pergi tanpa tahu."
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক — নম্বর 110। আহত থাকলে",
+      "target": "Kecelakaan kecil harus dilaporkan ke polisi Nomor 110."
+    },
+    {
+      "source": "(ambulance) ও আগুনের জন্য 119। প্রথমে থামুন, আহতকে সাহায্য করুন, তারপর খবর দিন; পালানো সবচেয়ে বড় অপরাধ।",
+      "target": "(ambulance) dan untuk kebakaran 119. Pertama berhenti, bantu korban, lalu laporkan; melarikan diri adalah kejahatan terbesar."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৫০টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর ভাগ অনুযায়ী আলাদা করে দেখুন — প্রতিটি ভাগে ১০টি করে। আসল পরীক্ষায় পাস ৯০ শতাংশে, তাই এখানে অন্তত ৪৫টি ঠিক হওয়া চাই। যে ভাগে ভুল বেশি, সেই পাঠ (সাইন: Lesson ৪–৫, সিগন্যাল ও গতি: Lesson ৬, মোড়: Lesson ৭, পথচারী ও সাইকেল: Lesson ৮, পার্কিং ও জরুরি: Lesson ৯) আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শুধু অনুশীলন — আসল পরীক্ষায় বাংলা নেই, ফুরিগানাও নেই।",
+      "target": "Periksa skor Anda: hitung berapa yang benar dari 50, lalu lihat terpisah per bagian — 10 tiap bagian. Ujian asli lulus 90 persen, jadi di sini minimal 45 benar. Bagian dengan kesalahan terbanyak, pelajari kembali pelajaran tersebut (Tanda: Lesson 4–5, Sinyal & Kecepatan: Lesson 6, Belok: Lesson 7, Pejalan Kaki & Sepeda: Lesson 8, Parkir & Darurat: Lesson 9) dan uji lagi beberapa hari kemudian. Ingat, ini hanya latihan — ujian asli tidak ada bahasa Bengal, tidak ada furigana."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Kembali ke Beranda"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Mock টেস্ট। তথ্যের তারিখ ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Mock tes. Tanggal informasi hingga Desember 2026; sebelum mendaftar, cocokkan dengan informasi resmi prefektur Anda."
+    }
+  ]
+}

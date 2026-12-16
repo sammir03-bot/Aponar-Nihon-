@@ -3,7 +3,7 @@
   "targetLanguage": "en",
   "page": "driving",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: Antigravity CLI Gemini (gemini-4-hydrogen-low) (711 strings), NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (515 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (177 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -203,12 +203,24 @@
       "target": "Lesson 9 — Parking, Railroad Crossings, Expressway & Emergencies"
     },
     {
-      "source": "আরও যা তৈরি হচ্ছে",
-      "target": "More in Progress"
+      "source": "আরও অনুশীলন",
+      "target": "More Practice"
     },
     {
-      "source": "নিচের বিষয়গুলো এখনো তৈরি হচ্ছে — তৈরি না হওয়া পাঠে কোনো ভুয়া লিংক দেওয়া হয়নি। তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
-      "target": "The topics below are still being created — no fake links have been given for unfinished lessons. Once ready, you will find the links from this page."
+      "source": "Mock টেস্ট তৈরি — নিচে লিংক দেওয়া আছে। আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে, সেটিতে কোনো ভুয়া লিংক দেওয়া হয়নি; তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
+      "target": "Mock Test created — links are below. Deeper practice lessons are still being created, no dummy links have been placed there; when ready you will get links from this page."
+    },
+    {
+      "source": "Mock পরীক্ষা — ৫০টি ঠিক-ভুল প্রশ্ন",
+      "target": "Mock Exam — 50 True/False Questions"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে ○× (সত্য/মিথ্যা) অনুশীলন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — পাঁচ ভাগে ১০টি করে মোট ৫০টি, উত্তর ও বাংলা ব্যাখ্যাসহ। আসল পরীক্ষার হিসাব (৯০ শতাংশে পাস) মাথায় রেখে নিজের স্কোর যাচাই করুন।",
+      "target": "○× (True/False) practice in exam format: Signs, Signals & Speed, Turns & Right-of-way, Pedestrians & Bicycles, Parking, Railroad Crossings, Expressways & Emergency — 5 sections of 10 each, total 50, with answers and Bengali explanations. Check your score keeping the real exam standard (90% pass) in mind."
+    },
+    {
+      "source": "Mock টেস্ট শুরু করুন",
+      "target": "Start Mock Test"
     },
     {
       "source": "তৈরি হচ্ছে",
@@ -219,16 +231,8 @@
       "target": "Going Deeper — Detailed Practice of Signs & Rules"
     },
     {
-      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "After 9 lessons, step-by-step by topic and by situation, deeper practice lessons are being created. No link yet."
-    },
-    {
-      "source": "Mock পরীক্ষা — সময় ধরে পূর্ণ অনুশীলন",
-      "target": "Mock exam — timed full practice"
-    },
-    {
-      "source": "আসল পরীক্ষার হিসাব ধরে (প্রশ্নসংখ্যা, সময়, ৯০ শতাংশে পাস) mock অনুশীলন তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "Mock practice is being created based on the real exam (number of questions, time, 90% pass). No link yet."
+      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। আপাতত Mock টেস্টের ৫০টি প্রশ্ন দিয়েই গভীর অনুশীলন করুন। এই কার্ডে এখনো কোনো লিংক নেই।",
+      "target": "Deeper practice lessons by sign and by situation are being created after the 9 lessons. For now, do deep practice with the 50 questions of the Mock Test. There are no links on this card yet."
     },
     {
       "source": "কীভাবে পড়বেন",

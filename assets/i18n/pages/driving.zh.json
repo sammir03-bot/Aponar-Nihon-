@@ -3,7 +3,7 @@
   "targetLanguage": "zh",
   "page": "driving",
   "reviewed": true,
-  "generatedBy": "validated reuse from prior JFT packs (131 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (1050 strings), Antigravity CLI Gemini (gemini-4-hydrogen-low) (135 strings), NVIDIA NIM z-ai/glm-5.3-flash (40 strings)",
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (103 strings), Local NLLB-200 distilled 600M (offline) (74 strings)",
   "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
   "entries": [
     {
@@ -203,12 +203,24 @@
       "target": "Lesson 9 — 停车、铁路道口、高速公路及紧急情况"
     },
     {
-      "source": "আরও যা তৈরি হচ্ছে",
-      "target": "其他正在制作的内容"
+      "source": "আরও অনুশীলন",
+      "target": "更多的练习"
     },
     {
-      "source": "নিচের বিষয়গুলো এখনো তৈরি হচ্ছে — তৈরি না হওয়া পাঠে কোনো ভুয়া লিংক দেওয়া হয়নি। তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
-      "target": "下列主题正在制作中 — 未完成的课程未提供任何链接。完成后您将从此页面获得链接。"
+      "source": "Mock টেস্ট তৈরি — নিচে লিংক দেওয়া আছে। আরও গভীর অনুশীলনের পাঠ এখনো তৈরি হচ্ছে, সেটিতে কোনো ভুয়া লিংক দেওয়া হয়নি; তৈরি হলে এই পেজ থেকেই লিংক পাবেন।",
+      "target": "下面是 Mock测试的链接.更深入的实践课程正在进行中,没有虚假链接."
+    },
+    {
+      "source": "Mock পরীক্ষা — ৫০টি ঠিক-ভুল প্রশ্ন",
+      "target": "Mock 考试 — 50 道判断题"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে ○× (সত্য/মিথ্যা) অনুশীলন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — পাঁচ ভাগে ১০টি করে মোট ৫০টি, উত্তর ও বাংলা ব্যাখ্যাসহ। আসল পরীক্ষার হিসাব (৯০ শতাংশে পাস) মাথায় রেখে নিজের স্কোর যাচাই করুন।",
+      "target": "考试结构 ○×（判断题）练习：标志、信号与速度、转弯与优先权、行人与自行车、停车、铁路道口、高速公路与紧急情况 — 分五部分，每部分 10 道，共 50 道，附答案及中文解析。请以实际考试评分标准（90% 及格）为准，检查您的得分。"
+    },
+    {
+      "source": "Mock টেস্ট শুরু করুন",
+      "target": "开始 Mock 测试"
     },
     {
       "source": "তৈরি হচ্ছে",
@@ -219,16 +231,8 @@
       "target": "深入学习 — 标志与规则的详细练习"
     },
     {
-      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "第9课后，逐步积累标记和场景，正在制作更深入的练习课。目前还没有链接。"
-    },
-    {
-      "source": "Mock পরীক্ষা — সময় ধরে পূর্ণ অনুশীলন",
-      "target": "模拟考试 — 计时完整练习"
-    },
-    {
-      "source": "আসল পরীক্ষার হিসাব ধরে (প্রশ্নসংখ্যা, সময়, ৯০ শতাংশে পাস) mock অনুশীলন তৈরি হচ্ছে। এখনো কোনো লিংক নেই।",
-      "target": "按真实考试标准（题数、时间、90%通过）制作模拟练习。目前还没有链接。"
+      "source": "৯টি পাঠের পর চিহ্ন ধরে ধরে ও পরিস্থিতি ধরে ধরে আরও গভীর অনুশীলনের পাঠ তৈরি হচ্ছে। আপাতত Mock টেস্টের ৫০টি প্রশ্ন দিয়েই গভীর অনুশীলন করুন। এই কার্ডে এখনো কোনো লিংক নেই।",
+      "target": "完成 9 课后，正在制作逐标志、逐场景的深度练习课程。目前请先用 Mock 测试的 50 道题进行深度练习。此卡片暂无链接。"
     },
     {
       "source": "কীভাবে পড়বেন",

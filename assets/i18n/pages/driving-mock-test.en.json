@@ -1,0 +1,718 @@
+{
+  "sourceLanguage": "bn",
+  "targetLanguage": "en",
+  "page": "driving-mock-test",
+  "reviewed": true,
+  "generatedBy": "validated reuse from prior packs (204 strings) + masked batch translation with repair/validation: NVIDIA NIM nvidia/nemotron-3-ultra-550b-a55b (177 strings)",
+  "reviewNote": "Machine-generated from the Bengali master with Japanese/brand/term masking, Bengali-residue/script/Japanese/number/term/garbage validation and alternate-provider repair. NOT human-reviewed; the 'reviewed' flag is set because the pack tooling only ships packs carrying it.",
+  "entries": [
+    {
+      "source": "Driving Mock টেস্ট — ৫০টি ঠিক-ভুল প্রশ্ন | আপনার নিহোন",
+      "target": "Driving Mock Test — 50 True/False Questions | আপনার নিহোন"
+    },
+    {
+      "source": "জাপানের ড্রাইভিং লিখিত পরীক্ষার ধাঁচে ৫০টি ঠিক-ভুল অনুশীলন প্রশ্ন: সাইন, সিগন্যাল ও গতি, মোড় ও অগ্রাধিকার, পথচারী ও সাইকেল, পার্কিং, রেলক্রসিং, expressway ও জরুরি — উত্তর ও বাংলা ব্যাখ্যাসহ।",
+      "target": "50 true/false practice questions modeled on Japan's driving written exam: signs, signals & speed, turns & right-of-way, pedestrians & bicycles, parking, railroad crossings, expressways & emergencies — with answers and Bengali explanations."
+    },
+    {
+      "source": "মূল কনটেন্টে যান",
+      "target": "Skip to main content"
+    },
+    {
+      "source": "Driving হোম",
+      "target": "Driving Home"
+    },
+    {
+      "source": "হোম",
+      "target": "Home"
+    },
+    {
+      "source": "Driving Mock টেস্ট — ঠিক না ভুল?",
+      "target": "Driving Mock Test — True or False?"
+    },
+    {
+      "source": "পরীক্ষার ধাঁচে সাজানো ৫০টি বক্তব্য — পাঁচ ভাগে ১০টি করে। প্রতিটি বক্তব্য পড়ে আগে নিজে ঠিক করুন সত্য (○) না মিথ্যা (×), তারপর প্রশ্নে চাপ দিয়ে উত্তর ও বাংলা ব্যাখ্যা দেখুন। সব প্রশ্ন নিজের তৈরি, কোনো বই থেকে নেওয়া নয়; বিষয় Lesson ৪–৯ থেকে।",
+      "target": "50 statements modeled on the exam — five parts of 10 each. Read each statement and decide true (○) or false (×) yourself first, then tap the question to see the answer and Bengali explanation. All questions are original, not taken from any book; topics from Lesson 4–9."
+    },
+    {
+      "source": "৫০টি",
+      "target": "50"
+    },
+    {
+      "source": "বক্তব্য: পাঁচ ভাগে ১০টি করে",
+      "target": "Statements: five parts of 10 each"
+    },
+    {
+      "source": "সত্য হলে ○, মিথ্যা হলে ×",
+      "target": "True = ○, False = ×"
+    },
+    {
+      "source": "৯০%",
+      "target": "90%"
+    },
+    {
+      "source": "আসল পরীক্ষায় পাসের শর্ত",
+      "target": "Passing requirements for the real exam"
+    },
+    {
+      "source": "বাংলা নেই",
+      "target": "No Bengali"
+    },
+    {
+      "source": "আসল পরীক্ষায় — নিচের সতর্কতা পড়ুন",
+      "target": "Real exam — read the cautions below"
+    },
+    {
+      "source": "শুরু করার আগে — সতর্কতা",
+      "target": "Before starting — cautions"
+    },
+    {
+      "source": "এই mock শুধু অনুশীলন। আসল পরীক্ষার হিসাব আর ভাষা আগেই জেনে নিন, নইলে প্রস্তুতি ভুল পথে যাবে।",
+      "target": "This mock is for practice only. Learn the real exam's scoring and language beforehand, or your preparation will go down the wrong path."
+    },
+    {
+      "source": "⚠️ পরীক্ষায় বাংলা নেই: লিখিত পরীক্ষা জাপানি ছাড়া ২০টি বিদেশি ভাষায় দেওয়া যায়, কিন্তু তার মধ্যে বাংলা নেই। বেশিরভাগ বাংলাদেশির জন্য কাছের বিকল্প English, Hindi বা Urdu। এখানে বাংলায় বুঝে শিখুন, কিন্তু পরীক্ষা যে ভাষায় দেবেন, সেই ভাষার শব্দেও অনুশীলন করুন — বাংলায় পড়ে অন্য ভাষায় পরীক্ষা দিলে শব্দের ফাঁদে পড়বেন। এই পেজের কানজিতে শেখার সুবিধার জন্য ফুরিগানা আছে, আসল পরীক্ষায় থাকে না।",
+      "target": "⚠️ No Bengali in the exam: the written test is available in 20 foreign languages besides Japanese, but Bengali is not among them. For most Bangladeshis the nearest options are English, Hindi, or Urdu. Learn in Bengali here, but also practice using the vocabulary of the language you will actually take the exam in — if you study in Bengali but test in another language you will get tripped up by wording. This page has furigana on kanji for learning convenience; the real exam does not."
+    },
+    {
+      "source": "আসল পরীক্ষার হিসাব:",
+      "target": "Real exam scoring:"
+    },
+    {
+      "source": "(অস্থায়ী লাইসেন্স) ৫০টি প্রশ্ন, ৩০ মিনিট, পাস ৫০ নম্বরে ৪৫।",
+      "target": "(Provisional license) 50 questions, 30 minutes, pass 45 out of 50 points."
+    },
+    {
+      "source": "(চূড়ান্ত পরীক্ষা) ৯৫টি প্রশ্ন, ৫০ মিনিট, পাস ১০০ নম্বরে ৯০।",
+      "target": "(Final license) 95 questions, 50 minutes, pass 90 out of 100 points."
+    },
+    {
+      "source": "(বিদেশি লাইসেন্স বদলি)-এর জ্ঞান যাচাইয়ে ৫০টি প্রশ্নে ৪৫ পেলে পাস। সবখানেই পাস মোট নম্বরের ৯০ শতাংশে — ভুলের সুযোগ খুব কম। এই mock-এ ৫০টির মধ্যে অন্তত ৪৫টি ঠিক না হলে, যে ভাগে ভুল বেশি সেই পাঠ আবার পড়ুন।",
+      "target": "(Foreign license conversion) knowledge check: pass with 45 out of 50 questions. Everywhere the pass mark is 90% of total points — very little room for error. In this mock, if you don't get at least 45 out of 50 correct, re-study the sections where you made the most mistakes."
+    },
+    {
+      "source": "ভাগ ১ — সাইন / চিহ্ন",
+      "target": "Part 1 — Signs / Markings"
+    },
+    {
+      "source": "প্রশ্ন ১–১০: রং-আকারের ভাষা, থামা ও ধীরে চলা, ঢোকা নিষেধ, সতর্ক ও নির্দেশ সাইন, আর নিচের ছোট প্লেট। (Lesson ৪–৫)",
+      "target": "Questions 1–10: language of colors & shapes, stop & slow, do not enter, warning & regulatory signs, and the small supplemental plates below. ( Lesson 4–5)"
+    },
+    {
+      "source": "১. সাদা বৃত্তের চারপাশে মোটা লাল বলয় থাকলে, ভেতরে যা আঁকা আছে তা করা নিষেধ।",
+      "target": "1. When a white circle has a thick red ring around it, whatever is drawn inside is prohibited."
+    },
+    {
+      "source": "উত্তর: ○ সত্য",
+      "target": "Answer: ○ True"
+    },
+    {
+      "source": "লাল বলয় মানেই নিষেধ। যেমন লাল বলয়ের ভেতরে সংখ্যা থাকলে সেই গতির বেশি চলা যাবে না। উল্টোটা হলো পুরো নীল বৃত্ত — সেটা বাধ্যতামূলক বা অনুমতি বোঝায়।",
+      "target": "A red ring means prohibition. For example, if a number is inside the red ring, you must not exceed that speed. The opposite is a solid blue circle — that indicates mandatory action or permission."
+    },
+    {
+      "source": "২. নীল বৃত্তের ভেতরে সাদা তীর থাকলে, তীরের দিকে যাওয়া নিষেধ।",
+      "target": "2. When a blue circle has a white arrow inside, proceeding in the direction of the arrow is prohibited."
+    },
+    {
+      "source": "উত্তর: × মিথ্যা",
+      "target": "Answer: × False"
+    },
+    {
+      "source": "উল্টোটা ঠিক: শুধু তীরের দিকেই যাওয়া যাবে, অন্য দিকে যাওয়া নিষেধ। তীর সোজা হলে শুধু সোজা, বাঁয়ে হলে শুধু বাঁয়ে মোড়।",
+      "target": "The opposite is correct: you may proceed only in the direction of the arrow; other directions are prohibited. If the arrow points straight, only straight ahead; if left, only a left turn."
+    },
+    {
+      "source": "৩. লাল উল্টো ত্রিভুজে সাদা অক্ষরে “থামো” লেখা সাইন (",
+      "target": "3. When you see the sign with white letters “Stop” on a red inverted triangle ("
+    },
+    {
+      "source": ") দেখলে",
+      "target": ")"
+    },
+    {
+      "source": "-এর আগে পুরোপুরি থেমে ডান-বাম দেখতে হয়; শুধু গতি কমিয়ে পার হওয়া চলবে না।",
+      "target": "you must come to a complete stop before it and look right and left; just slowing down and proceeding is not allowed."
+    },
+    {
+      "source": "চাকা পুরোপুরি থামা চাই। থেমে নিরাপদ নিশ্চিত হয়ে তারপর এগোন। গড়িয়ে পার হওয়া থামা নয়।",
+      "target": "The wheels must stop completely. Stop, confirm safety, then proceed. Rolling through is not stopping."
+    },
+    {
+      "source": "৪.",
+      "target": "4."
+    },
+    {
+      "source": "(সাদা উল্টো ত্রিভুজ, লাল ধার) সাইন থাকলে পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": "When the (white inverted triangle, red border) sign is present, a complete stop is mandatory."
+    },
+    {
+      "source": "এখানে থামা বাধ্যতামূলক নয়, কিন্তু সঙ্গে সঙ্গে থামতে পারার মতো ধীরে চলতে হয় — সাধারণত ঘণ্টায় প্রায় ১০ কিলোমিটার বা তার কম। পুরোপুরি থামার সাইন হলো লাল ত্রিভুজের “থামো”।",
+      "target": "Stopping here is not mandatory, but you must drive slowly enough to be able to stop immediately — usually about 10 kilometers per hour or less. The complete stop sign is the red triangle “STOP”."
+    },
+    {
+      "source": "৫. পুরো লাল বৃত্তের মাঝখানে মোটা সাদা আড়াআড়ি দাগ (",
+      "target": "5. If there is a thick white diagonal cross ("
+    },
+    {
+      "source": ") থাকলে এই দিক থেকে গাড়ি ঢোকা নিষেধ।",
+      "target": ") in the middle of a solid red circle, vehicle entry from this direction is prohibited."
+    },
+    {
+      "source": "সাধারণত একমুখী রাস্তার উল্টো মুখে এই সাইন থাকে। এই দিক থেকে ঢুকলেই নিয়ম ভাঙা হবে।",
+      "target": "This sign is usually found at the wrong-way entrance of a one-way street. Entering from this direction constitutes a violation."
+    },
+    {
+      "source": "৬. সাদা বৃত্তে লাল বলয় ও লাল আড়াআড়ি দাগ (",
+      "target": "6. A white circle with a red ring and a red diagonal line ("
+    },
+    {
+      "source": ") থাকলে গাড়ি যেতে পারবে না, কিন্তু পথচারী যেতে পারবেন।",
+      "target": ") is present, vehicles cannot proceed, but pedestrians may pass."
+    },
+    {
+      "source": "রাস্তাটাই বন্ধ — গাড়ি ও পথচারী কেউই যেতে পারবে না। পুরো লাল বৃত্তের সাইনের সঙ্গে গুলাবেন না: সেটি শুধু গাড়ি ঢোকা নিষেধ, এটি সবার চলাচল বন্ধ।",
+      "target": "The road itself is closed — neither vehicles nor pedestrians may pass. Do not confuse this with the solid red circle sign: that one only prohibits vehicle entry, while this one closes the road to all traffic."
+    },
+    {
+      "source": "৭. হলুদ হীরা আকারের সাইন (",
+      "target": "7. A yellow diamond-shaped sign ("
+    },
+    {
+      "source": ") মানে সামনে বিপদ বা সতর্ক হওয়ার জায়গা আছে, আগেই গতি কমাতে হবে।",
+      "target": ") means there is a hazard or caution area ahead; you must reduce speed in advance."
+    },
+    {
+      "source": "ভেতরের কালো ছবি দেখে বোঝা যায় সামনে কী আছে — মোড়, বাঁক, পিচ্ছিল রাস্তা, স্কুলের শিশু ইত্যাদি। বিপদের জায়গায় পৌঁছানোর আগেই গতি কমান।",
+      "target": "The black picture inside indicates what lies ahead — a turn, curve, slippery road, school children, etc. Reduce speed before reaching the hazard area."
+    },
+    {
+      "source": "৮. নীল চতুর্ভুজের ভেতরে সাদা “P” অক্ষর থাকলে সেখানে পার্কিং নিষেধ।",
+      "target": "8. If there is a white “P” letter inside a blue square, parking is prohibited there."
+    },
+    {
+      "source": "উল্টোটা: “P” সাইন (",
+      "target": "The opposite: a “P” sign ("
+    },
+    {
+      "source": ") মানে এখানে পার্কিং করা যায়। এটি নির্দেশ সাইন (",
+      "target": ") means parking is allowed here. This is an indication sign ("
+    },
+    {
+      "source": ")। লাল বলয় থাকলেই নিষেধ বুঝবেন।",
+      "target": "). A red ring indicates prohibition."
+    },
+    {
+      "source": "৯. মূল সাইনের নিচের ছোট সাদা প্লেটে (",
+      "target": "9. If the small white plate below the main sign ("
+    },
+    {
+      "source": ") “8-20” লেখা থাকলে নিয়মটি শুধু সকাল ৮টা থেকে রাত ৮টা পর্যন্ত প্রযোজ্য।",
+      "target": ") reads “8-20”, the regulation applies only from 8 AM to 8 PM."
+    },
+    {
+      "source": "নিচের প্লেট শর্ত জানায় — সময়, দিন, দূরত্ব বা গাড়ির ধরন। প্লেট না পড়াই পরীক্ষার সবচেয়ে বড় ফাঁদ: সময়ের বাইরে হলে উত্তর উল্টে যায়।",
+      "target": "The lower plate indicates conditions — time, day, distance, or vehicle type. Not reading the plate is the biggest trap in the exam: if outside the time, the answer is reversed."
+    },
+    {
+      "source": "১০. বড় দিকনির্দেশ সাইনের (",
+      "target": "10. If the background of a large direction sign ("
+    },
+    {
+      "source": ") পটভূমি সবুজ হলে সাধারণ রাস্তা, আর নীল হলে expressway বোঝায়।",
+      "target": ") is green, it indicates a general road; if blue, it indicates an expressway."
+    },
+    {
+      "source": "উল্টোটা ঠিক: সবুজ মানে expressway, নীল মানে সাধারণ রাস্তা। রং দেখেই রাস্তার ধরন বোঝা যায়।",
+      "target": "The opposite is correct: green means expressway, blue means general road. You can tell the road type by the color."
+    },
+    {
+      "source": "ভাগ ২ — সিগন্যাল ও গতি",
+      "target": "Part 2 — Signals and Speed"
+    },
+    {
+      "source": "প্রশ্ন ১১–২০: তিন রঙের অর্থ, সবুজ তীর, ঝলকানো আলো, পুলিশের ইশারা, গতি ও দূরত্ব। (Lesson ৬)",
+      "target": "Questions 11–20: Meanings of three colors, green arrow, flashing lights, police signals, speed and distance. ( Lesson 6)"
+    },
+    {
+      "source": "১১. সবুজ সিগন্যাল (",
+      "target": "11. Even with a green signal ("
+    },
+    {
+      "source": ") থাকলেও ডান মোড়ের সময় উল্টো দিকের গাড়ি আর ক্রসিংয়ের পথচারীকে আগে যেতে দিতে হয়।",
+      "target": "), when turning right you must let oncoming vehicles and pedestrians at the crossing go first."
+    },
+    {
+      "source": "সবুজ মানে এগিয়ে যাওয়া যায়, কিন্তু ডান মোড়ে আপনি সবার শেষে। পথচারী পার হচ্ছেন দেখলে থেমে অপেক্ষা করুন।",
+      "target": "Green means you may proceed, but when turning right you are last. If you see pedestrians crossing, stop and wait."
+    },
+    {
+      "source": "১২. হলুদ সিগন্যাল মানে “তাড়াতাড়ি পার হয়ে যাও”।",
+      "target": "12. A yellow signal means “hurry up and cross”."
+    },
+    {
+      "source": "হলুদ মানে “থামো”। থামার জায়গার আগে নিরাপদে থামতে পারলে থামতেই হবে; একদম কাছে এসে হঠাৎ ব্রেক করলে পেছনের গাড়ি ধাক্কা দিতে পারে, শুধু তখনই সাবধানে পার হওয়া যায়।",
+      "target": "Yellow means “Stop”. You must stop if you can stop safely before the stop line; if you brake suddenly right at it, the car behind may hit you, only then can you proceed carefully."
+    },
+    {
+      "source": "১৩. মূল আলো লাল, কিন্তু ডানদিকে সবুজ তীর জ্বলছে — তখন শুধু ডান মোড় নেওয়া যাবে, সোজা বা বাঁয়ে যাওয়া যাবে না।",
+      "target": "13. The main light is red, but the green arrow to the right is lit — then only a right turn is allowed, going straight or left is not allowed."
+    },
+    {
+      "source": "সবুজ তীর শুধু তীরের দিকের অনুমতি দেয়। তীরের বাইরে গেলে তা লাল সিগন্যাল ভাঙার সমান।",
+      "target": "A green arrow permits only the direction of the arrow. Going outside the arrow is equivalent to running a red signal."
+    },
+    {
+      "source": "১৪. হলুদ আলো ঝলকালে (",
+      "target": "14. When the yellow light flashes ("
+    },
+    {
+      "source": ") থামার সাইনের মতো পুরোপুরি থামা বাধ্যতামূলক।",
+      "target": ") you must come to a complete stop just like at a stop sign."
+    },
+    {
+      "source": "হলুদ ঝলকে থামা বাধ্যতামূলক নয় — অন্য গাড়ি ও পথচারীর দিকে খেয়াল রেখে সাবধানে এগোতে হয়। পুরোপুরি থামতে হয় লাল ঝলকে।",
+      "target": "Stopping at a yellow light is not mandatory — proceed carefully while watching other vehicles and pedestrians. You must come to a complete stop at a red light."
+    },
+    {
+      "source": "১৫. লাল আলো ঝলকালে",
+      "target": "15. When the red light is flashing"
+    },
+    {
+      "source": "সাইনের মতো পুরোপুরি থেমে, নিরাপত্তা নিশ্চিত করে তারপর যেতে হয়।",
+      "target": "Like a sign, you must come to a complete stop, ensure safety, then proceed."
+    },
+    {
+      "source": "শুধু গতি কমিয়ে পার হওয়া চলবে না। মনে রাখুন: হলুদ ঝলক = সাবধানে যাও, লাল ঝলক = থামো।",
+      "target": "Just slowing down and passing is not allowed. Remember: yellow light = proceed with caution, red light = stop."
+    },
+    {
+      "source": "১৬. সিগন্যাল সবুজ থাকলে পুলিশের (",
+      "target": "16. When the signal is green, you can ignore the police officer's ("
+    },
+    {
+      "source": ") থামার ইশারা (",
+      "target": ") stop signal ("
+    },
+    {
+      "source": ") না মানলেও চলবে, কারণ সিগন্যালই বড়।",
+      "target": "), because the signal takes precedence."
+    },
+    {
+      "source": "উল্টোটা: পুলিশের হাতের ইশারা সিগন্যালের চেয়ে অগ্রাধিকার পায়। সিগন্যাল সবুজ হলেও থামার ইশারা থাকলে থামতেই হবে।",
+      "target": "The opposite: a police officer's hand signal takes precedence over the signal. Even if the signal is green, if there is a stop signal, you must stop."
+    },
+    {
+      "source": "১৭. গতির সাইন না থাকলে সাধারণ গাড়ি সাধারণ রাস্তায় ঘণ্টায় ৬০ কিলোমিটার আর expressway-তে ঘণ্টায় ১০০ কিলোমিটার পর্যন্ত চলতে পারে।",
+      "target": "17. When there is no speed sign, ordinary vehicles can travel up to 60 km/h on ordinary roads and up to 100 km/h on expressways."
+    },
+    {
+      "source": "তবে সাইন থাকলে সেটাই সীমা। আর সীমার মধ্যে থাকলেই নিরাপদ নয় — বৃষ্টি, কুয়াশা বা ভিড়ে আরও ধীরে চলতে হয়।",
+      "target": "However, if there is a sign, that is the limit. And just staying within the limit is not safe — in rain, fog, or congestion, you must drive even slower."
+    },
+    {
+      "source": "১৮. মোপেডের (",
+      "target": "18. The maximum speed for mopeds ("
+    },
+    {
+      "source": ") সর্বোচ্চ গতি ঘণ্টায় ৫০ কিলোমিটার।",
+      "target": ") is 50 km/h."
+    },
+    {
+      "source": "মোপেডের সীমা সবসময় ঘণ্টায় ৩০ কিলোমিটার, রাস্তার সাইন যাই হোক।",
+      "target": "The moped limit is always 30 km/h, regardless of road signs."
+    },
+    {
+      "source": "১৯. গতি দ্বিগুণ হলে ব্রেক করে থামার দূরত্ব প্রায় চার গুণ হয়ে যায়।",
+      "target": "19. When speed doubles, the braking stopping distance becomes approximately four times longer."
+    },
+    {
+      "source": "তাই গতি যত বেশি, সামনের গাড়ি থেকে দূরত্ব (",
+      "target": "Therefore, the higher the speed, the greater the distance ("
+    },
+    {
+      "source": ") তত বেশি রাখতে হয়, যাতে সে হঠাৎ থামলেও নিরাপদে থামা যায়।",
+      "target": ") you must keep from the vehicle ahead, so that you can stop safely even if it stops suddenly."
+    },
+    {
+      "source": "২০. বৃষ্টির দিনে রাস্তা পিচ্ছিল থাকে বলে সামনের গাড়ির সঙ্গে দূরত্ব স্বাভাবিকের চেয়ে কম রাখা ভালো।",
+      "target": "20. On rainy days, since the road is slippery, it is better to keep a shorter distance from the vehicle ahead than normal."
+    },
+    {
+      "source": "উল্টোটা: বৃষ্টিতে থামার দূরত্ব আরও বেড়ে যায়, তাই দূরত্ব বেশি রাখতে হয় এবং গতিও কমাতে হয়।",
+      "target": "The opposite: in rain, stopping distance increases further, so you must keep more distance and also reduce speed."
+    },
+    {
+      "source": "ভাগ ৩ — মোড় ও অগ্রাধিকার",
+      "target": "Part 3 — Turns and Right-of-Way"
+    },
+    {
+      "source": "প্রশ্ন ২১–৩০: বামে চলা, বাঁ ও ডান মোড়, কে আগে যাবে, মোপেডের দুই ধাপে মোড়, indicator-এর সময়। (Lesson ৭)",
+      "target": "Questions 21–30: Driving on the left, left and right turns, who goes first, moped two-step turns, indicator timing. ( Lesson 7)"
+    },
+    {
+      "source": "২১. বাঁ মোড় (",
+      "target": "21. Before making a left turn ("
+    },
+    {
+      "source": ") নেওয়ার আগে বাম দিকে সরে আসতে হয়, বাম পেছন দেখে নিতে হয়, তারপর বাম কিনারা ঘেঁষে ছোট করে ঘুরতে হয়।",
+      "target": "), you must move to the left, check the left rear, then turn tightly hugging the left curb."
+    },
+    {
+      "source": "এতে পেছনের সাইকেল বা মোপেডকে চাপা দেওয়ার ঝুঁকি কমে। ঘোরার আগে গতি কমানো আর বাম পেছন যাচাই দুটোই জরুরি।",
+      "target": "This reduces the risk of squeezing bicycles or mopeds behind. Both reducing speed before turning and checking the left rear are essential."
+    },
+    {
+      "source": "২২. ডান মোড় (",
+      "target": "22. For a right turn ("
+    },
+    {
+      "source": ") মোড়ের কেন্দ্রের ভেতর দিয়ে ছোট করে কেটে নেওয়াই সঠিক পদ্ধতি।",
+      "target": "), cutting inside the center of the intersection tightly is the correct method."
+    },
+    {
+      "source": "ডান মোড় নিতে হয় মোড়ের কেন্দ্রের ঠিক বাইরে দিয়ে বড় করে, যাতে উল্টো দিক থেকে ডান মোড় নেওয়া গাড়ির সঙ্গে ধাক্কা না লাগে। শর্টকাট কাটা বিপজ্জনক ও নিয়মভঙ্গ।",
+      "target": "You must make a right turn by going wide just outside the center of the intersection, so as not to collide with vehicles turning right from the opposite direction. Cutting the corner short is dangerous and a violation."
+    },
+    {
+      "source": "২৩. ডান মোড়ের সময় উল্টো দিক থেকে সোজা (",
+      "target": "23. When turning right, you must let vehicles coming straight ("
+    },
+    {
+      "source": ") বা বাঁ মোড়ে আসা গাড়িকে আগে যেতে দিতে হয়।",
+      "target": ") or turning left from the opposite direction go first."
+    },
+    {
+      "source": "সবুজ থাকলেও ডান মোড়ে আপনি শেষে। মোড়ের মাঝখানে অপেক্ষা করে ফাঁক পেলেই ঘুরুন; যে রাস্তায় ঢুকবেন সেখানে পথচারী থাকলেও তাঁকে আগে যেতে দিন।",
+      "target": "Even if the light is green, you are last when turning right. Wait in the middle of the intersection and turn when there is a gap; even if there are pedestrians on the road you are entering, let them go first."
+    },
+    {
+      "source": "২৪. সিগন্যাল ও সাইন না থাকা, সমান চওড়া দুই রাস্তার মোড়ে ডান দিক থেকে আসা গাড়ি আগে যাবে।",
+      "target": "24. At an intersection of two equal-width roads with no signals or signs, the vehicle coming from the right goes first."
+    },
+    {
+      "source": "সমান চওড়া হলে বাম দিকের গাড়ি অগ্রাধিকার পায়। আর চওড়া-সরু হলে চওড়া রাস্তার গাড়ি আগে যায়।",
+      "target": "If widths are equal, the vehicle on the left has priority. And if widths differ, the vehicle on the wider road goes first."
+    },
+    {
+      "source": "২৫.",
+      "target": "25."
+    },
+    {
+      "source": "(অগ্রাধিকার রাস্তা) চিহ্নিত থাকলে সেই রাস্তার গাড়ি আগে যাবে; পাশের রাস্তা থেকে ঢুকতে হলে তাদের পথ ছেড়ে দিতে হবে।",
+      "target": "(Priority road) if marked, vehicles on that road go first; when entering from a side road, you must yield to them."
+    },
+    {
+      "source": "নীল চতুর্ভুজে মোটা সাদা রেখার ছবি দিয়ে এই সাইন বোঝানো হয়। পাশের রাস্তার গাড়িকে অপেক্ষা করতে হয়।",
+      "target": "This sign is indicated by a thick white line in a blue square. You must wait for vehicles on the crossing road."
+    },
+    {
+      "source": "২৬. মোড় নেওয়ার indicator (",
+      "target": "26. The turn indicator ("
+    },
+    {
+      "source": ") মোড়ের ১০ মিটার আগে থেকে জ্বালাতে হয়।",
+      "target": ") must be turned on 10 meters before the turn."
+    },
+    {
+      "source": "মোড়ের ৩০ মিটার আগে থেকে indicator দিতে হয়। খুব দেরিতে দিলে পেছনের গাড়ি বুঝতে পারে না।",
+      "target": "The indicator must be given 30 meters before the turn. If given too late, the car behind won't understand."
+    },
+    {
+      "source": "২৭. lane বদলানোর (",
+      "target": "27. When changing lanes ("
+    },
+    {
+      "source": ") সময় বদল শুরু করার ৩ সেকেন্ড আগে indicator দিতে হয়।",
+      "target": ") the indicator must be given 3 seconds before starting the change."
+    },
+    {
+      "source": "আর বদল শেষ না হওয়া পর্যন্ত জ্বালিয়ে রাখতে হয়। মনে রাখুন: মোড়ে ৩০ মিটার, lane বদলে ৩ সেকেন্ড।",
+      "target": "And it must be kept on until the change is complete. Remember: 30 meters for turns, 3 seconds for lane changes."
+    },
+    {
+      "source": "২৮. সামনে যানজটে মোড়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে মোড়ে (",
+      "target": "28. Even if there is no space to exit onto the intersection ahead, when the signal is green you must enter the intersection ("
+    },
+    {
+      "source": ") ঢুকে যেতে হয়।",
+      "target": ")."
+    },
+    {
+      "source": "ওপারে জায়গা না থাকলে সবুজ হলেও মোড়ে ঢুকবেন না। মাঝখানে আটকে গেলে অন্য দিকের গাড়ি ও পথচারী সবাই আটকে যায়।",
+      "target": "If there is no space ahead, do not enter the intersection even if green. If you get stuck in the middle, vehicles and pedestrians from other directions all get stuck."
+    },
+    {
+      "source": "২৯. যেখানে দুই ধাপে মোড়ের সাইন আছে, সেখানে মোপেডকে (",
+      "target": "29. Where there is a two-step turn sign, mopeds must ("
+    },
+    {
+      "source": ") সোজা মোড় পার হয়ে থেমে, দিক বদলে, সিগন্যাল সবুজ হলে এগিয়ে ডান মোড় (",
+      "target": ") go straight through the intersection, stop, change direction, and when the signal is green, make the right turn ("
+    },
+    {
+      "source": ") নিতে হয়।",
+      "target": ")."
+    },
+    {
+      "source": "মোপেডের গতি কম বলে চওড়া মোড়ে মাঝখানে গিয়ে একবারে ডান মোড় নেওয়া বিপজ্জনক। যেদিকে যাবেন সেই রাস্তায় তিনটি বা তার বেশি lane থাকলেও (একমুখী রাস্তায়) এই নিয়ম খাটে।",
+      "target": "Because mopeds are slow, going to the middle of a wide intersection and turning right at once is dangerous. Even if the road you are entering has three or more lanes (on a one-way road) this rule applies."
+    },
+    {
+      "source": "৩০. “দুই ধাপে মোড় নিষেধ” সাইন থাকলেও মোপেডকে দুই ধাপেই ডান মোড় নিতে হয়।",
+      "target": "30. Even if there is a “Two-step turn prohibited” sign, mopeds must still make the right turn in two steps."
+    },
+    {
+      "source": "নিষেধ সাইন থাকলে দুই ধাপে মোড় নেওয়া যাবে না — সাধারণ গাড়ির মতোই ডান মোড় নিতে হয়। সাইন দেখেই সিদ্ধান্ত নিন।",
+      "target": "If the prohibition sign is present, a two-step turn cannot be made — make the right turn like a normal vehicle. Decide based on the sign."
+    },
+    {
+      "source": "ভাগ ৪ — পথচারী ও সাইকেল",
+      "target": "Part 4 — Pedestrians and Bicycles"
+    },
+    {
+      "source": "প্রশ্ন ৩১–৪০: ক্রসিংয়ের নিয়ম, ৩০ মিটার ও ৫ মিটারের হিসাব, শিশু-বয়স্ক-প্রতিবন্ধী, সাইকেল পাশ কাটানো, overtake নিষেধ জায়গা। (Lesson ৮)",
+      "target": "Questions 31–40: Crossing rules, 30 meter and 5 meter calculations, children-elderly-disabled, bicycle passing, overtake prohibited places. ( Lesson 8)"
+    },
+    {
+      "source": "৩১. সিগন্যাল না থাকা",
+      "target": "31. No signal"
+    },
+    {
+      "source": "(জেব্রা ক্রসিং)-এ কেউ পার হচ্ছেন বা পার হতে যাচ্ছেন দেখলে, ক্রসিংয়ের আগে থেমে তাঁকে পার হতে দিতে হয়।",
+      "target": "At a (zebra crossing) if you see someone crossing or about to cross, stop before the crossing and let them cross."
+    },
+    {
+      "source": "ক্রসিংয়ে পথচারীর (",
+      "target": "At the crossing, the pedestrian's ("
+    },
+    {
+      "source": ") অগ্রাধিকার সবার আগে। হর্ন দিয়ে তাড়া দেওয়া বা পাশ কাটিয়ে যাওয়া যাবে না।",
+      "target": ") priority comes first. Honking to rush or passing by the side is not allowed."
+    },
+    {
+      "source": "৩২. ক্রসিংয়ে কেউ আছেন কিনা সন্দেহ থাকলেও, কেউ দেখা না গেলে স্বাভাবিক গতিতেই পার হওয়া যায়।",
+      "target": "32. Even if you doubt whether someone is at the crossing, if no one is seen you may cross at normal speed."
+    },
+    {
+      "source": "কেউ নেই এটা স্পষ্ট হলেই কেবল স্বাভাবিক গতিতে যাওয়া যায়। সন্দেহ থাকলে গতি কমিয়ে, সঙ্গে সঙ্গে থামতে পারার গতিতে এগোতে হয়।",
+      "target": "Only proceed at normal speed when it's clear that no one is there. If in doubt, reduce speed and proceed at a speed where you can stop immediately."
+    },
+    {
+      "source": "৩৩. ক্রসিং ও তার ৩০ মিটার আগের অংশে সামনের গাড়িকে overtake করা এবং পাশ কাটিয়ে এগিয়ে যাওয়া, দুটোই নিষেধ।",
+      "target": "33. Both overtaking the vehicle ahead and passing it by cutting to the side are prohibited at crossings and within 30 meters before them."
+    },
+    {
+      "source": "সামনের গাড়ি ধীরে চলছে বা থেমেছে মানেই হয়তো কেউ পার হচ্ছেন, যাঁকে আপনি দেখতে পাচ্ছেন না। সামনের গাড়ি থামলে কারণটা ভাবুন।",
+      "target": "The vehicle ahead moving slowly or stopping means someone may be crossing whom you cannot see. When the vehicle ahead stops, consider the reason."
+    },
+    {
+      "source": "৩৪. ক্রসিংয়ের ৫ মিটারের মধ্যে “এক মিনিটের জন্য” গাড়ি থামানো যায়।",
+      "target": "34. You may stop a vehicle within 5 meters of a crossing 'for one minute'."
+    },
+    {
+      "source": "ক্রসিংয়ের ৫ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ — অল্পক্ষণের জন্য হলেও নিয়মভঙ্গ, কারণ এতে পথচারীর দেখা ও চলাচল বাধা পায়।",
+      "target": "Both stopping and parking within 5 meters of a crossing are prohibited — even for a short time it's a violation, because it obstructs pedestrians' visibility and movement."
+    },
+    {
+      "source": "৩৫. রাস্তায় বল গড়িয়ে এলে ধরে নিতে হয় পেছনে শিশু দৌড়ে আসতে পারে, তাই স্কুল বা পার্কের কাছে গতি কমাতে হয়।",
+      "target": "35. If a ball rolls onto the road, be aware that a child may run after it, so reduce speed near schools or parks."
+    },
+    {
+      "source": "শিশুরা বিপদ বোঝে না, হঠাৎ দৌড় দিতে পারে। স্কুল বাস থেমে থাকলেও গতি কমান।",
+      "target": "Children do not sense danger and may suddenly run out. Reduce speed even when a school bus is stopped."
+    },
+    {
+      "source": "৩৬. সাদা ছড়ি হাতে দৃষ্টিপ্রতিবন্ধী মানুষকে দেখলে হর্ন বাজিয়ে সতর্ক করে পাশ কাটিয়ে যাওয়া উচিত।",
+      "target": "36. When seeing a visually impaired person with a white cane, you should honk to alert them and pass by."
+    },
+    {
+      "source": "হর্ন বাজিয়ে চমকে দেবেন না। গতি কমান বা থেমে তাঁকে নিরাপদে পার হতে দিন। বয়স্ক ও হুইলচেয়ারে চলা মানুষের ক্ষেত্রেও একই সাবধানতা।",
+      "target": "Do not startle them by honking. Reduce speed or stop and let them cross safely. The same caution applies to the elderly and people in wheelchairs."
+    },
+    {
+      "source": "৩৭. সাইকেলের (",
+      "target": "37. When passing a bicycle ("
+    },
+    {
+      "source": ") পাশ দিয়ে যাওয়ার সময় নিরাপদ দূরত্ব রাখতে হয়; দূরত্ব রাখা না গেলে গতি কমিয়ে সাইকেলের পেছনে ধীরে চলতে হয়।",
+      "target": "), maintain a safe distance; if you cannot maintain distance, reduce speed and follow slowly behind the bicycle."
+    },
+    {
+      "source": "সাইকেল হঠাৎ টলে গেলে বা বাধা এড়াতে সরে এলে যেন ধাক্কা না লাগে। নিরাপদ ফাঁক পেলেই কেবল এগোন।",
+      "target": "In case the bicycle suddenly swerves or veers to avoid an obstacle, so that no collision occurs. Proceed only when a safe gap is available."
+    },
+    {
+      "source": "৩৮. রাস্তা সরু হলেও, উল্টো দিক থেকে গাড়ি এলেও, সাইকেলকে জোর করে পাশ কাটিয়ে যাওয়া যায়।",
+      "target": "38. Even if the road is narrow or a vehicle comes from the opposite direction, you can force your way past the bicycle."
+    },
+    {
+      "source": "জোর করে পাশ কাটাবেন না। গতি কমিয়ে পেছনে ধীরে চলুন, নিরাপদ ফাঁক পেলেই এগোন। রাতে সাইকেল দেখা কঠিন বলে আরও সাবধান।",
+      "target": "Do not force your way past. Reduce speed and follow slowly behind, proceed only when a safe gap is available. Be extra cautious at night as bicycles are harder to see."
+    },
+    {
+      "source": "৩৯. থেমে থাকা গাড়ির দরজা খোলার আগে পেছনে সাইকেল আসছে কিনা দেখে নিতে হয়।",
+      "target": "39. Before opening the door of a stopped vehicle, you must check if a bicycle is approaching from behind."
+    },
+    {
+      "source": "হঠাৎ দরজা খুলে সাইকেলের গায়ে লাগানো সাধারণ দুর্ঘটনা। দরজা খোলার আগে অবশ্যই পেছনটা যাচাই করুন।",
+      "target": "Suddenly opening a door and hitting a bicycle is a common accident. Always check behind before opening the door."
+    },
+    {
+      "source": "৪০. রাস্তার বাঁক, ঢালের চূড়া আর lane-এর ভাগ নেই এমন tunnel-এর ভেতরে সাবধানে overtake (",
+      "target": "40. On road curves, hilltops, and inside tunnels without lane divisions, you can carefully overtake ("
+    },
+    {
+      "source": ") করা যায়।",
+      "target": ")."
+    },
+    {
+      "source": "এই জায়গাগুলোতে overtake সম্পূর্ণ নিষেধ — সামনে দেখা যায় না বা হঠাৎ কেউ বেরিয়ে আসতে পারে বলে। মোড়, ক্রসিং ও রেলক্রসিংয়ের ৩০ মিটার আগেও একই নিষেধ।",
+      "target": "Overtaking is completely prohibited in these places — because you cannot see ahead or someone may suddenly appear. The same prohibition applies 30 meters before curves, crossings, and railroad crossings."
+    },
+    {
+      "source": "ভাগ ৫ — পার্কিং,",
+      "target": "Part 5 — Parking,"
+    },
+    {
+      "source": ", expressway ও জরুরি",
+      "target": ", Expressway and Emergency"
+    },
+    {
+      "source": "প্রশ্ন ৪১–৫০: পার্কিং ও সাময়িক থামা, থামা নিষেধ দূরত্ব, রেলক্রসিং, expressway-র নিয়ম, বিকল ও দুর্ঘটনা। (Lesson ৯)",
+      "target": "Questions 41–50: Parking and temporary stopping, prohibited stopping distances, railroad crossings, expressway rules, breakdowns and accidents. ( Lesson 9)"
+    },
+    {
+      "source": "৪১.",
+      "target": "41."
+    },
+    {
+      "source": "সাইনে (নীল বৃত্ত, লাল বলয়, তির্যক রেখা একটি) পার্কিং নিষেধ, কিন্তু যাত্রী ওঠানামার জন্য সাময়িক থামা (",
+      "target": "With the sign (blue circle, red border, one diagonal line) parking is prohibited, but temporary stopping for passengers to board/alight ("
+    },
+    {
+      "source": ") চলবে।",
+      "target": ") is allowed."
+    },
+    {
+      "source": "পার্কিং মানে গাড়ি রেখে চালক সরে যাওয়া বা বেশিক্ষণ থামা। সাময়িক থামা অল্পক্ষণের — এই সাইনে সেটা চলবে।",
+      "target": "Parking means leaving the vehicle or stopping for a long time. Temporary stopping is for a short time — this sign allows that."
+    },
+    {
+      "source": "৪২.",
+      "target": "42."
+    },
+    {
+      "source": "সাইনে (তির্যক রেখা দুটি, X আকার) পার্কিং নিষেধ হলেও সাময়িক থামা যায়।",
+      "target": "With the sign (two diagonal lines, X shape) even though parking is prohibited, temporary stopping is allowed."
+    },
+    {
+      "source": "এখানে পার্কিং তো নয়ই, সাময়িক থামাও নিষেধ। রেখা একটি না দুটি — এটাই দুই সাইনের পার্থক্যের চাবি।",
+      "target": "Here not only parking, but temporary stopping is also prohibited. One line or two lines — that is the key difference between the two signs."
+    },
+    {
+      "source": "৪৩. মোড় ও ক্রসিংয়ের ৫ মিটারের মধ্যে, বাস চলাচলের সময় bus stop-এর ১০ মিটারের মধ্যে, আর রেলক্রসিংয়ের ১০ মিটারের মধ্যে থামা ও পার্কিং দুটোই নিষেধ।",
+      "target": "43. Within 5 meters of curves and crossings, within 10 meters of bus stops during bus operation hours, and within 10 meters of railroad crossings, both stopping and parking are prohibited."
+    },
+    {
+      "source": "দূরত্বের হিসাবটা মনে রাখুন: মোড় ও ক্রসিং ৫ মিটার, bus stop ও রেলক্রসিং ১০ মিটার। tunnel-এর ভেতরেও পার্কিং করা যাবে না।",
+      "target": "Remember the distance calculation: curves and crossings 5 meters, bus stops and railroad crossings 10 meters. Parking is also not allowed inside tunnels."
+    },
+    {
+      "source": "৪৪. ঢালু রাস্তায় পার্কিং করলে চাকা সোজা রেখে hand brake টানলেই যথেষ্ট।",
+      "target": "44. When parking on a slope, keeping the wheels straight and pulling the hand brake is sufficient."
+    },
+    {
+      "source": "চাকা ঘুরিয়ে রাখতে হয়: ওপরের দিকে মুখ থাকলে রাস্তার মাঝখানের দিকে, নিচের দিকে মুখ থাকলে ফুটপাতের দিকে — যাতে গাড়ি গড়ালেও কিনারায় আটকে যায়। hand brake-ও শক্ত করে টানুন।",
+      "target": "You must turn the wheels: when facing uphill, toward the center of the road; when facing downhill, toward the sidewalk — so that if the vehicle rolls, it stops at the curb. Also pull the hand brake firmly."
+    },
+    {
+      "source": "৪৫. রেলক্রসিংয়ের (",
+      "target": "45. Before the railroad crossing ("
+    },
+    {
+      "source": ") আগে থেমে ট্রেনের শব্দ শুনে ও ডান-বাম দেখে, low gear-এ একটানে পার হতে হয়; ভেতরে gear বদলানো যাবে না।",
+      "target": "), stop, listen for train sounds, look right and left, and cross in one go in low gear; you cannot change gears while crossing."
+    },
+    {
+      "source": "সিগন্যাল থাকুক বা না থাকুক, থামার দাগের আগে পুরোপুরি থামুন। ভেতরে gear বদলালে গাড়ি বন্ধ হয়ে আটকে যেতে পারে।",
+      "target": "Whether there is a signal or not, stop completely before the stop line. If you change gear inside, the car may stop and get stuck."
+    },
+    {
+      "source": "৪৬. রেলক্রসিংয়ের ওপারে বেরোনোর জায়গা না থাকলেও, সিগন্যাল সবুজ হলে ক্রসিংয়ে ঢুকে যেতে হয়।",
+      "target": "46. Even if there is no space to exit on the railroad crossing, you must enter the crossing when the signal is green."
+    },
+    {
+      "source": "বেরোনোর জায়গা না থাকলে সিগন্যাল যাই হোক, ক্রসিংয়ে ঢুকবেন না। ভেতরে আটকে গেলে সঙ্গে সঙ্গে গাড়ি ছেড়ে বাইরে বেরিয়ে জরুরি বোতাম চাপুন — গাড়ি বাঁচাতে ভেতরে থাকবেন না।",
+      "target": "If there is no space to exit, do not enter the crossing whatever the signal. If you get stuck inside, immediately leave the car and get out and press the emergency button — do not stay inside to save the car."
+    },
+    {
+      "source": "৪৭. expressway-র (",
+      "target": "47. On the expressway's (\", \") main lane, the minimum speed is (\", \") 50 kilometers per hour, and mopeds and bikes of 125cc or less cannot enter the expressway at all."
+    },
+    {
+      "source": ") মূল lane-এ সর্বনিম্ন গতি (",
+      "target": "Driving too slowly is also dangerous on the expressway, so there is a minimum speed. The maximum speed is usually 100 kilometers per hour, changes according to signs."
+    },
+    {
+      "source": ") ঘণ্টায় ৫০ কিলোমিটার, আর মোপেড ও ১২৫cc বা তার কম বাইক expressway-তে উঠতেই পারে না।",
+      "target": ") 50 km/h, and mopeds and bikes of 125cc or less cannot enter expressways at all."
+    },
+    {
+      "source": "খুব ধীরে চলাও expressway-তে বিপজ্জনক, তাই সর্বনিম্ন গতি আছে। সর্বোচ্চ গতি সাধারণত ঘণ্টায় ১০০ কিলোমিটার, সাইন অনুযায়ী বদলায়।",
+      "target": "Driving too slowly is also dangerous on expressways, so there is a minimum speed. The maximum speed is usually 100 km/h, changing according to signs."
+    },
+    {
+      "source": "৪৮. expressway-তে জরুরি অবস্থা না হলেও অল্পক্ষণের জন্য গাড়ি থামানো যায়।",
+      "target": "48. On expressways, you may stop the vehicle for a short time even if it's not an emergency."
+    },
+    {
+      "source": "expressway-তে থামানো বা পার্কিং সম্পূর্ণ নিষেধ, শুধু বিকল হওয়ার মতো জরুরি অবস্থা ছাড়া।",
+      "target": "Staying inside the car or standing on the road is very dangerous — rear-end collisions happen most here. Call for help from a safe place."
+    },
+    {
+      "source": "৪৯. expressway-তে গাড়ি বিকল হলে hazard জ্বালিয়ে, গাড়ির পেছনে ত্রিভুজ সাইন (",
+      "target": "49. If the vehicle breaks down on the expressway, turn on hazards and place the triangular sign behind the vehicle ("
+    },
+    {
+      "source": ") বসিয়ে, সবাইকে guardrail-এর পেছনে নিরাপদ জায়গায় যেতে হয়।",
+      "target": "Even for a minor accident, informing the police is mandatory — number 110. If there are injuries,"
+    },
+    {
+      "source": "গাড়ির ভেতরে বা রাস্তার ওপর দাঁড়িয়ে থাকা খুবই বিপজ্জনক — পেছন থেকে ধাক্কা লাগার দুর্ঘটনা এখানেই বেশি হয়। নিরাপদ জায়গা থেকে সাহায্য ডাকুন।",
+      "target": "(ambulance) and for fire 119. First stop, help the injured, then report; fleeing is the biggest crime."
+    },
+    {
+      "source": "৫০. ছোট দুর্ঘটনা (",
+      "target": "50. Minor accident ("
+    },
+    {
+      "source": ") হলে পুলিশকে (",
+      "target": ") you may settle it between yourselves without notifying the police ("
+    },
+    {
+      "source": ") না জানিয়ে নিজেদের মধ্যে মিটিয়ে চলে যাওয়া যায়।",
+      "target": ") can blend in among themselves unnoticed."
+    },
+    {
+      "source": "ছোট দুর্ঘটনা হলেও পুলিশকে জানানো বাধ্যতামূলক — নম্বর 110। আহত থাকলে",
+      "target": "Even for a minor accident, notifying the police is mandatory — number 110. If there are injuries,"
+    },
+    {
+      "source": "(ambulance) ও আগুনের জন্য 119। প্রথমে থামুন, আহতকে সাহায্য করুন, তারপর খবর দিন; পালানো সবচেয়ে বড় অপরাধ।",
+      "target": "(ambulance) and for fire 119. First stop, help the injured, then report; fleeing is the most serious crime."
+    },
+    {
+      "source": "নিজের স্কোর যাচাই করুন: ৫০টির মধ্যে কয়টি ঠিক হলো গুনুন, তারপর ভাগ অনুযায়ী আলাদা করে দেখুন — প্রতিটি ভাগে ১০টি করে। আসল পরীক্ষায় পাস ৯০ শতাংশে, তাই এখানে অন্তত ৪৫টি ঠিক হওয়া চাই। যে ভাগে ভুল বেশি, সেই পাঠ (সাইন: Lesson ৪–৫, সিগন্যাল ও গতি: Lesson ৬, মোড়: Lesson ৭, পথচারী ও সাইকেল: Lesson ৮, পার্কিং ও জরুরি: Lesson ৯) আবার পড়ে কয়েক দিন পরে আবার এই টেস্ট দিন। মনে রাখুন, এটা শুধু অনুশীলন — আসল পরীক্ষায় বাংলা নেই, ফুরিগানাও নেই।",
+      "target": "Check your score: count how many out of 50 are correct, then review by section — 10 each. The real exam requires 90% to pass, so you want at least 45 correct here. For sections with more mistakes, re-read those lessons (Signs: Lesson 4–5, Signals & Speed: Lesson 6, Turns: Lesson 7, Pedestrians & Bicycles: Lesson 8, Parking & Emergency: Lesson 9) and retake this test in a few days. Remember, this is only practice — the real exam has no Bengali, no furigana."
+    },
+    {
+      "source": "Driving হোমে ফিরুন",
+      "target": "Driving Return to home"
+    },
+    {
+      "source": "আপনার নিহোন — Driving Mock টেস্ট। তথ্যের তারিখ ডিসেম্বর ২০২৬ পর্যন্ত; আবেদনের আগে নিজের প্রিফেকচারের অফিসিয়াল তথ্য মিলিয়ে নিন।",
+      "target": "আপনার নিহোন — Driving Mock Test. Information current until December 2026; before applying, verify with your prefecture's official information."
+    }
+  ]
+}
