@@ -294,7 +294,10 @@
       } else link.removeAttribute('aria-current');
     });
     $('dateRange').hidden = section.id !== 'overview';
-    if (moveFocus) $('title').focus();
+    if (moveFocus) {
+      $('title').focus({preventScroll:true});
+      window.scrollTo(0, 0);
+    }
   }
 
   async function refresh() {
@@ -335,7 +338,18 @@
       if (!session) { location.replace('/auth.html'); return; }
       const admin = await AN.profile();
       if (admin?.role !== 'admin') { location.replace('/profile.html'); return; }
-      $('adminEmail').textContent = admin.email || session.user.email || 'Administrator';
+      const meta = session.user.user_metadata || {};
+      const displayName = admin.full_name || meta.full_name || meta.name || 'Administrator';
+      $('adminRole').textContent = 'Administrator';
+      $('adminName').textContent = displayName;
+      $('adminEmail').textContent = admin.email || session.user.email || '';
+      $('adminInitials').textContent = displayName.trim().split(/\s+/).slice(0, 2)
+        .map(part => Array.from(part)[0]).join('').toUpperCase();
+      const photo = admin.avatar_url || meta.avatar_url || meta.picture;
+      if (photo) {
+        $('adminPhoto').onload = () => { $('adminPhoto').hidden = false; };
+        $('adminPhoto').src = photo;
+      }
       $('loadStatus').hidden = true;
       $('dashboard').hidden = false;
       $('logout').onclick = () => AN.logout().catch(() => {
@@ -344,6 +358,12 @@
       $('export').disabled = true;
       $('export').onclick = () => exportCsv(filteredStudents(), 'aponar-students.csv');
       $('refresh').onclick = refresh;
+      $('resetStudentFilters').textContent = 'Reset filters';
+      $('studentFilters').onsubmit = event => event.preventDefault();
+      $('studentFilters').onreset = () => {
+        // The native reset applies the form defaults after dispatching this event.
+        requestAnimationFrame(() => { renderStudents(); $('search').focus(); });
+      };
       $('search').addEventListener('input', renderStudents);
       for (const id of ['levelFilter', 'languageFilter', 'statusFilter', 'sort']) $(id).addEventListener('change', renderStudents);
       $('dashboard').addEventListener('click', event => {

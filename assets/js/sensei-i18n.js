@@ -4,6 +4,8 @@
 
   const messages = {
     bn: {
+      "sensei.homework": "অ্যাসাইনমেন্ট",
+      "sensei.submissions": "জমা পড়েছে",
       "sensei.who": "আপনি কে?",
       "sensei.studentIntent": "আমি জাপানি শিখব",
       "sensei.teacherIntent": "আমি ক্লাস নেব, কুইজ বানাব",
@@ -53,6 +55,8 @@
       "sensei.coming": "পরবর্তী ধাপে আসছে",
     },
     ja: {
+      "sensei.homework": "課題",
+      "sensei.submissions": "提出数",
       "sensei.who": "あなたはどちらですか？",
       "sensei.studentIntent": "日本語を学びます",
       "sensei.teacherIntent": "授業を行い、クイズを作ります",
@@ -102,6 +106,8 @@
       "sensei.coming": "今後のフェーズで提供予定",
     },
     en: {
+      "sensei.homework": "Assignments",
+      "sensei.submissions": "Submissions",
       "sensei.who": "Who are you?",
       "sensei.studentIntent": "I will learn Japanese",
       "sensei.teacherIntent": "I will teach classes and make quizzes",
@@ -151,6 +157,8 @@
       "sensei.coming": "Coming in a later phase",
     },
     vi: {
+      "sensei.homework": "Bài tập",
+      "sensei.submissions": "Bài đã nộp",
       "sensei.who": "Bạn là ai?",
       "sensei.studentIntent": "Tôi sẽ học tiếng Nhật",
       "sensei.teacherIntent": "Tôi sẽ dạy và tạo bài kiểm tra",
@@ -200,6 +208,8 @@
       "sensei.coming": "Có trong giai đoạn sau",
     },
     ne: {
+      "sensei.homework": "गृहकार्य",
+      "sensei.submissions": "पेस गरिएका उत्तर",
       "sensei.who": "तपाईं को हुनुहुन्छ?",
       "sensei.studentIntent": "म जापानी सिक्नेछु",
       "sensei.teacherIntent": "म कक्षा लिनेछु र क्विज बनाउनेछु",
@@ -249,6 +259,8 @@
       "sensei.coming": "पछिल्लो चरणमा उपलब्ध हुनेछ",
     },
     hi: {
+      "sensei.homework": "असाइनमेंट",
+      "sensei.submissions": "जमा किए गए उत्तर",
       "sensei.who": "आप कौन हैं?",
       "sensei.studentIntent": "मैं जापानी सीखूँगा",
       "sensei.teacherIntent": "मैं कक्षाएँ लूँगा और क्विज़ बनाऊँगा",
@@ -298,6 +310,8 @@
       "sensei.coming": "आगामी चरण में उपलब्ध होगा",
     },
     ur: {
+      "sensei.homework": "اسائنمنٹس",
+      "sensei.submissions": "جمع جوابات",
       "sensei.who": "آپ کون ہیں؟",
       "sensei.studentIntent": "میں جاپانی سیکھوں گا",
       "sensei.teacherIntent": "میں کلاسیں پڑھاؤں گا اور کوئز بناؤں گا",
@@ -348,6 +362,8 @@
       "sensei.coming": "آئندہ مرحلے میں دستیاب ہوگا",
     },
     my: {
+      "sensei.homework": "အိမ်စာ",
+      "sensei.submissions": "တင်သွင်းမှုများ",
       "sensei.who": "သင်က ဘယ်သူလဲ။",
       "sensei.studentIntent": "ဂျပန်စာ သင်ယူမယ်",
       "sensei.teacherIntent": "အတန်းသင်မယ်၊ ဉာဏ်စမ်းမေးခွန်းတွေ ဖန်တီးမယ်",
@@ -397,6 +413,8 @@
       "sensei.coming": "နောက်အဆင့်တွင် ရရှိမည်",
     },
     zh: {
+      "sensei.homework": "作业",
+      "sensei.submissions": "提交次数",
       "sensei.who": "你是谁？",
       "sensei.studentIntent": "我要学习日语",
       "sensei.teacherIntent": "我要授课并制作测验",
@@ -446,6 +464,8 @@
       "sensei.coming": "将在后续阶段推出",
     },
     si: {
+      "sensei.homework": "පැවරුම්",
+      "sensei.submissions": "ඉදිරිපත් කිරීම්",
       "sensei.who": "ඔබ කවුද?",
       "sensei.studentIntent": "මම ජපන් භාෂාව ඉගෙන ගන්නෙමි",
       "sensei.teacherIntent": "මම පන්ති පවත්වමි, ප්‍රශ්නාවලි සාදමි",
@@ -495,6 +515,8 @@
       "sensei.coming": "පසු අදියරකදී ලබා ගත හැක",
     },
     fil: {
+      "sensei.homework": "Mga takdang-aralin",
+      "sensei.submissions": "Mga ipinasa",
       "sensei.who": "Sino ka?",
       "sensei.studentIntent": "Mag-aaral ako ng Nihongo",
       "sensei.teacherIntent": "Magtuturo ako at gagawa ng mga pagsusulit",
@@ -544,6 +566,8 @@
       "sensei.coming": "Darating sa susunod na yugto",
     },
     id: {
+      "sensei.homework": "Tugas",
+      "sensei.submissions": "Pengumpulan",
       "sensei.who": "Siapa Anda?",
       "sensei.studentIntent": "Saya akan belajar bahasa Jepang",
       "sensei.teacherIntent": "Saya akan mengajar dan membuat kuis",
@@ -593,6 +617,8 @@
       "sensei.coming": "Hadir pada tahap berikutnya",
     },
     ar: {
+      "sensei.homework": "الواجبات",
+      "sensei.submissions": "التسليمات",
       "sensei.who": "من أنت؟",
       "sensei.studentIntent": "سأتعلم اللغة اليابانية",
       "sensei.teacherIntent": "سأدرّس الصفوف وأعدّ الاختبارات",
@@ -642,6 +668,8 @@
       "sensei.coming": "سيتوفر في مرحلة لاحقة",
     },
     ml: {
+      "sensei.homework": "അസൈൻമെന്റുകൾ",
+      "sensei.submissions": "സമർപ്പണങ്ങൾ",
       "sensei.who": "നിങ്ങൾ ആരാണ്?",
       "sensei.studentIntent": "ഞാൻ ജാപ്പനീസ് പഠിക്കും",
       "sensei.teacherIntent": "ഞാൻ ക്ലാസുകൾ എടുക്കും, ക്വിസുകൾ തയ്യാറാക്കും",

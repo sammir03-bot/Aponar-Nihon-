@@ -26,34 +26,44 @@
   location.replace("https://app.aponar-nihon.workers.dev" + p + location.search + location.hash);
 })();
 </script>
-  <link rel="stylesheet" href="/assets/css/admin-learning.css?v=1">
+  <link rel="stylesheet" href="/assets/css/admin-learning.css?v=20261216.1">
 </head>
-<body data-i18n-preserve lang="en" class="notranslate" translate="no">
+<body data-i18n-preserve lang="en" dir="ltr" class="notranslate" translate="no">
   <p id="loadStatus" role="status">Checking administrator access…</p>
   <div id="dashboard" hidden>
     <aside class="sidebar">
       <div class="brand"><img src="/logo.png" alt="" width="38" height="38"><div><strong>Aponar Nihon</strong><small>Administration</small></div></div>
+      <div class="app-top-actions"></div>
       <nav aria-label="Admin navigation">
-        <a href="#overview">Overview</a>
-        <a href="#students">Students</a>
-        <a href="#learning">Learning</a>
-        <a href="#activity">Activity</a>
-        <a href="/">View site <span aria-hidden="true">↗</span></a>
+        <a href="#overview"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#grid"/></svg>Overview</a>
+        <a href="#students"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#people"/></svg>Students</a>
+        <a href="#learning"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#book"/></svg>Learning</a>
+        <a href="#activity"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#pulse"/></svg>Activity</a>
+        <a href="/"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#home"/></svg>View site <span aria-hidden="true">↗</span></a>
       </nav>
-      <div class="account"><small id="adminEmail"></small><button id="logout" type="button">Sign out</button></div>
+      <button id="logout" type="button" aria-label="Sign out"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#logout"/></svg><span>Sign out</span></button>
     </aside>
     <main>
+      <a class="admin-profile" href="/profile.html#studentSettings" aria-label="Open administrator profile">
+        <span class="admin-avatar"><span id="adminInitials" aria-hidden="true"></span><img id="adminPhoto" alt="" hidden></span>
+        <span class="admin-identity">
+          <span class="admin-role"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#shield"/></svg><span id="adminRole"></span></span>
+          <strong dir="auto" id="adminName"></strong>
+          <small id="adminEmail"></small>
+        </span>
+        <svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#external"/></svg>
+      </a>
       <header class="heading">
         <div><h1 id="title" tabindex="-1">Overview</h1><p id="dateRange"></p></div>
-        <button id="refresh" type="button">Refresh data</button>
+        <button id="refresh" type="button" aria-label="Refresh data"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#refresh"/></svg><span>Refresh data</span></button>
       </header>
       <p id="health" class="health" role="status"></p>
       <section id="overview" data-view>
         <div class="stats">
-          <article class="card"><h2>Active learners today</h2><strong id="activeToday">—</strong><small>Lesson or quiz</small></article>
-          <article class="card"><h2>Active learners this week</h2><strong id="activeWeek">—</strong><small>Last 7 days</small></article>
-          <article class="card"><h2>Total students</h2><strong id="totalStudents">—</strong><small id="newStudents">—</small></article>
-          <article class="card"><h2>Students needing attention</h2><strong id="attentionCount">—</strong><small>Inactive 14+ days or never started</small></article>
+          <article class="card"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#pulse"/></svg><h2>Active learners today</h2><strong id="activeToday">—</strong><small>Lesson or quiz</small></article>
+          <article class="card"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#calendar"/></svg><h2>Active learners this week</h2><strong id="activeWeek">—</strong><small>Last 7 days</small></article>
+          <article class="card"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#people"/></svg><h2>Total students</h2><strong id="totalStudents">—</strong><small id="newStudents">—</small></article>
+          <article class="card"><svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#alert"/></svg><h2>Students needing attention</h2><strong id="attentionCount">—</strong><small>Inactive 14+ days or never started</small></article>
         </div>
         <div class="overview-grid">
           <section class="card chart-card"><h2>Unique active learners</h2><p class="muted">Daily lesson completions and quiz attempts</p><ol id="chart" class="chart"></ol></section>
@@ -65,14 +75,14 @@
       </section>
       <section id="students" data-view hidden>
         <div class="card">
-          <div class="filters">
+          <form class="filters" id="studentFilters" role="search">
             <label>Search<input id="search" type="search" placeholder="Name or email"></label>
             <label>JLPT target<select id="levelFilter"><option value="">All levels</option></select></label>
             <label>Engagement<select id="statusFilter"><option value="">All statuses</option></select></label>
             <label>UI language<select id="languageFilter"><option value="">All languages</option></select></label>
             <label>Last active<select id="sort"><option value="recent">Most recent first</option><option value="oldest">Oldest first</option></select></label>
-          </div>
-          <div class="list-header"><p id="matches" role="status"></p><button id="export" type="button">Export filtered CSV</button></div>
+          </form>
+          <div class="list-header"><p id="matches" role="status"></p><button id="resetStudentFilters" type="reset" form="studentFilters"></button><button id="export" type="button">Export filtered CSV</button></div>
           <table class="student-table">
             <thead><tr><th scope="col">Student</th><th scope="col">JLPT target</th><th scope="col">UI language</th><th scope="col">Joined</th><th scope="col">Last studied</th><th scope="col">Lessons completed</th><th scope="col">Average quiz score</th><th scope="col">Engagement</th></tr></thead>
             <tbody id="studentRows"></tbody>
@@ -91,13 +101,13 @@
     </main>
   </div>
   <dialog id="drawer" aria-labelledby="studentTitle">
-    <header class="drawer-header"><h2 id="studentTitle"></h2><form method="dialog"><button type="submit" autofocus>Close</button></form></header>
+    <header class="drawer-header"><h2 id="studentTitle"></h2><form method="dialog"><button id="drawerClose" type="submit" autofocus>Close</button></form></header>
     <div id="studentDetail"></div>
   </dialog>
   <p id="announcement" class="announcement" role="status"></p>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="/supabase-config.js"></script>
   <script src="/account.js?v=20261208.learning"></script>
-  <script defer src="/assets/js/admin-learning.js?v=1"></script>
+  <script defer src="/assets/js/admin-learning.js?v=20261216.1"></script>
 </body>
 </html>

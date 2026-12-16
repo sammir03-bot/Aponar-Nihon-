@@ -45,12 +45,19 @@
   const main=q('main.page'),settings=q('.content-grid');if(!main||!settings)return;
   const learning=node('section','ui-learning');learning.id='studentLearning';
   learning.innerHTML=`<div class="ui-panel"><h2 class="ui-section-title" dir="auto">${T2('আজ কী শিখবেন?','What will you learn today?')}</h2><p class="ui-caption" dir="auto">${T2('পাঠ, অনুশীলন ও প্রয়োজনীয় টুল—এক জায়গায়।','Lessons, practice and useful tools in one place.')}</p><div class="ui-launch-grid">${launch('/n5.html','文',T2('জাপানি কোর্স','Japanese courses'),T2('N5, N4 বা N3 থেকে শুরু করুন','Start with N5, N4 or N3'))}${launch('/quiz.html','✓',T2('কুইজ অনুশীলন','Quiz practice'),T2('নিজের শেখা যাচাই করুন','Check what you have learned'))}${launch('/tutor-section.html','AI','AI Tutor',T2('জাপানি নিয়ে প্রশ্ন করুন','Ask a Japanese question'))}${launch('/daily-news.html','読',T2('দৈনিক নিউজ','Daily news'),T2('ফুরিগানাসহ পড়ার চর্চা','Reading practice with furigana'))}${launch('/cv-builder.html','CV',T2('আমার CV তৈরি','Build my CV'),T2('বাংলায় বুঝে জাপানি CV','Japanese CV with Bangla guidance'))}${launch('/jobs-in-japan.html','↗',T2('জাপানে কাজ','Jobs in Japan'),T2('কাজ খোঁজা ও আবেদন শেখা','Find work and learn to apply'))}</div><nav class="ui-jump" aria-label="JLPT courses"><a href="/n5.html">JLPT N5</a><a href="/n4.html">JLPT N4</a><a href="/n3.html">JLPT N3</a></nav></div><div class="ui-learning-grid"></div>`;
+  const icon=key=>node('span','profile-icon',`<svg class="pi" aria-hidden="true"><use href="/assets/images/profile-icons.svg#${key}"/></svg>`);
+  const symbols=['book','quiz','spark','news','file','case'];
+  all('.ui-launch',learning).forEach((link,i)=>{
+   q('.ui-launch-icon',link).replaceChildren(icon(symbols[i]));
+   link.append(icon('external'));
+  });
   const grid=q('.ui-learning-grid',learning);
-  for(const id of ['events','activity']){const card=q('#'+id)?.closest('.side-card');if(card)grid.append(card);}
+  learning.prepend(q('#events').closest('.side-card'));
+  grid.append(q('.ui-panel',learning),q('#activity').closest('.side-card'));
   settings.id='studentSettings';settings.before(learning);
   const tabs=node('div','ui-tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label',T2('শিক্ষার্থীর ড্যাশবোর্ড','Student dashboard'));
   [[learning,T2('আমার শেখা','My learning')],[settings,T2('প্রোফাইল ও সেটিংস','Profile & settings')]].forEach(([panel,label],i)=>{
-   const b=node('button','');b.type='button';b.id=`studentTab${i}`;b.textContent=label;b.setAttribute('dir','auto');b.setAttribute('role','tab');b.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',b.id);tabs.append(b);
+   const b=node('button','');b.type='button';b.id=`studentTab${i}`;b.append(icon(i?'user':'book'),document.createTextNode(label));b.setAttribute('dir','auto');b.setAttribute('role','tab');b.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',b.id);tabs.append(b);
    b.addEventListener('click',()=>activate(i));
   });
   function activate(index){[learning,settings].forEach((p,i)=>{p.hidden=i!==index;const b=tabs.children[i];b.setAttribute('aria-selected',String(i===index));b.tabIndex=i===index?0:-1;});}
