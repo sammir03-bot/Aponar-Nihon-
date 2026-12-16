@@ -143,6 +143,7 @@
     const hero = document.querySelector('.quiz-hero');
     const home = document.getElementById('senseiHubHome');
     const profile = document.getElementById('teacherProfile');
+    hero.querySelector('h1').textContent = 'Sensei Hub';
     hero.hidden = false;
     let view = 'dashboard';
     let cards = [];
