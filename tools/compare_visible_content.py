@@ -105,6 +105,22 @@ MOVED_PAGE_ARCHIVES.update({
 MOVED_PAGE_ARCHIVES["n4.html"] = "archive/n4-pre-kyoto-20261216.html"
 
 
+def n3_book_numbering(base_html: str) -> str:
+    """Apply only the approved numbering migration to the old comparison text.
+
+    The cards already contain the Part/Day line. Keep that line, the option
+    titles and everything else in order. Once the base uses book numbering
+    there is no migration and the normal exact comparison applies.
+    """
+    expected = visible_text(base_html).replace("বইয়ের ক্রমে Lesson 1–36", "বইয়ের ক্রমে Part 1–6 · Day 1–6", 1)
+    for number in range(1, 37):
+        part, day = divmod(number - 1, 6)
+        position = f"Part {part + 1} · Day {day + 1}"
+        expected = expected.replace(f"\nLesson {number:02} · ", f"\n{position} · ", 1)
+        expected = expected.replace(f"\nLESSON\n{number:02}\n{position} · ", f"\n{position} · ", 1)
+    return expected
+
+
 def git(*args: str) -> str:
     return subprocess.check_output(
         ["git", *args], cwd=ROOT, text=True, encoding="utf-8", errors="strict"
@@ -142,6 +158,8 @@ def main() -> int:
 
         checked += 1
         if visible_text_hash(base_html) != visible_text_hash(current_html):
+            if rel == "n3-vocabulary-content.html" and n3_book_numbering(base_html) == visible_text(current_html):
+                continue
             if rel in ADDITIVE_CONTENT_PAGES and preserves_visible_text(base_html, current_html):
                 continue
             archive_rel = MOVED_PAGE_ARCHIVES.get(rel)
