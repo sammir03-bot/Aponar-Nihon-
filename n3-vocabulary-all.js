@@ -416,12 +416,14 @@
 
   function enhanceVocabularyRows() {
     const rows = $$('[data-vocab-row]');
+    let sourceCount = 0;
     rows.forEach((row) => {
+      const info = getWord(row);
+      if (corpusExamples[`${info.word}␟${info.reading}`]) sourceCount++;
       if (row.dataset.examplesReady === '1') return;
       row.dataset.examplesReady = '1';
       row.classList.add('n3-vocab-expanded-row');
 
-      const info = getWord(row);
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'n3-example-toggle';
@@ -444,10 +446,6 @@
       });
     });
 
-    const sourceCount = rows.reduce((total, row) => {
-      const info = getWord(row);
-      return total + Number(Boolean(corpusExamples[`${info.word}␟${info.reading}`]));
-    }, 0);
     const stats = $('.hero-stats');
     if (stats && !$('#n3ExampleStat', stats)) {
       const span = document.createElement('span');
@@ -458,35 +456,13 @@
     return { total: rows.length, sourceCount };
   }
 
-  function verticalPartPicker() {
+  function partHint() {
     const nav = $('.part-nav');
     if (!nav) return;
-    nav.classList.add('n3-vertical-parts');
-
-    const all = $('.part-btn[data-week="all"]', nav);
-    if (all) all.hidden = true;
-
-    if (!$('.n3-part-label', nav.parentElement)) {
-      const label = document.createElement('div');
-      label.className = 'n3-part-label';
-      label.innerHTML = '<b>Part বেছে নিন</b><small>Part 1 → Part 6 • tap করলে শুধু ওই Part খুলবে</small>';
-      nav.before(label);
-    }
-
-    const buttons = $$('.part-btn:not([data-week="all"])', nav);
-    buttons.forEach((btn) => {
-      btn.classList.remove('active');
-      btn.setAttribute('aria-expanded', 'false');
-      if (!btn.querySelector('.n3-part-chevron')) btn.insertAdjacentHTML('beforeend', '<span class="n3-part-chevron">›</span>');
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => {
-          b.classList.toggle('active', b === btn);
-          b.setAttribute('aria-expanded', String(b === btn));
-        });
-      });
-    });
-
-    if (buttons[0]) setTimeout(() => buttons[0].click(), 0);
+    const label = document.createElement('div');
+    label.className = 'n3-part-label';
+    label.innerHTML = '<b>Part বেছে নিন</b><small>Part 1 → Part 6 • tap করলে শুধু ওই Part খুলবে</small>';
+    nav.before(label);
   }
 
   function speech() {
@@ -522,9 +498,15 @@
 
   function init() {
     const { total, sourceCount } = enhanceVocabularyRows();
-    verticalPartPicker();
+    partHint();
     speech();
     updateCopy(total, sourceCount);
+    // The translation sidecars match the complete, original sentence at DOMContentLoaded.
+    // Change only the range, after they have localized the practice introduction.
+    window.addEventListener('DOMContentLoaded', () => {
+      const copy = $('.hero-copy');
+      if (copy) copy.textContent = copy.textContent.replace(/Lessons? 1–36/, 'Part 1–6 · Day 1–6');
+    }, {once: true});
     document.documentElement.classList.add('n3-all-vocab-ready');
     console.info(`[Aponar Nihon] N3 vocabulary ready: ${total} words / ${sourceCount} source-backed corpus examples`);
   }
