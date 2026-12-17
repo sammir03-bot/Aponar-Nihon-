@@ -66,7 +66,7 @@
 <link rel="preload" href="/assets/fonts/mock/noto-bengali-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mock/noto-bengali-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/mock/aponar-japanese-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/n3-grammar.css?v=20261217.1">
+<link rel="stylesheet" href="/assets/css/n3-grammar.css?v=20261217.2">
 </head><body class="n3-grammar">
 <a class="skip-link" href="#grammar-list">Grammar তালিকায় যান</a>
 <header>
@@ -1332,12 +1332,27 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     ruleSelect.open();
   }
 
+  // innerText can be empty for a skipped card. Read the lesson without
+  // laying it out, respecting collapsed examples, answers and hidden ruby.
+  function ruleText(node, hideReadings) {
+    if (node.nodeType === Node.TEXT_NODE) return node.data;
+    if (node.localName === 'details' && !node.open) return node.querySelector('summary').textContent + '\n';
+    if (node.localName === 'rp' || node.className === 'part-index') return '';
+    if (hideReadings && node.localName === 'rt') return '';
+    let text = '';
+    for (let child = node.firstChild; child; child = child.nextSibling) {
+      text += ruleText(child, hideReadings);
+    }
+    return /^(p|div|h[234]|br|summary)$/.test(node.localName) ? '\n' + text + '\n' : text;
+  }
+
   function applyFilters() {
     const term = q.value.trim().toLocaleLowerCase();
+    const hideReadings = document.body.classList.contains('hide-furigana');
     let visible = 0;
     const matches = cards.map(card => (part === 'all' || card.dataset.ch === part)
       && (!onlyUndone || !card.querySelector('.done').checked)
-      && (!term || `${card.dataset.search || ''} ${card.innerText}`.toLocaleLowerCase().includes(term)));
+      && (!term || `${card.dataset.search || ''} ${ruleText(card, hideReadings)}`.toLocaleLowerCase().includes(term)));
     cards.forEach((card, index) => {
       card.classList.toggle('hidden', !matches[index]);
       if (matches[index]) visible += 1;
@@ -1396,32 +1411,98 @@ function dynT(k,v){if(window.AponarDyn)return window.AponarDyn(k,v);var s=dynT._
     ruleSelect.setOptions([prepareOption(placeholder), ...options]);
   }
 
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let highlightedCard;
   let highlightTimer;
+
+  function clearHighlight() {
+    clearTimeout(highlightTimer);
+    highlightedCard?.classList.remove('rule-jump');
+    highlightedCard = null;
+  }
+
   function jumpToRule(id) {
     if (!id) return;
     const card = document.getElementById(`rule-${id}`);
+    if (!card) return;
+
+    // Mark the existing picker entry only on the first choice. A subsequent
+    // choice must leave the previous rule (and its Part) in the back stack.
+    if (!history.state?.tryN3?.rule) {
+      history.replaceState({...history.state, tryN3: {part, rule: ''}}, '', location.pathname + location.search);
+      history.scrollRestoration = 'manual';
+    }
+    history.pushState({...history.state, tryN3: {part, rule: id}}, '', '#' + card.id);
+    showRule(card);
+  }
+
+  function showRule(card) {
     if (!card) return;
     q.value = '';
     onlyUndone = false;
     applyFilters();
     allButton.classList.toggle('active', part === 'all');
 
-    clearTimeout(highlightTimer);
-    highlightedCard?.classList.remove('rule-jump');
+    clearHighlight();
     highlightedCard = card;
     card.classList.add('rule-jump');
     const heading = card.querySelector('.head h2');
     heading.tabIndex = -1;
     heading.focus({preventScroll: true});
     const nearby = Math.abs(card.getBoundingClientRect().top) < 2 * window.innerHeight;
-    const smooth = nearby && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    card.scrollIntoView({behavior: smooth ? 'smooth' : 'instant', block: 'start'});
-    highlightTimer = setTimeout(() => {
-      card.classList.remove('rule-jump');
-      highlightedCard = null;
-    }, 2000);
+    if (nearby && !reducedMotion.matches) card.scrollIntoView({behavior: 'smooth', block: 'start'});
+    else landOnRule(card);
+    highlightTimer = setTimeout(clearHighlight, 2000);
   }
+
+  // Rendering the preceding card can move the target after a long jump.
+  // Correct once if the browser didn't anchor it and the reader hasn't moved.
+  let landing;
+  function landOnRule(card) {
+    card.scrollIntoView({behavior: 'instant', block: 'start'});
+    landing = {card, previous: cards[cards.indexOf(card) - 1], y: window.scrollY};
+  }
+  grammarList.addEventListener('contentvisibilityautostatechange', event => {
+    if (event.skipped || event.target !== landing?.previous) return;
+    if (window.scrollY === landing.y && location.hash === '#' + landing.card.id) {
+      landing.card.scrollIntoView({behavior: 'instant', block: 'start'});
+    }
+    landing = null;
+  }, true);
+
+  window.addEventListener('popstate', ({state}) => {
+    landing = null;
+    const entry = state?.tryN3;
+    if (!entry) return;
+    partSelect.close();
+    ruleSelect.close();
+    if (part !== entry.part) setPart(entry.part);
+    ruleSelect.select(entry.rule);
+    if (entry.rule) {
+      showRule(document.getElementById(`rule-${entry.rule}`));
+      return;
+    }
+
+    clearHighlight();
+    ruleSelect.trigger.focus({preventScroll: true});
+    ruleSelect.trigger.scrollIntoView({behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'center'});
+  });
+
+  // Native rule links and reloads already have an entry. Don't add a Back step.
+  function followRuleLink() {
+    const id = /^#rule-(\d+)$/.exec(location.hash)?.[1];
+    const card = id && document.getElementById(`rule-${id}`);
+    if (!card) return;
+    const targetPart = history.state?.tryN3?.part ?? (part === 'all' ? 'all' : card.dataset.ch);
+    if (part !== targetPart) setPart(targetPart);
+    ruleSelect.select(id);
+    if (card.classList.contains('hidden')) showRule(card);
+    else landOnRule(card);
+  }
+  window.addEventListener('load', followRuleLink, {once: true});
+  window.addEventListener('hashchange', () => {
+    if (!history.state?.tryN3) followRuleLink();
+  });
 
   document.addEventListener('DOMContentLoaded', () => {
     // The deep explanations insert their localized ruby at DOMContentLoaded.

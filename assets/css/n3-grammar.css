@@ -448,6 +448,19 @@ progress::-moz-progress-bar { background: var(--fill); border-radius: 12px; }
   box-shadow: var(--shadow);
 }
 .card { contain: layout style; }
+/* Remember measured heights. The first three rules start with all ten
+   breakdowns expanded. Keep Part headings and print in normal flow. */
+@media screen {
+  .card {
+    content-visibility: auto;
+    contain-intrinsic-size: none auto 165rem;
+  }
+  .card:has(.examples10[open]) { contain-intrinsic-size: none auto 480rem; }
+}
+@media screen and (max-width: 640px) {
+  .card { contain-intrinsic-size: none auto 250rem; }
+  .card:has(.examples10[open]) { contain-intrinsic-size: none auto 680rem; }
+}
 /* Keep short Japanese forms together, allowing a long run to break if needed. */
 .card :is(p, .formula, .exjp) { word-break: keep-all; overflow-wrap: anywhere; }
 .card:is(.rule-jump, :target) {
