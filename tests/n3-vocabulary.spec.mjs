@@ -62,6 +62,9 @@ for (const [url, language, direction] of [
     await page.locator('#lesson-11 .done-label').click();
     expect(await page.evaluate(() => JSON.parse(localStorage.aponarNihonN3GoiProgressV1)['lesson-11'])).toBe(true);
 
+    if (direction === 'rtl') {
+      await expect(page.locator('#progressText bdi[dir="ltr"]')).toHaveText('1 / 42');
+    }
     await page.goBack();
     await expect(picker).toBeFocused();
     await expect(picker).toBeInViewport();

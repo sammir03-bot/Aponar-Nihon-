@@ -13587,10 +13587,24 @@
         updateProgress();
       });
     });
+    // In an RTL sentence, spaces around a slash can reverse the counters.
+    // Isolate just the numeric pairs and leave the localized text untouched.
+    function showCount(element, text) {
+      element.textContent = text;
+      if (document.documentElement.dir !== "rtl") return;
+      const parts = text.split(/(\d+\s*\/\s*\d+)/);
+      element.replaceChildren(...parts.map((part, index) => {
+        if (index % 2 === 0) return part;
+        const count = document.createElement("bdi");
+        count.dir = "ltr";
+        count.textContent = part;
+        return count;
+      }));
+    }
     function updateProgress() {
       const done = checks.filter(check => check.checked).length;
       $("#progress").value = done;
-      $("#progressText").textContent = dynT("kj.progress", {done, total: checks.length});
+      showCount($("#progressText"), dynT("kj.progress", {done, total: checks.length}));
     }
 
     // Use the existing search data, not innerText, so off-screen cards can stay skipped.
@@ -13738,7 +13752,7 @@
       setVocabularyTheme(dark);
       save("aponarNihonTheme", dark ? "dark" : "light");
     });
-    $$(".exam-form").forEach(form=>{form.addEventListener("submit",e=>{e.preventDefault();let correct=0,answered=0;const questions=$$(".question",form);questions.forEach(q=>{const chosen=$("input:checked",q),answer=Number(q.dataset.answer);if(chosen)answered++;$$(".option",q).forEach((label,i)=>{label.classList.toggle("correct",i+1===answer);label.classList.toggle("wrong",!!chosen&&Number(chosen.value)===i+1&&i+1!==answer)});$(".answer-note",q).classList.add("show");if(chosen&&Number(chosen.value)===answer)correct++});$(".score",form).textContent=dynT("kj.score",{c:correct,t:questions.length,a:answered});const check=$(`.done-check[data-key="exam-${form.dataset.exam}"]`);if(answered===questions.length){check.checked=true;check.dispatchEvent(new Event("change"))}});
+    $$(".exam-form").forEach(form=>{form.addEventListener("submit",e=>{e.preventDefault();let correct=0,answered=0;const questions=$$(".question",form);questions.forEach(q=>{const chosen=$("input:checked",q),answer=Number(q.dataset.answer);if(chosen)answered++;$$(".option",q).forEach((label,i)=>{label.classList.toggle("correct",i+1===answer);label.classList.toggle("wrong",!!chosen&&Number(chosen.value)===i+1&&i+1!==answer)});$(".answer-note",q).classList.add("show");if(chosen&&Number(chosen.value)===answer)correct++});showCount($(".score",form),dynT("kj.score",{c:correct,t:questions.length,a:answered}));const check=$(`.done-check[data-key="exam-${form.dataset.exam}"]`);if(answered===questions.length){check.checked=true;check.dispatchEvent(new Event("change"))}});
       $(".reset-exam",form).addEventListener("click",()=>{form.reset();$$(".option",form).forEach(x=>x.classList.remove("correct","wrong"));$$(".answer-note",form).forEach(x=>x.classList.remove("show"));$(".score",form).textContent=dynT("kj.restart")})});
     document.addEventListener("keydown", event => {
       if (event.key === "/" && document.activeElement !== search) {
