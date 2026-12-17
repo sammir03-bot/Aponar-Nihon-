@@ -13698,7 +13698,11 @@
       state.query = search.value = "";
       history.pushState({...history.state, n3Vocab: {item: card.id}}, "", "#" + card.id);
       apply();
-      land(card);
+      // A native picker restores focus to its trigger after dispatching change.
+      // Wait for it to close before moving focus, or a tap scrolls back up.
+      requestAnimationFrame(() => {
+        if (state.item === card.id && location.hash === "#" + card.id) land(card);
+      });
     });
     partBtns.forEach(btn => btn.addEventListener("click", () => {
       setPicker(btn.dataset.week);

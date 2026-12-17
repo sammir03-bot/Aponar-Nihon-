@@ -55,7 +55,17 @@ for (const [url, language, direction] of [
     const part = page.locator('.part-btn[data-week="2"]');
     await part.click();
     await expect(page.locator('[data-item]:not([hidden])')).toHaveCount(7);
-    await picker.selectOption('lesson-11');
+    // A real selection also runs the browser's native focus restoration.
+    if (await page.evaluate(() => CSS.supports('appearance', 'base-select'))) {
+      await picker.click();
+      const option = picker.locator('option[value="lesson-11"]');
+      await option.evaluate(el => el.scrollIntoView({block: 'center'}));
+      if (await page.evaluate(() => navigator.maxTouchPoints > 0)) await option.tap();
+      else await option.click();
+    } else {
+      await picker.selectOption('lesson-11');
+    }
+    await expect(page.locator('#lesson-11 h3')).toBeFocused();
     await expect(page.locator('#lesson-11 .lesson-num')).toContainText('Part 2 · Day 5');
     await expect(page.locator('#lesson-11 h3')).toBeInViewport();
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
