@@ -63,6 +63,31 @@ def _load_verification_token() -> str:
     return (match.group(1) if match else raw).strip()
 
 
+_ROBOTS_META_RE = re.compile(r"<meta\b[^>]*>", flags=re.IGNORECASE)
+_META_NAME_RE = re.compile(r'\bname=["\']([^"\']*)["\']', flags=re.IGNORECASE)
+_META_CONTENT_RE = re.compile(r'\bcontent=["\']([^"\']*)["\']', flags=re.IGNORECASE)
+
+
+def declares_noindex(document: str) -> bool:
+    """True when the page itself ships a robots noindex directive.
+
+    should_index() only knows file names/slugs, so pages that declare
+    noindex in their own source (legacy N5 part pages, SSW subpages,
+    sensei-projector, ...) used to pass it: they received a canonical
+    and a sitemap entry next to their noindex meta — contradictory
+    signals that waste crawl budget on a site Google barely crawls.
+    The page's own directive wins.
+    """
+    for tag in _ROBOTS_META_RE.findall(document):
+        name = _META_NAME_RE.search(tag)
+        if not name or name.group(1).strip().lower() != "robots":
+            continue
+        content = _META_CONTENT_RE.search(tag)
+        if content and "noindex" in content.group(1).lower():
+            return True
+    return False
+
+
 def _inject_head_snippet(document: str, snippet: str) -> str:
     if snippet in document or "</head" not in document.lower():
         return document
@@ -86,7 +111,7 @@ def apply_seo_metadata(root: Path) -> tuple[int, int, int, bool]:
         before_hash = visible_text_hash(document)
         updated = document
 
-        if should_index(page, root):
+        if should_index(page, root) and not declares_noindex(document):
             canonical = _url_for(page, root)
             canonical_tag = re.compile(
                 r'<link\b(?=[^>]*\brel=["\']canonical["\'])[^>]*>',
@@ -279,25 +304,30 @@ def _lastmod_map(root: Path, source_root: Path) -> dict[Path, str]:
 
 
 def build_sitemap(root: Path, source_root: Path | None = None) -> int:
-    pages = [
-        page
-        for page in sorted(root.rglob("*.html"))
-        if should_index(page, root)
-    ]
+    # A page that declares noindex must not be listed: sitemap inclusion
+    # tells Google "index this" while the meta tag says the opposite.
+    pages = []
+    for page in sorted(root.rglob("*.html")):
+        if not should_index(page, root):
+            continue
+        document = page.read_text(encoding="utf-8")
+        if declares_noindex(document):
+            continue
+        pages.append((page, document))
     lastmods = _lastmod_map(root, source_root) if source_root is not None else {}
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for page in pages:
+    for page, document in pages:
         url = _url_for(page, root)
         lines = [f"    <loc>{html_lib.escape(url)}</loc>"]
         if page in lastmods:
             lines.append(f"    <lastmod>{lastmods[page]}</lastmod>")
         # Mirror the page's own hreflang cluster into the sitemap so Google
         # sees the full language cluster even for pages it has not crawled.
-        for language, href in _declared_alternates(page.read_text(encoding="utf-8")):
+        for language, href in _declared_alternates(document):
             lines.append(
                 '    <xhtml:link rel="alternate" '
                 f'hreflang="{html_lib.escape(language, quote=True)}" '
