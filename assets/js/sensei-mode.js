@@ -61,9 +61,13 @@
     const stored = i18n.normalizeLanguage(localStorage.getItem('aponarNihonLanguage'));
     const currentStep = step(profile);
     if (currentStep !== 'language') {
+      // Completed accounts: device choice only — the profile language must
+      // not silently switch the UI when Sensei Hub opens (2026-12-22 fix).
+      // Mid-onboarding, the profile language is the explicit choice the
+      // user just made in the language step, so resuming it is intended.
       const language = profile.onboarding_completed
-        ? stored || preferred || i18n.getLanguage()
-        : preferred || i18n.getLanguage();
+        ? stored || i18n.getLanguage()
+        : preferred || stored || i18n.getLanguage();
       i18n.setLanguage(language, { persistProfile: false });
     }
 
@@ -93,6 +97,8 @@
       form.onsubmit = event => {
         event.preventDefault();
         run(form, async () => {
+          // Explicit onboarding choice: apply it to this device at once.
+          i18n.setLanguage(select.value);
           await updateProfile(
             { preferred_language: select.value, onboarding_language_selected: true },
             query => query.eq('onboarding_language_selected', false).eq('onboarding_completed', false)
@@ -195,10 +201,6 @@
     function show(profile, session) {
       if (page === 'onboarding') {
         if (step(profile) === 'done') {
-          const saved = i18n.normalizeLanguage(profile?.preferred_language);
-          if (saved && !localStorage.getItem('aponarNihonLanguage')) {
-            i18n.setLanguage(saved, { persistProfile: false });
-          }
           location.replace(homeUrl);
           return;
         }

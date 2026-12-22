@@ -35,7 +35,7 @@ EXCLUDED_FILES = {
 
 I18N_CSS = '<link rel="stylesheet" href="/assets/css/i18n.css?v=20261214.1">'
 HOME_BRAND_CSS = '<link rel="stylesheet" href="/assets/css/home-brand.css?v=20260901.2">'
-I18N_JS = '<script src="/assets/js/i18n.js?v=20261214.1"></script>'
+I18N_JS = '<script src="/assets/js/i18n.js?v=20261222.1"></script>'
 I18N_UI_JS = '<script defer src="/assets/js/i18n-ui.js?v=20261214.1"></script>'
 I18N_CONTENT_JS = '<script defer src="/assets/js/i18n-content.js?v=20261214.1"></script>'
 PRO_CSS = '<link rel="stylesheet" href="/assets/css/pro-core.css?v=20260825">'
@@ -152,7 +152,7 @@ def first_paint_head(page_name: str) -> str:
         else ""
     )
     return (
-        '<link rel="preload" as="script" href="/assets/js/i18n.js?v=20261214.1">'
+        '<link rel="preload" as="script" href="/assets/js/i18n.js?v=20261222.1">'
         '<script id="an-first-paint">(function(){try{'
         "var d=document.documentElement,"
         "k=['tryN3Theme','n3MatomeTheme','aponarNihonTheme','n4GrammarTheme'],t='';"

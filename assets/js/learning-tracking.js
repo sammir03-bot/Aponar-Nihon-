@@ -2,7 +2,7 @@
   const accountScripts = [
     ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2', () => window.supabase],
     ['/supabase-config.js', () => window.AN_SUPABASE],
-    ['/account.js?v=20261209', () => window.AN]
+    ['/account.js?v=20261222.1', () => window.AN]
   ];
   let loading;
   async function loadAccount() {

@@ -269,3 +269,36 @@ test('selecting a reviewed language opens its canonical locale route', async ({ 
   await expect(page.locator('#hero h1')).toContainText('N5');
   await expect(page.locator('#eyebrow')).toContainText('BEGINNER');
 });
+
+test('account profile language never silently switches the site language', async ({ page }) => {
+  // Regression (2026-12-22): the owner's profile preferred_language was zh,
+  // so login silently turned the whole site (incl. Sensei Hub) Chinese.
+  await page.addInitScript(() => {
+    localStorage.removeItem('aponarNihonLanguage');
+    window.__profileLanguageWrites = [];
+    window.AN = {
+      profile: async () => ({
+        onboarding_completed: true,
+        active_mode: 'teacher',
+        preferred_language: 'zh'
+      }),
+      updateProfile: async (values) => { window.__profileLanguageWrites.push(values); }
+    };
+  });
+  await page.goto('/');
+  // syncProfileLanguage runs at 500ms and 1600ms after DOMContentLoaded.
+  await page.waitForTimeout(2200);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'bn');
+  expect(new URL(page.url()).pathname).not.toContain('/zh');
+  expect(await page.evaluate(() => localStorage.getItem('aponarNihonLanguage'))).toBeNull();
+  expect(await page.evaluate(() => window.__profileLanguageWrites)).toEqual([]);
+});
+
+test('visiting a locale URL does not save it as the device language', async ({ page }) => {
+  await page.addInitScript(() => localStorage.removeItem('aponarNihonLanguage'));
+  await page.goto('/zh/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'zh');
+  expect(await page.evaluate(() => localStorage.getItem('aponarNihonLanguage'))).toBeNull();
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'bn');
+});

@@ -346,17 +346,13 @@
       var profile = await window.AN.profile();
       if (!profile || profile.onboarding_completed === false ||
           (profile.onboarding_completed === true && !profile.active_mode)) return;
-      var rawPreferred = typeof profile.preferred_language === "string" ? profile.preferred_language.trim() : "";
-      var preferred = normalizeLanguage(rawPreferred);
-      mountProfileLanguageSelect(preferred);
-      var local = languageFromPath() || storedLanguage();
-      // Loading the account for home mode must not overwrite a saved language.
-      if (accountPage !== "home" && local && rawPreferred !== local && typeof window.AN.updateProfile === "function") {
-        await window.AN.updateProfile({ preferred_language: local });
-      } else if (!local && preferred) {
-        setLanguage(preferred, { persistProfile: false });
-        navigateToLanguage(preferred, true);
-      }
+      mountProfileLanguageSelect(currentLanguage);
+      // Language changes only when the user picks one in the picker (or
+      // onboarding). Opening a page must never switch the UI language from
+      // the account profile, and must never rewrite the profile language
+      // from whatever this device happens to have stored: that silent
+      // two-way sync is how a stray stored language took over the whole
+      // site after login (owner report, 2026-12-22).
     } catch (_error) {
       // Authentication/profile access is optional; device persistence still works.
     } finally {
@@ -531,7 +527,9 @@
   }
 
   currentLanguage = readLanguage();
-  if (languageFromPath()) rememberLanguage(currentLanguage);
+  // Visiting a locale URL (e.g. a shared /zh/ link) shows that language for
+  // this page only; it must not silently become the saved device language.
+  // Only an explicit picker choice is remembered.
   applyDocumentLanguage();
 
   window.AponarI18n = {
