@@ -297,3 +297,5 @@ el('pop').addEventListener('close',indicate)
 indicate()
 Object.assign(window,{tone,replay,openWeek,searchBox,toggleSaved,clearFilters,detail,pin,mark,reveal,next,filterCards});
 })();
+/* bulletproof dialog close (owner: X not working on phone) */
+(function(){var b=document.getElementById('popClose'),d=document.getElementById('pop');if(!b||!d)return;var close=function(e){if(e)e.preventDefault();try{d.close()}catch(_){d.removeAttribute('open')}};b.addEventListener('click',close);b.addEventListener('touchend',close,{passive:false});})();
