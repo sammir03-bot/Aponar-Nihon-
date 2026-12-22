@@ -61,9 +61,9 @@
     const stored = i18n.normalizeLanguage(localStorage.getItem('aponarNihonLanguage'));
     const currentStep = step(profile);
     if (currentStep !== 'language') {
-      const language = profile.onboarding_completed
-        ? stored || preferred || i18n.getLanguage()
-        : preferred || i18n.getLanguage();
+      // Device choice only: the profile language must not silently switch
+      // the UI when Sensei Hub / onboarding opens (2026-12-22 fix).
+      const language = stored || i18n.getLanguage();
       i18n.setLanguage(language, { persistProfile: false });
     }
 
@@ -195,10 +195,6 @@
     function show(profile, session) {
       if (page === 'onboarding') {
         if (step(profile) === 'done') {
-          const saved = i18n.normalizeLanguage(profile?.preferred_language);
-          if (saved && !localStorage.getItem('aponarNihonLanguage')) {
-            i18n.setLanguage(saved, { persistProfile: false });
-          }
           location.replace(homeUrl);
           return;
         }

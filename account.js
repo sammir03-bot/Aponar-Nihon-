@@ -84,8 +84,8 @@
         (profile.onboarding_completed === true && !profile.active_mode)) {
       return '/onboarding.html';
     }
-    const language = window.AponarI18n?.normalizeLanguage(profile.preferred_language);
-    if (language && !storage.get('aponarNihonLanguage')) storage.set('aponarNihonLanguage', language);
+    // Login never changes the site language: the profile's preferred
+    // language is not copied into this device (2026-12-22 fix).
     return '/';
   }
 
