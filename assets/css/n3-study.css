@@ -311,6 +311,14 @@ progress::-moz-progress-bar { background: var(--accent); }
 }
 .week-no { color: var(--inverse); background: var(--accent); font-size: 1.6rem; width: 54px; height: 54px; }
 .lesson-id span,.exam-mark small { font-size: .625rem; line-height: 1.55; }
+/* Per-Part badge colours (owner request 2026-12-22): 6 distinct vivid hues, white text */
+.week[data-week-section="1"] .lesson-id,.week[data-week-section="1"] .week-no,.week[data-week-section="1"] .exam-mark{background:#15803d;color:#fff}
+.week[data-week-section="2"] .lesson-id,.week[data-week-section="2"] .week-no,.week[data-week-section="2"] .exam-mark{background:#7c3aed;color:#fff}
+.week[data-week-section="3"] .lesson-id,.week[data-week-section="3"] .week-no,.week[data-week-section="3"] .exam-mark{background:#be123c;color:#fff}
+.week[data-week-section="4"] .lesson-id,.week[data-week-section="4"] .week-no,.week[data-week-section="4"] .exam-mark{background:#1d4ed8;color:#fff}
+.week[data-week-section="5"] .lesson-id,.week[data-week-section="5"] .week-no,.week[data-week-section="5"] .exam-mark{background:#b45309;color:#fff}
+.week[data-week-section="6"] .lesson-id,.week[data-week-section="6"] .week-no,.week[data-week-section="6"] .exam-mark{background:#a21caf;color:#fff}
+
 [data-item] { margin-bottom: 20px; }
 .week + .week { margin-block-start: 32px; }
 @media screen {
