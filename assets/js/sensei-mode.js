@@ -61,9 +61,13 @@
     const stored = i18n.normalizeLanguage(localStorage.getItem('aponarNihonLanguage'));
     const currentStep = step(profile);
     if (currentStep !== 'language') {
-      // Device choice only: the profile language must not silently switch
-      // the UI when Sensei Hub / onboarding opens (2026-12-22 fix).
-      const language = stored || i18n.getLanguage();
+      // Completed accounts: device choice only — the profile language must
+      // not silently switch the UI when Sensei Hub opens (2026-12-22 fix).
+      // Mid-onboarding, the profile language is the explicit choice the
+      // user just made in the language step, so resuming it is intended.
+      const language = profile.onboarding_completed
+        ? stored || i18n.getLanguage()
+        : preferred || stored || i18n.getLanguage();
       i18n.setLanguage(language, { persistProfile: false });
     }
 
