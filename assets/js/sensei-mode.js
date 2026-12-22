@@ -93,6 +93,8 @@
       form.onsubmit = event => {
         event.preventDefault();
         run(form, async () => {
+          // Explicit onboarding choice: apply it to this device at once.
+          i18n.setLanguage(select.value);
           await updateProfile(
             { preferred_language: select.value, onboarding_language_selected: true },
             query => query.eq('onboarding_language_selected', false).eq('onboarding_completed', false)
