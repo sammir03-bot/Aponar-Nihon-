@@ -30,7 +30,7 @@
   <link rel="preload" href="/assets/fonts/mock/noto-bengali-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/mock/noto-bengali-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/mock/aponar-japanese-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/n3-vocabulary-all.css?v=20261217.1">
+  <link rel="stylesheet" href="/assets/css/n3-study.css?v=20261222.1">
 
 <script id="legacy-origin-redirect">
 (function(){
@@ -53,6 +53,7 @@
 </script>
 
 <link rel="canonical" href="https://app.aponar-nihon.workers.dev/n3-vocabulary-content">
+  <script defer src="/assets/js/n3-study.js?v=20261222.1"></script>
 </head>
 <body class="n3-vocabulary">
   <a class="skip" href="#study-content">Lesson-এ যান</a>
@@ -60,15 +61,18 @@
     <div class="brand-shell">
       <a class="brand" href="https://app.aponar-nihon.workers.dev/" aria-label="আপনার নিহোন মূল সাইট"><span class="brand-mark">あ</span><span class="brand-copy"><b>আপনার নিহোন</b><small>জাপানি শেখা, বাংলায় সহজ</small></span></a>
       <div class="app-top-actions"></div>
-      <nav class="site-links" aria-label="কোর্স নেভিগেশন"><a href="/n3-grammar.html">Grammar</a><a class="active" href="/n3-vocabulary.html">Vocabulary</a><a href="/n3-kanji.html">Kanji</a><a href="https://app.aponar-nihon.workers.dev/">মূল সাইট ↗</a></nav>
+      <nav class="site-links" aria-label="কোর্স নেভিগেশন"><a href="/n3-grammar.html">Grammar</a><a class="active" aria-current="page" href="/n3-vocabulary.html">Vocabulary</a><a href="/n3-kanji.html">Kanji</a><a href="https://app.aponar-nihon.workers.dev/">মূল সাইট ↗</a></nav>
     </div>
+    <div class="hero-grid">
     <div class="hero-inner">
       <p class="eyebrow">JLPT N3 · বাংলা VOCABULARY</p>
       <h1>Lesson ধরে শব্দ শিখুন—Furigana, বাংলা অর্থ ও Exam সহ</h1>
     </div>
     <p class="hero-copy">Nihongo Sou Matome N3-এর বইয়ের ক্রমে Part 1–6 · Day 1–6। প্রতি Part-এ ৬টি lesson এবং শেষে ২৫ প্রশ্নের আসল pattern-এর Exam।</p>
     <div class="hero-stats"><span><b>36</b> Lesson</span><span><b>1336</b> Vocabulary</span><span><b>6</b> Exam</span><span><b>150</b> প্রশ্ন</span></div>
-    <div class="toolbar">
+    </div>
+  </header>
+  <div class="toolbar">
       <div class="control-grid">
         <label class="search">
           <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></svg>
@@ -123,14 +127,16 @@
         </div>
         <button class="tool-btn" id="furiganaToggle" type="button" aria-pressed="true">ふりがな ON</button>
         <button class="tool-btn" id="themeToggle" type="button" aria-label="থিম পরিবর্তন">🌙</button>
-        <button class="tool-btn" type="button" onclick="window.print()">Print / PDF</button>
-        <button class="part-btn active" type="button" data-week="all">সব Part</button>
+        <button class="tool-btn print-btn" type="button" onclick="window.print()">Print / PDF</button>
       </div>
-      <div class="part-nav" role="group" aria-label="Part বেছে নিন"><button class="part-btn" type="button" data-week="1">Part 1 · ঘরের কাজ করি</button><button class="part-btn" type="button" data-week="2">Part 2 · বাইরে যাই</button><button class="part-btn" type="button" data-week="3">Part 3 · ছুটির দিন উপভোগ করি</button><button class="part-btn" type="button" data-week="4">Part 4 · পড়াশোনা ও কাজ করি</button><button class="part-btn" type="button" data-week="5">Part 5 · নানা অভিব্যক্তি শিখি</button><button class="part-btn" type="button" data-week="6">Part 6 · একসঙ্গে মনে রাখি</button></div>
+  </div>
+  <div class="study-layout">
+    <aside class="study-rail">
+      <div class="part-nav" role="group" aria-label="Part বেছে নিন"><button class="part-btn active" type="button" data-week="all">সব Part</button><button class="part-btn" type="button" data-week="1">Part 1 · ঘরের কাজ করি</button><button class="part-btn" type="button" data-week="2">Part 2 · বাইরে যাই</button><button class="part-btn" type="button" data-week="3">Part 3 · ছুটির দিন উপভোগ করি</button><button class="part-btn" type="button" data-week="4">Part 4 · পড়াশোনা ও কাজ করি</button><button class="part-btn" type="button" data-week="5">Part 5 · নানা অভিব্যক্তি শিখি</button><button class="part-btn" type="button" data-week="6">Part 6 · একসঙ্গে মনে রাখি</button></div>
       <div class="progress-line"><progress aria-labelledby="progressText" id="progress" value="0" max="42"></progress><span id="progressText">0 / 42 শেষ</span><span role="status" class="result-count" id="resultCount">42টি item</span></div>
-    </div>
-  </header>
+    </aside>
   <main id="study-content">
+    <div class="study-guide">
     <section class="study-note">
       <div class="note-main"><h2>Boss method · ১৫ মিনিটে ১ Lesson</h2><p>শব্দ দেখুন → furigana জোরে বলুন → বাংলা অর্থ মনে করুন → “শেষ” টিক দিন।</p></div>
       <div class="note-step"><b>① Anchor</b><p>প্রথম ৩টি শব্দ ৩ বার</p></div>
@@ -138,6 +144,7 @@
       <div class="note-step"><b>③ Exam</b><p>৬ lesson শেষে ২৫ প্রশ্ন</p></div>
     </section>
     
+    </div>
             <section class="week" id="part-1" data-week-section="1">
               <div class="week-heading"><span class="week-no">1</span><div><p>PART 1 · ৬ LESSON + EXAM</p><h2><ruby>家事をしましょう<rt>かじをしましょう</rt></ruby> <span>ঘরের কাজ করি</span></h2></div></div>
               
@@ -13564,6 +13571,7 @@
             </section>
     <div class="empty" id="emptyState">কিছু পাওয়া যায়নি। Search spelling বদলে আবার চেষ্টা করুন।</div>
   </main>
+  </div>
   <footer>Progress এই browser-এ save হবে। Exam-এর উত্তর Submit-এর আগে লুকানো থাকে। · <a href="/n3-kanji.html">N3 Kanji</a> · <a href="/n3-grammar.html">N3 Grammar</a> · <a href="https://app.aponar-nihon.workers.dev/">আপনার নিহোন</a></footer>
   <script>
   (() => {
