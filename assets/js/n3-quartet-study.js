@@ -48,13 +48,23 @@
   const pageSelect = document.getElementById('study-page-select');
   const pageSelectLabel = document.querySelector('label[for="study-page-select"]');
   let pageTargets = [];
-  const pageMarkerPattern = /p{1,2}\.(\d{3})(?:\s*[–-]\s*\d{3})?/;
-  const pageMarkerStrip = /\s*[（(]?\s*p{1,2}\.\d{3}(?:\s*[–-]\s*\d{3})?\s*[)）]?/g;
+  const pageMarkerPattern = /p{1,2}\.(\d{3})(?:\s*[–-]\s*(\d{3}))?/g;
   const headingText = heading => {
     const clone = heading.cloneNode(true);
     clone.querySelectorAll('rt, rp').forEach(node => node.remove());
     return clone.textContent.replace(/\s+/g, ' ').trim();
   };
+  // Clean label: drop every parenthetical that carries a page marker or a
+  // source note ("(textbook pp.034–035)", "(বই pp.050–051, হুবহু)"), plus any
+  // leftover fragment, so no option ends in "(textbook" or "(বই".
+  const cleanTitle = text => text
+    .replace(/[（(][^)）]*p{1,2}\.\d{3}[^)）]*[)）]/g, ' ')
+    .replace(/[（(][^)）]*(?:textbook|বই|vertical|হুবহু|スクリプト)[^)）]*[)）]/gi, ' ')
+    .replace(/\s*p{1,2}\.\d{3}(?:\s*[–-]\s*\d{3})?/g, ' ')
+    .replace(/[（(][^)）]*$/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/[\s·,;:：-]+$/g, '')
+    .trim();
   const buildPageSelect = chapter => {
     if (!pageSelect) return;
     pageTargets = [];
@@ -64,17 +74,60 @@
     placeholder.textContent = dynT('qs.pagePick');
     pageSelect.append(placeholder);
     if (chapter) {
-      chapter.querySelectorAll('h3, h4, h5').forEach(heading => {
+      // Collect every heading that names a book page, with its page range.
+      const entries = [];
+      chapter.querySelectorAll('h3, h4, h5').forEach((heading, order) => {
         const text = headingText(heading);
-        const match = pageMarkerPattern.exec(text);
-        if (!match) return;
-        const title = text.replace(pageMarkerStrip, '').replace(/\s+/g, ' ').trim();
+        const ranges = [...text.matchAll(pageMarkerPattern)]
+          .map(m => [Number(m[1]), Number(m[2] || m[1])]);
+        if (!ranges.length) return;
+        // Script appendix pages (p.24x) named inside a main heading do not
+        // move the heading's own start page.
+        const main = ranges.filter(([a]) => a < 240);
+        const use = main.length ? main : ranges;
+        entries.push({
+          heading, order,
+          start: Math.min(...use.map(r => r[0])),
+          end: Math.max(...use.map(r => r[1])),
+          title: cleanTitle(text),
+        });
+      });
+      // Book order, not DOM order: 読む前に (p.032) comes before the passage
+      // heading (pp.034–035) even though the passage is printed first.
+      entries.sort((a, b) => a.start - b.start || a.order - b.order);
+      // One option for EVERY book page in the chapter (owner request), not
+      // only pages where a heading starts. Pages with no heading of their
+      // own point at the section whose range covers them, else the nearest
+      // section before them. The appendix script pages form their own
+      // cluster so the gap after the chapter is never filled with pages
+      // that do not exist.
+      const pages = [];
+      let clusterStart = null, clusterEnd = null;
+      const flush = () => {
+        if (clusterStart === null) return;
+        for (let p = clusterStart; p <= clusterEnd; p++) pages.push(p);
+        clusterStart = clusterEnd = null;
+      };
+      for (const e of entries) {
+        if (clusterStart === null) { clusterStart = e.start; clusterEnd = e.end; }
+        else if (e.start - clusterEnd > 12) { flush(); clusterStart = e.start; clusterEnd = e.end; }
+        else clusterEnd = Math.max(clusterEnd, e.end);
+      }
+      flush();
+      const targetFor = page =>
+        entries.find(e => page >= e.start && page <= e.end) ||
+        [...entries].reverse().find(e => e.start <= page) ||
+        entries[0];
+      for (const page of pages) {
+        const entry = targetFor(page);
+        if (!entry) continue;
         const option = document.createElement('option');
         option.value = String(pageTargets.length);
-        option.textContent = 'p.' + match[1] + ' · ' + title;
+        option.textContent = 'p.' + String(page).padStart(3, '0') +
+          (entry.title ? ' · ' + entry.title : '');
         pageSelect.append(option);
-        pageTargets.push(heading);
-      });
+        pageTargets.push(entry.heading);
+      }
     }
     const hasPages = pageTargets.length > 0;
     pageSelect.hidden = !hasPages;
