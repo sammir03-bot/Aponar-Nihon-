@@ -1407,3 +1407,215 @@ body[data-page="sensei-projector"] .quiz-hero { background:#102b3a; border-color
 @media (prefers-reduced-motion:reduce) {
   .quiz-hub .quiz-button:not(:disabled):active { transform:none!important; }
 }
+
+/* PR1 logic correctness (2026-12-23): locked-in tiles, time-up beat,
+   teacher-reconnecting banner, resume banner, reading progress. */
+.play-screen .play-locked .quiz-button:disabled { cursor: default; }
+.play-screen .play-locked .quiz-button.lit {
+  opacity: 1; outline: 3px solid #fff; outline-offset: 2px;
+  box-shadow: 0 0 0 5px #ffffff33, 0 10px 24px #02071988;
+}
+.play-screen .play-locked .quiz-button.dim { opacity: .32; filter: grayscale(.45); }
+.play-timeup { text-align: center; }
+.play-timeup h2 { font-size: clamp(2rem, 9vw, 3.4rem); margin: 1.2rem 0 .4rem; }
+.play-host-away {
+  margin: .5rem 0; padding: .65rem .9rem; border-radius: .8rem;
+  background: #f59e0b26; border: 1px solid #f59e0b88; color: #fcd34d; font-weight: 700;
+}
+.play-resume-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem;
+  margin: 0 0 1rem; padding: .9rem 1rem;
+}
+.play-resume-banner strong { font-size: 1.05rem; }
+.play-reading-bar { margin-top: .8rem; }
+.projector-qr { width: min(300px, 70vw); height: auto; border-radius: 1rem; }
+
+/* PR2 feel (2026-12-23): no-scroll answer stage, sequenced reveal,
+   podium confetti, sticky host pacing. Original styling only. */
+/* 2x2 tiles at every width — shrink, never stack to one column. */
+.play-screen div.play-options:not(.play-ranking) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.play-screen[data-sensei-phase="question"] {
+  max-height: 100dvh;
+}
+.play-screen[data-sensei-phase="question"] .play-prompt {
+  font-size: clamp(1.25rem, 4.6vw, 2.6rem); line-height: 1.35;
+}
+.play-screen[data-sensei-phase="question"] .play-question-image {
+  max-height: 22dvh;
+}
+.play-screen[data-sensei-phase="reading"] .play-question-image {
+  max-height: 34dvh;
+}
+.play-screen[data-sensei-phase="question"] div.play-options:not(.play-ranking) > .quiz-button {
+  min-height: clamp(3.9rem, 14dvh, 6.5rem);
+}
+.play-screen[data-sensei-phase="question"] .play-tiles .play-tile {
+  min-height: clamp(5rem, 24dvh, 9rem);
+}
+@media (max-width: 26rem) {
+  .play-screen div.play-options:not(.play-ranking) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem;
+  }
+  .play-screen div.play-options:not(.play-ranking) > .quiz-button {
+    min-height: clamp(3.9rem, 14dvh, 5.5rem);
+    padding: .6rem .55rem .6rem 2.45rem; font-size: .98rem;
+  }
+  .play-screen div.play-options > .quiz-button::before {
+    inset-inline-start: .6rem; width: 1.15rem; height: 1.15rem;
+  }
+  .play-screen[data-sensei-phase="question"] .play-prompt {
+    font-size: clamp(1.15rem, 5.4vw, 1.6rem);
+  }
+}
+/* Host pacing button stays reachable without scrolling. */
+.play-screen .play-host-controls {
+  position: sticky; bottom: .5rem; z-index: 3;
+  box-shadow: 0 10px 28px #020719aa;
+}
+/* Q&A / progress toggle during question+reveal. */
+.play-extras { border: 1px solid var(--sh-border, #45425d); border-radius: .9rem; padding: .4rem .8rem; }
+.play-extras > summary {
+  cursor: pointer; min-height: 44px; align-content: center; font-weight: 750;
+}
+.play-extras .play-qa, .play-extras .play-progress { margin-top: .4rem; }
+/* Sequenced reveal: chart -> correct highlight/answer -> explanation,
+   feedback card slides in last with the big outcome word. */
+.reveal-sequenced .reveal-seq-2 { animation: reveal-seq-in .45s ease .9s both; }
+.reveal-sequenced .reveal-seq-3 { animation: reveal-seq-in .45s ease 1.35s both; }
+.play-screen[data-sensei-phase="reveal"]:not(.stage-refresh) .play-feedback {
+  animation: reveal-feedback-in .5s cubic-bezier(.2,.9,.3,1.2) 1.15s both;
+}
+@keyframes reveal-seq-in {
+  from { opacity: 0; transform: translateY(.6rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes reveal-feedback-in {
+  from { opacity: 0; transform: translateY(1.4rem) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+.play-outcome {
+  margin: 0; font-size: clamp(2rem, 9vw, 3.2rem); font-weight: 900; line-height: 1.1;
+}
+.play-screen[data-sensei-outcome="correct"] .play-outcome { color: #72ebc0; }
+.play-screen[data-sensei-outcome="incorrect"] .play-outcome { color: #ff9aad; }
+.play-see-review { justify-self: center; min-height: 48px; }
+/* Podium confetti falls across the stage for ~2s. */
+.play-confetti {
+  position: absolute; inset: 0; height: auto; overflow: hidden; pointer-events: none;
+}
+.play-confetti i {
+  inset-inline-start: var(--x, 50%); bottom: auto; top: -1rem;
+  width: .45rem; height: .7rem; border-radius: .12rem;
+  animation: play-confetti-fall var(--fall, 1.8s) ease-in var(--delay, 0s) both;
+}
+@keyframes play-confetti-fall {
+  0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
+  12% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--drift, 0), 17rem) rotate(var(--spin, 540deg)); }
+}
+.stage { position: relative; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal-sequenced .reveal-seq-2, .reveal-sequenced .reveal-seq-3,
+  .play-screen[data-sensei-phase="reveal"] .play-feedback,
+  .play-confetti i { animation: none !important; opacity: 1; transform: none; }
+  .play-confetti { display: none; }
+}
+/* PR3 builder ease: AI-first button, collapsed AI options, launch slimming. */
+.quiz-library .quiz-toolbar .quiz-button.library-ai.primary {
+  color: #2b1650; background: linear-gradient(110deg, #d9c8ff, #a78bfa);
+  border-color: #e6dbff; box-shadow: 0 3px 0 #6d4fc2, 0 5px 18px #a78bfa33;
+}
+.quiz-ai-more { justify-self: start; }
+.quiz-ai-advanced { display: grid; gap: .8rem; }
+.quiz-ai-advanced[hidden] { display: none; }
+.session-advanced { border-top: 1px solid #ffffff1c; padding-top: .5rem; }
+.session-advanced > summary {
+  cursor: pointer; min-height: 44px; align-content: center; font-weight: 700;
+}
+.session-advanced .quiz-field { padding-block: .35rem; border-block-end: 1px solid #ffffff15; }
+.session-self-link { justify-self: center; }
+.quiz-title-ask { display: grid; gap: .5rem; }
+.stage-refresh .reveal-seq-2, .stage-refresh .reveal-seq-3 { animation: none; }
+
+/* PR3 Kahoot-style question canvas (manual builder, mobile first). */
+.quiz-canvas { display: grid; gap: .7rem; }
+.quiz-canvas .canvas-question > span { display: none; }
+.quiz-canvas .canvas-question textarea {
+  width: 100%; min-height: 5.2rem; text-align: center;
+  font-size: clamp(1.25rem, 5vw, 1.8rem); font-weight: 800; line-height: 1.4;
+  border-radius: 1rem; padding: 1rem .8rem;
+}
+.quiz-canvas .canvas-image {
+  border-style: dashed; padding: .55rem; display: grid; justify-items: center; gap: .4rem;
+}
+.quiz-canvas .canvas-image .play-question-image { max-height: 24dvh; width: auto; max-width: 100%; }
+.quiz-canvas .canvas-image .quiz-note:empty { display: none; }
+.canvas-answers {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem;
+  border: 0; padding: 0; margin: 0; min-width: 0;
+}
+.canvas-answers legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.canvas-box {
+  position: relative; display: flex; align-items: center; gap: .5rem;
+  min-height: clamp(4.6rem, 15dvh, 6.5rem); padding: .7rem .6rem;
+  border-radius: 1rem; color: #fff;
+  background: linear-gradient(160deg, var(--tile), var(--tile-deep, var(--tile)));
+  box-shadow: 0 5px 0 #02071955, inset 0 1px #ffffff38;
+}
+.canvas-box .canvas-shape { font-size: 1.35rem; flex: none; filter: drop-shadow(0 2px 3px #0006); }
+.canvas-box textarea {
+  flex: 1; min-width: 0; resize: none; border: 0; background: transparent;
+  color: #fff; font-size: 1.05rem; font-weight: 800; line-height: 1.3;
+  min-height: 2.6rem; padding: .2rem;
+}
+.canvas-box textarea::placeholder { color: #ffffffb8; }
+.canvas-box textarea:focus { outline: 2px solid #fff; outline-offset: 1px; border-radius: .5rem; }
+.canvas-tf-label { flex: 1; font-size: 1.2rem; }
+.canvas-box .canvas-mark {
+  flex: none; width: 2.6rem; height: 2.6rem; min-height: 2.6rem; min-width: 2.6rem;
+  border-radius: 50%; border: 3px solid #ffffffd9; background: transparent;
+  color: #fff; font-size: 1.3rem; font-weight: 900; padding: 0;
+}
+.canvas-box.is-correct { outline: 3px solid #2ecc71; outline-offset: 2px; }
+.canvas-box.is-correct .canvas-mark { background: #2ecc71; border-color: #d9ffe6; }
+.canvas-box .canvas-remove {
+  position: absolute; top: .25rem; inset-inline-end: .25rem;
+  width: 1.9rem; height: 1.9rem; min-height: 1.9rem; min-width: 1.9rem;
+  padding: 0; border-radius: 50%; background: #00000055; color: #fff; border: 0;
+}
+.canvas-add-option { grid-column: 1 / -1; min-height: 48px; }
+.canvas-chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+.canvas-chips .quiz-field { flex: 1 1 8rem; }
+.canvas-chips select { border-radius: 2rem; font-weight: 800; text-align: center; }
+.canvas-more, .canvas-menu { position: relative; }
+.canvas-more > summary {
+  cursor: pointer; min-height: 44px; align-content: center; font-weight: 750;
+}
+.canvas-more[open] { display: grid; gap: .7rem; }
+.canvas-menu > summary {
+  cursor: pointer; list-style: none; width: 44px; height: 44px;
+  display: grid; place-items: center; font-size: 1.4rem; border-radius: .7rem;
+  border: 1px solid var(--sh-border, #45425d);
+}
+.canvas-menu > summary::-webkit-details-marker { display: none; }
+.canvas-menu[open] .quiz-button { display: flex; width: 100%; margin-top: .4rem; }
+.canvas-sticky-bar {
+  position: sticky; bottom: .5rem; z-index: 4; display: flex; gap: .6rem;
+  padding: .5rem; border-radius: 1rem; background: #0b1d2cf2;
+  border: 1px solid var(--sh-border, #45425d); box-shadow: 0 10px 28px #020719aa;
+}
+.canvas-sticky-bar .quiz-add-next { flex: 1; width: auto; }
+@media (max-width: 48rem) {
+  /* Question rail becomes horizontal chips above the canvas. */
+  .quiz-question-list {
+    display: flex; overflow-x: auto; gap: .45rem; padding-bottom: .3rem;
+    max-height: none;
+  }
+  .quiz-question-list li { flex: 0 0 auto; max-width: 11rem; }
+  .quiz-question-nav { gap: .5rem; }
+}
+
+/* Report flags: needs-support students / difficult questions. */
+.report-flag { display:inline-block; padding:.15rem .6rem; border-radius:999px; font-size:.85rem; font-weight:750; color:#7a2e0e; background:#ffe1c2; border:1px solid #e8a15c; }

@@ -57,7 +57,8 @@ export function mountProjector(root, { pin, token, i18n }) {
       if (!state) root.replaceChildren(panel(t('missing')));
     } finally {
       clearTimeout(timeout);
-      if (!stopped) timeout = setTimeout(() => send('state'), 1000);
+      // PR1 projector parity: same 500ms rhythm as student phones.
+      if (!stopped) timeout = setTimeout(() => send('state'), 500);
     }
   }
 
@@ -139,7 +140,16 @@ export function mountProjector(root, { pin, token, i18n }) {
     }
     let body;
     if (state.phase === 'lobby') {
-      body = panel(state.title, el('h3', t('lobby')),
+      // PR1: lobby QR + PIN on the big screen so late students can join
+      // without asking the teacher to read the code aloud.
+      const qr = el('canvas', '', { role: 'img', 'aria-label': t('qr'), class: 'projector-qr' });
+      if (window.QrCreator) {
+        window.QrCreator.render({
+          text: new URL('/sensei/live/' + pin, location.origin).href,
+          size: 300, radius: 0, fill: '#080f22', background: '#fff', ecLevel: 'M'
+        }, qr);
+      }
+      body = panel(state.title, el('h3', t('lobby')), qr,
         group('play-pin projector-pin', el('span', t('pin')), el('strong', pin)),
         el('p', sensei('students') + ' · ' + number(state.players?.length ?? 0),
           { class: 'projector-answered' }),
@@ -168,12 +178,8 @@ export function mountProjector(root, { pin, token, i18n }) {
           return tile;
         })));
       }
+      // PR1: answered count only — never project who has/hasn't answered.
       body.append(answeredLine());
-      const done = (state.progress || []).filter(entry => entry.answered > state.index);
-      if (done.length) {
-        body.append(group('projector-names', ...done.map(entry =>
-          el('span', entry.nickname, { class: 'poll-word' }))));
-      }
     } else if (state.phase === 'reveal') {
       // The host can read free text privately. Never project unmoderated replies.
       const item = state.reveal;

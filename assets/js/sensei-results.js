@@ -58,6 +58,10 @@ export async function results(root, row, back, i18n) {
           metrics.append(group('quiz-stat', el('dt', t(key)), el('dd', values[index])));
         }
         const card = group('quiz-entry', el('h3', attempt.nickname), metrics);
+        // Report flag: under half the possible score = needs support.
+        if (attempt.percent !== null && attempt.percent < 0.5) {
+          card.append(el('span', t('needsSupport'), { class: 'report-flag' }));
+        }
         if (attempt.percent !== null) {
           card.append(el('meter', '', { class: 'play-rate-meter', min: 0, max: 1,
             value: attempt.percent, 'aria-hidden': 'true' }));
@@ -89,6 +93,10 @@ export async function results(root, row, back, i18n) {
         const line = group('report-rate', el('span', number(index + 1)), prompt(rate.prompt, 'p'),
           el('strong', percent.format(rate.correct / rate.total) + ' · ' + number(rate.correct) + ' / ' + number(rate.total)),
           el('meter', '', { class: 'play-rate-meter', min: 0, max: rate.total, value: rate.correct, 'aria-hidden': 'true' }));
+        // Report flag: under half correct (2+ answers) = difficult question.
+        if (rate.total >= 2 && rate.correct / rate.total < 0.5) {
+          line.append(el('span', t('difficultQuestion'), { class: 'report-flag' }));
+        }
         chart.append(line);
       }
       area.append(el('h3', t('rates')), chart);

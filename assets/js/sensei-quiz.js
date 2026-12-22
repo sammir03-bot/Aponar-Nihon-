@@ -165,6 +165,7 @@
     let aiGen = null;
     let shareNotice = '';
     let importOpen = false;
+    let askTitle = false;
     let libraryQuery = '';
     let libraryStatus = '';
     const number = value => new Intl.NumberFormat(i18n.getLanguage()).format(value);
@@ -280,13 +281,17 @@
       }
     }
 
-    function create() {
+    // PR3 title-last: Create (or AI-first create) lands on Questions;
+    // the title is asked in the publish flow if still empty.
+    function create(withAi = false) {
       const next = {
         id: id(), title: '', description: '', category: '', jlpt_level: null, questions: [],
         content_language: i18n.normalizeLanguage(preferredLanguage) || i18n.getLanguage(), status: 'draft', updated_at: null
       };
-      edit(next);
+      askTitle = false;
+      edit(next, 'questions');
       changed();
+      if (withAi) openAiGen();
     }
 
     function validate() {
@@ -348,7 +353,8 @@
             render();
             content.querySelector(importOpen ? 'form input' : '.library-import')?.focus();
           }, { variant: 'library-import', glyph: 'import', dataAction: 'import', disabled: busy }),
-          button(t('create'), create, { variant: 'primary library-create', glyph: 'plus', dataAction: 'create', disabled: busy })));
+          button(t('aiCreateQuiz'), () => create(true), { variant: 'primary library-ai', dataAction: 'ai-create', disabled: busy }),
+          button(t('create'), () => create(), { variant: 'primary library-create', glyph: 'plus', dataAction: 'create', disabled: busy })));
       header.querySelector('.library-import').setAttribute('aria-expanded', String(importOpen));
       const area = group('quiz-card quiz-view quiz-library', header);
       if (shareNotice) {
@@ -543,6 +549,8 @@
       const area = group('quiz-card quiz-view studio-settings', heading);
       const update = key => value => { quiz[key] = value; changed(); };
       area.append(
+        // PR3 AI-first also from the settings step.
+        button(t('aiCreateQuiz'), () => { view = 'questions'; openAiGen(); }, { variant: 'primary' }),
         field('title', quiz.title, update('title'), { maxlength: 160 }),
         field('description', quiz.description, update('description'), { multiline: true, maxlength: 3000 }),
         field('category', quiz.category, update('category'), { maxlength: 120 }),
@@ -600,8 +608,8 @@
       }
     }
 
-    function imageEditor(q) {
-      const wrap = group('quiz-image-editor');
+    function imageEditor(q, compact = false) {
+      const wrap = group('quiz-image-editor' + (compact ? ' canvas-image' : ''));
       const note = el('p', '', { class: 'quiz-note', role: 'status' });
       const picker = el('input', '', { type: 'file', accept: 'image/*', class: 'quiz-file-picker',
         'aria-label': t('uploadImage') });
@@ -617,7 +625,9 @@
         changed();
         render();
       }, { variant: 'danger' }));
-      wrap.append(actions, picker, preview, note,
+      wrap.append(actions, picker, preview, note);
+      // Canvas mode keeps the URL field under More; upload stays one tap.
+      if (!compact) wrap.append(
         field('imageUrl', q.media_path || '', value => {
           q.media_path = value.trim() || null;
           changed();
@@ -641,11 +651,14 @@
     // to the quiz, where normal builder editing takes over. Nothing is
     // saved or published by generation itself.
     function openAiGen() {
+      // PR3: topic + count up front (default 5); level from the quiz,
+      // languages from the UI, difficulty normal — the rest is one
+      // 'More options' tap away. Preview-edit/publish guarantees unchanged.
       aiGen = aiGen || {
-        topic: '', level: quiz.jlpt_level || 'N5', count: 10, type: 'mcq',
+        topic: '', level: quiz.jlpt_level || 'N5', count: 5, type: 'mcq',
         quizLanguage: quiz.content_language || i18n.getLanguage(),
         explanationLanguage: i18n.getLanguage(), difficulty: 'normal',
-        busy: false, error: '', preview: null
+        busy: false, error: '', preview: null, more: false
       };
       render();
       content.querySelector('[name=aiTopic]')?.focus();
@@ -745,35 +758,54 @@
       const panel = group('quiz-entry quiz-ai-panel');
       const set = key => value => { aiGen[key] = value; };
       const languageChoices = Object.entries(i18n.languages).map(([code, entry]) => [code, entry.label]);
-      panel.append(
-        el('h3', t('aiGenerate')),
-        field('aiTopic', aiGen.topic, set('topic'),
-          { multiline: true, maxlength: 500, placeholder: t('aiTopicHint') }),
+      const advanced = group('quiz-ai-advanced',
         group('quiz-columns',
           field('aiLevel', aiGen.level, set('level'), {
             choices: [...['N5', 'N4', 'N3', 'N2', 'N1'].map(level => [level, level]),
               ['custom', t('aiCustom')]]
           }),
-          field('aiCount', aiGen.count, value => set('count')(Number(value)), {
-            choices: [5, 10, 15, 20].map(count => [count, number(count)])
-          })),
-        group('quiz-columns',
           field('question_type', aiGen.type, set('type'), {
             choices: [['mcq', t('mcq')], ['true_false', t('true_false')]]
-          }),
-          field('aiDifficulty', aiGen.difficulty, set('difficulty'), {
-            choices: [['easy', t('aiEasy')], ['normal', t('aiNormal')], ['hard', t('aiHard')]]
           })),
         group('quiz-columns',
-          field('aiQuizLanguage', aiGen.quizLanguage, set('quizLanguage'), { choices: languageChoices }),
-          field('aiExplanationLanguage', aiGen.explanationLanguage, set('explanationLanguage'),
-            { choices: languageChoices })),
+          field('aiDifficulty', aiGen.difficulty, set('difficulty'), {
+            choices: [['easy', t('aiEasy')], ['normal', t('aiNormal')], ['hard', t('aiHard')]]
+          }),
+          field('aiQuizLanguage', aiGen.quizLanguage, set('quizLanguage'), { choices: languageChoices })),
+        field('aiExplanationLanguage', aiGen.explanationLanguage, set('explanationLanguage'),
+          { choices: languageChoices }));
+      advanced.hidden = !aiGen.more;
+      const moreToggle = button(t('moreOptions'), () => { aiGen.more = !aiGen.more; render(); },
+        { variant: 'quiz-ai-more', pressed: Boolean(aiGen.more) });
+      moreToggle.setAttribute('aria-expanded', String(Boolean(aiGen.more)));
+      panel.append(
+        el('h3', t('aiGenerate')),
+        field('aiTopic', aiGen.topic, set('topic'),
+          { multiline: true, maxlength: 500, placeholder: t('aiTopicHint') }),
+        field('aiCount', aiGen.count, value => set('count')(Number(value)), {
+          choices: [5, 10, 15, 20].map(count => [count, number(count)])
+        }),
+        moreToggle,
+        advanced,
         group('quiz-actions',
           button(aiGen.busy ? t('aiMaking') + ' (' + number(aiGen.elapsed || 0) + 's)' : t('aiMake'), generateAi,
             { variant: 'primary', disabled: aiGen.busy }),
           button(t('close'), () => { aiGen = null; render(); }, { disabled: aiGen.busy }))
       );
-      if (aiGen.error) panel.append(el('p', t(aiGen.error), { class: 'quiz-note', role: 'alert' }));
+      if (aiGen.error) {
+        // Demo safety: AI failure always offers retry or the manual
+        // canvas path — never a dead panel or endless spinner.
+        panel.append(el('p', t(aiGen.error), { class: 'quiz-note', role: 'alert' }),
+          group('quiz-actions',
+            button(t('aiMake'), generateAi, { variant: 'primary', disabled: aiGen.busy }),
+            button(t('addQuestion'), () => {
+              aiGen = null;
+              mutateQuestions(() => {
+                quiz.questions.push(newQuestion('mcq'));
+                index = quiz.questions.length - 1;
+              });
+            }, { disabled: aiGen.busy })));
+      }
       if (aiGen.preview) {
         panel.append(el('p', t('aiPreviewNote'), { class: 'quiz-note' }));
         aiGen.preview.forEach((draft, questionIndex) => {
@@ -854,7 +886,7 @@
       });
       const side = group('quiz-card quiz-question-nav', el('h2', t('questions')), list,
         button(t('addQuestion'), add, { variant: 'primary', glyph: 'plus' }),
-        button(t('aiGenerate'), openAiGen),
+        button(t('aiGenerate'), openAiGen, { variant: 'primary' }),
         button(t('questionBank'), openBank, { glyph: 'book' }));
       if (aiGen) side.append(aiPanel());
       if (bank) {
@@ -902,11 +934,30 @@
         q[key] = value;
         changed();
       };
+      // PR3 Kahoot-style canvas: one screen per question — big question
+      // field, image tap area, colored 2x2 answer boxes typed in place,
+      // time/points chips, everything else collapsed under More.
+      const canvas = choiceType(q.question_type) || q.question_type === 'true_false';
+      editor.classList.toggle('quiz-canvas', canvas);
+      const questionField = field('question_text', q.question_text, update('question_text'),
+        { multiline: true, maxlength: 3000 });
+      if (canvas) questionField.classList.add('canvas-question');
+      const menu = el('details', '', { class: 'canvas-menu' });
+      menu.append(el('summary', '⋯', { 'aria-label': t('more') }),
+        button(t('duplicateQuestion'), () => mutateQuestions(() => {
+          quiz.questions.splice(index + 1, 0, copyQuestion(q));
+          index++;
+        })),
+        button(t('deleteQuestion'), () => mutateQuestions(() => {
+          quiz.questions.splice(index, 1);
+          index = Math.max(0, Math.min(index, quiz.questions.length - 1));
+        }), { variant: 'danger' }));
       editor.append(
         group('quiz-toolbar', el('h2', t('question') + ' ' + number(index + 1)),
           group('quiz-actions',
             button('↑', () => move(-1), { label: t('up'), disabled: index === 0 }),
-            button('↓', () => move(1), { label: t('down'), disabled: index === quiz.questions.length - 1 }))),
+            button('↓', () => move(1), { label: t('down'), disabled: index === quiz.questions.length - 1 }),
+            menu)),
         field('question_type', q.question_type, type => mutateQuestions(() => {
           const fresh = newQuestion(type);
           Object.assign(q, {
@@ -914,8 +965,9 @@
             word_bank_tiles: false, points: ungraded(q.question_type) || ungraded(type) ? fresh.points : q.points
           });
         }, '[name=question_type]'), { choices: types.map(type => [type, t(type)]) }),
-        field('question_text', q.question_text, update('question_text'), { multiline: true, maxlength: 3000 })
+        questionField
       );
+      if (canvas) editor.append(imageEditor(q, true));
       if (['word_cloud', 'open_ended', 'scale'].includes(q.question_type)) {
         editor.append(el('p', t('ungradedNote'), { class: 'quiz-note poll-note' }));
       } else if (q.question_type === 'fill_blank') {
@@ -931,72 +983,96 @@
       } else {
         editor.append(renderOptions(q));
       }
-      const limits = [['', t('off')], ...Array.from({ length: 51 }, (_, i) => {
-        const seconds = i + 10;
-        return [seconds, new Intl.NumberFormat(i18n.getLanguage(), { style: 'unit', unit: 'second', unitDisplay: 'short' }).format(seconds)];
-      })];
-      editor.append(
-        group('quiz-columns',
-          ...(ungraded(q.question_type) ? [] : [
-            field('points', q.points, value => update('points')(Math.max(0, Math.min(2147483647, Math.trunc(Number(value))))),
-              { type: 'number', min: 0, max: 2147483647, step: 1 })
-          ]),
-          field('time_limit_sec', q.time_limit_sec, value => update('time_limit_sec')(value ? Number(value) : null), { choices: limits })),
-        imageEditor(q),
+      // Compact preset chips instead of a number input / 51-option list.
+      const second = value => new Intl.NumberFormat(i18n.getLanguage(),
+        { style: 'unit', unit: 'second', unitDisplay: 'short' }).format(value);
+      const timePresets = [10, 20, 30, 60, 90];
+      if (q.time_limit_sec && !timePresets.includes(q.time_limit_sec)) {
+        timePresets.push(q.time_limit_sec);
+        timePresets.sort((a, b) => a - b);
+      }
+      const pointPresets = [0, 500, 1000, 2000];
+      if (!pointPresets.includes(q.points)) pointPresets.push(q.points);
+      const chips = group('canvas-chips',
+        ...(ungraded(q.question_type) ? [] : [
+          field('points', q.points, value => update('points')(Number(value)),
+            { choices: pointPresets.map(points => [points, number(points)]) })
+        ]),
+        field('time_limit_sec', q.time_limit_sec,
+          value => update('time_limit_sec')(value ? Number(value) : null),
+          { choices: [['', t('off')], ...timePresets.map(seconds => [seconds, second(seconds)])] }));
+      const more = el('details', '', { class: 'canvas-more' });
+      more.append(el('summary', t('moreOptions')),
+        ...(canvas ? [] : [imageEditor(q)]),
+        ...(canvas ? [field('imageUrl', q.media_path || '', value => {
+          q.media_path = value.trim() || null;
+          changed();
+          const preview = content.querySelector('.canvas-image .quiz-image-preview');
+          const ok = /^https:\/\/[^\s]+$/.test(q.media_path || '');
+          if (preview) {
+            preview.hidden = !ok;
+            if (ok) preview.src = q.media_path; else preview.removeAttribute('src');
+          }
+        }, { maxlength: 2048, inputmode: 'url', placeholder: 'https://…' })] : []),
         field('explanation', q.explanation, update('explanation'), { multiline: true, maxlength: 3000 }),
-        field('hint', q.hint, update('hint'), { maxlength: 1000 }),
-        group('quiz-actions',
-          button(t('duplicateQuestion'), () => mutateQuestions(() => {
-            quiz.questions.splice(index + 1, 0, copyQuestion(q));
-            index++;
-          })),
-          button(t('deleteQuestion'), () => mutateQuestions(() => {
-            quiz.questions.splice(index, 1);
-            index = Math.max(0, Math.min(index, quiz.questions.length - 1));
-          }), { variant: 'danger' })),
-        button('+ ' + t('addQuestion'), add, { variant: 'primary', label: t('addQuestion') })
-      );
-      editor.lastChild.classList.add('quiz-add-next');
+        field('hint', q.hint, update('hint'), { maxlength: 1000 }));
+      const addNext = button('+ ' + t('addQuestion'), add, { variant: 'primary', label: t('addQuestion') });
+      addNext.classList.add('quiz-add-next');
+      editor.append(chips, more,
+        group('canvas-sticky-bar', addNext,
+          button(t('preview'), startPreview)));
       return layout;
     }
 
+    // PR3 canvas answer boxes: same colors/shapes as live play, type
+    // directly inside the colored box, correct circle inside the box.
     function renderOptions(q) {
-      const choices = el('fieldset', '', { class: 'quiz-options' });
+      const shapes = ['▲', '◆', '●', '■', '▲', '●'];
+      const choices = el('fieldset', '', { class: 'quiz-options canvas-answers' });
       choices.append(el('legend', t('options')));
       const keyButtons = [];
+      const boxes = [];
       q.options.forEach((option, i) => {
         const optionLabel = String.fromCharCode(65 + i);
-        const row = group('quiz-option-row');
+        const row = group('quiz-option-row canvas-box tile-' + (i % 6));
+        boxes.push(row);
+        row.append(el('span', shapes[i % shapes.length],
+          { class: 'canvas-shape', 'aria-hidden': 'true' }));
         if (choiceType(q.question_type)) {
-          const input = el('input', '', { type: 'text', maxlength: 500, 'aria-label': t('option') + ' ' + optionLabel });
+          const input = el('textarea', '', { maxlength: 500, rows: 2,
+            'aria-label': t('option') + ' ' + optionLabel });
           input.value = option.option_text;
           input.oninput = () => { option.option_text = input.value; changed(); };
-          row.append(el('span', optionLabel, { 'aria-hidden': 'true' }), input);
+          row.append(input);
+        } else {
+          row.append(el('strong', optionText(q, i), { class: 'canvas-tf-label' }));
         }
         if (!ungraded(q.question_type)) {
           const isTrueFalse = q.question_type === 'true_false';
-          const mark = button(isTrueFalse ? optionText(q, i) : q.key.correct_option_id === option.id ? '✓' : '○', () => {
+          const mark = button(q.key.correct_option_id === option.id ? '✓' : '', () => {
             q.key.correct_option_id = option.id;
             keyButtons.forEach((control, index) => {
               control.setAttribute('aria-pressed', String(index === i));
-              if (!isTrueFalse) control.textContent = index === i ? '✓' : '○';
+              control.textContent = index === i ? '✓' : '';
+              boxes[index].classList.toggle('is-correct', index === i);
             });
             changed();
-          }, { label: q.question_type === 'true_false' ? optionText(q, i) : t('mark') + ' ' + optionLabel,
-            pressed: q.key.correct_option_id === option.id });
+          }, { label: isTrueFalse ? optionText(q, i) : t('mark') + ' ' + optionLabel,
+            pressed: q.key.correct_option_id === option.id, variant: 'canvas-mark' });
+          if (q.key.correct_option_id === option.id) row.classList.add('is-correct');
           keyButtons.push(mark);
           row.append(mark);
         }
         if (choiceType(q.question_type) && q.options.length > 2) row.append(button('×', () => mutateQuestions(() => {
           q.options.splice(i, 1);
           if (q.key.correct_option_id === option.id) q.key.correct_option_id = null;
-        }), { label: t('removeOption') + ' ' + optionLabel, variant: 'danger' }));
+        }), { label: t('removeOption') + ' ' + optionLabel, variant: 'danger canvas-remove' }));
         choices.append(row);
       });
       if (choiceType(q.question_type) && q.options.length < 6) {
-        choices.append(button(t('addOption'), () => {
-          mutateQuestions(() => q.options.push(makeOption()), '.quiz-option-row:last-of-type input');
-        }));
+        choices.append(button('+ ' + t('addOption'), () => {
+          mutateQuestions(() => q.options.push(makeOption()), '.canvas-box:last-of-type textarea');
+        }, { variant: 'canvas-add-option' }));
       }
       return choices;
     }
@@ -1160,10 +1236,14 @@
           if (busy) return;
           errors = validate();
           if (errors.length) {
+            // PR3 title-last: ask for the title right here, in publish.
+            askTitle = !quiz.title.trim();
             render();
-            content.querySelector('.quiz-errors')?.focus();
+            (content.querySelector('.quiz-title-ask input') ||
+              content.querySelector('.quiz-errors'))?.focus();
             return;
           }
+          askTitle = false;
           busy = true;
           render();
           await flush('published');
@@ -1182,6 +1262,12 @@
         group('editor-workspace', steps, actions),
         group('editor-state', statusNode, readiness)));
       refreshReadiness();
+      if (askTitle && !quiz.title.trim()) {
+        content.append(group('quiz-card quiz-title-ask',
+          el('p', t('needTitle'), { class: 'quiz-note' }),
+          field('title', quiz.title, value => { quiz.title = value; changed(); },
+            { maxlength: 160 })));
+      }
       if (errors.length) {
         const errorList = el('ul', '', { class: 'quiz-errors', role: 'alert', tabindex: '-1' });
         for (const error of errors) {

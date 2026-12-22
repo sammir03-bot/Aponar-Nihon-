@@ -108,3 +108,6 @@ body.sensei-join {
 .sensei-join #joinInfo:not(:empty) { color: #c2bed7; background: #25223a; padding: .7rem; border-radius: .7rem; overflow-wrap: anywhere; }
 .sensei-join #joinStatus:not(:empty) { color: #ffb9c8; overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) { .sensei-join .sensei-page { animation: none !important; } }
+
+/* Nickname Spin: secondary to Join, same tap target. */
+.sensei-join .join-form #joinSpin { background: #25223a; color: #f6c1de; border: 1px solid #625d7d; min-height: 3rem; font-size: 1rem; }

@@ -1,3 +1,5 @@
+/* SENSEI KAHOOT-LOGIC FIXES (2026-12-23): cache v78 -> v79 — spin nickname, accuracy/randomize, report flags. */
+/* SENSEI PR1+PR2+PR3 (2026-12-23): cache v77 -> v78 — Kahoot logic/feel/builder. */
 /* LANGUAGE NO-SILENT-SWITCH (2026-12-22): cache v75 -> v76 — language changes only by explicit picker choice. */
 /* SECTION HOME UI (2026-12-16): cache v74 -> v75 — N4/N5 Kyoto home UI (N3-style). */
 /* SSW AVIATION + DRIVING MOCK (2026-12-16): cache v72 -> v73. */
@@ -47,8 +49,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v76";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v76";
+const STATIC_CACHE = "aponar-nihon-static-v79";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v79";
 
 const STATIC_ASSETS = [
   "/",

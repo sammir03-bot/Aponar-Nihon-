@@ -2,7 +2,7 @@ import { api, readToken } from './sensei-play-shared.js';
 
 // Values-only locale arrays, one small file per language fetched on demand
 // (see tools/build_sensei_locales.mjs joinKeys for the order).
-const keys = 'pin join nickname language error missing closed removed rate attempts assignment dueBy maxAttempts nameTaken'.split(' ');
+const keys = 'pin join nickname language error missing closed removed rate attempts assignment dueBy maxAttempts nameTaken spin'.split(' ');
 const languages = 'bn ja en vi ne hi ur my zh si fil id ar ml'.split(' ');
 const $ = id => document.getElementById(id);
 const root = $('senseiPlay');
@@ -13,6 +13,7 @@ const details = $('joinDetails');
 const selector = $('joinLanguage');
 const status = $('joinStatus');
 const submit = $('joinSubmit');
+const spin = $('joinSpin');
 const info = $('joinInfo');
 const url = new URL(location.href);
 const routePin = url.pathname.match(/^\/sensei\/(?:live|play)\/(\d{6})\/?$/)?.[1] || url.searchParams.get('pin');
@@ -52,6 +53,7 @@ function label() {
   $('joinNameLabel').textContent = text.nickname;
   $('joinLanguageLabel').textContent = text.language;
   submit.textContent = text.join;
+  if (spin && text.spin) spin.textContent = text.spin;
   info.textContent = assignment ? [
     text.assignment + ': ' + assignment.title,
     assignment.deadline ? text.dueBy + ': ' +
@@ -103,12 +105,12 @@ async function openGame(pin, token, state) {
   const css = new Promise((resolve, reject) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/assets/css/sensei-quiz.css?v=12';
+    link.href = '/assets/css/sensei-quiz.css?v=15';
     link.onload = resolve;
     link.onerror = () => { link.remove(); reject(new Error('style_unavailable')); };
     document.head.append(link);
   });
-  const [{ mountGame }, text] = await Promise.all([import('./sensei-game.js?v=10'), response, css]);
+  const [{ mountGame }, text] = await Promise.all([import('./sensei-game.js?v=12'), response, css]);
   const mode = state.mode === 'live' ? 'live' : 'play';
   history.replaceState(null, '', '/sensei/' + mode + '/' + pin);
   document.body.classList.remove('sensei-join');
@@ -117,6 +119,22 @@ async function openGame(pin, token, state) {
     location.reload();
   }, i18n: { t: key => text[key], getLanguage: () => language } });
 }
+
+
+// Nickname generator (Spin): invented friendly two-word names, language-
+// neutral; fills the field only, typing over it still works.
+const spinWords = [
+  'Happy Sunny Brave Calm Clever Cozy Gentle Golden Jolly Kind Lucky Merry Quick Shiny Smart Swift'.split(' '),
+  'Bamboo Comet Dolphin Falcon Garden Harbor Island Kite Lantern Lotus Mango Meadow Ocean Panda Rainbow Sakura'.split(' ')
+];
+spin?.addEventListener('click', () => {
+  let name = nickname.value;
+  for (let tries = 0; tries < 12 && name === nickname.value; tries++) {
+    name = spinWords.map(words => words[Math.floor(Math.random() * words.length)]).join(' ');
+  }
+  nickname.value = name;
+  nickname.dispatchEvent(new Event('input', { bubbles: true }));
+});
 
 form.addEventListener('submit', async event => {
   event.preventDefault();

@@ -28,6 +28,14 @@ export function mountGame(root, initial) {
   let lastPlayers = state?.players?.length ?? 0;
   let lastTickSecond = -1;
   let renderedBeat = '';
+  // PR1 time-up beat: hold the reveal ~0.8s behind a locked "Time is up"
+  // screen when the answer timer expires naturally (not early reveal/skip).
+  let timeUpUntil = 0;
+  let heldState = null;
+  // PR2: Q&A/progress and finished-review stay behind toggles so the
+  // answer stage fits one screen; open state survives poll re-renders.
+  let extrasOpen = false;
+  let reviewOpen = false;
   if (state?.mode === 'live' || state?.mode === 'self' || host) {
     import('./sensei-stage.js').then(module => {
       stage = module;
@@ -35,6 +43,7 @@ export function mountGame(root, initial) {
     }).catch(() => {});
     import('./sensei-sound.js').then(module => {
       sound = module;
+      bedForPhase(state?.phase);
       render();
     }).catch(() => {});
   }
@@ -42,13 +51,26 @@ export function mountGame(root, initial) {
   // First tap anywhere unlocks WebAudio (browser gesture rule).
   root.addEventListener('pointerdown', () => sound?.unlockSound(), { once: false });
 
+  // PR2 sound bed follows the phase: lobby loop, answer pulse, else off.
+  function bedForPhase(phase) {
+    if (!sound || state?.mode !== 'live') return;
+    if (phase === 'lobby') sound.startBed('lobby');
+    else if (phase === 'question') sound.startBed('answer');
+    else sound.stopBed();
+  }
+
   function phaseCues(previous, next) {
     if (!next || previous === next) return;
+    bedForPhase(next);
     if (next === 'getready') cue('tick');
+    else if (next === 'reading') cue('reading');
     else if (next === 'question') cue('whoosh');
-    else if (next === 'reveal' && !host) {
-      const fb = state.reveal?.feedback;
-      if (fb) cue(fb.pointsEarned > 0 ? 'correct' : 'wrong');
+    else if (next === 'reveal') {
+      if (host) cue('hostReveal');
+      else {
+        const fb = state.reveal?.feedback;
+        if (fb) cue(state.reveal.correct ? 'correct' : 'wrong');
+      }
     } else if (next === 'intermission') cue('sting');
   }
 
@@ -56,31 +78,60 @@ export function mountGame(root, initial) {
     return ['missing', 'closed', 'removed', 'rate', 'attempts', 'nameTaken'].includes(error.message) ? t(error.message) : sensei('error');
   }
 
+  function applyState(action) {
+    if (stopped) return;
+    if (action !== 'state') notice.textContent = '';
+    if (action === 'ask') {
+      qaDraft = '';
+      const input = root.querySelector('.play-qa-form input');
+      if (input) input.value = '';
+    }
+    if (state.phase !== 'finished') practice = null;
+    if (state.phase === 'lobby') draftIndex = undefined;
+    if (state.phase === 'lobby' && (state.players?.length ?? 0) > lastPlayers && host) cue('pop');
+    lastPlayers = state.players?.length ?? lastPlayers;
+    phaseCues(lastPhase, state.phase);
+    lastPhase = state.phase;
+    const { now, ...visible } = state;
+    const nextSignature = JSON.stringify(visible);
+    if (signature !== nextSignature) {
+      signature = nextSignature;
+      render();
+    }
+    if (countdown) countdown(state.paused ? state.remaining ?? 0 : state.ends ? state.ends - now : 0);
+    initial.onState?.(state);
+  }
+
+  function renderTimeUp() {
+    const body = panel(t('timeUp'), el('p', quiz('question') + ' ' + number(state.index + 1) +
+      ' / ' + number(state.count), { class: 'poll-hint' }));
+    body.classList.add('play-timeup');
+    body.dataset.senseiPhase = 'timeup';
+    root.replaceChildren(body);
+  }
+
   async function send(action, values = {}) {
     if (stopped) return;
     inFlight = api({ action, pin, token, ...values });
     try {
-      state = await inFlight;
-      if (stopped) return;
-      if (action !== 'state') notice.textContent = '';
-      if (action === 'ask') {
-        qaDraft = '';
-        const input = root.querySelector('.play-qa-form input');
-        if (input) input.value = '';
+      const incoming = await inFlight;
+      if (heldState || (state?.phase === 'question' && incoming.phase === 'reveal' &&
+          incoming.mode === 'live' && state.ends && incoming.now >= state.ends - 250 &&
+          !state.paused)) {
+        heldState = incoming;
+        if (!timeUpUntil) {
+          timeUpUntil = Date.now() + 800;
+          cue('wrong');
+          renderTimeUp();
+          setTimeout(() => {
+            timeUpUntil = 0;
+            if (heldState && !stopped) { state = heldState; heldState = null; applyState(action); }
+          }, 800);
+        }
+        return;
       }
-      if (state.phase !== 'finished') practice = null;
-      if (state.phase === 'lobby') draftIndex = undefined;
-      if (state.phase === 'lobby' && (state.players?.length ?? 0) > lastPlayers && host) cue('pop');
-      lastPlayers = state.players?.length ?? lastPlayers;
-      phaseCues(lastPhase, state.phase);
-      lastPhase = state.phase;
-      const { now, ...visible } = state;
-      const nextSignature = JSON.stringify(visible);
-      if (signature !== nextSignature) {
-        signature = nextSignature;
-        render();
-      }
-      if (countdown) countdown(state.paused ? state.remaining ?? 0 : state.ends ? state.ends - now : 0);
+      state = incoming;
+      applyState(action);
     } catch (error) {
       if (stopped) return;
       notice.textContent = errorText(error);
@@ -157,7 +208,28 @@ export function mountGame(root, initial) {
     }
     if (host || state.answered || state.paused) {
       if (!host && state.answered && !state.paused) {
-        // R8 locked-in: own choice confirmed + live class count.
+        // R8 locked-in: tiles stay on screen, own tile lit, others dimmed
+        // (choice questions incl. projector-tile mode), count below.
+        if (['mcq', 'true_false', 'poll'].includes(q.type) && q.options?.length) {
+          const lockedTiles = tiles
+            ? group('play-tiles play-locked', ...q.options.map((option, i) => {
+                const tile = button(tileShapes[i % tileShapes.length], () => {});
+                tile.classList.add('play-tile', 'tile-' + (i % tileShapes.length),
+                  option.id === state.ownChoiceId ? 'lit' : 'dim');
+                tile.disabled = true;
+                tile.setAttribute('aria-label', t('choice') + ' ' + number(i + 1));
+                tile.setAttribute('aria-pressed', String(option.id === state.ownChoiceId));
+                return tile;
+              }))
+            : group('play-options play-locked', ...q.options.map(option => {
+                const control = richButton(displayOption(option, quiz), () => {});
+                control.classList.add(option.id === state.ownChoiceId ? 'lit' : 'dim');
+                control.disabled = true;
+                control.setAttribute('aria-pressed', String(option.id === state.ownChoiceId));
+                return control;
+              }));
+          body.append(lockedTiles);
+        }
         const locked = el('p', '✓ ' + t('answerLocked') + (state.ownAnswer ? ' · ' : ''),
           { class: 'play-score' });
         if (state.ownAnswer) locked.append(rich(state.ownAnswer));
@@ -336,10 +408,12 @@ export function mountGame(root, initial) {
 
   function rankings(podium) {
     if (stage && state.ranks.length) {
+      // PR2: same-beat poll refresh must not replay entrance/count-up.
+      const animate = renderedBeat !== state.phase + ':' + state.index;
       const area = podium
         ? stage.podium({ ranks: state.ranks, ownRank: state.ownRank, host, t, number,
             onStep: place => cue(place === 1 ? 'fanfare' : 'drum') })
-        : stage.leaderboard({ ranks: state.ranks, ownEntry: state.ownEntry, t, number });
+        : stage.leaderboard({ ranks: state.ranks, ownEntry: state.ownEntry, t, number, animate });
       if (state.ownRank) area.append(el('p', t('yourRank') + ' #' + number(state.ownRank)));
       return area;
     }
@@ -361,7 +435,7 @@ export function mountGame(root, initial) {
     const toggle = button((muted ? '🔇 ' : '🔊 ') + t(muted ? 'soundOff' : 'soundOn'), () => {
       sound.unlockSound();
       sound.setSoundMuted(!sound.soundMuted());
-      if (!sound.soundMuted()) cue('pop');
+      if (!sound.soundMuted()) { cue('pop'); bedForPhase(state.phase); }
       render();
     });
     toggle.classList.add('stage-sound-toggle');
@@ -369,10 +443,10 @@ export function mountGame(root, initial) {
     return toggle;
   }
 
-  function review(items) {
+  function review(items, sequenced = false) {
     const container = group('play-review');
     import('./sensei-review.js').then(({ revealCard }) => {
-      container.append(...items.map(item => revealCard(item, t, quiz)));
+      container.append(...items.map(item => revealCard(item, t, quiz, { sequenced })));
     }).catch(() => container.append(el('p', sensei('error'))));
     return container;
   }
@@ -493,6 +567,8 @@ export function mountGame(root, initial) {
       }
       body = panel(state.title, ...lobby);
     } else if (state.phase === 'getready') {
+      // PR1: warm the first question image during the countdown.
+      if (state.nextMedia) { const preload = new Image(); preload.src = state.nextMedia; }
       const count = el('p', '', { class: 'stage-countdown', 'aria-hidden': 'true' });
       body = panel(t('getReady'), count, el('p', quiz('question') + ' ' + number(state.index + 1) +
         ' / ' + number(state.count), { class: 'poll-hint' }));
@@ -516,6 +592,20 @@ export function mountGame(root, initial) {
         prompt(q.prompt));
       if (q.media) body.append(el('img', '', { src: q.media, alt: t('questionImage'),
         class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
+      // PR1 reading progress bar: honest beat length from the server.
+      if (state.ends && state.beatMs) {
+        const bar = el('span');
+        const track = el('div', '', { class: 'play-timer play-reading-bar', 'aria-hidden': 'true' });
+        track.append(bar);
+        body.append(track);
+        const remaining = Math.max(0, state.ends - state.now);
+        const scale = Math.min(1, remaining / state.beatMs);
+        bar.style.transform = 'scaleX(' + scale + ')';
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && remaining) {
+          bar.animate([{ transform: 'scaleX(' + scale + ')' }, { transform: 'scaleX(0)' }],
+            { duration: remaining, fill: 'forwards' });
+        }
+      }
       if (host) body.append(hostControls());
     } else if (state.phase === 'question') body = question();
     else if (state.phase === 'reveal') {
@@ -524,12 +614,16 @@ export function mountGame(root, initial) {
       body = panel(title,
         el('p', quiz('question') + ' ' + number(state.index + 1) + ' / ' + number(state.count),
           { class: 'poll-hint' }),
-        review([state.reveal]));
+        review([state.reveal], state.mode === 'live'));
       const fb = state.reveal.feedback;
       if (fb && !host) {
         const move = fb.rank && fb.prevRank > fb.rank ? ' ▲' + number(fb.prevRank - fb.rank)
           : fb.rank && fb.prevRank < fb.rank ? ' ▼' + number(fb.rank - fb.prevRank) : '';
         body.append(group('quiz-entry play-feedback',
+          // PR2 big outcome word, slides in after the chart sequence.
+          ...(state.reveal.correct === null ? [] : [
+            el('p', state.reveal.correct ? t('correct') : t('incorrect'),
+              { class: 'play-outcome' })]),
           el('p', t('pointsEarned') + ' +' + number(fb.pointsEarned), { class: 'play-score' }),
           ...(fb.streak >= 2 ? [el('p', '🔥 ' + t('streak') + ' ×' + number(fb.streak))] : []),
           ...(fb.rank ? [el('p', t('yourRank') + ' #' + number(fb.rank) + move)] : []),
@@ -573,12 +667,35 @@ export function mountGame(root, initial) {
       if (host && state.mode === 'live') {
         body.append(button(t('rematch'), () => command('rematch'), true));
       }
-      if (state.review) body.append(review(state.review));
+      // PR2/R17: podium gets its moment; review waits behind a tap.
+      if (state.review?.length) {
+        const toggle = button(t('seeReview'), () => { reviewOpen = !reviewOpen; render(); });
+        toggle.classList.add('play-see-review');
+        toggle.setAttribute('aria-expanded', String(reviewOpen));
+        body.append(toggle);
+        if (reviewOpen) body.append(review(state.review));
+      }
+    }
+    if (state.hostAway && !host) {
+      body.insertBefore(el('p', t('teacherReconnecting'),
+        { class: 'play-host-away', role: 'status' }), body.children[1] || null);
     }
     const progress = progressPanel();
-    if (progress && state.phase !== 'lobby') body.append(progress);
     const qa = qaPanel();
-    if (qa) body.append(qa);
+    if (['question', 'reveal'].includes(state.phase) && (progress || qa)) {
+      // PR2 no-scroll stage: progress + Q&A behind one toggle while the
+      // answer/reveal beat owns the screen.
+      const extras = el('details', '', { class: 'play-extras' });
+      if (extrasOpen) extras.open = true;
+      extras.append(el('summary', t(qa ? 'classQuestions' : 'progress')));
+      if (progress && state.phase !== 'lobby') extras.append(progress);
+      if (qa) extras.append(qa);
+      extras.addEventListener('toggle', () => { extrasOpen = extras.open; });
+      body.append(extras);
+    } else {
+      if (progress && state.phase !== 'lobby') body.append(progress);
+      if (qa) body.append(qa);
+    }
     if (state.mode === 'live' || state.mode === 'self') {
       const toggle = soundToggle();
       if (toggle) body.append(toggle);
@@ -601,6 +718,7 @@ export function mountGame(root, initial) {
     }
     if (host) body.append(button(t('back'), () => {
       stopped = true;
+      sound?.stopBed();
       clearTimeout(timeout);
       initial.back();
     }));

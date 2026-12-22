@@ -48,17 +48,33 @@ function aggregateView(item, t, number, quiz) {
   return area;
 }
 
-export function revealCard(item, t, quiz) {
+// PR2 sequenced reveal (live): chart first (~0.9s), then the correct
+// highlight + answer line, then explanation. The feedback card with the
+// big Correct/Wrong word slides in from sensei-game.js. Non-sequenced
+// (finished review, projector, self-paced) keeps the plain document.
+export function revealCard(item, t, quiz, { sequenced = false } = {}) {
   const answer = item.answer && displayOption(item.answer, quiz);
   const number = value => new Intl.NumberFormat().format(value);
   const aggregate = aggregateView(item, t, number, quiz);
-  return group('quiz-entry play-reveal', prompt(item.prompt, 'h3'),
+  if (aggregate && sequenced) aggregate.classList.add('reveal-seq-1');
+  const answerLine = answer ? (() => {
+    const line = el('strong', t('correctAnswer') + ' ',
+      sequenced ? { class: 'reveal-seq-2' } : {});
+    line.append(rich(answer));
+    return line;
+  })() : null;
+  const explanation = item.explanation ? prompt(item.explanation, 'p') : null;
+  if (explanation && sequenced) explanation.classList.add('reveal-seq-3');
+  return group('quiz-entry play-reveal' + (sequenced ? ' reveal-sequenced' : ''),
+    prompt(item.prompt, 'h3'),
     ...(item.media ? [el('img', '', { src: item.media, alt: t('questionImage'), class: 'play-question-image', loading: 'lazy', referrerpolicy: 'no-referrer' })] : []),
-    ...(answer ? [(() => { const line = el('strong', t('correctAnswer') + ' '); line.append(rich(answer)); return line; })()] : []),
+    ...(sequenced
+      ? [...(aggregate ? [aggregate] : []), ...(answerLine ? [answerLine] : [])]
+      : [...(answerLine ? [answerLine] : []), ...(aggregate ? [aggregate] : [])]),
     ...(item.response && item.type !== 'open_ended'
       ? [el('p', t('yourResponse') + ' · ' + item.response +
-          (item.correct === true ? ' ✓' : item.correct === false ? ' ✗' : ''))] : []),
-    ...(aggregate ? [aggregate] : []),
-    ...(item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
-    ...(item.explanation ? [prompt(item.explanation, 'p')] : []));
+          (item.correct === true ? ' ✓' : item.correct === false ? ' ✗' : ''),
+          sequenced ? { class: 'reveal-seq-2' } : {})] : []),
+    ...(sequenced || item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
+    ...(explanation ? [explanation] : []));
 }
