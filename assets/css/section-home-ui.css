@@ -36,30 +36,22 @@ body.section-home-ui::before{
   content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='%23f2a9c4' fill-opacity='.16'%3E%3Cpath d='M30 22c6-8 18-6 20 3-7 6-18 5-20-3z'/%3E%3Cpath d='M128 96c7-7 18-4 19 5-8 5-18 3-19-5z'/%3E%3Cpath d='M66 148c5-8 17-7 20 1-6 7-17 7-20-1z'/%3E%3C/g%3E%3C/svg%3E");
 }
-body.section-home-ui>:not(.skip-link){position:relative;z-index:1}
-body.section-home-ui .skip-link{
-  position:fixed!important;left:12px;top:12px;z-index:10000;
-  width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
-  clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;
-  background:var(--shu-ink);color:#fff;font-weight:800;text-decoration:none;
-  border-radius:12px;box-shadow:0 8px 24px rgba(28,36,64,.28);
-}
-body.section-home-ui .skip-link:focus,
-body.section-home-ui .skip-link:focus-visible{
-  width:auto;height:auto;margin:0;padding:10px 16px;overflow:visible;
-  clip:auto;clip-path:none;white-space:normal;outline:3px solid #9a92e0;outline-offset:2px;
-}
+body.section-home-ui>*{position:relative;z-index:1}
 body.section-home-ui :where(h1,h2,h3){color:var(--shu-ink);letter-spacing:-.02em}
 body.section-home-ui :where(a,button,input,select,textarea):focus-visible{outline:3px solid #9a92e0;outline-offset:2px}
 body.section-home-ui ::selection{background:#ddd8f7}
 
 /* ---- shared header / nav shell ---- */
+/* Keep the skip link out of the flow despite the direct-child rule above. */
+body.section-home-ui > .skip-link{position:fixed;z-index:1001}
+body.section-home-ui > .skip-link:not(:focus){clip-path:inset(50%)}
+body.section-home-ui > .skip-link:focus{clip-path:none;outline:3px solid var(--shu-purple);outline-offset:2px}
 body.section-home-ui :where(.lh-topbar,.app-topbar,.site-nav,.study-bar,.tutor-topbar,.topbar){
   background:rgba(255,255,255,.94);border-bottom:1px solid var(--shu-line);
   box-shadow:0 2px 14px rgba(38,44,92,.05);color:var(--shu-ink);
 }
 body.section-home-ui :where(.brand,.app-brand,.lh-brand,.study-brand,.tutor-brand-group){color:var(--shu-ink)}
-body.section-home-ui :where(.brand,.app-brand,.lh-brand) img{width:44px;height:44px;object-fit:contain;border-radius:12px;flex:0 0 44px}
+body.section-home-ui :where(.brand,.app-brand,.lh-brand) img{border-radius:12px}
 body.section-home-ui :where(.nav-link,.lh-icon-button,.app-back-button,.study-back,.home){
   min-height:44px;border-radius:999px;color:var(--shu-ink);
 }
@@ -77,19 +69,22 @@ body.section-home-ui :where(.hero,.lh-hero,.hub-hero,.study-hero,.tutor-hero,.pa
 body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow,.badge,.chip){
   background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;
 }
-body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow){
-  display:inline-block;max-width:100%;padding:7px 14px;line-height:1.45;vertical-align:middle;
-}
-body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow):has(ruby){
-  padding:14px 16px 8px;line-height:1.95;border-radius:24px;text-align:center;
-}
-body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow) ruby{
-  ruby-position:over;ruby-align:center;
-}
-body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow) ruby rt{
-  color:rgba(255,255,255,.9);font-size:.55em;line-height:1.15;letter-spacing:0;
-}
 body.section-home-ui .lh-ambient,body.section-home-ui .bg,body.section-home-ui .gridbg{display:none}
+
+/* These programme labels sit directly inside the hero, without a padded wrapper. */
+body.section-home-ui[data-shu-group="programme"] .hero > .eyebrow{
+  padding:4px 14px;
+}
+body.section-home-ui[data-shu-group="programme"] .hero > .eyebrow.jp{
+  line-height:2.1;padding-block:.55em .35em;letter-spacing:normal;
+}
+body.section-home-ui .hero > .eyebrow ruby rt{color:inherit}
+
+/* Keep the lesson theme's dark table surfaces off the light section pages. */
+body.section-home-ui .tablewrap table{background:#fff;color:var(--shu-ink)}
+body.section-home-ui .tablewrap :is(th,td){border-color:#b7c1d2}
+body.section-home-ui .tablewrap th{background:var(--shu-accent-soft);color:var(--shu-ink)}
+body.section-home-ui .tablewrap rt{color:var(--shu-accent)}
 
 /* ---- cards / tiles ---- */
 body.section-home-ui :where(.card,.lh-resource-card,.lh-roadmap-card,.lh-progress-card,.lh-coach-card,
@@ -182,7 +177,9 @@ body.section-home-ui :where(.app-dock-link.active,.bottom-nav a.active){color:va
 body.section-home-ui :where(.an-bottom-nav,.app-dock-wrap){background:transparent!important}
 body.section-home-ui .app-dock.an-bottom-nav{background:rgba(255,255,255,.97)!important;border:1px solid var(--shu-line)!important;box-shadow:0 12px 30px rgba(38,44,92,.14)!important}
 
-/* ---- readable tables & light-surface text on dark-origin section sheets (jft.css) ---- */
+/* Antigravity PR #245 extras kept on top of PR #244: brand sizing,
+   readable tables beyond .tablewrap, light-surface text, badges, lesson rows. */
+body.section-home-ui :where(.brand,.app-brand,.lh-brand) img{width:44px;height:44px;object-fit:contain;flex:0 0 44px}
 body.section-home-ui .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)){
   background:#fff;color:var(--shu-ink);border-color:var(--shu-line);
@@ -193,9 +190,7 @@ body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) :
 body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) th{
   background:var(--shu-accent-soft);color:var(--shu-ink);font-weight:800;
 }
-body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) ruby rt{
-  color:var(--shu-muted);
-}
+body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) ruby rt{color:var(--shu-muted)}
 body.section-home-ui :where(.card p,.card li,.section .sub,.section .small){color:var(--shu-muted)}
 body.section-home-ui .card a:not(.btn){color:var(--shu-accent)}
 body.section-home-ui .badge.ready{background:#e6f6ee;color:#145a3d;border-color:#b7e1cb}
