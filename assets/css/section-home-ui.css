@@ -42,6 +42,10 @@ body.section-home-ui :where(a,button,input,select,textarea):focus-visible{outlin
 body.section-home-ui ::selection{background:#ddd8f7}
 
 /* ---- shared header / nav shell ---- */
+/* Keep the skip link out of the flow despite the direct-child rule above. */
+body.section-home-ui > .skip-link{position:fixed;z-index:1001}
+body.section-home-ui > .skip-link:not(:focus){clip-path:inset(50%)}
+body.section-home-ui > .skip-link:focus{clip-path:none;outline:3px solid var(--shu-purple);outline-offset:2px}
 body.section-home-ui :where(.lh-topbar,.app-topbar,.site-nav,.study-bar,.tutor-topbar,.topbar){
   background:rgba(255,255,255,.94);border-bottom:1px solid var(--shu-line);
   box-shadow:0 2px 14px rgba(38,44,92,.05);color:var(--shu-ink);
@@ -66,6 +70,21 @@ body.section-home-ui :where(.hero,.lh-hero) :where(.eyebrow,.lh-eyebrow,.badge,.
   background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;
 }
 body.section-home-ui .lh-ambient,body.section-home-ui .bg,body.section-home-ui .gridbg{display:none}
+
+/* These programme labels sit directly inside the hero, without a padded wrapper. */
+body.section-home-ui[data-shu-group="programme"] .hero > .eyebrow{
+  padding:4px 14px;
+}
+body.section-home-ui[data-shu-group="programme"] .hero > .eyebrow.jp{
+  line-height:2.1;padding-block:.55em .35em;letter-spacing:normal;
+}
+body.section-home-ui .hero > .eyebrow ruby rt{color:inherit}
+
+/* Keep the lesson theme's dark table surfaces off the light section pages. */
+body.section-home-ui .tablewrap table{background:#fff;color:var(--shu-ink)}
+body.section-home-ui .tablewrap :is(th,td){border-color:#b7c1d2}
+body.section-home-ui .tablewrap th{background:var(--shu-accent-soft);color:var(--shu-ink)}
+body.section-home-ui .tablewrap rt{color:var(--shu-accent)}
 
 /* ---- cards / tiles ---- */
 body.section-home-ui :where(.card,.lh-resource-card,.lh-roadmap-card,.lh-progress-card,.lh-coach-card,
