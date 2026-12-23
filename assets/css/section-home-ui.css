@@ -176,3 +176,26 @@ body.section-home-ui :where(.app-dock-link,.bottom-nav a){color:var(--shu-muted)
 body.section-home-ui :where(.app-dock-link.active,.bottom-nav a.active){color:var(--shu-purple)!important}
 body.section-home-ui :where(.an-bottom-nav,.app-dock-wrap){background:transparent!important}
 body.section-home-ui .app-dock.an-bottom-nav{background:rgba(255,255,255,.97)!important;border:1px solid var(--shu-line)!important;box-shadow:0 12px 30px rgba(38,44,92,.14)!important}
+
+/* Antigravity PR #245 extras kept on top of PR #244: brand sizing,
+   readable tables beyond .tablewrap, light-surface text, badges, lesson rows. */
+body.section-home-ui :where(.brand,.app-brand,.lh-brand) img{width:44px;height:44px;object-fit:contain;flex:0 0 44px}
+body.section-home-ui .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)){
+  background:#fff;color:var(--shu-ink);border-color:var(--shu-line);
+}
+body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) :where(th,td){
+  background:#fff;color:var(--shu-ink);border:1px solid var(--shu-line);
+}
+body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) th{
+  background:var(--shu-accent-soft);color:var(--shu-ink);font-weight:800;
+}
+body.section-home-ui :where(.tablewrap table,table:not(.rireki):not(.shokumu)) ruby rt{color:var(--shu-muted)}
+body.section-home-ui :where(.card p,.card li,.section .sub,.section .small){color:var(--shu-muted)}
+body.section-home-ui .card a:not(.btn){color:var(--shu-accent)}
+body.section-home-ui .badge.ready{background:#e6f6ee;color:#145a3d;border-color:#b7e1cb}
+body.section-home-ui .badge.soon{background:#fff4dc;color:#8a4f00;border-color:#f0cf85}
+body.section-home-ui .lesson-row{background:#fff;border:1px solid var(--shu-line);color:var(--shu-ink);box-shadow:var(--shu-shadow)}
+body.section-home-ui .lesson-row a{color:var(--shu-ink)}
+body.section-home-ui .lesson-row ruby rt{color:var(--shu-muted)}
+body.section-home-ui :where(.nav-link){display:inline-flex;align-items:center;justify-content:center}
