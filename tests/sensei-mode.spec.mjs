@@ -398,7 +398,9 @@ test('teacher authors all question types, fixes publish errors, and autosaves a 
   await page.getByRole('button', { name: 'Publish' }).click();
   await expect(page.getByRole('alert')).toContainText('Enter a quiz title.');
   await expect(page.getByRole('alert')).toContainText('Add at least one question.');
+  // PR3 title-last: Create landed on Questions; publish asked the title.
   await page.getByLabel('Title', { exact: true }).fill('Everyday Japanese');
+  await page.getByRole('button', { name: 'Quiz settings' }).click();
   await page.getByLabel('Description').fill('Greetings, travel and classroom practice');
   await page.getByLabel('Category').fill('Conversation');
   await page.getByLabel('JLPT level').selectOption('N5');
@@ -432,7 +434,7 @@ test('teacher authors all question types, fixes publish errors, and autosaves a 
   await page.getByLabel('Correct answer').fill('電車');
   await page.getByLabel('Accepted alternatives (one per line)').fill('でんしゃ\nデンシャ');
   await page.getByLabel('Word bank tiles').check();
-  await page.getByLabel('Points').fill('500');
+  await page.getByLabel('Points').selectOption('500');
   await page.getByLabel('Time limit').selectOption('');
 
   await add.click();
@@ -442,10 +444,12 @@ test('teacher authors all question types, fixes publish errors, and autosaves a 
   await optionB.fill('Food');
   await expect(page.getByLabel('Points', { exact: true })).toHaveCount(0);
   await expect(page.getByRole('button', { name: /Mark correct/ })).toHaveCount(0);
+  await page.locator('.canvas-menu summary').click();
   await page.getByRole('button', { name: 'Duplicate question' }).click();
   await expect(page.locator('.quiz-question-list li')).toHaveCount(5);
   await page.getByRole('button', { name: 'Move up' }).click();
   await expect(page.getByRole('heading', { name: 'Question 4' })).toBeVisible();
+  await page.locator('.canvas-menu summary').click();
   await page.getByRole('button', { name: 'Delete question' }).click();
   await expect(page.locator('.quiz-question-list li')).toHaveCount(4);
   await expect(page.locator('.quiz-save-status')).toHaveText('Saved');
@@ -474,6 +478,7 @@ test('preview reveals the answer without saving and duplicate makes an independe
   const state = await useQuizTeacher(page);
   await page.goto('/sensei-hub.html');
   await page.getByRole('button', { name: 'Create quiz' }).click();
+  await page.getByRole('button', { name: 'Quiz settings' }).click();
   await page.getByLabel('Title', { exact: true }).fill('Greetings in Japanese');
   await page.getByLabel('Description').fill('Choose the right greeting for the time of day.');
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
@@ -482,6 +487,7 @@ test('preview reveals the answer without saving and duplicate makes an independe
   await page.getByRole('textbox', { name: 'Option A' }).fill('おはようございます');
   await page.getByRole('textbox', { name: 'Option B' }).fill('こんばんは');
   await page.getByRole('button', { name: 'Mark correct A' }).click();
+  await page.locator('.canvas-more summary').click();
   await page.getByLabel('Explanation').fill('おはようございます is a polite morning greeting.');
   await page.getByRole('button', { name: 'Save', exact: true }).click();
   await expect(page.locator('.quiz-save-status')).toHaveText('Saved');
@@ -493,7 +499,8 @@ test('preview reveals the answer without saving and duplicate makes an independe
     await page.evaluate(() => scrollTo(0, 0));
     await page.screenshot({ path: screenshots + '/editor.png', fullPage: true, animations: 'disabled', scale: 'css' });
   }
-  await page.getByRole('button', { name: 'Preview', exact: true }).click();
+  // PR3: Preview lives in the stepper and the canvas sticky bar.
+  await page.locator('.canvas-sticky-bar').getByRole('button', { name: 'Preview', exact: true }).click();
   await expect(page.getByRole('img', { name: 'Time limit' })).toBeVisible();
   await page.getByRole('button', { name: 'こんばんは' }).click();
   await page.getByRole('button', { name: 'Reveal answer' }).click();
@@ -691,7 +698,7 @@ test('published QR opens anonymous self-paced play and results show the complete
     await capture(play, 'student-question');
     await play.getByRole('button', { name: 'おはよう', exact: true }).click();
     // R20 instant feedback: correct, correct answer, explanation, +points.
-    await expect(play.getByText('Correct', { exact: true })).toBeVisible();
+    await expect(play.locator('.play-outcome')).toHaveText('Correct');
     await expect(play.getByText('Correct answer おはよう')).toBeVisible();
     await expect(play.getByText('Use おはよう in the morning.')).toBeVisible();
     await expect(play.locator('ruby rt', { hasText: 'あさ' })).toBeVisible();
@@ -730,6 +737,9 @@ test('published QR opens anonymous self-paced play and results show the complete
     await expect(play.getByText(/Points earned/)).toHaveCount(0);
     await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 500 / 500')).toBeVisible();
+    // PR2: review waits behind the See review tap.
+    await expect(play.locator('.play-reveal')).toHaveCount(0);
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.locator('.play-reveal')).toHaveCount(6);
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
@@ -782,19 +792,26 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     await expect(page.getByRole('button', { name: 'Allow joining' })).toBeVisible();
     await capture(page, 'live-lobby');
     await page.getByRole('button', { name: 'Start game' }).click();
+    // Host skips get-ready + reading so Q&A runs inside the answer beat.
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    // PR2: Q&A lives behind the extras toggle during question/reveal.
+    await first.page.locator('.play-extras summary').click();
     await first.page.getByLabel('Ask the teacher a question').fill('Can we practice speaking?');
     await first.page.getByRole('button', { name: 'Send question' }).click();
+    await page.locator('.play-extras summary').click();
     await expect(page.getByText('Can we practice speaking?')).toBeVisible();
     await expect(second.page.getByText('Can we practice speaking?')).toHaveCount(0);
     await page.getByRole('button', { name: 'Show to class' }).click();
+    await second.page.locator('.play-extras summary').click();
     await expect(second.page.getByText('Can we practice speaking?')).toBeVisible();
     await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(first.page.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
     await expect(page.getByText('Correct answer おはよう')).toBeVisible();
     await expect(page.getByText('Use おはよう in the morning.')).toBeVisible();
-    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
-    await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(first.page.locator('.play-outcome')).toHaveText('Correct');
+    await expect(second.page.locator('.play-outcome')).toHaveText('Incorrect');
     // R11/R12: reveal teaches the correct answer + personal feedback.
     await expect(second.page.getByText('Correct answer おはよう')).toBeVisible();
     await expect(second.page.getByText('Use おはよう in the morning.')).toBeVisible();
@@ -851,6 +868,7 @@ test('poll types play self-paced and teacher results aggregate responses', async
     await play.getByRole('button', { name: '8', exact: true }).click();
     await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 0 / 0')).toBeVisible();
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.locator('.poll-cloud .poll-word')).toHaveText(['Sakura']);
     await expect(play.getByText('I want to speak with my teacher.', { exact: true })).toBeVisible();
     await expect(play.getByText('Average · 8 / 10')).toBeVisible();
@@ -882,6 +900,9 @@ async function startLive(page, baseURL, options = {}) {
   await page.getByRole('button', { name: 'Publish' }).click();
   await expect(page.getByText('Published', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Run quiz', exact: true }).click();
+  if (options.teams || options.hideAnswer || options.projector) {
+    await page.locator('.session-advanced summary').click();
+  }
   if (options.teams) {
     await page.getByLabel('Team mode').check();
     await page.getByLabel('Number of teams').selectOption(String(options.teams));
@@ -994,6 +1015,7 @@ test('hide-answer reveal shows counts only and speed bonus rewards the faster co
     }
     await page.getByRole('button', { name: 'Next question' }).click();
     await page.getByRole('button', { name: 'Show podium' }).click();
+    await first.page.getByRole('button', { name: 'See review' }).click();
     await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
     await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(2);
@@ -1028,6 +1050,7 @@ test('builder sets an image, copies from the question bank, and shares/imports b
   await page.getByRole('button', { name: 'Take from my earlier questions' }).click();
   await page.locator('.quiz-bank-list').getByRole('button').first().click();
   await expect(page.getByRole('heading', { name: 'Question 2' })).toBeVisible();
+  await page.locator('.canvas-more summary').click();
   await page.getByLabel('Image URL (https)').fill('https://example.com/station.png');
   await expect(page.locator('.quiz-image-preview')).toHaveAttribute('src', 'https://example.com/station.png');
   await expect.poll(() => [...state.quizzes.values()]
@@ -1111,7 +1134,10 @@ test('assignment homework: student report card hides answers, teacher progress a
       .toBeVisible();
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await expect(play.getByRole('button', { name: 'Practice the ones I got wrong' })).toHaveCount(0);
     for (const { body } of backend.payloads.filter(({ body }) => body.review)) {
       expect(JSON.stringify(body)).not.toContain('correct_option_id');
@@ -1230,6 +1256,7 @@ test('projector mode: tiles on phones, big screen view, live progress snapshot',
     }
     await student.page.getByRole('button', { name: 'Choice 1' }).click();
     await expect(projector.getByText('Correct answer おはよう')).toBeVisible();
+    await page.locator('.play-extras summary').click();
     await expect(page.getByRole('heading', { name: 'Live progress' })).toBeVisible();
     await expect(page.locator('.play-progress-row').first()).toContainText('Aki');
     await expect(page.locator('.play-progress-row').first()).toContainText(/1 \/ 1 · ([89]\d|100)/);
@@ -1255,6 +1282,7 @@ test('builder: new question is blank, duplicate copies, image uploads from devic
   const state = await useQuizTeacher(page);
   await page.goto('/sensei-hub.html');
   await page.getByRole('button', { name: 'Create quiz' }).click();
+  await page.getByRole('button', { name: 'Quiz settings' }).click();
   await page.getByLabel('Title', { exact: true }).fill('Builder fix');
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
   await page.getByRole('button', { name: 'Add question' }).first().click();
@@ -1272,6 +1300,7 @@ test('builder: new question is blank, duplicate copies, image uploads from devic
 
   // Duplicate is the explicit way to copy.
   await page.locator('.quiz-question-list li').first().getByRole('button').click();
+  await page.locator('.canvas-menu summary').click();
   await page.getByRole('button', { name: 'Duplicate question' }).click();
   await expect(page.getByLabel('Question text')).toHaveValue('First question?');
   await expect(page.locator('.quiz-question-list li')).toHaveCount(3);
@@ -1290,7 +1319,7 @@ test('builder: new question is blank, duplicate copies, image uploads from devic
     .some(quiz => quiz.questions.some(q => /example\.test\/sensei-test\/quiz\//.test(q.media_path || '')))).toBe(true);
 
   // Preview (what students see) renders the uploaded image.
-  await page.getByRole('button', { name: 'Preview', exact: true }).click();
+  await page.locator('.canvas-sticky-bar').getByRole('button', { name: 'Preview', exact: true }).click();
   await page.getByRole('button', { name: 'Reveal answer' }).click();
   await page.getByRole('button', { name: 'Next question' }).click();
   await expect(page.locator('img.play-question-image')).toHaveAttribute('src', /example\.test\/sensei-test\/quiz\//);
@@ -1480,6 +1509,78 @@ test('rhythm regression: full 3-question live game beats in order, no key leak',
   }
 });
 
+test('PR1: teacher refresh mid-question resumes host controls', async ({ page, browser, baseURL }) => {
+  test.setTimeout(120_000);
+  const { backend, pin } = await startLive(page, baseURL, { questions: 1 });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  try {
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.getByText('Get ready…')).toBeVisible();
+    // PR1: skipping get-ready lands in reading (prompt only), not answers.
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await expect(first.page.getByText(/means good morning/)).toBeVisible();
+    await expect(first.page.getByRole('button', { name: 'おはよう', exact: true })).toHaveCount(0);
+    await expect(first.page.locator('.play-reading-bar')).toBeVisible();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await expect(first.page.getByRole('button', { name: 'おはよう', exact: true })).toBeVisible();
+    // Host capability is stored on-device only, never in the URL.
+    const stored = await page.evaluate(() =>
+      Object.keys(localStorage).filter(key => key.startsWith('senseiHost:')));
+    expect(stored).toHaveLength(1);
+    expect(page.url()).not.toContain('token');
+    // Refresh the teacher phone mid-question: resume banner returns control.
+    await page.reload();
+    await page.getByRole('button', { name: 'Resume live game' }).click();
+    await expect(page.getByRole('button', { name: 'Skip', exact: true })).toBeVisible();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible({ timeout: 25_000 });
+    await expect(page.getByText('Correct answer おはよう')).toBeVisible();
+    await page.getByRole('button', { name: 'Next question' }).click();
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(page.getByRole('heading', { name: 'Podium' })).toBeVisible();
+    // Finished clears the stored host capability.
+    await expect.poll(() => page.evaluate(() =>
+      Object.keys(localStorage).filter(key => key.startsWith('senseiHost:')).length)).toBe(0);
+  } finally {
+    await first.context.close();
+    backend.close();
+  }
+});
+
+test('PR1: locked tiles stay lit and time-up beat precedes reveal', async ({ page, browser, baseURL }) => {
+  test.setTimeout(120_000);
+  const { backend, pin } = await startLive(page, baseURL, { questions: 1 });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  try {
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.getByText('Get ready…')).toBeVisible();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await expect(first.page.getByText(/means good morning/)).toBeVisible();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
+    // R8/PR1: own tile stays lit, the other dimmed, count below.
+    await expect(first.page.locator('.play-locked .lit')).toHaveCount(1);
+    await expect(first.page.locator('.play-locked .dim')).toHaveCount(1);
+    await expect(first.page.getByText(/Answer locked in/)).toBeVisible();
+    await expect(first.page.getByText(/Answered · 1 \/ 2/)).toBeVisible();
+    // Ren never answers: the 10s timer expires, "Time is up!" shows
+    // before the reveal on the student phone.
+    await expect(second.page.getByText('Time is up!')).toBeVisible({ timeout: 20_000 });
+    await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible({ timeout: 10_000 });
+    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
+    // No key leak in pre-reveal payloads, ownChoiceId is own choice only.
+    for (const { body } of backend.payloads.filter(({ body }) =>
+      ['lobby', 'getready', 'reading', 'question'].includes(body.phase))) {
+      expect(JSON.stringify(body)).not.toContain('correct_option_id');
+      expect(body).not.toHaveProperty('reveal');
+    }
+  } finally {
+    await Promise.allSettled([first.context.close(), second.context.close()]);
+    backend.close();
+  }
+});
+
 test('AI generation: panel, editable preview, regenerate, add to builder', async ({ page }) => {
   test.setTimeout(90_000);
   const state = await useQuizTeacher(page);
@@ -1507,10 +1608,15 @@ test('AI generation: panel, editable preview, regenerate, add to builder', async
   });
   await page.goto('/sensei-hub.html');
   await page.getByRole('button', { name: 'Create quiz' }).click();
+  await page.getByRole('button', { name: 'Quiz settings' }).click();
   await page.getByLabel('Title', { exact: true }).fill('AI quiz');
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
   await page.getByRole('button', { name: '✨ Make questions with AI' }).click();
   await page.getByLabel('Topic / rules / name').fill('〜てから grammar');
+  // PR3: count defaults to 5; level lives behind More options.
+  await expect(page.locator('[name=aiCount]')).toHaveValue('5');
+  await expect(page.locator('[name=aiLevel]')).toBeHidden();
+  await page.getByRole('button', { name: 'More options' }).click();
   await page.locator('[name=aiLevel]').selectOption('N4');
   await page.locator('[name=aiCount]').selectOption('5');
 
@@ -1519,8 +1625,8 @@ test('AI generation: panel, editable preview, regenerate, add to builder', async
   await expect(page.getByText("AI couldn't make questions. Try again.")).toBeVisible();
   await expect(page.locator('.quiz-question-list li')).toHaveCount(0);
 
-  // Valid generation lands in an editable preview.
-  await page.getByRole('button', { name: 'Make questions', exact: true }).click();
+  // Valid generation lands in an editable preview (error state: Try again).
+  await page.getByRole('button', { name: 'Try again', exact: true }).click();
   await expect(page.locator('.quiz-ai-question')).toHaveCount(5);
   expect(requests.at(-1)).toMatchObject({ topic: '〜てから grammar', level: 'N4', count: 5, type: 'mcq' });
 
@@ -1615,6 +1721,14 @@ test('teacher can launch the first published quiz on a phone and read graded and
   await launch.click();
   await expect(page.getByRole('heading', { name: 'Live class' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Self-paced' })).toBeVisible();
+  // Accuracy naming: speed bonus off is labelled Accuracy mode.
+  await page.getByLabel('Speed bonus points').uncheck();
+  await expect(page.getByText('Accuracy mode (no speed bonus)')).toBeVisible();
+  await page.getByLabel('Speed bonus points').check();
+  await expect(page.getByText('Accuracy mode (no speed bonus)')).toHaveCount(0);
+  // Randomize answers is opt-in under Advanced, default off.
+  await page.locator('.session-advanced summary').click();
+  await expect(page.getByLabel('Randomize answers')).not.toBeChecked();
   await page.getByRole('button', { name: 'Back', exact: true }).click();
   await page.getByRole('button', { name: 'Results', exact: true }).click();
   await expect(page.locator('.report-summary dd')).toHaveText(['3', '50%', '100%']);
@@ -1622,7 +1736,192 @@ test('teacher can launch the first published quiz on a phone and read graded and
   await expect(page.locator('.report-chart meter')).toHaveAttribute('max', '2');
   await expect(page.locator('.report-chart rt')).toHaveText('あさ');
   await expect(page.locator('.report-attempts meter')).toHaveCount(2);
+  // Report flags: Kai (0%) needs support; 50% correct is not difficult.
+  await expect(page.locator('.report-flag')).toHaveText(['Needs support']);
   await page.setViewportSize({ width: 320, height: 740 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   expect(state.quizWrites).toBe(0);
+});
+
+test('PR3: AI-first create lands on Questions with collapsed AI panel', async ({ page }) => {
+  await useQuizTeacher(page);
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: '✨ Make a quiz with AI' }).click();
+  // Questions step + AI panel open, topic first, count default 5.
+  await expect(page.getByLabel('Topic / rules / name')).toBeVisible();
+  await expect(page.locator('[name=aiCount]')).toHaveValue('5');
+  await expect(page.locator('[name=aiLevel]')).toBeHidden();
+  await expect(page.locator('[name=aiDifficulty]')).toBeHidden();
+  await page.getByRole('button', { name: 'More options' }).click();
+  await expect(page.locator('[name=aiLevel]')).toBeVisible();
+  // Title was never asked up front.
+  await expect(page.getByLabel('Title', { exact: true })).toHaveCount(0);
+});
+
+test('PR2: no-scroll 2x2 tiles, sequenced reveal, review behind tap', async ({ page, browser, baseURL }) => {
+  test.setTimeout(120_000);
+  const { backend, pin } = await startLive(page, baseURL, { questions: 1 });
+  const first = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Aki');
+  const second = await joinLive(browser, baseURL, page.viewportSize(), backend, pin, 'Ren');
+  try {
+    await first.page.setViewportSize({ width: 360, height: 640 });
+    await page.getByRole('button', { name: 'Start game' }).click();
+    await expect(first.page.getByText('Get ready…')).toBeVisible();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    const correct = first.page.getByRole('button', { name: 'おはよう', exact: true });
+    const wrong = first.page.getByRole('button', { name: 'こんばんは', exact: true });
+    await expect(correct).toBeVisible();
+    // 2x2 at 360px: same row, both inside the viewport (no scroll).
+    // One-frame rects: sequential boundingBox() calls race page scroll.
+    const tileRects = () => first.page.evaluate(() =>
+      [...document.querySelectorAll('.play-options button')].slice(0, 2)
+        .map(node => { const r = node.getBoundingClientRect();
+          return { x: r.x, y: r.y, width: r.width, height: r.height }; }));
+    // Poll past the staggered tile-in animation to the settled layout.
+    await expect.poll(async () => {
+      const [boxA, boxB] = await tileRects();
+      return Math.abs(boxA.y - boxB.y) < 4 &&
+        boxA.y + boxA.height <= 640 && boxB.y + boxB.height <= 640;
+    }).toBe(true);
+    // Q&A sits behind the extras toggle during the question beat.
+    await expect(first.page.locator('.play-extras summary')).toBeVisible();
+    await correct.click();
+    await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
+    // Sequenced reveal: chart before correct-answer line in the DOM,
+    // big outcome word on the feedback card.
+    await expect(first.page.locator('.play-outcome')).toHaveText('Correct', { timeout: 25_000 });
+    const order = await first.page.evaluate(() => {
+      const chart = document.querySelector('.reveal-seq-1');
+      const answer = document.querySelector('.reveal-seq-2');
+      return Boolean(chart && answer &&
+        (chart.compareDocumentPosition(answer) & Node.DOCUMENT_POSITION_FOLLOWING));
+    });
+    expect(order).toBe(true);
+    await page.getByRole('button', { name: 'Next question' }).click();
+    await page.getByRole('button', { name: 'Show podium' }).click();
+    await expect(first.page.getByRole('heading', { name: 'Podium' })).toBeVisible();
+    // Review waits behind the See review tap.
+    await expect(first.page.locator('.play-review')).toHaveCount(0);
+    await first.page.getByRole('button', { name: 'See review' }).click();
+    await expect(first.page.locator('.play-review')).toBeVisible();
+  } finally {
+    await Promise.allSettled([first.context.close(), second.context.close()]);
+    backend.close();
+  }
+});
+
+test('PR3 canvas: manual question written in colored 2x2 boxes, one screen', async ({ page }) => {
+  test.setTimeout(60_000);
+  const state = await useQuizTeacher(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Create quiz' }).click();
+  // Title-last: straight to Questions, Add opens a blank canvas question.
+  await page.getByRole('button', { name: 'Add question' }).first().click();
+  await page.getByLabel('Question text').fill('「ありがとう」の意味は？');
+  await page.getByRole('button', { name: '+ Add option' }).click();
+  await page.getByRole('button', { name: '+ Add option' }).click();
+  const boxes = page.locator('.canvas-box');
+  await expect(boxes).toHaveCount(4);
+  // 2x2 grid on a phone: A/B same row, C below A. Measure all rects in
+  // one frame — sequential boundingBox() calls race page scroll.
+  const [a, b, c] = await boxes.evaluateAll(nodes =>
+    nodes.slice(0, 3).map(node => { const r = node.getBoundingClientRect();
+      return { x: r.x, y: r.y, width: r.width, height: r.height }; }));
+  expect(Math.abs(a.y - b.y)).toBeLessThan(4);
+  expect(c.y).toBeGreaterThan(a.y + a.height - 4);
+  // Type inside the colored boxes, tap the correct circle in box B.
+  await page.getByRole('textbox', { name: 'Option A' }).fill('すみません');
+  await page.getByRole('textbox', { name: 'Option B' }).fill('Thank you');
+  await page.getByRole('textbox', { name: 'Option C' }).fill('さようなら');
+  await page.getByRole('textbox', { name: 'Option D' }).fill('おはよう');
+  await page.getByRole('button', { name: 'Mark correct B' }).click();
+  await expect(boxes.nth(1)).toHaveClass(/is-correct/);
+  await expect(page.getByRole('button', { name: 'Mark correct B' })).toHaveText('✓');
+  // Time/points are preset chips, explanation waits under More.
+  await page.getByLabel('Points').selectOption('500');
+  await page.getByLabel('Time limit').selectOption('20');
+  await expect(page.getByLabel('Explanation')).toBeHidden();
+  await expect(page.locator('.canvas-sticky-bar')).toBeVisible();
+  // Autosave kept every field exactly.
+  await expect(page.locator('.quiz-save-status')).toHaveText('Saved');
+  const saved = [...state.quizzes.values()][0];
+  expect(saved.questions).toHaveLength(1);
+  expect(saved.questions[0].points).toBe(500);
+  expect(saved.questions[0].time_limit_sec).toBe(20);
+  expect(saved.questions[0].options.map(o => o.option_text))
+    .toEqual(['すみません', 'Thank you', 'さようなら', 'おはよう']);
+  expect(saved.questions[0].key.correct_option_id).toBe(saved.questions[0].options[1].id);
+});
+
+test('kahoot-logic: spin fills a two-word nickname and regenerates', async ({ browser, baseURL }) => {
+  const backend = senseiBackend(new Map());
+  const student = await guest(browser, baseURL, { width: 390, height: 844 }, backend);
+  try {
+    await student.page.goto('/sensei-join.html');
+    await student.page.getByLabel('PIN', { exact: true }).fill('123456');
+    await student.page.getByRole('button', { name: 'Join quiz' }).click();
+    const name = student.page.getByLabel('Name or nickname');
+    await student.page.getByRole('button', { name: 'Spin a nickname' }).click();
+    const first = await name.inputValue();
+    expect(first).toMatch(/^[A-Z][a-z]+ [A-Z][a-z]+$/);
+    await student.page.getByRole('button', { name: 'Spin a nickname' }).click();
+    const second = await name.inputValue();
+    expect(second).toMatch(/^[A-Z][a-z]+ [A-Z][a-z]+$/);
+    expect(second).not.toBe(first);
+  } finally {
+    await student.context.close();
+    backend.close();
+  }
+});
+
+test('kahoot-logic: under 0.5s earns full points; randomize shuffles mcq only, chart stays labelled', async () => {
+  const quizId = crypto.randomUUID();
+  const options = ['Alpha', 'Beta', 'Gamma', 'Delta'].map(option_text =>
+    ({ id: crypto.randomUUID(), option_text }));
+  const quizzes = new Map([[quizId, { status: 'published', title: 'Speed quiz', questions: [{
+    id: crypto.randomUUID(), question_type: 'mcq', question_text: 'Pick Alpha',
+    options, explanation: '', time_limit_sec: 5, points: 1000,
+    key: { correct_option_id: options[0].id, accepted_alternatives: [] }
+  }] }]]);
+  const backend = senseiBackend(quizzes);
+  const host = crypto.randomUUID();
+  const student = crypto.randomUUID();
+  const call = async (body, auth) => {
+    const result = await backend.request(new Request('http://sensei.test/api/sensei', {
+      method: 'POST', headers: { 'content-type': 'application/json',
+        ...(auth ? { authorization: 'Bearer test' } : {}) },
+      body: JSON.stringify(body)
+    }));
+    return { status: result.status, body: await result.json() };
+  };
+  try {
+    const created = await call({ action: 'create', token: host, quiz: quizId,
+      mode: 'live', speed: true, randomize: true }, true);
+    expect(created.status).toBe(200);
+    const pin = created.body.pin;
+    await call({ action: 'join', pin, token: student, nickname: 'Aki' });
+    await call({ action: 'start', pin, token: host });
+    await call({ action: 'skip', pin, token: host, index: 0 }); // get-ready -> reading
+    await call({ action: 'skip', pin, token: host, index: 0 }); // reading -> answer timer starts
+    const state = await call({ action: 'state', pin, token: student });
+    expect(state.body.randomize).toBe(true);
+    // Same four options, per-student order (a permutation, nothing lost).
+    expect(state.body.question.options.map(o => o.id).sort())
+      .toEqual(options.map(o => o.id).sort());
+    // ~0.38s in: without the floor this would be ~962 of 1000.
+    await new Promise(resolve => setTimeout(resolve, 380));
+    const answered = await call({ action: 'answer', pin, token: student,
+      index: 0, answer: options[0].id });
+    expect(answered.body.phase).toBe('reveal');
+    expect(answered.body.reveal.feedback.pointsEarned).toBe(1000);
+    // Reveal chart still labels by option text with the correct flag.
+    const chart = answered.body.reveal.aggregate.items;
+    expect(chart.find(item => item.text === 'Alpha'))
+      .toMatchObject({ count: 1, correct: true });
+    expect(chart.filter(item => item.correct)).toHaveLength(1);
+  } finally {
+    backend.close();
+  }
 });

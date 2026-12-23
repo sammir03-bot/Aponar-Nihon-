@@ -16,7 +16,8 @@ for (const name of ['sensei-i18n', 'sensei-quiz-i18n', 'sensei-play-i18n']) {
 // the guest initial payload under its byte guard.
 const joinKeys = ['play.pin', 'play.join', 'play.nickname', 'sensei.language',
   'sensei.error', 'play.missing', 'play.closed', 'play.removed', 'play.rate',
-  'play.attempts', 'play.assignment', 'play.dueBy', 'play.maxAttempts', 'play.nameTaken'];
+  'play.attempts', 'play.assignment', 'play.dueBy', 'play.maxAttempts', 'play.nameTaken',
+  'play.spinNickname'];
 const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.question', 'quiz.true', 'quiz.false',
   'play.timer', 'play.answer', 'play.submit', 'play.clear', 'play.lobby', 'play.waiting', 'play.finished',
   'play.score', 'play.correctAnswer', 'play.correct', 'play.incorrect', 'play.leaderboard', 'play.podium',
@@ -31,7 +32,7 @@ const gameKeys = ['sensei.error', 'sensei.loading', 'sensei.students', 'quiz.que
   'play.choice', 'play.answered', 'play.progress', 'play.openProjector',
   'play.getReady', 'play.nameTaken', 'play.streak', 'play.pointsEarned',
   'play.you', 'play.youreIn', 'play.soundOn', 'play.soundOff', 'play.youWon',
-  'play.seeResults', 'play.thanksAnswer', 'play.answerLocked', 'play.pointsBehind', 'play.youLead'];
+  'play.seeResults', 'play.thanksAnswer', 'play.answerLocked', 'play.pointsBehind', 'play.youLead', 'play.timeUp', 'play.teacherReconnecting', 'play.seeReview'];
 function select(pack, keys) {
   return Object.fromEntries(keys.map(key => {
     if (!pack[key]) throw new Error('Missing Sensei Hub string ' + key);

@@ -20,7 +20,7 @@ type Phase = 'lobby' | 'getready' | 'reading' | 'question' | 'reveal' | 'intermi
 type Command = { action: string; pin: string; token: string; nickname?: string; answer?: string | null;
   index?: number; player?: string; quiz?: string; mode?: string; timed?: boolean; deadline?: string | null;
   text?: string; qa?: string; teams?: number; auto?: boolean; speed?: boolean; hideAnswer?: boolean;
-  projector?: boolean; assignment?: string;
+  projector?: boolean; randomize?: boolean; assignment?: string;
   // Only populated after Auth verification.
   studentId?: string };
 
@@ -78,7 +78,13 @@ interface Room {
   paused: boolean;
   remaining: number | null;
   projector: boolean;
+  // Opt-in live answer shuffle (default off); optional for older rooms.
+  randomize?: boolean;
   answerStarted: number | null;
+  // PR1: host heartbeat for teacher-reconnecting state; reading beat length
+  // so clients can draw an honest progress bar.
+  hostSeen?: number;
+  readingMs?: number;
   assignment: { id: string; title: string; maxAttempts: number | null; showAfter: boolean } | null;
 }
 
@@ -93,6 +99,8 @@ function speedPoints(room: Room, index: number, answer: string, now: number) {
   // R19: elapsed from options appearing (end of reading), so reading
   // time never costs points. Instant ~= full, buzzer ~= half.
   const elapsed = Math.min(duration, Math.max(0, now - (room.answerStarted ?? (room.ends! - duration))));
+  // Kahoot-logic floor: answering within half a second earns full points.
+  if (elapsed < 500) return q.points;
   return Math.round(q.points * (1 - 0.5 * elapsed / duration));
 }
 
@@ -297,8 +305,13 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     .sort((a, b) => b.total - a.total || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
     .map((entry, i) => [entry.id, i + 1] as const) : [];
   const prevRankOf = new Map(prevOrder);
+  const prevScoreOf = new Map(ranks.length ? Object.values(room.players)
+    .map(p => [p.id, score(room, p) - (grade(question, p.answers[index] ?? null)
+      ? p.bonuses?.[index] ?? question.points : 0)] as const) : []);
   const stageEntry = (rank: typeof ranks[number]) => ({
     nickname: rank.nickname, rank: rank.rank, score: rank.score,
+    // PR2 leaderboard count-up starts from the pre-question score.
+    prevScore: prevScoreOf.get(rank.id) ?? rank.score,
     prevRank: prevRankOf.get(rank.id) ?? rank.rank,
     streak: streakOf(rank.player),
     you: rank.id === player?.id
@@ -371,7 +384,26 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     answeredCount: (host || player) && room.mode === 'live'
       ? Object.values(room.players).filter(p => p.answers[room.index] != null).length : undefined,
     playerCount: room.mode === 'live' ? Object.keys(room.players).length : undefined,
-    // R8: the student's own locked choice (never in projector tile mode).
+    // PR1 R24: manual mode waits on the teacher; if their phone vanished
+    // (refresh/closed tab) say so instead of freezing silently. Auto mode
+    // advances by itself, so no warning there. Boolean only — no token data.
+    hostAway: room.mode === 'live' && !room.auto && !host && Boolean(player) &&
+      phase !== 'finished' && now - (room.hostSeen ?? now) > 15000 ? true : undefined,
+    // PR1: total length of the current timed beat (progress bars/time-up).
+    beatMs: phase === 'getready' ? 3000
+      : phase === 'reading' ? room.readingMs
+      : phase === 'question' && room.mode === 'live' ? (question.time_limit_sec ?? 30) * 1000
+      : undefined,
+    // PR1: preload the first question image during get-ready (URL only,
+    // no prompt/options leak early).
+    nextMedia: phase === 'getready' && (host || player) ? validMedia(question.media_path) ?? undefined : undefined,
+    // PR1 R8: the student's own chosen option id so locked tiles stay lit
+    // (also in projector-tile mode). Own choice only — never the key.
+    ownChoiceId: player && room.mode === 'live' && phase === 'question' &&
+        player.answers[index] != null &&
+        question.question_options.some(option => option.id === player.answers[index])
+      ? player.answers[index]! : undefined,
+    // R8: the student's own locked choice label (never in projector tile mode).
     ownAnswer: player && room.mode === 'live' && phase === 'question' && !tilesOnly &&
         player.answers[index] != null
       ? selectedLabels(question, player.answers[index]!)?.join(' → ') ??
@@ -379,7 +411,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
         player.answers[index]! : undefined,
     teams: room.teams || 0, auto: Boolean(room.auto), speed: Boolean(room.speed),
     hideAnswer: Boolean(room.hideAnswer), paused: Boolean(room.paused),
-    projector: Boolean(room.projector),
+    projector: Boolean(room.projector), randomize: Boolean(room.randomize),
     assignment: room.assignment ? {
       title: room.assignment.title, deadline: room.deadline,
       maxAttempts: room.assignment.maxAttempts, showAfter: room.assignment.showAfter,
@@ -391,7 +423,14 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     question: (phase === 'question' || phase === 'reading') && (player || host)
       ? phase === 'reading'
         ? { ...publicQuestion(question, index, player, false, false), options: [], tiles: [] }
-        : publicQuestion(question, index, player, tilesOnly, room.mode === 'self') : undefined,
+        // Randomize (opt-in, live mcq only): per-student shuffle reusing the
+        // self-paced seed. true_false/poll/ranking keep canonical order, and
+        // tilesOnly (projector) never shuffles, so tile position still means
+        // the same option on the big screen. Reveal chart counts by option
+        // id and labels by option text, so it stays correct either way.
+        : publicQuestion(question, index, player, tilesOnly,
+            room.mode === 'self' ||
+            (room.randomize === true && question.question_type === 'mcq')) : undefined,
     reveal: phase === 'reveal' && (player || host) && !answersHidden
       ? { ...revealed(room, question, index, player, selfFeedback !== null),
           ...(feedback ? { feedback } : {}) } : undefined,
@@ -442,13 +481,14 @@ export class SenseiRoom extends DurableObject<Env> {
   // R5: reading beat first — question only, answer timer not running.
   private beginQuestion(room: Room, now: number) {
     room.phase = 'reading';
-    // Reading beat scales a little with prompt length (tags stripped),
-    // capped 3-8s; true/false stays snappier (3-5s). Never 0 (R5).
+    // Reading beat scales a little with prompt length (tags stripped).
+    // PR1 floor: 5s graded (N5 readers need it), 3s true/false; cap 8s/5s.
     const q = room.questions[room.index];
     const chars = [...q.question_text.replace(/<[^>]*>/g, '')].length;
-    room.ends = now + (q.question_type === 'true_false'
+    room.readingMs = q.question_type === 'true_false'
       ? Math.min(5000, Math.max(3000, 2500 + chars * 40))
-      : Math.min(8000, Math.max(3000, 3000 + chars * 60)));
+      : Math.min(8000, Math.max(5000, 4000 + chars * 60));
+    room.ends = now + room.readingMs;
     room.answerStarted = null;
     room.paused = false;
     room.remaining = null;
@@ -582,12 +622,16 @@ export class SenseiRoom extends DurableObject<Env> {
     room.qa ??= [];
     room.teams ??= 0; room.auto ??= false; room.speed ??= false; room.hideAnswer ??= false;
     room.paused ??= false; room.remaining ??= null;
-    room.projector ??= false; room.assignment ??= null; room.answerStarted ??= null;
+    room.projector ??= false; room.randomize ??= false; room.assignment ??= null; room.answerStarted ??= null;
+    room.hostSeen ??= now; room.readingMs ??= 5000;
     for (const p of Object.values(room.players)) {
       p.bonuses ??= []; p.retries ??= {}; p.team ??= null; p.studentId ??= null; p.priorAttempts ??= 0; p.lastSeen ??= now; p.feedback ??= null;
     }
     let player = room.players[input.token];
     const host = input.token === room.host;
+    // PR1 R24 host heartbeat: any host poll/command proves presence.
+    let hostBeat = false;
+    if (host && now - (room.hostSeen ?? 0) > 2000) { room.hostSeen = now; hostBeat = true; }
     // R10 heartbeat: any player command/poll proves presence.
     let heartbeat = false;
     if (player && now - (player.lastSeen ?? 0) > 2000) { player.lastSeen = now; heartbeat = true; }
@@ -709,8 +753,13 @@ export class SenseiRoom extends DurableObject<Env> {
           room.paused = false;
           room.remaining = null;
         }
-      } else if (['getready', 'reading'].includes(room.phase) &&
-          input.action === 'skip' && input.index === room.index) {
+      } else if (room.phase === 'getready' && input.action === 'skip' &&
+          input.index === room.index) {
+        // PR1: skipping the countdown lands in reading, never straight
+        // into the answer timer.
+        this.beginQuestion(room, now);
+      } else if (room.phase === 'reading' && input.action === 'skip' &&
+          input.index === room.index) {
         this.beginAnswer(room, now);
       } else if (room.phase === 'question' && input.action === 'skip' && input.index === room.index) {
         this.toReveal(room, now);
@@ -772,7 +821,7 @@ export class SenseiRoom extends DurableObject<Env> {
       }
     }
     const result = response(snapshot(room, now, player, host));
-    if (expired || heartbeat || earlyReveal) result.headers.set('x-sensei-updated', '1');
+    if (expired || heartbeat || hostBeat || earlyReveal) result.headers.set('x-sensei-updated', '1');
     return result;
   }
 }
@@ -835,6 +884,7 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
   let deadline = input.mode === 'self' && input.deadline ? Date.parse(input.deadline) : null;
   if (deadline !== null && (!Number.isFinite(deadline) || deadline <= Date.now())) return fail('invalid');
   if (input.projector !== undefined && typeof input.projector !== 'boolean') return fail('invalid');
+  if (input.randomize !== undefined && typeof input.randomize !== 'boolean') return fail('invalid');
   // Assignment rooms are self-paced; the assignment row (read with the
   // teacher's own credentials, so RLS proves ownership) supplies the
   // deadline, attempt limit and answer timing. The create RPC re-checks.
@@ -894,7 +944,9 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       index: 0, ends: null, locked: false, players: {}, removed: [], pending: [], finishPending: false, qa: [],
       teams, auto: live && input.auto === true, speed: live && input.speed === true,
       hideAnswer: live && input.hideAnswer === true, paused: false, remaining: null,
-      projector: live && input.projector === true, answerStarted: null, assignment
+      projector: live && input.projector === true,
+      randomize: live && input.randomize === true, answerStarted: null, assignment,
+      hostSeen: Date.now(), readingMs: 5000
     });
     return response({ pin });
   }

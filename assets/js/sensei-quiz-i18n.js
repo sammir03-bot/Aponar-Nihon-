@@ -121,7 +121,9 @@
       "quiz.aiError": "AI couldn't make questions. Try again.",
       "quiz.aiQuota": "Today's free AI quota is finished. Try again tomorrow, or ask the admin to add the Groq key.",
       "quiz.aiRate": "Too many AI requests. Wait a minute and try again.",
-      "quiz.aiSignIn": "Sign in as a teacher to use AI."
+      "quiz.aiSignIn": "Sign in as a teacher to use AI.",
+      "quiz.aiCreateQuiz": "✨ Make a quiz with AI",
+      "quiz.moreOptions": "More options"
     },
     "bn": {
       "quiz.librarySearch": "কুইজ খুঁজুন",
@@ -244,7 +246,9 @@
       "quiz.aiError": "AI প্রশ্ন বানাতে পারেনি। আবার চেষ্টা করুন।",
       "quiz.aiQuota": "আজকের free AI quota শেষ। কাল আবার চেষ্টা করুন, অথবা admin-কে Groq key বসাতে বলুন।",
       "quiz.aiRate": "অনেক AI অনুরোধ হয়েছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।",
-      "quiz.aiSignIn": "AI ব্যবহার করতে সেনসেই হিসেবে সাইন ইন করুন।"
+      "quiz.aiSignIn": "AI ব্যবহার করতে সেনসেই হিসেবে সাইন ইন করুন।",
+      "quiz.aiCreateQuiz": "✨ AI দিয়ে quiz বানাও",
+      "quiz.moreOptions": "আরও অপশন"
     },
     "ja": {
       "quiz.librarySearch": "クイズを検索",
@@ -367,7 +371,9 @@
       "quiz.aiError": "AIが問題を作れませんでした。もう一度お試しください。",
       "quiz.aiQuota": "本日の無料AI枠が終了しました。明日もう一度お試しいただくか、管理者にGroqキーの設定を依頼してください。",
       "quiz.aiRate": "AIリクエストが多すぎます。1分待ってからお試しください。",
-      "quiz.aiSignIn": "AIを使うには先生としてサインインしてください。"
+      "quiz.aiSignIn": "AIを使うには先生としてサインインしてください。",
+      "quiz.aiCreateQuiz": "✨ AIでクイズを作る",
+      "quiz.moreOptions": "詳細オプション"
     },
     "vi": {
       "quiz.librarySearch": "Tìm bài quiz",
@@ -490,7 +496,9 @@
       "quiz.aiError": "AI không tạo được câu hỏi. Hãy thử lại.",
       "quiz.aiQuota": "Hạn mức AI miễn phí hôm nay đã hết. Hãy thử lại ngày mai hoặc nhờ quản trị viên thêm khóa Groq.",
       "quiz.aiRate": "Quá nhiều yêu cầu AI. Đợi một phút rồi thử lại.",
-      "quiz.aiSignIn": "Đăng nhập với tư cách giáo viên để dùng AI."
+      "quiz.aiSignIn": "Đăng nhập với tư cách giáo viên để dùng AI.",
+      "quiz.aiCreateQuiz": "✨ Tạo bài kiểm tra bằng AI",
+      "quiz.moreOptions": "Thêm tùy chọn"
     },
     "ne": {
       "quiz.librarySearch": "क्विज खोज्नुहोस्",
@@ -613,7 +621,9 @@
       "quiz.aiError": "AI ले प्रश्न बनाउन सकेन। फेरि प्रयास गर्नुहोस्।",
       "quiz.aiQuota": "आजको निःशुल्क AI कोटा सकियो। भोलि फेरि प्रयास गर्नुहोस् वा admin लाई Groq key राख्न भन्नुहोस्।",
       "quiz.aiRate": "धेरै AI अनुरोध भए। एक मिनेट पर्खेर फेरि प्रयास गर्नुहोस्।",
-      "quiz.aiSignIn": "AI प्रयोग गर्न शिक्षकका रूपमा साइन इन गर्नुहोस्।"
+      "quiz.aiSignIn": "AI प्रयोग गर्न शिक्षकका रूपमा साइन इन गर्नुहोस्।",
+      "quiz.aiCreateQuiz": "✨ AI बाट क्विज बनाउनुहोस्",
+      "quiz.moreOptions": "थप विकल्प"
     },
     "hi": {
       "quiz.librarySearch": "क्विज़ खोजें",
@@ -736,7 +746,9 @@
       "quiz.aiError": "AI प्रश्न नहीं बना सका। फिर कोशिश करें।",
       "quiz.aiQuota": "आज का मुफ़्त AI कोटा खत्म हो गया। कल फिर कोशिश करें या admin से Groq key जोड़ने को कहें।",
       "quiz.aiRate": "बहुत ज़्यादा AI अनुरोध हुए। एक मिनट रुककर फिर कोशिश करें।",
-      "quiz.aiSignIn": "AI इस्तेमाल करने के लिए शिक्षक के रूप में साइन इन करें।"
+      "quiz.aiSignIn": "AI इस्तेमाल करने के लिए शिक्षक के रूप में साइन इन करें।",
+      "quiz.aiCreateQuiz": "✨ AI से क्विज़ बनाएँ",
+      "quiz.moreOptions": "अधिक विकल्प"
     },
     "ur": {
       "quiz.librarySearch": "کوئز تلاش کریں",
@@ -859,7 +871,9 @@
       "quiz.aiError": "AI سوالات نہیں بنا سکا۔ دوبارہ کوشش کریں۔",
       "quiz.aiQuota": "آج کا مفت AI کوٹہ ختم ہو گیا۔ کل دوبارہ کوشش کریں یا admin سے Groq key لگانے کو کہیں۔",
       "quiz.aiRate": "بہت زیادہ AI درخواستیں ہو گئیں۔ ایک منٹ انتظار کر کے دوبارہ کوشش کریں۔",
-      "quiz.aiSignIn": "AI استعمال کرنے کے لیے استاد کے طور پر سائن ان کریں۔"
+      "quiz.aiSignIn": "AI استعمال کرنے کے لیے استاد کے طور پر سائن ان کریں۔",
+      "quiz.aiCreateQuiz": "✨ AI سے کوئز بنائیں",
+      "quiz.moreOptions": "مزید اختیارات"
     },
     "my": {
       "quiz.librarySearch": "ပဟေဠိများ ရှာရန်",
@@ -982,7 +996,9 @@
       "quiz.aiError": "AI မေးခွန်းမလုပ်နိုင်ပါ။ ထပ်ကြိုးစားပါ။",
       "quiz.aiQuota": "ယနေ့ အခမဲ့ AI quota ကုန်သွားပါပြီ။ မနက်ဖြန် ထပ်ကြိုးစားပါ သို့မဟုတ် admin ကို Groq key ထည့်ခိုင်းပါ။",
       "quiz.aiRate": "AI တောင်းဆိုမှု များလွန်းသည်။ တစ်မိနစ်စောင့်ပြီး ထပ်ကြိုးစားပါ။",
-      "quiz.aiSignIn": "AI သုံးရန် ဆရာအဖြစ် ဆိုင်းအင်ဝင်ပါ။"
+      "quiz.aiSignIn": "AI သုံးရန် ဆရာအဖြစ် ဆိုင်းအင်ဝင်ပါ။",
+      "quiz.aiCreateQuiz": "✨ AI ဖြင့် ပဟေဠိဖန်တီးပါ",
+      "quiz.moreOptions": "နောက်ထပ် ရွေးချယ်စရာများ"
     },
     "zh": {
       "quiz.librarySearch": "搜索测验",
@@ -1105,7 +1121,9 @@
       "quiz.aiError": "AI 无法生成题目，请重试。",
       "quiz.aiQuota": "今天的免费 AI 配额已用完。请明天再试，或请管理员添加 Groq 密钥。",
       "quiz.aiRate": "AI 请求过多，请等一分钟再试。",
-      "quiz.aiSignIn": "请以教师身份登录后使用 AI。"
+      "quiz.aiSignIn": "请以教师身份登录后使用 AI。",
+      "quiz.aiCreateQuiz": "✨ 用 AI 创建测验",
+      "quiz.moreOptions": "更多选项"
     },
     "si": {
       "quiz.librarySearch": "ප්‍රශ්නාවලි සොයන්න",
@@ -1228,7 +1246,9 @@
       "quiz.aiError": "AI ට ප්‍රශ්න හැදීමට නොහැකි විය. නැවත උත්සාහ කරන්න.",
       "quiz.aiQuota": "අද නොමිලේ AI quota එක අවසන්. හෙට නැවත උත්සාහ කරන්න, නැතහොත් admin ට Groq key එක දාන්න කියන්න.",
       "quiz.aiRate": "AI ඉල්ලීම් වැඩියි. විනාඩියක් රැඳී නැවත උත්සාහ කරන්න.",
-      "quiz.aiSignIn": "AI භාවිතයට ගුරුවරයෙකු ලෙස පිවිසෙන්න."
+      "quiz.aiSignIn": "AI භාවිතයට ගුරුවරයෙකු ලෙස පිවිසෙන්න.",
+      "quiz.aiCreateQuiz": "✨ AI වලින් ප්‍රශ්නාවලියක් සාදන්න",
+      "quiz.moreOptions": "තවත් විකල්ප"
     },
     "fil": {
       "quiz.librarySearch": "Maghanap ng quiz",
@@ -1351,7 +1371,9 @@
       "quiz.aiError": "Hindi nakagawa ang AI ng tanong. Subukan ulit.",
       "quiz.aiQuota": "Tapos na ang libreng AI quota ngayon. Subukan ulit bukas, o ipadagdag sa admin ang Groq key.",
       "quiz.aiRate": "Masyadong maraming AI request. Maghintay ng isang minuto at subukan ulit.",
-      "quiz.aiSignIn": "Mag-sign in bilang guro para gumamit ng AI."
+      "quiz.aiSignIn": "Mag-sign in bilang guro para gumamit ng AI.",
+      "quiz.aiCreateQuiz": "✨ Gumawa ng quiz gamit ang AI",
+      "quiz.moreOptions": "Higit pang opsyon"
     },
     "id": {
       "quiz.librarySearch": "Cari kuis",
@@ -1474,7 +1496,9 @@
       "quiz.aiError": "AI tidak bisa membuat soal. Coba lagi.",
       "quiz.aiQuota": "Kuota AI gratis hari ini habis. Coba lagi besok, atau minta admin menambahkan kunci Groq.",
       "quiz.aiRate": "Terlalu banyak permintaan AI. Tunggu semenit lalu coba lagi.",
-      "quiz.aiSignIn": "Masuk sebagai guru untuk memakai AI."
+      "quiz.aiSignIn": "Masuk sebagai guru untuk memakai AI.",
+      "quiz.aiCreateQuiz": "✨ Buat kuis dengan AI",
+      "quiz.moreOptions": "Opsi lainnya"
     },
     "ar": {
       "quiz.librarySearch": "البحث عن الاختبارات",
@@ -1597,7 +1621,9 @@
       "quiz.aiError": "تعذر على الذكاء الاصطناعي إنشاء الأسئلة. حاول مرة أخرى.",
       "quiz.aiQuota": "انتهت حصة AI المجانية اليوم. حاول غدًا، أو اطلب من المسؤول إضافة مفتاح Groq.",
       "quiz.aiRate": "طلبات ذكاء اصطناعي كثيرة جدًا. انتظر دقيقة وحاول مرة أخرى.",
-      "quiz.aiSignIn": "سجّل الدخول كمعلم لاستخدام الذكاء الاصطناعي."
+      "quiz.aiSignIn": "سجّل الدخول كمعلم لاستخدام الذكاء الاصطناعي.",
+      "quiz.aiCreateQuiz": "✨ إنشاء اختبار بالذكاء الاصطناعي",
+      "quiz.moreOptions": "المزيد من الخيارات"
     },
     "ml": {
       "quiz.librarySearch": "ക്വിസുകൾ തിരയുക",
@@ -1720,7 +1746,9 @@
       "quiz.aiError": "AI-ക്ക് ചോദ്യങ്ങൾ ഉണ്ടാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
       "quiz.aiQuota": "ഇന്നത്തെ സൗജന്യ AI ക്വാട്ട തീർന്നു. നാളെ വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ admin-നോട് Groq key ചേർക്കാൻ പറയുക.",
       "quiz.aiRate": "AI അഭ്യർത്ഥനകൾ കൂടുതലാണ്. ഒരു മിനിറ്റ് കാത്തിരുന്ന് വീണ്ടും ശ്രമിക്കുക.",
-      "quiz.aiSignIn": "AI ഉപയോഗിക്കാൻ അധ്യാപകനായി സൈൻ ഇൻ ചെയ്യുക."
+      "quiz.aiSignIn": "AI ഉപയോഗിക്കാൻ അധ്യാപകനായി സൈൻ ഇൻ ചെയ്യുക.",
+      "quiz.aiCreateQuiz": "✨ AI ഉപയോഗിച്ച് ക്വിസ് ഉണ്ടാക്കുക",
+      "quiz.moreOptions": "കൂടുതൽ ഓപ്ഷനുകൾ"
     }
   };
   for (const [locale, strings] of Object.entries(messages)) window.AponarI18n.register(locale, strings);
