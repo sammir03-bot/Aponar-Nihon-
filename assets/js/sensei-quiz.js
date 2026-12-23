@@ -797,7 +797,7 @@
         // canvas path — never a dead panel or endless spinner.
         panel.append(el('p', t(aiGen.error), { class: 'quiz-note', role: 'alert' }),
           group('quiz-actions',
-            button(t('aiMake'), generateAi, { variant: 'primary', disabled: aiGen.busy }),
+            button(sensei('retry'), generateAi, { variant: 'primary', disabled: aiGen.busy }),
             button(t('addQuestion'), () => {
               aiGen = null;
               mutateQuestions(() => {

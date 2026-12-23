@@ -499,7 +499,8 @@ test('preview reveals the answer without saving and duplicate makes an independe
     await page.evaluate(() => scrollTo(0, 0));
     await page.screenshot({ path: screenshots + '/editor.png', fullPage: true, animations: 'disabled', scale: 'css' });
   }
-  await page.getByRole('button', { name: 'Preview', exact: true }).click();
+  // PR3: Preview lives in the stepper and the canvas sticky bar.
+  await page.locator('.canvas-sticky-bar').getByRole('button', { name: 'Preview', exact: true }).click();
   await expect(page.getByRole('img', { name: 'Time limit' })).toBeVisible();
   await page.getByRole('button', { name: 'こんばんは' }).click();
   await page.getByRole('button', { name: 'Reveal answer' }).click();
@@ -697,7 +698,7 @@ test('published QR opens anonymous self-paced play and results show the complete
     await capture(play, 'student-question');
     await play.getByRole('button', { name: 'おはよう', exact: true }).click();
     // R20 instant feedback: correct, correct answer, explanation, +points.
-    await expect(play.getByText('Correct', { exact: true })).toBeVisible();
+    await expect(play.locator('.play-outcome')).toHaveText('Correct');
     await expect(play.getByText('Correct answer おはよう')).toBeVisible();
     await expect(play.getByText('Use おはよう in the morning.')).toBeVisible();
     await expect(play.locator('ruby rt', { hasText: 'あさ' })).toBeVisible();
@@ -736,6 +737,9 @@ test('published QR opens anonymous self-paced play and results show the complete
     await expect(play.getByText(/Points earned/)).toHaveCount(0);
     await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 500 / 500')).toBeVisible();
+    // PR2: review waits behind the See review tap.
+    await expect(play.locator('.play-reveal')).toHaveCount(0);
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.locator('.play-reveal')).toHaveCount(6);
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
@@ -788,22 +792,26 @@ test('live PIN lobby, locking, reveal, leaderboard and podium save both guest re
     await expect(page.getByRole('button', { name: 'Allow joining' })).toBeVisible();
     await capture(page, 'live-lobby');
     await page.getByRole('button', { name: 'Start game' }).click();
+    // Host skips get-ready + reading so Q&A runs inside the answer beat.
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
+    await page.getByRole('button', { name: 'Skip', exact: true }).click();
     // PR2: Q&A lives behind the extras toggle during question/reveal.
-    await first.page.locator('.play-extras summary').click({ timeout: 8000 }).catch(() => {});
+    await first.page.locator('.play-extras summary').click();
     await first.page.getByLabel('Ask the teacher a question').fill('Can we practice speaking?');
     await first.page.getByRole('button', { name: 'Send question' }).click();
+    await page.locator('.play-extras summary').click();
     await expect(page.getByText('Can we practice speaking?')).toBeVisible();
     await expect(second.page.getByText('Can we practice speaking?')).toHaveCount(0);
-    await page.locator('.play-extras summary').click({ timeout: 8000 }).catch(() => {});
     await page.getByRole('button', { name: 'Show to class' }).click();
+    await second.page.locator('.play-extras summary').click();
     await expect(second.page.getByText('Can we practice speaking?')).toBeVisible();
     await first.page.getByRole('button', { name: 'おはよう', exact: true }).click();
     await expect(first.page.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await second.page.getByRole('button', { name: 'こんばんは', exact: true }).click();
     await expect(page.getByText('Correct answer おはよう')).toBeVisible();
     await expect(page.getByText('Use おはよう in the morning.')).toBeVisible();
-    await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
-    await expect(second.page.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(first.page.locator('.play-outcome')).toHaveText('Correct');
+    await expect(second.page.locator('.play-outcome')).toHaveText('Incorrect');
     // R11/R12: reveal teaches the correct answer + personal feedback.
     await expect(second.page.getByText('Correct answer おはよう')).toBeVisible();
     await expect(second.page.getByText('Use おはよう in the morning.')).toBeVisible();
@@ -860,6 +868,7 @@ test('poll types play self-paced and teacher results aggregate responses', async
     await play.getByRole('button', { name: '8', exact: true }).click();
     await play.getByRole('button', { name: 'See results' }).click();
     await expect(play.getByText('Score · 0 / 0')).toBeVisible();
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.locator('.poll-cloud .poll-word')).toHaveText(['Sakura']);
     await expect(play.getByText('I want to speak with my teacher.', { exact: true })).toBeVisible();
     await expect(play.getByText('Average · 8 / 10')).toBeVisible();
@@ -1006,6 +1015,7 @@ test('hide-answer reveal shows counts only and speed bonus rewards the faster co
     }
     await page.getByRole('button', { name: 'Next question' }).click();
     await page.getByRole('button', { name: 'Show podium' }).click();
+    await first.page.getByRole('button', { name: 'See review' }).click();
     await expect(first.page.getByText('Correct', { exact: true })).toBeVisible();
     await expect(first.page.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect.poll(() => [...backend.sessions.values()][0].sensei_attempts.length).toBe(2);
@@ -1124,7 +1134,10 @@ test('assignment homework: student report card hides answers, teacher progress a
       .toBeVisible();
     await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
     await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
+    await play.getByRole('button', { name: 'See review' }).click();
     await expect(play.getByText('Incorrect', { exact: true })).toBeVisible();
+    await expect(play.getByText('Correct answer おはよう')).toHaveCount(0);
+    await expect(play.getByText('Use おはよう in the morning.')).toHaveCount(0);
     await expect(play.getByRole('button', { name: 'Practice the ones I got wrong' })).toHaveCount(0);
     for (const { body } of backend.payloads.filter(({ body }) => body.review)) {
       expect(JSON.stringify(body)).not.toContain('correct_option_id');
@@ -1306,7 +1319,7 @@ test('builder: new question is blank, duplicate copies, image uploads from devic
     .some(quiz => quiz.questions.some(q => /example\.test\/sensei-test\/quiz\//.test(q.media_path || '')))).toBe(true);
 
   // Preview (what students see) renders the uploaded image.
-  await page.getByRole('button', { name: 'Preview', exact: true }).click();
+  await page.locator('.canvas-sticky-bar').getByRole('button', { name: 'Preview', exact: true }).click();
   await page.getByRole('button', { name: 'Reveal answer' }).click();
   await page.getByRole('button', { name: 'Next question' }).click();
   await expect(page.locator('img.play-question-image')).toHaveAttribute('src', /example\.test\/sensei-test\/quiz\//);
@@ -1612,8 +1625,8 @@ test('AI generation: panel, editable preview, regenerate, add to builder', async
   await expect(page.getByText("AI couldn't make questions. Try again.")).toBeVisible();
   await expect(page.locator('.quiz-question-list li')).toHaveCount(0);
 
-  // Valid generation lands in an editable preview.
-  await page.getByRole('button', { name: 'Make questions', exact: true }).click();
+  // Valid generation lands in an editable preview (error state: Try again).
+  await page.getByRole('button', { name: 'Try again', exact: true }).click();
   await expect(page.locator('.quiz-ai-question')).toHaveCount(5);
   expect(requests.at(-1)).toMatchObject({ topic: '〜てから grammar', level: 'N4', count: 5, type: 'mcq' });
 
@@ -1760,11 +1773,17 @@ test('PR2: no-scroll 2x2 tiles, sequenced reveal, review behind tap', async ({ p
     const wrong = first.page.getByRole('button', { name: 'こんばんは', exact: true });
     await expect(correct).toBeVisible();
     // 2x2 at 360px: same row, both inside the viewport (no scroll).
-    const boxA = await correct.boundingBox();
-    const boxB = await wrong.boundingBox();
-    expect(Math.abs(boxA.y - boxB.y)).toBeLessThan(4);
-    expect(boxA.y + boxA.height).toBeLessThanOrEqual(640);
-    expect(boxB.y + boxB.height).toBeLessThanOrEqual(640);
+    // One-frame rects: sequential boundingBox() calls race page scroll.
+    const tileRects = () => first.page.evaluate(() =>
+      [...document.querySelectorAll('.play-options button')].slice(0, 2)
+        .map(node => { const r = node.getBoundingClientRect();
+          return { x: r.x, y: r.y, width: r.width, height: r.height }; }));
+    // Poll past the staggered tile-in animation to the settled layout.
+    await expect.poll(async () => {
+      const [boxA, boxB] = await tileRects();
+      return Math.abs(boxA.y - boxB.y) < 4 &&
+        boxA.y + boxA.height <= 640 && boxB.y + boxB.height <= 640;
+    }).toBe(true);
     // Q&A sits behind the extras toggle during the question beat.
     await expect(first.page.locator('.play-extras summary')).toBeVisible();
     await correct.click();
@@ -1805,10 +1824,11 @@ test('PR3 canvas: manual question written in colored 2x2 boxes, one screen', asy
   await page.getByRole('button', { name: '+ Add option' }).click();
   const boxes = page.locator('.canvas-box');
   await expect(boxes).toHaveCount(4);
-  // 2x2 grid on a phone: A/B same row, C below A.
-  const a = await boxes.nth(0).boundingBox();
-  const b = await boxes.nth(1).boundingBox();
-  const c = await boxes.nth(2).boundingBox();
+  // 2x2 grid on a phone: A/B same row, C below A. Measure all rects in
+  // one frame — sequential boundingBox() calls race page scroll.
+  const [a, b, c] = await boxes.evaluateAll(nodes =>
+    nodes.slice(0, 3).map(node => { const r = node.getBoundingClientRect();
+      return { x: r.x, y: r.y, width: r.width, height: r.height }; }));
   expect(Math.abs(a.y - b.y)).toBeLessThan(4);
   expect(c.y).toBeGreaterThan(a.y + a.height - 4);
   // Type inside the colored boxes, tap the correct circle in box B.

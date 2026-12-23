@@ -1,3 +1,4 @@
+/* SENSEI TEST FIXES (2026-12-23): cache v79 -> v80 — AI retry label, canvas textarea. */
 /* SENSEI KAHOOT-LOGIC FIXES (2026-12-23): cache v78 -> v79 — spin nickname, accuracy/randomize, report flags. */
 /* SENSEI PR1+PR2+PR3 (2026-12-23): cache v77 -> v78 — Kahoot logic/feel/builder. */
 /* LANGUAGE NO-SILENT-SWITCH (2026-12-22): cache v75 -> v76 — language changes only by explicit picker choice. */
@@ -49,8 +50,8 @@
    i18n.js before first paint. Precache pins updated to the versions
    the build actually injects (20261214.1); the old 20261121.1 pins
    never matched a real request and only wasted bandwidth. */
-const STATIC_CACHE = "aponar-nihon-static-v79";
-const DYNAMIC_CACHE = "aponar-nihon-dynamic-v79";
+const STATIC_CACHE = "aponar-nihon-static-v80";
+const DYNAMIC_CACHE = "aponar-nihon-dynamic-v80";
 
 const STATIC_ASSETS = [
   "/",

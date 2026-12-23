@@ -105,7 +105,7 @@ async function openGame(pin, token, state) {
   const css = new Promise((resolve, reject) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/assets/css/sensei-quiz.css?v=15';
+    link.href = '/assets/css/sensei-quiz.css?v=16';
     link.onload = resolve;
     link.onerror = () => { link.remove(); reject(new Error('style_unavailable')); };
     document.head.append(link);
