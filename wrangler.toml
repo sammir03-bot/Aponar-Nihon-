@@ -29,6 +29,13 @@ html_handling = "auto-trailing-slash"
 [ai]
 binding = "AI"
 
+# AI Tutor Phase 1B semantic search. The index must exist before deploy
+# or the deploy fails (the code itself falls back to keyword-only if the
+# binding is absent). Owner steps: tools/content/embed-tutor-vector-corpus.mjs
+[[vectorize]]
+binding = "TUTOR_VECTORIZE"
+index_name = "aponar-tutor-corpus"
+
 [vars]
 APP_ORIGIN = "https://app.aponar-nihon.workers.dev"
 API_VERSION = "2026.08"
