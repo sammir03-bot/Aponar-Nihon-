@@ -318,6 +318,10 @@
       time: typeof item.time === "string" ? item.time : "",
       error: Boolean(item.error || item.isError || item.pending),
       provider: item.role === "bot" && item.provider === "legacy" ? item.provider : "",
+      sources: Array.isArray(item.sources) ? item.sources.filter(function (source) {
+        return source && typeof source.title === "string" && typeof source.url === "string"
+          && /^\/[A-Za-z0-9._/-]+$/.test(source.url);
+      }).slice(0, 3) : [],
       pending: false
     };
   }
@@ -412,6 +416,23 @@
     return '<span class="tutor-typing" aria-hidden="true"><i></i><i></i><i></i></span>';
   }
 
+  function sourcesMarkup(message) {
+    if (!message || message.role !== "bot" || message.error || message.pending) return "";
+    var sources = Array.isArray(message.sources) ? message.sources : [];
+    var chips = sources.filter(function (source) {
+      return source && typeof source.title === "string" && typeof source.url === "string"
+        && /^\/[A-Za-z0-9._/-]+$/.test(source.url);
+    }).slice(0, 3).map(function (source) {
+      var level = typeof source.level === "string" ? source.level : "";
+      return '<a class="tutor-source-chip" href="' + escapeHtml(source.url) + '">'
+        + (level ? '<span class="tutor-source-level">' + escapeHtml(level) + "</span>" : "")
+        + "<span>" + escapeHtml(source.title) + "</span></a>";
+    }).join("");
+    if (!chips) return "";
+    return '<div class="tutor-sources"><span class="tutor-sources-label">'
+      + escapeHtml(T("সূত্র:")) + "</span>" + chips + "</div>";
+  }
+
   function messageElement(message, index) {
     var isUser = message.role === "user";
     var article = document.createElement("article");
@@ -446,6 +467,12 @@
       meta.appendChild(actions);
     }
     content.appendChild(bubble);
+    var sources = sourcesMarkup(message);
+    if (sources) {
+      var sourcesWrap = document.createElement("div");
+      sourcesWrap.innerHTML = sources;
+      content.appendChild(sourcesWrap.firstChild);
+    }
     content.appendChild(meta);
     article.appendChild(avatar);
     article.appendChild(content);
@@ -664,7 +691,10 @@
     if (!response.ok) throw new Error(data.message || T("বিকল্প AI সেবা পাওয়া যাচ্ছে না।"));
     var answer = typeof data.response === "string" ? data.response.trim() : "";
     if (!answer) throw new Error(T("বিকল্প AI খালি উত্তর দিয়েছে।"));
-    return answer;
+    return {
+      text: answer,
+      sources: Array.isArray(data.sources) ? data.sources.slice(0, 3) : []
+    };
   }
 
   async function sendMessage(rawMessage) {
@@ -725,7 +755,8 @@
       try {
         var reply = await requestLegacyTutor(message, history, controller.signal);
         if (controller.signal.aborted) return;
-        updateSlot(legacySlot, reply, false, false);
+        legacySlot.sources = reply.sources;
+        updateSlot(legacySlot, reply.text, false, false);
         incrementUsage();
       } catch (error) {
         var reason = controller.signal.aborted ?
