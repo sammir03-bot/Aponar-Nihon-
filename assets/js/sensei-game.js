@@ -16,6 +16,8 @@ export function mountGame(root, initial) {
   let draft = '';
   let qaDraft = '';
   let ranked = [];
+  let multiPicked = [];
+  let practicePicked = [];
   let draftIndex;
   const usedTiles = new Set();
   let practice = null;
@@ -69,7 +71,7 @@ export function mountGame(root, initial) {
       if (host) cue('hostReveal');
       else {
         const fb = state.reveal?.feedback;
-        if (fb) cue(state.reveal.correct ? 'correct' : 'wrong');
+        if (fb) cue(state.reveal.correct || state.reveal.partial ? 'correct' : 'wrong');
       }
     } else if (next === 'intermission') cue('sting');
   }
@@ -171,7 +173,7 @@ export function mountGame(root, initial) {
     const index = state.index;
     // Projector mode: choice questions live on the big screen; the phone
     // shows only coloured shape tiles (server strips prompt/option text).
-    const tiles = Boolean(state.projector && !host && ['mcq', 'true_false', 'poll'].includes(q.type));
+    const tiles = Boolean(state.projector && !host && ['mcq', 'multi_select', 'true_false', 'poll'].includes(q.type));
     const body = group('quiz-card play-screen', el('p', quiz('question') + ' ' + number(index + 1) + ' / ' + number(state.count)),
       ...(tiles ? [el('p', t('lookAtScreen'), { class: 'poll-hint' })] : [prompt(q.prompt)]));
     if (state.assignment && !host) {
@@ -210,22 +212,24 @@ export function mountGame(root, initial) {
       if (!host && state.answered && !state.paused) {
         // R8 locked-in: tiles stay on screen, own tile lit, others dimmed
         // (choice questions incl. projector-tile mode), count below.
-        if (['mcq', 'true_false', 'poll'].includes(q.type) && q.options?.length) {
+        if (['mcq', 'multi_select', 'true_false', 'poll'].includes(q.type) && q.options?.length) {
+          const ownIds = new Set(state.ownChoiceIds ||
+            (state.ownChoiceId ? [state.ownChoiceId] : []));
           const lockedTiles = tiles
             ? group('play-tiles play-locked', ...q.options.map((option, i) => {
                 const tile = button(tileShapes[i % tileShapes.length], () => {});
                 tile.classList.add('play-tile', 'tile-' + (i % tileShapes.length),
-                  option.id === state.ownChoiceId ? 'lit' : 'dim');
+                  ownIds.has(option.id) ? 'lit' : 'dim');
                 tile.disabled = true;
                 tile.setAttribute('aria-label', t('choice') + ' ' + number(i + 1));
-                tile.setAttribute('aria-pressed', String(option.id === state.ownChoiceId));
+                tile.setAttribute('aria-pressed', String(ownIds.has(option.id)));
                 return tile;
               }))
             : group('play-options play-locked', ...q.options.map(option => {
                 const control = richButton(displayOption(option, quiz), () => {});
-                control.classList.add(option.id === state.ownChoiceId ? 'lit' : 'dim');
+                control.classList.add(ownIds.has(option.id) ? 'lit' : 'dim');
                 control.disabled = true;
-                control.setAttribute('aria-pressed', String(option.id === state.ownChoiceId));
+                control.setAttribute('aria-pressed', String(ownIds.has(option.id)));
                 return control;
               }));
           body.append(lockedTiles);
@@ -248,6 +252,7 @@ export function mountGame(root, initial) {
       draftIndex = index;
       draft = '';
       ranked = [];
+      multiPicked = [];
       usedTiles.clear();
     }
     const submit = answer => { cue('lock'); command('answer', { index, answer }); };
@@ -274,6 +279,42 @@ export function mountGame(root, initial) {
       sendRank.disabled = picked.length !== q.options.length;
       body.append(el('p', t('tapInOrder'), { class: 'poll-hint' }), list,
         group('quiz-actions', button(t('clear'), () => { ranked = []; render(); }), sendRank));
+      return body;
+    }
+    if (q.type === 'multi_select') {
+      // Toggle any number of options, then submit once. Selection lives
+      // outside render() so the 500ms state poll never clears it; the
+      // timer keeps running on the server exactly as for other types.
+      const picked = multiPicked.filter(id => q.options.some(option => option.id === id));
+      const toggle = option => {
+        multiPicked = picked.includes(option.id)
+          ? picked.filter(id => id !== option.id) : [...picked, option.id];
+        render();
+      };
+      const sendMulti = button(t('submit'), () => submit(picked.join(',')), true);
+      sendMulti.disabled = !picked.length;
+      sendMulti.classList.add('play-multi-submit');
+      if (tiles) {
+        body.append(el('p', t('multiHint'), { class: 'poll-hint' }),
+          group('play-tiles play-multi', ...q.options.map((option, i) => {
+            const tile = button(tileShapes[i % tileShapes.length], () => toggle(option));
+            tile.classList.add('play-tile', 'tile-' + (i % tileShapes.length));
+            tile.setAttribute('aria-label', t('choice') + ' ' + number(i + 1));
+            tile.setAttribute('aria-pressed', String(picked.includes(option.id)));
+            return tile;
+          })),
+          group('quiz-actions', button(t('clear'), () => { multiPicked = []; render(); }), sendMulti));
+      } else {
+        body.append(el('p', t('multiHint'), { class: 'poll-hint' }),
+          group('play-options play-multi', ...q.options.map(option => {
+            const control = richButton(
+              (picked.includes(option.id) ? '✓ ' : '') + displayOption(option, quiz),
+              () => toggle(option));
+            control.setAttribute('aria-pressed', String(picked.includes(option.id)));
+            return control;
+          })),
+          group('quiz-actions', button(t('clear'), () => { multiPicked = []; render(); }), sendMulti));
+      }
       return body;
     }
     if (!['fill_blank', 'word_cloud', 'open_ended'].includes(q.type)) {
@@ -364,6 +405,7 @@ export function mountGame(root, initial) {
       item.correct === false && item.retryCorrect === undefined ? i : -1).filter(i => i >= 0);
     if (!items.length) return;
     practice = { items, index: 0 };
+    practicePicked = [];
     render();
   }
 
@@ -386,8 +428,25 @@ export function mountGame(root, initial) {
       body.append(el('p', item.retryCorrect ? t('correct') : t('incorrect')),
         button(t(index + 1 === items.length ? 'finish' : 'next'), () => {
           practice.index++;
+          practicePicked = [];
           render();
         }, true));
+    } else if (item.type === 'multi_select' && item.options.length) {
+      const picked = practicePicked.filter(id => item.options.some(option => option.id === id));
+      const sendRetry = button(t('submit'), () => submit(picked.join(',')), true);
+      sendRetry.disabled = !picked.length;
+      body.append(el('p', t('multiHint'), { class: 'poll-hint' }),
+        group('play-options play-multi', ...item.options.map(option => {
+          const control = richButton(
+            (picked.includes(option.id) ? '✓ ' : '') + displayOption(option, quiz), () => {
+              practicePicked = picked.includes(option.id)
+                ? picked.filter(id => id !== option.id) : [...picked, option.id];
+              render();
+            });
+          control.setAttribute('aria-pressed', String(picked.includes(option.id)));
+          return control;
+        })),
+        group('quiz-actions', button(t('clear'), () => { practicePicked = []; render(); }), sendRetry));
     } else if (item.options.length) {
       body.append(group('play-options', ...item.options.map(option =>
         richButton(displayOption(option, quiz), () => submit(option.id)))));
@@ -622,7 +681,8 @@ export function mountGame(root, initial) {
         body.append(group('quiz-entry play-feedback',
           // PR2 big outcome word, slides in after the chart sequence.
           ...(state.reveal.correct === null ? [] : [
-            el('p', state.reveal.correct ? t('correct') : t('incorrect'),
+            el('p', state.reveal.correct ? t('correct')
+              : state.reveal.partial ? t('partial') : t('incorrect'),
               { class: 'play-outcome' })]),
           el('p', t('pointsEarned') + ' +' + number(fb.pointsEarned), { class: 'play-score' }),
           ...(fb.streak >= 2 ? [el('p', '🔥 ' + t('streak') + ' ×' + number(fb.streak))] : []),
@@ -741,7 +801,9 @@ export function mountGame(root, initial) {
     }
     if (state.phase === 'reveal' && !host && !state.reveal.hidden) {
       if (state.reveal.correct === true) body.dataset.senseiOutcome = 'correct';
-      if (state.reveal.correct === false) body.dataset.senseiOutcome = 'incorrect';
+      if (state.reveal.correct === false) {
+        body.dataset.senseiOutcome = state.reveal.partial ? 'partial' : 'incorrect';
+      }
       const feedback = body.querySelector('.play-feedback');
       const reviewArea = body.querySelector('.play-review');
       if (feedback && reviewArea) body.insertBefore(feedback, reviewArea);

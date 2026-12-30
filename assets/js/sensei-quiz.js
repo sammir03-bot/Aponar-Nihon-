@@ -4,15 +4,15 @@
   const sensei = key => i18n.t('sensei.' + key);
   const db = () => window.AN.sb;
   const play = key => i18n.t('play.' + key);
-  const types = ['mcq', 'true_false', 'fill_blank', 'poll', 'word_cloud', 'open_ended', 'ranking', 'scale'];
+  const types = ['mcq', 'multi_select', 'true_false', 'fill_blank', 'poll', 'word_cloud', 'open_ended', 'ranking', 'scale'];
   const ungraded = type => ['poll', 'word_cloud', 'open_ended', 'ranking', 'scale'].includes(type);
   const id = () => crypto.randomUUID();
   const makeOption = (option_text = '') => ({ id: id(), option_text });
-  const choiceType = type => ['mcq', 'poll', 'ranking'].includes(type);
+  const choiceType = type => ['mcq', 'multi_select', 'poll', 'ranking'].includes(type);
   const optionText = (q, index) => q.question_type === 'true_false'
     ? ['○ ' + t('true'), '× ' + t('false')][index]
     : q.options[index].option_text;
-  const typeIcons = { mcq: '▲', true_false: '○×', fill_blank: '✎', poll: '▦',
+  const typeIcons = { mcq: '▲', multi_select: '☑', true_false: '○×', fill_blank: '✎', poll: '▦',
     word_cloud: '☁', open_ended: '✍', ranking: '⇅', scale: '1–10' };
   const summaryFields = 'id,title,description,category,jlpt_level,content_language,status,updated_at';
   const sort = rows => rows.sort((a, b) => a.sort_order - b.sort_order);
@@ -109,14 +109,30 @@
   }
 
   function newKey() {
-    return { correct_option_id: null, answer_text: '', accepted_alternatives: [] };
+    return { correct_option_id: null, correct_option_ids: [], answer_text: '', accepted_alternatives: [] };
   }
+
+  // Older rows carry only correct_option_id; normalize to the id set the
+  // builder edits, so single-answer quizzes open exactly as before.
+  function normalizeKey(key) {
+    const next = { ...newKey(), ...(key || {}) };
+    if (!Array.isArray(next.correct_option_ids) || !next.correct_option_ids.length) {
+      next.correct_option_ids = next.correct_option_id ? [next.correct_option_id] : [];
+    }
+    if (!Array.isArray(next.accepted_alternatives)) next.accepted_alternatives = [];
+    return next;
+  }
+
+  const correctIds = q => q.key.correct_option_ids?.length
+    ? q.key.correct_option_ids
+    : q.key.correct_option_id ? [q.key.correct_option_id] : [];
 
   function newQuestion(type = 'mcq') {
     return {
       id: id(), question_type: type, question_text: '', explanation: '', hint: '', media_path: null,
       points: ungraded(type) ? 0 : 1000, time_limit_sec: 30, word_bank_tiles: false,
       options: type === 'true_false' ? [makeOption('true'), makeOption('false')]
+        : type === 'multi_select' ? [makeOption(), makeOption(), makeOption(), makeOption()]
         : choiceType(type) ? [makeOption(), makeOption()] : [],
       key: newKey()
     };
@@ -125,10 +141,13 @@
   function copyQuestion(q) {
     const copy = structuredClone(q);
     copy.id = id();
+    copy.key = normalizeKey(copy.key);
     copy.options.forEach(option => {
       const previous = option.id;
       option.id = id();
       if (copy.key.correct_option_id === previous) copy.key.correct_option_id = option.id;
+      copy.key.correct_option_ids = copy.key.correct_option_ids
+        .map(correctId => correctId === previous ? option.id : correctId);
     });
     return copy;
   }
@@ -201,7 +220,7 @@
       const questions = sort(data.quiz_questions).map(q => {
         const key = Array.isArray(q.question_answer_keys) ? q.question_answer_keys[0] : q.question_answer_keys;
         const { question_options, question_answer_keys, ...fields } = q;
-        return { ...fields, options: sort(question_options), key: key || newKey() };
+        return { ...fields, options: sort(question_options), key: normalizeKey(key) };
       });
       delete data.quiz_questions;
       return { ...data, questions };
@@ -309,13 +328,22 @@
       const issues = [];
       const add = key => issues.push(key);
         if (!q.question_text.trim()) add('needText');
-        if (choiceType(q.question_type) &&
+        if (q.question_type === 'multi_select' &&
+            (q.options.length < 3 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needMultiOptions');
+        else if (choiceType(q.question_type) &&
             (q.options.length < 2 || q.options.length > 6 || q.options.some(o => !o.option_text.trim()))) add('needOptions');
         if (ungraded(q.question_type) && q.question_type !== 'poll' && q.question_type !== 'ranking' && q.options.length) add('needOptions');
         if (q.question_type === 'fill_blank' && !q.key.answer_text?.trim()) add('needAnswer');
         if (q.media_path && !/^https:\/\/[^\s]+$/.test(q.media_path)) add('needImageUrl');
         if (['mcq', 'true_false'].includes(q.question_type) &&
             !q.options.some((o, i) => o.id === q.key.correct_option_id && optionText(q, i).trim())) add('needAnswer');
+        // Multi-select publish rule: at least two correct, at least one
+        // wrong, every correct mark on a non-empty option.
+        if (q.question_type === 'multi_select') {
+          const marked = correctIds(q).filter(correctId =>
+            q.options.some(o => o.id === correctId && o.option_text.trim()));
+          if (marked.length < 2 || marked.length >= q.options.length) add('needMultiCorrect');
+        }
       return issues;
     }
 
@@ -336,7 +364,7 @@
         bank.items = rows.filter(row => row.quiz_id !== quiz.id).map(row => {
           const key = Array.isArray(row.question_answer_keys) ? row.question_answer_keys[0] : row.question_answer_keys;
           const { question_options, question_answer_keys, quiz_id, sort_order, ...fields } = row;
-          return { ...fields, options: sort(question_options || []), key: key || newKey() };
+          return { ...fields, options: sort(question_options || []), key: normalizeKey(key) };
         });
       } catch {
         if (bank !== request) return;
@@ -738,7 +766,9 @@
 
     function addAiQuestions() {
       const drafted = aiGen.preview.filter(q => q.question_text.trim()
-        && q.options.every(option => option.trim()));
+        && q.options.every(option => option.trim())
+        && (aiGen.type !== 'multi_select' ||
+          ((q.correct_indexes?.length || 0) >= 2 && q.correct_indexes.length < q.options.length)));
       if (!drafted.length) return;
       mutateQuestions(() => {
         for (const draft of drafted) {
@@ -746,7 +776,11 @@
           fresh.question_text = draft.question_text.trim();
           fresh.explanation = draft.explanation.trim();
           fresh.options = draft.options.map(text => makeOption(text.trim()));
-          fresh.key.correct_option_id = fresh.options[draft.correct_index]?.id || fresh.options[0].id;
+          const indexes = aiGen.type === 'multi_select' && draft.correct_indexes?.length
+            ? draft.correct_indexes : [draft.correct_index];
+          fresh.key.correct_option_ids = indexes
+            .map(optionIndex => fresh.options[optionIndex]?.id).filter(Boolean);
+          fresh.key.correct_option_id = fresh.key.correct_option_ids[0] || fresh.options[0].id;
           quiz.questions.push(fresh);
         }
         index = quiz.questions.length - drafted.length;
@@ -765,7 +799,7 @@
               ['custom', t('aiCustom')]]
           }),
           field('question_type', aiGen.type, set('type'), {
-            choices: [['mcq', t('mcq')], ['true_false', t('true_false')]]
+            choices: [['mcq', t('mcq')], ['multi_select', t('multi_select')], ['true_false', t('true_false')]]
           })),
         group('quiz-columns',
           field('aiDifficulty', aiGen.difficulty, set('difficulty'), {
@@ -836,10 +870,22 @@
             });
             input.value = option;
             input.oninput = () => { draft.options[optionIndex] = input.value; };
-            const mark = button(draft.correct_index === optionIndex ? '✓' : '○', () => {
-              draft.correct_index = optionIndex;
+            const multi = aiGen.type === 'multi_select';
+            const marked = multi
+              ? (draft.correct_indexes || [draft.correct_index]).includes(optionIndex)
+              : draft.correct_index === optionIndex;
+            const mark = button(marked ? '✓' : '○', () => {
+              if (multi) {
+                const set = new Set(draft.correct_indexes || [draft.correct_index]);
+                if (set.has(optionIndex)) set.delete(optionIndex); else set.add(optionIndex);
+                draft.correct_indexes = [...set].sort((a, b) => a - b);
+                draft.correct_index = draft.correct_indexes[0] ?? 0;
+              } else {
+                draft.correct_index = optionIndex;
+                draft.correct_indexes = [optionIndex];
+              }
               render();
-            }, { label: t('mark') + ' ' + optionLabel, pressed: draft.correct_index === optionIndex });
+            }, { label: t('mark') + ' ' + optionLabel, pressed: marked });
             card.append(group('quiz-option-row',
               el('span', optionLabel, { 'aria-hidden': 'true' }), input, mark));
           });
@@ -981,6 +1027,9 @@
           el('p', t('normalization'), { class: 'quiz-note' })
         );
       } else {
+        if (q.question_type === 'multi_select') {
+          editor.append(el('p', t('multiHint'), { class: 'quiz-note poll-note' }));
+        }
         editor.append(renderOptions(q));
       }
       // Compact preset chips instead of a number input / 51-option list.
@@ -1049,24 +1098,52 @@
         }
         if (!ungraded(q.question_type)) {
           const isTrueFalse = q.question_type === 'true_false';
-          const mark = button(q.key.correct_option_id === option.id ? '✓' : '', () => {
-            q.key.correct_option_id = option.id;
-            keyButtons.forEach((control, index) => {
-              control.setAttribute('aria-pressed', String(index === i));
-              control.textContent = index === i ? '✓' : '';
-              boxes[index].classList.toggle('is-correct', index === i);
-            });
+          const multi = q.question_type === 'multi_select';
+          const isCorrect = () => multi
+            ? correctIds(q).includes(option.id)
+            : q.key.correct_option_id === option.id;
+          const mark = button(isCorrect() ? '✓' : '', () => {
+            if (multi) {
+              // Toggle this option in the correct set; the first marked
+              // option (in option order) stays in correct_option_id for
+              // older readers.
+              const set = new Set(correctIds(q));
+              if (set.has(option.id)) set.delete(option.id); else set.add(option.id);
+              q.key.correct_option_ids = q.options
+                .filter(item => set.has(item.id)).map(item => item.id);
+              q.key.correct_option_id = q.key.correct_option_ids[0] || null;
+              keyButtons.forEach((control, index) => {
+                const on = set.has(q.options[index].id);
+                control.setAttribute('aria-pressed', String(on));
+                control.textContent = on ? '✓' : '';
+                boxes[index].classList.toggle('is-correct', on);
+              });
+            } else {
+              q.key.correct_option_id = option.id;
+              q.key.correct_option_ids = [option.id];
+              keyButtons.forEach((control, index) => {
+                control.setAttribute('aria-pressed', String(index === i));
+                control.textContent = index === i ? '✓' : '';
+                boxes[index].classList.toggle('is-correct', index === i);
+              });
+            }
             changed();
           }, { label: isTrueFalse ? optionText(q, i) : t('mark') + ' ' + optionLabel,
-            pressed: q.key.correct_option_id === option.id, variant: 'canvas-mark' });
-          if (q.key.correct_option_id === option.id) row.classList.add('is-correct');
+            pressed: isCorrect(), variant: 'canvas-mark' });
+          if (isCorrect()) row.classList.add('is-correct');
           keyButtons.push(mark);
           row.append(mark);
         }
-        if (choiceType(q.question_type) && q.options.length > 2) row.append(button('×', () => mutateQuestions(() => {
-          q.options.splice(i, 1);
-          if (q.key.correct_option_id === option.id) q.key.correct_option_id = null;
-        }), { label: t('removeOption') + ' ' + optionLabel, variant: 'danger canvas-remove' }));
+        if (choiceType(q.question_type) &&
+            q.options.length > (q.question_type === 'multi_select' ? 3 : 2)) {
+          row.append(button('×', () => mutateQuestions(() => {
+            q.options.splice(i, 1);
+            q.key.correct_option_ids = correctIds(q).filter(correctId => correctId !== option.id);
+            if (q.key.correct_option_id === option.id) {
+              q.key.correct_option_id = q.key.correct_option_ids[0] || null;
+            }
+          }), { label: t('removeOption') + ' ' + optionLabel, variant: 'danger canvas-remove' }));
+        }
         choices.append(row);
       });
       if (choiceType(q.question_type) && q.options.length < 6) {
@@ -1159,6 +1236,13 @@
       if (q.options.length) {
         const options = group('quiz-preview-options');
         const controls = q.options.map((option, i) => { const control = button('', () => {
+          if (q.question_type === 'multi_select') {
+            const picked = new Set(preview.selection ? preview.selection.split(',') : []);
+            if (picked.has(option.id)) picked.delete(option.id); else picked.add(option.id);
+            preview.selection = [...picked].join(',');
+            render();
+            return;
+          }
           if (q.question_type === 'ranking') {
             const picked = preview.selection ? preview.selection.split(',') : [];
             if (!picked.includes(option.id)) picked.push(option.id);
@@ -1169,20 +1253,23 @@
           preview.selection = option.id;
           controls.forEach((control, j) => control.setAttribute('aria-pressed', String(j === i)));
         }, {
-          pressed: q.question_type === 'ranking'
+          pressed: ['ranking', 'multi_select'].includes(q.question_type)
             ? preview.selection.split(',').includes(option.id) : preview.selection === option.id,
-          variant: preview.reveal && q.key.correct_option_id === option.id ? 'correct' : '',
+          variant: preview.reveal && correctIds(q).includes(option.id) ? 'correct' : '',
           disabled: preview.reveal
         }); control.append(richText(optionText(q, i) || '—')); return control; });
         options.append(...controls);
         area.append(options);
       }
       if (!preview.reveal) {
+        if (q.question_type === 'multi_select') {
+          area.append(el('p', play('multiHint'), { class: 'poll-hint' }));
+        }
         area.append(button(t('reveal'), reveal, { variant: 'primary' }));
       } else {
-        const correctIndex = q.options.findIndex(option => option.id === q.key.correct_option_id);
         const answer = q.question_type === 'fill_blank' ? q.key.answer_text :
-          correctIndex >= 0 ? optionText(q, correctIndex) : '';
+          q.options.filter(option => correctIds(q).includes(option.id))
+            .map(option => optionText(q, q.options.indexOf(option))).join(' + ');
         const result = group('quiz-reveal', el('strong', t(ungraded(q.question_type) ? 'pollReveal' : 'answer_text')));
         if (!ungraded(q.question_type)) result.append(richEl('p', answer?.trim() || t('needAnswer')));
         else if (preview.selection) {

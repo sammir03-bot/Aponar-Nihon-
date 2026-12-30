@@ -32,7 +32,7 @@ function aggregateView(item, t, number, quiz) {
         return group('poll-bar-row', el('span', String(i + 1)),
           group('poll-bar-track', bar), el('strong', number(count)));
       })));
-  } else if (['poll', 'mcq', 'true_false'].includes(data.kind)) {
+  } else if (['poll', 'mcq', 'multi_select', 'true_false'].includes(data.kind)) {
     const max = Math.max(1, ...data.items.map(entry => entry.count));
     area.append(group('poll-bars', ...data.items.map(entry => {
       const bar = el('span', '', { class: 'poll-bar-fill' });
@@ -75,6 +75,7 @@ export function revealCard(item, t, quiz, { sequenced = false } = {}) {
       ? [el('p', t('yourResponse') + ' · ' + item.response +
           (item.correct === true ? ' ✓' : item.correct === false ? ' ✗' : ''),
           sequenced ? { class: 'reveal-seq-2' } : {})] : []),
-    ...(sequenced || item.correct === null ? [] : [el('p', item.correct ? t('correct') : t('incorrect'))]),
+    ...(sequenced || item.correct === null ? [] : [el('p', item.correct ? t('correct')
+      : item.partial ? t('partial') : t('incorrect'))]),
     ...(explanation ? [explanation] : []));
 }

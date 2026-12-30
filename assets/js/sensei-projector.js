@@ -170,7 +170,10 @@ export function mountProjector(root, { pin, token, i18n }) {
           class: 'play-question-image projector-image', loading: 'lazy', referrerpolicy: 'no-referrer' }));
       }
       if (state.ends && state.phase === 'question') body.append(el('p', '', { class: 'projector-timer' }));
-      if (state.phase === 'question' && ['mcq', 'true_false', 'poll', 'ranking'].includes(q.type)) {
+      if (state.phase === 'question' && q.type === 'multi_select') {
+        body.append(el('p', t('multiHint'), { class: 'poll-hint' }));
+      }
+      if (state.phase === 'question' && ['mcq', 'multi_select', 'true_false', 'poll', 'ranking'].includes(q.type)) {
         body.append(group('projector-options', ...q.options.map((option, i) => {
           const tile = group('projector-option tile-' + (i % tileShapes.length),
             el('span', tileShapes[i % tileShapes.length], { class: 'projector-shape', 'aria-hidden': 'true' }),

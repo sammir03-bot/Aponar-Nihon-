@@ -63,7 +63,7 @@ function share(root, row, back) {
       }, 'Bearer ' + data.session.access_token);
       if (mode === 'live') {
         saveHost(row.id, pin, token, row.title);
-        const { mountGame } = await import('./sensei-game.js?v=12');
+        const { mountGame } = await import('./sensei-game.js?v=13');
         mountGame(root, { pin, token, host: true, back, i18n, shareDetails,
           onState: next => {
             if (next.phase === 'finished') clearHost(row.id);
@@ -154,7 +154,7 @@ async function offerResume() {
     const resume = button(t('resumeGame'), async () => {
       banner.remove();
       content.hidden = false;
-      const { mountGame } = await import('./sensei-game.js?v=12');
+      const { mountGame } = await import('./sensei-game.js?v=13');
       mountGame(content, {
         pin: saved.pin, token: saved.token, host: true, i18n, shareDetails,
         back: () => location.reload(),
