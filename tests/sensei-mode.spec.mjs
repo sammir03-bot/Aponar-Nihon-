@@ -1933,8 +1933,8 @@ test('multi-select: student toggles several options, submits once, partial credi
   const options = ['Alpha', 'Beta', 'Gamma', 'Delta'].map(option);
   const quizId = crypto.randomUUID();
   state.quizzes.set(quizId, {
-    id: quizId, title: 'Multi select quiz', description: '', category: 'Grammar',
-    jlpt_level: 'N5', content_language: 'en', status: 'published',
+    id: quizId, title: 'Multi select quiz', description: 'Pick every correct answer', category: 'Grammar',
+    jlpt_level: 'N5', content_language: 'en', status: 'draft',
     updated_at: '2026-01-01T00:00:00.000Z',
     questions: [{
       id: crypto.randomUUID(), question_type: 'multi_select',
@@ -1955,6 +1955,8 @@ test('multi-select: student toggles several options, submits once, partial credi
   await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
   // Builder shows both correct marks lit.
   await expect(page.locator('.canvas-box.is-correct')).toHaveCount(2);
+  await page.getByRole('button', { name: 'Publish' }).click();
+  await expect(page.getByText('Published', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Run quiz', exact: true }).click();
   await page.getByRole('button', { name: 'Self-paced' }).click();
   await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
