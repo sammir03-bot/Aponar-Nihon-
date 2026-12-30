@@ -220,7 +220,7 @@
           i += 1;
         }
         i -= 1;
-        html.push('<div class="tutor-table-wrap"><table><thead><tr>' + headers.map(function (cell) {
+        html.push('<div class="tutor-table-wrap' + (headers.length > 3 ? " tutor-table-wide" : "") + '"><table><thead><tr>' + headers.map(function (cell) {
           return "<th>" + inlineMarkdown(cell) + "</th>";
         }).join("") + "</tr></thead><tbody>" + rows.map(function (row) {
           return "<tr>" + headers.map(function (_header, index) {
@@ -229,11 +229,12 @@
         }).join("") + "</tbody></table></div>");
         continue;
       }
-      var heading = line.match(/^(#{2,4})\s+(.+)$/);
+      var heading = line.match(/^(#{1,4})\s+(.+)$/);
       if (heading) {
         closeList();
         var level = heading[1].length;
-        html.push("<h" + level + ">" + inlineMarkdown(heading[2]) + "</h" + level + ">");
+        var tag = "h" + Math.max(2, level);
+        html.push("<" + tag + ">" + inlineMarkdown(heading[2]) + "</" + tag + ">");
         continue;
       }
       var unordered = line.match(/^\s*[-*•]\s+(.+)$/);

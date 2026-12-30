@@ -190,3 +190,112 @@ button,a{touch-action:manipulation}
 .tutor-message.provider-worm:not(.error) .tutor-bubble{border-inline-start:3px solid #7960d6}
 .tutor-message.provider-legacy .tutor-message-meta{color:#7cc0ff;font-weight:850}
 .tutor-message.provider-worm .tutor-message-meta{color:#7650c9;font-weight:850}
+
+/* ── Readability pass (2026-12-30) ──────────────────────────────
+   User verdict: chat hard to read, not as smooth as ChatGPT/Muse.
+   Root causes fixed here:
+   - section-home-ui.css loads AFTER this file and its light-theme
+     heading/table/input colours overrode the dark tutor theme
+     (invisible headings, white table, white composer).
+   - Bubble text was 13.3px/12.5px on mobile; chips ~10px.
+   Specificity is raised with body.tutor-page so later light-theme
+   rules cannot silently win again. Tutor is dark-only by design;
+   contrast below is checked against the dark surfaces. */
+body.tutor-page .tutor-message{max-width:min(94%,780px)}
+body.tutor-page .tutor-bubble{
+  padding:15px 17px;font-size:1rem;line-height:1.8;font-weight:500;
+  color:#eef4fd;overflow-wrap:anywhere;word-break:break-word;
+}
+body.tutor-page .tutor-message.assistant .tutor-bubble{
+  background:linear-gradient(165deg,rgba(38,54,86,.96),rgba(22,34,60,.98));
+  border-color:rgba(148,163,184,.22);
+}
+body.tutor-page .tutor-bubble p{margin:0}
+body.tutor-page .tutor-bubble p+p{margin-top:.85em}
+body.tutor-page .tutor-bubble h2,
+body.tutor-page .tutor-bubble h3,
+body.tutor-page .tutor-bubble h4{
+  color:#ffffff;font-weight:900;line-height:1.4;
+  margin:1.15em 0 .5em;padding-bottom:.28em;
+  border-bottom:1px solid rgba(125,211,252,.22);
+}
+body.tutor-page .tutor-bubble h2:first-child,
+body.tutor-page .tutor-bubble h3:first-child,
+body.tutor-page .tutor-bubble h4:first-child{margin-top:0}
+body.tutor-page .tutor-bubble h2{font-size:1.18rem}
+body.tutor-page .tutor-bubble h3{font-size:1.08rem}
+body.tutor-page .tutor-bubble h4{font-size:1rem}
+body.tutor-page .tutor-bubble strong{color:#ffffff;font-weight:850}
+body.tutor-page .tutor-bubble ul,
+body.tutor-page .tutor-bubble ol{margin:.55em 0 .8em;padding-inline-start:1.35em}
+body.tutor-page .tutor-bubble li{margin:0}
+body.tutor-page .tutor-bubble li+li{margin-top:.45em}
+body.tutor-page .tutor-bubble li::marker{color:#7dd3fc;font-weight:800}
+body.tutor-page .tutor-bubble blockquote{
+  margin:.8em 0;padding:.7em .9em;font-size:1rem;line-height:1.75;
+  color:#dbeafe;background:rgba(56,189,248,.1);
+}
+body.tutor-page .tutor-bubble code{font-size:.92em;overflow-wrap:anywhere}
+body.tutor-page .tutor-bubble pre{padding:12px 13px}
+body.tutor-page .tutor-bubble pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+body.tutor-page .tutor-bubble hr{border:0;border-top:1px solid rgba(148,163,184,.25);margin:1em 0}
+/* Tables: dark surface, readable cells, scroll instead of cut.
+   min-width keeps 3-column comparisons legible; the wrap scrolls
+   horizontally with edge shadows so nothing is silently clipped. */
+body.tutor-page .tutor-table-wrap{margin:.85em 0;border-color:rgba(148,163,184,.28)}
+body.tutor-page .tutor-bubble table{
+  min-width:0;width:100%;background:#101d36;color:#eef4fd;font-size:.94rem;line-height:1.65;
+}
+body.tutor-page .tutor-bubble th,
+body.tutor-page .tutor-bubble td{
+  padding:10px 11px;color:#eef4fd;background:#101d36;
+  border-bottom:1px solid rgba(148,163,184,.18);
+  overflow-wrap:break-word;word-break:normal;vertical-align:top;
+}
+body.tutor-page .tutor-bubble th{background:#1b2c4f;color:#bae6fd;font-weight:850}
+body.tutor-page .tutor-bubble tr:nth-child(even) td{background:#13223f}
+/* Meta, sources, follow-ups: readable sizes, real tap targets. */
+body.tutor-page .tutor-message-meta{font-size:.72rem;color:#9db0c6}
+body.tutor-page .tutor-sources{margin-top:9px;gap:7px}
+body.tutor-page .tutor-sources-label{font-size:.78rem;color:#9db0c6}
+body.tutor-page .tutor-source-chip{
+  min-height:38px;padding:7px 12px;font-size:.82rem;line-height:1.45;color:#cdeaff;
+}
+body.tutor-page .tutor-source-level{font-size:.7rem;padding:2px 7px}
+body.tutor-page .tutor-followup{min-height:38px;padding:8px 12px;font-size:.82rem;color:#c9d8ea}
+body.tutor-page .tutor-prompt-chip{min-height:36px;padding:8px 12px;font-size:.8rem;color:#c9d8ea}
+/* Composer: dark again (light-theme input rule made it white),
+   16px text so mobile browsers do not zoom, clear send target. */
+body.tutor-page .tutor-composer textarea{
+  font-size:1rem;line-height:1.55;color:#eef4fd;background:transparent;
+}
+body.tutor-page .tutor-composer textarea::placeholder{color:#8ea0b6}
+body.tutor-page .tutor-composer-button{width:44px;height:44px;font-size:1rem}
+body.tutor-page .tutor-composer-note{font-size:.68rem;color:#8ea0b6}
+/* Mobile level/mode chips: bigger text, easier taps. */
+body.tutor-page .tutor-mobile-levels>span{font-size:.78rem;color:#aebed0}
+body.tutor-page .tutor-mobile-level{min-width:48px;min-height:36px;font-size:.82rem;color:#c9d8ea}
+body.tutor-page .tutor-mobile-level.active{color:#fff}
+body.tutor-page .tutor-mobile-mode{min-height:38px;padding:8px 13px;font-size:.85rem;color:#c9d8ea}
+body.tutor-page .tutor-mobile-mode.active{color:#fff}
+body.tutor-page .tutor-welcome>p{font-size:.92rem;line-height:1.65;color:#b6c6da}
+body.tutor-page .tutor-starter strong{font-size:.86rem}
+body.tutor-page .tutor-starter small{font-size:.74rem;color:#9db0c6}
+@media(max-width:620px){
+  body.tutor-page .tutor-chat{padding:12px 10px 16px}
+  body.tutor-page .tutor-messages{gap:16px}
+  body.tutor-page .tutor-message{max-width:99%}
+  body.tutor-page .tutor-bubble{padding:13px 14px;font-size:1rem;line-height:1.8}
+  body.tutor-page .tutor-avatar{width:28px;height:28px}
+  body.tutor-page .tutor-followups{margin-inline-start:34px}
+}
+
+/* 3-column tables fit the phone bubble; wider tables scroll. */
+body.tutor-page .tutor-table-wrap.tutor-table-wide table{min-width:560px}
+@media(max-width:620px){
+  body.tutor-page .tutor-bubble table{font-size:.9rem}
+  body.tutor-page .tutor-bubble th,
+  body.tutor-page .tutor-bubble td{padding:8px 8px}
+}
+
+body.tutor-page .tutor-bubble th:first-child,body.tutor-page .tutor-bubble td:first-child{width:24%}
