@@ -1,3 +1,4 @@
+import { pickReferences, semanticReferences, type ScoredReference } from "./tutor-semantic";
 import { handleSensei } from "./sensei-room";
 import { handleSenseiAi } from "./sensei-ai";
 export { SenseiRoom } from "./sensei-room";
@@ -84,7 +85,9 @@ const SECONDARY_WORKERS_AI_MODEL = "@cf/zai-org/glm-4.7-flash";
 const TRANSLATION_WORKERS_AI_MODEL = "@cf/meta/m2m100-1.2b";
 const N3_MATOME_ASSET_URL = `${DEFAULT_ORIGIN}/assets/js/n3-matome-data.js`;
 const TUTOR_REFERENCE_INDEX_URL = `${DEFAULT_ORIGIN}/assets/data/tutor-reference-index.json`;
-const TUTOR_CACHE_VERSION = "20261230.1";
+/* Phase 1B bump: semantic references can change answers/sources, so
+ * Phase 1A cached answers must not mask the new retrieval. */
+const TUTOR_CACHE_VERSION = "20261230.2";
 const TUTOR_CACHE_TTL_SECONDS = 7 * 24 * 60 * 60;
 const TUTOR_REFERENCE_MAX_ENTRIES = 3;
 const TUTOR_REFERENCE_MAX_CHARS = 2_400;
@@ -1030,11 +1033,8 @@ function grammarTitleAliases(title: string): string[] {
   return [...aliases];
 }
 
-type ScoredReference = {
-  score: number;
-  section: string;
-  source: TutorSource;
-};
+/* ScoredReference is shared with tutor-semantic.ts (Phase 1B) so
+ * keyword and semantic candidates rank in one list. */
 
 /* Bengali concept words -> Japanese pattern cores, so a question asked
  * only in Bengali ("পরামর্শ দিতে কোনটা ব্যবহার করব?") still retrieves the
@@ -1197,6 +1197,10 @@ function scoreReferenceEntry(
 
 async function tutorRetrieval(env: Env, tutorRequest: TutorRequest): Promise<TutorRetrieval> {
   const message = tutorRequest.message;
+  /* Phase 1B semantic search runs alongside keyword scoring below and
+   * never throws: no Vectorize binding / index / embedding failure
+   * resolves to [] and retrieval stays keyword-only (Phase 1A). */
+  const semanticPromise = semanticReferences(env, message, tutorRequest.level);
   const normalizedMessage = normalizeGrammarMatch(message);
   const bengaliWords = [...new Set(
     (message.normalize("NFKC").match(/[\u0980-\u09FF]{3,}/g) ?? [])
@@ -1250,24 +1254,12 @@ async function tutorRetrieval(env: Env, tutorRequest: TutorRequest): Promise<Tut
   const hasKagiranai = normalizedMessage.includes("とは限らない")
     || normalizedMessage.includes("とは限りません");
 
-  scored.sort((a, b) => b.score - a.score);
-  const picked: ScoredReference[] = [];
-  const seenUrls = new Set<string>();
-  let totalChars = 0;
-  for (const item of scored) {
-    if (picked.length >= TUTOR_REFERENCE_MAX_ENTRIES) break;
-    // Dedupe by grammar pattern, not page: でしょう and かもしれません
-    // share a lesson page but are different sources, while the same
-    // pattern repeated across JFT lessons should appear once.
-    const dedupeKey = normalizeGrammarMatch(
-      item.source.title.split(/[:：—]/).pop() ?? item.source.title
-    );
-    if (seenUrls.has(dedupeKey)) continue;
-    if (totalChars + item.section.length > TUTOR_REFERENCE_MAX_CHARS && picked.length) continue;
-    seenUrls.add(dedupeKey);
-    totalChars += item.section.length;
-    picked.push(item);
-  }
+  scored.push(...await semanticPromise);
+
+  /* Best 3 across keyword + semantic, deduped by grammar pattern (not
+   * page: でしょう and かもしれません share a lesson page but are
+   * different sources), total section chars capped. */
+  const picked = pickReferences(scored, TUTOR_REFERENCE_MAX_ENTRIES, TUTOR_REFERENCE_MAX_CHARS);
 
   if (!picked.length && !hasWake && !hasKagiranai) {
     return { reference: null, sources: [] };
