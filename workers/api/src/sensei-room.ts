@@ -1,5 +1,5 @@
 import { DurableObject } from 'cloudflare:workers';
-import { answerLabel, grade, shuffle, UNGRADED, type Question } from './sensei-grading';
+import { answerLabel, correctOptionIds, earnedPoints, grade, gradeFraction, shuffle, UNGRADED, type Question } from './sensei-grading';
 
 const SUPABASE = 'https://xgudgxnkolpqfovfmijl.supabase.co';
 const KEY = 'sb_publishable_b9WQvx81-1YVhMFiI7T5XA_KE1mAbhd';
@@ -50,7 +50,7 @@ interface Attempt {
   elapsed_ms: number;
   completed_at: string;
   student_id: string | null;
-  questions: { id: string; prompt: string; type: string; correct: boolean | null; response?: string; labels?: string[] }[];
+  questions: { id: string; prompt: string; type: string; correct: boolean | null; partial?: boolean; response?: string; labels?: string[] }[];
 }
 interface Room {
   id: string;
@@ -94,20 +94,31 @@ const validMedia = (value: unknown): string | null =>
 // Freeze speed points at submission so a later pause cannot change the score.
 function speedPoints(room: Room, index: number, answer: string, now: number) {
   const q = room.questions[index];
-  if (UNGRADED.has(q.question_type) || !grade(q, answer)) return 0;
+  // Multi-select partial credit scales with speed exactly like a full
+  // answer: fraction first, then the same instant-full / buzzer-half curve.
+  const fraction = gradeFraction(q, answer);
+  if (UNGRADED.has(q.question_type) || !fraction) return 0;
   const duration = (q.time_limit_sec ?? 30) * 1000;
   // R19: elapsed from options appearing (end of reading), so reading
   // time never costs points. Instant ~= full, buzzer ~= half.
   const elapsed = Math.min(duration, Math.max(0, now - (room.answerStarted ?? (room.ends! - duration))));
   // Kahoot-logic floor: answering within half a second earns full points.
-  if (elapsed < 500) return q.points;
-  return Math.round(q.points * (1 - 0.5 * elapsed / duration));
+  if (elapsed < 500) return Math.round(q.points * fraction);
+  return Math.round(q.points * fraction * (1 - 0.5 * elapsed / duration));
+}
+
+// Points this player actually earned on one question: the frozen speed
+// value when speed mode ran, otherwise the (possibly partial) base value.
+function earnedFor(room: Room, player: Player, index: number) {
+  const q = room.questions[index];
+  if (!q || UNGRADED.has(q.question_type)) return 0;
+  return player.bonuses?.[index] ?? earnedPoints(q, player.answers[index] ?? null);
 }
 
 function score(room: Room, player: Player) {
   return room.questions.reduce((sum, q, i) => {
     if (UNGRADED.has(q.question_type)) return sum;
-    return sum + (player.bonuses?.[i] ?? (grade(q, player.answers[i] ?? null) ? q.points : 0));
+    return sum + earnedFor(room, player, i);
   }, 0);
 }
 
@@ -115,6 +126,8 @@ function summarize(room: Room, player: Player, finished: number): Attempt {
   const questions = room.questions.map((q, i) => ({
     id: q.id, prompt: q.question_text, type: q.question_type,
     correct: UNGRADED.has(q.question_type) ? null : grade(q, player.answers[i] ?? null),
+    ...(q.question_type === 'multi_select' && !grade(q, player.answers[i] ?? null) &&
+        gradeFraction(q, player.answers[i] ?? null) > 0 ? { partial: true } : {}),
     // Only polls need a stored response. Snapshot labels so later quiz edits
     // cannot change the meaning of previous rankings or votes.
     ...(UNGRADED.has(q.question_type) && player.answers[i] ? {
@@ -156,7 +169,7 @@ function publicQuestion(q: Question, i: number, player?: Player, tilesOnly = fal
 }
 
 function selectedLabels(q: Question, value: string) {
-  if (q.question_type !== 'ranking' && q.question_type !== 'poll') return undefined;
+  if (!['ranking', 'poll', 'multi_select'].includes(q.question_type)) return undefined;
   return value.split(',').map(id => q.question_options.find(option => option.id === id)?.option_text ?? '');
 }
 
@@ -197,12 +210,15 @@ function aggregate(room: Room, q: Question, index: number, viewer?: Player, mark
     return { kind: q.question_type, total: values.length, distribution,
       average: values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null };
   }
-  if (['poll', 'mcq', 'true_false'].includes(q.question_type)) {
+  if (['poll', 'mcq', 'multi_select', 'true_false'].includes(q.question_type)) {
+    const correct = new Set(correctOptionIds(q));
     return { kind: q.question_type, total, items: q.question_options.map(option => ({
-      text: option.option_text, count: answers.filter(({ value }) => value === option.id).length,
+      text: option.option_text,
+      // Multi-select: count every student who picked this option.
+      count: answers.filter(({ value }) => value.split(',').includes(option.id)).length,
       // Correct flag only ever set on the reveal payload (never hidden mode).
       ...(markCorrect && q.question_type !== 'poll' &&
-        q.question_answer_keys?.correct_option_id === option.id ? { correct: true } : {}),
+        correct.has(option.id) ? { correct: true } : {}),
       ...(q.question_type === 'true_false' ? { position: option.sort_order } : {}) })) };
   }
   return undefined;
@@ -227,6 +243,15 @@ function validAnswer(q: Question, answer: unknown): string | undefined {
     return options.length >= 2 && options.length <= 6 && ids.length === options.length &&
       new Set(ids).size === ids.length && ids.every(id => options.some(o => o.id === id)) ? answer : undefined;
   }
+  if (q.question_type === 'multi_select') {
+    // Comma-joined option ids, at least one pick, no duplicates, every id
+    // a real option of this question. Picking everything is allowed but
+    // the wrong picks cancel the right ones in grading.
+    const ids = answer.split(',');
+    return ids.length >= 1 && ids.length <= q.question_options.length &&
+      new Set(ids).size === ids.length &&
+      ids.every(id => q.question_options.some(o => o.id === id)) ? answer : undefined;
+  }
   if (q.question_type === 'fill_blank') return answer.length <= 500 && answer.trim() ? answer : undefined;
   return q.question_options.some(option => option.id === answer) ? answer : undefined;
 }
@@ -235,7 +260,7 @@ function revealed(room: Room, q: Question, index: number, viewer?: Player, showA
   const answer = viewer?.answers[index] ?? null;
   const poll = UNGRADED.has(q.question_type);
   const hidden = !poll && room.hideAnswer && room.phase !== 'finished';
-  const ownLabel = answer ? (selectedLabels(q, answer)?.join(' → ') ??
+  const ownLabel = answer ? (selectedLabels(q, answer)?.join(q.question_type === 'multi_select' ? ' + ' : ' → ') ??
     q.question_options.find(option => option.id === answer)?.option_text ?? answer) : undefined;
   return {
     prompt: q.question_text, type: q.question_type, media: validMedia(q.media_path), hidden,
@@ -244,9 +269,12 @@ function revealed(room: Room, q: Question, index: number, viewer?: Player, showA
     ...(!poll && !hidden && (room.phase === 'reveal' || showAnswer || !viewer)
       ? { answer: answerLabel(q), explanation: q.explanation } : {}),
     correct: poll || !viewer || hidden ? null : grade(q, answer),
+    // Partial multi-select credit is named, never shown as plain wrong.
+    partial: !poll && !hidden && viewer && q.question_type === 'multi_select' &&
+      !grade(q, answer) && gradeFraction(q, answer) > 0 ? true : undefined,
     response: answer ? ownLabel : undefined,
     aggregate: poll || hidden ||
-        (room.phase === 'reveal' && ['mcq', 'true_false'].includes(q.question_type))
+        (room.phase === 'reveal' && ['mcq', 'multi_select', 'true_false'].includes(q.question_type))
       ? aggregate(room, q, index, viewer, !hidden && !poll && room.phase === 'reveal') : undefined
   };
 }
@@ -300,14 +328,12 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
   };
   const prevOrder = ranks.length ? Object.values(room.players)
     .map(p => ({ id: p.id, nickname: p.nickname,
-      total: score(room, p) - (grade(question, p.answers[index] ?? null)
-        ? p.bonuses?.[index] ?? question.points : 0) }))
+      total: score(room, p) - earnedFor(room, p, index) }))
     .sort((a, b) => b.total - a.total || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id))
     .map((entry, i) => [entry.id, i + 1] as const) : [];
   const prevRankOf = new Map(prevOrder);
   const prevScoreOf = new Map(ranks.length ? Object.values(room.players)
-    .map(p => [p.id, score(room, p) - (grade(question, p.answers[index] ?? null)
-      ? p.bonuses?.[index] ?? question.points : 0)] as const) : []);
+    .map(p => [p.id, score(room, p) - earnedFor(room, p, index)] as const) : []);
   const stageEntry = (rank: typeof ranks[number]) => ({
     nickname: rank.nickname, rank: rank.rank, score: rank.score,
     // PR2 leaderboard count-up starts from the pre-question score.
@@ -326,12 +352,11 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
       if (!grade(room.questions[i], player.answers[i] ?? null)) break;
       streak++;
     }
-    feedback = { pointsEarned: grade(question, player.answers[index] ?? null) ? question.points : 0, streak };
+    feedback = { pointsEarned: earnedPoints(question, player.answers[index] ?? null), streak };
   }
   if (phase === 'reveal' && player && room.mode === 'live' && !room.hideAnswer &&
       !UNGRADED.has(question.question_type)) {
-    const earned = grade(question, player.answers[index] ?? null)
-      ? player.bonuses?.[index] ?? question.points : 0;
+    const earned = earnedFor(room, player, index);
     let streak = 0;
     for (let i = index; i >= 0; i--) {
       if (UNGRADED.has(room.questions[i].question_type)) continue;
@@ -341,8 +366,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
     const order = (adjust: boolean) => Object.values(room.players)
       .map(p => ({ id: p.id, nickname: p.nickname,
         total: score(room, p) - (adjust && p.id === player.id ? earned : 0) -
-          (adjust && p.id !== player.id && grade(question, p.answers[index] ?? null)
-            ? p.bonuses?.[index] ?? question.points : 0) }))
+          (adjust && p.id !== player.id ? earnedFor(room, p, index) : 0) }))
       .sort((a, b) => b.total - a.total || a.nickname.localeCompare(b.nickname) || a.id.localeCompare(b.id));
     const totals = order(false);
     const rank = totals.findIndex(entry => entry.id === player.id) + 1;
@@ -351,7 +375,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
       pointsBehind: rank > 1 ? totals[rank - 2].total - totals[rank - 1].total : 0 };
   }
   const tilesOnly = Boolean(room.projector && player && !host &&
-    ['mcq', 'true_false', 'poll'].includes(question.question_type));
+    ['mcq', 'multi_select', 'true_false', 'poll'].includes(question.question_type));
   const answersHidden = Boolean(room.assignment?.showAfter && room.deadline && now < room.deadline);
   const possible = room.questions.reduce((sum, q) => sum + q.points, 0);
   const completed = room.assignment && player?.finished && possible
@@ -403,10 +427,16 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
         player.answers[index] != null &&
         question.question_options.some(option => option.id === player.answers[index])
       ? player.answers[index]! : undefined,
+    // Multi-select locked view: the student's own picked ids only.
+    ownChoiceIds: player && room.mode === 'live' && phase === 'question' &&
+        question.question_type === 'multi_select' && player.answers[index] != null
+      ? player.answers[index]!.split(',').filter(id =>
+          question.question_options.some(option => option.id === id)) : undefined,
     // R8: the student's own locked choice label (never in projector tile mode).
     ownAnswer: player && room.mode === 'live' && phase === 'question' && !tilesOnly &&
         player.answers[index] != null
-      ? selectedLabels(question, player.answers[index]!)?.join(' → ') ??
+      ? selectedLabels(question, player.answers[index]!)
+            ?.join(question.question_type === 'multi_select' ? ' + ' : ' → ') ??
         question.question_options.find(option => option.id === player.answers[index])?.option_text ??
         player.answers[index]! : undefined,
     teams: room.teams || 0, auto: Boolean(room.auto), speed: Boolean(room.speed),
@@ -430,7 +460,7 @@ function snapshot(room: Room, now: number, player?: Player, host = false) {
         // id and labels by option text, so it stays correct either way.
         : publicQuestion(question, index, player, tilesOnly,
             room.mode === 'self' ||
-            (room.randomize === true && question.question_type === 'mcq')) : undefined,
+            (room.randomize === true && ['mcq', 'multi_select'].includes(question.question_type))) : undefined,
     reveal: phase === 'reveal' && (player || host) && !answersHidden
       ? { ...revealed(room, question, index, player, selfFeedback !== null),
           ...(feedback ? { feedback } : {}) } : undefined,
@@ -925,6 +955,23 @@ export async function handleSensei(request: Request, env: Env, rooms?: DurableOb
       return fail('invalid');
     }
     q.question_answer_keys = null;
+  }
+  // Multi-select shape is re-checked here too: 3-6 options, at least two
+  // correct and at least one wrong, every correct id a real option. A quiz
+  // saved by bypassing the builder RPC still cannot start a broken room.
+  for (const q of quiz.quiz_questions) {
+    if (q.question_type !== 'multi_select') continue;
+    const correct = correctOptionIds(q);
+    if (q.question_options.length < 3 || q.question_options.length > 6 ||
+        q.question_options.some(o => !o.option_text.trim()) ||
+        correct.length < 2 || correct.length >= q.question_options.length ||
+        q.word_bank_tiles || !q.question_text.trim()) {
+      return fail('invalid');
+    }
+    if (q.question_answer_keys) {
+      q.question_answer_keys.correct_option_ids = correct;
+      q.question_answer_keys.correct_option_id = correct[0];
+    }
   }
   const secret = crypto.randomUUID();
   for (let i = 0; i < 8; i++) {

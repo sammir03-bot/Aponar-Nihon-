@@ -1925,3 +1925,63 @@ test('kahoot-logic: under 0.5s earns full points; randomize shuffles mcq only, c
     backend.close();
   }
 });
+
+test('multi-select: student toggles several options, submits once, partial credit named', async ({ page, browser, baseURL }) => {
+  test.setTimeout(60_000);
+  const state = await useQuizTeacher(page);
+  const option = option_text => ({ id: crypto.randomUUID(), option_text });
+  const options = ['Alpha', 'Beta', 'Gamma', 'Delta'].map(option);
+  const quizId = crypto.randomUUID();
+  state.quizzes.set(quizId, {
+    id: quizId, title: 'Multi select quiz', description: '', category: 'Grammar',
+    jlpt_level: 'N5', content_language: 'en', status: 'published',
+    updated_at: '2026-01-01T00:00:00.000Z',
+    questions: [{
+      id: crypto.randomUUID(), question_type: 'multi_select',
+      question_text: 'Pick Alpha and Gamma', options,
+      explanation: 'Alpha and Gamma are correct.', time_limit_sec: 30, points: 100,
+      key: {
+        correct_option_id: options[0].id,
+        correct_option_ids: [options[0].id, options[2].id],
+        answer_text: null, accepted_alternatives: []
+      }
+    }]
+  });
+  const backend = senseiBackend(state.quizzes, state.assignments);
+  state.play = backend;
+  await page.context().route('**/api/sensei', backend.route);
+  await page.goto('/sensei-hub.html');
+  await page.getByRole('button', { name: 'Edit', exact: true }).click();
+  await page.getByRole('button', { name: 'Questions', exact: true }).first().click();
+  // Builder shows both correct marks lit.
+  await expect(page.locator('.canvas-box.is-correct')).toHaveCount(2);
+  await page.getByRole('button', { name: 'Run quiz', exact: true }).click();
+  await page.getByRole('button', { name: 'Self-paced' }).click();
+  await expect(page.getByRole('img', { name: 'Quiz QR code' })).toBeVisible();
+  const link = await page.locator('.play-link').getAttribute('href');
+  const student = await guest(browser, baseURL, page.viewportSize(), backend);
+  try {
+    const play = student.page;
+    await play.goto(link);
+    await play.getByLabel('Name or nickname').fill('Aki');
+    await play.getByRole('button', { name: 'Join quiz' }).click();
+    await expect(play.getByText('Choose all correct answers, then submit.')).toBeVisible();
+    const submit = play.getByRole('button', { name: 'Submit answer' });
+    await expect(submit).toBeDisabled();
+    await play.getByRole('button', { name: 'Alpha', exact: true }).click();
+    await expect(play.getByRole('button', { name: /Alpha/ })).toHaveAttribute('aria-pressed', 'true');
+    await expect(submit).toBeEnabled();
+    await submit.click();
+    // Half the correct set: partial credit, named as such, +50 of 100.
+    await expect(play.getByText('Partial credit', { exact: true })).toBeVisible();
+    await expect(play.getByText(/\+50/)).toBeVisible();
+    await expect(play.getByText(/Alpha \+ Gamma/)).toBeVisible();
+    // No student payload ever carried the key.
+    for (const { body } of backend.payloads) {
+      expect(JSON.stringify(body)).not.toContain('correct_option_id');
+    }
+  } finally {
+    await student.context.close();
+    backend.close();
+  }
+});

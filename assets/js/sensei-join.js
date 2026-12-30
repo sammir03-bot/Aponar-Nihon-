@@ -105,12 +105,12 @@ async function openGame(pin, token, state) {
   const css = new Promise((resolve, reject) => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/assets/css/sensei-quiz.css?v=16';
+    link.href = '/assets/css/sensei-quiz.css?v=17';
     link.onload = resolve;
     link.onerror = () => { link.remove(); reject(new Error('style_unavailable')); };
     document.head.append(link);
   });
-  const [{ mountGame }, text] = await Promise.all([import('./sensei-game.js?v=12'), response, css]);
+  const [{ mountGame }, text] = await Promise.all([import('./sensei-game.js?v=13'), response, css]);
   const mode = state.mode === 'live' ? 'live' : 'play';
   history.replaceState(null, '', '/sensei/' + mode + '/' + pin);
   document.body.classList.remove('sensei-join');
