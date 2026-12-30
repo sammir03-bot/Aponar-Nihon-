@@ -299,3 +299,47 @@ body.tutor-page .tutor-table-wrap.tutor-table-wide table{min-width:560px}
 }
 
 body.tutor-page .tutor-bubble th:first-child,body.tutor-page .tutor-bubble td:first-child{width:24%}
+
+/* Whole-page dark shell (2026-12-30, user circled the white band).
+   Root cause: section-home-ui.css loads AFTER this file. Its
+   body.section-home-ui light background ties body.tutor-page on
+   specificity and wins by order, and its !important rules repaint
+   the topbar and dock white. Wherever the dock/composer does not
+   cover the viewport (below the composer, overscroll, keyboard),
+   that light body showed as a big white band. Tutor is dark-only:
+   pin body, topbar and dock dark with higher specificity. */
+html:has(> body.tutor-page){background:#020617}
+html body.tutor-page.section-home-ui{
+  background:
+    radial-gradient(540px 540px at -8% -12%,rgba(37,99,235,.27),transparent 62%),
+    radial-gradient(520px 520px at 108% 112%,rgba(124,58,237,.21),transparent 62%),
+    radial-gradient(330px 330px at 82% 38%,rgba(8,145,178,.12),transparent 65%),
+    #020617 !important;
+  color:var(--tutor-ink) !important;
+}
+html body.tutor-page.section-home-ui::before{display:none !important}
+html body.tutor-page.section-home-ui .tutor-topbar{
+  background:rgba(10,17,34,.94) !important;
+  color:var(--tutor-ink) !important;
+  border-bottom:1px solid var(--tutor-line) !important;
+}
+html body.tutor-page.section-home-ui .tutor-brand,
+html body.tutor-page.section-home-ui .tutor-brand-copy strong{color:#f8fafc !important}
+html body.tutor-page.section-home-ui .tutor-welcome h2,
+html body.tutor-page.section-home-ui .tutor-sidebar h1{color:#f8fafc !important}
+html body.tutor-page.section-home-ui .app-dock-wrap{
+  background:linear-gradient(180deg,rgba(3,8,22,0) 0%,rgba(3,8,22,.72) 42%,rgba(3,8,22,.97) 100%) !important;
+}
+html body.tutor-page.section-home-ui .app-dock{
+  background:linear-gradient(145deg,rgba(8,24,51,.985),rgba(3,12,29,.99)) !important;
+  border:1px solid rgba(78,145,245,.62) !important;
+  color:#91a4c5 !important;
+  box-shadow:0 10px 30px rgba(0,0,0,.46),0 0 22px rgba(49,112,255,.12) !important;
+}
+html body.tutor-page.section-home-ui .app-dock-link{color:#91a4c5 !important}
+html body.tutor-page.section-home-ui .app-dock-link i{color:#a9b9d3 !important}
+html body.tutor-page.section-home-ui .app-dock-link.active,
+html body.tutor-page.section-home-ui .app-dock-link:hover{color:#6bc7ff !important}
+html body.tutor-page.section-home-ui .app-dock-link.active i{
+  background:linear-gradient(145deg,#279cff,#1559e8) !important;color:#fff !important;
+}
