@@ -43,7 +43,7 @@ const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1', 'custom'] as const;
 // 1 exists only for regenerating a single preview question.
 const COUNTS = [1, 5, 10, 15, 20] as const;
-const TYPES = ['mcq', 'true_false'] as const;
+const TYPES = ['mcq', 'multi_select', 'true_false'] as const;
 const DIFFICULTIES = ['easy', 'normal', 'hard'] as const;
 const LANGUAGES: Record<string, string> = {
   bn: 'Bangla', ja: 'Japanese', en: 'English', vi: 'Vietnamese', ne: 'Nepali',
@@ -65,6 +65,9 @@ export type GeneratedQuestion = {
   question_text: string;
   options: string[];
   correct_index: number;
+  // Multi-select drafts carry every correct index (2-3 of 4 options);
+  // single-answer drafts carry exactly [correct_index].
+  correct_indexes: number[];
   explanation: string;
 };
 
@@ -139,11 +142,16 @@ export function instruction(input: GenerateRequest): string {
 Teacher request (topic / rules / name, exactly as the teacher wants): ${input.topic}
 ${levelLine}
 Difficulty: ${input.difficulty}.
-Write exactly ${input.count} ${input.type === 'true_false' ? 'true/false' : 'multiple-choice'} questions.
+Write exactly ${input.count} ${input.type === 'true_false' ? 'true/false'
+    : input.type === 'multi_select' ? 'multiple-answer (select-all-that-apply)' : 'multiple-choice'} questions.
 Question and option text language: ${LANGUAGES[input.quizLanguage]} (Japanese learning material itself stays Japanese).
 FURIGANA RULE: ${furiganaPolicy(input.level)} Apply the same rule to Japanese words inside the explanation. Furigana is a reading aid, not decoration: if in doubt, leave it off.
 Explanation language: ${LANGUAGES[input.explanationLanguage]}.
-Each question has exactly ${optionCount} options${input.type === 'true_false' ? ' (the two options are the true/false labels in the quiz language)' : ''}, exactly one correct, plausible wrong options, and a short explanation of why the correct answer is right.
+Each question has exactly ${optionCount} options${input.type === 'true_false' ? ' (the two options are the true/false labels in the quiz language)' : ''}, ${input.type === 'multi_select'
+    ? 'exactly TWO or THREE correct options and at least one clearly wrong option, listed in correct_indexes (correct_index is the first of them)'
+    : 'exactly one correct option'}, plausible wrong options, and a short explanation of why the correct answer is right.${input.type === 'multi_select'
+    ? ' The question text must make clear that several answers are correct (for example asking which options are all correct / all fit). Every correct option must be defensibly correct and every wrong option defensibly wrong; never mark a borderline option either way.'
+    : ''}
 DISTRACTOR RULE (critical): wrong options must be wrong in FORM or clearly wrong in meaning for this exact sentence. NEVER offer a synonym pattern that also fits the blank — for example 〜てから and 〜たあとで can both be correct in the same sentence, so they must never appear as rival options for one blank; the same applies to any pair of patterns, particles, or words a native speaker could defend. Before finalising each question, test every wrong option in the blank: if it makes a natural, correct sentence, replace it.
 Write every explanation ONLY in ${LANGUAGES[input.explanationLanguage]}, even if the examples below use another language.
 Vary the position of the correct option. Keep content educational and safe for a classroom. Never invent grammar rules or readings; if unsure, choose a simpler certain question.
@@ -153,7 +161,7 @@ Gold examples of the required quality (N3 style, Bengali explanations; note the 
 {"question_text":"映画を見た（　）、食事をしました。","options":["あとで","まえに","ながら","ために"],"correct_index":0,"explanation":"〜たあとで মানে 'করার পরে'। 映画を見たあとで = সিনেমা দেখার পরে খাবার খেলাম। まえに হলে 'আগে' বোঝাত এবং তার আগে অভিধান রূপ লাগে, ながら ও ために-র গঠনও এখানে বসে না।"}
 
 Return valid JSON only, no Markdown, no commentary, exactly this shape:
-{"questions":[{"question_text":"...","options":[${Array.from({ length: optionCount }, () => '"..."').join(',')}],"correct_index":0,"explanation":"..."}]}`;
+{"questions":[{"question_text":"...","options":[${Array.from({ length: optionCount }, () => '"..."').join(',')}],"correct_index":0,"correct_indexes":[0],"explanation":"..."}]}`;
 }
 
 // Validation with salvage (2026-12-15 fallback failure): the Workers AI
@@ -227,8 +235,19 @@ export function validateQuestions(raw: string, input: GenerateRequest): Generate
     if (typeof correct !== 'number' || !Number.isInteger(correct) || correct < 0 || correct >= optionCount) {
       continue;
     }
+    // Multi-select needs 2-3 distinct correct indexes; single-answer types
+    // keep exactly one even if the model sends a longer list.
+    let correctIndexes = [correct];
+    if (input.type === 'multi_select') {
+      if (!Array.isArray(entry.correct_indexes)) continue;
+      correctIndexes = [...new Set(entry.correct_indexes.filter(
+        (value): value is number => typeof value === 'number' &&
+          Number.isInteger(value) && value >= 0 && value < optionCount))].sort((a, b) => a - b);
+      if (correctIndexes.length < 2 || correctIndexes.length >= optionCount) continue;
+    }
     seen.add(questionText);
-    questions.push({ question_text: questionText, options, correct_index: correct, explanation });
+    questions.push({ question_text: questionText, options,
+      correct_index: correctIndexes[0], correct_indexes: correctIndexes, explanation });
   }
   return questions.length ? questions : null;
 }
@@ -268,10 +287,11 @@ const QUESTIONS_SCHEMA = {
           question_text: { type: 'STRING' },
           options: { type: 'ARRAY', items: { type: 'STRING' } },
           correct_index: { type: 'INTEGER' },
+          correct_indexes: { type: 'ARRAY', items: { type: 'INTEGER' } },
           explanation: { type: 'STRING' }
         },
-        required: ['question_text', 'options', 'correct_index', 'explanation'],
-        propertyOrdering: ['question_text', 'options', 'correct_index', 'explanation']
+        required: ['question_text', 'options', 'correct_index', 'correct_indexes', 'explanation'],
+        propertyOrdering: ['question_text', 'options', 'correct_index', 'correct_indexes', 'explanation']
       }
     }
   },
@@ -338,8 +358,8 @@ async function callGemini(env: Env, prompt: string, schema: unknown, timeoutMs =
 // below must catch any violation before a question ships.
 const GROQ_STRICT_SYSTEM = `You draft and check classroom quiz questions. Output strict JSON only — no Markdown, no code fences, no commentary, no text before or after the JSON.
 STRICT RULES, no exceptions:
-1. EXACTLY ONE correct option per question. Before finalising, test every wrong option in the blank: if it makes a natural, correct sentence, it is a second correct answer and you MUST replace it. Wrong options must be wrong in FORM or clearly wrong in meaning. Synonym patterns that both fit (e.g. 〜てから vs 〜たあとで in one blank) must NEVER appear as rival options.
-2. correct_index must point at that one correct option, and correct positions must vary across questions.
+1. The user prompt states how many options are correct: EXACTLY ONE for multiple-choice/true-false, TWO or THREE for multiple-answer. Before finalising, test every wrong option in the blank: if it makes a natural, correct sentence, it is an unmarked correct answer and you MUST replace it (or mark it correct in a multiple-answer question). Wrong options must be wrong in FORM or clearly wrong in meaning. Synonym patterns that both fit (e.g. 〜てから vs 〜たあとで in one blank) must NEVER appear as rival options in a single-answer question.
+2. correct_indexes must list every correct option (correct_index is the first), and correct positions must vary across questions.
 3. Follow the furigana level rule in the user prompt exactly: 漢字{かんじ} brace format only, never parentheses or HTML, never poured over easy/common kanji for the level, every reading correct.
 4. Write every explanation ONLY in the explanation language named in the user prompt, short and correct. No other language in explanations.
 5. Match the JSON shape in the user prompt exactly: same keys, same option count, exactly the requested number of questions/verdicts, no extra keys, no missing keys.
@@ -512,8 +532,10 @@ async function draftBatch(env: Env, input: GenerateRequest, budget: Budget): Pro
 
 export function verifyInstruction(input: GenerateRequest, questions: GeneratedQuestion[]): string {
   return `You are a strict checker for Japanese-language quiz questions. Judge each question independently and be harsh: a question is ok ONLY if all of these hold:
-1. Exactly ONE option is correct in this exact sentence; no other option makes a natural, correct sentence (watch synonym patterns such as 〜てから vs 〜たあとで both fitting one blank).
-2. correct_index points at that one correct option.
+1. ${input.type === 'multi_select'
+      ? 'Exactly the options in correct_indexes (two or three) are correct; every other option is clearly wrong, and no marked option is borderline.'
+      : 'Exactly ONE option is correct in this exact sentence; no other option makes a natural, correct sentence (watch synonym patterns such as 〜てから vs 〜たあとで both fitting one blank).'}
+2. correct_indexes lists every correct option and correct_index is its first entry.
 3. The Japanese is natural and the readings/grammar are right for JLPT ${input.level === 'custom' ? 'the requested level' : input.level}.
 4. The explanation is written in ${LANGUAGES[input.explanationLanguage]} and its reasoning is correct.
 5. Furigana follows this level rule and every reading is correct: ${furiganaPolicy(input.level)} Fail the question if furigana is poured over easy/common kanji for this level, if a reading in braces is wrong, or if readings use parentheses/HTML instead of the 漢字{かんじ} format. A missing furigana on a hard word alone is NOT a failure.

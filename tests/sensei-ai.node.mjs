@@ -82,7 +82,7 @@ async function runHandle({ gemini, aiRun, groq, body = reqBody }) {
       assert.ok(groq, 'groq called only when expected');
       const gbody = JSON.parse(init.body);
       assert.equal(gbody.model, 'qwen/qwen3.8-27b');
-      assert.match(gbody.messages[0].content, /EXACTLY ONE correct option/);
+      assert.match(gbody.messages[0].content, /EXACTLY ONE for multiple-choice/);
       assert.match(gbody.messages[0].content, /strict JSON only/);
       assert.match(init.headers['user-agent'], /Mozilla/);
       const text = groq(gbody.messages[1].content);

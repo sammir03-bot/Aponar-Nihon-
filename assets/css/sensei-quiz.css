@@ -1619,3 +1619,16 @@ body[data-page="sensei-projector"] .quiz-hero { background:#102b3a; border-color
 
 /* Report flags: needs-support students / difficult questions. */
 .report-flag { display:inline-block; padding:.15rem .6rem; border-radius:999px; font-size:.85rem; font-weight:750; color:#7a2e0e; background:#ffe1c2; border:1px solid #e8a15c; }
+
+/* Sensei multi-select (Phase 2): toggled options stay clearly lit and the
+   submit button is a big thumb target under the tiles on phones. */
+.play-screen .play-multi .quiz-button[aria-pressed="true"],
+.play-screen .play-multi .play-tile[aria-pressed="true"] {
+  outline: 3px solid #fff; outline-offset: 2px;
+  box-shadow: 0 0 0 5px #ffffff33, 0 10px 24px #02071988;
+  filter: brightness(1.12);
+}
+.play-screen .play-multi-submit {
+  min-height: 3.4rem; flex: 1 1 auto; font-size: 1.05rem; font-weight: 850;
+}
+.play-screen .play-multi-submit:disabled { opacity: .45; }
