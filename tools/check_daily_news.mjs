@@ -117,6 +117,7 @@ try{
 // Use a real fetch response: its immutable headers match a DO subrequest.
 // In-memory Response.json fixtures hide this production-only failure.
 const workerCode = fs.readFileSync('workers/api/src/index.ts', 'utf8')
+  .replace(/^import \{[^}]*\} from "\.\/tutor-semantic";\s*/m, '')
   .replace(/^import \{ handleSensei \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^export \{ SenseiRoom \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^import \{ handleSenseiAi \} from "\.\/sensei-ai";\s*/m, '')
@@ -125,6 +126,7 @@ const workerCode = fs.readFileSync('workers/api/src/index.ts', 'utf8')
   .replace(/^export \{ DailyNewsFeed \} from "\.\/daily-news";\s*/m, '')
   .replace('export default {', 'this.worker = {');
 const workerContext = vm.createContext({Request, Response, URL, TextDecoder, TextEncoder, crypto, console,
+  pickReferences: () => [], semanticReferences: async () => [],
   handleSenseiAi: async () => new Response('{}', {status: 501}),
   newsFeed: () => ({fetch: () => nativeFetch('data:application/json,' + encodeURIComponent(JSON.stringify({ok: true, articles: []})))})});
 vm.runInContext(stripTypeScriptTypes(workerCode), workerContext);

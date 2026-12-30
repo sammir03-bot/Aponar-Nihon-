@@ -5,6 +5,7 @@ import { stripTypeScriptTypes } from 'node:module';
 
 // This VM exercises translation helpers, not the unrelated public-data routes.
 const worker = fs.readFileSync('workers/api/src/index.ts', 'utf8')
+  .replace(/^import \{[^}]*\} from "\.\/tutor-semantic";\s*/m, '')
   .replace(/^import \{ handleSensei \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^export \{ SenseiRoom \} from "\.?\/sensei-room";\s*/m, '')
   .replace(/^import \{ handleSenseiAi \} from "\.\/sensei-ai";\s*/m, '')
